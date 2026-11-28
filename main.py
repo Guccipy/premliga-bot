@@ -15,7 +15,7 @@ Kerakli muhit o'zgaruvchilari (GitHub Secrets):
   GEMINI_API_KEY      - Google AI Studio kaliti
 
 Ixtiyoriy:
-  GEMINI_MODEL        - default: gemini-flash-latest
+  GEMINI_MODEL        - default: gemini-3.8-flash (ishlamasa, robot mavjud modelni o'zi topadi)
   MAX_PER_SOURCE      - bir marta ishga tushganda har bir saytdan nechta post (default 3)
   CHANNEL_SIGNATURE   - post oxiridagi imzo (default: TELEGRAM_CHANNEL qiymati)
   DRY_RUN=1           - Telegramga yubormaydi, faqat ekranga chiqaradi
@@ -161,9 +161,14 @@ def translate(article, recent_titles):
         title=article["title"],
         body=article["body"],
     )
-    models = [os.getenv("GEMINI_MODEL") or "gemini-flash-latest", "gemini-2.5-flash"]
+    global _working_model
+    models = [_working_model, os.getenv("GEMINI_MODEL"), DEFAULT_MODEL]
+    models = [m for m in dict.fromkeys(models) if m]
     last_error = None
-    for model in dict.fromkeys(models):
+    tried = set()
+    while models:
+        model = models.pop(0)
+        tried.add(model)
         for attempt in range(2):
             try:
                 resp = client.models.generate_content(
@@ -176,12 +181,47 @@ def translate(article, recent_titles):
                 data = json.loads(resp.text)
                 if not data.get("title") or not data.get("body"):
                     raise ValueError(f"Bo'sh javob: {resp.text[:200]}")
+                _working_model = model
                 return data
             except Exception as e:  # noqa: BLE001 - keyingi urinish yoki modelga o'tamiz
                 last_error = e
                 print(f"  Gemini xatosi ({model}, {attempt + 1}-urinish): {e}")
+                if "404" in str(e) or "NOT_FOUND" in str(e):
+                    break  # bu model yo'q - qayta urinishning foydasi yo'q
                 time.sleep(20 if "429" in str(e) else 3)
+        if not models and _working_model is None:
+            # Hech biri ishlamadi: Google'dan mavjud modellar ro'yxatini so'raymiz
+            models = [m for m in discover_flash_models(client) if m not in tried][:3]
+            if models:
+                print(f"  Mavjud modellar sinab ko'riladi: {models}")
     raise TranslatorUnavailable(str(last_error))
+
+
+DEFAULT_MODEL = "gemini-3.8-flash"
+_working_model = None
+
+
+def discover_flash_models(client):
+    """Kalit uchun ochiq bo'lgan 'flash' modellar, eng yangisi birinchi."""
+    names = []
+    try:
+        for m in client.models.list():
+            name = (m.name or "").removeprefix("models/")
+            actions = getattr(m, "supported_actions", None) or []
+            if "flash" not in name or (actions and "generateContent" not in actions):
+                continue
+            if any(bad in name for bad in ("image", "tts", "audio", "live", "embedding", "thinking")):
+                continue
+            names.append(name)
+    except Exception as e:  # noqa: BLE001
+        print(f"  Modellar ro'yxatini olib bo'lmadi: {e}")
+
+    def rank(name):
+        version = [int(x) for x in re.findall(r"\d+", name.split("-flash")[0])] or [0]
+        stable = "preview" not in name and "exp" not in name
+        return (stable, version, "lite" not in name)
+
+    return sorted(names, key=rank, reverse=True)
 
 
 # ---------------------------------------------------------------- Telegram
