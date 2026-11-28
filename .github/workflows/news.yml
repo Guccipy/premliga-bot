@@ -1,1 +1,44 @@
+name: Premliga yangiliklari
 
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # har 15 daqiqada (GitHub ba'zan bir necha daqiqa kechiktiradi)
+  workflow_dispatch:          # "Run workflow" tugmasi bilan qo'lda ishga tushirish
+
+permissions:
+  contents: write             # state.json faylini saqlash uchun
+
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Yangiliklarni joylash
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python main.py
+
+      - name: Xotirani (state.json) saqlash
+        if: always()
+        run: |
+          [ -f state.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --staged --quiet || (git commit -m "state: yangilandi" && git push)
