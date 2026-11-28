@@ -78,10 +78,18 @@ def mark_seen(state, key, article_id):
 
 # ---------------------------------------------------------------- saytlarni o'qish
 
-def fetch(url):
-    r = requests.get(url, headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    return r
+def fetch(url, attempts=2):
+    """Sahifani yuklaydi; sayt sekin javob bersa, bir marta qayta urinadi."""
+    for attempt in range(1, attempts + 1):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=(10, 45))
+            r.raise_for_status()
+            return r
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if attempt == attempts:
+                raise
+            print(f"  {url[:60]}... javob bermadi ({type(e).__name__}), qayta urinilmoqda")
+            time.sleep(5)
 
 
 def list_articles(source):
