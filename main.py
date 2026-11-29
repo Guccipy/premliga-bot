@@ -247,7 +247,6 @@ def discover_flash_models(client):
 def build_caption(title, body, source_name):
     signature = os.getenv("CHANNEL_SIGNATURE") or os.getenv("TELEGRAM_CHANNEL", "")
     head = f"<b>{html.escape(title)}</b>\n\n"
-    tail = f"\n\n📰 Manba: {html.escape(source_name)}"
     if signature:
         tail += f"\n👉 {html.escape(signature)}"
     room = CAPTION_LIMIT - len(head) - len(tail)
