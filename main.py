@@ -51,6 +51,8 @@ KEEP_TITLES = 40
 DRY_RUN = os.getenv("DRY_RUN") == "1"
 NO_TRANSLATE = os.getenv("NO_TRANSLATE") == "1"
 MAX_PER_SOURCE = int(os.getenv("MAX_PER_SOURCE", "3"))
+RUN_BUDGET = int(os.getenv("RUN_BUDGET", "240"))  # bir ish ko'pi bilan necha soniya davom etadi
+START = time.monotonic()
 
 
 class TranslatorUnavailable(Exception):
@@ -78,16 +80,24 @@ def mark_seen(state, key, article_id):
 
 # ---------------------------------------------------------------- saytlarni o'qish
 
+class SiteUnreachable(Exception):
+    """Sayt javob bermayapti - bu safar shu saytni tashlab o'tamiz."""
+
+
+def time_left():
+    return RUN_BUDGET - (time.monotonic() - START)
+
+
 def fetch(url, attempts=2):
     """Sahifani yuklaydi; sayt sekin javob bersa, bir marta qayta urinadi."""
     for attempt in range(1, attempts + 1):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=(10, 45))
+            r = requests.get(url, headers=HEADERS, timeout=(10, 25))
             r.raise_for_status()
             return r
         except (requests.ConnectionError, requests.Timeout) as e:
-            if attempt == attempts:
-                raise
+            if attempt == attempts or time_left() < 60:
+                raise SiteUnreachable(f"{type(e).__name__}: {url[:70]}") from e
             print(f"  {url[:60]}... javob bermadi ({type(e).__name__}), qayta urinilmoqda")
             time.sleep(5)
 
@@ -163,7 +173,7 @@ def translate(article, recent_titles):
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise TranslatorUnavailable("GEMINI_API_KEY berilmagan")
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=60_000))
     prompt = PROMPT.format(
         recent="\n".join(f"- {t}" for t in recent_titles) or "(none)",
         title=article["title"],
@@ -310,9 +320,14 @@ def process_source(source, state):
         return
 
     for article_id, url in new:
+        if time_left() < 45:
+            print("  Vaqt tugadi, qolgani keyingi safar")
+            return
         print(f"  -> {url}")
         try:
             article = parse_article(source, url)
+        except SiteUnreachable:
+            raise  # sayt javob bermayapti - maqolani "ko'rilgan" demaymiz, keyin qayta uriniladi
         except Exception as e:  # noqa: BLE001
             print(f"  Maqolani o'qib bo'lmadi: {e}")
             mark_seen(state, key, article_id)
@@ -340,8 +355,14 @@ def main():
     state = load_state()
     failures = 0
     for source in SOURCES:
+        if time_left() < 45:
+            print(f"Vaqt tugadi, {source['name']} keyingi safar tekshiriladi")
+            break
         try:
             process_source(source, state)
+        except SiteUnreachable as e:
+            print(f"{source['name']}: javob bermadi, bu safar o'tkazib yuborildi ({e})")
+            failures += 1
         except TranslatorUnavailable as e:
             print(f"Gemini ishlamayapti, keyingi safar davom etamiz: {e}")
             failures += 1
