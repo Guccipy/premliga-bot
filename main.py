@@ -59,6 +59,10 @@ class TranslatorUnavailable(Exception):
     """Gemini ishlamayapti (limit tugagan yoki kalit xato) - bu safar to'xtaymiz."""
 
 
+class TelegramError(Exception):
+    """Telegram postni qabul qilmadi - Gemini limitini bekorga sarflamaslik uchun to'xtaymiz."""
+
+
 # ---------------------------------------------------------------- holat (xotira)
 
 def load_state():
@@ -247,6 +251,7 @@ def discover_flash_models(client):
 def build_caption(title, body, source_name):
     signature = os.getenv("CHANNEL_SIGNATURE") or os.getenv("TELEGRAM_CHANNEL", "")
     head = f"<b>{html.escape(title)}</b>\n\n"
+    tail = f"\n\n📰 Manba: {html.escape(source_name)}"
     if signature:
         tail += f"\n👉 {html.escape(signature)}"
     room = CAPTION_LIMIT - len(head) - len(tail)
@@ -269,10 +274,13 @@ def download_image(url):
 
 def telegram(method, **kwargs):
     token = os.environ["TELEGRAM_BOT_TOKEN"]
-    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=60, **kwargs)
-    result = r.json()
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=60, **kwargs)
+        result = r.json()
+    except Exception as e:  # noqa: BLE001
+        raise TelegramError(f"Telegram'ga ulanib bo'lmadi: {type(e).__name__}") from None
     if not result.get("ok"):
-        raise RuntimeError(f"Telegram xatosi: {result}")
+        raise TelegramError(f"Telegram xatosi: {result}")
     return result
 
 
@@ -291,6 +299,11 @@ def post(caption, image_url):
                 files={"photo": ("photo.jpg", photo, "image/jpeg")},
             )
             return
+        except TelegramError as e:
+            if "chat not found" in str(e) or "Unauthorized" in str(e) or "rights" in str(e) \
+                    or "kicked" in str(e) or "not a member" in str(e):
+                raise  # bot/kanal muammosi - matn bilan ham o'tmaydi
+            print(f"  Rasm bilan yuborilmadi ({e}), faqat matn yuboriladi")
         except Exception as e:  # noqa: BLE001 - rasm bo'lmasa matnni yuboramiz
             print(f"  Rasm bilan yuborilmadi ({e}), faqat matn yuboriladi")
     telegram("sendMessage", data={"chat_id": chat_id, "text": caption, "parse_mode": "HTML"})
@@ -366,6 +379,11 @@ def main():
             print(f"Gemini ishlamayapti, keyingi safar davom etamiz: {e}")
             failures += 1
             break
+        except TelegramError as e:
+            print(f"!!! TELEGRAM POSTNI QABUL QILMADI: {e}")
+            print("!!! Tekshiring: bot kanalda adminmi, TELEGRAM_BOT_TOKEN va TELEGRAM_CHANNEL to'g'rimi")
+            save_state(state)
+            sys.exit(1)
         except Exception as e:  # noqa: BLE001 - bitta sayt buzilsa, qolganlari ishlayversin
             print(f"{source['name']}: xato - {e}")
             failures += 1
