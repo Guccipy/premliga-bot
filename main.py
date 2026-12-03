@@ -1,13 +1,17 @@
 """Premliga UZ yangiliklar roboti.
 
-Ish tartibi (har safar ishga tushganda):
-  1. Har bir saytning yangiliklar ro'yxatini ochadi.
-  2. Hali joylanmagan yangi maqolalarni topadi.
-  3. Maqolani o'qiydi: sarlavha, matn, rasm.
-  4. Gemini orqali o'zbekchaga tarjima qiladi (va boshqa saytdan allaqachon joylangan
-     bir xil yangilik emasligini tekshiradi).
-  5. Rasm + matnni Telegram kanalga yuboradi.
-  6. Nimani joylaganini state.json fayliga yozib qo'yadi.
+Ish tartibi (har 5 daqiqada ishga tushadi):
+  1. NAVBATDA tayyor post bo'lsa - bittasini Telegram kanalga joylaydi.
+  2. Navbat tugay deb qolganda va Gemini'ni chaqirish vaqti kelganda (taxminan har 75 daqiqada):
+       - saytlardan yangi maqolalarni yig'adi (sarlavha, matn, rasm);
+       - hammasini BITTA so'rovda Gemini'ga yuboradi: o'zbekchaga qayta yozadi va
+         takroriy yangiliklarni ajratadi;
+       - tayyor postlarni navbatga qo'yadi.
+  3. Hammasini state.json fayliga yozib qo'yadi.
+
+Nega shunday: Gemini bepul tarifida bir modelga kuniga atigi ~20 ta so'rov beriladi.
+Bitta so'rovda 12 tagacha yangilik tarjima qilinsa, kuniga 200 dan ortiq post sig'adi,
+navbat esa postlarni kanalga tekis (har 5 daqiqada bittadan) chiqaradi.
 
 Kerakli muhit o'zgaruvchilari (GitHub Secrets):
   TELEGRAM_BOT_TOKEN  - BotFather bergan token
@@ -15,11 +19,14 @@ Kerakli muhit o'zgaruvchilari (GitHub Secrets):
   GEMINI_API_KEY      - Google AI Studio kaliti
 
 Ixtiyoriy:
-  GEMINI_MODEL        - default: gemini-3.8-flash (ishlamasa, robot mavjud modelni o'zi topadi)
-  MAX_PER_SOURCE      - bir marta ishga tushganda har bir saytdan nechta post (default 3)
-  CHANNEL_SIGNATURE   - post oxiridagi imzo (default: TELEGRAM_CHANNEL qiymati)
-  DRY_RUN=1           - Telegramga yubormaydi, faqat ekranga chiqaradi
-  NO_TRANSLATE=1      - Gemini'ni chaqirmaydi (sinov uchun)
+  GEMINI_MODEL          - default: gemini-3.8-flash (ishlamasa, robot boshqa modelni o'zi topadi)
+  GEMINI_INTERVAL_MIN   - Gemini'ni necha daqiqada bir chaqirish (default 75)
+  MAX_BATCH             - bitta so'rovdagi eng ko'p yangilik soni (default 12)
+  MAX_PER_SOURCE        - bitta so'rovga har bir saytdan nechta yangilik (default 4)
+  POSTS_PER_RUN         - har ishga tushishda navbatdan nechta post joylanadi (default 1)
+  CHANNEL_SIGNATURE     - post oxiridagi imzo (default: TELEGRAM_CHANNEL qiymati)
+  DRY_RUN=1             - Telegramga yubormaydi, faqat ekranga chiqaradi
+  NO_TRANSLATE=1        - Gemini'ni chaqirmaydi (sinov uchun)
 """
 
 import html
@@ -46,29 +53,52 @@ HEADERS = {
 }
 CAPTION_LIMIT = 1024  # Telegram rasm ostidagi matn chegarasi
 KEEP_IDS = 300
-KEEP_TITLES = 40
+KEEP_TITLES = 60
+MAX_QUEUE = 30
 
 DRY_RUN = os.getenv("DRY_RUN") == "1"
 NO_TRANSLATE = os.getenv("NO_TRANSLATE") == "1"
-MAX_PER_SOURCE = int(os.getenv("MAX_PER_SOURCE", "3"))
+GEMINI_INTERVAL = int(os.getenv("GEMINI_INTERVAL_MIN", "75")) * 60
+MAX_BATCH = int(os.getenv("MAX_BATCH", "12"))
+MAX_PER_SOURCE = int(os.getenv("MAX_PER_SOURCE", "4"))
+POSTS_PER_RUN = int(os.getenv("POSTS_PER_RUN", "1"))
 RUN_BUDGET = int(os.getenv("RUN_BUDGET", "240"))  # bir ish ko'pi bilan necha soniya davom etadi
 START = time.monotonic()
 
+DEFAULT_MODEL = "gemini-3.8-flash"
+
 
 class TranslatorUnavailable(Exception):
-    """Gemini ishlamayapti (limit tugagan yoki kalit xato) - bu safar to'xtaymiz."""
+    """Gemini ishlamayapti (limit tugagan yoki kalit xato)."""
+
+    def __init__(self, message, quota=False):
+        super().__init__(message)
+        self.quota = quota
 
 
 class TelegramError(Exception):
-    """Telegram postni qabul qilmadi - Gemini limitini bekorga sarflamaslik uchun to'xtaymiz."""
+    """Telegram postni qabul qilmadi."""
+
+
+class SiteUnreachable(Exception):
+    """Sayt javob bermayapti - bu safar shu saytni tashlab o'tamiz."""
+
+
+def time_left():
+    return RUN_BUDGET - (time.monotonic() - START)
 
 
 # ---------------------------------------------------------------- holat (xotira)
 
 def load_state():
+    state = {}
     if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
-    return {"seen": {}, "recent_titles": []}
+        state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    state.setdefault("seen", {})
+    state.setdefault("recent_titles", [])
+    state.setdefault("queue", [])
+    state.setdefault("gemini_next", 0)
+    return state
 
 
 def save_state(state):
@@ -83,14 +113,6 @@ def mark_seen(state, key, article_id):
 
 
 # ---------------------------------------------------------------- saytlarni o'qish
-
-class SiteUnreachable(Exception):
-    """Sayt javob bermayapti - bu safar shu saytni tashlab o'tamiz."""
-
-
-def time_left():
-    return RUN_BUDGET - (time.monotonic() - START)
-
 
 def fetch(url, attempts=2):
     """Sahifani yuklaydi; sayt sekin javob bersa, bir marta qayta urinadi."""
@@ -144,87 +166,75 @@ def parse_article(source, url):
         body = "\n".join(p for p in parts if p) or block.get_text("\n", strip=True)
     if not body:
         body = meta(soup, "og:description")
-    return {"title": title, "body": body[:5000], "image": image, "url": url}
+    return {"title": title, "body": body[:2500], "image": image, "url": url}
+
+
+def collect_new(source, state, limit):
+    """Bitta saytdan yangi maqolalarni o'qiydi: [(key, id, article), ...]."""
+    key = source["key"]
+    articles = list_articles(source)
+    print(f"{source['name']}: ro'yxatda {len(articles)} ta maqola")
+    if not articles:
+        return []
+
+    if key not in state["seen"]:
+        # Birinchi marta: eskilarini "ko'rilgan" deb belgilaymiz, faqat eng yangisini olamiz
+        for article_id, _ in articles[1:]:
+            mark_seen(state, key, article_id)
+
+    seen = set(state["seen"].get(key, []))
+    new = sorted((i, u) for i, u in articles if i not in seen)[-limit:]
+    if not new:
+        print("  Yangi maqola yo'q")
+        return []
+
+    result = []
+    for article_id, url in new:
+        if time_left() < 60:
+            break
+        print(f"  -> {url}")
+        try:
+            article = parse_article(source, url)
+        except SiteUnreachable:
+            print("  Sayt javob bermadi, qolgani keyingi safar")
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  Maqolani o'qib bo'lmadi: {e}")
+            mark_seen(state, key, article_id)
+            continue
+        article["source_name"] = source["name"]
+        result.append((key, article_id, article))
+    return result
 
 
 # ---------------------------------------------------------------- tarjima (Gemini)
 
 PROMPT = """You are the editor of "Premliga UZ", an Uzbek Telegram channel about the English Premier League.
 
-Rewrite the news article below in UZBEK (Latin script, modern literary Uzbek as used in Uzbek sports media).
+Below are {count} news articles (in Russian or English). For EACH article, write a Telegram post in UZBEK
+(Latin script, modern literary Uzbek as used in Uzbek sports media).
 Rules:
 - Do not translate word-for-word: retell it in your own words, clearly and engagingly, keeping every fact, number, score and quote accurate.
 - Use the common Uzbek spellings of clubs and players (e.g. "Manchester Yunayted", "Arsenal", "Chelsi", "Liverpul", "Manchester Siti", "Tottenxem").
 - "title": one short headline, starting with ONE fitting emoji.
 - "body": 2-4 short paragraphs, maximum 650 characters in total. No hashtags, no links, no source mention.
-- "duplicate": true ONLY if this article reports the same event as one of the already-published headlines listed below; otherwise false.
+- "duplicate": true if the article reports the same event as one of the already-published headlines below,
+  OR as an EARLIER article in this same list; otherwise false.
 
 Already-published headlines (most recent last):
 {recent}
 
-Article title: {title}
+Articles:
+{articles}
 
-Article text:
-{body}
+Answer with JSON only, one item per article, in the same order, keeping each "id":
+{{"items": [{{"id": "...", "duplicate": false, "title": "...", "body": "..."}}]}}"""
 
-Answer with JSON only: {{"duplicate": false, "title": "...", "body": "..."}}"""
-
-
-def translate(article, recent_titles):
-    from google import genai
-    from google.genai import types
-
-    api_key = os.getenv("GEMINI_API_KEY")
-    if not api_key:
-        raise TranslatorUnavailable("GEMINI_API_KEY berilmagan")
-    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=60_000))
-    prompt = PROMPT.format(
-        recent="\n".join(f"- {t}" for t in recent_titles) or "(none)",
-        title=article["title"],
-        body=article["body"],
-    )
-    global _working_model
-    models = [_working_model, os.getenv("GEMINI_MODEL"), DEFAULT_MODEL]
-    models = [m for m in dict.fromkeys(models) if m]
-    last_error = None
-    tried = set()
-    while models:
-        model = models.pop(0)
-        tried.add(model)
-        for attempt in range(2):
-            try:
-                resp = client.models.generate_content(
-                    model=model,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json", temperature=0.5
-                    ),
-                )
-                data = json.loads(resp.text)
-                if not data.get("title") or not data.get("body"):
-                    raise ValueError(f"Bo'sh javob: {resp.text[:200]}")
-                _working_model = model
-                return data
-            except Exception as e:  # noqa: BLE001 - keyingi urinish yoki modelga o'tamiz
-                last_error = e
-                print(f"  Gemini xatosi ({model}, {attempt + 1}-urinish): {e}")
-                if "404" in str(e) or "NOT_FOUND" in str(e):
-                    break  # bu model yo'q - qayta urinishning foydasi yo'q
-                time.sleep(20 if "429" in str(e) else 3)
-        if not models and _working_model is None:
-            # Hech biri ishlamadi: Google'dan mavjud modellar ro'yxatini so'raymiz
-            models = [m for m in discover_flash_models(client) if m not in tried][:3]
-            if models:
-                print(f"  Mavjud modellar sinab ko'riladi: {models}")
-    raise TranslatorUnavailable(str(last_error))
-
-
-DEFAULT_MODEL = "gemini-3.8-flash"
 _working_model = None
 
 
 def discover_flash_models(client):
-    """Kalit uchun ochiq bo'lgan 'flash' modellar, eng yangisi birinchi."""
+    """Kalit uchun ochiq bo'lgan 'flash' modellar, barqaror va eng yangisi birinchi."""
     names = []
     try:
         for m in client.models.list():
@@ -246,14 +256,70 @@ def discover_flash_models(client):
     return sorted(names, key=rank, reverse=True)
 
 
+def translate_batch(batch, recent_titles):
+    """batch: [(key, id, article)] -> {"key:id": {"duplicate", "title", "body"}}"""
+    global _working_model
+    from google import genai
+    from google.genai import types
+
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise TranslatorUnavailable("GEMINI_API_KEY berilmagan")
+    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=120_000))
+
+    articles_text = "\n\n".join(
+        f"=== id: {key}:{aid}\nTitle: {a['title']}\nText:\n{a['body']}" for key, aid, a in batch
+    )
+    prompt = PROMPT.format(
+        count=len(batch),
+        recent="\n".join(f"- {t}" for t in recent_titles[-40:]) or "(none)",
+        articles=articles_text,
+    )
+
+    models = [m for m in dict.fromkeys([_working_model, os.getenv("GEMINI_MODEL"), DEFAULT_MODEL]) if m]
+    tried, last_error, all_quota, discovered = set(), None, True, False
+    while models:
+        model = models.pop(0)
+        tried.add(model)
+        for attempt in range(2):
+            try:
+                resp = client.models.generate_content(
+                    model=model,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json", temperature=0.5
+                    ),
+                )
+                items = json.loads(resp.text)["items"]
+                result = {str(it["id"]): it for it in items if it.get("id")}
+                if not result:
+                    raise ValueError(f"Bo'sh javob: {resp.text[:200]}")
+                _working_model = model
+                print(f"  Gemini ({model}): {len(result)} ta yangilik tayyor")
+                return result
+            except Exception as e:  # noqa: BLE001 - keyingi urinish yoki modelga o'tamiz
+                last_error = e
+                text = str(e)
+                print(f"  Gemini xatosi ({model}, {attempt + 1}-urinish): {text[:300]}")
+                quota = "429" in text or "RESOURCE_EXHAUSTED" in text
+                all_quota = all_quota and quota
+                if quota or "404" in text or "NOT_FOUND" in text:
+                    break  # bu modelning limiti tugagan yoki u yo'q - keyingi modelga
+                time.sleep(5)
+        if not models and not discovered:
+            discovered = True
+            models = [m for m in discover_flash_models(client) if m not in tried][:4]
+            if models:
+                print(f"  Boshqa modellar sinab ko'riladi: {models}")
+    raise TranslatorUnavailable(str(last_error)[:300], quota=all_quota)
+
+
 # ---------------------------------------------------------------- Telegram
 
-def build_caption(title, body, source_name):
+def build_caption(title, body):
     signature = os.getenv("CHANNEL_SIGNATURE") or os.getenv("TELEGRAM_CHANNEL", "")
     head = f"<b>{html.escape(title)}</b>\n\n"
-    tail = f"\n\n📰 Manba: {html.escape(source_name)}"
-    if signature:
-        tail += f"\n👉 {html.escape(signature)}"
+    tail = f"\n\n👉 {html.escape(signature)}" if signature else ""
     room = CAPTION_LIMIT - len(head) - len(tail)
     body = body.strip()
     if len(body) > room:
@@ -284,6 +350,9 @@ def telegram(method, **kwargs):
     return result
 
 
+FATAL_TELEGRAM = ("chat not found", "Unauthorized", "rights", "kicked", "not a member")
+
+
 def post(caption, image_url):
     if DRY_RUN:
         print("  [DRY_RUN] rasm:", image_url)
@@ -300,8 +369,7 @@ def post(caption, image_url):
             )
             return
         except TelegramError as e:
-            if "chat not found" in str(e) or "Unauthorized" in str(e) or "rights" in str(e) \
-                    or "kicked" in str(e) or "not a member" in str(e):
+            if any(word in str(e) for word in FATAL_TELEGRAM):
                 raise  # bot/kanal muammosi - matn bilan ham o'tmaydi
             print(f"  Rasm bilan yuborilmadi ({e}), faqat matn yuboriladi")
         except Exception as e:  # noqa: BLE001 - rasm bo'lmasa matnni yuboramiz
@@ -311,85 +379,95 @@ def post(caption, image_url):
 
 # ---------------------------------------------------------------- asosiy ish
 
-def process_source(source, state):
-    key = source["key"]
-    articles = list_articles(source)
-    print(f"{source['name']}: ro'yxatda {len(articles)} ta maqola")
-    if not articles:
-        return
-
-    if key not in state["seen"]:
-        # Birinchi marta: eskilarini "ko'rilgan" deb belgilaymiz, faqat eng yangisini joylaymiz
-        for article_id, _ in articles[1:]:
-            mark_seen(state, key, article_id)
-        save_state(state)
-
-    seen = set(state["seen"].get(key, []))
-    new = [(i, u) for i, u in articles if i not in seen]
-    new = sorted(new)[-MAX_PER_SOURCE:]  # eng yangi N tasi, eskirog'idan boshlab
-    if not new:
-        print("  Yangi maqola yo'q")
-        return
-
-    for article_id, url in new:
-        if time_left() < 45:
-            print("  Vaqt tugadi, qolgani keyingi safar")
+def post_from_queue(state):
+    for _ in range(POSTS_PER_RUN):
+        if not state["queue"]:
             return
-        print(f"  -> {url}")
+        item = state["queue"][0]
         try:
-            article = parse_article(source, url)
-        except SiteUnreachable:
-            raise  # sayt javob bermayapti - maqolani "ko'rilgan" demaymiz, keyin qayta uriniladi
-        except Exception as e:  # noqa: BLE001
-            print(f"  Maqolani o'qib bo'lmadi: {e}")
-            mark_seen(state, key, article_id)
-            save_state(state)
-            continue
-
-        if NO_TRANSLATE:
-            result = {"duplicate": False, "title": article["title"], "body": article["body"][:600]}
-        else:
-            result = translate(article, state["recent_titles"])
-
-        if result.get("duplicate"):
-            print(f"  Takroriy yangilik, o'tkazib yuborildi: {result['title']}")
-        else:
-            post(build_caption(result["title"], result["body"], source["name"]), article["image"])
-            state["recent_titles"] = (state["recent_titles"] + [result["title"]])[-KEEP_TITLES:]
-            print(f"  Joylandi: {result['title']}")
+            post(build_caption(item["title"], item["body"]), item.get("image"))
+            print(f"Joylandi: {item['title']}  (navbatda yana {len(state['queue']) - 1} ta)")
+        except TelegramError as e:
+            if any(word in str(e) for word in FATAL_TELEGRAM):
+                raise  # bot yoki kanal muammosi - postni navbatda qoldirib, to'xtaymiz
+            print(f"Bu post o'tmadi va tashlab yuborildi ({e}): {item['title']}")
+        state["queue"].pop(0)
+        save_state(state)
+        if state["queue"]:
             time.sleep(3)
 
+
+def refill_queue(state):
+    """Saytlardan yangiliklarni yig'ib, Gemini orqali tarjima qilib, navbatga qo'yadi."""
+    batch = []
+    for source in SOURCES:
+        room = MAX_BATCH - len(batch)
+        if room <= 0 or time_left() < 90:
+            break
+        try:
+            batch += collect_new(source, state, min(MAX_PER_SOURCE, room))
+        except SiteUnreachable as e:
+            print(f"{source['name']}: javob bermadi, bu safar o'tkazib yuborildi ({e})")
+        except Exception as e:  # noqa: BLE001 - bitta sayt buzilsa, qolganlari ishlayversin
+            print(f"{source['name']}: xato - {e}")
+    save_state(state)
+    if not batch:
+        return
+
+    if NO_TRANSLATE:
+        results = {
+            f"{k}:{i}": {"duplicate": False, "title": a["title"], "body": a["body"][:600]}
+            for k, i, a in batch
+        }
+    else:
+        try:
+            results = translate_batch(batch, state["recent_titles"])
+        except TranslatorUnavailable as e:
+            pause = 3600 if e.quota else 600
+            state["gemini_next"] = time.time() + pause
+            print(f"Gemini ishlamayapti, {pause // 60} daqiqadan keyin qayta urinamiz: {e}")
+            return
+        state["gemini_next"] = time.time() + GEMINI_INTERVAL
+
+    added = 0
+    for key, article_id, article in batch:
+        r = results.get(f"{key}:{article_id}")
+        if not r or not r.get("title") or not r.get("body"):
+            print(f"  Gemini javobida yo'q, keyingi safar: {article['url']}")
+            continue
         mark_seen(state, key, article_id)
-        save_state(state)
+        if r.get("duplicate"):
+            print(f"  Takroriy, o'tkazib yuborildi: {r['title']}")
+            continue
+        state["queue"].append(
+            {"title": r["title"], "body": r["body"], "image": article["image"],
+             "source": article["source_name"], "url": article["url"]}
+        )
+        state["recent_titles"] = (state["recent_titles"] + [r["title"]])[-KEEP_TITLES:]
+        added += 1
+    state["queue"] = state["queue"][-MAX_QUEUE:]
+    print(f"Navbatga {added} ta post qo'shildi, jami navbatda: {len(state['queue'])}")
 
 
 def main():
     state = load_state()
-    failures = 0
-    for source in SOURCES:
-        if time_left() < 45:
-            print(f"Vaqt tugadi, {source['name']} keyingi safar tekshiriladi")
-            break
-        try:
-            process_source(source, state)
-        except SiteUnreachable as e:
-            print(f"{source['name']}: javob bermadi, bu safar o'tkazib yuborildi ({e})")
-            failures += 1
-        except TranslatorUnavailable as e:
-            print(f"Gemini ishlamayapti, keyingi safar davom etamiz: {e}")
-            failures += 1
-            break
-        except TelegramError as e:
-            print(f"!!! TELEGRAM POSTNI QABUL QILMADI: {e}")
-            print("!!! Tekshiring: bot kanalda adminmi, TELEGRAM_BOT_TOKEN va TELEGRAM_CHANNEL to'g'rimi")
-            save_state(state)
-            sys.exit(1)
-        except Exception as e:  # noqa: BLE001 - bitta sayt buzilsa, qolganlari ishlayversin
-            print(f"{source['name']}: xato - {e}")
-            failures += 1
-    save_state(state)
-    if failures == len(SOURCES):
+    try:
+        post_from_queue(state)
+
+        wait = state["gemini_next"] - time.time()
+        if len(state["queue"]) > 1:
+            print(f"Navbatda {len(state['queue'])} ta post bor, yangi yangilik keyinroq yig'iladi")
+        elif wait > 0 and not NO_TRANSLATE:
+            print(f"Gemini'ni keyingi chaqirishgacha {int(wait // 60)} daqiqa bor")
+        else:
+            refill_queue(state)
+            post_from_queue(state)
+    except TelegramError as e:
+        print(f"!!! TELEGRAM POSTNI QABUL QILMADI: {e}")
+        print("!!! Tekshiring: bot kanalda adminmi, TELEGRAM_BOT_TOKEN va TELEGRAM_CHANNEL to'g'rimi")
+        save_state(state)
         sys.exit(1)
+    save_state(state)
 
 
 if __name__ == "__main__":
