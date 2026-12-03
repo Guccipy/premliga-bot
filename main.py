@@ -2,8 +2,10 @@
 
 Ish tartibi (har 5 daqiqada ishga tushadi):
   1. NAVBATDA tayyor post bo'lsa - bittasini Telegram kanalga joylaydi.
-  2. Navbat tugay deb qolganda va Gemini'ni chaqirish vaqti kelganda (taxminan har 75 daqiqada):
-       - saytlardan yangi maqolalarni yig'adi (sarlavha, matn, rasm);
+  2. Navbat tugay deb qolganda va Gemini'ni chaqirish vaqti kelganda (har 75 daqiqada,
+     yangilik ko'p to'planib qolsa har 40 daqiqada):
+       - saytlardan yangi maqolalarni ESKISIDAN boshlab yig'adi (sarlavha, matn, rasm),
+         8 ta joyni saytlar orasida teng bo'ladi;
        - hammasini BITTA so'rovda Gemini'ga yuboradi: o'zbekchaga qayta yozadi va
          takroriy yangiliklarni ajratadi;
        - tayyor postlarni navbatga qo'yadi.
@@ -22,7 +24,8 @@ Ixtiyoriy:
   GEMINI_MODEL          - default: gemini-3.8-flash (ishlamasa, robot boshqa modelni o'zi topadi)
   GEMINI_INTERVAL_MIN   - Gemini'ni necha daqiqada bir chaqirish (default 75)
   MAX_BATCH             - bitta so'rovdagi eng ko'p yangilik soni (default 8)
-  MAX_PER_SOURCE        - bitta so'rovga har bir saytdan nechta yangilik (default 3)
+  BACKLOG_INTERVAL_MIN  - saytlarda yangilik ko'p to'planib qolsa, keyingi chaqiruvgacha daqiqa (default 40)
+  MAX_WAITING           - har bir saytda kutib turadigan eng ko'p maqola, eskilari tashlanadi (default 8)
   POSTS_PER_RUN         - har ishga tushishda navbatdan nechta post joylanadi (default 1)
   CHANNEL_SIGNATURE     - post oxiridagi imzo (default: TELEGRAM_CHANNEL qiymati)
   DRY_RUN=1             - Telegramga yubormaydi, faqat ekranga chiqaradi
@@ -60,7 +63,8 @@ DRY_RUN = os.getenv("DRY_RUN") == "1"
 NO_TRANSLATE = os.getenv("NO_TRANSLATE") == "1"
 GEMINI_INTERVAL = int(os.getenv("GEMINI_INTERVAL_MIN", "75")) * 60
 MAX_BATCH = int(os.getenv("MAX_BATCH", "8"))
-MAX_PER_SOURCE = int(os.getenv("MAX_PER_SOURCE", "3"))
+BACKLOG_INTERVAL = int(os.getenv("BACKLOG_INTERVAL_MIN", "40")) * 60
+MAX_WAITING = int(os.getenv("MAX_WAITING", "8"))  # har bir saytda kutib turadigan eng ko'p maqola
 POSTS_PER_RUN = int(os.getenv("POSTS_PER_RUN", "1"))
 RUN_BUDGET = int(os.getenv("RUN_BUDGET", "240"))  # bir ish ko'pi bilan necha soniya davom etadi
 START = time.monotonic()
@@ -214,25 +218,44 @@ def moscow_to_tashkent(text):
     return _MSK_BEFORE.sub(before, text)
 
 
-def collect_new(source, state, limit):
-    """Bitta saytdan yangi maqolalarni o'qiydi: [(key, id, article), ...]."""
+def unseen_articles(source, state):
+    """Saytdagi hali olinmagan maqolalar: [(id, url), ...] ESKISI birinchi.
+
+    Eskisi birinchi bo'lishi muhim: aks holda yangi maqolalar doim oldinga o'tib,
+    eskiroqlari hech qachon navbatga kelmay, ro'yxatdan tushib yo'qolib ketadi.
+    """
     key = source["key"]
     articles = list_articles(source)
-    print(f"{source['name']}: ro'yxatda {len(articles)} ta maqola")
-    if not articles:
-        return []
-
     if key not in state["seen"]:
         # Birinchi marta: eskilarini "ko'rilgan" deb belgilaymiz, faqat eng yangisini olamiz
         for article_id, _ in articles[1:]:
             mark_seen(state, key, article_id)
-
     seen = set(state["seen"].get(key, []))
-    new = sorted((i, u) for i, u in articles if i not in seen)[-limit:]
-    if not new:
-        print("  Yangi maqola yo'q")
-        return []
+    new = sorted((i, u) for i, u in articles if i not in seen)
+    print(f"{source['name']}: ro'yxatda {len(articles)} ta maqola, yangisi {len(new)} ta")
+    if len(new) > MAX_WAITING:
+        # Juda ko'p to'planib qolgan bo'lsa, eng eskilari eskirgan - ularni tashlaymiz
+        for article_id, _ in new[:-MAX_WAITING]:
+            mark_seen(state, key, article_id)
+        print(f"  {len(new) - MAX_WAITING} ta eski maqola tashlab yuborildi (eskirib qolgan)")
+        new = new[-MAX_WAITING:]
+    return new
 
+
+def share_slots(counts, total):
+    """Joylarni saytlar orasida navbatma-navbat bo'ladi: [5, 1, 4], 8 -> [4, 1, 3]."""
+    slots = [0] * len(counts)
+    while total > 0 and any(s < c for s, c in zip(slots, counts)):
+        for i, c in enumerate(counts):
+            if total > 0 and slots[i] < c:
+                slots[i] += 1
+                total -= 1
+    return slots
+
+
+def read_articles(source, state, new):
+    """Tanlangan maqolalarni o'qiydi: [(key, id, article), ...]."""
+    key = source["key"]
     result = []
     for article_id, url in new:
         if time_left() < 60:
@@ -461,17 +484,27 @@ def post_from_queue(state):
 
 def refill_queue(state):
     """Saytlardan yangiliklarni yig'ib, Gemini orqali tarjima qilib, navbatga qo'yadi."""
-    batch = []
+    found = []
     for source in SOURCES:
-        room = MAX_BATCH - len(batch)
-        if room <= 0 or time_left() < 90:
+        if time_left() < 90:
             break
         try:
-            batch += collect_new(source, state, min(MAX_PER_SOURCE, room))
+            found.append((source, unseen_articles(source, state)))
         except SiteUnreachable as e:
             print(f"{source['name']}: javob bermadi, bu safar o'tkazib yuborildi ({e})")
         except Exception as e:  # noqa: BLE001 - bitta sayt buzilsa, qolganlari ishlayversin
             print(f"{source['name']}: xato - {e}")
+
+    # 8 ta joy saytlar orasida bo'linadi: bir sayt tinch bo'lsa, bo'sh joyini boshqasi oladi
+    slots = share_slots([len(new) for _, new in found], MAX_BATCH)
+    backlog = sum(len(new) for _, new in found) > MAX_BATCH
+    batch = []
+    for (source, new), n in zip(found, slots):
+        if n and time_left() >= 90:
+            try:
+                batch += read_articles(source, state, new[:n])
+            except Exception as e:  # noqa: BLE001
+                print(f"{source['name']}: xato - {e}")
     save_state(state)
     if not batch:
         return
@@ -489,7 +522,11 @@ def refill_queue(state):
             state["gemini_next"] = time.time() + pause
             print(f"Gemini ishlamayapti, {pause // 60} daqiqadan keyin qayta urinamiz: {e}")
             return
-        state["gemini_next"] = time.time() + GEMINI_INTERVAL
+        # Saytlarda yana kutib turgan maqolalar bo'lsa, Gemini'ni tezroq qayta chaqiramiz
+        interval = BACKLOG_INTERVAL if backlog else GEMINI_INTERVAL
+        state["gemini_next"] = time.time() + interval
+        if backlog:
+            print(f"Saytlarda yana yangiliklar kutib turibdi, keyingi tarjima {interval // 60} daqiqadan keyin")
 
     added = 0
     for key, article_id, article in batch:
