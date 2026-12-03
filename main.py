@@ -169,6 +169,51 @@ def parse_article(source, url):
     return {"title": title, "body": body[:2500], "image": image, "url": url}
 
 
+# "19:30 мск", "(22:00 МСК)", "19:30–21:00 по московскому времени", "в 18.00 по Москве" ...
+_TIME = r"\d{1,2}[:.]\d{2}"
+_MSK_AFTER = re.compile(
+    rf"((?:{_TIME}\s*(?:[-–—,/]|и)\s*)*{_TIME})(\s*(?:по\s+)?"
+    rf"(?:мск|московскому\s+времени|москве|moscow\s+time|msk)\b)",
+    re.IGNORECASE,
+)
+_MSK_BEFORE = re.compile(
+    rf"(по\s+(?:московскому\s+времени|москве|мск))(\s*(?:в|с|—|–|-)?\s*)({_TIME})",
+    re.IGNORECASE,
+)
+
+
+def _shift(match_time, hours=2):
+    """'23:30' -> ('01:30', True)  - True: keyingi kunga o'tdi."""
+    h, m = re.split(r"[:.]", match_time)
+    total = int(h) + hours
+    return f"{total % 24:02d}:{m}", total >= 24
+
+
+def moscow_to_tashkent(text):
+    """Matndagi Moskva vaqtini (UTC+3) Toshkent vaqtiga (UTC+5) o'giradi."""
+    if not text:
+        return text
+
+    def after(m):
+        next_day = False
+
+        def one(t):
+            nonlocal next_day
+            new, nd = _shift(t.group(0))
+            next_day = next_day or nd
+            return new
+
+        times = re.sub(_TIME, one, m.group(1))
+        return f"{times} по ташкентскому времени" + (", следующего дня" if next_day else "")
+
+    def before(m):
+        new, nd = _shift(m.group(3))
+        return f"по ташкентскому времени{m.group(2) or ' '}{new}" + (", следующего дня" if nd else "")
+
+    text = _MSK_AFTER.sub(after, text)
+    return _MSK_BEFORE.sub(before, text)
+
+
 def collect_new(source, state, limit):
     """Bitta saytdan yangi maqolalarni o'qiydi: [(key, id, article), ...]."""
     key = source["key"]
@@ -202,6 +247,8 @@ def collect_new(source, state, limit):
             print(f"  Maqolani o'qib bo'lmadi: {e}")
             mark_seen(state, key, article_id)
             continue
+        article["title"] = moscow_to_tashkent(article["title"])
+        article["body"] = moscow_to_tashkent(article["body"])
         article["source_name"] = source["name"]
         result.append((key, article_id, article))
     return result
@@ -218,6 +265,13 @@ Rules:
 - Use the common Uzbek spellings of clubs and players (e.g. "Manchester Yunayted", "Arsenal", "Chelsi", "Liverpul", "Manchester Siti", "Tottenxem").
 - "title": one short headline, starting with ONE fitting emoji.
 - "body": 2-4 short paragraphs, maximum 650 characters in total. No hashtags, no links, no source mention.
+- TIME ZONES: readers live in Tashkent (UTC+5). Every clock time in the post must be Tashkent time, written as
+  "Toshkent vaqti bilan HH:MM". Times already marked "по ташкентскому времени" are correct - keep them as they are
+  ("следующего дня" means the next day - say so, e.g. "ertasi kuni"). Convert any other time: Moscow time (MSK, UTC+3)
+  -> add 2 hours; UK time (GMT in winter: add 5 hours; BST in summer: add 4 hours); CET (Central Europe):
+  add 4 hours in winter, 3 in summer. These sources are Russian media: a clock time of a match or event with NO
+  time zone (e.g. "матч начнётся в 20:00") is Moscow time - add 2 hours. Match minutes (45:00) and scores (2:1)
+  are not clock times - leave them. Never mention Moscow or London time.
 - "duplicate": true if the article reports the same event as one of the already-published headlines below,
   OR as an EARLIER article in this same list; otherwise false.
 
