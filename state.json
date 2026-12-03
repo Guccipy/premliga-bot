@@ -34,7 +34,11 @@
       14580,
       14586,
       14587,
-      14588
+      14588,
+      14818,
+      14819,
+      14820,
+      14821
     ],
     "sportsru": [
       1117451981,
@@ -57,7 +61,11 @@
       1117451581,
       1117451310,
       1117452004,
-      1117452140
+      1117452140,
+      1117456770,
+      1117456791,
+      1117456800,
+      1117456818
     ],
     "championat": [
       6718334,
@@ -79,7 +87,11 @@
       6717586,
       6717564,
       6717542,
-      6718352
+      6718352,
+      6724782,
+      6724814,
+      6724838,
+      6724872
     ]
   },
   "recent_titles": [
@@ -100,8 +112,50 @@
     "🛡 Jake «Liverpul»ni mag‘lubiyatdan qutqarib qoldi",
     "🗣 Roy Kin: ««Manchester Yunayted» bu inqirozdan chiqa olmaydi»",
     "⛔️ Arteta Ben Uaytning «Arsenal»dan ketishiga veto qo‘ydi",
-    "🗣 «Manchester Yunayted» butun mudofaasini yangilashi kerak"
+    "🗣 «Manchester Yunayted» butun mudofaasini yangilashi kerak",
+    "⚡️ Fabrisio Romano: «Chelsi» Estevaoni sotmoqda",
+    "🗣 Maurisio Pochettino: «Bu — haqiqat»",
+    "🎯 «Nottingem Forest» va «Bornmut» vingerga da'vogar",
+    "🔥 Dushan Vlaxovich Yevropaning grandlari e'tiborida",
+    "🗣 Paolo Di Kanio Xabi Alonso haqida tanqidiy fikr bildirdi",
+    "✍️ «Chelsi» Aleks Skott uchun kurashga kirishdi"
   ],
-  "queue": [],
-  "gemini_next": 1796316383.098714
+  "queue": [
+    {
+      "title": "🗣 Maurisio Pochettino: «Bu — haqiqat»",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino «Nyukasl»dan uchralgan mag‘lubiyatdan (1:2) so‘ng zich taqvim sababli mashg‘ulotlarga yetarli vaqt ajratolmayotganini tan oldi.\n\nUning so‘zlariga ko‘ra, jamoa kelganidan beri 14 kun ichida 4 ta o‘yin o‘tkazib, 3 marta yutqazdi. Shunga qaramay, argentinalik mutaxassis vaziyatni bosqichma-bosqich o‘zgartirishiga ishonmoqda.",
+      "image": "https://britball.net/_nw/148/75113083.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehto_realnost_pochettino_rasskazal_o_problemakh_manchester_junajted/2026-12-03-14819"
+    },
+    {
+      "title": "🎯 «Nottingem Forest» va «Bornmut» vingerga da'vogar",
+      "body": "«Nottingem Forest» Bolgariyaning «Ludogorets» klubi va 22 yoshli vinger Errik Markusga qiziqish bildirmoqda. Ingliz klubi futbolchini o‘z safiga qo‘shib olish imkoniyatlarini o‘rganmoqda.\n\nShuningdek, «Bornmut» ham transfer yuzasidan bolgariyaliklar bilan bog‘landi. «Ludogorets» o‘z o‘yinchisini 7-8 million evro evaziga sotishga tayyor.",
+      "image": "https://britball.net/_nw/148/49932384.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nottingem_forest_i_bornmut_nacelilis_na_ehrrika_markusa_iz_ludogorca/2026-12-03-14820"
+    },
+    {
+      "title": "🔥 Dushan Vlaxovich Yevropaning grandlari e'tiborida",
+      "body": "«Chelsi» «Beshiktosh» hujumchisi Dushan Vlaxovichni qishki transfer oynasida o‘z safiga qo‘shib olishi mumkin. 26 yoshli serbiyalik forvard uchun «Bavariya» va «Manchester Yunayted» ham da'vogarlik qilmoqda.\n\nJoriy mavsumda Dushan 17ta o‘yinda 12 ta gol urdi. Uning transfer narxi 32 million evroni tashkil qiladi va turk klubi uni osonlikcha qo‘yib yubormoqchi emas.",
+      "image": "https://britball.net/_nw/148/12419496.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dushan_vlakhovich_zainteresoval_chelsi_bavariju_i_manchester_junajted/2026-12-03-14821"
+    },
+    {
+      "title": "🗣 Paolo Di Kanio Xabi Alonso haqida tanqidiy fikr bildirdi",
+      "body": "Sobiq hujumchi Paolo Di Kanio «Chelsi» bosh murabbiyi Xabi Alonsoning harakatlarini keskin tanqid qildi. U ispaniyalik mutaxassisni yulduzlar bilan til topisha olmaslikda aybladi.\n\nShuningdek, Di Kanio Alonsoning yozda 50 million evro evaziga olib kelingan futbolchiga yetarlicha imkoniyat bermayotganidan taajjublandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/681/8/share/0bf2ea_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117456818-paolo-di-kanio-alonso-nichego-ne-smyslit-v-reale-on-konfliktoval-so-zv.html"
+    },
+    {
+      "title": "✍️ «Chelsi» Aleks Skott uchun kurashga kirishdi",
+      "body": "Londonliklar «Bornmut» yarim himoyachisi Aleks Skottni o‘z safiga qo‘shib olishni rejalashtirmoqda. Nikolo Skiraning xabariga ko‘ra, «Chelsi» 23 yoshli ingliz futbolchisiga 2033-yilgacha mo‘ljallangan uzoq muddatli shartnoma taklif qildi.\n\n«Ko‘klar» qishki transfer oynasidayoq transferni rasmiylashtirish uchun muzokaralarni boshlab yuborgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/s/m/chelsi-predlozhil-havbeku-bornmuta-aleksu-skottu-kontrakt-do-2033-goda-skira_17963101981085951534.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6724782-chelsi-predlozhil-havbeku-bornmuta-aleksu-skottu-kontrakt-do-2033-goda-skira.html"
+    }
+  ],
+  "gemini_next": 1796321177.0734408
 }
