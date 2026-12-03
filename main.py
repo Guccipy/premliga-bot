@@ -10,7 +10,7 @@ Ish tartibi (har 5 daqiqada ishga tushadi):
   3. Hammasini state.json fayliga yozib qo'yadi.
 
 Nega shunday: Gemini bepul tarifida bir modelga kuniga atigi ~20 ta so'rov beriladi.
-Bitta so'rovda 12 tagacha yangilik tarjima qilinsa, kuniga 200 dan ortiq post sig'adi,
+Bitta so'rovda 8 tagacha yangilik tarjima qilinsa, kuniga ~150 ta post sig'adi,
 navbat esa postlarni kanalga tekis (har 5 daqiqada bittadan) chiqaradi.
 
 Kerakli muhit o'zgaruvchilari (GitHub Secrets):
@@ -21,8 +21,8 @@ Kerakli muhit o'zgaruvchilari (GitHub Secrets):
 Ixtiyoriy:
   GEMINI_MODEL          - default: gemini-3.8-flash (ishlamasa, robot boshqa modelni o'zi topadi)
   GEMINI_INTERVAL_MIN   - Gemini'ni necha daqiqada bir chaqirish (default 75)
-  MAX_BATCH             - bitta so'rovdagi eng ko'p yangilik soni (default 12)
-  MAX_PER_SOURCE        - bitta so'rovga har bir saytdan nechta yangilik (default 4)
+  MAX_BATCH             - bitta so'rovdagi eng ko'p yangilik soni (default 8)
+  MAX_PER_SOURCE        - bitta so'rovga har bir saytdan nechta yangilik (default 3)
   POSTS_PER_RUN         - har ishga tushishda navbatdan nechta post joylanadi (default 1)
   CHANNEL_SIGNATURE     - post oxiridagi imzo (default: TELEGRAM_CHANNEL qiymati)
   DRY_RUN=1             - Telegramga yubormaydi, faqat ekranga chiqaradi
@@ -59,8 +59,8 @@ MAX_QUEUE = 30
 DRY_RUN = os.getenv("DRY_RUN") == "1"
 NO_TRANSLATE = os.getenv("NO_TRANSLATE") == "1"
 GEMINI_INTERVAL = int(os.getenv("GEMINI_INTERVAL_MIN", "75")) * 60
-MAX_BATCH = int(os.getenv("MAX_BATCH", "12"))
-MAX_PER_SOURCE = int(os.getenv("MAX_PER_SOURCE", "4"))
+MAX_BATCH = int(os.getenv("MAX_BATCH", "8"))
+MAX_PER_SOURCE = int(os.getenv("MAX_PER_SOURCE", "3"))
 POSTS_PER_RUN = int(os.getenv("POSTS_PER_RUN", "1"))
 RUN_BUDGET = int(os.getenv("RUN_BUDGET", "240"))  # bir ish ko'pi bilan necha soniya davom etadi
 START = time.monotonic()
@@ -260,11 +260,18 @@ PROMPT = """You are the editor of "Premliga UZ", an Uzbek Telegram channel about
 
 Below are {count} news articles (in Russian or English). For EACH article, write a Telegram post in UZBEK
 (Latin script, modern literary Uzbek as used in Uzbek sports media).
+ACCURACY IS THE MOST IMPORTANT RULE. A post that changes the meaning is worse than no post.
 Rules:
-- Do not translate word-for-word: retell it in your own words, clearly and engagingly, keeping every fact, number, score and quote accurate.
+- "title": translate the ORIGINAL title faithfully - the same meaning, the same facts, the same people, nothing added.
+  Start it with ONE fitting emoji. Keep negations exactly: "не", "нет", "ни", "без", "отказался", "not", "no", "won't"
+  must stay negative in Uzbek ("emas", "-ma-", "yo'q", "rad etdi"...). Example: «Челси» не собирается продавать
+  Эстевао -> «Chelsi» Estevaoni sotmoqchi emas (NOT "sotmoqda").
+- "body": retell the article text in your own words, clearly and engagingly, 2-4 short paragraphs, maximum 650 characters.
+  Keep every fact, number, score, name and quote accurate; never add facts that are not in the text.
+  No hashtags, no links, no source mention.
+- Before answering, re-read each title and body against the original and make sure they say the same thing
+  and do not contradict each other.
 - Use the common Uzbek spellings of clubs and players (e.g. "Manchester Yunayted", "Arsenal", "Chelsi", "Liverpul", "Manchester Siti", "Tottenxem").
-- "title": one short headline, starting with ONE fitting emoji.
-- "body": 2-4 short paragraphs, maximum 650 characters in total. No hashtags, no links, no source mention.
 - TIME ZONES: readers live in Tashkent (UTC+5). Every clock time in the post must be Tashkent time, written as
   "Toshkent vaqti bilan HH:MM". Times already marked "по ташкентскому времени" are correct - keep them as they are
   ("следующего дня" means the next day - say so, e.g. "ertasi kuni"). Convert any other time: Moscow time (MSK, UTC+3)
@@ -296,7 +303,8 @@ def discover_flash_models(client):
             actions = getattr(m, "supported_actions", None) or []
             if "flash" not in name or (actions and "generateContent" not in actions):
                 continue
-            if any(bad in name for bad in ("image", "tts", "audio", "live", "embedding", "thinking")):
+            # "lite" modellar o'zbek tilida zaif - noto'g'ri post chiqargandan ko'ra kutgan yaxshi
+            if any(bad in name for bad in ("lite", "image", "tts", "audio", "live", "embedding", "thinking")):
                 continue
             names.append(name)
     except Exception as e:  # noqa: BLE001
@@ -341,7 +349,7 @@ def translate_batch(batch, recent_titles):
                     model=model,
                     contents=prompt,
                     config=types.GenerateContentConfig(
-                        response_mime_type="application/json", temperature=0.5
+                        response_mime_type="application/json", temperature=0.2
                     ),
                 )
                 items = json.loads(resp.text)["items"]
