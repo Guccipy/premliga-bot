@@ -92,7 +92,15 @@
       14853,
       14854,
       14855,
-      14856
+      14856,
+      14858,
+      14860,
+      14861,
+      14862,
+      14863,
+      14864,
+      14865,
+      14866
     ],
     "sportsru": [
       1117451981,
@@ -155,7 +163,9 @@
       1117457212,
       1117457303,
       1117457334,
-      1117457390
+      1117457390,
+      1117457454,
+      1117457464
     ],
     "championat": [
       6718334,
@@ -212,7 +222,10 @@
       6725280,
       6725298,
       6725306,
-      6725314
+      6725314,
+      6725344,
+      6725518,
+      6725526
     ]
   },
   "recent_titles": [
@@ -265,8 +278,58 @@
     "⚠️ Intizomiy muammolar: Chido Obi muddatidan oldin «Manchester Yunayted»ga qaytarilishi mumkin",
     "✈️ Kanchelskis Manchesterga borishni rejalashtirmoqda: «Pochettinoning haftalik tsikli qanday ekanini ko‘rish qiziq»",
     "🗣 De Zerbi «Fulxem» bilan 1:1 haqida: ««Tottenxem» dovyuroq bo‘lishi, ko‘proq xarakter va ambitsiya topishi kerak»",
-    "🗣 Gabriel Agbonlaxor: «Estevao nega «Chelsi» asosiy tarkibida o‘ynamayotganini tushunmayman. Palmer yaxshiroq o‘ynashi kerak, u «Liverpul»ga qarshi o‘yinda zaxirada qolishi lozim»"
+    "🗣 Gabriel Agbonlaxor: «Estevao nega «Chelsi» asosiy tarkibida o‘ynamayotganini tushunmayman. Palmer yaxshiroq o‘ynashi kerak, u «Liverpul»ga qarshi o‘yinda zaxirada qolishi lozim»",
+    "🗣 «Himoyachilar uchun dahliz»: Styuart Dauning Rio Ngumohaning iqtidoriga qoyil qoldi",
+    "🚫 «Liverpul» Lyuis Xoll transferidan voz kechdi va yanvardagi rejalarni o‘zgartirdi",
+    "⚠️ Xavfsiz to‘p nazorati: «Arsenal» bilan o o‘yin oldidan «Tottenxem»ning xavotirli ko‘rsatkichlari",
+    "🎖 Fabregas APL Shon-sharaf zaliga kiritildi. «Arsenal» va «Chelsi» sobiq yarimhimoyachisi — ikki karra Angliya chempioni va ligada assistentlar orasida uchinchi",
+    "⚽️ Messi, Buffon, Kellini, Runi, Aguero va boshqalar Tevesning xayrlashuv o‘yinida qatnashadi, Ronaldu esa yo‘q",
+    "🗣 Lempard: «MYu» — buyuk klub, Pochettino esa tezroq ta'sir o‘tkazishga harakat qilmoqda»",
+    "🗣 De Zerbi «Tottenxem»ning «Fulxem»ga urgan goli bekor qilingani haqida gapirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796379356.5934794
+  "queue": [
+    {
+      "title": "🚫 «Liverpul» Lyuis Xoll transferidan voz kechdi va yanvardagi rejalarni o‘zgartirdi",
+      "body": "«Liverpul» qishki transfer oynasida «Nyu-Kasl» himoyachisi Lyuis Xollni sotib olish rejasidan voz kechdi. Mersisaydliklar o‘z ustuvor yo‘nalishlarini o‘zgartirdilar va yanvarda chap qanot himoyasini kuchaytirish fikridan qaytdilar. Daily Express xabariga ko‘ra, bu pozitsiya endi klubning birlamchi vazifalari qatoriga kirmaydi.\n\nOldinroq 22 yoshli Angliya terma jamoasi futbolchisiga «Liverpul» qiziqayotgani aytilgandi. Biroq «Nyu-Kasl» o‘z yetakchilaridan birini qo‘yib yubormoqchi emas. Futbolchi sentabr oyida klub bilan 2031-yil yozigacha mo‘ljallangan yangi 5 yillik shartnoma imzolagan edi.",
+      "image": "https://britball.net/_nw/148/21578855.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_otkazalsja_ot_transfera_ljuisa_kholla_i_izmenil_plany_na_janvar/2026-12-04-14865"
+    },
+    {
+      "title": "⚠️ Xavfsiz to‘p nazorati: «Arsenal» bilan o o‘yin oldidan «Tottenxem»ning xavotirli ko‘rsatkichlari",
+      "body": "«Tottenxem» Shimoliy London derbisi oldidan hujumdagi jiddiy muammolarga duch kelmoqda. «Fulxem»ga qarshi kechgan uchrashuvda (1:1) Roberto De Zerbi jamoasi raqib darvozasiga bor-yo‘g‘i bitta aniq zarba berdi va shu zarba evaziga mag‘lubiyatdan qutulib qoldi. To‘pga 56% egalik qilishga qaramay, «shporlar»ning kutilgan gollar ko‘rsatkichi (xG) atigi 0,44 ni tashkil etdi.\n\nUchrashuvda hisobni 21-daqiqada «Fulxem» hujumchisi Rodrigo Munis ochdi. Maydon egalari safida esa 60-daqiqada Lukas Bergvall muvozanatni tikladi. Jeyms Meddisonning yo‘qligi sababli hujumda kreativlik yetishmadi. «Tottenxem» jadvalda 8-o‘ringa ko‘tarildi, ammo yakshanba kuni «Arsenal»ga qarshi bo‘ladigan bahs oldidan ularning o‘yini ko‘plab savollarni keltirib chiqarmoqda.",
+      "image": "https://britball.net/_nw/148/80209426.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vladenie_mjachom_bez_ugrozy_trevozhnye_cifry_tottenkhehma_pered_vstrechej_s_arsenalom/2026-12-04-14866"
+    },
+    {
+      "title": "🎖 Fabregas APL Shon-sharaf zaliga kiritildi. «Arsenal» va «Chelsi» sobiq yarimhimoyachisi — ikki karra Angliya chempioni va ligada assistentlar orasida uchinchi",
+      "body": "«Arsenal» va «Chelsi» sobiq yarimhimoyachisi Fransesk Fabregas APL Shon-sharaf zaliga kiritildi. Ispaniyalik futbolchi Angliya chempionatida 350 ta o‘yin o‘tkazib, 50 ta gol urgan va 111 ta golli uzatmani amalga oshirgan. U ikki marta Premer-liga g‘olibi bo‘lgan hamda liga tarixidagi eng yaxshi assistentlar ro‘yxatida faqat Rayan Giggz (162) va Kevin de Bryuynedan (119) ortda qolib, uchinchi o‘rinni egallab turibdi.\n\nFabregas bu e’tirof u uchun juda katta ma’no anglatishini, hayotining eng yaxshi yillarini Premer-ligada o‘tkazganini ta’kidladi. APL Shon-sharaf zali 1992-yildan beri turnir tarixiga ulkan hissa qo‘shgan futbolchilarni taqdirlash uchun tashkil etilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/745/4/share/90db50_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457454-fabregas-vveden-v-zal-slavy-apl-eks-poluzashhitnik-arsenala-i-chelsi-d.html"
+    },
+    {
+      "title": "⚽️ Messi, Buffon, Kellini, Runi, Aguero va boshqalar Tevesning xayrlashuv o‘yinida qatnashadi, Ronaldu esa yo‘q",
+      "body": "Karlos Tevesning xayrlashuv uchrashuvi uchun tarkiblar e’lon qilindi. O‘yin 20-dekabr kuni Argentinada bo‘lib o‘tadi. Unda Karlos Byanki boshchiligidagi «Boka Xuniors» va Roberto Manchini murabbiylik qiladigan «Tevesning do‘stlari» jamoasi to‘qnash keladi. Teves har bir jamoa safida bittadan taym o‘ynaydi.\n\nTadbirda Messi, Buffon, Kellini, Runi, Aguero, Evra, Batistuta, Ferdinand, Paredes, David Silva kabi yulduzlar qatnashadi. Avvalroq Krishtianu Ronalduning kelishi haqida xabarlar tarqalgan bo‘lsa-da, u ushbu o‘yinda maydonga tushmaydi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/746/4/share/f511ce_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457464-messi-buffon-kellini-runi-aguero-evra-batistuta-ferdinand-paredes-davi.html"
+    },
+    {
+      "title": "🗣 Lempard: «MYu» — buyuk klub, Pochettino esa tezroq ta'sir o‘tkazishga harakat qilmoqda»",
+      "body": "«Koventri Siti» bosh murabbiyi Frenk Lempard APLning 14-turidan o‘rin olgan «Manchester Yunayted»ga qarshi bo‘lajak o‘yin haqida fikr bildirdi. Uchrashuv 5-dekabr kuni «Old Trafford» stadionida bo‘lib o‘tadi.\n\nHozirda «Koventri» turnir jadvalida 14-o‘rinni egallab turibdi, «qizil iblislar» esa 19-pog‘onada — xavfli zonada joylashgan. Lempard raqib inqirozda bo‘lishiga qaramay, ularni munosib baholamaslik noto‘g‘ri ekanini ta’kidladi: «Bu buyuk klub, ularda juda yaxshi futbolchilar bor va yangi murabbiy Maurisio Pochettino jamoaga tezroq ta'sir o‘tkazishga harakat qilmoqda. Biz o‘z o o‘yinimizga e'tibor qaratishimiz kerak».",
+      "image": "https://img.championat.com/s/1200x630/news/big/i/a/lempard-myu-velikij-klub-a-pochettino-staraetsya-bystro-okazat-vliyanie_1796350931767744755.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725344-lempard-myu-velikij-klub-a-pochettino-staraetsya-bystro-okazat-vliyanie.html"
+    },
+    {
+      "title": "🗣 De Zerbi «Tottenxem»ning «Fulxem»ga urgan goli bekor qilingani haqida gapirdi",
+      "body": "«Tottenxem» bosh murabbiyi Roberto De Zerbi APL 13-turidan o‘rin olgan «Fulxem»ga qarshi o‘yinda (1:1) himoyachi Pedro Porroning bekor qilingan goli haqidagi savolga javob berdi. Bahsni Pol Tirni boshchiligidagi hakamlar brigadasi boshqardi.\n\nDe Zerbi u yerda qo‘pollik bo‘lgan-bo‘lmaganini aniq aytish qiyinligini ta'kidladi. Biroq murabbiy uchrashuv davomida juda o‘xshash vaziyatlarda turli xil qarorlar qabul qilingani va bu holat unga yoqmaganini bildirib o‘tdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/c/u/de-dzerbi-vyskazalsya-ob-otmene-gola-tottenhema-v-matche-s-fulhemom_1796378123662248121.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725526-de-dzerbi-vyskazalsya-ob-otmene-gola-tottenhema-v-matche-s-fulhemom.html"
+    }
+  ],
+  "gemini_next": 1796382328.144858
 }
