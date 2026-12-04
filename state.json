@@ -106,7 +106,10 @@
       14868,
       14869,
       14870,
-      14872
+      14872,
+      14873,
+      14874,
+      14875
     ],
     "sportsru": [
       1117451981,
@@ -177,7 +180,9 @@
       1117457537,
       1117457547,
       1117457561,
-      1117457611
+      1117457611,
+      1117457655,
+      1117457707
     ],
     "championat": [
       6718334,
@@ -241,18 +246,13 @@
       6725786,
       6725838,
       6725954,
-      6726008
+      6726008,
+      6725584,
+      6726098,
+      6726120
     ]
   },
   "recent_titles": [
-    "🎯 «Chelsi» va «Barselona» argentinalik iqtidor uchun kurashga kirishdi",
-    "💼 «Manchester Siti» Enso Mareska bo‘yicha qarorini berdi",
-    "⚽️ APL: «Liverpul» ochko yo‘qotdi, «Tottenxem»da g‘alaba",
-    "🛡 Jake «Liverpul»ni mag‘lubiyatdan qutqarib qoldi",
-    "🗣 Roy Kin: ««Manchester Yunayted» bu inqirozdan chiqa olmaydi»",
-    "⛔️ Arteta Ben Uaytning «Arsenal»dan ketishiga veto qo‘ydi",
-    "🗣 «Manchester Yunayted» butun mudofaasini yangilashi kerak",
-    "⚡️ Fabrisio Romano: «Chelsi» Estevaoni sotmoqda",
     "🗣 Maurisio Pochettino: «Bu — haqiqat»",
     "🎯 «Nottingem Forest» va «Bornmut» vingerga da'vogar",
     "🔥 Dushan Vlaxovich Yevropaning grandlari e'tiborida",
@@ -304,8 +304,66 @@
     "🗣 Mareska Fernandes haqida: «O‘yinchiga uning uchun qancha to‘langaniga qarab baho berish noto‘g‘ri. Entsoning «Arsenal» bilan o‘yinda to‘psiz harakati aqlbovar qilmas edi, u qanchalik yaxshi ekanini ko‘rsatmoqda»",
     "🗣 Xiddink «Oltin to‘p» haqida: «Keynda soxta yulduzlik odatlari yo‘q — bu menga juda yoqadi. Yamal va Mbappega o‘zlari haqida bunday gapirish yaramaydi. Sening vazifang — o‘ynash»",
     "⚡️ Bir nechta klub Abrahamni «Aston Villa»dan ijaraga olishdan manfaatdor — Skira",
-    "🗣 «Menga joy bo‘shatib beradi». Tyukavin Xoland bilan raqobatlashish uchun «Man Siti»ga borishi mumkinligi haqida javob berdi"
+    "🗣 «Menga joy bo‘shatib beradi». Tyukavin Xoland bilan raqobatlashish uchun «Man Siti»ga borishi mumkinligi haqida javob berdi",
+    "🇧🇪 Radja Nainggolan nima uchun «Chelsi»ga o‘tishdan rad etganini tushuntirdi",
+    "💡 «Barselona»ga Eli Junior Krupini sotib olish tavsiya etildi",
+    "⚽️ «Arsenal»ning yosh hujumchilari o‘nta o‘yinda 11 ta gol urishdi",
+    "🇩🇪 «Bavariya» va Ngumoha yozda 5 yillik shartnomani kelishib olishgandi: Myunxenliklar vinger bilan shartnoma imzolamoqchi",
+    "📝 «Liverpul» 19 yoshli Nyoni bilan shartnomani uzaytirdi — yangi bitim 2032 yilgacha mo‘ljallangan",
+    "🗣 «Tottenxem» murabbiyi De Zerbi «Fulxem» bilan o‘yindagi uchta almashtirishni tushuntirdi",
+    "💼 Pochettino «Manchester Yunayted» qishda sotadigan uchta futbolchini aniqladi — Daily Mail",
+    "📊 Opta superkompyuteri «Manchester Yunayted»ning APLdan tushib ketish imkoniyatlarini baholadi"
   ],
-  "queue": [],
-  "gemini_next": 1796394763.6738424
+  "queue": [
+    {
+      "title": "💡 «Barselona»ga Eli Junior Krupini sotib olish tavsiya etildi",
+      "body": "«Bornmut» hujumchisi Eli Junior Krupi APLdagi o‘yinlari bilan Evropaning yetakchi klublari e'tiborini tortmoqda. Frantsiyalik futbol tahlilchisi Valid Ashershur 20 yoshli forvard «Barselona» uchun ideal nomzod bo‘lishini ta'kidladi.\n\nEkspertning fikricha, Krupining ulkan o‘sish potentsiali bor va u hujumchi ortida yoki klassik to‘qqizlik pozitsiyasida o‘ynay oladi. Ashershur futbolchi jarohatlar xalaqit bermasa, kelgusi o‘n yillikning eng qiziqarli hujumchilaridan biriga aylanishiga ishonch bildirdi.\n\n20 yoshli frantsuzga «Barselona»dan tashqari «Bavariya», «Manchester Yunayted» va «Arsenal» ham qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/148/39095533.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/v_barselone_poluchili_rekomendaciju_po_transferu_ehli_zhuniora_krupi/2026-12-04-14874"
+    },
+    {
+      "title": "⚽️ «Arsenal»ning yosh hujumchilari o‘nta o‘yinda 11 ta gol urishdi",
+      "body": "«Arsenal» akademiyasining ikki yosh hujumchisi Maylo Bernard va Vinsent Djozef ajoyib mahsuldorlik ko‘rsatmoqda. Ular U18 jamoasiga kelganidan beri o‘nta o‘yinda jami 11 ta gol urishga erishishdi.\n\nSo‘nggi o‘yinda «Arsenal» yoshlari «Bornmut»ni 7:1 hisobida mag‘lub etdi. Bernard het-trik qayd etib, bitta golli uzatma berdi. Djozef esa ikkita gol urib, ikkita assist muallifiga aylandi. Har ikkala futbolchi klubga 2026 yilning yozida kelib qo‘shilgan: Bernard «Kristal Pelas»dan, Djozef esa «Liverpul»dan o‘tgan.\n\nYosh forvardlarning ushbu natijalari birinchi jamoada Viktor Dyokeresh va Kay Xaverts atrofidagi muammolar fonida klub akademiyasida yaxshi vorislar yetishayotganidan dalolat beradi.",
+      "image": "https://britball.net/_nw/148/07577481.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/junye_forvardy_arsenala_zabili_11_golov_v_desjati_matchakh/2026-12-04-14875"
+    },
+    {
+      "title": "🇩🇪 «Bavariya» va Ngumoha yozda 5 yillik shartnomani kelishib olishgandi: Myunxenliklar vinger bilan shartnoma imzolamoqchi",
+      "body": "«Bavariya» agar Rio Ngumoha «Liverpul» bilan yangi shartnoma imzolamasa, uni o‘z safiga qo‘shib olmoqchi. Jurnalist Florian Plettenbergning xabar berishicha, myunxenliklar 18 yoshli ingliz vingerining transferi bo‘yicha imkoniyatlarni o‘rganishda davom etmoqda.\n\nMa'lum qilinishicha, o‘tgan yozda «Bavariya» va Ngumoha besh yillik shartnoma borasida og‘zaki kelishuvga erishgan edi. Unga ko‘ra, futbolchining birinchi yildagi maoshi soliqlar to‘languniga qadar qariyb 3,5 million evroni tashkil etishi kerak edi.\n\n«Liverpul» futbolchi bilan shartnomani uzaytirishga harakat qilmoqda, ammo u hali yangi bitimga qo‘l qo‘ymaguncha, Germaniya klubi u bilan aloqada bo‘lib turadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/765/5/share/b5cf61_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457655-bavariya-i-ngumoa-letom-soglasovali-5-letnij-kontrakt-s-zarplatoj-3-5-.html"
+    },
+    {
+      "title": "📝 «Liverpul» 19 yoshli Nyoni bilan shartnomani uzaytirdi — yangi bitim 2032 yilgacha mo‘ljallangan",
+      "body": "«Liverpul» 19 yoshli yarimhimoyachi Trey Nyoni bilan yangi uzoq muddatli shartnoma imzolanganini e'lon qildi. Jurnalist Pol Djoysning ma'lumotlariga ko‘ra, yangi kelishuv 2032 yilgacha amal qiladi.\n\nJoriy mavsumda Nyoni barcha musobaqalarda 17 ta o‘yinda maydonga tushdi va Chempionlar ligasi doirasida «Fenerbaxche»ga (3:2) qarshi kechgan bahsda klubdagi birinchi golini urdi. Shuningdek, u «Enfild»da «Sanderlend»ga qarshi o‘yinda (2:1) asosiy tarkibda maydonga tushgandi.\n\nFutbolchi «Liverpul»ga 2023 yilning sentyabrida «Lester Siti»dan o‘tgan va shundan beri asosiy jamoada jami 37 ta o‘yin o‘tkazgan. Yaqinda u Angliya U21 terma jamoasidan ham ilk bor taklif oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/770/7/share/71db7e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457707-liverpul-prodlil-kontrakt-s-19-letnim-noni-novoe-soglashenie-xavbeka-r.html"
+    },
+    {
+      "title": "🗣 «Tottenxem» murabbiyi De Zerbi «Fulxem» bilan o‘yindagi uchta almashtirishni tushuntirdi",
+      "body": "«Tottenxem» bosh murabbiyi Roberto De Zerbi APLning 13-turi doirasida «Fulxem» bilan o‘yindagi (1:1) tanaffusda amalga oshirilgan uchta almashtirish sababini aytib berdi.\n\nItaliyalik mutaxassis Van Xekke sariq kartochkasi borligi uchun olinganini ta'kidladi. Konor Gallaxer o‘rniga Lukas Bergvallning tushirilishi esa raqib shaxsiy nazoratga o‘tganida to‘p bilan oldinga intilishi va himoya chiziqlarini yorib o‘tishi uchun dinamika qo‘shish maqsadida bo‘lgan.\n\nShuningdek, jamoa mag‘lubiyatga uchrayotgani sababli, De Zerbi Pedro Porroni 60-70-daqiqalarda almashtirish haqidagi dastlabki rejasidan voz kechib, ikkinchi bo‘lim boshidanoq Kudusni tushirish orqali hujumni kuchaytirishni ma'qul ko‘rgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/c/p/trener-tottenhema-de-dzerbi-obyasnil-tri-zameny-v-pereryve-matcha-s-fulhemom_1796391778945133426.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725584-trener-tottenhema-de-dzerbi-obyasnil-tri-zameny-v-pereryve-matcha-s-fulhemom.html"
+    },
+    {
+      "title": "💼 Pochettino «Manchester Yunayted» qishda sotadigan uchta futbolchini aniqladi — Daily Mail",
+      "body": "«Manchester Yunayted» qishki transfer oynasida yangi futbolchilarni sotib olish uchun kamida uch nafar o‘yinchini sotishni rejalashtirmoqda. Daily Mail nashrining xabar berishicha, bosh murabbiy Maurisio Pochettino uch futbolchining sotilishiga rozilik bergan.\n\nRo‘yxatdan Lisandro Martines, Djoshua Zirkzee va Eyden Xeven o‘rin olgan. Pochettino Benyamin Sheskoning uzoq muddatli jarohati sababli Zirkzeening sotilishini kamroq xohlamoqda.\n\nShunday bo‘lsa-da, agar «Manchester Yunayted» niderlandiyalik hujumchi uchun to‘langan 42,5 million evroning bir qismini qaytarish imkoniyatiga ega bo‘lsa, klub uni sotishga tayyor.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/i/pochettino-opredelil-tryoh-igrokov-kotoryh-manchester-yunajted-prodast-zimoj-daily-mail_17963931631151641526.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726098-pochettino-opredelil-tryoh-igrokov-kotoryh-manchester-yunajted-prodast-zimoj-daily-mail.html"
+    },
+    {
+      "title": "📊 Opta superkompyuteri «Manchester Yunayted»ning APLdan tushib ketish imkoniyatlarini baholadi",
+      "body": "Opta superkompyuteri «Manchester Yunayted»ning 2026/2027 yilgi mavsumda Angliya Premer-ligasidan tushib ketish ehtimolini 39,43 foizga baholadi.\n\nTurnirdan chiqib ketishga eng asosiy da'vogarlar sifatida «Kristal Pelas» (72,88%), «Sanderlend» (54,75%) va «Ipsvich» (46,79%) ko‘rsatilmoqda.\n\nAPLning 13 turidan so‘ng «Manchester Yunayted» 8 ochko to‘plagan holda turnir jadvalida 19-o‘rinni egallab turibdi. Jamoa hisobida 1 g‘alaba, 5 durang va 7 mag‘lubiyat bor. Ligada qolish imkonini beruvchi 17-o‘rindan farq 3 ochkoni tashkil etadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/s/p/superkompyuter-opta-ocenil-shansy-manchester-yunajted-na-vylet-iz-apl_1796393385177608566.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726120-superkompyuter-opta-ocenil-shansy-manchester-yunajted-na-vylet-iz-apl.html"
+    }
+  ],
+  "gemini_next": 1796399506.6179395
 }
