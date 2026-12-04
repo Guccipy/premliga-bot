@@ -104,7 +104,9 @@
       14859,
       14867,
       14868,
-      14869
+      14869,
+      14870,
+      14872
     ],
     "sportsru": [
       1117451981,
@@ -171,7 +173,9 @@
       1117457454,
       1117457464,
       1117457491,
-      1117457519
+      1117457519,
+      1117457537,
+      1117457547
     ],
     "championat": [
       6718334,
@@ -237,10 +241,6 @@
     ]
   },
   "recent_titles": [
-    "🤝 «Ipsvich» va «Aston Villa» murosaga keldi",
-    "📉 «Manchester Yunayted» 1963-yildan beri ilk bor bunday sharmandalikka uchradi",
-    "✍️ «Brentford» yosh iqtidor bilan 2031-yilgacha shartnoma tuzdi",
-    "⚠️ «Aston Villa» mingga yaqin muxlisini jazolamoqchi",
     "🪙 «Chelsi» tanga tashlash orqali «Milan»ni qanday taslim etgan edi?",
     "⚔️ Mersisayd derbisi: «Liverpul» 12-turda «Everton» bilan to‘qnash keladi",
     "⚠️ «Manchester Siti» «Arsenal»dan 9 ochkoga ortda qolishi mumkin",
@@ -296,8 +296,34 @@
     "💰 Devid Bekxemga «Manchester Yunayted»ni Gleyzerlardan sotib olib, qutqarish taklif qilindi",
     "😡 «Chelsi»dan 48 million funtga ketib, zaxirada qolib ketdi: Andrey Santos «Manchester Yunayted»dagi holatidan g‘azabda",
     "🗣 Iraola Virtsning «Sanderlend»ga urgan goli haqida: «To‘p aniq o‘yinda qolgan edi. Uning maydondan chiqib ketganiga hech qanday dalil yo‘q»",
-    "🗣 Mareska «Arsenal» bilan o‘yindagi hakamlik haqida: «Gap izchillikda. Ular hakamlar suhbatining audioyozuvlarini e'lon qiladi, ularni muxlislar ham eshitishi kerak»"
+    "🗣 Mareska «Arsenal» bilan o‘yindagi hakamlik haqida: «Gap izchillikda. Ular hakamlar suhbatining audioyozuvlarini e'lon qiladi, ularni muxlislar ham eshitishi kerak»",
+    "🗣 Daniel Farke Patrik Bemfordning «Lids»dagi zaharli muhit haqidagi ayblovlariga javob qaytardi",
+    "📉 Chempionshipdan tushib ketish arafasidan APL kashfiyotiga: Transfer taqiqi «Xall Siti»ga qanday yordam berdi",
+    "⚡️ Gravenberxga «Leypsig» va bir nechta top-klub qiziqmoqda. Yarimhimoyachi «Liverpul»ni tark etishni rejalashtirmayapti (Florian Plettenberg)",
+    "🗣 Xiddink Evrebening hakamligi haqida: «Barchasi uyushtirilgandek tuyuldi, referining qarorlari yaqqol ko'rinib turardi. U qo'l bilan o'yin uchun ikki yoki uch marta penalti bermadi, buni hamma ko'rdi»"
   ],
-  "queue": [],
-  "gemini_next": 1796385104.0454786
+  "queue": [
+    {
+      "title": "📉 Chempionshipdan tushib ketish arafasidan APL kashfiyotiga: Transfer taqiqi «Xall Siti»ga qanday yordam berdi",
+      "body": "2025-yilning yozida Chempionshipdan arang qolib ketgan «Xall Siti» to'lovlarni kechiktirgani sababli transfer taqiqiga uchragandi. Biroq bu cheklov klubni o'z strategiyasini o'zgartirishga majbur qildi.\n\nBosh murabbiy Sergey Yakirovich va seleksiya bo'limi kelajakda qayta sotish uchun yoshlarni xarid qilish o'rniga erkin agentlar hamda ijaraga olingan tajribali o'yinchilarga e'tibor qaratdi. Klubga Makberni, Adjayi, Lundstrem, Gelxardt kabi o'yinchilar olib kelindi va ushbu tajribali jamoa klubning APLga qaytishini ta'minladi.",
+      "image": "https://britball.net/_nw/148/22535942.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/iz_kandidata_na_vylet_v_otkrytie_apl_kak_transfernyj_zapret_pomog_khall_siti/2026-12-04-14872"
+    },
+    {
+      "title": "⚡️ Gravenberxga «Leypsig» va bir nechta top-klub qiziqmoqda. Yarimhimoyachi «Liverpul»ni tark etishni rejalashtirmayapti (Florian Plettenberg)",
+      "body": "Rayyan Gravenberx boshqa klublar qiziqish bildirayotganiga qaramay, «Liverpul»dan ketish niyatida emas. Bu haqda jurnalist Florian Plettenberg xabar berdi.\n\nManbaga ko'ra, «Leypsig» niderlandiyalik yarimhimoyachining holati bilan qiziqqan, shuningdek, boshqa top-klublar ham uni kuzatmoqda. Biroq futbolchi hech kim bilan muzokara olib bormayapti va bor e'tiborini mersisaydliklarga qaratgan. Hozirda uning transferi butunlay istisno qilingan. Gravenberxning klub bilan shartnomasi 2032-yilgacha mo'ljallangan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/753/7/share/a4e814_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457537-gravenberg-interesen-lejpczigu-i-neskolkim-top-klubam-xavbek-ne-planir.html"
+    },
+    {
+      "title": "🗣 Xiddink Evrebening hakamligi haqida: «Barchasi uyushtirilgandek tuyuldi, referining qarorlari yaqqol ko'rinib turardi. U qo'l bilan o'yin uchun ikki yoki uch marta penalti bermadi, buni hamma ko'rdi»",
+      "body": "«Chelsi»ning sobiq ustozi Gus Xiddink 2009-yilgi Chempionlar ligasi yarimfinalida «Barselona»ga qarshi bahsni (1:1) boshqargan hakam Tom-Xenning Evrebening hakamligini yana bir bor yodga oldi.\n\n«U qo'l bilan o'yin uchun ikki yoki uch marta penalti bermadi, buni hamma ko'rdi. Bu hakamning ishidan keyin menda juda yomon taassurot qoldi. Dalillarim yo'q, lekin menga barchasi qaysidir ma'noda boshqarilgandek, uyushtirilgandek tuyuldi, chunki referining qarorlari yaqqol ko'rinib turardi», — dedi Xiddink.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/754/7/share/4eb000_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457547-xiddink-o-sudejstve-evrebe-pokazalos-chto-vse-smanipulirovano-i-podstr.html"
+    }
+  ],
+  "gemini_next": 1796389918.8966374
 }
