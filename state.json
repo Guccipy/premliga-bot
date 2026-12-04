@@ -86,7 +86,10 @@
       14847,
       14848,
       14849,
-      14850
+      14850,
+      14851,
+      14852,
+      14853
     ],
     "sportsru": [
       1117451981,
@@ -143,7 +146,10 @@
       1117457135,
       1117457144,
       1117457159,
-      1117457162
+      1117457162,
+      1117457166,
+      1117457175,
+      1117457212
     ],
     "championat": [
       6718334,
@@ -196,7 +202,9 @@
       6725192,
       6725206,
       6725244,
-      6725250
+      6725250,
+      6725280,
+      6725298
     ]
   },
   "recent_titles": [
@@ -237,8 +245,58 @@
     "⚡️ «Chelsi» qishki transferlarga tayyorgarlik ko‘rmoqda va Xabi Alonsoga ishonch bildirishda davom etmoqda",
     "🎬 Xyu Jekman «Norvich» aksiyalaridan ulush sotib olishga yaqin, deb ma'lum qildi klub aksiyadori Attanasio: «Umid qilamanki, barchasi shu oyda hal bo‘ladi»",
     "🗣 Lebyof «Chelsi» haqida: «Futbolchilarning tashabbussizligi mening g‘ashimga tegmoqda, yetakchilar ko‘rinmayapti. Vaziyat yaxshilanishiga hech qanday sabab yo‘q, balki jadval o‘rtasi ularga munosib joydir»",
-    "🗣 «Agar Pas «MYu»ga o‘tishga qaror qilsa, aeroportga borib, uning samolyotini to‘xtataman. Niko — mening sevimli o‘yinchim». Jurnalist Riolo «Komo» yarimhimoyachisi haqida"
+    "🗣 «Agar Pas «MYu»ga o‘tishga qaror qilsa, aeroportga borib, uning samolyotini to‘xtataman. Niko — mening sevimli o‘yinchim». Jurnalist Riolo «Komo» yarimhimoyachisi haqida",
+    "📊 Florian Virts Stiven Jerrardning natijasini takrorladi",
+    "⚠️ Buyuk Britaniyada «Manchester Siti»ning apellatsiyasi rad etilishi ehtimoliga tayyorgarlik ko‘rilmoqda",
+    "💼 «Manchester Yunayted» bir yo‘la ikkita sport direktorini tayinlashi mumkin",
+    "📉 «MYu» keyingi tur natijalariga ko‘ra APLning xavfli zonasini tark eta olmaydi",
+    "🗣 «Sherki — TikTok o‘yinchisi. U 10 soniyada bir nechta chiroyli fint qiladi, qolgan vaqtda esa maydonda piyoda yuradi» — sobiq hakam Shapron",
+    "🗣 Andrey Kanchelskis: «Fergyuson bilan yana kechki ovqatda ko‘rishamiz deb umid qilaman. Qora ikra uchun xarajat qilishga to‘g‘ri keladi»",
+    "⚠️ Zaha o‘g‘li bilan bog‘liq muammo sabab Buyuk Britaniyaning oila huquqini tanqid qildi"
   ],
-  "queue": [],
-  "gemini_next": 1796373733.3084722
+  "queue": [
+    {
+      "title": "⚠️ Buyuk Britaniyada «Manchester Siti»ning apellatsiyasi rad etilishi ehtimoliga tayyorgarlik ko‘rilmoqda",
+      "body": "Buyuk Britaniya hukumati «Manchester Siti»ning APL moliyaviy qoidalarini buzgani bo‘yicha topshirgan apellatsiyasi rad etilishi ehtimoliga tayyorgarlik ko‘rmoqda. The Times xabariga ko‘ra, Madaniyat, OAV va sport vazirligi yuzaga kelishi mumkin bo‘lgan sanksiyalarni o‘rganmoqda.\n\nMustaqil komissiya «Siti»ga qo‘yilgan 115 ta ayblovning 114 tasini asosli deb topgan edi. Gap 2009/10-yildan 2017/18-yilgacha bo‘lgan mavsumlardagi moliyaviy qoidabuzarliklar hamda tergov bilan hamkorlik qilishdan bosh tortish haqida bormoqda.\n\nKlub 1-oktyabr kuni apellatsiya bergan va ayblovlarni rad etmoqda. Yakuniy qaror 2027-yilda chiqishi kutilmoqda. Sanksiyalar qatorida pul jarimalari va ochkolarni olib tashlash ko‘zda tutilgan.",
+      "image": "https://britball.net/_nw/148/79338204.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/v_velikobritanii_dopuskajut_otklonenie_apelljacii_manchester_siti/2026-12-04-14852"
+    },
+    {
+      "title": "💼 «Manchester Yunayted» bir yo‘la ikkita sport direktorini tayinlashi mumkin",
+      "body": "«Manchester Yunayted» Jeyson Uilkoks ketganidan so‘ng boshqaruv tuzilmasini isloh qilish doirasida bir yo‘la ikkita sport direktorini tayinlash variantini ko‘rib chiqmoqda. Biroq qishki transfer oynasi ochilgunga qadar yangi rahbar tayinlanishi dushvor deb baholanmoqda.\n\nAsosiy nomzodlardan biri Pol Mitchell bo‘lib, u ilgari Maurisio Pochettino bilan «Sautgempton» va «Tottenxem»da birga ishlagan. Shuningdek, Maykl Emenalo va «Chelsi» sport direktori Lourens Styuart nomzodlari ko‘rilmoqda. Mitchell va Styuart bir vaqtning o‘zida lavozimga ega bo‘lishi ham mumkin.\n\nShu bilan birga, sport tayyorgarligi bo‘yicha direktor Sem Erit ham klubni tark etmoqda.",
+      "image": "https://britball.net/_nw/148/49739957.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_mozhet_naznachit_srazu_dvukh_sportivnykh_direktorov/2026-12-04-14853"
+    },
+    {
+      "title": "📉 «MYu» keyingi tur natijalariga ko‘ra APLning xavfli zonasini tark eta olmaydi",
+      "body": "«Manchester Yunayted» APLning 14-turi yakunlariga ko‘ra xavfli (relegatsiya) zonani tark eta olmaydi. Ayni paytda mankunianliklar 13 o‘yindan so‘ng 8 ochko to‘plab, turnir jadvalining 19-pog‘onasida bormoqda.\n\n«Tottenxem» bilan durang o‘ynagan (1:1) «Fulxem» 12 ochko bilan 16-o‘ringa ko‘tarildi. 17-o‘ringa tushgan «Ipsvich» hisobida ham 12 ochko bor, lekin to‘plar nisbati yomonroq.\n\nShu tariqa, Maurisio Pochettino jamoasiga turning bitta g‘alabasi ham jadvalning pastki uchligidan yuqoriga ko‘tarilish uchun yetarli bo‘lmaydi. 5-dekabr kuni «MYu» «Koventri»ga qarshi bahs olib boradi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/716/6/share/cef91d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457166-myu-ne-pokinet-zonu-vyleta-apl-v-sleduyushhem-ture-klub-otstaet-ot-idu.html"
+    },
+    {
+      "title": "🗣 «Sherki — TikTok o‘yinchisi. U 10 soniyada bir nechta chiroyli fint qiladi, qolgan vaqtda esa maydonda piyoda yuradi» — sobiq hakam Shapron",
+      "body": "Sobiq hakam Toni Shapron «Manchester Siti» yarimhimoyachisi Rayan Sherkining o‘yinini keskin tanqid qildi. Uning ta'kidlashicha, futbolchini ajoyib deb hisoblaydiganlar adashadi.\n\n«U men uchun TikTok o‘yinchisi. Aslida u o‘n soniya ichida bir nechta chiroyli fint ishlatadi, qolgan barcha vaqtda esa shunchaki maydonda piyoda yuradi. Uning Fransiya terma jamoasida yaxshi o‘ynaganini aytishmoqda, lekin men bunday deb o‘ylamayman», — dedi Shapron.\n\nUning qo‘shimcha qilishicha, haqiqiy futbolchi faqat effektli fintlar ko‘rsatadigan va 5 daqiqa o‘ynab gol uradigan emas, balki butun 90 daqiqa davomida foyda keltiradigan bo‘lishi kerak.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/717/5/share/f8ce22_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457175-sherki-igrok-iz-tiktok-on-delaet-neskolko-krasivyx-fintov-za-10-sekund.html"
+    },
+    {
+      "title": "🗣 Andrey Kanchelskis: «Fergyuson bilan yana kechki ovqatda ko‘rishamiz deb umid qilaman. Qora ikra uchun xarajat qilishga to‘g‘ri keladi»",
+      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis mankunianliklarning afsonaviy sobiq murabbiyi Aleks Fergyuson bilan uchrashish umidida ekanini bildirdi.\n\n«Fergyuson bir oy oldin kechki ovqatga taklif qilgandi, ammo o‘sha paytda Bryanskning «Dinamo»sida ishlayotganim va chempionat o‘yinlari borligi sababli borolmagan edim. Har holda, u bilan yana bir bor kechki ovqatlanamiz deb umid qilaman. Qora ikra uchun xarajat qilishga to‘g‘ri keladi», — dedi Kanchelskis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/721/2/share/97fcaf_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457212-andrej-kanchelskis-nadeyus-eshhe-pouzhinaem-s-fergyusonom-pridetsya-ra.html"
+    },
+    {
+      "title": "⚠️ Zaha o‘g‘li bilan bog‘liq muammo sabab Buyuk Britaniyaning oila huquqini tanqid qildi",
+      "body": "«Manchester Yunayted» va «Kristal Pelas»ning sobiq vingeri, hozirda MLSning «Sharlott» klubi hujumchisi Uilfrid Zaha Buyuk Britaniya qonunchiligi tufayli o‘g‘lini deyarli ko‘ra olmayotganini ma'lum qildi. U bu haqda X ijtimoiy tarmog‘ida post qoldirdi.\n\nFutbolchining ta'kidlashicha, u o‘g mezo o‘g‘lining barcha xarajatlarini to‘liq qoplayotganiga qaramay, u bilan deyarli vaqt o‘tkaza olmaydi. Zaha sudlar va qonunlar mas'uliyatli otalarni kamsitayotganini aytdi.\n\nZaha bu xabarni o‘ziga achinishlari uchun emas, balki muammoga jamoatchilik e'tiborini qaratish va qonunchilikni o‘zgartirishga erishish uchun yozganini bildirdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/s/w/zaha-raskritikoval-semejnoe-pravo-velikobritanii-iz-za-problemy-s-synom_1796342479565982680.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725280-zaha-raskritikoval-semejnoe-pravo-velikobritanii-iz-za-problemy-s-synom.html"
+    }
+  ],
+  "gemini_next": 1796376554.3687463
 }
