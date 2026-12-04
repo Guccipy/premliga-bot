@@ -113,7 +113,13 @@
       14876,
       14877,
       14878,
-      14879
+      14879,
+      14880,
+      14881,
+      14882,
+      14883,
+      14884,
+      14885
     ],
     "sportsru": [
       1117451981,
@@ -189,7 +195,8 @@
       1117457707,
       1117457751,
       1117457757,
-      1117457794
+      1117457794,
+      1117457799
     ],
     "championat": [
       6718334,
@@ -257,14 +264,11 @@
       6725584,
       6726098,
       6726120,
-      6726208
+      6726208,
+      6726280
     ]
   },
   "recent_titles": [
-    "🗣 Estevao «Kristal Pelas»ga urilgan g‘alaba goli u uchun nimani anglatishini aytdi",
-    "⚠️ «Arsenal» muxlislari ikki futbolchini asosiy tarkibdan olib tashlashni talab qilmoqda",
-    "⚖️ Uebb hakam yordamchisi Virtsning «Sanderlend»ga urgan golida to‘pga qaramay xato qilganini tasdiqladi. Gol bekor qilinishi kerakligi aniqlashtirilmagan",
-    "🗣 «Ndiay to‘pni Messi uslubida olib yuradi va ko‘zbo‘yamachilik fintlarini qilmaydi. U top-o‘yinchi». Yungberg «Siti» vingeri haqida",
     "📊 Virts noyabr oyining boshidan beri barcha musobaqalarda ochiq o‘yindan 21 ta vaziyat yaratdi — bu top-ligalardagi eng yaxshi natija",
     "⚡️ «Galatasaroy» Ugochukvu bo‘yicha «Byornli» bilan kelisha olmasa, Kislyakga o‘tadi — Chinar",
     "⚠️ Sherki va Mareska o‘rtasidagi munosabatlar yomonlashgan, Rayan «Barselona»ga o‘tishi mumkin — Jezus",
@@ -320,8 +324,34 @@
     "🗣 Levi Kolvill «Chelsi» himoya markazidagi debyutidan so‘ng Kaysedoni maqtadi",
     "🗣 Pochettino Mbemo va Kunya «MYu»ning «Nyukasl»ga qarshi o‘yinida nega zaxirada qolganini tushuntirdi",
     "🗣 Arteta «Tottenxem» bilan derbi haqida: «Bu mavsumning eng go‘zal o‘yini, «Arsenal» natijaga erishishi kerak»",
-    "🗣 Pochettino «MYu» APLdan tushib ketishdan kafolatlanmaganini tan oldi: «Men realistman»"
+    "🗣 Pochettino «MYu» APLdan tushib ketishdan kafolatlanmaganini tan oldi: «Men realistman»",
+    "🏆 Emiliano Martines «Chelsi»ni jamoaga mavsum oxirida baho berishga chaqirdi",
+    "🩹 Jeymi Bayno-Gittens «Chelsi»ning «Liverpul»ga qarshi o‘yini oldidan safga qaytishi mumkin",
+    "🗣 Maurisio Pochettino «Manchester Yunayted»dagi omadsiz startdan so‘ng sabr-toqatli bo‘lishga chaqirdi",
+    "🗣 Xabi Alonso: ««Chelsi»ning natijalari yetarlicha yaxshi emas. Umid qilamanki, omadsiz yo‘lak ortda qoldi, ammo biz yangi chorlovlarga tayyormiz»"
   ],
-  "queue": [],
-  "gemini_next": 1796402037.2625048
+  "queue": [
+    {
+      "title": "🩹 Jeymi Bayno-Gittens «Chelsi»ning «Liverpul»ga qarshi o‘yini oldidan safga qaytishi mumkin",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso press-konferensiyada Jeymi Bayno-Gittens «Liverpul»ga qarshi uchrashuv oldidan maydonga qaytishi mumkinligini ma'lum qildi. Vinger joriy mavsumda APLda hali o‘ynamagan va faqat Liga kubogida ikkita uchrashuvda qatnashgan edi.\n\nJoao Pedro, Maksens Lakrua va Jorrel Xato tiklanish jarayonini davom ettirmoqda. Shuningdek, murabbiy Aaron Anselmino haqida gapirib, argentinalik himoyachi terma jamoadagi debyutidan so‘ng mashg‘ulotlarda yana jarohat olgani va ma'lum vaqtni o‘tkazib yuborishini aytdi.",
+      "image": "https://britball.net/_nw/148/37645663.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bajno_gittens_mozhet_vernutsja_pered_matchem_chelsi_s_liverpulem/2026-12-04-14883"
+    },
+    {
+      "title": "🗣 Maurisio Pochettino «Manchester Yunayted»dagi omadsiz startdan so‘ng sabr-toqatli bo‘lishga chaqirdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino ishqibozlardan jamoani qayta qurish uchun vaqt va sabr-toqat so‘radi. Argentinalik mutaxassis mankunianliklar rulida ikki hafta ichida to‘rtta o‘yin o‘tkazdi: ularning uchta mag‘lubiyat va bitta durang bilan yakunlandi.\n\n«Koventri Siti»ga qarshi uchrashuv oldidan Pochettino barcha muammolarni sehrli tayoqcha bilan darhol hal qilib bo‘lmasligini ta'kidladi. U jamoa yaqindagina AQShdan qaytganini va o‘yinchilarning ruhiy holatini hamda o‘ziga bo‘lgan ishonchni tiklash uchun ketma-ket mehnat va vaqt talab etilishini aytib o‘tdi.",
+      "image": "https://britball.net/_nw/148/41958088.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/maurisio_pochettino_prizval_k_terpeniju_posle_neudachnogo_starta_v_manchester_junajted/2026-12-04-14884"
+    },
+    {
+      "title": "🗣 Xabi Alonso: ««Chelsi»ning natijalari yetarlicha yaxshi emas. Umid qilamanki, omadsiz yo‘lak ortda qoldi, ammo biz yangi chorlovlarga tayyormiz»",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso jamoasi qiyin davrni ortda qoldirganiga umid bildirdi. «Ko‘klar» APLning 13-turida «Kristal Pelas»ni ikkinchi bo‘limga qo‘shib berilgan daqiqalarda urilgan ikki gol evaziga 2:1 hisobida mag‘lub etib, ketma-ket uchta mag‘lubiyatli seriyasiga barham berdi va 19 ochko bilan 9-o‘rinda bormoqda.\n\nAlonso klub rahbariyati bilan birgalikda yechim izlayotganini va natijalar qoniqarsiz bo‘lganini tan oldi. Shuningdek, murabbiy darvozabon Emiliano Martines yaxshiroq o‘ynashi mumkinligini, ammo uning mentalitetidan mamnunligini va kelgusida jamoani qutqarishiga ishonishini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/779/9/share/9322d0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457799-xabi-alonso-rezultaty-chelsi-nedostatochno-xoroshi-nadeyus-neudachnyj-.html"
+    }
+  ],
+  "gemini_next": 1796404738.9241083
 }
