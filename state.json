@@ -82,7 +82,11 @@
       14843,
       14844,
       14845,
-      14846
+      14846,
+      14847,
+      14848,
+      14849,
+      14850
     ],
     "sportsru": [
       1117451981,
@@ -136,7 +140,10 @@
       1117457087,
       1117457094,
       1117457100,
-      1117457135
+      1117457135,
+      1117457144,
+      1117457159,
+      1117457162
     ],
     "championat": [
       6718334,
@@ -187,7 +194,9 @@
       6725180,
       6725190,
       6725192,
-      6725206
+      6725206,
+      6725244,
+      6725250
     ]
   },
   "recent_titles": [
@@ -222,8 +231,50 @@
     "🗣 «Ndiay to‘pni Messi uslubida olib yuradi va ko‘zbo‘yamachilik fintlarini qilmaydi. U top-o‘yinchi». Yungberg «Siti» vingeri haqida",
     "📊 Virts noyabr oyining boshidan beri barcha musobaqalarda ochiq o‘yindan 21 ta vaziyat yaratdi — bu top-ligalardagi eng yaxshi natija",
     "⚡️ «Galatasaroy» Ugochukvu bo‘yicha «Byornli» bilan kelisha olmasa, Kislyakga o‘tadi — Chinar",
-    "⚠️ Sherki va Mareska o‘rtasidagi munosabatlar yomonlashgan, Rayan «Barselona»ga o‘tishi mumkin — Jezus"
+    "⚠️ Sherki va Mareska o‘rtasidagi munosabatlar yomonlashgan, Rayan «Barselona»ga o‘tishi mumkin — Jezus",
+    "💼 «Manchester Yunayted» qishki transferlarga tayyorlanmoqda: Pochettinoning rejalari va moliyaviy masalalar",
+    "🎯 «Arsenal»ning transfer yangiliklari: Niko Pas, Junior Krupi va Kristian Moskeraning kelajagi",
+    "⚡️ «Chelsi» qishki transferlarga tayyorgarlik ko‘rmoqda va Xabi Alonsoga ishonch bildirishda davom etmoqda",
+    "🎬 Xyu Jekman «Norvich» aksiyalaridan ulush sotib olishga yaqin, deb ma'lum qildi klub aksiyadori Attanasio: «Umid qilamanki, barchasi shu oyda hal bo‘ladi»",
+    "🗣 Lebyof «Chelsi» haqida: «Futbolchilarning tashabbussizligi mening g‘ashimga tegmoqda, yetakchilar ko‘rinmayapti. Vaziyat yaxshilanishiga hech qanday sabab yo‘q, balki jadval o‘rtasi ularga munosib joydir»",
+    "🗣 «Agar Pas «MYu»ga o‘tishga qaror qilsa, aeroportga borib, uning samolyotini to‘xtataman. Niko — mening sevimli o‘yinchim». Jurnalist Riolo «Komo» yarimhimoyachisi haqida"
   ],
-  "queue": [],
-  "gemini_next": 1796370947.5614643
+  "queue": [
+    {
+      "title": "🎯 «Arsenal»ning transfer yangiliklari: Niko Pas, Junior Krupi va Kristian Moskeraning kelajagi",
+      "body": "«Arsenal» yanvar oyida o‘yin amaliyotiga ega bo‘lmayotgan Kristian Moskera bo‘yicha takliflarni ko‘rib chiqishga tayyor. Ispaniyalik himoyachi 2025-yilning iyulida «Valensiya»dan kelgan bo‘lsa-da, joriy mavsumda barcha musobaqalarda bor-yo‘q 5 ta o‘yinda maydonga tushdi va tarkibdagi raqobatda ortda qolmoqda.\n\nShuningdek, 31-dekabr kuni 17 yoshga to‘ladigan Maks Douman ham ijara asosida boshqa klubga o‘tishi mumkin. Uning xizmatlariga «Sautgempton» qiziqish bildirmoqda. Boshqa tarafdan, «Arsenal» kuzatayotgan «Bornmut» hujumchisi Junior Krupi bo‘yicha transfer yanvarda amalga oshmaydi.",
+      "image": "https://britball.net/_nw/148/57530508.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/transfernye_novosti_arsenala_niko_pas_zhunior_krupi_i_budushhee_kristiana_moskery/2026-12-04-14849"
+    },
+    {
+      "title": "⚡️ «Chelsi» qishki transferlarga tayyorgarlik ko‘rmoqda va Xabi Alonsoga ishonch bildirishda davom etmoqda",
+      "body": "«Chelsi» «Kristal Pelas» ustidan qozonilgan irodali g‘alabadan (2:1) so‘ng bosh murabbiy Xabi Alonsoga ishonishda davom etmoqda. O‘yindan so‘ng futbolchi Levi Kolvill jamoa murabbiy mehnatini qadrlashini hamda uni to‘liq qo‘llab-quvvatlashini ta'kidladi.\n\nQishki transfer oynasida esa «ko‘klar»ning asosiy nishoni «Bornmut» yarimhimoyachisi Aleks Skott bo‘lib turibdi. Londonliklar futbolchiga 2033-yilgacha mo‘ljallangan shartnoma taklif qilishgan. Shuningdek, ekspert Rednapp «Chelsi»ga kelasi yozda «Liverpul» kapitani Virjil van Deykni o‘z safiga qo‘shib olishni maslahat berdi.",
+      "image": "https://britball.net/_nw/148/47156365.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_gotovit_zimnie_transfery_i_sokhranjaet_doverie_k_khabi_alonso/2026-12-04-14850"
+    },
+    {
+      "title": "🎬 Xyu Jekman «Norvich» aksiyalaridan ulush sotib olishga yaqin, deb ma'lum qildi klub aksiyadori Attanasio: «Umid qilamanki, barchasi shu oyda hal bo‘ladi»",
+      "body": "Gollivud aktyori Xyu Jekman Angliyaning «Norvich» klubi эгалари safidan o‘rin olishga juda yaqin turibdi. Bu haqda jamoaning majoritar aksiyadori Mark Attanasio klubning yillik umumiy yig‘ilishida muxlislar savollariga javob berayotganida ma'lum qildi.\n\nAttanasioning ta'kidlashicha, aktyorning agenti bilan Nyu-Yorkda o‘tkazilgan muzokaralar muvaffaqiyatli o‘tgan. Jekmanning jamoaga bo‘lgan muhabbati yuqori bo‘lib, kelishuv joriy oy oxirigacha yakunlanishi kutilmoqda. Aktyor nafaqat ulushdor bo‘lishi, balki kelajakda klub boshqaruvida ham ishtirok etishi mumkin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/714/4/share/9d5038_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457144-xyu-dzhekman-blizok-k-priobreteniyu-doli-v-norviche-soobshhil-mazhorit.html"
+    },
+    {
+      "title": "🗣 Lebyof «Chelsi» haqida: «Futbolchilarning tashabbussizligi mening g‘ashimga tegmoqda, yetakchilar ko‘rinmayapti. Vaziyat yaxshilanishiga hech qanday sabab yo‘q, balki jadval o‘rtasi ularga munosib joydir»",
+      "body": "«Chelsi»ning sobiq himoyachisi Frank Lebyof «Kristal Pelas»ga qarshi o‘yindan (2:1) so‘ng londonliklar o‘yinidan noroziligini bildirdi. Uning ta'kidlashicha, jamoada tashabbusni o‘z zimmasiga oladigan va sheriklarini ortidan ergashtira oladigan haqiqiy yetakchilar yetishmayapti.\n\nLebyofning fikricha, maydonda faqat Moyzes Kaysedo harakat qildi, biroq Palmer, Neto va boshqa futbolchilar o‘z darajasini ko‘rsata olmadi. Sobiq futbolchi jamoa o‘yinida ijobiy tomonga o‘zgarish ko‘rmayotganini va hozirgi holatda «Chelsi» turnir jadvalining o‘rtasida bo‘lishga loyiq ekanini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/715/9/share/4270ab_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457159-lebef-o-chelsi-nexvatka-inicziativy-ot-igrokov-menya-besit-liderov-ne-.html"
+    },
+    {
+      "title": "🗣 «Agar Pas «MYu»ga o‘tishga qaror qilsa, aeroportga borib, uning samolyotini to‘xtataman. Niko — mening sevimli o‘yinchim». Jurnalist Riolo «Komo» yarimhimoyachisi haqida",
+      "body": "Fransuz sport jurnalisti Daniel Riolo Italiyaning «Komo» klubi yarimhimoyachisi Niko Pasning «Manchester Yunayted»ga o‘tishi mumkinligi haqidagi xabarlarga munosabat bildirdi. U faoliyatining ushbu bosqichida futbolchining «mankunianliklar» safiga ko‘chib o‘tishiga qarshiligini aytdi.\n\nRiolo Pas u uchun eng sevimli futbolchi ekanini ta'kidlab, agar u Manchesterga uchib ketishga qaror qilsa, buni qabul qila olmasligini va hatto samolyotini to‘xtatish uchun aeroportga borishga ham tayyorligini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/716/2/share/07b384_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457162-pas-moj-lyubimyj-igrok-i-tak-budet-mnogo-let-esli-on-reshit-perejti-v-.html"
+    }
+  ],
+  "gemini_next": 1796373733.3084722
 }
