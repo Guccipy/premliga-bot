@@ -213,7 +213,8 @@
       1117457941,
       1117457948,
       1117458066,
-      1117458104
+      1117458104,
+      1117458159
     ],
     "championat": [
       6718334,
@@ -286,13 +287,12 @@
       6726360,
       6726392,
       6726394,
-      6726460
+      6726460,
+      6726610,
+      6726618
     ]
   },
   "recent_titles": [
-    "🏥 O‘nta futbolchi «Chelsi» — «Liverpul» o‘yinini o‘tkazib yuborishi mumkin",
-    "⚠️ Intizomiy muammolar: Chido Obi muddatidan oldin «Manchester Yunayted»ga qaytarilishi mumkin",
-    "✈️ Kanchelskis Manchesterga borishni rejalashtirmoqda: «Pochettinoning haftalik tsikli qanday ekanini ko‘rish qiziq»",
     "🗣 De Zerbi «Fulxem» bilan 1:1 haqida: ««Tottenxem» dovyuroq bo‘lishi, ko‘proq xarakter va ambitsiya topishi kerak»",
     "🗣 Gabriel Agbonlaxor: «Estevao nega «Chelsi» asosiy tarkibida o‘ynamayotganini tushunmayman. Palmer yaxshiroq o‘ynashi kerak, u «Liverpul»ga qarshi o‘yinda zaxirada qolishi lozim»",
     "🗣 «Himoyachilar uchun dahliz»: Styuart Dauning Rio Ngumohaning iqtidoriga qoyil qoldi",
@@ -349,8 +349,26 @@
     "🗣 Entso Maresca «Manchester Siti»dan bir nechta futbolchining yanvarda ketishini istisno etmadi",
     "🗣 Sesk Fabregas faoliyatidagi eng katta afsusini aytdi va Vengerga uzr so‘radi",
     "💼 Egbali «Chelsi»da Abramovich davridagi boshqaruv modelini qaytarmoqchi",
-    "🗣 Sheringem «MYu» haqida: «Bexem klubni Gleyzerlar va Retkliffdan sotib olish uchun qo‘llab-quvvatlov topa olarmidi? Kim biladi. Lekin u «Yunayted» tarixidagi eng buyuk qahramonlardan biriga aylanardi»"
+    "🗣 Sheringem «MYu» haqida: «Bexem klubni Gleyzerlar va Retkliffdan sotib olish uchun qo‘llab-quvvatlov topa olarmidi? Kim biladi. Lekin u «Yunayted» tarixidagi eng buyuk qahramonlardan biriga aylanardi»",
+    "📣 Angliya terma jamoasi futbolchisi Bronz FIFAni ayollar va erkaklar JCHida teng mukofot pullarini ta'minlashga chaqirdi: «Infantino bir necha yil oldin bu haqda gapirgandi»",
+    "🇮🇹 «Inter» Trubin, Donnarumma va yana ikki darvozabonni ko‘rib chiqmoqda — Tuttomercatoweb",
+    "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk"
   ],
-  "queue": [],
-  "gemini_next": 1796421697.739647
+  "queue": [
+    {
+      "title": "🇮🇹 «Inter» Trubin, Donnarumma va yana ikki darvozabonni ko‘rib chiqmoqda — Tuttomercatoweb",
+      "body": "«Inter» darvozabon pozitsiyasini kuchaytirish uchun «Benfika»dan Anatoliy Trubin, «Manchester Siti»dan Djanluidji Donnarumma, «Liverpul»dan Alisson hamda «Atalanta»dan Marko Karnezekki nomzodlarini ko‘rib chiqmoqda. Italiya klubi rahbariyati mavsum oxirida yangi asosiy darvozabon topish uchun transfer bozoriga qaytadi.\n\nDonnarumma bilan bitim moliyaviy jihatdan murakkab sanaladi, biroq «Inter» vaziyatni kuzatmoqda. Ayniqsa, «Manchester Siti» moliyaviy qoidalarning 114 ta buzilishida aybdor deb topilganidan so‘ng yuzaga kelishi mumkin bo‘lgan sport sanksiyalari inobatga olinmoqda.",
+      "image": "https://img.championat.com/s/1200x630/news/big/t/y/inter-rassmatrivaet-trubina-donnarummu-i-eschyo-dvuh-vratarej-tuttomercatoweb_1796418186327115992.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726610-inter-rassmatrivaet-trubina-donnarummu-i-eschyo-dvuh-vratarej-tuttomercatoweb.html"
+    },
+    {
+      "title": "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk",
+      "body": "«Manchester Yunayted» «Vilyarreal» va AQSh terma jamoasi o‘ng qanot himoyachisi Aleks Frimanga qiziqish bildirmoqda. 22 yoshli futbolchi «qizil iblislar» bosh murabbiyi Maurisio Pochettino terma jamoada birga ishlagan vaqtida unda katta taassurot qoldirgan.\n\nFriman avvalroq bolaligidan «Manchester Yunayted»ga muxlislik qilishini va yanvarda «Vilyarreal» Chempionlar ligasida mankuniylar bilan o‘ynashini aytib o‘tgan edi.\n\nJoriy mavsumda Friman barcha musobaqalarda 20 ta o‘yinda maydonga tushib, 1 ta gol urdi. Uning klub bilan shartnomasi 2032 yil yozigacha mo‘ljallangan, Transfermarkt bo‘yicha narxi esa 15 million yevroni tashkil etadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/b/c/myu-interesen-zaschitnik-sbornoj-ssha-s-detstva-boleyuschij-za-klub-teamtalk_179641942647015614.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726618-myu-interesen-zaschitnik-sbornoj-ssha-s-detstva-boleyuschij-za-klub-teamtalk.html"
+    }
+  ],
+  "gemini_next": 1796426467.8972795
 }
