@@ -175,7 +175,9 @@
       1117457491,
       1117457519,
       1117457537,
-      1117457547
+      1117457547,
+      1117457561,
+      1117457611
     ],
     "championat": [
       6718334,
@@ -237,14 +239,12 @@
       6725518,
       6725526,
       6725786,
-      6725838
+      6725838,
+      6725954,
+      6726008
     ]
   },
   "recent_titles": [
-    "🪙 «Chelsi» tanga tashlash orqali «Milan»ni qanday taslim etgan edi?",
-    "⚔️ Mersisayd derbisi: «Liverpul» 12-turda «Everton» bilan to‘qnash keladi",
-    "⚠️ «Manchester Siti» «Arsenal»dan 9 ochkoga ortda qolishi mumkin",
-    "🗣 Jerrard Barkolaning «Liverpul»dagi asosiy muammosini aytdi",
     "🎯 «Chelsi» va «Barselona» argentinalik iqtidor uchun kurashga kirishdi",
     "💼 «Manchester Siti» Enso Mareska bo‘yicha qarorini berdi",
     "⚽️ APL: «Liverpul» ochko yo‘qotdi, «Tottenxem»da g‘alaba",
@@ -300,8 +300,34 @@
     "🗣 Daniel Farke Patrik Bemfordning «Lids»dagi zaharli muhit haqidagi ayblovlariga javob qaytardi",
     "📉 Chempionshipdan tushib ketish arafasidan APL kashfiyotiga: Transfer taqiqi «Xall Siti»ga qanday yordam berdi",
     "⚡️ Gravenberxga «Leypsig» va bir nechta top-klub qiziqmoqda. Yarimhimoyachi «Liverpul»ni tark etishni rejalashtirmayapti (Florian Plettenberg)",
-    "🗣 Xiddink Evrebening hakamligi haqida: «Barchasi uyushtirilgandek tuyuldi, referining qarorlari yaqqol ko'rinib turardi. U qo'l bilan o'yin uchun ikki yoki uch marta penalti bermadi, buni hamma ko'rdi»"
+    "🗣 Xiddink Evrebening hakamligi haqida: «Barchasi uyushtirilgandek tuyuldi, referining qarorlari yaqqol ko'rinib turardi. U qo'l bilan o'yin uchun ikki yoki uch marta penalti bermadi, buni hamma ko'rdi»",
+    "🗣 Mareska Fernandes haqida: «O‘yinchiga uning uchun qancha to‘langaniga qarab baho berish noto‘g‘ri. Entsoning «Arsenal» bilan o‘yinda to‘psiz harakati aqlbovar qilmas edi, u qanchalik yaxshi ekanini ko‘rsatmoqda»",
+    "🗣 Xiddink «Oltin to‘p» haqida: «Keynda soxta yulduzlik odatlari yo‘q — bu menga juda yoqadi. Yamal va Mbappega o‘zlari haqida bunday gapirish yaramaydi. Sening vazifang — o‘ynash»",
+    "⚡️ Bir nechta klub Abrahamni «Aston Villa»dan ijaraga olishdan manfaatdor — Skira",
+    "🗣 «Menga joy bo‘shatib beradi». Tyukavin Xoland bilan raqobatlashish uchun «Man Siti»ga borishi mumkinligi haqida javob berdi"
   ],
-  "queue": [],
-  "gemini_next": 1796389918.8966374
+  "queue": [
+    {
+      "title": "🗣 Xiddink «Oltin to‘p» haqida: «Keynda soxta yulduzlik odatlari yo‘q — bu menga juda yoqadi. Yamal va Mbappega o‘zlari haqida bunday gapirish yaramaydi. Sening vazifang — o‘ynash»",
+      "body": "Rossiya terma jamoasining sobiq bosh murabbiyi Gus Xiddink 2026 yilda Harri Keynga topshirilgan «Oltin to‘p» haqida o‘z fikrini bildirdi.\n\nU Keynning doimiy ravishda gol urishini va futbolga o‘ta professional munosabatda bo‘lib, soxta yulduzlik qiliqlaridan yiroq ekanini yuqori baholadi.\n\nXiddink Kilian Mbappe va Lamin Yamalning bu sovrin haqidagi da'volariga ham to‘xtaldi: «Boshqalar sen uchun ovoz beradi. «Men «Oltin to‘p»ni olishim kerak!» deb o‘zing e'lon qilishing shart emas. Sening ishing — o‘ynash. Murabbiy uchun esa eng muhimi jamoa va uning natijalari».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/761/1/share/8897b0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457611-xiddink-o-zolotom-myache-kejn-postoyanno-zabivaet-u-nego-net-zvezdnoj-.html"
+    },
+    {
+      "title": "⚡️ Bir nechta klub Abrahamni «Aston Villa»dan ijaraga olishdan manfaatdor — Skira",
+      "body": "«Aston Villa» hujumchisi Temmi Abraham ijara asosida boshqa klubga o‘tishga yaqin turibdi. Bu haqda insayder Nikolo Skira xabar berdi.\n\nIspaniyaning «Valensiya» va Italiyaning «Yuventus» klublari 29 yoshli forvardni olti oylik muddatga ijaraga olish bo‘yicha ma'lumot so‘rashgan. Shuningdek, so‘nggi kunlarda unga Turkiya Superligasining ikki klubi, jumladan «Trabzonspor» ham qiziqish bildirgan. Futbolchining o‘zi yanvarda «Aston Villa»ni tark etishga tayyor.\n\nJoriy mavsumda Abraham barcha musobaqalarda 11 ta uchrashuvda maydonga tushib, 3 ta gol urgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/c/f/neskolko-klubov-zainteresovany-v-arende-abrahama-iz-aston-villy-skira_1796387552167343802.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725954-neskolko-klubov-zainteresovany-v-arende-abrahama-iz-aston-villy-skira.html"
+    },
+    {
+      "title": "🗣 «Menga joy bo‘shatib beradi». Tyukavin Xoland bilan raqobatlashish uchun «Man Siti»ga borishi mumkinligi haqida javob berdi",
+      "body": "Moskvaning «Dinamo» klubi hujumchisi Konstantin Tyukavin «Manchester Siti»ga o‘tib, jamoaning asosiy markaziy hujumchisi Erling Xoland bilan raqobatlashishga tayyormi-yo‘qligi haqidagi savolga javob qaytardi.\n\n«Albatta. U bilan raqobatlashish, tajriba orttirish uchun borardim... Menimcha, u keyinroq boshqa joyga ketadi. Ketadi-da, menga joy bo‘shatib beradi», — deya tabassum bilan gapirdi Tyukavin «Eto futbol, brat!» YouTube-kanaliga bergan intervyusida.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/l/osvobodit-mne-mesto-tyukavin.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726008-osvobodit-mne-mesto-tyukavin-otvetil-poehal-by-on-v-man-siti-konkurirovat-s-holandom.html"
+    }
+  ],
+  "gemini_next": 1796394763.6738424
 }
