@@ -120,7 +120,15 @@
       14883,
       14884,
       14885,
-      14886
+      14886,
+      14889,
+      14890,
+      14891,
+      14892,
+      14893,
+      14894,
+      14895,
+      14896
     ],
     "sportsru": [
       1117451981,
@@ -200,7 +208,8 @@
       1117457799,
       1117457912,
       1117457941,
-      1117457948
+      1117457948,
+      1117458066
     ],
     "championat": [
       6718334,
@@ -272,17 +281,11 @@
       6726280,
       6726360,
       6726392,
-      6726394
+      6726394,
+      6726460
     ]
   },
   "recent_titles": [
-    "⚡️ «Chelsi» qishki transferlarga tayyorgarlik ko‘rmoqda va Xabi Alonsoga ishonch bildirishda davom etmoqda",
-    "🎬 Xyu Jekman «Norvich» aksiyalaridan ulush sotib olishga yaqin, deb ma'lum qildi klub aksiyadori Attanasio: «Umid qilamanki, barchasi shu oyda hal bo‘ladi»",
-    "🗣 Lebyof «Chelsi» haqida: «Futbolchilarning tashabbussizligi mening g‘ashimga tegmoqda, yetakchilar ko‘rinmayapti. Vaziyat yaxshilanishiga hech qanday sabab yo‘q, balki jadval o‘rtasi ularga munosib joydir»",
-    "🗣 «Agar Pas «MYu»ga o‘tishga qaror qilsa, aeroportga borib, uning samolyotini to‘xtataman. Niko — mening sevimli o‘yinchim». Jurnalist Riolo «Komo» yarimhimoyachisi haqida",
-    "📊 Florian Virts Stiven Jerrardning natijasini takrorladi",
-    "⚠️ Buyuk Britaniyada «Manchester Siti»ning apellatsiyasi rad etilishi ehtimoliga tayyorgarlik ko‘rilmoqda",
-    "💼 «Manchester Yunayted» bir yo‘la ikkita sport direktorini tayinlashi mumkin",
     "📉 «MYu» keyingi tur natijalariga ko‘ra APLning xavfli zonasini tark eta olmaydi",
     "🗣 «Sherki — TikTok o‘yinchisi. U 10 soniyada bir nechta chiroyli fint qiladi, qolgan vaqtda esa maydonda piyoda yuradi» — sobiq hakam Shapron",
     "🗣 Andrey Kanchelskis: «Fergyuson bilan yana kechki ovqatda ko‘rishamiz deb umid qilaman. Qora ikra uchun xarajat qilishga to‘g‘ri keladi»",
@@ -335,8 +338,58 @@
     "⚡️ Endrik yanvarda «Milan»ga o‘tishni xohlamoqda, «Real» bilan muzokaralar boshlanadi — Plettenberg",
     "🎯 «Stok Siti» Maks Doumanni ijaraga olish uchun asosiy nomzodlardan biriga aylandi",
     "🏆 Buaddi — «Man Siti»ning noyabr oyidagi eng yaxshi futbolchisi. Yarimhimoyachi 5 ta o‘yinda 1+1 natija ko‘rsatdi",
-    "🎯 «Manchester Yunayted» «Fenerbaxche» himoyachisini nishonga oldi — Xamzaoglu"
+    "🎯 «Manchester Yunayted» «Fenerbaxche» himoyachisini nishonga oldi — Xamzaoglu",
+    "🗣 Palmer va Rodjers muvaffaqiyatsiz o‘yinlar fonida Alonsoning qo‘llab-quvvatloviga ega bo‘lishdi",
+    "⚡️ Sherkining «Manchester Siti» qaydnomasidan chiqarib tashlanishi sababi ma'lum bo‘ldi",
+    "📊 «Manchester Yunayted» so‘rovda qatnashgan muxlislarining 82 foizi «Old Trafford»dan ko‘chib o‘tishga qarshi chiqdi",
+    "🗣 La Liga prezidenti yana «Manchester Siti»ga qarshi ayblovlar bilan chiqdi",
+    "🔄 Ruhoniydan mamlakat prezidentigacha: faoliyatini yakunlab, hayotini tubdan o‘zgartirgan 10 nafar futbolchi",
+    "🗣 Pochettino Brunoning xulq-atvori haqida: «Muloqot madaniyati ustida ishlash va hakamlarga ko‘proq hamdardlik ko‘rsatish kerak. Yondashuvni o‘zgartirish lozim, hakamlar ham hayajonlanadi»",
+    "🎯 «Real», «Barselona» va «Siti» «Tottenxem» himoyachisiga qiziqish bildirmoqda — Caught Offside"
   ],
-  "queue": [],
-  "gemini_next": 1796414209.131775
+  "queue": [
+    {
+      "title": "⚡️ Sherkining «Manchester Siti» qaydnomasidan chiqarib tashlanishi sababi ma'lum bo‘ldi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Rayan Sherkining «Arsenal»ga qarshi o‘yin qaydnomasiga kiritilmagani sababini tushuntirdi. Italiyalik mutaxassis fransiyalik futbolchining mashg‘ulotlardagi mehnatidan qoniqmagan.\n\n«Menga uning qanday ishlangani yoqmadi, shu sababli u qaydnomadan joy olmadi. Bu nafaqat Rayanga, balki jamoaning barcha futbolchilariga tegishli», — dedi Mareska.\n\nSherki «Arsenal» bilan o‘yinni o‘tkazib yuborgan, chorshanba kuni esa «Lids»ga qarshi bahsda zaxirada qolgan edi. Shanba kuni «Manchester Siti» mehmonda «Brentford»ga qarshi maydonga tushadi.",
+      "image": "https://britball.net/_nw/148/71060454.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/stala_izvestna_prichina_iskljuchenija_sherki_iz_zajavki_manchester_siti/2026-12-04-14892"
+    },
+    {
+      "title": "📊 «Manchester Yunayted» so‘rovda qatnashgan muxlislarining 82 foizi «Old Trafford»dan ko‘chib o‘tishga qarshi chiqdi",
+      "body": "Match-Going United fan-klubi mingdan ortiq «Manchester Yunayted» ishqibozlari o‘rtasida so‘rovnoma o‘tkazdi. Natijalarga ko‘ra, respondentlarning 82 foizi jamoaning tarixiy «Old Trafford» stadionidan 100 ming o‘rinli yangi arenaga ko‘chib o‘tishiga qarshi chiqdi.\n\nTashkilotchilar muxlislarni 5-dekabr, shanba kuni Toshkent vaqti bilan 15:15 da Jimmi Merfi haykali yonida to‘planishga chaqirishdi. Aksiya klub vakillarining yangi arena qurilishi bo‘yicha uchrashuvi oldidan bo‘lib o‘tadi.\n\nMuxlislar rahbariyatni yangi stadion loyihasini shoshma-shosharlik bilan amalga oshirmay, barcha qarorlarni to‘xtatishga undamoqda.",
+      "image": "https://britball.net/_nw/148/68396842.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/82_oproshennykh_bolelshhikov_manchester_junajted_vystupili_protiv_pereezda_s_old_trafford/2026-12-04-14893"
+    },
+    {
+      "title": "🗣 La Liga prezidenti yana «Manchester Siti»ga qarshi ayblovlar bilan chiqdi",
+      "body": "Ispaniya La Ligasi prezidenti Xaver Tebas «Manchester Siti» shafatiga navbatdagi tanqidiy fikrlarini bildirdi. U 2018-yildan buyon ingliz klubining moliyaviy qoidabuzarliklariga e'tibor qaratib kelayotganini ta'kidladi.\n\n«Biz 2018-yildan beri ularning g‘irromlik qilayotganini aytib kelmoqdamiz. Ularga nisbatan yakunda qanday sanksiyalar qo‘llanilishini ko‘rmoqchiman. Ammo biz ilgari surgan ayblovlar bo‘yicha haq ekanligimiz allaqachon isbotlangan», — dedi Tebas.\n\nTebas shuningdek «Manchester Siti»ning UEFA va Sport arbitraj sudi (CAS) bilan bog‘liq avvalgi sud jarayonlarini ham eslatib o‘tdi.",
+      "image": "https://britball.net/_nw/148/58479581.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/prezident_la_ligi_vnov_vystupil_s_obvinenijami_v_adres_manchester_siti/2026-12-04-14894"
+    },
+    {
+      "title": "🔄 Ruhoniydan mamlakat prezidentigacha: faoliyatini yakunlab, hayotini tubdan o‘zgartirgan 10 nafar futbolchi",
+      "body": "Britball nashri futbolchilik faoliyatini yakunlagach, hayotini tubdan o‘zgartirib, butunlay boshqa sohalarda muvaffaqiyatga erishgan o‘n nafar sobiq futbol yulduzi haqida ma'lumot berdi.\n\nRo‘yxatdan joy olgan Dani Alves 14 oylik qamoq jazosidan so‘ng dinga yuzlanib, Jironada evangelist targ‘ibotchisiga aylandi. 2026-yilda u Madridda o‘n minglab dindorlar qarshisida ma'ruza qildi.\n\n«Oltin to‘p» sohibi Jorj Vea esa siyosatga kirib keldi. U 2017-yilgi saylovlarda g‘alaba qozonib, 2018-yildan 2024-yilgacha Liberiya prezidenti lavozimida faoliyat yuritdi.",
+      "image": "https://britball.net/_nw/148/26468506.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ot_svjashhennosluzhitelja_do_prezidenta_strany_10_futbolistov_kotorye_kardinalno_izmenili_svoju_zhizn_posle_zavershenija_karery/2026-12-04-14896"
+    },
+    {
+      "title": "🗣 Pochettino Brunoning xulq-atvori haqida: «Muloqot madaniyati ustida ishlash va hakamlarga ko‘proq hamdardlik ko‘rsatish kerak. Yondashuvni o‘zgartirish lozim, hakamlar ham hayajonlanadi»",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoa sardori Bruno Fernandes o‘zini bosiqroq tutishini xohlashini bildirdi.\n\n«Bruno — his-tuyg‘ularga beriluvchan inson. U juda fidoyi, ammo ba'zida muloqot madaniyati ustida ishlash va hakamlarga ko‘proq hamdardlik ko‘rsatish lozimligini tushunadi. Uning xulq-atvori alam va emotsiyalardan kelib chiqadi», — dedi murabbiy.\n\nPochettinoning ta'kidlashicha, hakamlar ham xuddi futbolchilar kabi hayajonlanishadi, shu sababli Fernandes bosiqlikni saqlashi va o‘z yondashuvini o‘zgartirishi lozim.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/806/6/share/08c85a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458066-pochettino-o-povedenii-brunu-nam-nuzhno-rabotat-nad-kulturoj-obshheniy.html"
+    },
+    {
+      "title": "🎯 «Real», «Barselona» va «Siti» «Tottenxem» himoyachisiga qiziqish bildirmoqda — Caught Offside",
+      "body": "«Real Madrid», «Barselona» hamda «Manchester Siti» jamoalari «Tottenxem» va Ispaniya terma jamoasi himoyachisi Pedro Porroga qiziqish bildirmoqda.\n\nCaught Offside nashrining xabar berishicha, ushbu klublar futbolchi yaqinda «shporlar» bilan 2031-yilning yozigacha yangi shartnoma imzolaganiga qaramay, uni o‘z safiga qo‘shib olishga harakat qilishi mumkin.\n\nIspaniyalik futbolchiga APLning boshqa jamoalari — «Liverpul» va «Chelsi» ham da'vogarlik qilmoqda. Manbaga ko‘ra, Porro 2027-yilning yozida transfer bozoriga chiqarilishi ehtimoli bor.",
+      "image": "https://img.championat.com/s/1200x630/news/big/u/h/real-barselona-i-siti-interesuyutsya-zaschitnikom-tottenhema-caught-offside_1796409909301794801.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726460-real-barselona-i-siti-interesuyutsya-zaschitnikom-tottenhema-caught-offside.html"
+    }
+  ],
+  "gemini_next": 1796417120.6115127
 }
