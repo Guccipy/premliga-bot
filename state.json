@@ -128,7 +128,10 @@
       14893,
       14894,
       14895,
-      14896
+      14896,
+      14897,
+      14898,
+      14899
     ],
     "sportsru": [
       1117451981,
@@ -209,7 +212,8 @@
       1117457912,
       1117457941,
       1117457948,
-      1117458066
+      1117458066,
+      1117458104
     ],
     "championat": [
       6718334,
@@ -286,10 +290,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «MYu» keyingi tur natijalariga ko‘ra APLning xavfli zonasini tark eta olmaydi",
-    "🗣 «Sherki — TikTok o‘yinchisi. U 10 soniyada bir nechta chiroyli fint qiladi, qolgan vaqtda esa maydonda piyoda yuradi» — sobiq hakam Shapron",
-    "🗣 Andrey Kanchelskis: «Fergyuson bilan yana kechki ovqatda ko‘rishamiz deb umid qilaman. Qora ikra uchun xarajat qilishga to‘g‘ri keladi»",
-    "⚠️ Zaha o‘g‘li bilan bog‘liq muammo sabab Buyuk Britaniyaning oila huquqini tanqid qildi",
     "🏥 O‘nta futbolchi «Chelsi» — «Liverpul» o‘yinini o‘tkazib yuborishi mumkin",
     "⚠️ Intizomiy muammolar: Chido Obi muddatidan oldin «Manchester Yunayted»ga qaytarilishi mumkin",
     "✈️ Kanchelskis Manchesterga borishni rejalashtirmoqda: «Pochettinoning haftalik tsikli qanday ekanini ko‘rish qiziq»",
@@ -345,8 +345,34 @@
     "🗣 La Liga prezidenti yana «Manchester Siti»ga qarshi ayblovlar bilan chiqdi",
     "🔄 Ruhoniydan mamlakat prezidentigacha: faoliyatini yakunlab, hayotini tubdan o‘zgartirgan 10 nafar futbolchi",
     "🗣 Pochettino Brunoning xulq-atvori haqida: «Muloqot madaniyati ustida ishlash va hakamlarga ko‘proq hamdardlik ko‘rsatish kerak. Yondashuvni o‘zgartirish lozim, hakamlar ham hayajonlanadi»",
-    "🎯 «Real», «Barselona» va «Siti» «Tottenxem» himoyachisiga qiziqish bildirmoqda — Caught Offside"
+    "🎯 «Real», «Barselona» va «Siti» «Tottenxem» himoyachisiga qiziqish bildirmoqda — Caught Offside",
+    "🗣 Entso Maresca «Manchester Siti»dan bir nechta futbolchining yanvarda ketishini istisno etmadi",
+    "🗣 Sesk Fabregas faoliyatidagi eng katta afsusini aytdi va Vengerga uzr so‘radi",
+    "💼 Egbali «Chelsi»da Abramovich davridagi boshqaruv modelini qaytarmoqchi",
+    "🗣 Sheringem «MYu» haqida: «Bexem klubni Gleyzerlar va Retkliffdan sotib olish uchun qo‘llab-quvvatlov topa olarmidi? Kim biladi. Lekin u «Yunayted» tarixidagi eng buyuk qahramonlardan biriga aylanardi»"
   ],
-  "queue": [],
-  "gemini_next": 1796417120.6115127
+  "queue": [
+    {
+      "title": "🗣 Sesk Fabregas faoliyatidagi eng katta afsusini aytdi va Vengerga uzr so‘radi",
+      "body": "«Arsenal»ning sobiq yarimhimoyachisi Sesk Fabregas faoliyatidagi eng katta afsusi London klubi bilan Chempionlik unvonini qo‘lga kirita olmagani ekanligini tan oldi. Ispaniyalik futbolchi «Arsenal»da 8 yil o‘tkazib, 303 ta o‘yinda 57 ta gol urgan va 97 ta golli uzatmani amalga oshirgan.\n\nFabregas Arsen Vengerni o‘zi uchun ikkinchi ota va eng yaxshi murabbiy deb atadi. U unga professional futbolga yo‘l ochib bergani uchun minnatdorlik bildirdi. Sesk ba'zi vaziyatlarda Vengerga ozor bergani va uni uyaltirib qo‘ygani uchun afsusda ekanligini ta'kidladi.\n\nFabregas 2011 yilda «Arsenal»ni tark etgan, keyinroq «Chelsi» safida ikki marta APL chempioni bo‘lgan edi.",
+      "image": "https://britball.net/_nw/148/84684453.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sesk_fabregas_nazval_glavnoe_sozhalenie_svoej_karery_i_izvinilsja_pered_vengerom/2026-12-04-14898"
+    },
+    {
+      "title": "💼 Egbali «Chelsi»da Abramovich davridagi boshqaruv modelini qaytarmoqchi",
+      "body": "«Chelsi» rahbariyati Marina Granovskayani qaytarish imkoniyatini ko‘rib chiqmoqda. London klubi tengdoshi Bexdad Egbali Roman Abramovichning sobiq yordamchisi bilan shaxsan uchrashishni rejalashtirmoqda.\n\nEgbali Granovskayaning tajribasi «Chelsi»ga yirik sovrinlar uchun kurashga qaytishga yordam beradi deb hisoblaydi. U kelasi mavsum boshigacha klub boshqaruv tuzilmasini qayta ko‘rib chiqmoqchi va amaldagi sport direktorlari bilan xayrlashib, Abramovich davridagi boshqaruv modeliga qaytmoqchi.\n\nGranovskaya rahbarlik lavozimiga asosiy nomzodlardan biri sifatida qaralmoqda, ammo uning qaytishga tayyorligi hozircha noma'lum.",
+      "image": "https://britball.net/_nw/148/25212746.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehgbali_khochet_vozrodit_v_chelsi_model_upravlenija_vremjon_abramovicha/2026-12-04-14899"
+    },
+    {
+      "title": "🗣 Sheringem «MYu» haqida: «Bexem klubni Gleyzerlar va Retkliffdan sotib olish uchun qo‘llab-quvvatlov topa olarmidi? Kim biladi. Lekin u «Yunayted» tarixidagi eng buyuk qahramonlardan biriga aylanardi»",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Teddi Sheringem Devid Bexem klub egasiga aylanishi mumkinligi haqida taxmin bildirdi.\n\nU Bexem «Yunayted»ni Gleyzerlar oilasi va Jim Retkliffdan sotib olish uchun investorlar qo‘llab-quvvatlovini topa olishi noma'lum bo‘lsa-da, bu klub uchun ulkan bayonot bo‘lishini aytdi. Sheringemning ta'kidlashicha, bunday qadam Devidni «MYu» tarixidagi eng buyuk qahramonlardan biriga aylantirgan bo‘lardi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/810/4/share/d4143b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458104-sheringem-o-bekxeme.html"
+    }
+  ],
+  "gemini_next": 1796421697.739647
 }
