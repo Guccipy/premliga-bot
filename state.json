@@ -119,7 +119,8 @@
       14882,
       14883,
       14884,
-      14885
+      14885,
+      14886
     ],
     "sportsru": [
       1117451981,
@@ -197,7 +198,9 @@
       1117457757,
       1117457794,
       1117457799,
-      1117457912
+      1117457912,
+      1117457941,
+      1117457948
     ],
     "championat": [
       6718334,
@@ -267,13 +270,12 @@
       6726120,
       6726208,
       6726280,
-      6726360
+      6726360,
+      6726392,
+      6726394
     ]
   },
   "recent_titles": [
-    "⚠️ Sherki va Mareska o‘rtasidagi munosabatlar yomonlashgan, Rayan «Barselona»ga o‘tishi mumkin — Jezus",
-    "💼 «Manchester Yunayted» qishki transferlarga tayyorlanmoqda: Pochettinoning rejalari va moliyaviy masalalar",
-    "🎯 «Arsenal»ning transfer yangiliklari: Niko Pas, Junior Krupi va Kristian Moskeraning kelajagi",
     "⚡️ «Chelsi» qishki transferlarga tayyorgarlik ko‘rmoqda va Xabi Alonsoga ishonch bildirishda davom etmoqda",
     "🎬 Xyu Jekman «Norvich» aksiyalaridan ulush sotib olishga yaqin, deb ma'lum qildi klub aksiyadori Attanasio: «Umid qilamanki, barchasi shu oyda hal bo‘ladi»",
     "🗣 Lebyof «Chelsi» haqida: «Futbolchilarning tashabbussizligi mening g‘ashimga tegmoqda, yetakchilar ko‘rinmayapti. Vaziyat yaxshilanishiga hech qanday sabab yo‘q, balki jadval o‘rtasi ularga munosib joydir»",
@@ -330,8 +332,26 @@
     "🗣 Maurisio Pochettino «Manchester Yunayted»dagi omadsiz startdan so‘ng sabr-toqatli bo‘lishga chaqirdi",
     "🗣 Xabi Alonso: ««Chelsi»ning natijalari yetarlicha yaxshi emas. Umid qilamanki, omadsiz yo‘lak ortda qoldi, ammo biz yangi chorlovlarga tayyormiz»",
     "🗣 Alan Shirer: ««MYu» o‘z uyida «Koventri»ni mag‘lub etishiga ishonch bilan ayta olmayman va bu telbalik. Eng telbaligi: agar g‘alaba qozonishsa ham, baribir kuchsiz uchlikda qolishadi»",
-    "⚡️ Endrik yanvarda «Milan»ga o‘tishni xohlamoqda, «Real» bilan muzokaralar boshlanadi — Plettenberg"
+    "⚡️ Endrik yanvarda «Milan»ga o‘tishni xohlamoqda, «Real» bilan muzokaralar boshlanadi — Plettenberg",
+    "🎯 «Stok Siti» Maks Doumanni ijaraga olish uchun asosiy nomzodlardan biriga aylandi",
+    "🏆 Buaddi — «Man Siti»ning noyabr oyidagi eng yaxshi futbolchisi. Yarimhimoyachi 5 ta o‘yinda 1+1 natija ko‘rsatdi",
+    "🎯 «Manchester Yunayted» «Fenerbaxche» himoyachisini nishonga oldi — Xamzaoglu"
   ],
-  "queue": [],
-  "gemini_next": 1796409471.941205
+  "queue": [
+    {
+      "title": "🏆 Buaddi — «Man Siti»ning noyabr oyidagi eng yaxshi futbolchisi. Yarimhimoyachi 5 ta o‘yinda 1+1 natija ko‘rsatdi",
+      "body": "«Manchester Siti» yarimhimoyachisi Ayyub Buaddi klubda noyabr oyining eng yaxshi futbolchisi deb topildi. 19 yoshli marokashlik futbolchi o‘tgan oyda 5 ta uchrashuvda maydonga tushib, 1 ta gol urdi va 1 ta golli uzatmani amalga oshirdi.\n\nMuxlislar o‘rtasida o‘tkazilgan so‘rovnomada u Iliman Ndiaye hamda Elliot Andersonni ortda qoldirdi.\n\nEslatib o‘tamiz, «Man Siti» ushbu iqtidorli yarimhimoyachini yozda 95+5 million yevro evaziga sotib olgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/794/1/share/cf74b7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457941-buaddi-luchshij-igrok-man-siti-v-noyabre-u-xavbeka-11-v-5-matchax.html"
+    },
+    {
+      "title": "🎯 «Manchester Yunayted» «Fenerbaxche» himoyachisini nishonga oldi — Xamzaoglu",
+      "body": "«Manchester Yunayted» «Fenerbaxche»ning chap qanot himoyachisi Archi Braunga qiziqish bildirmoqda. «Qizil iblislar» 24 yoshli futbolchining agenti bilan bog‘lanib, uning tovon puli miqdorini surishtirgan.\n\nAPL klublari 4-noyabr kuni Chempionlar ligasi doirasida o‘tgan «Fenerbaxche» — «Liverpul» (3:2) o‘yinidan so‘ng ingliz futbolchisini diqqat bilan kuzata boshlashgan.\n\nUshbu mavsumda Braun barcha musobaqalarda 18 ta o‘yinda maydonga tushib, 3 ta gol urdi va 2 ta golli uzatmani amalga oshirdi. Uning klub bilan shartnomasi 2028-yil yozigacha mo‘ljallangan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/w/p/manchester-yunajted-nacelilsya-na-zaschitnika-fenerbahche-hamzaoglu_1796406319524564985.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726394-manchester-yunajted-nacelilsya-na-zaschitnika-fenerbahche-hamzaoglu.html"
+    }
+  ],
+  "gemini_next": 1796414209.131775
 }
