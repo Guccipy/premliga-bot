@@ -214,7 +214,8 @@
       1117457948,
       1117458066,
       1117458104,
-      1117458159
+      1117458159,
+      1117458195
     ],
     "championat": [
       6718334,
@@ -289,11 +290,11 @@
       6726394,
       6726460,
       6726610,
-      6726618
+      6726618,
+      6726678
     ]
   },
   "recent_titles": [
-    "🗣 De Zerbi «Fulxem» bilan 1:1 haqida: ««Tottenxem» dovyuroq bo‘lishi, ko‘proq xarakter va ambitsiya topishi kerak»",
     "🗣 Gabriel Agbonlaxor: «Estevao nega «Chelsi» asosiy tarkibida o‘ynamayotganini tushunmayman. Palmer yaxshiroq o‘ynashi kerak, u «Liverpul»ga qarshi o‘yinda zaxirada qolishi lozim»",
     "🗣 «Himoyachilar uchun dahliz»: Styuart Dauning Rio Ngumohaning iqtidoriga qoyil qoldi",
     "🚫 «Liverpul» Lyuis Xoll transferidan voz kechdi va yanvardagi rejalarni o‘zgartirdi",
@@ -352,8 +353,9 @@
     "🗣 Sheringem «MYu» haqida: «Bexem klubni Gleyzerlar va Retkliffdan sotib olish uchun qo‘llab-quvvatlov topa olarmidi? Kim biladi. Lekin u «Yunayted» tarixidagi eng buyuk qahramonlardan biriga aylanardi»",
     "📣 Angliya terma jamoasi futbolchisi Bronz FIFAni ayollar va erkaklar JCHida teng mukofot pullarini ta'minlashga chaqirdi: «Infantino bir necha yil oldin bu haqda gapirgandi»",
     "🇮🇹 «Inter» Trubin, Donnarumma va yana ikki darvozabonni ko‘rib chiqmoqda — Tuttomercatoweb",
-    "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk"
+    "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk",
+    "🗣 Pochettino «MYu» haqida: «Omadni haqli ravishda qo‘lga kiritishga yaqinmiz. Mas'uliyatni his qilyapmiz, lekin kontekstni hisobga olish kerak: «Liverpul» bilan noto‘g‘ri chetlatish bo‘ldi, «Brentford»da tiklanish uchun kunlar ko‘proq edi»"
   ],
   "queue": [],
-  "gemini_next": 1796426467.8972795
+  "gemini_next": 1796431252.259392
 }
