@@ -68,7 +68,10 @@
       14810,
       14798,
       14795,
-      14816
+      14816,
+      14833,
+      14834,
+      14835
     ],
     "sportsru": [
       1117451981,
@@ -119,7 +122,10 @@
       1117457054,
       1117457055,
       1117457070,
-      1117457087
+      1117457087,
+      1117457094,
+      1117457100,
+      1117457135
     ],
     "championat": [
       6718334,
@@ -168,7 +174,9 @@
       6725154,
       6725162,
       6725180,
-      6725190
+      6725190,
+      6725192,
+      6725206
     ]
   },
   "recent_titles": [
@@ -195,8 +203,66 @@
     "🎯 «Nottingem Forest» va «Bornmut» vingerga da'vogar",
     "🔥 Dushan Vlaxovich Yevropaning grandlari e'tiborida",
     "🗣 Paolo Di Kanio Xabi Alonso haqida tanqidiy fikr bildirdi",
-    "✍️ «Chelsi» Aleks Skott uchun kurashga kirishdi"
+    "✍️ «Chelsi» Aleks Skott uchun kurashga kirishdi",
+    "⚠️ «Manchester Yunayted» APLdan chiqib ketsa, 350 million funt yo‘qotishi mumkin",
+    "🗣 Estevao «Kristal Pelas»ga urilgan g‘alaba goli u uchun nimani anglatishini aytdi",
+    "⚠️ «Arsenal» muxlislari ikki futbolchini asosiy tarkibdan olib tashlashni talab qilmoqda",
+    "⚖️ Uebb hakam yordamchisi Virtsning «Sanderlend»ga urgan golida to‘pga qaramay xato qilganini tasdiqladi. Gol bekor qilinishi kerakligi aniqlashtirilmagan",
+    "🗣 «Ndiay to‘pni Messi uslubida olib yuradi va ko‘zbo‘yamachilik fintlarini qilmaydi. U top-o‘yinchi». Yungberg «Siti» vingeri haqida",
+    "📊 Virts noyabr oyining boshidan beri barcha musobaqalarda ochiq o‘yindan 21 ta vaziyat yaratdi — bu top-ligalardagi eng yaxshi natija",
+    "⚡️ «Galatasaroy» Ugochukvu bo‘yicha «Byornli» bilan kelisha olmasa, Kislyakga o‘tadi — Chinar",
+    "⚠️ Sherki va Mareska o‘rtasidagi munosabatlar yomonlashgan, Rayan «Barselona»ga o‘tishi mumkin — Jezus"
   ],
-  "queue": [],
-  "gemini_next": 1796349940.7606673
+  "queue": [
+    {
+      "title": "🗣 Estevao «Kristal Pelas»ga urilgan g‘alaba goli u uchun nimani anglatishini aytdi",
+      "body": "«Chelsi» hujumchisi Estevao Villian «Kristal Pelas» ustidan qozonilgan 2:1 hisobidagi g‘alabadan so‘ng o‘z hissiyotlari bilan o‘rtoqlashdi. Braziliyalik futbolchi ikkinchi bo‘limda zaxiradan maydonga tushib, hakam tomonidan qo‘shib berilgan vaqtda hal qiluvchi golni urdi va uchrashuvning eng yaxshi o‘yinchisi deb topildi.\n\n19 yoshli futbolchi bu gol va mukofot u va uning oilasi uchun juda qadrli ekanini ta'kidladi. U Xabi Alonso qo‘l ostida yetarlicha o‘yin amaliyotiga ega bo‘lmayotganiga qaramay, har kuni qattiq mehnat qilishda davom etishini aytdi.\n\n««Chelsi» libosida gol urish — so‘z bilan ta'riflab bo‘lmaydigan tuyg‘u», — dedi Estevao.",
+      "image": "https://britball.net/_nw/148/44006505.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehstevao_rasskazal_chto_dlja_nego_znachit_pobednyj_gol_v_vorota_kristal_pehlas/2026-12-03-14834"
+    },
+    {
+      "title": "⚠️ «Arsenal» muxlislari ikki futbolchini asosiy tarkibdan olib tashlashni talab qilmoqda",
+      "body": "«Arsenal» ishqibozlari «Brentford» bilan durangdan (1:1) so‘ng Mikel Artetani Mikel Merino va Martin Edegorni zaxirada qoldirishga chaqirdi. Uchrashuvda Eberechi Eze 29-daqiqada hisobni ochgan bo‘lsa, o‘yin oxirida Dango Uattara muvozanatni tikladi.\n\nMuxlislar Merinoni qulay imkoniyatni boy bergani hamda markazda Bruno Gimarayns bilan kelisha olmagani uchun tanqid qilishdi. Jamoa sardori Martin Edegorning o‘yini esa o‘ta prognoz qilinadigan bo‘lib qolgani ta'kidlandi.\n\nShuningded, jarohatdan qaytib, xatoga yo‘l qo‘ygan Vilyam Saliba ham tanqidlar ostida qoldi. Arteta esa diskvalifikatsiya sabab o‘yinni minbardan kuzatdi.",
+      "image": "https://britball.net/_nw/148/23103248.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bolelshhiki_arsenala_trebujut_ubrat_dvukh_futbolistov_iz_startovogo_sostava/2026-12-03-14835"
+    },
+    {
+      "title": "⚖️ Uebb hakam yordamchisi Virtsning «Sanderlend»ga urgan golida to‘pga qaramay xato qilganini tasdiqladi. Gol bekor qilinishi kerakligi aniqlashtirilmagan",
+      "body": "APL hakamlar korpusi rahbari Govard Uebb «Liverpul» va «Sanderlend» (2:1) o‘rtasidagi 13-tur o‘yinida laynsmen xatoga yo‘l qo‘yganini tan oldi. Mersisaydliklar yarim himoyachisi Florian Virts 9-daqiqada hisobni ochgan edi.\n\n«Sanderlend» sport direktori Floran Gizolfi hakam yordamchisi to‘pga qaramasdan xato qilganini aytdi. Biroq gol bekor qilinishi kerak bo‘lgan-bo‘lmagani aniqlashtirilmagan. Uebb suhbat chog‘ida ushbu xato o‘yin borishiga ta'sir qilganini tan olgan.\n\n«Sanderlend» murabbiyi Le Bri esa Virtsning goliga qadar to‘p maydon tashqarisiga chiqib ketganiga ishonchi komil ekanini bildirgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/709/4/share/2ecfaa_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457094-uebb-podtverdil-chto-myach-vyshel-za-liniyu-pered-golom-virtcza-sander.html"
+    },
+    {
+      "title": "🗣 «Ndiay to‘pni Messi uslubida olib yuradi va ko‘zbo‘yamachilik fintlarini qilmaydi. U top-o‘yinchi». Yungberg «Siti» vingeri haqida",
+      "body": "«Arsenal»ning sobiq yarim himoyachisi Fredrik Yungberg APL 12-turidan o‘rin olgan «kanonirlar»ga qarshi o‘yinda (2:2) «Manchester Siti» vingeri Iliman Ndiayning ko‘rsatgan o‘yinini yuqori baholadi.\n\n«Ndiayning o‘yinini ko‘rib, yo parvardigor, deb yubordim! U to‘pni qanday boshqarishi va tezligini bir necha bor ko‘rdim, juda xavfli edi.\n\nU ko‘zboʻyamachilik fintlarini qilmaydi, shunchaki to‘pni Messi uslubida, oyog‘ining ichki va tashqi tomoni bilan suradi. Men uni alohida ta'kidlamoqchi edim, chunki u ajoyib o‘yin o‘tkazdi va top-vingerdir», — dedi Yungberg Viaplay efirida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/710/0/share/8f0433_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457100-ndiaj-ne-delaet-effektnyx-fintov-a-prosto-vedet-myach-v-stile-messi-na.html"
+    },
+    {
+      "title": "📊 Virts noyabr oyining boshidan beri barcha musobaqalarda ochiq o‘yindan 21 ta vaziyat yaratdi — bu top-ligalardagi eng yaxshi natija",
+      "body": "So‘nggi bir oy ichida Yevropada Florian Virtschalik ochiq o‘yindan ko‘p golli imkoniyat yaratgan futbolchi bo‘lmadi.\n\n«Liverpul» yarim himoyachisi noyabr va dekabr boshlarida APL va Chempionlar ligasida 7 ta o‘yinda maydonga tushib, 4 ta gol urdi hamda 3 ta golli uzatmani amalga oshirdi.\n\nNoyabr oyining boshidan buyon germaniyalik futbolchi jamoadoshlari uchun ochiq o‘yindan 21 ta vaziyat yaratdi. Yevropaning top-5 ligalarida o‘ynaydigan hech bir boshqa futbolchi bunday ko‘rsatkichga erisha olgani yo‘q.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/713/5/share/f2803c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117457135-virtcz-sozdal-21-moment-s-igry-vo-vsex-turnirax-s-nachala-noyabrya-eto.html"
+    },
+    {
+      "title": "⚡️ «Galatasaroy» Ugochukvu bo‘yicha «Byornli» bilan kelisha olmasa, Kislyakga o‘tadi — Chinar",
+      "body": "Turk jurnalisti Yakup Chinarning xabar berishicha, Istanbulning «Galatasaroy» klubi fransiyalik yarim himoyachi Lesli Ugochukvu bo‘yicha Angliyaning «Byornli» jamoasi bilan kelisha olmasa, SSKA futbolchisi Matvey Kislyak nomzodiga o‘tadi.\n\n22 yoshli Ugochukvu «Byornli»dan ijaraga olingan. Shartnomada u 18 ta o‘yinda qatnashsa, 22,5 million funtga sotib olish majburiyati bor. Hozircha u 10 ta o‘yinda atigi 172 daqiqa harakat qilgan.\n\n«Galatasaroy» rahbariyati «Byornli» bilan shartlarni o‘zgartirish bo‘yicha muzokaralar olib bormoqda. Agar kelishuvga erishilmasa, turklar ijarani bekoring qilishi mumkin.",
+      "image": "https://img.championat.com/s/1200x630/news/big/p/j/galatasaraj-pereklyuchitsya-.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725192-galatasaraj-pereklyuchitsya-na-kislyaka-esli-ne-dogovoritsya-s-byornli-po-ugochukvu-chinar.html"
+    },
+    {
+      "title": "⚠️ Sherki va Mareska o‘rtasidagi munosabatlar yomonlashgan, Rayan «Barselona»ga o‘tishi mumkin — Jezus",
+      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska va yarim himoyachi Rayan Sherki o‘rtasida jiddiy kelishmovchiliklar mavjud bo‘lib, ularning munosabatlari yomonlashgan. Bu haqda jurnalist Xuan Jezus ma'lum qildi.\n\nManbaga ko‘ra, 23 yoshli futbolchining yaqinlari 2027-yilning yozida boshqa jamoaga o‘tish variantlarini ko‘rib chiqishni boshlagan. Xususan, uning vakillari «Barselona», shuningdek, Ispaniya, Angliya, Fransiya va Germaniya klublari bilan bog‘lanishgan.\n\nJoriy mavsumda Sherki 18 ta o‘yinda maydonga tushib, 8 ta gol urdi va 3 ta assist amalga oshirdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/y/n/otnosheniya-mezhdu-sherki-i-mareskoj-isporcheny-rajan-mozhet-perejti-v-barselonu-zhezus_1796334288307257389.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6725206-otnosheniya-mezhdu-sherki-i-mareskoj-isporcheny-rajan-mozhet-perejti-v-barselonu-zhezus.html"
+    }
+  ],
+  "gemini_next": 1796352706.3705971
 }
