@@ -168,7 +168,10 @@
       14934,
       14935,
       14936,
-      14937
+      14937,
+      14938,
+      14939,
+      14940
     ],
     "sportsru": [
       1117451981,
@@ -271,7 +274,10 @@
       1117458666,
       1117458693,
       1117458735,
-      1117458743
+      1117458743,
+      1117458763,
+      1117458802,
+      1117458817
     ],
     "championat": [
       6718334,
@@ -371,16 +377,12 @@
       6727344,
       6727348,
       6727362,
-      6727440
+      6727440,
+      6727464,
+      6727476
     ]
   },
   "recent_titles": [
-    "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk",
-    "🗣 Pochettino «MYu» haqida: «Omadni haqli ravishda qo‘lga kiritishga yaqinmiz. Mas'uliyatni his qilyapmiz, lekin kontekstni hisobga olish kerak: «Liverpul» bilan noto‘g‘ri chetlatish bo‘ldi, «Brentford»da tiklanish uchun kunlar ko‘proq edi»",
-    "🗣 Iraola: «Chelsi» bilan o‘yinda har bir ochko uchun kurashish kerak",
-    "📝 Plettenberg «Liverpul» Arauxoni «Barselona»dan sotib olish bo‘yicha qaror qabul qilgan-qilmaganini ma'lum qildi",
-    "🎙 Jeymi Karrager Pochettinoni «Manchester Yunayted» tarkibini tanlagani uchun tanqid qildi",
-    "⚽️ Angliya chempionati. «Chelsi» «Liverpul»ga qarshi, «MYu» «Koventri»ni qabul qiladi, «Man Siti» «Brentford» mehmoni bo‘ladi, «Tottenxem» va «Arsenal» yakshanba kuni o‘ynaydi",
     "⏰ «Chelsi» — «Liverpul»: APL 14-tur o‘yini soat nechada boshlanadi va translyatsiyani qayerda tomosha qilish mumkin",
     "📊 Chempionlik poygasi va o‘zini saqlab qolish uchun kurash: APL 14-turi uchun taxminlar",
     "💡 Marko Palestra «Chelsi»ning tarkibiy muammolarini hal qilishga yordam berishi mumkin",
@@ -434,8 +436,50 @@
     "⚽️ «Chelsi» «Liverpul»ni tor-mor etdi: APL 14-turida uchta gol va quruq g‘alaba",
     "🚨 Manchester politsiyasi muxlislar harakati sababli «MYu» bazasiga yetib keldi",
     "⚠️ «MYu» futbolchilari bazadan boshqa chiqish orqali olib chiqildi, ammo muxlislar yana yo‘lni to‘sib qo‘yishdi",
-    "📊 Emeri «Aston Villa» boshqaruvida APLda 153-o‘yinini o‘tkazadi — Unai O’Nil rekordini yangilaydi"
+    "📊 Emeri «Aston Villa» boshqaruvida APLda 153-o‘yinini o‘tkazadi — Unai O’Nil rekordini yangilaydi",
+    "🗣 Garet Sautgeyt Jeyson Uilkoksning «Manchester Yunayted»dan ketganidan hayron emas va Maurisio Pochettinoning ta'sirini istisno qilmadi",
+    "📋 Premyer-liganing to‘rtta o‘yini uchun boshlang‘ich tarkiblar: o‘yinlar oldidan barcha o‘zgarishlar",
+    "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yinni bekor qilishni talab qilishdi va jamoaning chiqish yo‘lini to‘sib qo‘yishdi",
+    "🟥 Barkolya «Chelsi» bilan o‘yinda 9 daqiqa ichida 2 ta sariq kartochka olib, maydondan chetlatildi. Bredli dastlabkisinini to‘pni tepib yuborgani, ikkinchisini Chavarriyaga nisbatan qoidabuzarlik uchun oldi",
+    "🚫 «MYu» muxlislari jamoa natijalariga norozilik sifatida «Koventri» bilan o‘yinni to‘xtatmoqchi (The Athletic)",
+    "⚽️ «Chelsi» — «Liverpul»: Emega 82-daqiqada mezbonlarning ikkinchi golini urdi"
   ],
-  "queue": [],
-  "gemini_next": 1796485175.0726163
+  "queue": [
+    {
+      "title": "📋 Premyer-liganing to‘rtta o‘yini uchun boshlang‘ich tarkiblar: o‘yinlar oldidan barcha o‘zgarishlar",
+      "body": "APL 14-turi doirasidagi bir qator uchrashuvlarning boshlang‘ich tarkiblari ma'lum qilindi. «Manchester Yunayted» va «Koventri Siti» o‘yini Toshkent vaqti bilan 20:00 ga belgilangan edi. Manks o‘yinda Mateus Kunya, Brayan Mbemo va Meyson Maunt ilk daqiqalardan maydonga tushadi. Murabbiy «Nyukasl» bilan bahsga nisbatan 6 ta o‘zgarish qildi. «Koventri» esa «Ipsvich» ustidan qozonilgan g‘alabadan keyin o‘zgarishsiz o‘ynaydi.\n\n«Aston Villa»da Unai Emeri «Kristal Pelas»ga qarshi bahsda ikkita o‘zgarishga qo‘l urib, Xarvud-Bellis va Buendiyani asosiy tarkibga kiritdi. Tomos Frank jamoasida esa to‘rtta o‘zgarish bor, Osorio ilk bor APLda asosiyda tushmoqda.\n\n«Lids» ham «Manchester Siti»dan uchralgan mag‘lubiyatdan keyin Bogl va Gudmundssonni asosiy tarkibga qaytardi.",
+      "image": "https://britball.net/_nw/149/46891806.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/startovye_sostavy_chetyrjokh_matchej_premer_ligi_vse_izmenenija_pered_nachalom_igr/2026-12-05-14939"
+    },
+    {
+      "title": "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yinni bekor qilishni talab qilishdi va jamoaning chiqish yo‘lini to‘sib qo‘yishdi",
+      "body": "APL 14-turidan o‘rin olgan «Manchester Yunayted» va «Koventri» uchrashuvi belgilangan vaqtda boshlanmadi. Muxlislar guruhi Karringtondagi bazadan chiqish yo‘lini to‘sib qo‘yib, jamoani o‘yinga qo‘yib yubormaslikka urindi.\n\nAvvaliga futbolchilar o‘tirgan avtobus, keyinroq mikroavtobus chiqishga harakat qildi, ammo ikkala urinish ham samarasiz yakunlandi. Sky Sports xabariga ko‘ra, politsiya yetib kelgan, Maurisio Pochettino esa muzokarachi bo‘lishga uringan.\n\n«MYu» uchrashuv kutilmagan sabablarga ko‘ra belgilangan vaqtda boshlanmasligini tasdiqladi. Muxlislar klub rahbariyati, Berrada, Retkliff va Gleyzerlarga qarshi norozilik bildirib, o‘yin bekor qilinishini talab qilmoqda.",
+      "image": "https://britball.net/_nw/149/77506300.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bolelshhiki_manchester_junajted_potrebovali_otmenit_match_s_koventri_i_zablokirovali_vyezd_komandy/2026-12-05-14940"
+    },
+    {
+      "title": "🟥 Barkolya «Chelsi» bilan o‘yinda 9 daqiqa ichida 2 ta sariq kartochka olib, maydondan chetlatildi. Bredli dastlabkisinini to‘pni tepib yuborgani, ikkinchisini Chavarriyaga nisbatan qoidabuzarlik uchun oldi",
+      "body": "«Liverpul» vingeri Bredli Barkolya «Chelsi»ga qarshi APL uchrashuvida qizil kartochka olib maydonni tark etdi.\n\nBarkolya dastlabki sariq kartochkasini 51-daqiqada to‘pni ataylab tepib yuborgani uchun oldi. Oradan 9 daqiqa o‘tib, 60-daqiqada o‘z jarima maydonchasi yonida Pepe Chavarriyaga nisbatan qo‘pollik ishlatdi va ikkinchi ogohlantirish bilan maydondan chetlatildi.\n\nUshbu uchrashuvni bosh hakam Saymon Xuper boshqarib bordi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/876/3/share/9e7967_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458763-barkolya-poluchil-2-zheltye-za-9-minut-matcha-s-chelsi-i-byl-udalen-pe.html"
+    },
+    {
+      "title": "🚫 «MYu» muxlislari jamoa natijalariga norozilik sifatida «Koventri» bilan o‘yinni to‘xtatmoqchi (The Athletic)",
+      "body": "«Manchester Yunayted» muxlislari norozilik aksiyasi orqali «Koventri»ga qarshi uchrashuv boshlanishini qoldirishni yoki o‘yinni butunlay to‘xtatib qo‘yishni niyat qilgan, deb xabar berdi The Athletic.\n\nManbaga ko‘ra, ishqibozlar jamoa o‘yini va natijalaridan norozilik bildirish uchun «MYu» futbolchilari va shtabini Karringtondagi bazada Toshkent vaqti bilan 18:30 ga qadar ushlab turishni rejalashtirishgan.\n\nAPL 14-turidan o‘rin olgan ushbu bahs «Old Trafford»da Toshkent vaqti bilan 20:00 da boshlanishi kerak edi. Hozirda muxlislar jamoaning bazadan chiqishini to‘sib turishibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/880/2/share/332f37_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458802-fanaty-myu-xotyat-sorvat-match-s-koventri-v-znak-protesta-protiv-rezul.html"
+    },
+    {
+      "title": "⚽️ «Chelsi» — «Liverpul»: Emega 82-daqiqada mezbonlarning ikkinchi golini urdi",
+      "body": "APLning 14-turida «Chelsi» va «Liverpul» jamoalari to‘qnash keldi. «Stemford Brij»dagi o‘yinda mezbonlar 2:0 hisobida oldinga chiqib oldi.\n\nUchrashuvning 82-daqiqasida Emanuel Emega londonliklarning ikkinchi to‘pini kiritdi. Bungacha 17-daqiqada Moyses Kaysedo hisobni ochgan edi. Qolaversa, 60-daqiqada «qizillar» hujumchisi Bredli Barkolya qizil kartochka olib, jamoasini kamchilikda qoldirgandi.\n\nSaymon Xuper boshqarib borayotgan bahsda londonliklar ishonchli ustunlikni saqlab qolmoqda.",
+      "image": "https://st.championat.com/i/share.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727464-chelsi-liverpul-emanuel-emega-zabil-vtoroj-myach-hozyaev-na-82-j-minute-v-matche-apl-2026-2027.html"
+    }
+  ],
+  "gemini_next": 1796487735.7469997
 }
