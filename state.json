@@ -216,7 +216,9 @@
       1117458066,
       1117458104,
       1117458159,
-      1117458195
+      1117458195,
+      1117458265,
+      1117458272
     ],
     "championat": [
       6718334,
@@ -296,12 +298,11 @@
       6726706,
       6726718,
       6726732,
-      6726790
+      6726790,
+      6726298
     ]
   },
   "recent_titles": [
-    "⚠️ Xavfsiz to‘p nazorati: «Arsenal» bilan o o‘yin oldidan «Tottenxem»ning xavotirli ko‘rsatkichlari",
-    "🎖 Fabregas APL Shon-sharaf zaliga kiritildi. «Arsenal» va «Chelsi» sobiq yarimhimoyachisi — ikki karra Angliya chempioni va ligada assistentlar orasida uchinchi",
     "⚽️ Messi, Buffon, Kellini, Runi, Aguero va boshqalar Tevesning xayrlashuv o‘yinida qatnashadi, Ronaldu esa yo‘q",
     "🗣 Lempard: «MYu» — buyuk klub, Pochettino esa tezroq ta'sir o‘tkazishga harakat qilmoqda»",
     "🗣 De Zerbi «Tottenxem»ning «Fulxem»ga urgan goli bekor qilingani haqida gapirdi",
@@ -359,8 +360,18 @@
     "🗣 Pochettino «MYu» haqida: «Omadni haqli ravishda qo‘lga kiritishga yaqinmiz. Mas'uliyatni his qilyapmiz, lekin kontekstni hisobga olish kerak: «Liverpul» bilan noto‘g‘ri chetlatish bo‘ldi, «Brentford»da tiklanish uchun kunlar ko‘proq edi»",
     "🗣 Iraola: «Chelsi» bilan o‘yinda har bir ochko uchun kurashish kerak",
     "📝 Plettenberg «Liverpul» Arauxoni «Barselona»dan sotib olish bo‘yicha qaror qabul qilgan-qilmaganini ma'lum qildi",
-    "🎙 Jeymi Karrager Pochettinoni «Manchester Yunayted» tarkibini tanlagani uchun tanqid qildi"
+    "🎙 Jeymi Karrager Pochettinoni «Manchester Yunayted» tarkibini tanlagani uchun tanqid qildi",
+    "⚽️ Angliya chempionati. «Chelsi» «Liverpul»ga qarshi, «MYu» «Koventri»ni qabul qiladi, «Man Siti» «Brentford» mehmoni bo‘ladi, «Tottenxem» va «Arsenal» yakshanba kuni o‘ynaydi",
+    "⏰ «Chelsi» — «Liverpul»: APL 14-tur o‘yini soat nechada boshlanadi va translyatsiyani qayerda tomosha qilish mumkin"
   ],
-  "queue": [],
-  "gemini_next": 1796450479.6134565
+  "queue": [
+    {
+      "title": "⏰ «Chelsi» — «Liverpul»: APL 14-tur o‘yini soat nechada boshlanadi va translyatsiyani qayerda tomosha qilish mumkin",
+      "body": "Bugun, 5-dekabr kuni Angliya Premyer-ligasining 14-turi doirasida «Chelsi» va «Liverpul» jamoalari to‘qnash kelishadi. Uchrashuv Londondagi «Stemford Bridj» stadionida bo‘lib o‘tadi. Bosh hakam — Saymon Xuper. Bahs Toshkent vaqti bilan 17:30 da start oladi.\n\n13 turdan so‘ng «ko‘klar» 19 ochko jamg‘argan holda turnir jadvalining 9-pog‘onasida bormoqda. «Qizillar» hisobida esa 25 ochko bor va ular 3-o‘rinni egallab turishibdi.\n\nKeyingi turda, 12-dekabr kuni «Chelsi» «Manchester Siti» bilan, «Liverpul» esa «Lids Yunayted» bilan bahslashadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/d/w/chelsi-liverpul-vo-skolko-nachalo-matcha-14-go-tura-apl-gde-smotret-translyaciyu_1796401538253441829.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726298-chelsi-liverpul-vo-skolko-nachalo-matcha-14-go-tura-apl-2026-2027-gde-smotret-pryamuyu-translyaciyu.html"
+    }
+  ],
+  "gemini_next": 1796455263.6844225
 }
