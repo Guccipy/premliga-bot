@@ -147,7 +147,12 @@
       14912,
       14914,
       14915,
-      14917
+      14917,
+      14916,
+      14918,
+      14919,
+      14920,
+      14922
     ],
     "sportsru": [
       1117451981,
@@ -237,7 +242,9 @@
       1117458306,
       1117458353,
       1117458378,
-      1117458389
+      1117458389,
+      1117458421,
+      1117458428
     ],
     "championat": [
       6718334,
@@ -325,15 +332,11 @@
       6726974,
       6726976,
       6727052,
-      6727070
+      6727070,
+      6727080
     ]
   },
   "recent_titles": [
-    "📝 «Liverpul» 19 yoshli Nyoni bilan shartnomani uzaytirdi — yangi bitim 2032 yilgacha mo‘ljallangan",
-    "🗣 «Tottenxem» murabbiyi De Zerbi «Fulxem» bilan o‘yindagi uchta almashtirishni tushuntirdi",
-    "💼 Pochettino «Manchester Yunayted» qishda sotadigan uchta futbolchini aniqladi — Daily Mail",
-    "📊 Opta superkompyuteri «Manchester Yunayted»ning APLdan tushib ketish imkoniyatlarini baholadi",
-    "🗣 Andoni Iraola Djo Gomesni qo‘llab-quvvatladi va himoyachi «Liverpul»da imkoniyatga ega bo‘lishiga ishonadi",
     "🎯 «Manchester Yunayted» Bruno Fernandes bilan bog‘liq noaniqlik fonida Niko Pasga qiziqishni kuchaytirmoqda",
     "🗣 Levi Kolvill «Chelsi» himoya markazidagi debyutidan so‘ng Kaysedoni maqtadi",
     "🗣 Pochettino Mbemo va Kunya «MYu»ning «Nyukasl»ga qarshi o‘yinida nega zaxirada qolganini tushuntirdi",
@@ -388,8 +391,42 @@
     "🗣 Alan Shirer: «Londonliklarning himoyada qanchalik bo‘sh o‘ynashini hisobga olsak, «Liverpul» «Chelsi»ni yengadi. Men ularning ishonchliligiga hali ham amin emasman»",
     "🗣 Alonso iste'fo haqidagi mish-mishlar borasida: «Bu haqda amaldagidan ko‘ra gazetalarda ko‘proq yozishmoqda. Ichimizda hafsalasizlik va g‘azab to‘planib qolgandi, irodali g‘alaba his-tuyg‘ularni chiqarishga imkon berdi»",
     "🛡 Pochettino APLda qolish uchun YeCHLda «MYu» yetakchilarini asraydi — The Touchline",
-    "🎯 «Liverpul» futbolchisi Gravenberx «RB Leypsig»ning transfer nishoniga aylandi — Plettenberg"
+    "🎯 «Liverpul» futbolchisi Gravenberx «RB Leypsig»ning transfer nishoniga aylandi — Plettenberg",
+    "🎯 «Manchester Yunayted» Archi Braunni sotib olishga qiziqish bildirmoqda",
+    "⚠️ «Chelsi» uchun «Liverpul»ga qarshi bo‘lajak uchrashuvdagi uchta asosiy xavf",
+    "📋 «Chelsi» — «Liverpul»: taxminiy boshlang‘ich tarkiblar",
+    "🛑 Rayan Gravenberx «Chelsi»ga transfer borasida qaror qabul qildi",
+    "⚽️ «Manchester Siti» APL 14-turida «Brentford» bilan o‘ynaydi. O‘yin ertasi kuni Toshkent vaqti bilan 01:00 da boshlanadi"
   ],
-  "queue": [],
-  "gemini_next": 1796464343.5616066
+  "queue": [
+    {
+      "title": "⚠️ «Chelsi» uchun «Liverpul»ga qarshi bo‘lajak uchrashuvdagi uchta asosiy xavf",
+      "body": "Bo‘lajak o‘yinda «Chelsi» o‘zgacha sinovga duch keladi. Xabi Alonso jamoasi jismonan kuchli forvardlarga qarshi qiynalayotgan bo‘lsa, «Liverpul» tezlik va harakatchanlik orqali muammo tug‘dirishi mumkin.\n\nAsosiy uch xavf:\n1. Qanotlar tezligi: Bredli Barkolya, Daniel Munyos va Rio Ngumoa raqib himoyasini cho‘zib, bo‘sh zonalardan unumli foydalanishadi.\n2. Florian Virts: joriy mavsumda 5 ta assist qayd etgan nemis futbolchisi himoya va yarimhimoya chiziqlari orasida erkin harakatlanadi.\n3. Aleksander Isak: shvetsiyalik hujumchi tezlik, jismoniy baquvvatlik va to‘psiz ajoyib ochilishni o‘zida mujassam etgan.",
+      "image": "https://britball.net/_nw/149/27238874.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tri_glavnye_ugrozy_dlja_chelsi_v_predstojashhem_matche_protiv_liverpulja/2026-12-05-14918"
+    },
+    {
+      "title": "📋 «Chelsi» — «Liverpul»: taxminiy boshlang‘ich tarkiblar",
+      "body": "5-dekabr kuni «Chelsi» APLning 14-turi doirasida «Liverpul»ni qabul qiladi.\n\n«Chelsi»ning taxminiy tarkibi: Martines — Achimpong, Kaysedo, Kolvill, Chavarriya — Xenderson, Laviya — Palmer, Rodjers, Netu — Emega. Xabi Alonso Joao Pedro, Anselmino, Xato, Lakrua, Jeyms va Gittens xizmatlaridan foydalana olmaydi.\n\n«Liverpul»ning taxminiy tarkibi: Alisson — Arauxo, Jake, van Deyk, Kerkez — Soboslai, Mak Allister — Barkolya, Virts, Ngumoa — Isak. Gakpo va Gravenberxning maydonga tushishi so‘roq ostida, Ekitike esa tiklanishda davom etmoqda.",
+      "image": "https://britball.net/_nw/149/84620426.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_liverpul_prognoziruemye_startovye_sostavy/2026-12-05-14919"
+    },
+    {
+      "title": "🛑 Rayan Gravenberx «Chelsi»ga transfer borasida qaror qabul qildi",
+      "body": "«Liverpul» yarimhimoyachisi Rayan Gravenberx «Chelsi»ning qiziqishiga qaramay, jamoasini tark etish niyatida emas.\n\nJurnalist Florian Plettenbergning xabar berishicha, yozda mersisaydliklar bilan yangi uzoq muddatli shartnoma imzolagan niderlandiyalik futbolchi ketishni rejalashtirmayapti. U boshqa klublar bilan muzokara olib bormayapti va bor e'tiborini «Liverpul»ga qaratgan.\n\n«Everton»ning sobiq bosh direktori Kit Uayness esa klub murabbiy almashgani bois Gravenberxni sotish haqida o‘ylashi va uni yanvarda yoki yozda Bundesligaga qo‘yib yuborishi mumkinligini ta'kidladi.",
+      "image": "https://britball.net/_nw/149/21988714.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/rajan_gravenberkh_prinjal_reshenie_o_transfere_v_chelsi/2026-12-05-14922"
+    },
+    {
+      "title": "⚽️ «Manchester Siti» APL 14-turida «Brentford» bilan o‘ynaydi. O‘yin ertasi kuni Toshkent vaqti bilan 01:00 da boshlanadi",
+      "body": "«Manchester Siti» APLning 14-turida «Brentford»ga qarshi safarda maydonga tushadi.\n\nUchrashuv Londondagi «Gtech Community» stadionida bo‘lib o‘tadi. Bahs ertasi kuni Toshkent vaqti bilan 01:00 da start oladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/842/1/share/b1cd46_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458421-manchester-siti-sygraet-s-brentfordom-v-14-m-ture-apl-nachalo-matcha-v.html"
+    }
+  ],
+  "gemini_next": 1796467007.8992574
 }
