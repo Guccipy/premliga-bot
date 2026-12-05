@@ -175,7 +175,12 @@
       14941,
       14942,
       14943,
-      14944
+      14944,
+      14945,
+      14946,
+      14947,
+      14948,
+      14949
     ],
     "sportsru": [
       1117451981,
@@ -290,7 +295,10 @@
       1117458940,
       1117458950,
       1117458984,
-      1117458985
+      1117458985,
+      1117459017,
+      1117459035,
+      1117459072
     ],
     "championat": [
       6718334,
@@ -398,12 +406,11 @@
       6727694,
       6727704,
       6727702,
-      6727724
+      6727724,
+      6727740
     ]
   },
   "recent_titles": [
-    "🗣 Garet Sautgeyt «Manchester Yunayted»ning transfer siyosatini tanqid qildi",
-    "🎯 «Chelsi» va «Tottenxem» «Portu» hujumchisi uchun kurash olib borishi mumkin — TEAMtalk",
     "🗣 «Bornmut» hujumchisi Rayan: «Bolaligimdan «Real»ga o‘tishni orzu qilaman»",
     "💻 Superkompyuter «Chelsi» — «Liverpul» uchrashuvi favoritini aytdi",
     "⏳ APL so‘nggi pallada «Manchester Siti» ishi bo‘yicha hujjatlarni e'lon qilishni qoldirdi",
@@ -461,8 +468,18 @@
     "👀 «Latsio» va «Napoli» «Chelsi» yarimhimoyachisi Valentin Barkoga qiziqmoqda",
     "🗣 Brunu «MYu» muxlislarining noroziligi haqida: «Aytadigan gapim yo‘q. Men bu yerga o‘yinga e’tibor qaratish uchun kelganman. «Koventri»dan uzr so‘raymiz»",
     "🗣 «Liverpul» bosh murabbiyi Barkolya chetlatilganidan so‘ng hakamlarning izchillik yo‘qligini tanqid qildi",
-    "⚽️ «Aston Villa» APL doirasida «Kristal Pelas» bilan o‘yinda 0:3 hisobidan qaytdi"
+    "⚽️ «Aston Villa» APL doirasida «Kristal Pelas» bilan o‘yinda 0:3 hisobidan qaytdi",
+    "🗣 Pochettino «MYu» muxlislarining «Koventri» bilan o‘yin oldidan noroziliklari haqida: «Ikkala jamoa uchun ham eng yaxshi vaziyat emas. Hozir bor e'tiborimizni qaratganmiz, shu yerdamiz va maydonga tushishga tayyormiz»",
+    "🤕 Yoro «Koventri»ga qarshi o‘yinda jarohat oldi. «MYu» himoyachisi 4-daqiqada almashtirildi"
   ],
-  "queue": [],
-  "gemini_next": 1796493418.29755
+  "queue": [
+    {
+      "title": "🤕 Yoro «Koventri»ga qarshi o‘yinda jarohat oldi. «MYu» himoyachisi 4-daqiqada almashtirildi",
+      "body": "«Manchester Yunayted» himoyachisi Leni Yoro APL 14-turidan o‘rin olgan «Koventri»ga qarshi uchrashuvning ilk daqiqalaridayoq jarohat olib, maydonni tark etishga majbur bo‘ldi.\n\nO‘yinning 2-daqiqasida yosh himoyachi pasni qabul qilib olayotganda toyib ketdi. Natijada u sonining orqa mushagidan jarohat olib, uchrashuvni davom ettira olmadi.\n\nYoro 4-daqiqadayoq almashtirildi va uning o‘rniga maydonga Matteys de Ligt tushirildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/907/2/share/395077_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459072-joro-poluchil-travmu-v-matche-s-koventri-zashhitnika-myu-zamenili-na-4.html"
+    }
+  ],
+  "gemini_next": 1796496124.822616
 }
