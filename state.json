@@ -131,7 +131,8 @@
       14896,
       14897,
       14898,
-      14899
+      14899,
+      14887
     ],
     "sportsru": [
       1117451981,
@@ -299,7 +300,6 @@
     ]
   },
   "recent_titles": [
-    "🚫 «Liverpul» Lyuis Xoll transferidan voz kechdi va yanvardagi rejalarni o‘zgartirdi",
     "⚠️ Xavfsiz to‘p nazorati: «Arsenal» bilan o o‘yin oldidan «Tottenxem»ning xavotirli ko‘rsatkichlari",
     "🎖 Fabregas APL Shon-sharaf zaliga kiritildi. «Arsenal» va «Chelsi» sobiq yarimhimoyachisi — ikki karra Angliya chempioni va ligada assistentlar orasida uchinchi",
     "⚽️ Messi, Buffon, Kellini, Runi, Aguero va boshqalar Tevesning xayrlashuv o‘yinida qatnashadi, Ronaldu esa yo‘q",
@@ -358,8 +358,9 @@
     "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk",
     "🗣 Pochettino «MYu» haqida: «Omadni haqli ravishda qo‘lga kiritishga yaqinmiz. Mas'uliyatni his qilyapmiz, lekin kontekstni hisobga olish kerak: «Liverpul» bilan noto‘g‘ri chetlatish bo‘ldi, «Brentford»da tiklanish uchun kunlar ko‘proq edi»",
     "🗣 Iraola: «Chelsi» bilan o‘yinda har bir ochko uchun kurashish kerak",
-    "📝 Plettenberg «Liverpul» Arauxoni «Barselona»dan sotib olish bo‘yicha qaror qabul qilgan-qilmaganini ma'lum qildi"
+    "📝 Plettenberg «Liverpul» Arauxoni «Barselona»dan sotib olish bo‘yicha qaror qabul qilgan-qilmaganini ma'lum qildi",
+    "🎙 Jeymi Karrager Pochettinoni «Manchester Yunayted» tarkibini tanlagani uchun tanqid qildi"
   ],
   "queue": [],
-  "gemini_next": 1796445640.4366686
+  "gemini_next": 1796450479.6134565
 }
