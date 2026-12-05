@@ -159,7 +159,10 @@
       14923,
       14924,
       14926,
-      14927
+      14927,
+      14928,
+      14929,
+      14930
     ],
     "sportsru": [
       1117451981,
@@ -254,7 +257,8 @@
       1117458428,
       1117458470,
       1117458482,
-      1117458523
+      1117458523,
+      1117458630
     ],
     "championat": [
       6718334,
@@ -347,14 +351,13 @@
       6727126,
       6726930,
       6727086,
-      6727186
+      6727186,
+      6727280,
+      6727310,
+      6727332
     ]
   },
   "recent_titles": [
-    "🎯 «Stok Siti» Maks Doumanni ijaraga olish uchun asosiy nomzodlardan biriga aylandi",
-    "🏆 Buaddi — «Man Siti»ning noyabr oyidagi eng yaxshi futbolchisi. Yarimhimoyachi 5 ta o‘yinda 1+1 natija ko‘rsatdi",
-    "🎯 «Manchester Yunayted» «Fenerbaxche» himoyachisini nishonga oldi — Xamzaoglu",
-    "🗣 Palmer va Rodjers muvaffaqiyatsiz o‘yinlar fonida Alonsoning qo‘llab-quvvatloviga ega bo‘lishdi",
     "⚡️ Sherkining «Manchester Siti» qaydnomasidan chiqarib tashlanishi sababi ma'lum bo‘ldi",
     "📊 «Manchester Yunayted» so‘rovda qatnashgan muxlislarining 82 foizi «Old Trafford»dan ko‘chib o‘tishga qarshi chiqdi",
     "🗣 La Liga prezidenti yana «Manchester Siti»ga qarshi ayblovlar bilan chiqdi",
@@ -410,8 +413,34 @@
     "📉 Bir-birini tushunmayotgan himoyachilar: Maurisio Pochettino qanday qilib «Manchester Yunayted» inqirozini chuqurlashtirmoqda",
     "🗣 Rednapp Lempard haqida: «Men endi «Koventri» muxlisiman, Frenk ularni APLda saqlab qoladi deb umid qilaman. O‘ylaymanki, unga top-murabbiy bo‘lish yozilgan, uning mehnatsevarligi aqlbovar qilmas darajada»",
     "📋 «Chelsi» — «Liverpul»: APL 14-tur o‘yini uchun boshlang‘ich tarkiblar",
-    "💰 «MYu» qishda 100 million yevro sarflay oladi, klub yetti nafar futbolchiga qiziqmoqda — AS"
+    "💰 «MYu» qishda 100 million yevro sarflay oladi, klub yetti nafar futbolchiga qiziqmoqda — AS",
+    "🗣 «Manchester Yunayted» inqirozi, Koul Palmerning kelajagi va «Manchester Siti»ga qarshi sanksiyalar: muxlislar fikri",
+    "💼 «Manchester Yunayted» yanvarda ikki rahbarning vakolatlarini kengaytiradi",
+    "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yin oldidan Karringtonda norozilik bildirmoqda",
+    "👀 «Tottenxem», «Monako» va yana ikki klub «Rusenborg» hujumchisi Shyaxani kuzatmoqda — Konur"
   ],
-  "queue": [],
-  "gemini_next": 1796474527.6920693
+  "queue": [
+    {
+      "title": "💼 «Manchester Yunayted» yanvarda ikki rahbarning vakolatlarini kengaytiradi",
+      "body": "«Manchester Yunayted» qishki transfer oynasida ikki rahbariga qo‘shimcha vakolatlar berishga tayyor, deb xabar bermoqda Manchester Evening News. Bu yaqinda o‘z lavozimini tark etgan sport direktori Jeyson Uilkosning o‘rniga yangi mutaxassis qidirilayotgan paytda yuz bermoqda.\n\nKlubda yangi shartnoma imzolagan seleksiya direktori Kristofer Vivell yanvarda muhimroq rol o‘ynaydi. Shuningdek, futbol muzokaralari bo‘yicha direktor Mett Xargrivz ham transferlarda faolroq ishtirok etadi.\n\nBosh murabbiy Maurisio Pochettino Uilkosning ketishini qo‘llab-quvvatlagandi. Bo‘shab qolgan sport direktori lavozimiga Pol Mitchell, Lourens Styuart va Tyagu Pintu kabi nomzodlar ko‘rib chiqilmoqda.",
+      "image": "https://britball.net/_nw/149/42279422.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_rasshirit_polnomochija_dvukh_rukovoditelej_v_janvare/2026-12-05-14929"
+    },
+    {
+      "title": "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yin oldidan Karringtonda norozilik bildirmoqda",
+      "body": "«Manchester Yunayted» muxlislari «Koventri»ga qarshi uchrashuv oldidan Karringtondagi mashg‘ulot bazasi oldida to‘planishdi. Jurnalist Semyuel Lakxyorstning xabar berishicha, aksiyadan maqsad — futbolchilar va xodimlarning «Old Trafford»ga yo‘l olishiga to‘sqinlik qilishdir.\n\nBazadagi keskin vaziyat tufayli politsiya xodimlari navbatchilik qilmoqda. Muxlislar jamoaning APL doirasidagi muhim bahsga jo‘nab ketishiga yo‘l qo‘ymaslik niyatida.\n\nShunga o‘xshash norozilik aksiyasi 29-noyabr yakshanba kuni ham Karrington bazasi oldida bo‘lib o‘tgan edi.",
+      "image": "https://britball.net/_nw/149/11581017.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bolelshhiki_manchester_junajted_protestujut_u_karringtona_pered_matchem_s_koventri/2026-12-05-14930"
+    },
+    {
+      "title": "👀 «Tottenxem», «Monako» va yana ikki klub «Rusenborg» hujumchisi Shyaxani kuzatmoqda — Konur",
+      "body": "Norvegiyaning «Rusenborg» klubi yosh hujumchisi Amin Shyaxa Yevropaning bir qator klublari e'tiborini tortishda davom etmoqda. Bu haqda jurnalist Ekrem Konur xabar berdi.\n\nManbaga ko‘ra, iste'dodli forvardni «Monako» va «Renn», shuningdek, Angliyaning «Tottenxem» hamda «Everton» klublari diqqat bilan kuzatmoqda.\n\n«Rusenborg» futbolchini 15–20 million yevroga baholamoqda. Norvegiya klubi hujumchi bilan xayrlashishga shoshilmayapti, biroq unga bo‘lgan qiziqish ortib borayotgani sababli Shyaxaning kelajagi transfer oynasida dolzarb mavzulardan biri bo‘lib qoladi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/a/tottenhem-monako-i-eschyo-dva-kluba-sledyat-za-napadayuschim-rusenborga-shyahoj-konur_1796474427347358293.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727310-tottenhem-monako-i-eschyo-dva-kluba-sledyat-za-napadayuschim-rusenborga-shiahoj-konur.html"
+    }
+  ],
+  "gemini_next": 1796479228.1386611
 }
