@@ -144,7 +144,10 @@
       14909,
       14910,
       14911,
-      14912
+      14912,
+      14914,
+      14915,
+      14917
     ],
     "sportsru": [
       1117451981,
@@ -231,7 +234,10 @@
       1117458195,
       1117458265,
       1117458272,
-      1117458306
+      1117458306,
+      1117458353,
+      1117458378,
+      1117458389
     ],
     "championat": [
       6718334,
@@ -317,18 +323,12 @@
       6726934,
       6726960,
       6726974,
-      6726976
+      6726976,
+      6727052,
+      6727070
     ]
   },
   "recent_titles": [
-    "🗣 Mareska Fernandes haqida: «O‘yinchiga uning uchun qancha to‘langaniga qarab baho berish noto‘g‘ri. Entsoning «Arsenal» bilan o‘yinda to‘psiz harakati aqlbovar qilmas edi, u qanchalik yaxshi ekanini ko‘rsatmoqda»",
-    "🗣 Xiddink «Oltin to‘p» haqida: «Keynda soxta yulduzlik odatlari yo‘q — bu menga juda yoqadi. Yamal va Mbappega o‘zlari haqida bunday gapirish yaramaydi. Sening vazifang — o‘ynash»",
-    "⚡️ Bir nechta klub Abrahamni «Aston Villa»dan ijaraga olishdan manfaatdor — Skira",
-    "🗣 «Menga joy bo‘shatib beradi». Tyukavin Xoland bilan raqobatlashish uchun «Man Siti»ga borishi mumkinligi haqida javob berdi",
-    "🇧🇪 Radja Nainggolan nima uchun «Chelsi»ga o‘tishdan rad etganini tushuntirdi",
-    "💡 «Barselona»ga Eli Junior Krupini sotib olish tavsiya etildi",
-    "⚽️ «Arsenal»ning yosh hujumchilari o‘nta o‘yinda 11 ta gol urishdi",
-    "🇩🇪 «Bavariya» va Ngumoha yozda 5 yillik shartnomani kelishib olishgandi: Myunxenliklar vinger bilan shartnoma imzolamoqchi",
     "📝 «Liverpul» 19 yoshli Nyoni bilan shartnomani uzaytirdi — yangi bitim 2032 yilgacha mo‘ljallangan",
     "🗣 «Tottenxem» murabbiyi De Zerbi «Fulxem» bilan o‘yindagi uchta almashtirishni tushuntirdi",
     "💼 Pochettino «Manchester Yunayted» qishda sotadigan uchta futbolchini aniqladi — Daily Mail",
@@ -380,8 +380,66 @@
     "⏳ Maurisio Pochettino Benyamin Sheshkoning safga qaytishini intiqlik bilan kutmoqda",
     "🗣 Garet Sautgeyt «Manchester Yunayted»ning transfer siyosatini tanqid qildi",
     "🎯 «Chelsi» va «Tottenxem» «Portu» hujumchisi uchun kurash olib borishi mumkin — TEAMtalk",
-    "🗣 «Bornmut» hujumchisi Rayan: «Bolaligimdan «Real»ga o‘tishni orzu qilaman»"
+    "🗣 «Bornmut» hujumchisi Rayan: «Bolaligimdan «Real»ga o‘tishni orzu qilaman»",
+    "💻 Superkompyuter «Chelsi» — «Liverpul» uchrashuvi favoritini aytdi",
+    "⏳ APL so‘nggi pallada «Manchester Siti» ishi bo‘yicha hujjatlarni e'lon qilishni qoldirdi",
+    "🔄 Roberto De Dzerbi «Arsenal» bilan derbi oldidan «Tottenxem» tarkibiga kiritishi kerak bo‘lgan uchta o‘zgarish",
+    "⚽️ «Manchester Yunayted» APL 14-turida «Koventri» bilan o‘ynaydi. O‘yin Toshkent vaqti bilan 20:00 da boshlanadi",
+    "🗣 Alan Shirer: «Londonliklarning himoyada qanchalik bo‘sh o‘ynashini hisobga olsak, «Liverpul» «Chelsi»ni yengadi. Men ularning ishonchliligiga hali ham amin emasman»",
+    "🗣 Alonso iste'fo haqidagi mish-mishlar borasida: «Bu haqda amaldagidan ko‘ra gazetalarda ko‘proq yozishmoqda. Ichimizda hafsalasizlik va g‘azab to‘planib qolgandi, irodali g‘alaba his-tuyg‘ularni chiqarishga imkon berdi»",
+    "🛡 Pochettino APLda qolish uchun YeCHLda «MYu» yetakchilarini asraydi — The Touchline",
+    "🎯 «Liverpul» futbolchisi Gravenberx «RB Leypsig»ning transfer nishoniga aylandi — Plettenberg"
   ],
-  "queue": [],
-  "gemini_next": 1796461626.4652543
+  "queue": [
+    {
+      "title": "⏳ APL so‘nggi pallada «Manchester Siti» ishi bo‘yicha hujjatlarni e'lon qilishni qoldirdi",
+      "body": "Angliya Premyer-ligasi payshanba kuni «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha barcha hujjatlar to‘plamini e'lon qilmoqchi edi, biroq so‘nggi pallada bu jarayon kechiktirildi.\n\nJurnalist Sem Lining ma'lum qilishicha, APL 40 sahifali yakuniy xulosa hamda qaror asoslangan minglab sahifali hujjatlarni Toshkent vaqti bilan 20:00 da ommaga taqdim etishi kerak bo‘lgan. Ammo kutilmaganda jarayon to‘xtatilib, hujjatlarni chop etish ortga surilgan.\n\nQaror nima sababdan qoldirilgani va yangi muddatlar qachonga belgilangani hozircha noma'lum.",
+      "image": "https://britball.net/_nw/149/56242124.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/apl_v_poslednij_moment_otlozhila_publikaciju_dokumentov_po_delu_manchester_siti/2026-12-05-14915"
+    },
+    {
+      "title": "🔄 Roberto De Dzerbi «Arsenal» bilan derbi oldidan «Tottenxem» tarkibiga kiritishi kerak bo‘lgan uchta o‘zgarish",
+      "body": "«Tottenxem» «Fulxem» bilan durangdan (1:1) so‘ng «Arsenal»ga qarshi bo‘ladigan Shimoliy London derbisiga tayyorgarlik ko‘rmoqda. Roberto De Dzerbi jamoasiga g‘alaba qozonish uchun tarkibda uchta asosiy o‘zgarishni amalga oshirish tavsiya etiladi.\n\nBirinchidan, chap qanot himoyasida tajribali Endi Robertson Destini Udodji o‘rniga tushishi lozim. Ikkinchidan, maydon markaziga kreativlik yetishmayotgani sababli, Jeyms Meddison asosiy tarkibga qaytishi shart — u boshlagan barcha 4 o‘yinda jamoa g‘alaba qozongan.\n\nShuningdek, markaziy hujumda Marmush o‘rniga Dominik Solankeni tushirish, misrlik forvardni esa chap qanotga ko‘chirish taklif qilinmoqda.",
+      "image": "https://britball.net/_nw/149/42315206.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tri_izmenenija_kotorye_roberto_de_dzerbi_dolzhen_vnesti_v_sostav_tottenkhehma_pered_derbi_s_arsenalom/2026-12-05-14917"
+    },
+    {
+      "title": "⚽️ «Manchester Yunayted» APL 14-turida «Koventri» bilan o‘ynaydi. O‘yin Toshkent vaqti bilan 20:00 da boshlanadi",
+      "body": "Bugun «Manchester Yunayted» Angliya Premyer-ligasining 14-turi doirasida o‘z maydonida «Koventri» jamoasini qabul qiladi.\n\nUchrashuv Manchester shahridagi «Old Trafford» stadionida bo‘lib o‘tadi. Bahs Toshkent vaqti bilan soat 20:00 da start oladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/835/3/share/ae2681_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458353-manchester-yunajted-sygraet-s-koventri-v-14-m-ture-apl-nachalo-matcha-.html"
+    },
+    {
+      "title": "🗣 Alan Shirer: «Londonliklarning himoyada qanchalik bo‘sh o‘ynashini hisobga olsak, «Liverpul» «Chelsi»ni yengadi. Men ularning ishonchliligiga hali ham amin emasman»",
+      "body": "Angliya terma jamoasining sobiq hujumchisi Alan Shirer APL 14-turi doirasida «Liverpul» safarda «Chelsi» ustidan g‘alaba qozonishini taxmin qildi. Uchrashuv bugun Toshkent vaqti bilan 17:30 da start oladi.\n\n«Chorshanba oqshomidagi g‘alaba Xabi Alonso uchun juda muhim edi, ammo «Chelsi»ning himoyadagi o‘yini meni hali ham ishontira olmayapti. Mersisaydliklarning yuqori darajadagi hujum chizig‘i va londonliklarning himoyadagi zaifligini inobatga olsak, «Liverpul» g‘alaba qozonadi deb hisoblayman», — dedi Shirer.\n\nShuningdek, Shirer joriy mavsumda APLdagi umumiy o‘yin saviyasi unchalik yuqori emasligini qayd etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/837/8/share/4e9d62_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458378-alan-shirer-liverpul-okazhetsya-silnee-chelsi-uchityvaya-kak-slabo-lon.html"
+    },
+    {
+      "title": "🗣 Alonso iste'fo haqidagi mish-mishlar borasida: «Bu haqda amaldagidan ko‘ra gazetalarda ko‘proq yozishmoqda. Ichimizda hafsalasizlik va g‘azab to‘planib qolgandi, irodali g‘alaba his-tuyg‘ularni chiqarishga imkon berdi»",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso o‘zining ehtimoliy iste'fosi haqidagi mish-mishlarga munosabat bildirdi. Hozirda londonliklar 13 turdan so‘ng 19 ochko bilan turnir jadvalida 9-o‘rinni egallab turibdi.\n\n«Bu haqda haqiqatda aytilayotganidan ko‘ra gazetalarda ko‘proq yozishmoqda. Vaqt hammasini ko‘rsatadi. «Kristal Pelas» ustidan qozonilgan g‘alaba juda muhim edi, chunki ichimizda alam va g‘azab to‘planib qolgandi. Ushbu irodali g‘alaba barcha his-tuyg‘ularni tashqariga chiqarishga yordam berdi. Muxlislar ham xuddi shunday holatda edi. Endi bu energiyani to‘g‘ri yo‘naltirish lozim», — dedi Alonso.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/838/9/share/2e76a5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458389-alonso-ob-uvolnenii-ob-etom-bolshe-pishut-chem-govoryat-v-dejstvitelno.html"
+    },
+    {
+      "title": "🛡 Pochettino APLda qolish uchun YeCHLda «MYu» yetakchilarini asraydi — The Touchline",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Chempionlar ligasi o‘yinlarida jamoaning asosiy yetakchilariga dam berishni rejalashtirmoqda.\n\nKlubning APLdagi kelajagi xavf ostida qolganligi sababli elitada o‘rnini saqlab qolish «qizil iblislar» uchun bosh ustuvor vazifaga aylandi va murabbiylar shtabi ortiqcha tavakkal qilmoqchi emas.\n\n«MYu» 13 turdan keyin 8 ochko bilan APL turnir jadvalida 19-o‘rinni egallab turibdi va qutqaruvchi 17-pog‘onadan 4 ochko ortda bormoqda. Chempionlar ligasining umumiy bosqichida esa manchesterliklar 5 turdan so‘ng 7 ochko bilan 19-o‘rinda joylashgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/n/r/pochettino-poberezhyot-liderov-myu-v-lch-radi-sohraneniya-propiski-v-apl-the-touchline_1796459136291556094.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727052-pochettino-poberezhyot-liderov-myu-v-lch-radi-sohraneniya-propiski-v-apl-the-touchline.html"
+    },
+    {
+      "title": "🎯 «Liverpul» futbolchisi Gravenberx «RB Leypsig»ning transfer nishoniga aylandi — Plettenberg",
+      "body": "«RB Leypsig» «Liverpul» yarimhimoyachisi Rayan Gravenberx xizmatlariga qiziqish bildirmoqda. Shuningdek, 24 yoshli niderlandiyalik futbolchini yana bir nechta klublar kuzatib bormoqda.\n\nBiroq Gravenberx jamoasini o‘zgartirish niyatida emas va uning bor e'tibori «Liverpul»ga qaratilgan.\n\nJoriy mavsumda yarimhimoyachi barcha musobaqalarda 12 ta uchrashuvda maydonga tushib, bitta golli uzatmaga mualliflik qildi. Uning mersisaydliklar bilan amaldagi shartnomasi 2032-yilning yoziga qadar mo‘ljallangan. Futbolchining bozor qiymati 75 million yevroga baholanmoqda.",
+      "image": "https://img.championat.com/s/1200x630/news/big/f/t/igrok-liverpulya-gravenberh-stal-transfernoj-celyu-rb-lejpcig-plettenberg_1796461500479096815.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727070-igrok-liverpulya-gravenberh-stal-transfernoj-celyu-rb-lejpcig-plettenberg.html"
+    }
+  ],
+  "gemini_next": 1796464343.5616066
 }
