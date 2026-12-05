@@ -180,7 +180,10 @@
       14946,
       14947,
       14948,
-      14949
+      14949,
+      14950,
+      14951,
+      14952
     ],
     "sportsru": [
       1117451981,
@@ -298,7 +301,10 @@
       1117458985,
       1117459017,
       1117459035,
-      1117459072
+      1117459072,
+      1117459096,
+      1117459097,
+      1117459117
     ],
     "championat": [
       6718334,
@@ -407,16 +413,12 @@
       6727704,
       6727702,
       6727724,
-      6727740
+      6727740,
+      6727844,
+      6727858
     ]
   },
   "recent_titles": [
-    "🗣 «Bornmut» hujumchisi Rayan: «Bolaligimdan «Real»ga o‘tishni orzu qilaman»",
-    "💻 Superkompyuter «Chelsi» — «Liverpul» uchrashuvi favoritini aytdi",
-    "⏳ APL so‘nggi pallada «Manchester Siti» ishi bo‘yicha hujjatlarni e'lon qilishni qoldirdi",
-    "🔄 Roberto De Dzerbi «Arsenal» bilan derbi oldidan «Tottenxem» tarkibiga kiritishi kerak bo‘lgan uchta o‘zgarish",
-    "⚽️ «Manchester Yunayted» APL 14-turida «Koventri» bilan o‘ynaydi. O‘yin Toshkent vaqti bilan 20:00 da boshlanadi",
-    "🗣 Alan Shirer: «Londonliklarning himoyada qanchalik bo‘sh o‘ynashini hisobga olsak, «Liverpul» «Chelsi»ni yengadi. Men ularning ishonchliligiga hali ham amin emasman»",
     "🗣 Alonso iste'fo haqidagi mish-mishlar borasida: «Bu haqda amaldagidan ko‘ra gazetalarda ko‘proq yozishmoqda. Ichimizda hafsalasizlik va g‘azab to‘planib qolgandi, irodali g‘alaba his-tuyg‘ularni chiqarishga imkon berdi»",
     "🛡 Pochettino APLda qolish uchun YeCHLda «MYu» yetakchilarini asraydi — The Touchline",
     "🎯 «Liverpul» futbolchisi Gravenberx «RB Leypsig»ning transfer nishoniga aylandi — Plettenberg",
@@ -470,8 +472,50 @@
     "🗣 «Liverpul» bosh murabbiyi Barkolya chetlatilganidan so‘ng hakamlarning izchillik yo‘qligini tanqid qildi",
     "⚽️ «Aston Villa» APL doirasida «Kristal Pelas» bilan o‘yinda 0:3 hisobidan qaytdi",
     "🗣 Pochettino «MYu» muxlislarining «Koventri» bilan o‘yin oldidan noroziliklari haqida: «Ikkala jamoa uchun ham eng yaxshi vaziyat emas. Hozir bor e'tiborimizni qaratganmiz, shu yerdamiz va maydonga tushishga tayyormiz»",
-    "🤕 Yoro «Koventri»ga qarshi o‘yinda jarohat oldi. «MYu» himoyachisi 4-daqiqada almashtirildi"
+    "🤕 Yoro «Koventri»ga qarshi o‘yinda jarohat oldi. «MYu» himoyachisi 4-daqiqada almashtirildi",
+    "⚽️ «Aston Villa» 0:3 dan qaytdi, «Xall» «Bornmut»ni yengdi, «Lids» «Ipsvich»dan ustun keldi",
+    "🗣 Xabi Alonso «Chelsi» «Liverpul» bilan o‘yinda penalti tepishi kerak edi deb hisoblaydi",
+    "👀 «Manchester Yunayted» va «Chelsi» Ilya Zabarniyga qiziqmoqda",
+    "⚽️ Kunya «Koventri» bilan o‘yinning 10-daqiqasiga qadar dubl qayd etdi — har ikki gol Brunu pasidan so‘ng. «MYu» hujumchisida bu mavsum 19 o‘yinda 6 ta gol bor",
+    "👕 «Koventri» «MYu» bilan o‘yin oldidan MINIBUS promokodi orqali futbolkalarni chegirma bilan sotdi. Mankunianliklar muxlislar noroziligi tufayli o‘yinga mikroavtobuslarda borishga uringan edi",
+    "🔴 «Man Yunayted» «Koventri Siti»ni yengib, Pochettino qo‘l ostida ilk g‘alabasini qo‘lga kiritdi"
   ],
-  "queue": [],
-  "gemini_next": 1796496124.822616
+  "queue": [
+    {
+      "title": "🗣 Xabi Alonso «Chelsi» «Liverpul» bilan o‘yinda penalti tepishi kerak edi deb hisoblaydi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso «Liverpul»ga qarshi o‘yinning birinchi bo‘limida jamoasiga kamida bitta penalti berilishi kerak edi deb hisoblaydi. U Milosh Kerkez to‘pni qo‘li bilan o‘ynaganini ko‘rganini va hakam 11 metrlik jarima zarbasi belgilashi lozim bo‘lganini ta'kidladi. Biroq VAR yetarli dalil topmadi.\n\nYana bir bahsli vaziyatda Virjil van Deyk Denni Uelbekka nisbatan qoidabuzarlik qilgan bo‘lishi mumkin edi. Alonso bu epizodni o‘zi ko‘rmaganini ma'lum qildi, VAR esa kontaktni yetarli emas deb topib, o‘yinni davom ettirish qarorini ma'qulladi.",
+      "image": "https://britball.net/_nw/149/41328674.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khabi_alonso_schitaet_chto_chelsi_dolzhen_byl_poluchit_penalti_v_matche_s_liverpulem/2026-12-05-14951"
+    },
+    {
+      "title": "👀 «Manchester Yunayted» va «Chelsi» Ilya Zabarniyga qiziqmoqda",
+      "body": "«Manchester Yunayted» va «Chelsi» yanvar oyidagi transfer oynasi oldidan «PSJ» markaziy himoyachisi Ilya Zabarniy bo‘yicha so‘rov yubordi. Har ikki klub ukrainalik futbolchini sotib olish imkoniyatlarini o‘rganmoqda.\n\nBiroq parijliklar Zabarniyni qishda qo‘yib yuborish niyatida emas. Futbolchining klub bilan shartnomasi 2030-yilning iyunigacha mo‘ljallangan bo‘lib, u so‘nggi haftalarda Luis Enrike qo‘l ostida muntazam o‘yin amaliyotiga ega bo‘lmoqda.",
+      "image": "https://britball.net/_nw/149/72964827.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_i_chelsi_interesujutsja_iljoj_zabarnym/2026-12-05-14952"
+    },
+    {
+      "title": "⚽️ Kunya «Koventri» bilan o‘yinning 10-daqiqasiga qadar dubl qayd etdi — har ikki gol Brunu pasidan so‘ng. «MYu» hujumchisida bu mavsum 19 o‘yinda 6 ta gol bor",
+      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya 5 ta o‘yindan iborat tanaffusdan so‘ng nihoyat gol urishga muvaffaq bo‘ldi.\n\nAPL 14-turi doirasida «Koventri»ga qarshi o‘yinda braziliyalik forvard 8 va 10-daqiqalarda raqib darvozasini ishg‘ol qildi. Har ikkala golda ham unga Brunu Fernandesh assistentlik qildi. Ushbu dubldan so‘ng Kunyaning mavsumdagi gollari soni 19 ta uchrashuvda 6 taga yetdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/909/7/share/c83309_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459097-kunya-sdelal-dubl-k-10-j-minute-matcha-s-koventri-oba-gola-s-pasa-brun.html"
+    },
+    {
+      "title": "👕 «Koventri» «MYu» bilan o‘yin oldidan MINIBUS promokodi orqali futbolkalarni chegirma bilan sotdi. Mankunianliklar muxlislar noroziligi tufayli o‘yinga mikroavtobuslarda borishga uringan edi",
+      "body": "«Koventri Siti» «Manchester Yunayted» muxlislarining norozilik namoyishlari ortidan maxsus reklama aksiyasini e'lon qilib, raqib ustidan hazillashdi.\n\n«MYu» klubi avtobusi bazada muxlislar tomonidan to‘sib qo‘yilgach, jamoa o‘yinchilari ikkita mikroavtobusda stadionga yetib olishga uringan, biroq fanatlar ularni ham quvib yetib yo‘lini to‘sgan edi. Ushbu voqealar fonida «Koventri» o‘yin boshlanishiga ikki soat qolganida o‘zining zaxira liboslariga MINIBUS promokodi orqali 30 foizlik chegirma e'lon qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/911/7/share/16b318_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459117-koventri-pered-nachalom-matcha-s-myu-prodaval-formu-so-skidkoj-po-prom.html"
+    },
+    {
+      "title": "🔴 «Man Yunayted» «Koventri Siti»ni yengib, Pochettino qo‘l ostida ilk g‘alabasini qo‘lga kiritdi",
+      "body": "Premyer-liganing 14-turida «Manchester Yunayted» o‘z maydonida «Koventri Siti» ustidan 3:1 hisobida g‘alaba qozondi. Bu jamoaning bosh murabbiy Maurisio Pochettino boshqaruvidagi dastlabki yutug‘i bo‘ldi.\n\n«Old Trafford»da kechgan bahsda Mateus Kunya 8 va 10-daqiqalarda dubl rasmiylashtirdi, Brunu Fernandesh esa 30-daqiqada hisobni 3:0 ko‘rinishiga keltirdi. Mehmonlarning yagona javob to‘pini 53-daqiqada penaltidan Jek Rudoni kiritdi.\n\nUshbu muvaffaqiyatdan keyin «qizil iblislar» 11 ochko bilan turnir jadvalida 18-o‘rinda bormoqda, «Koventri» esa 15 ochko bilan 14-pog‘onani band etgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/z/e/man-yunajted-oderzhal-pervuyu-pobedu-pod-rukovodstvom-pochettino-pereigrav-koventri-siti_17964954442058716924.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727844-man-yunajted-oderzhal-pervuyu-pobedu-pod-rukovodstvom-pochettino-pereigrav-koventri-siti.html"
+    }
+  ],
+  "gemini_next": 1796498808.120777
 }
