@@ -155,7 +155,11 @@
       14922,
       14913,
       14921,
-      14925
+      14925,
+      14923,
+      14924,
+      14926,
+      14927
     ],
     "sportsru": [
       1117451981,
@@ -249,7 +253,8 @@
       1117458421,
       1117458428,
       1117458470,
-      1117458482
+      1117458482,
+      1117458523
     ],
     "championat": [
       6718334,
@@ -339,17 +344,13 @@
       6727052,
       6727070,
       6727080,
-      6727126
+      6727126,
+      6726930,
+      6727086,
+      6727186
     ]
   },
   "recent_titles": [
-    "🗣 Pochettino «MYu» APLdan tushib ketishdan kafolatlanmaganini tan oldi: «Men realistman»",
-    "🏆 Emiliano Martines «Chelsi»ni jamoaga mavsum oxirida baho berishga chaqirdi",
-    "🩹 Jeymi Bayno-Gittens «Chelsi»ning «Liverpul»ga qarshi o‘yini oldidan safga qaytishi mumkin",
-    "🗣 Maurisio Pochettino «Manchester Yunayted»dagi omadsiz startdan so‘ng sabr-toqatli bo‘lishga chaqirdi",
-    "🗣 Xabi Alonso: ««Chelsi»ning natijalari yetarlicha yaxshi emas. Umid qilamanki, omadsiz yo‘lak ortda qoldi, ammo biz yangi chorlovlarga tayyormiz»",
-    "🗣 Alan Shirer: ««MYu» o‘z uyida «Koventri»ni mag‘lub etishiga ishonch bilan ayta olmayman va bu telbalik. Eng telbaligi: agar g‘alaba qozonishsa ham, baribir kuchsiz uchlikda qolishadi»",
-    "⚡️ Endrik yanvarda «Milan»ga o‘tishni xohlamoqda, «Real» bilan muzokaralar boshlanadi — Plettenberg",
     "🎯 «Stok Siti» Maks Doumanni ijaraga olish uchun asosiy nomzodlardan biriga aylandi",
     "🏆 Buaddi — «Man Siti»ning noyabr oyidagi eng yaxshi futbolchisi. Yarimhimoyachi 5 ta o‘yinda 1+1 natija ko‘rsatdi",
     "🎯 «Manchester Yunayted» «Fenerbaxche» himoyachisini nishonga oldi — Xamzaoglu",
@@ -402,8 +403,58 @@
     "🤕 Lamin Yamal «Manchester Siti»ga qarshi Chempionlar ligasi o‘yinini o‘tkazib yuboradi",
     "✅ «Manchester Yunayted» Maksi Arauxo transferi borasida ijobiy yangilik oldi",
     "👀 Shu dam olish kunlarida o‘tkazib yuborib bo‘lmaydigan beshta futbol uchrashuvi",
-    "⚖️ Platini FIFAdan 54+ million yevro talab qilmoqda. Sobiq UEFA prezidenti FIFA prezidenti etib saylanishiga to‘sqinlik qilingani sababli da'vo arizasi berdi — L’Équipe"
+    "⚖️ Platini FIFAdan 54+ million yevro talab qilmoqda. Sobiq UEFA prezidenti FIFA prezidenti etib saylanishiga to‘sqinlik qilingani sababli da'vo arizasi berdi — L’Équipe",
+    "🧤 «Real» Janluiji Donnarummani Tibo Kurtuaning o‘rinbosari sifatida ko‘rib chiqmoqda",
+    "🌟 Florian Virts yolg‘iz emas: transferdan keyin qiyinchiliklarga duch kelgan APLning besh afsonasi",
+    "👶 Hozirgi 20 ta APL klubi tarixidagi eng yosh gol mualliflari",
+    "📉 Bir-birini tushunmayotgan himoyachilar: Maurisio Pochettino qanday qilib «Manchester Yunayted» inqirozini chuqurlashtirmoqda",
+    "🗣 Rednapp Lempard haqida: «Men endi «Koventri» muxlisiman, Frenk ularni APLda saqlab qoladi deb umid qilaman. O‘ylaymanki, unga top-murabbiy bo‘lish yozilgan, uning mehnatsevarligi aqlbovar qilmas darajada»",
+    "📋 «Chelsi» — «Liverpul»: APL 14-tur o‘yini uchun boshlang‘ich tarkiblar",
+    "💰 «MYu» qishda 100 million yevro sarflay oladi, klub yetti nafar futbolchiga qiziqmoqda — AS"
   ],
-  "queue": [],
-  "gemini_next": 1796471836.8613007
+  "queue": [
+    {
+      "title": "🌟 Florian Virts yolg‘iz emas: transferdan keyin qiyinchiliklarga duch kelgan APLning besh afsonasi",
+      "body": "«Liverpul» yarimhimoyachisi Florian Virts og‘ir startdan so‘ng o‘ziga kelmoqda va oxirgi besh o‘yinning to‘rttasida gol urdi. APL tarixida yulduz yangi transferlarning moslashuv jarayoni qiyin kechib, keyinchalik afsonaga aylangan holatlari ko‘p uchragan.\n\nDennis Bergkamp «Arsenal»dagi dastlabki 7 uchrashuvida gol urolmagan, ammo keyin yetakchiga aylanib, sovrinlarni yutgan. Robert Pires debyut mavsumida atigi 4 ta gol urgan bo‘lsa-da, keyinchalik mavsumning eng yaxshi o‘yinchisi bo‘lgan. Didye Drogba ham «Chelsi»dagi birinchi mavsumida kam gol urgani va simulyatsiyalari tufayli tanqidlarga uchragan edi.",
+      "image": "https://britball.net/_nw/149/50253399.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/florian_virc_ne_odinok_pjat_legend_apl_stolknuvshikhsja_s_trudnostjami_posle_transfera/2026-12-05-14924"
+    },
+    {
+      "title": "👶 Hozirgi 20 ta APL klubi tarixidagi eng yosh gol mualliflari",
+      "body": "«Aston Villa» hujumchisi Brayan Majo «Everton» darvozasiga tovon bilan to‘p kiritib, 17 yoshu 324 kunligida klub tarixidagi eng yosh APL to‘purariga aylandi.\n\nSo‘nggi paytlarda bir qator rekordlar yangilandi. «Arsenal» tarbiyalanuvchisi Maks Douman esa 16 yoshu 73 kunligida butun APL tarixi bo‘yicha eng yosh gol muallifi nomiga sazovor bo‘ldi.\n\nQizig‘i, chempionatning amaldagi 20 jamoasi orasida faqatgina «Brentford» safida 20 yoshdan kichik birorta ham futbolchi APL doirasida gol urmagan.",
+      "image": "https://britball.net/_nw/149/15240369.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/samye_molodye_avtory_golov_v_istorii_kazhdogo_iz_20_nyneshnikh_klubov_apl/2026-12-05-14926"
+    },
+    {
+      "title": "📉 Bir-birini tushunmayotgan himoyachilar: Maurisio Pochettino qanday qilib «Manchester Yunayted» inqirozini chuqurlashtirmoqda",
+      "body": "«Manchester Yunayted» o‘z tarixida ilk bor chempionatning dastlabki 13 uchrashuvining barchasida o‘z darvozasidan to‘p olib chiqdi. Maurisio Pochettinoning himoya chizig‘idagi doimiy tajribalari mavjud muammolarni yanada kuchaytirmoqda.\n\nMurabbiy dastlabki to‘rtta uchrashuvda 3 xil o‘ng qanot va 4 xil markaziy himoyachilar juftligidan foydalandi. Taktika talab qiladigan yuqori pressing va mudofaa chizig‘i futbolchilardan uyg‘un harakatni talab etadi, biroq sheriklarning tez-tez almashishi tushunmovchilikka olib kelmoqda. Bu kamchiliklar «Nyukasl» bilan o‘yinda yaqqol ko‘zga tashlandi.",
+      "image": "https://britball.net/_nw/149/91435198.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zashhitniki_kotorye_ne_ponimajut_drug_druga_kak_maurisio_pochettino_usugubljaet_krizis_manchester_junajted/2026-12-05-14927"
+    },
+    {
+      "title": "🗣 Rednapp Lempard haqida: «Men endi «Koventri» muxlisiman, Frenk ularni APLda saqlab qoladi deb umid qilaman. O‘ylaymanki, unga top-murabbiy bo‘lish yozilgan, uning mehnatsevarligi aqlbovar qilmas darajada»",
+      "body": "Garri Rednapp o‘z jiyani — «Koventri» bosh murabbiyi Frenk Lempardning faoliyatiga yuqori baho berdi. Jamoa bugun Toshkent vaqti bilan 20:00 da «Manchester Yunayted» bilan to‘qnash keladi.\n\n«Frenk faoliyatini yakunlashi ham mumkin edi, unga ishlash shart emas. Lekin unda intilish bor — murabbiy sifatida ham futbolchilikdagi yutuqlariga erishmoqchi. U futbol ichida ulg‘aygan va bu o‘yinni mukammal tushunadi. Men endi «Koventri» muxlisiman, qayerda ishlamasin Frenkni qo‘llab-quvvatlayman va jamoani ligada saqlab qoladi deb umid qilaman», — dedi mutaxassis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/852/3/share/1501ae_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458523-rednapp-o-lemparde-ya-teper-bolelshhik-koventri-nadeyus-frenk-soxranit.html"
+    },
+    {
+      "title": "📋 «Chelsi» — «Liverpul»: APL 14-tur o‘yini uchun boshlang‘ich tarkiblar",
+      "body": "Bugun, 5 dekabr kuni «Stemford Brij» stadionida bo‘lib o‘tadigan «Chelsi» — «Liverpul» uchrashuvining asosiy tarkiblari e'lon qilindi. O‘yin Toshkent vaqti bilan 17:30 da boshlanadi.\n\n«Chelsi»: Martines, Achimpong, Kaysedo, Chavarriya, Kolvill, Lavia, Netu, Palestra, Palmer, Rodjers, Uelbek.\n\n«Liverpul»: Alison, Arauxo, Barkola, Isak, Jake, Kerkez, Mak Allister, Munos, Soboslay, van Deyk, Virts.",
+      "image": "https://img.championat.com/s/1200x630/news/big/r/o/chelsi-liverpul-startovye-sostavy-na-match-14-go-tura-apl_17964621091186509676.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727086-chelsi-liverpul-startovye-sostavy-na-match-14-go-tura-apl.html"
+    },
+    {
+      "title": "💰 «MYu» qishda 100 million yevro sarflay oladi, klub yetti nafar futbolchiga qiziqmoqda — AS",
+      "body": "«Manchester Yunayted» qishki transfer oynasida tarkibni kuchaytirish uchun 100 million yevrodan ko‘proq mablag‘ sarflashi mumkin. AS xabariga ko‘ra, mankunianliklar markaziy himoyachilar va hujumchi xarid qilishni maqsad qilgan.\n\nQishda jamoani yangi klub qidirayotgan Lisandro Martines tark etishi ehtimoli bor, shuningdek, Garri Maguayr va Lyuk Shou bilan shartnoma uzaytirilmaydi.\n\nKlub nishonida yetti futbolchi bor: Niko Pas, Igor Tiago, Rayan, Uesli Franka, Xakobo Ramon, Agustin Xyay va Flako Lopes.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/o/myu-smozhet-potratit-eur-100-mln-zimoj-klubu-interesny-sem-futbolistov-as_1796468836925885405.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727186-myu-smozhet-potratit-eur-100-mln-zimoj-klubu-interesny-sem-futbolistov-as.html"
+    }
+  ],
+  "gemini_next": 1796474527.6920693
 }
