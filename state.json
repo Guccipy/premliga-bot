@@ -187,7 +187,8 @@
       14953,
       14954,
       14955,
-      14956
+      14956,
+      14957
     ],
     "sportsru": [
       1117451981,
@@ -311,7 +312,11 @@
       1117459117,
       1117459141,
       1117459142,
-      1117459199
+      1117459199,
+      1117459228,
+      1117459229,
+      1117459302,
+      1117459333
     ],
     "championat": [
       6718334,
@@ -423,14 +428,13 @@
       6727740,
       6727844,
       6727858,
-      6727848
+      6727848,
+      6727898,
+      6727912,
+      6727924
     ]
   },
   "recent_titles": [
-    "⚽️ «Manchester Siti» APL 14-turida «Brentford» bilan o‘ynaydi. O‘yin ertasi kuni Toshkent vaqti bilan 01:00 da boshlanadi",
-    "🤕 Lamin Yamal «Manchester Siti»ga qarshi Chempionlar ligasi o‘yinini o‘tkazib yuboradi",
-    "✅ «Manchester Yunayted» Maksi Arauxo transferi borasida ijobiy yangilik oldi",
-    "👀 Shu dam olish kunlarida o‘tkazib yuborib bo‘lmaydigan beshta futbol uchrashuvi",
     "⚖️ Platini FIFAdan 54+ million yevro talab qilmoqda. Sobiq UEFA prezidenti FIFA prezidenti etib saylanishiga to‘sqinlik qilingani sababli da'vo arizasi berdi — L’Équipe",
     "🧤 «Real» Janluiji Donnarummani Tibo Kurtuaning o‘rinbosari sifatida ko‘rib chiqmoqda",
     "🌟 Florian Virts yolg‘iz emas: transferdan keyin qiyinchiliklarga duch kelgan APLning besh afsonasi",
@@ -486,8 +490,34 @@
     "🏆 Yamal Goal talqini bo‘yicha 2027-yilgi «Oltin to‘p»ni olishga asosiy da’vogar. Mbappe — 3-o‘rinda, Olise — 4, Xoland — 8, Wirtz — 10",
     "📊 Brunuda «Koventri» bilan o‘yinning 1-bo‘limida 1+2 bor. «MYu» yarimhimoyachisi avgustdan beri ilk bor APLda o‘yindan gol urdi",
     "⚠️ «MYu» APLning barcha 14 ta o‘yinida gol o‘tkazib yubordi. May oyidan beri «quruq» o‘yin yo‘q",
-    "❌ «Brayton» «Nottingem Forest» bilan durang o‘ynab, APLning qatorasiga to‘rtinchi o‘yinida gol ura olmadi"
+    "❌ «Brayton» «Nottingem Forest» bilan durang o‘ynab, APLning qatorasiga to‘rtinchi o‘yinida gol ura olmadi",
+    "💬 Mateus Kunya: «Biz o‘yinni boshqacha kayfiyat bilan boshladik»",
+    "📊 «MYu» avgust oyidan beri APLda ilk g‘alabasini qo‘lga kiritdi",
+    "🗣 Pochettino fanlar noroziligidan so‘ng «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alaba haqida: «MYu» juda yaxshi o‘ynadi, futbolchilar a'lo darajada uddalashdi. «Old Trafford»dagi muxlislar bizni dahshatli darajada qo‘llab-quvvatlashdi»",
+    "📊 «Chelsi» o‘z maydonida ketma-ket uchinchi bor «Liverpul»ni mag‘lub etdi"
   ],
-  "queue": [],
-  "gemini_next": 1796501498.8553455
+  "queue": [
+    {
+      "title": "📊 «MYu» avgust oyidan beri APLda ilk g‘alabasini qo‘lga kiritdi",
+      "body": "«Manchester Yunayted» APL 14-turida o‘z maydonida «Koventri»ni 3:1 hisobida mag‘lub etdi. Bu mankunianliklar uchun avgust oyidan bergi chempionatdagi birinchi g‘alaba bo‘ldi.\n\nJamoa oxirgi marta 30-avgust kuni «Ipsvich»ni (5:2) mag‘lub etgan edi. Shundan so‘ng «MYu» APLda 6 bor mag‘lubiyatga uchrabb, 5 marta durang o‘ynadi.\n\nUshbu muvaffaqiyatdan so‘ng «MYu» 11 ochko to‘plab, turnir jadvalida vaqtincha 18-o‘ringa ko‘tarildi. Mankunianliklar navbatdagi turda 13-dekabr kuni «Kristal Pelas» bilan o‘ynaydi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/922/9/share/c50a8e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459229-myu-oderzhal-pervuyu-pobedu-v-apl-s-avgusta.html"
+    },
+    {
+      "title": "🗣 Pochettino fanlar noroziligidan so‘ng «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alaba haqida: «MYu» juda yaxshi o‘ynadi, futbolchilar a'lo darajada uddalashdi. «Old Trafford»dagi muxlislar bizni dahshatli darajada qo‘llab-quvvatlashdi»",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL 14-turida «Koventri» mag‘lub etilganidan (3:1) so‘ng fikrlari bilan o‘rtoqlashdi. U Janubiy Amerikadan ekanini va u yerda ham qiyin kunlar bo‘lishini jilmayib ta'kidladi.\n\n«O‘yin haqida gapirishimiz kerak va futbolchilar topshiriqni a'lo darajada bajarishdi. Jamoaga tasanno deyman, chunki juda yaxshi o‘ynadik. Futbolchilar va «Old Trafford»da o‘yindan zavqlanib, bizga yordam bergan muxlislar uchun xursandman», — dedi Pochettino.\n\nMurabbiy, shuningdek, futbolchilar vaziyatdan munosib chiqib ketganini va jamoa rivojlanishda davom etishi kerakligini aytib o‘tdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/933/3/share/188b25_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459333-pochettino-o-31-s-koventri-posle-protesta-fanatov-myu-igral-ochen-xoro.html"
+    },
+    {
+      "title": "📊 «Chelsi» o‘z maydonida ketma-ket uchinchi bor «Liverpul»ni mag‘lub etdi",
+      "body": "Londonning «Chelsi» klubi APL 14-turida «Liverpul»ni 3:0 hisobida yengdi. Bu «ko‘klar»ning o‘z maydoni «Stemford Bridj»da «qizillar» ustidan qozongan ketma-ket uchinchi g‘alabasi bo‘ldi.\n\nBungacha bo‘lgan ikki uy uchrashuvida londonliklar «Liverpul»ni 3:1 va 2:1 hisobida mag‘lub etgan edi. Hozirda «Chelsi» 22 ochko bilan musobaqa jadvalida 6-o‘rinda borayotgan bo‘lsa, «Liverpul» 25 ochko bilan 3-pog‘onani egallab turibdi.\n\nKeyingi turda, 12-dekabr kuni «Chelsi» «Manchester Siti» bilan kuch sinashadi, «Liverpul» esa shu kuni «Lids Yunayted»ga qarshi maydonga tushadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/v/chelsi-v-tretij-raz-podryad-obygral-liverpul-doma_17964996912031708016.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727898-chelsi-v-tretij-raz-podryad-obygral-liverpul-doma.html"
+    }
+  ],
+  "gemini_next": 1796504190.297305
 }
