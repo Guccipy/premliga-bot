@@ -165,7 +165,10 @@
       14930,
       14932,
       14933,
-      14934
+      14934,
+      14935,
+      14936,
+      14937
     ],
     "sportsru": [
       1117451981,
@@ -264,7 +267,11 @@
       1117458630,
       1117458646,
       1117458648,
-      1117458661
+      1117458661,
+      1117458666,
+      1117458693,
+      1117458735,
+      1117458743
     ],
     "championat": [
       6718334,
@@ -362,16 +369,12 @@
       6727310,
       6727332,
       6727344,
-      6727348
+      6727348,
+      6727362,
+      6727440
     ]
   },
   "recent_titles": [
-    "🗣 Entso Maresca «Manchester Siti»dan bir nechta futbolchining yanvarda ketishini istisno etmadi",
-    "🗣 Sesk Fabregas faoliyatidagi eng katta afsusini aytdi va Vengerga uzr so‘radi",
-    "💼 Egbali «Chelsi»da Abramovich davridagi boshqaruv modelini qaytarmoqchi",
-    "🗣 Sheringem «MYu» haqida: «Bexem klubni Gleyzerlar va Retkliffdan sotib olish uchun qo‘llab-quvvatlov topa olarmidi? Kim biladi. Lekin u «Yunayted» tarixidagi eng buyuk qahramonlardan biriga aylanardi»",
-    "📣 Angliya terma jamoasi futbolchisi Bronz FIFAni ayollar va erkaklar JCHida teng mukofot pullarini ta'minlashga chaqirdi: «Infantino bir necha yil oldin bu haqda gapirgandi»",
-    "🇮🇹 «Inter» Trubin, Donnarumma va yana ikki darvozabonni ko‘rib chiqmoqda — Tuttomercatoweb",
     "🎯 «MYu»ga bolaligidan klubga ishqibozlik qiladigan AQSh terma jamoasi himoyachisi qiziqish bildirmoqda — TEAMtalk",
     "🗣 Pochettino «MYu» haqida: «Omadni haqli ravishda qo‘lga kiritishga yaqinmiz. Mas'uliyatni his qilyapmiz, lekin kontekstni hisobga olish kerak: «Liverpul» bilan noto‘g‘ri chetlatish bo‘ldi, «Brentford»da tiklanish uchun kunlar ko‘proq edi»",
     "🗣 Iraola: «Chelsi» bilan o‘yinda har bir ochko uchun kurashish kerak",
@@ -425,8 +428,50 @@
     "🗣 Deklan Rays «Arsenal»ni «Tottenxem» bilan derbi oldidan asosiy muammoni to‘g‘rilashga chaqirdi",
     "⚠️ Van Deyk «Liverpul» jarima maydonchasida Uelbekning oyog‘iga tegdi. Huper burchak to‘pi belgiladi, VAR aralashmadi",
     "🗣 «Bu «MYu» men 70-yillarda quyi ligaga tushib ketgan jamoadan ham yomonroq. Himoyaning o‘zi yo‘q». Klub sobiq futbolchisi Makkalliog 19-o‘rin haqida",
-    "⚽️ «Chelsi» — «Liverpul»: Kaysedo 17-daqiqada mezbonlarni oldinga olib chiqdi"
+    "⚽️ «Chelsi» — «Liverpul»: Kaysedo 17-daqiqada mezbonlarni oldinga olib chiqdi",
+    "🗣 Maurisio Pochettino «Manchester Yunayted»ning norozilik bildirayotgan muxlislari bilan uchrashdi",
+    "📝 Den Bern «Nyu-Kasl» bilan shartnomasini 2028-yilgacha uzaytirdi",
+    "⚽️ «Chelsi» «Liverpul»ni tor-mor etdi: APL 14-turida uchta gol va quruq g‘alaba",
+    "🚨 Manchester politsiyasi muxlislar harakati sababli «MYu» bazasiga yetib keldi",
+    "⚠️ «MYu» futbolchilari bazadan boshqa chiqish orqali olib chiqildi, ammo muxlislar yana yo‘lni to‘sib qo‘yishdi",
+    "📊 Emeri «Aston Villa» boshqaruvida APLda 153-o‘yinini o‘tkazadi — Unai O’Nil rekordini yangilaydi"
   ],
-  "queue": [],
-  "gemini_next": 1796482014.0086153
+  "queue": [
+    {
+      "title": "📝 Den Bern «Nyu-Kasl» bilan shartnomasini 2028-yilgacha uzaytirdi",
+      "body": "«Nyu-Kasl» himoyachi Den Bern bilan yangi shartnoma imzolaganini e'lon qildi. Kelishuv 2028-yilgacha mo‘ljallangan. Ingliz futbolchisining amaldagi shartnomasi 2027-yilning iyunida yakuniga yetishi kerak edi.\n\nBern bolaligidan muxlislik qilgan jamoasida qolayotganidan juda xursand ekanini va bu shahar sharafini himoya qilish u uchun katta sharaf ekanini ta'kidladi. Bosh murabbiy Mattias Yayssle ham Bernning maydonda va undan tashqarida haqiqiy yetakchi va ajoyib himoyachi ekanini e'tirof etdi.",
+      "image": "https://britball.net/_nw/149/90758360.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dehn_bern_prodlil_kontrakt_s_njukaslom_do_2028_goda/2026-12-05-14936"
+    },
+    {
+      "title": "⚽️ «Chelsi» «Liverpul»ni tor-mor etdi: APL 14-turida uchta gol va quruq g‘alaba",
+      "body": "«Chelsi» APL 14-turida «Liverpul» ustidan 3:0 hisobida ishonchli g‘alabaga erishdi. O‘yinda Moyses Kaysedo, Emmanuel Emega va Estevao gollarga mualliflik qilishdi.\n\nMezbonlar 17-daqiqada Kaysedoning goli evaziga oldinga chiqib olishdi. 60-daqiqada mehmonlar hujumchisi Bredli Barkolya ikkinchi sariq kartochkani olib, maydondan chetlatildi.\n\nSon jihatdan ustunlikka ega bo‘lgan londonliklar yana ikkita gol urishdi: 82-daqiqada Emega hisobni oshirgan bo‘lsa, 87-daqiqada Estevao uchrashuvga yakuniy nuqtani qo‘ydi.",
+      "image": "https://britball.net/_nw/149/15996165.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_unichtozhil_liverpul_tri_gola_i_sukhaja_pobeda_v_14_m_ture_apl/2026-12-05-14937"
+    },
+    {
+      "title": "🚨 Manchester politsiyasi muxlislar harakati sababli «MYu» bazasiga yetib keldi",
+      "body": "Katta Manchester politsiyasi «Manchester Yunayted»ning «Karrington»dagi mashg‘ulot bazasida yuzaga kelgan vaziyat bo‘yicha rasmiy bayonot berdi. Muxlislar APL 14-turidan o‘rin olgan «Koventri»ga qarshi uchrashuv oldidan norozilik aksiyasi o‘tkazib, futbolchilarning stadionga jo‘nab ketishiga xalaqit berishmoqda.\n\nPolitsiya xodimlarining ma'lum qilishicha, ular hudud xavfsizligini ta'minlash, tinch norozilik bildirish huquqiga rioya etilishini nazorat qilish hamda atrofdagi barcha insonlar xavfsizligini ta'minlash uchun voqea joyida bo‘lib turishibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/869/3/share/c13c19_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458693-policziya-manchestera-pribyla-na-bazu-myu-iz-za-protesta-fanatov-obesp.html"
+    },
+    {
+      "title": "⚠️ «MYu» futbolchilari bazadan boshqa chiqish orqali olib chiqildi, ammo muxlislar yana yo‘lni to‘sib qo‘yishdi",
+      "body": "«Manchester Yunayted» futbolchilari va bosh murabbiy Maurisio Pochettino norozilik aksiyasi paytida «Karrington» bazasini tark etishga muvaffaq bo‘lishdi. Muxlislar jamoa avtobusida «Old Trafford»ga yo‘l olishga yo‘l qo‘ymagach, futbolchilar boshqa chiqish orqali olib chiqilib, ikkita mikroavtobusga o‘tkazilgan.\n\nBiroq ko‘p o‘tmay ishqibozlar mikroavtobuslar ortidan quvib yetib, ularning yo‘lini ham qayta to‘sib qo‘yishgan. Politsiya muxlislar bilan bevosita muloqotga kirishgan.\n\nUchrashuv Toshkent vaqti bilan 20:00 ga mo‘ljallangan. 13 turdan so‘ng «MYu» 8 ochko bilan 19-o‘rinni egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/873/5/share/42273a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458735-fanaty-myu-vnov-zablokirovali-avtobusy-s-igrokami-i-pochettino-posle-v.html"
+    },
+    {
+      "title": "📊 Emeri «Aston Villa» boshqaruvida APLda 153-o‘yinini o‘tkazadi — Unai O’Nil rekordini yangilaydi",
+      "body": "«Aston Villa» bosh murabbiyi Unai Emeri bugun «Kristal Pelas»ga qarshi kechadigan bahsda birmingemliklar ustozi sifatida APLdagi 153-o‘yinida jamoani boshqaradi. Uchrashuv Toshkent vaqti bilan 20:00 da boshlanadi.\n\nUshbu o‘yin orqali Emeri Martin O’Nilning «Aston Villa»ni Премьер-лигаda eng ko‘p boshqargan murabbiy sifatidagi rekordini (152 ta o‘yin) yangilaydi.\n\nIspaniyalik mutaxassis 2022-yilning oktyabr oyidan beri jamoani boshqarib kelmoqda va klub bilan Yevropa ligasida zafar quchgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/874/3/share/0cad96_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458743-match-s-pelas-stanet-153-m-dlya-emeri-vo-glave-aston-villy-v-apl-unai-.html"
+    }
+  ],
+  "gemini_next": 1796485175.0726163
 }
