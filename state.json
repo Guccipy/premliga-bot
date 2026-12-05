@@ -277,7 +277,13 @@
       1117458743,
       1117458763,
       1117458802,
-      1117458817
+      1117458817,
+      1117458830,
+      1117458837,
+      1117458879,
+      1117458903,
+      1117458927,
+      1117458940
     ],
     "championat": [
       6718334,
@@ -379,15 +385,14 @@
       6727362,
       6727440,
       6727464,
-      6727476
+      6727476,
+      6727482,
+      6727668,
+      6727694,
+      6727704
     ]
   },
   "recent_titles": [
-    "⏰ «Chelsi» — «Liverpul»: APL 14-tur o‘yini soat nechada boshlanadi va translyatsiyani qayerda tomosha qilish mumkin",
-    "📊 Chempionlik poygasi va o‘zini saqlab qolish uchun kurash: APL 14-turi uchun taxminlar",
-    "💡 Marko Palestra «Chelsi»ning tarkibiy muammolarini hal qilishga yordam berishi mumkin",
-    "🤬 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishi tufayli g‘azabda",
-    "🔄 «Chelsi»ning transfer yangiliklari: Endrik, Rayan Gravenberx va Estevaoning kelajagi",
     "🎯 Angliya va A Seriya klublari «Fulxem» himoyachisi Beyssiga qiziqmoqda — Skira",
     "🎯 «Arsenal» Argentina terma jamoasining ikki futbolchisini safiga qo‘shib olish imkoniyatini o‘rganmoqda",
     "🗣 Maurisio Pochettino: «Manchester Yunayted» «Koventri»ni mag‘lub etishi shart»",
@@ -442,8 +447,42 @@
     "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yinni bekor qilishni talab qilishdi va jamoaning chiqish yo‘lini to‘sib qo‘yishdi",
     "🟥 Barkolya «Chelsi» bilan o‘yinda 9 daqiqa ichida 2 ta sariq kartochka olib, maydondan chetlatildi. Bredli dastlabkisinini to‘pni tepib yuborgani, ikkinchisini Chavarriyaga nisbatan qoidabuzarlik uchun oldi",
     "🚫 «MYu» muxlislari jamoa natijalariga norozilik sifatida «Koventri» bilan o‘yinni to‘xtatmoqchi (The Athletic)",
-    "⚽️ «Chelsi» — «Liverpul»: Emega 82-daqiqada mezbonlarning ikkinchi golini urdi"
+    "⚽️ «Chelsi» — «Liverpul»: Emega 82-daqiqada mezbonlarning ikkinchi golini urdi",
+    "🚌 «MYu» uchinchi urinishda «Koventri» bilan o‘yinga bazadan chiqa oldi. Politsiya muxlislarni kuch bilan surib chiqardi",
+    "🗣 «Old Trafford»dagi «MYu» muxlislari «Gleyzerlar ketishini istaymiz» deb hayqirmoqda. «Koventri» bilan o‘yin boshlanishi noroziliklar sabab kechiktirildi",
+    "🗣 Alonso «Liverpul» ustidan qozonilgan 3:0 haqida: «Chelsi» aynan shunday g‘alaba qozonishi kerak edi — ishonchli, yaxshi o‘yin ko‘rsatib. Vazifamiz — barqarorlikka erishish. Bu hali ham uzoq yo‘l va unda to‘siqlar bo‘ladi»",
+    "🗣 Iraola 0:3 haqida: «Chelsi» g‘alabaga loyiq edi. Men hafsalam pir bo‘ldi, ayniqsa «Liverpul»ning birinchi bo‘limdagi o‘yinidan. Bu mavsumdagi eng yomon bo‘lim»",
+    "🏟 «Manchester Yunayted» stadionga yetib keldi, «Koventri Siti» bilan APL o‘yini Toshkent vaqti bilan 21:35 da boshlanadi"
   ],
-  "queue": [],
-  "gemini_next": 1796487735.7469997
+  "queue": [
+    {
+      "title": "🗣 «Old Trafford»dagi «MYu» muxlislari «Gleyzerlar ketishini istaymiz» deb hayqirmoqda. «Koventri» bilan o‘yin boshlanishi noroziliklar sabab kechiktirildi",
+      "body": "«Old Trafford» stadionida o‘yin boshlanishini kutayotgan «Manchester Yunayted» muxlislari klub egalari bo‘lmish Gleyzerlarga qarshi norozilik bildirishmoqda va «Biz Gleyzerlar ketishini istaymiz!» deya hayqirishmoqda.\n\nAPL 14-turi doirasidagi «Koventri»ga qarshi uchrashuv Toshkent vaqti bilan 20:00 da start olishi lozim edi, biroq jamoa bazasida muxlislar yo‘lni to‘sib qo‘ygani sababli o‘yin boshlanishi qoldirildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/890/3/share/a79ee4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458903-fanaty-myu-na-old-trafford-skandiruyut-my-xotim-chtoby-glejzery-ushli-.html"
+    },
+    {
+      "title": "🗣 Alonso «Liverpul» ustidan qozonilgan 3:0 haqida: «Chelsi» aynan shunday g‘alaba qozonishi kerak edi — ishonchli, yaxshi o‘yin ko‘rsatib. Vazifamiz — barqarorlikka erishish. Bu hali ham uzoq yo‘l va unda to‘siqlar bo‘ladi»",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 14-turida «Liverpul» ustidan qozonilgan yirik g‘alaba (3:0) haqida fikr bildirdi.\n\n«Bu bizning eng yaxshi o‘yinimizmi? Chamasi, ha. Biz o‘tkazgan eng yaxlit uchrashuv bo‘ldi. Bizga g‘alaba kerak edi, ammo aynan mana shunday tarzda g‘alaba qozonishimiz — o‘zimizga ishonishimiz, raqobatbardosh bo‘lishimiz va yaxshi futbol namoyish etishimiz zarur edi. Biroq buni takrorlash lozim.\n\nBizning vazifamiz — barqarorlikka erishish. Bu hali ham uzoq yo‘l va unda to‘siqlar uchraydi», — dedi Alonso.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/892/7/share/5bb280_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458927-alonso-o-30-s-liverpulem-chelsi-nuzhno-bylo-pobedit-imenno-tak-uverenn.html"
+    },
+    {
+      "title": "🗣 Iraola 0:3 haqida: «Chelsi» g‘alabaga loyiq edi. Men hafsalam pir bo‘ldi, ayniqsa «Liverpul»ning birinchi bo‘limdagi o‘yinidan. Bu mavsumdagi eng yomon bo‘lim»",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 14-turida «Chelsi»dan uchralgan mag‘lubiyat (0:3) borasida o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Raqib g‘alabaga loyiq edi. Men xafaman, ayniqsa birinchi bo‘limni qanday o‘tkazganimizdan. Undan keyin qiyinchiliklarni yengib o‘tish mushkul edi. Ikkinchi bo‘limda, hatto bir kishi kam bo‘lib qolganimizda ham ancha yaxshi o‘ynadik, to ular hisobni 2:0 qilgunlaricha.\n\nMag‘lubiyat sababini aynan dastlabki 45 daqiqalikdan qidirish kerak. Birinchi bo‘lim — joriy mavsumda o‘tkazganlarimiz ichida eng yomoni bo‘ldi», — dedi Iraola.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/894/0/share/030f35_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458940-iraola-o-03-ot-chelsi-ya-razocharovan-osobenno-tem-kak-liverpul-sygral.html"
+    },
+    {
+      "title": "🏟 «Manchester Yunayted» stadionga yetib keldi, «Koventri Siti» bilan APL o‘yini Toshkent vaqti bilan 21:35 da boshlanadi",
+      "body": "APL 14-turi doirasidagi «Manchester Yunayted» va «Koventri Siti» uchrashuvining yangi boshlanish vaqti ma'lum bo‘ldi. Muxlislar noroziligi tufayli qoldirilgan o‘yin Toshkent vaqti bilan 21:35 da start oladi. Bu haqda Premyer-liga matbuot xizmati ma'lum qildi.\n\n«Qizil iblislar» futbolchilari va murabbiylar shtabi o‘tirgan avtobus uchrashuv bo‘lib o‘tadigan «Old Trafford» stadioniga yetib kelgan.\n\nAngliya chempionatidagi 13 ta o‘yindan so‘ng «MYu» 8 ochko to‘plab, turnir jadvalida 19-o‘rinni egallab turibdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/i/n/manchester-yunajted-pribyl-na-stadion-match-apl-s-koventri-siti-nachnyotsya-v-19-35-msk_1796486367243214292.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727668-match-manchester-yunajted-koventri-siti-nachnyotsya-v-19-35-msk.html"
+    }
+  ],
+  "gemini_next": 1796490764.3675785
 }
