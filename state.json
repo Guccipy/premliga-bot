@@ -152,7 +152,10 @@
       14918,
       14919,
       14920,
-      14922
+      14922,
+      14913,
+      14921,
+      14925
     ],
     "sportsru": [
       1117451981,
@@ -244,7 +247,9 @@
       1117458378,
       1117458389,
       1117458421,
-      1117458428
+      1117458428,
+      1117458470,
+      1117458482
     ],
     "championat": [
       6718334,
@@ -333,14 +338,11 @@
       6726976,
       6727052,
       6727070,
-      6727080
+      6727080,
+      6727126
     ]
   },
   "recent_titles": [
-    "🎯 «Manchester Yunayted» Bruno Fernandes bilan bog‘liq noaniqlik fonida Niko Pasga qiziqishni kuchaytirmoqda",
-    "🗣 Levi Kolvill «Chelsi» himoya markazidagi debyutidan so‘ng Kaysedoni maqtadi",
-    "🗣 Pochettino Mbemo va Kunya «MYu»ning «Nyukasl»ga qarshi o‘yinida nega zaxirada qolganini tushuntirdi",
-    "🗣 Arteta «Tottenxem» bilan derbi haqida: «Bu mavsumning eng go‘zal o‘yini, «Arsenal» natijaga erishishi kerak»",
     "🗣 Pochettino «MYu» APLdan tushib ketishdan kafolatlanmaganini tan oldi: «Men realistman»",
     "🏆 Emiliano Martines «Chelsi»ni jamoaga mavsum oxirida baho berishga chaqirdi",
     "🩹 Jeymi Bayno-Gittens «Chelsi»ning «Liverpul»ga qarshi o‘yini oldidan safga qaytishi mumkin",
@@ -396,8 +398,34 @@
     "⚠️ «Chelsi» uchun «Liverpul»ga qarshi bo‘lajak uchrashuvdagi uchta asosiy xavf",
     "📋 «Chelsi» — «Liverpul»: taxminiy boshlang‘ich tarkiblar",
     "🛑 Rayan Gravenberx «Chelsi»ga transfer borasida qaror qabul qildi",
-    "⚽️ «Manchester Siti» APL 14-turida «Brentford» bilan o‘ynaydi. O‘yin ertasi kuni Toshkent vaqti bilan 01:00 da boshlanadi"
+    "⚽️ «Manchester Siti» APL 14-turida «Brentford» bilan o‘ynaydi. O‘yin ertasi kuni Toshkent vaqti bilan 01:00 da boshlanadi",
+    "🤕 Lamin Yamal «Manchester Siti»ga qarshi Chempionlar ligasi o‘yinini o‘tkazib yuboradi",
+    "✅ «Manchester Yunayted» Maksi Arauxo transferi borasida ijobiy yangilik oldi",
+    "👀 Shu dam olish kunlarida o‘tkazib yuborib bo‘lmaydigan beshta futbol uchrashuvi",
+    "⚖️ Platini FIFAdan 54+ million yevro talab qilmoqda. Sobiq UEFA prezidenti FIFA prezidenti etib saylanishiga to‘sqinlik qilingani sababli da'vo arizasi berdi — L’Équipe"
   ],
-  "queue": [],
-  "gemini_next": 1796467007.8992574
+  "queue": [
+    {
+      "title": "✅ «Manchester Yunayted» Maksi Arauxo transferi borasida ijobiy yangilik oldi",
+      "body": "«Sporting» himoyachisi Maksi Arauxo yanvarda jamoani tark etish istagi borligini klub rahbariyatiga bildirdi. Unga «Manchester Yunayted» jiddiy qiziqish bildirmoqda. Chap qanot himoyasini kuchaytirish Maurisio Pochettinoning qishki rejalaridan biri hisoblanadi.\n\nA Bola ma'lumotlariga ko‘ra, 26 yoshli urugvaylik futbolchi «Sporting» yetakchilari guruhidan ham chiqarilgan. Uning shartnomasida 80 million yevro tovon puli ko‘rsatilgan bo‘lsa-da, Lissabon klubi 50–60 million yevro atrofidagi takliflarni ko‘rib chiqishga tayyor.\n\nEndi INEOS rahbariyati markaziy himoya va hujum chizig‘iga ehtiyoj bor sharoitda chap qanot himoyachisi uchun shunday mablag‘ ajratish-ajratmasligi asosiy masalaga aylanadi.",
+      "image": "https://britball.net/_nw/149/35977818.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_poluchil_khoroshie_novosti_otnositelno_transfera_maksi_araukho/2026-12-05-14921"
+    },
+    {
+      "title": "👀 Shu dam olish kunlarida o‘tkazib yuborib bo‘lmaydigan beshta futbol uchrashuvi",
+      "body": "Dam olish kunlarida Yevropa chempionatlarida bir qator qiziqarli to‘qnashuvlar bo‘lib o‘tadi.\n\n5-dekabr shanba kuni Toshkent vaqti bilan 17:30 da Xabi Alonso APL doirasida o‘zining sobiq klubi «Liverpul»ga qarshi «Chelsi» bosh murabbiyi sifatida ilk bor maydonga tushadi.\n\nYakshanba, 6-dekabr kuni esa Tayn va Uir derbisida «Sanderlend» hamda «Nyukasl» (Toshkent vaqti bilan 19:00), Bundesligada Rur derbisi doirasidagi «Shalke» va «Borussiya Dortmund» (19:30) hamda La Ligada «Real Madrid»ning Bilbaoda «Atletik»ka qarshi bahsi (20:15) muxlislar e'tiborida bo‘ladi.",
+      "image": "https://britball.net/_nw/149/73111986.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pjat_futbolnykh_matchej_kotorye_nelzja_propustit_v_ehti_vykhodnye/2026-12-05-14925"
+    },
+    {
+      "title": "⚖️ Platini FIFAdan 54+ million yevro talab qilmoqda. Sobiq UEFA prezidenti FIFA prezidenti etib saylanishiga to‘sqinlik qilingani sababli da'vo arizasi berdi — L’Équipe",
+      "body": "UEFAning sobiq prezidenti Mishel Platini FIFAni sudga berib, moliyaviy, kasbiy, ma'naviy va obro‘ga yetkazilgan zarar uchun 54 million yevrodan ortiq tovon talab qildi, deb xabar beradi L’Équipe.\n\nPlatini 2015-yilda o‘zining asossiz ravishda chetlatilganini, bu esa uni 2016-yilgi FIFA rahbarligi saylovida qatnashish imkoniyatidan mahrum qilganini ta'kidlamoqda. 2025-yilning avgustida fransiyalik sobiq futbolchiga qarshi jinoyat ishi uning to‘liq oqlanishi bilan yakunlangan edi.\n\nTalab qilinayotgan summaning 48,3 million yevrodan ortig‘i Platini FIFA prezidenti sifatida ishlab topishi mumkin bo‘lgan daromadlar hisoblanadi. Da'vo Marsel sudida ko‘rib chiqilmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/847/0/share/e2e226_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458470-platini-podal-isk-protiv-fifa-i-potreboval-bolee-54-mln-evro-kompensac.html"
+    }
+  ],
+  "gemini_next": 1796471836.8613007
 }
