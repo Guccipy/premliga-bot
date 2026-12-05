@@ -171,7 +171,11 @@
       14937,
       14938,
       14939,
-      14940
+      14940,
+      14941,
+      14942,
+      14943,
+      14944
     ],
     "sportsru": [
       1117451981,
@@ -283,7 +287,10 @@
       1117458879,
       1117458903,
       1117458927,
-      1117458940
+      1117458940,
+      1117458950,
+      1117458984,
+      1117458985
     ],
     "championat": [
       6718334,
@@ -389,16 +396,12 @@
       6727482,
       6727668,
       6727694,
-      6727704
+      6727704,
+      6727702,
+      6727724
     ]
   },
   "recent_titles": [
-    "🎯 Angliya va A Seriya klublari «Fulxem» himoyachisi Beyssiga qiziqmoqda — Skira",
-    "🎯 «Arsenal» Argentina terma jamoasining ikki futbolchisini safiga qo‘shib olish imkoniyatini o‘rganmoqda",
-    "🗣 Maurisio Pochettino: «Manchester Yunayted» «Koventri»ni mag‘lub etishi shart»",
-    "🤔 Xabi Alonso «Liverpul» bilan o‘yin oldidan bir nechta murakkab qarorlarni qabul qilishi kerak",
-    "👏 Jeremi Doku va Iliman Ndiaye «Manchester Siti» futbolchilari uchun o‘rnagiga aylanishdi",
-    "⏳ Maurisio Pochettino Benyamin Sheshkoning safga qaytishini intiqlik bilan kutmoqda",
     "🗣 Garet Sautgeyt «Manchester Yunayted»ning transfer siyosatini tanqid qildi",
     "🎯 «Chelsi» va «Tottenxem» «Portu» hujumchisi uchun kurash olib borishi mumkin — TEAMtalk",
     "🗣 «Bornmut» hujumchisi Rayan: «Bolaligimdan «Real»ga o‘tishni orzu qilaman»",
@@ -452,8 +455,50 @@
     "🗣 «Old Trafford»dagi «MYu» muxlislari «Gleyzerlar ketishini istaymiz» deb hayqirmoqda. «Koventri» bilan o‘yin boshlanishi noroziliklar sabab kechiktirildi",
     "🗣 Alonso «Liverpul» ustidan qozonilgan 3:0 haqida: «Chelsi» aynan shunday g‘alaba qozonishi kerak edi — ishonchli, yaxshi o‘yin ko‘rsatib. Vazifamiz — barqarorlikka erishish. Bu hali ham uzoq yo‘l va unda to‘siqlar bo‘ladi»",
     "🗣 Iraola 0:3 haqida: «Chelsi» g‘alabaga loyiq edi. Men hafsalam pir bo‘ldi, ayniqsa «Liverpul»ning birinchi bo‘limdagi o‘yinidan. Bu mavsumdagi eng yomon bo‘lim»",
-    "🏟 «Manchester Yunayted» stadionga yetib keldi, «Koventri Siti» bilan APL o‘yini Toshkent vaqti bilan 21:35 da boshlanadi"
+    "🏟 «Manchester Yunayted» stadionga yetib keldi, «Koventri Siti» bilan APL o‘yini Toshkent vaqti bilan 21:35 da boshlanadi",
+    "❌ «Liverpul» «Lids»ga qarshi o‘yin oldidan Aleksis Mak Allister va Bredli Barkolyani yo‘qotadi",
+    "🗣 Levi Kolvill Moyses Kaysedoni o‘zi birga o‘ynagan eng yaxshi futbolchi deb atadi",
+    "👀 «Latsio» va «Napoli» «Chelsi» yarimhimoyachisi Valentin Barkoga qiziqmoqda",
+    "🗣 Brunu «MYu» muxlislarining noroziligi haqida: «Aytadigan gapim yo‘q. Men bu yerga o‘yinga e’tibor qaratish uchun kelganman. «Koventri»dan uzr so‘raymiz»",
+    "🗣 «Liverpul» bosh murabbiyi Barkolya chetlatilganidan so‘ng hakamlarning izchillik yo‘qligini tanqid qildi",
+    "⚽️ «Aston Villa» APL doirasida «Kristal Pelas» bilan o‘yinda 0:3 hisobidan qaytdi"
   ],
-  "queue": [],
-  "gemini_next": 1796490764.3675785
+  "queue": [
+    {
+      "title": "🗣 Levi Kolvill Moyses Kaysedoni o‘zi birga o‘ynagan eng yaxshi futbolchi deb atadi",
+      "body": "«Chelsi» himoyachisi Levi Kolvill «Liverpul» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng Moyses Kaysedoning o‘yiniga yuqori baho berdi. Ekvadorlik yarimhimoyachi uchrashuvda hisobni ochdi va Estevao Villian kiritgan golda ham muhim rol o‘ynadi.\n\n«Mendan so‘rashganda, Kaysedo men birga to‘p surgan eng yaxshi futbolchi deb javob beraman. Buning o‘ziga yarasha sababi bor», — dedi himoyachi.\n\nBu gol ekvadorlik futbolchi uchun «Stemford Brij»da ketma-ket ikki mavsum davomida «Liverpul» darvozasiga urilgan ikkinchi to‘p bo‘ldi.",
+      "image": "https://britball.net/_nw/149/00769188.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/levi_kolvill_nazval_mojsesa_kajsedo_luchshim_futbolistom_s_kotorym_igral/2026-12-05-14943"
+    },
+    {
+      "title": "👀 «Latsio» va «Napoli» «Chelsi» yarimhimoyachisi Valentin Barkoga qiziqmoqda",
+      "body": "«Chelsi» yarimhimoyachisi Valentin Barko A Seriya klublari e’tiborini tortishda davom etmoqda.\n\nEkrem Konurning ma’lumotlariga ko‘ra, «Latsio» va «Napoli» yanvar oyidagi transfer oynasida argentinalik futbolchini olti oylik ijara asosida o‘z safiga qo‘shib olishdan manfaatdor.\n\nItaliyaning har ikki klubi Barkoning holatini diqqat bilan kuzatib bormoqda. Ular yaqin oylar ichida aniq harakatlarga o‘tishi mumkin, ammo ayni paytda faqat qiziqish va ehtimoliy ijara haqida so‘z bormoqda.",
+      "image": "https://britball.net/_nw/149/51908428.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/lacio_i_napoli_interesujutsja_poluzashhitnikom_chelsi_valentinom_barko/2026-12-05-14944"
+    },
+    {
+      "title": "🗣 Brunu «MYu» muxlislarining noroziligi haqida: «Aytadigan gapim yo‘q. Men bu yerga o‘yinga e’tibor qaratish uchun kelganman. «Koventri»dan uzr so‘raymiz»",
+      "body": "«Manchester Yunayted» yarimhimoyachisi Brunu Fernandesh «Koventri»ga qarshi uchrashuv oldidan muxlislar uyushtirgan norozilik haqida fikr bildirdi. Jamoa avtobusi to‘sib qo‘yilgani tufayli o‘yin boshlanishi kechiktirilgan edi.\n\n«Mening aytadigan gapim yo‘q. Men bu yerga o‘yinga e’tibor qaratish va bahsda ishtirok etish uchun kelganman. Mish-mishlar ko‘p, ammo o‘zimni oqlashim shart emas», — dedi u.\n\nShuningdek, Brunu uzoq kutgan raqibdan kechirim so‘radi: «Biz ulardan uzr so‘raymiz. Biz, futbolchilar buni nazorat qila olmaymiz, ammo jamoadan kechirim so‘raymiz».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/898/4/share/2cfd73_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458984-brunu-o-proteste-fanatov-myu-mne-nechego-skazat-ya-zdes-dlya-togo-chto.html"
+    },
+    {
+      "title": "🗣 «Liverpul» bosh murabbiyi Barkolya chetlatilganidan so‘ng hakamlarning izchillik yo‘qligini tanqid qildi",
+      "body": "«Liverpul» ustozi Andoni Iraola «Chelsi»ga qarshi bahsda (0:3) hujumchi Bredli Barkolyaning maydondan chetlatilishiga munosabat bildirdi. U o‘yinchining to‘pni tepib yuborgani uchun olgan dastlabki sariq kartochkasi haqida to‘xtaldi.\n\n«Ikkinchi sariq kartochka, menimcha, haqiqatan ham qoidabuzarlik edi. Dastlabkisi bo‘yicha esa ikki jihat bor: Bredli hakamga bunday bahona bermasligi kerak edi. Ammo bu mavsumda 50 nafar boshqa futbolchi aynan shunday qilganini ko‘rdim va hech biriga kartochka ko‘rsatilmadi. Hakamlar bir xil qaror qabul qilishi lozim», — dedi murabbiy.",
+      "image": "https://img.championat.com/s/1200x630/news/big/v/f/trener-liverpulya-raskritikoval-neposledovatelnost-arbitrov-posle-udaleniya-barkola_179648790476738794.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727702-trener-liverpulya-raskritikoval-neposledovatelnost-arbitrov-posle-udaleniya-barkola.html"
+    },
+    {
+      "title": "⚽️ «Aston Villa» APL doirasida «Kristal Pelas» bilan o‘yinda 0:3 hisobidan qaytdi",
+      "body": "Premyer-liganing 14-turidan o‘rin olgan «Aston Villa» hamda «Kristal Pelas» o‘rtasidagi uchrashuv 3:3 hisobidagi jangovar durang bilan yakunlandi.\n\nMehmonlar Mateta (dubl) va Pinoning gollari evaziga 42-daqiqadayoq 3:0 hisobida oldinga chiqib olishdi. Birmingemliklar esa bunga Alisson (79-daqiqa), Brayan Majo (84-daqiqa) hamda Ibrohim Mbayening (90+6-daqiqa) gollari bilan javob qaytarib, aqlbovar qilmas kambek amalga oshirishdi.\n\nUshbu natijadan so‘ng «Aston Villa» 19 ochko bilan turnir jadvalida 12-o‘rinda bormoqda, «Kristal Pelas» esa 8 ochko bilan 20-pog‘onani egallab turibdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/r/n/aston-villa-otygralas-so-schyota-0-3-v-matche-apl-s-kristal-pelas_17964897431761880582.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727724-aston-villa-kristal-pelas-rezultat-matcha-5-dekabrya-schet-3-3-apl-2026-2027.html"
+    }
+  ],
+  "gemini_next": 1796493418.29755
 }
