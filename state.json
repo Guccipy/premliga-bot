@@ -183,7 +183,11 @@
       14949,
       14950,
       14951,
-      14952
+      14952,
+      14953,
+      14954,
+      14955,
+      14956
     ],
     "sportsru": [
       1117451981,
@@ -304,7 +308,10 @@
       1117459072,
       1117459096,
       1117459097,
-      1117459117
+      1117459117,
+      1117459141,
+      1117459142,
+      1117459199
     ],
     "championat": [
       6718334,
@@ -415,17 +422,11 @@
       6727724,
       6727740,
       6727844,
-      6727858
+      6727858,
+      6727848
     ]
   },
   "recent_titles": [
-    "🗣 Alonso iste'fo haqidagi mish-mishlar borasida: «Bu haqda amaldagidan ko‘ra gazetalarda ko‘proq yozishmoqda. Ichimizda hafsalasizlik va g‘azab to‘planib qolgandi, irodali g‘alaba his-tuyg‘ularni chiqarishga imkon berdi»",
-    "🛡 Pochettino APLda qolish uchun YeCHLda «MYu» yetakchilarini asraydi — The Touchline",
-    "🎯 «Liverpul» futbolchisi Gravenberx «RB Leypsig»ning transfer nishoniga aylandi — Plettenberg",
-    "🎯 «Manchester Yunayted» Archi Braunni sotib olishga qiziqish bildirmoqda",
-    "⚠️ «Chelsi» uchun «Liverpul»ga qarshi bo‘lajak uchrashuvdagi uchta asosiy xavf",
-    "📋 «Chelsi» — «Liverpul»: taxminiy boshlang‘ich tarkiblar",
-    "🛑 Rayan Gravenberx «Chelsi»ga transfer borasida qaror qabul qildi",
     "⚽️ «Manchester Siti» APL 14-turida «Brentford» bilan o‘ynaydi. O‘yin ertasi kuni Toshkent vaqti bilan 01:00 da boshlanadi",
     "🤕 Lamin Yamal «Manchester Siti»ga qarshi Chempionlar ligasi o‘yinini o‘tkazib yuboradi",
     "✅ «Manchester Yunayted» Maksi Arauxo transferi borasida ijobiy yangilik oldi",
@@ -478,8 +479,58 @@
     "👀 «Manchester Yunayted» va «Chelsi» Ilya Zabarniyga qiziqmoqda",
     "⚽️ Kunya «Koventri» bilan o‘yinning 10-daqiqasiga qadar dubl qayd etdi — har ikki gol Brunu pasidan so‘ng. «MYu» hujumchisida bu mavsum 19 o‘yinda 6 ta gol bor",
     "👕 «Koventri» «MYu» bilan o‘yin oldidan MINIBUS promokodi orqali futbolkalarni chegirma bilan sotdi. Mankunianliklar muxlislar noroziligi tufayli o‘yinga mikroavtobuslarda borishga uringan edi",
-    "🔴 «Man Yunayted» «Koventri Siti»ni yengib, Pochettino qo‘l ostida ilk g‘alabasini qo‘lga kiritdi"
+    "🔴 «Man Yunayted» «Koventri Siti»ni yengib, Pochettino qo‘l ostida ilk g‘alabasini qo‘lga kiritdi",
+    "📊 «Chelsi» 21 yil ichida ilk bor «Liverpul»ni uchta gol farqi bilan mag‘lub etdi",
+    "📊 «Manchester Yunayted» olti yil ichida ilk bor o‘yinning dastlabki 30 daqiqasida uchta gol urdi",
+    "📋 «Manchester Siti» «Brentford»ga qarshi o‘yin uchun asosiy tarkibni e’lon qildi: Xoland va Semenyo ilk daqiqalardan maydonga tushadi",
+    "🏆 Yamal Goal talqini bo‘yicha 2027-yilgi «Oltin to‘p»ni olishga asosiy da’vogar. Mbappe — 3-o‘rinda, Olise — 4, Xoland — 8, Wirtz — 10",
+    "📊 Brunuda «Koventri» bilan o‘yinning 1-bo‘limida 1+2 bor. «MYu» yarimhimoyachisi avgustdan beri ilk bor APLda o‘yindan gol urdi",
+    "⚠️ «MYu» APLning barcha 14 ta o‘yinida gol o‘tkazib yubordi. May oyidan beri «quruq» o‘yin yo‘q",
+    "❌ «Brayton» «Nottingem Forest» bilan durang o‘ynab, APLning qatorasiga to‘rtinchi o‘yinida gol ura olmadi"
   ],
-  "queue": [],
-  "gemini_next": 1796498808.120777
+  "queue": [
+    {
+      "title": "📊 «Manchester Yunayted» olti yil ichida ilk bor o‘yinning dastlabki 30 daqiqasida uchta gol urdi",
+      "body": "«Manchester Yunayted» Premyer-liganing 14-turidan o‘rin olgan «Koventri»ga qarshi o‘yinning dastlabki 30 daqiqasida uchta gol urdi. Mankunianliklar oxirgi marta bunday natijani olti yil avval qayd etishgan edi.\n\n«Koventri» bilan bahsda Mateus Kunya 8 va 10-daqiqalarda dubl qayd etdi, Brunu Fernandes esa 30-daqiqada uchinchi golni urdi. Oxirgi marta «MYu» 2020-yil 30-dekabrda «Lids»ga qarshi o‘yinda (6:2) dastlabki 30 daqiqada uchta gol urgan: o‘shanda Skott Maktominey 2 va 3-daqiqalarda, Brunu Fernandes esa 20-daqiqada ajralib turgan. Ushbu ikki o‘yin oralig‘ida jamoa 322 ta uchrashuv o‘tkazdi.",
+      "image": "https://britball.net/_nw/149/85831012.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_vpervye_za_shest_let_zabil_tri_gola_v_pervye_30_minut_matcha/2026-12-05-14954"
+    },
+    {
+      "title": "📋 «Manchester Siti» «Brentford»ga qarshi o‘yin uchun asosiy tarkibni e’lon qildi: Xoland va Semenyo ilk daqiqalardan maydonga tushadi",
+      "body": "«Manchester Siti» APL 15-turidan o‘rin olgan «Brentford»ga qarshi safar o‘yini uchun asosiy tarkibni e’lon qildi. Uchrashuv Toshkent vaqti bilan ertasi kuni soat 01:00 da boshlanadi.\n\nMaydonga tushadigan tarkib: Donnarumma, Nunes, Dias, Gexi, O’Rayli, Kovachich, Anderson, Fernandes, Ndiaye, Semenyo, Xoland.\nZahira: Rulli, Sherki, Doku, Reys, Gvardiol, Buaddi, Allan, Xusanov, Foden.\n\n«Manchester Siti» g‘alaba qozonsa, peshqadam «Arsenal» bilan farqni bir ochkoga qisqartirishi mumkin. «Brentford» esa chorshanba kuni «Arsenal» bilan durang o‘ynagan edi.",
+      "image": "https://britball.net/_nw/149/19663305.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_siti_objavil_startovyj_sostav_na_match_s_brentfordom_kholand_i_semeno_vyjdut_s_pervykh_minut/2026-12-05-14956"
+    },
+    {
+      "title": "🏆 Yamal Goal talqini bo‘yicha 2027-yilgi «Oltin to‘p»ni olishga asosiy da’vogar. Mbappe — 3-o‘rinda, Olise — 4, Xoland — 8, Wirtz — 10",
+      "body": "Goal sport portali 2027-yilgi «Oltin to‘p» mukofotiga asosiy da’vogarlar reytingini yangiladi. Ro‘yxatdan 10 nafar futbolchi o‘rin olgan bo‘lib, birinchi o‘rinni «Barselona» vingeri Lamine Yamal egalladi.\n\nAvvalgi reyting bilan taqqoslaganda Garri Keyn («Bavariya») va Dezire Due («PSJ») kuchli o‘nlikdan chiqib ketishdi. Ularning o‘rnini Jud Bellingem («Real») va Florian Wirtz («Liverpul») egalladi.\n\nTo‘liq reyting: Lamine Yamal, Rafinya, Kylian Mbappe, Michael Olise, Ousmane Dembele, Jud Bellingem, Vitinya, Erling Xoland, Deklan Rays, Florian Wirtz.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/914/1/share/5c397d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459141-yamal-favorit-na-zolotoj-myach-v-2027-m-vo-versii-goal-mbappe-3-j-olis.html"
+    },
+    {
+      "title": "📊 Brunuda «Koventri» bilan o‘yinning 1-bo‘limida 1+2 bor. «MYu» yarimhimoyachisi avgustdan beri ilk bor APLda o‘yindan gol urdi",
+      "body": "Brunu Fernandes «Koventri»ga qarshi uchrashuvning 1-bo‘limida «Manchester Yunayted»ning barcha uchta golida ishtirok etdi.\n\n8 va 10-daqiqalarda u Mateus Kunyaga assistentlik qildi. 30-daqiqada esa «MYu» kapitani o‘zi gol urdi. Bu portugaliyalik futbolchining Premyer-ligada 30-avgustdan («Ipsvich»ga qarshi 5:2) beri o‘yindan urgan ilk golidir. 8-noyabr kuni «Aston Villa» bilan bahsda (4:4) u faqat penaltidan gol urgan edi.\n\nBrunu joriy mavsumda APLning 13 ta o‘yinida 5 ta gol urdi, shuningdek Chempionlar ligasida 4 ta gol urishga erishgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/914/2/share/1044eb_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459142-u-brunu-12-v-1-m-tajme-matcha-s-koventri-xavbek-myu-zabil-s-igry-v-apl.html"
+    },
+    {
+      "title": "⚠️ «MYu» APLning barcha 14 ta o‘yinida gol o‘tkazib yubordi. May oyidan beri «quruq» o‘yin yo‘q",
+      "body": "«Manchester Yunayted» Premyer-liganing qatorasiga 14-o‘yinida gol o‘tkazib yubordi. Maurisio Pochettino jamoasi APLning 14-turida «Koventri»ni qabul qilmoqda (3:1, ikkinchi bo‘lim).\n\nMehmonlar 53-daqiqada gol urishdi — Jek Rudoni Mateus Kunyaning qoidabuzarligi uchun belgilangan penaltini aniq amalga oshirdi.\n\nMankunianliklar oxirgi marta chempionatda 24-may kuni darvozasini daxlsiz saqlab qolishgan edi. Ushbu mavsumda jamoa barcha 14 ta o‘yinda gol o‘tkazib yubordi — jami 28 ta gol.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/919/9/share/186e26_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459199-myu-propustil-vo-vsex-14-matchax-apl-suxix-igr-net-s-maya.html"
+    },
+    {
+      "title": "❌ «Brayton» «Nottingem Forest» bilan durang o‘ynab, APLning qatorasiga to‘rtinchi o‘yinida gol ura olmadi",
+      "body": "Angliya Premyer-ligasining 14-turidan o‘rin olgan «Nottingem Forest» va «Brayton» o‘rtasidagi uchrashuv 0:0 hisobidagi durang bilan yakunlandi. Kris Kavana boshchiligidagi hakamlar brigadasi boshqargan bahs Manchesterdagi «Old Trafford» stadionida bo‘lib o‘tdi.\n\n«Brayton» Angliya chempionatining qatorasiga to‘rtinchi o‘yinida gol ura olmadi. Avvalroq jamoa «Bornmut» bilan ochko bo‘lishgan (0:0), shuningdek «Nyu-Kasl Yunayted» (0:1) va «Xall Siti»ga (0:2) imkoniyatni boy bergan edi.\n\n«Nottingem Forest» 14 o‘yindan 14 ochko jamg‘arib 15-o‘rinni egallab turibdi. «Brayton» 24 ochko bilan to‘rtinchi pog‘onada. Turnir jadvalini «Arsenal» (30 ochko) boshqarmoqda.",
+      "image": "https://st.championat.com/i/share.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727848-nottingem-forest-brajton-end-houv-albion-rezultat-matcha-5-dekabrya-2026-schet-0-0-apl-2026-2027.html"
+    }
+  ],
+  "gemini_next": 1796501498.8553455
 }
