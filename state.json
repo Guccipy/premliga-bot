@@ -132,7 +132,11 @@
       14897,
       14898,
       14899,
-      14887
+      14887,
+      14900,
+      14901,
+      14902,
+      14903
     ],
     "sportsru": [
       1117451981,
@@ -218,7 +222,8 @@
       1117458159,
       1117458195,
       1117458265,
-      1117458272
+      1117458272,
+      1117458306
     ],
     "championat": [
       6718334,
@@ -299,15 +304,13 @@
       6726718,
       6726732,
       6726790,
-      6726298
+      6726298,
+      6726900,
+      6726934,
+      6726960
     ]
   },
   "recent_titles": [
-    "⚽️ Messi, Buffon, Kellini, Runi, Aguero va boshqalar Tevesning xayrlashuv o‘yinida qatnashadi, Ronaldu esa yo‘q",
-    "🗣 Lempard: «MYu» — buyuk klub, Pochettino esa tezroq ta'sir o‘tkazishga harakat qilmoqda»",
-    "🗣 De Zerbi «Tottenxem»ning «Fulxem»ga urgan goli bekor qilingani haqida gapirdi",
-    "🏆 «Arsenal»ga chempionlik unvonini himoya qilishda yordam berishi mumkin bo‘lgan ikki ustunlik",
-    "⚠️ Politsiya «Nyukasl» va «Sanderlend» derbisi oldidan misli ko‘rilmagan cheklovlar joriy qildi",
     "💰 Devid Bekxemga «Manchester Yunayted»ni Gleyzerlardan sotib olib, qutqarish taklif qilindi",
     "😡 «Chelsi»dan 48 million funtga ketib, zaxirada qolib ketdi: Andrey Santos «Manchester Yunayted»dagi holatidan g‘azabda",
     "🗣 Iraola Virtsning «Sanderlend»ga urgan goli haqida: «To‘p aniq o‘yinda qolgan edi. Uning maydondan chiqib ketganiga hech qanday dalil yo‘q»",
@@ -362,8 +365,42 @@
     "📝 Plettenberg «Liverpul» Arauxoni «Barselona»dan sotib olish bo‘yicha qaror qabul qilgan-qilmaganini ma'lum qildi",
     "🎙 Jeymi Karrager Pochettinoni «Manchester Yunayted» tarkibini tanlagani uchun tanqid qildi",
     "⚽️ Angliya chempionati. «Chelsi» «Liverpul»ga qarshi, «MYu» «Koventri»ni qabul qiladi, «Man Siti» «Brentford» mehmoni bo‘ladi, «Tottenxem» va «Arsenal» yakshanba kuni o‘ynaydi",
-    "⏰ «Chelsi» — «Liverpul»: APL 14-tur o‘yini soat nechada boshlanadi va translyatsiyani qayerda tomosha qilish mumkin"
+    "⏰ «Chelsi» — «Liverpul»: APL 14-tur o‘yini soat nechada boshlanadi va translyatsiyani qayerda tomosha qilish mumkin",
+    "📊 Chempionlik poygasi va o‘zini saqlab qolish uchun kurash: APL 14-turi uchun taxminlar",
+    "💡 Marko Palestra «Chelsi»ning tarkibiy muammolarini hal qilishga yordam berishi mumkin",
+    "🤬 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishi tufayli g‘azabda",
+    "🔄 «Chelsi»ning transfer yangiliklari: Endrik, Rayan Gravenberx va Estevaoning kelajagi",
+    "🎯 Angliya va A Seriya klublari «Fulxem» himoyachisi Beyssiga qiziqmoqda — Skira"
   ],
-  "queue": [],
-  "gemini_next": 1796456272.597317
+  "queue": [
+    {
+      "title": "💡 Marko Palestra «Chelsi»ning tarkibiy muammolarini hal qilishga yordam berishi mumkin",
+      "body": "Italiyalik himoyachi Marko Palestra jarohatidan tuzalgach, hali Malo Gyustoni asosiy tarkibdan siqib chiqara olgani yo‘q. Biroq uning hujumkor xususiyatlari Xabi Alonsoning hozirgi tizimidagi o‘ng qanot himoyachisi roliga juda mos keladi.\n\nAgar Palestra o‘ng qanotda mustahkam o‘rnashib olsa, Alonso Josh Achimpongni himoya markazida Levi Kolvill bilan juftlikda sinab ko‘rishi mumkin. Bu esa Moyses Kaysedoni o‘zining qadrdon tayanch yarimhimoyachisi pozitsiyasiga qaytarish imkonini beradi.\n\nKlubning katta xarajatlariga qaramay, aynan akademiya tarbiyalanuvchilari Achimpong va Kolvill markaziy himoya uchun maqbul yechim bo‘lishi kutilmoqda.",
+      "image": "https://britball.net/_nw/149/54198550.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/marko_palestra_mozhet_pomoch_reshit_kadrovye_problemy_chelsi/2026-12-05-14901"
+    },
+    {
+      "title": "🤬 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishi tufayli g‘azabda",
+      "body": "«Manchester Yunayted» rahbariyati 16 yoshli hujumchi Jey Jey Gabrielning Madridning «Real» klubiga o‘tayotgani sababli juda darg‘azab. Sentyabr oyida klub futbolchining ro‘yxatdan chiqarish haqidagi iltimosini rad etgan edi.\n\nGabriel «Real»ga o‘tishga rozilik bergan va madridliklar «MYu» bilan rasmiy muzokaralarni boshlagan. «Qirollik klubi» 1 million funtdan kamroq kompensatsiya to‘lashi kutilmoqda. Romano ushbu transfer «Kastilya» uchun mo‘ljallanganini va u yanvarda ketmoqchi bo‘lgan Endrikning o‘rnini bosmasligini ta'kidladi.\n\nFutbolchining agenti Ali Barat barcha tomonlarni kelishtirish va yakuniy ruxsatni olish uchun faol ish olib bormoqda.",
+      "image": "https://britball.net/_nw/149/33218645.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fabricio_romano_manchester_junajted_v_jarosti_iz_za_ukhoda_dzhej_dzhej_gabriehlja/2026-12-05-14902"
+    },
+    {
+      "title": "🔄 «Chelsi»ning transfer yangiliklari: Endrik, Rayan Gravenberx va Estevaoning kelajagi",
+      "body": "«Chelsi» qishki transfer oynasi oldidan bir qator variantlarni ko‘rib chiqmoqda. Londonliklar «Real» hujumchisi Endrikning yanvardagi transfer shartlarini bilish uchun uning vakillari bilan bog‘langan. Braziliyalik futbolchiga «Milan», «Arsenal» va «MYu» ham qiziqmoqda.\n\nShuningdek, klub «Liverpul» yarimhimoyachisi Rayan Gravenberxni nishonga olgan. U «Bornmut» qo‘yib yuborishni xohlamayotgan Aleks Skottga muqobil variant sifatida ko‘rilmoqda.\n\nBosh murabbiy PSJ qiziqayotgan Estevao jamoa uchun juda muhim ekanini va u zich mudofaani yorib o‘tishda sehrli daqiqalarni taqdim eta olishini ta'kidladi.",
+      "image": "https://britball.net/_nw/149/25458602.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/transfernye_novosti_chelsi_ehndrik_rajan_gravenberkh_i_budushhee_ehstevao/2026-12-05-14903"
+    },
+    {
+      "title": "🎯 Angliya va A Seriya klublari «Fulxem» himoyachisi Beyssiga qiziqmoqda — Skira",
+      "body": "«Fulxem»ning 26 yoshli nigeriyalik himoyachisi Kelvin Beyssi bir nechta Yevropa klublari e'tiborini tortdi. Insayder Nikolo Skiraning xabar berishicha, Angliyaning ikkita klubi va Italiya A Seriyasining bir vakili futbolchini kelasi yozda erkin agent sifatida o‘z safga qo‘shib olmoqchi.\n\nBeyssining londonliklar bilan amaldagi shartnomasi iyun oyida tugaydi, biroq «Fulxem»da bitimni 2028-yilgacha uzaytirish opsiyasi bor. Bundan tashqari, klub futbolchiga 2031-yilgacha mo‘ljallangan yangi shartnoma taklif qilgan.\n\nJoriy mavsumda nigeriyalik himoyachi barcha musobaqalarda 15 ta o‘yinda maydonga tushdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/e/k/kluby-iz-anglii-i-serii-a-interesuyutsya-zaschitnikom-fulhema-bejssi-skira_179645311132451052.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6726934-kluby-iz-anglii-i-serii-a-interesuyutsya-zaschitnikom-fulhema-bejssi-skira.html"
+    }
+  ],
+  "gemini_next": 1796458878.789824
 }
