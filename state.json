@@ -188,7 +188,8 @@
       14954,
       14955,
       14956,
-      14957
+      14957,
+      14981
     ],
     "sportsru": [
       1117451981,
@@ -320,7 +321,12 @@
       1117459336,
       1117459360,
       1117459387,
-      1117459406
+      1117459406,
+      1117459422,
+      1117459429,
+      1117459433,
+      1117459438,
+      1117459442
     ],
     "championat": [
       6718334,
@@ -439,14 +445,12 @@
       6727932,
       6727944,
       6727976,
-      6727982
+      6727982,
+      6728016,
+      6728036
     ]
   },
   "recent_titles": [
-    "🗣 Rednapp Lempard haqida: «Men endi «Koventri» muxlisiman, Frenk ularni APLda saqlab qoladi deb umid qilaman. O‘ylaymanki, unga top-murabbiy bo‘lish yozilgan, uning mehnatsevarligi aqlbovar qilmas darajada»",
-    "📋 «Chelsi» — «Liverpul»: APL 14-tur o‘yini uchun boshlang‘ich tarkiblar",
-    "💰 «MYu» qishda 100 million yevro sarflay oladi, klub yetti nafar futbolchiga qiziqmoqda — AS",
-    "🗣 «Manchester Yunayted» inqirozi, Koul Palmerning kelajagi va «Manchester Siti»ga qarshi sanksiyalar: muxlislar fikri",
     "💼 «Manchester Yunayted» yanvarda ikki rahbarning vakolatlarini kengaytiradi",
     "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yin oldidan Karringtonda norozilik bildirmoqda",
     "👀 «Tottenxem», «Monako» va yana ikki klub «Rusenborg» hujumchisi Shyaxani kuzatmoqda — Konur",
@@ -502,8 +506,34 @@
     "🗣 Lempard «MYu»dan uchralgan 1:3 haqida: «O‘yin kechikishi «Koventri»ga ta’sir qilgan-qilmaganini muhokama qilmoqchi emasman. 1-bo‘limda raqibdan ancha ortda qoldik, 2-bo‘limda esa yaxshiroq o‘ynab, hisobni tenglashtirishimiz mumkin edi»",
     "🗣 Pochettino norozilik bildirayotgan «MYu» fanatiga: «Hozir birga bo‘lishimiz kerak, chunki bo‘ron markazidamiz. Norozilikni keyinroq bildirishingiz mumkin, biz siz tomoningizda bo‘lamiz»",
     "🗣 Pochettino «MYu»ning norozi fanatlari bilan suhbati haqida: «Men o‘zimni hurmat bilan tutdim, ular ham. «MYu» o‘yinga o‘z vaqtida yetib borishni istagandi — shu jumladan «Koventri»ga hurmat yuzasidan»",
-    "🗣 «Yakuniy hisobdan juda hafsalam pir bo‘ldi». Van Deyk — «Chelsi»dan uchralgan mag‘lubiyat haqida"
+    "🗣 «Yakuniy hisobdan juda hafsalam pir bo‘ldi». Van Deyk — «Chelsi»dan uchralgan mag‘lubiyat haqida",
+    "😬 «Manchester Siti» himoyadagi qo‘pol xato sabab «Brentford» ustidan g‘alabani qo‘ldan boy berdi",
+    "📊 Xolandda joriy mavsum «Man Siti» va Norvegiya safida 25 ta o‘yinda 23 ta gol bor. Hujumchi APL to‘purarlari poygasida peshqadamlik qilmoqda",
+    "📊 Xoland bir klub safida APLda London jamoalari mehmonida urilgan gollar bo‘yicha Runining rekordini takrorladi — 28 ta gol",
+    "🗣 Pochettino Yoroning «Koventri» bilan o‘yinning 2-daqiqasidagi jarohati haqida: «Ehtimol, sabab tayyorlanishga vaqtimiz bo‘lmaganidadir. Yana 5–10 daqiqa kutishga nima xalaqit berdi? Buni tushunmayman»"
   ],
-  "queue": [],
-  "gemini_next": 1796508989.481006
+  "queue": [
+    {
+      "title": "📊 Xolandda joriy mavsum «Man Siti» va Norvegiya safida 25 ta o‘yinda 23 ta gol bor. Hujumchi APL to‘purarlari poygasida peshqadamlik qilmoqda",
+      "body": "«Manchester Siti» hujumchisi Erling Xoland APL 14-turidan o‘rin olgan «Brentford»ga qarshi o‘yinning 45-daqiqasida penaltini aniq amalga oshirib, turnirdagi 12-golini urdi.\n\nNorvegiyalik futbolchi APL to‘purarlari poygasida birinchi o‘rinda bormoqda — 8 ta gol urgan «Lids» hujumchisi Dominik Kalvert-Lyuin ikkinchi o‘rinni egallab turibdi.\n\nJoriy mavsumda 26 yoshli hujumchi «Manchester Siti» va Norvegiya milliy terma jamoasi safida jami 25 ta o‘yinda 23 ta gol urishga erishdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/942/2/share/9ccecd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459422-u-xolanda-23-gola-v-25-matchax-sezona-za-man-siti-i-norvegiyu-forvard-.html"
+    },
+    {
+      "title": "📊 Xoland bir klub safida APLda London jamoalari mehmonida urilgan gollar bo‘yicha Runining rekordini takrorladi — 28 ta gol",
+      "body": "«Manchester Siti» hujumchisi Erling Xoland APLda bir klub tarkibida London jamoalariga qarshi mehmondagi o‘yinlarda urilgan gollar soni bo‘yicha Ueyn Runining rekordini takrorladi.\n\nNorvegiyalik futbolchi «Brentford»ga qarshi uchrashuvda penaltini aniq tepib, Londondagi safar o‘yinlaridagi 28-golini urdi.\n\nIlgari «Manchester Yunayted» sobiq hujumchisi Ueyn Runi ham bir klub safida xuddi shuncha gol urgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/943/3/share/cf0c86_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459433-xoland-povtoril-rekord-runi-po-golam-londonskim-komandam-na-vyezde-v-a.html"
+    },
+    {
+      "title": "🗣 Pochettino Yoroning «Koventri» bilan o‘yinning 2-daqiqasidagi jarohati haqida: «Ehtimol, sabab tayyorlanishga vaqtimiz bo‘lmaganidadir. Yana 5–10 daqiqa kutishga nima xalaqit berdi? Buni tushunmayman»",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Leni Yoroning «Koventri» bilan o‘yindagi jarohati match kechikishidan so‘ng shoshilinch tayyorgarlik bilan bog‘liq bo‘lishi mumkinligini aytdi. Shanba kuni «MYu» muxlislar noroziligi sabab 1,5 soat kechiktirilgan o‘yinda 3:1 hisobida g‘alaba qozondi. Yoro esa 2-daqiqadayoq jarohat olib, sonining orqa mushagini ushlagancha maydondan chiqdi.\n\n«Rostini aytsam, tushunmayman. Biz o‘z vaqtida kelolmadik, lekin yetib kelgach, yana 5-10 daqiqa kutishning nima muammosi bor edi? Nega shoshilish kerak? Leni Yoroning jarohati tayyorlanishga vaqtimiz bo‘lmagani bilan bog‘liq deb o‘ylayman», — dedi Pochettino.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/944/2/share/900d50_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459442-pochettino-o-travme-joro-na-2-j-minute-matcha-s-koventri-vozmozhno-eto.html"
+    }
+  ],
+  "gemini_next": 1796511691.32438
 }
