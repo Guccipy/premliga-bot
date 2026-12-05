@@ -162,7 +162,10 @@
       14927,
       14928,
       14929,
-      14930
+      14930,
+      14932,
+      14933,
+      14934
     ],
     "sportsru": [
       1117451981,
@@ -258,7 +261,10 @@
       1117458470,
       1117458482,
       1117458523,
-      1117458630
+      1117458630,
+      1117458646,
+      1117458648,
+      1117458661
     ],
     "championat": [
       6718334,
@@ -354,16 +360,12 @@
       6727186,
       6727280,
       6727310,
-      6727332
+      6727332,
+      6727344,
+      6727348
     ]
   },
   "recent_titles": [
-    "⚡️ Sherkining «Manchester Siti» qaydnomasidan chiqarib tashlanishi sababi ma'lum bo‘ldi",
-    "📊 «Manchester Yunayted» so‘rovda qatnashgan muxlislarining 82 foizi «Old Trafford»dan ko‘chib o‘tishga qarshi chiqdi",
-    "🗣 La Liga prezidenti yana «Manchester Siti»ga qarshi ayblovlar bilan chiqdi",
-    "🔄 Ruhoniydan mamlakat prezidentigacha: faoliyatini yakunlab, hayotini tubdan o‘zgartirgan 10 nafar futbolchi",
-    "🗣 Pochettino Brunoning xulq-atvori haqida: «Muloqot madaniyati ustida ishlash va hakamlarga ko‘proq hamdardlik ko‘rsatish kerak. Yondashuvni o‘zgartirish lozim, hakamlar ham hayajonlanadi»",
-    "🎯 «Real», «Barselona» va «Siti» «Tottenxem» himoyachisiga qiziqish bildirmoqda — Caught Offside",
     "🗣 Entso Maresca «Manchester Siti»dan bir nechta futbolchining yanvarda ketishini istisno etmadi",
     "🗣 Sesk Fabregas faoliyatidagi eng katta afsusini aytdi va Vengerga uzr so‘radi",
     "💼 Egbali «Chelsi»da Abramovich davridagi boshqaruv modelini qaytarmoqchi",
@@ -417,8 +419,50 @@
     "🗣 «Manchester Yunayted» inqirozi, Koul Palmerning kelajagi va «Manchester Siti»ga qarshi sanksiyalar: muxlislar fikri",
     "💼 «Manchester Yunayted» yanvarda ikki rahbarning vakolatlarini kengaytiradi",
     "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yin oldidan Karringtonda norozilik bildirmoqda",
-    "👀 «Tottenxem», «Monako» va yana ikki klub «Rusenborg» hujumchisi Shyaxani kuzatmoqda — Konur"
+    "👀 «Tottenxem», «Monako» va yana ikki klub «Rusenborg» hujumchisi Shyaxani kuzatmoqda — Konur",
+    "🗣 Xabi Alonso Moyses Kaysedoning «Chelsi» yarimhimoyasiga qaytishini tushuntirdi",
+    "🎯 «Arsenal» Adam Uortonning 75 million funtlik transferi bo‘yicha muzokaralarni faollashtirdi",
+    "🗣 Deklan Rays «Arsenal»ni «Tottenxem» bilan derbi oldidan asosiy muammoni to‘g‘rilashga chaqirdi",
+    "⚠️ Van Deyk «Liverpul» jarima maydonchasida Uelbekning oyog‘iga tegdi. Huper burchak to‘pi belgiladi, VAR aralashmadi",
+    "🗣 «Bu «MYu» men 70-yillarda quyi ligaga tushib ketgan jamoadan ham yomonroq. Himoyaning o‘zi yo‘q». Klub sobiq futbolchisi Makkalliog 19-o‘rin haqida",
+    "⚽️ «Chelsi» — «Liverpul»: Kaysedo 17-daqiqada mezbonlarni oldinga olib chiqdi"
   ],
-  "queue": [],
-  "gemini_next": 1796479228.1386611
+  "queue": [
+    {
+      "title": "🎯 «Arsenal» Adam Uortonning 75 million funtlik transferi bo‘yicha muzokaralarni faollashtirdi",
+      "body": "«Arsenal» «Kristal Pelas» yarimhimoyachisi Adam Uortonni o‘z safiga qo‘shib olish borasidagi harakatlarini kuchaytirdi. 22 yoshli futbolchi uchun uning klubi 75 million funt talab qilmoqda.\n\n«Kristal Pelas» futbolchi bilan 2027 yilning yozida xayrlashishga tayyorlanmoqda, yanvarda esa uning ketishi ehtimoldan yiroq. «Arsenal» hali rasmiy taklif bilan chiqmagan bo‘lsa-da, poygada yetakchi bo‘lishga intilmoqda. Uortonga shuningdek «Liverpul», «Manchester Yunayted» va «Real» ham qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/149/92521797.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_aktiviziroval_peregovory_po_transferu_adama_uortona_za_75_mln_funtov/2026-12-05-14933"
+    },
+    {
+      "title": "🗣 Deklan Rays «Arsenal»ni «Tottenxem» bilan derbi oldidan asosiy muammoni to‘g‘rilashga chaqirdi",
+      "body": "«Arsenal» yarimhimoyachisi Deklan Rays Shimoliy London derbisi oldidan jamoadoshlarini hujumda samaraliroq bo‘lishga chaqirdi. Jamoa yaxshi o‘yin ko‘rsatayotganiga qaramay, barcha musobaqalarda ketma-ket to‘rtta bahsda durang o‘ynadi.\n\nRaysning so‘zlariga ko‘ra, jamoa ustunlikka ega bo‘lgan paytda o‘yinni g‘alaba bilan yakunlashi kerak. U «Tottenxem» Roberto De Dzerbi qo‘l ostida ancha kuchayganini va derbi «to‘pchilar» uchun omadsiz seriyani to‘xtatish uchun ajoyib imkoniyat ekanini ta'kidladi.",
+      "image": "https://britball.net/_nw/149/25305662.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/deklan_rajs_prizval_arsenal_ispravit_glavnuju_problemu_pered_derbi_s_tottenkhehmom/2026-12-05-14934"
+    },
+    {
+      "title": "⚠️ Van Deyk «Liverpul» jarima maydonchasida Uelbekning oyog‘iga tegdi. Huper burchak to‘pi belgiladi, VAR aralashmadi",
+      "body": "APLning 14-turidan o‘rin olgan «Chelsi» va «Liverpul» bahsida bahsli vaziyat yuz berdi. \n\nUchrashuvning 3-daqiqasida Jenni Uelbek Koul Palmerdan to‘pni qabul qilib olgach, mersisaydliklar himoyachisi Virjil van Deyk uning oyog‘iga tegdi. To‘p Uelbekdan maydon tashqarisiga chiqib ketdi va bosh hakam Saymon Huper burchak to‘pi ko‘rsatdi. VAR hakami Kreyg Pouson epizodga aralashmadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/864/6/share/69fcef_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458646-van-dejk-zadel-nogu-uelbeka-v-shtrafnoj-liverpulya-xuper-naznachil-ugl.html"
+    },
+    {
+      "title": "🗣 «Bu «MYu» men 70-yillarda quyi ligaga tushib ketgan jamoadan ham yomonroq. Himoyaning o‘zi yo‘q». Klub sobiq futbolchisi Makkalliog 19-o‘rin haqida",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Jeyms Makkalliog jamoaning APLdan tushib ketishi mumkinligini aytdi. 13 turdan keyin klub 8 ochko bilan 19-o‘rinda bormoqda.\n\nSobiq futbolchining fikricha, jamoaning asosiy ojiz nuqtasi himoya bo‘lib, amaldagi tarkib u 70-yillarda o‘ynagan davrdagidan ham zaifroq ko‘rinmoqda. Makkalliog Bruno Fernandesh va Harri Maguayr kabi tajribali yetakchilarni jamoani birlashtirishga va ichki gaplarni ommaga chiqarmasdan Maurisio Pochettinoga yordam berishga chaqirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/864/8/share/b7201c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117458648-eks-igrok-myu-makkalliog-dopustil-vylet-kluba-iz-apl-esli-manchester-n.html"
+    },
+    {
+      "title": "⚽️ «Chelsi» — «Liverpul»: Kaysedo 17-daqiqada mezbonlarni oldinga olib chiqdi",
+      "body": "APLning 14-turida «Chelsi» o‘z maydonida «Liverpul»ni qabul qilmoqda. Uchrashuv Toshkent vaqti bilan 17:30 da start oldi.\n\nO‘yinning 17-daqiqasida mezbonlar yarimhimoyachisi Moyses Kaysedo hisobni ochdi — 1:0. Mazkur tur oldidan «Chelsi» 19 ochko bilan 9-o‘rinda, «Liverpul» esa 25 ochko bilan 3-pog‘onada borayotgandi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/e/b/chelsi-liverpul-kajsedo-vyvel-hozyaev-vperyod-na-17-j-minute_1796475077185340916.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6727344-chelsi-liverpul-kajsedo-vyvel-hozyaev-vperyod-na-17-j-minute.html"
+    }
+  ],
+  "gemini_next": 1796482014.0086153
 }
