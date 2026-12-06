@@ -244,7 +244,9 @@
       15004,
       15005,
       15007,
-      15013
+      15013,
+      15015,
+      15016
     ],
     "sportsru": [
       1117451981,
@@ -408,7 +410,10 @@
       1117460444,
       1117460445,
       1117460502,
-      1117460511
+      1117460511,
+      1117460547,
+      1117460526,
+      1117460564
     ],
     "championat": [
       6718334,
@@ -557,7 +562,9 @@
       6729328,
       6729392,
       6729448,
-      6729476
+      6729476,
+      6729484,
+      6729492
     ]
   },
   "recent_titles": [
@@ -636,10 +643,39 @@
     "🎯 «Bavariya» va «Liverpul» 17 yoshli braziliyalik iqtidor Eduardo Papeni o‘z safiga qo‘shib olmoqchi",
     "🏌️ Pep Gvardiolaning «Man Siti»dan keyingi hayoti: golf, oila va katta futbolga qaytish",
     "🗣 Arteta «Tottenxem» bilan 1:1 haqida: ««Arsenal» birinchi bo‘limda ustunlik qildi, lekin keskinlik yetishmadi»",
-    "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»"
+    "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»",
+    "🗣 Teddi Sheringem Avram Gleyzerni keskin tanqid qildi va «Manchester Yunayted» APLdan chiqib ketishi mumkinligidan ogohlantirdi",
+    "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
+    "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
+    "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»"
   ],
-  "queue": [],
-  "gemini_next": 1796599851.4137425,
+  "queue": [
+    {
+      "title": "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
+      "short": "«MYu» fanatlari namoyishlarni davom ettirmoqchi",
+      "body": "«Manchester Yunayted» ishqibozlari klub rahbariyati ular bilan muloqot boshlamaguncha e’tiroz aksiyalarini davom ettirish niyatida. Shanba kuni niqobli namoyishchilar Karringtondagi baza yo‘llarini to‘sib qo‘yishgani sababli, Maurisio Pochettino va futbolchilar «Koventri» bilan o‘yinga ikki soatdan ortiq vaqt davomida jo‘nab keta olishmadi.\n\nUshbu kechikishga qaramay, mankunianliklar 3:1 hisobida g‘alaba qozonishdi. Sky News nashriga bergan intervyusida muxlislardan biri rahbariyatning reaksiyasini hurmatsizlik deb atadi va klub egalari hech qachon fanatlar bilan muloqot qilmaganini ta’kidladi.\n\nIshqiboz yangi aksiyalar rejalashtirilganini tasdiqladi. U rahbariyat ularning noroziligini tushunmaguncha hamda o‘zgarishlar bo‘lmaguncha ortga chekinmasliklarini va ushbu urushni davom ettirishlarini aytdi.",
+      "image": "https://britball.net/_nw/150/91816889.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/oni_nachali_ehtu_vojnu_fanaty_manchester_junajted_poobeshhali_prodolzhit_protesty/2026-12-06-15016"
+    },
+    {
+      "title": "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
+      "short": "Manchini «Siti»ning qoidabuzarliklari haqida gapirdi",
+      "body": "«Manchester Siti»ning sobiq bosh murabbiyi Roberto Manchini klubning moliyaviy qoidabuzarliklari atrofidagi surishtiruvlar uning muammosi emasligini ma’lum qildi. Mustaqil komissiya hisobotida Manchini 2009-yildan 2013-yilgacha bo‘lgan davrda maoshining bir qismini noqonuniy ravishda olganidan xabardor bo‘lgani aytilgan edi.\n\n«Men bu haqida ko‘p marta gapirganman. Qo‘shimcha qiladigan gapim yo‘q. Bu mening emas, «Manchester Siti»ning muammolari. Ular men bilan emas, klub bilan gaplashishlari kerak», — dedi Italiya terma jamoasi murabbiyi Rai telekanaliga bergan intervyusida.\n\nKomissiya qarorida ta’kidlanishicha, «Siti» «Al-Jazira» bilan kelishuv orqali Manchining 8 million funtlik to‘lovlarini yashirgan. Uning ismi hujjatlarda 325 marta tilga olingan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/052/6/share/09c030_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460526-manchini-o-narusheniyax-siti-eto-ne-moya-problema-a-kluba-ya-uzhe-mnog.html"
+    },
+    {
+      "title": "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»",
+      "short": "«Barnet» murabbiyi «MYu» bilan o‘ynamoqchi",
+      "body": "Angliya to‘rtinchi divizioni vakili «Barnet» jamoasi bosh murabbiyi Din Brennan Angliya kubogida «Manchester Yunayted»ga qarshi to‘qnash kelishni xohlayotganini bildirdi. Uning jamoasi turnirning ikkinchi bosqichida «Plimut Parkvey»ni 1:0 hisobida mag‘lub etib, keyingi bosqichga yo‘l oldi.\n\nUchinchi raundda qaysi jamoa bilan o‘ynashni istashi haqidagi savolga murabbiy shunday javob berdi: «Biz «Man Yunayted» tushsa, xursand bo‘lardik. Hozir barcha «MYu» bilan o‘ynashga qarshi emas. Ularning sport formasiga bir qarang».\n\nBrennan «MYu»ga hurmatsizlik qilmoqchi emasligini, ammo «Arsenal» yoki «Man Siti» kabi jamoalar raqib bo‘lsa, o‘yin juda og‘ir kechishini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/056/4/share/ab1c60_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460564-trener-barneta-iz-4-j-ligi-anglii-byli-by-rady-sygrat-s-myu-v-kubke-se.html"
+    }
+  ],
+  "gemini_next": 1796604676.4723265,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -663,7 +699,12 @@
     "Артета после 5 ничьих подряд: «Сейчас декабрь, «Арсенал» проиграл один матч. Сколько в Европе команд с одним поражением?»",
     "Арбелоа о том, что судья не наказал Миколенко за подкат, приведший к травме игрока «Фулхэма»: «Лучше промолчу, иначе меня отправят обратно в Испанию»",
     "Де Дзерби извинился перед Артетой за празднование гола перед скамейкой «Арсенала»",
-    "«Тоттенхэм Хотспур» не смог обыграть «Арсенал» в девятом матче подряд"
+    "«Тоттенхэм Хотспур» не смог обыграть «Арсенал» в девятом матче подряд",
+    "Тедди Шерингем раскритиковал Аврама Глейзера и предупредил о возможном вылете «Манчестер Юнайтед» из АПЛ",
+    "«Они начали эту войну»: фанаты «Манчестер Юнайтед» пообещали продолжить протесты",
+    "Манчини о нарушениях «Сити» при выплатах ему: «Это не мои проблемы, а клуба. Я уже много раз это говорил»",
+    "Тренер «Барнета» из 4-й лиги Англии: «Были бы рады сыграть с «МЮ» в Кубке. Сейчас все были бы рады – посмотрите на их форму»",
+    "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»"
   ],
   "daily": {
     "2026-12-07": [
@@ -730,6 +771,10 @@
       {
         "short": "Arbeloa Mikolenko va King jarohati haqida",
         "link": "https://t.me/premliga_uz/319"
+      },
+      {
+        "short": "Teddi Sheringem Gleyzerni tanqid qildi",
+        "link": "https://t.me/premliga_uz/320"
       }
     ]
   },
