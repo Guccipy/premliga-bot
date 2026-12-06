@@ -628,14 +628,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
-      "short": "De Zerbi «Arsenal» bilan durang haqida",
-      "body": "«Tottenxem» bosh murabbiyi Roberto De Zerbi APL 14-turida «Arsenal» bilan qayd etilgan durang (1:1) haqida fikr bildirdi. U o‘yindan mamnunligini, lekin jamoasi g‘alabaga loyiq bo‘lganini ta’kidladi.\n\n«Ajoyib o‘yin bo‘ldi! Biz xafamiz, chunki g‘alaba qozonishimiz mumkin edi. Jamoa qurish jarayoni bir necha oy oldin boshlandi, shuning uchun xotirjamlikni saqlashimiz kerak. Har bir o‘yinda istalgan raqib bilan bellasha olamiz, lekin barqarorlik zarur», — dedi De Zerbi. Murabbiy, shuningdek, Dominik Solanke, Pedro Porro va Jeyms Meddisonning o‘yinini alohida e’tirof etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/044/4/share/079261_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460444-de-dzerbi-ob-11-s-arsenalom-otlichnaya-igra-dvux-bolshix-komand-totten.html"
-    },
-    {
       "title": "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari",
       "short": "APL 14-tur o‘yinlari natijalari",
       "body": "Angliya Premyer-ligasining 2026/2027-yilgi mavsumida 14-tur bahslari yakunlandi. Turnir jadvalini 31 ochko bilan «Arsenal» boshqarib bormoqda, «Manchester Siti» 27 ochko bilan ikkinchi, «Liverpul» esa 25 ochko bilan uchinchi o‘rinda bormoqda.\n\n5-dekabr natijalari: «Chelsi» — «Liverpul» 3:0, «Bornmut» — «Xall Siti» 0:2, «Aston Villa» — «Kristal Pelas» 3:3, «Lids» — «Ipsvich» 2:1, «MYu» — «Koventri Siti» 3:1, «Nottingem Forest» — «Brayton» 0:0, «Brentford» — «Man Siti» 1:1.\n6-dekabr natijalari: «Nyukasl» — «Sanderlend» 0:1, «Everton» — «Fulxem» 2:2, «Tottenxem» — «Arsenal» 1:1.",
@@ -703,6 +695,10 @@
       {
         "short": "Xabi Alonso «Chelsi»ga Ramonni olib kelmoqchi",
         "link": "https://t.me/premliga_uz/313"
+      },
+      {
+        "short": "De Zerbi «Arsenal» bilan durang haqida",
+        "link": "https://t.me/premliga_uz/314"
       }
     ]
   },
