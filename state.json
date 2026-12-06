@@ -212,7 +212,12 @@
       14978,
       14979,
       14980,
-      14969
+      14969,
+      14982,
+      14983,
+      14984,
+      14985,
+      14986
     ],
     "sportsru": [
       1117451981,
@@ -361,7 +366,9 @@
       1117459730,
       1117459743,
       1117459808,
-      1117459827
+      1117459827,
+      1117459846,
+      1117459925
     ],
     "championat": [
       6718334,
@@ -493,18 +500,11 @@
       6728446,
       6728512,
       6728568,
-      6728634
+      6728634,
+      6728694
     ]
   },
   "recent_titles": [
-    "👀 «Manchester Yunayted» va «Chelsi» Ilya Zabarniyga qiziqmoqda",
-    "⚽️ Kunya «Koventri» bilan o‘yinning 10-daqiqasiga qadar dubl qayd etdi — har ikki gol Brunu pasidan so‘ng. «MYu» hujumchisida bu mavsum 19 o‘yinda 6 ta gol bor",
-    "👕 «Koventri» «MYu» bilan o‘yin oldidan MINIBUS promokodi orqali futbolkalarni chegirma bilan sotdi. Mankunianliklar muxlislar noroziligi tufayli o‘yinga mikroavtobuslarda borishga uringan edi",
-    "🔴 «Man Yunayted» «Koventri Siti»ni yengib, Pochettino qo‘l ostida ilk g‘alabasini qo‘lga kiritdi",
-    "📊 «Chelsi» 21 yil ichida ilk bor «Liverpul»ni uchta gol farqi bilan mag‘lub etdi",
-    "📊 «Manchester Yunayted» olti yil ichida ilk bor o‘yinning dastlabki 30 daqiqasida uchta gol urdi",
-    "📋 «Manchester Siti» «Brentford»ga qarshi o‘yin uchun asosiy tarkibni e’lon qildi: Xoland va Semenyo ilk daqiqalardan maydonga tushadi",
-    "🏆 Yamal Goal talqini bo‘yicha 2027-yilgi «Oltin to‘p»ni olishga asosiy da’vogar. Mbappe — 3-o‘rinda, Olise — 4, Xoland — 8, Wirtz — 10",
     "📊 Brunuda «Koventri» bilan o‘yinning 1-bo‘limida 1+2 bor. «MYu» yarimhimoyachisi avgustdan beri ilk bor APLda o‘yindan gol urdi",
     "⚠️ «MYu» APLning barcha 14 ta o‘yinida gol o‘tkazib yubordi. May oyidan beri «quruq» o‘yin yo‘q",
     "❌ «Brayton» «Nottingem Forest» bilan durang o‘ynab, APLning qatorasiga to‘rtinchi o‘yinida gol ura olmadi",
@@ -556,8 +556,66 @@
     "🗣 Devid Moyes Tyerno Barrining surunkali jarohati va ehtimoliy operatsiyasi haqida gapirdi",
     "🗣 Alonso Palestra haqida: «U «Liverpul»ga qarshi eng yaxshi o‘yinini ko‘rsatdi. Uning salohiyati ulkan, u hali rivojlanish jarayonida»",
     "👨‍⚖️ Tyurpen «Barselona» va «Man Siti» o‘rtasidagi YeChL o‘yiniga bosh hakam etib tayinlandi",
-    "🗣 «Men braziliyalikman, bu men uchun odatiy hol». Kunya — «Manchester Yunayted» fanatlari namoyishi haqida"
+    "🗣 «Men braziliyalikman, bu men uchun odatiy hol». Kunya — «Manchester Yunayted» fanatlari namoyishi haqida",
+    "🧤 Devid Simen Rayya Ispaniya terma jamoasining asosiy darvozaboni bo‘lishi kerak deb hisoblaydi",
+    "🎈 Futbolda quvnoq gaz: nima uchun futbolchilar azot oksidini tanlashadi va bu ularning faoliyatiga qanday xavf soladi",
+    "🧠 Xabi Alonso «Chelsi»da ikkinchi imkoniyatga ega bo‘ldi: murabbiy «Real»dagi omadsizlikdan so‘ng qaysi xatolarni takrorlamasligi kerak?",
+    "📊 «Brentford» «Arsenal» va «Manchester Siti»ga aynan bir xil sekundda gol urdi: bunday moslik ehtimoli — 0,017%",
+    "⚡️ «Manchester Siti» «Barselona»ga qarshi o‘yinga tayyorgarlik rejasini o‘zgartirdi",
+    "🗣 Kanchelskis «MYu»dagi amaliyot haqida: «Yaqin kunlarda borish-bormasligimni hal qilamiz. Pochettino rad etadi deb o‘ylamayman»",
+    "📊 Kaysedo gol va assist bilan «Chelsi» — «Liverpul» o‘yinining eng yaxshi futbolchisi bo‘ldi",
+    "🧤 «MYu» «River Pleyt» darvozaboniga qiziqmoqda, Pochettino Lammensga raqobat o‘rnatmoqchi — Nikson"
   ],
-  "queue": [],
-  "gemini_next": 1796562989.348974
+  "queue": [
+    {
+      "title": "🎈 Futbolda quvnoq gaz: nima uchun futbolchilar azot oksidini tanlashadi va bu ularning faoliyatiga qanday xavf soladi",
+      "body": "So‘nggi yillarda professional futbolda azot oksidi, ya’ni quvnoq gaz iste’mol qilish muammosi tobora ko‘proq e’tiborni tortmoqda. Uzoq vaqt davomida bu modda beozor o‘yin-kulgi sifatida qabul qilingan bo‘lsa-da, u asab tizimida jiddiy buzilishlar va jinoiy javobgarlikka olib kelishi mumkin.\n\nRaxim Sterling bilan bog‘liq yaqindagi voqea ushbu muammoni yana kun tartibiga olib chiqdi. Futbolchi quvnoq gaz ta’sirida Lamborghini rulida xavfli haydash va avariya sodir etgani uchun shartli qamoq hamda jamoat ishlariga hukm qilindi.\n\nSterling ushbu modda tufayli mashmashaga tushgan yagona taniqli futbolchi emas. Avvalroq Angliya terma jamoasi himoyachisi Kayl Uolker ham shunday mojaro markazida qolgan edi.",
+      "image": "https://britball.net/_nw/149/95271637.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/veseljashhij_gaz_v_futbole_pochemu_igroki_vybirajut_zakis_azota_i_chem_ehto_ugrozhaet_ikh_karere/2026-12-06-14983"
+    },
+    {
+      "title": "🧠 Xabi Alonso «Chelsi»da ikkinchi imkoniyatga ega bo‘ldi: murabbiy «Real»dagi omadsizlikdan so‘ng qaysi xatolarni takrorlamasligi kerak?",
+      "body": "Xabi Alonso «Kristal Pelas» (2:1) va «Liverpul» (3:0) ustidan qozonilgan g‘alabalardan so‘ng o‘ziga bo‘lgan bosimni kamaytira oldi. Biroq ispaniyalik mutaxassis «Real»dagi 233 kunlik omadsiz faoliyatidan saboq chiqarishi zarur.\n\nMadridda Alonso yetakchilar bilan kelisha olmadi va 19 ta o‘yinda 15 xil taktik sxemadan foydalandi. «Chelsi»da ham dastlabki 13 turda 24 ta gol o‘tkazib yuborildi, ammo «Real»dan farqli o‘laroq, London klubi rahbariyati murabbiyga ishonch bildirishda davom etmoqda.\n\nKaysedoning maydon markaziga qaytishi jamoaga kerakli balansni berdi. Endi Alonso Madridda yo‘l qo‘yilgan taktik tartibsizliklarni takrorlamasligi lozim.",
+      "image": "https://britball.net/_nw/149/53060285.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khabi_alonso_poluchil_vtoroj_shans_v_chelsi_kakie_oshibki_treneru_nelzja_povtorjat_posle_provala_v_reale/2026-12-06-14984"
+    },
+    {
+      "title": "📊 «Brentford» «Arsenal» va «Manchester Siti»ga aynan bir xil sekundda gol urdi: bunday moslik ehtimoli — 0,017%",
+      "body": "«Brentford» Angliya Premer-ligasining titul uchun kurashayotgan ikki jamoasiga qarshi ketma-ket o‘yinlarda aql bovar qilmas statistik moslik qayd etdi. Jamoa «Manchester Siti» (1:1) va uch kun avval «Arsenal» (1:1) bilan o‘yinlarda aynan bir xil vaqtda gol urdi.\n\n«Siti» bilan bahsda Igor Tyago, «Arsenal»ga qarshi o‘yinda esa Dango Uattara hisobni aynan 87-daqiqa 49-sekundda (87:49) tenglashtirishdi. Ikkala uchrashuv ham bir xil hisobda yakunlandi.\n\nBunday ikki golning har xil o‘yinlarda aynan bir sekundda urilish ehtimoli bor-yo‘g‘i 0,017% ni tashkil etadi. Bu har 5760 ta holatdan bittasida sodir bo‘lishi mumkin bo‘lgan noyob voqeadir.",
+      "image": "https://britball.net/_nw/149/09135697.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/brentford_zabil_arsenalu_i_manchester_siti_na_odnoj_i_toj_zhe_sekunde_verojatnost_sovpadenija_0_017/2026-12-06-14985"
+    },
+    {
+      "title": "⚡️ «Manchester Siti» «Barselona»ga qarshi o‘yinga tayyorgarlik rejasini o‘zgartirdi",
+      "body": "«Manchester Siti» Chempionlar ligasining «Barselona»ga qarshi o‘yini oldidan safar va mashg‘ulotlar jadvaliga o‘zgartirish kiritdi. Bu haqda Manchester Evening News xabar bermoqda.\n\nShanba kuni APLda «Brentford»ga qarshi kechki o‘yindan (1:1) so‘ng Entso Mareska shogirdlari Manchesterga qaytib o‘tirmadi. Jamoa Londonda qoldi va yakshanba kuni to‘g‘ri Barselonaga uchib ketdi.\n\nManchesterliklar yakshanba va dushanba kunlari Ispaniyada shug‘ullanishadi va mashg‘ulotlar uchun «Espanol» bazasidan foydalanishadi. O‘yindan oldingi matbuot anjumani dushanba kuni «Kamp Nou» stadionida bo‘lib o‘tadi.",
+      "image": "https://britball.net/_nw/149/74452070.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_siti_izmenil_plan_podgotovki_k_matchu_s_barselonoj/2026-12-06-14986"
+    },
+    {
+      "title": "🗣 Kanchelskis «MYu»dagi amaliyot haqida: «Yaqin kunlarda borish-bormasligimni hal qilamiz. Pochettino rad etadi deb o‘ylamayman»",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Andrey Kanchelskis Angliya klubida murabbiylik amaliyotini o‘tashga tayyorlanayotganini aytdi. U yaqin kunlarda safar masalasi uzil-kesil hal bo‘lishini bildirdi.\n\n«Fiorentina»ga ham so‘rov yuborganmiz, lekin ular javob berishmayapti. «Inter» yoki «Manchester»ga borish varianti bor. «MYu»ning ahvoli hozir qiyin, lekin Pochettino ijobiy va yaxshi inson, rad etadi deb o‘ylamayman», — dedi Kanchelskis.\n\nSobiq futbolchi, shuningdek, o‘g‘lining «Inter» rahbariyati bilan munosabatlari yaxshiligi sababli Milan klubiga borish ehtimoli ham borligini ta’kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/984/6/share/0e9412_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459846-kanchelskis-o-stazhirovke-v-myu-na-dnyax-reshim-poedu-ili-net-ne-dumay.html"
+    },
+    {
+      "title": "📊 Kaysedo gol va assist bilan «Chelsi» — «Liverpul» o‘yinining eng yaxshi futbolchisi bo‘ldi",
+      "body": "Moyses Kaysedo APL 14-turidan o‘rin olgan «Chelsi» — «Liverpul» (3:0) uchrashuvining eng yaxshi futbolchisi deb topildi. «Ko‘klar» yarimhimoyachisi bitta gol urdi va bitta golli uzatmani amalga oshirib, 8.5 ballga loyiq ko‘rildi.\n\nLondonliklar tarkibida shuningdek Estevao (7.6), Pedru Netu (7.4), Emiliano Martines va Romeo Laviya (7.2 dan) hamda Koul Palmer (7.0) yuqori baholandi.\n\nMag‘lub bo‘lgan «Liverpul» tarkibida eng yuqori ballni darvozabon Alisson (8.0) oldi. Ronald Arauxo va Aleksander Isak 6.9 ball, Florian Virts 6.7 ballga loyiq ko‘rilgan bo‘lsa, van Deyk 6.6 ball oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/992/5/share/bf40bd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459925-kajsedo-s-golom-i-assistom-luchshij-igrok-matcha-chelsi-s-liverpulem-s.html"
+    },
+    {
+      "title": "🧤 «MYu» «River Pleyt» darvozaboniga qiziqmoqda, Pochettino Lammensga raqobat o‘rnatmoqchi — Nikson",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino qishki transfer oynasida «River Pleyt» darvozaboni Santyago Beltranni sotib olmoqchi. Bu haqda jurnalist Alan Niksonga tayanib TEAMtalk xabar bermoqda.\n\nManbaning bildirishicha, Pochettinoning hamyurtisi Angliyaga ko‘chib o‘tishga tayyor. Ehtimoliy transfer «qizil iblislar»ga 12 million funt sterlingga (14,4 million yevro) tushishi mumkin.\n\nArgentinalik mutaxassis Beltran beqaror o‘yin ko‘rsatgan darvozabon Senne Lammensga munosib raqobat tug‘dirishini xohlamoqda. Beltranning «River Pleyt» bilan amaldagi shartnomasi 2027-yil oxirigacha mo‘ljallangan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/k/t/myu-interesen-vratar-river-plejt-pochettino-hochet-konkurencii-dlya-lammensa-nikson_1796560618301524252.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728694-myu-interesen-vratar-river-plejt-pochettino-hochet-konkurencii-dlya-lammensa-nikson.html"
+    }
+  ],
+  "gemini_next": 1796566214.6121702
 }
