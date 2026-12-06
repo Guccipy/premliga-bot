@@ -615,14 +615,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Arsenal» 2022-yil may oyidan beri «Tottenxem»ga yutqazmayapti — so‘nggi 9 ta o‘yinda 7 g‘alaba va 2 durang",
-      "short": "«Arsenal» «Tottenxem»ga 9 o‘yindirki yutqazmayapti",
-      "body": "«Arsenal» uch yarim yildan oshiq vaqt davomida «Tottenxem»ga mag‘lub bo‘lmay kelmoqda. APL 14-turi doirasidagi bugungi Shimoliy London derbisi 1:1 hisobidagi durang bilan yakunlandi.\n\nUshbu natijadan so‘ng «kanonirlar»ning «shporlar»ga qarshi mag‘lubiyatsiz seriyasi 9 ta o‘yinga yetdi — 7 g‘alaba va 2 durang. «Tottenxem» so‘nggi bor «Arsenal» ustidan 2022-yilning 12-mayida Premyer-liga bahsida g‘alaba qozongan edi (3:0).",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/018/0/share/c8a35e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460180-arsenal-ne-proigryvaet-tottenxemu-s-maya-2022-goda-7-pobed-i-2-nichix-.html"
-    },
-    {
       "title": "📊 «Arsenal» APL 14-turidan so‘ng «Man Siti»dan 4 ochkoga o‘zib ketmoqda. «Liverpul» 6, «Brayton» 7, «Chelsi» 9, «MYu» 20 ochko ortda",
       "short": "«Arsenal» peshqadamlikni saqlab qolmoqda",
       "body": "APL 14-turi yakunlariga ko‘ra «Arsenal»ning eng yaqin ta’qibchisidan farqi o‘zgarmadi. Mikel Arteta shogirdlari «Tottenxem» bilan durang o‘ynadi (1:1), 2-o‘rindagi «Manchester Siti» ham «Brentford» bilan ochko bo‘lishdi (1:1). «Kanonirlar» hisobida 31 ochko, «shaharliklar»da 27 ochko bor.\n\n3-o‘rindagi «Liverpul» 25 ochkoga ega. Keyingi o‘rinlarda «Brayton» (24), «Lids» (23), «Brentford» (22) va «Chelsi» (22) bormoqda. Xavfli hududda esa «Sanderlend» (12), «Manchester Yunayted» (11) va «Kristal Pelas» (8) joy olgan.",
@@ -670,6 +662,10 @@
       {
         "short": "Madueke eng kuchli raqibini aytdi",
         "link": "https://t.me/premliga_uz/306"
+      },
+      {
+        "short": "«Arsenal» «Tottenxem»ga 9 o‘yindirki yutqazmayapti",
+        "link": "https://t.me/premliga_uz/307"
       }
     ]
   },
