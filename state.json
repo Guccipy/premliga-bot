@@ -626,16 +626,7 @@
     "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
     "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari"
   ],
-  "queue": [
-    {
-      "title": "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari",
-      "short": "APL 14-tur o‘yinlari natijalari",
-      "body": "Angliya Premyer-ligasining 2026/2027-yilgi mavsumida 14-tur bahslari yakunlandi. Turnir jadvalini 31 ochko bilan «Arsenal» boshqarib bormoqda, «Manchester Siti» 27 ochko bilan ikkinchi, «Liverpul» esa 25 ochko bilan uchinchi o‘rinda bormoqda.\n\n5-dekabr natijalari: «Chelsi» — «Liverpul» 3:0, «Bornmut» — «Xall Siti» 0:2, «Aston Villa» — «Kristal Pelas» 3:3, «Lids» — «Ipsvich» 2:1, «MYu» — «Koventri Siti» 3:1, «Nottingem Forest» — «Brayton» 0:0, «Brentford» — «Man Siti» 1:1.\n6-dekabr natijalari: «Nyukasl» — «Sanderlend» 0:1, «Everton» — «Fulxem» 2:2, «Tottenxem» — «Arsenal» 1:1.",
-      "image": "https://img.championat.com/s/1200x630/news/big/y/y/rezultaty-matchej-14-go-tura-chempionata-anglii-2026-2027-po-futbolu_1796583740476539093.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6729328-rezultaty-matchej-14-go-tura-chempionata-anglii-po-futbolu-2026-2027.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796590282.77518,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -699,6 +690,10 @@
       {
         "short": "De Zerbi «Arsenal» bilan durang haqida",
         "link": "https://t.me/premliga_uz/314"
+      },
+      {
+        "short": "APL 14-tur o‘yinlari natijalari",
+        "link": "https://t.me/premliga_uz/315"
       }
     ]
   },
