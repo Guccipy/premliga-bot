@@ -193,7 +193,11 @@
       14958,
       14959,
       14960,
-      14961
+      14961,
+      14962,
+      14963,
+      14964,
+      14965
     ],
     "sportsru": [
       1117451981,
@@ -335,7 +339,8 @@
       1117459458,
       1117459470,
       1117459472,
-      1117459480
+      1117459480,
+      1117459559
     ],
     "championat": [
       6718334,
@@ -458,17 +463,13 @@
       6728016,
       6728036,
       6728198,
-      6728202
+      6728202,
+      6728256,
+      6728258,
+      6728264
     ]
   },
   "recent_titles": [
-    "⚽️ «Chelsi» — «Liverpul»: Kaysedo 17-daqiqada mezbonlarni oldinga olib chiqdi",
-    "🗣 Maurisio Pochettino «Manchester Yunayted»ning norozilik bildirayotgan muxlislari bilan uchrashdi",
-    "📝 Den Bern «Nyu-Kasl» bilan shartnomasini 2028-yilgacha uzaytirdi",
-    "⚽️ «Chelsi» «Liverpul»ni tor-mor etdi: APL 14-turida uchta gol va quruq g‘alaba",
-    "🚨 Manchester politsiyasi muxlislar harakati sababli «MYu» bazasiga yetib keldi",
-    "⚠️ «MYu» futbolchilari bazadan boshqa chiqish orqali olib chiqildi, ammo muxlislar yana yo‘lni to‘sib qo‘yishdi",
-    "📊 Emeri «Aston Villa» boshqaruvida APLda 153-o‘yinini o‘tkazadi — Unai O’Nil rekordini yangilaydi",
     "🗣 Garet Sautgeyt Jeyson Uilkoksning «Manchester Yunayted»dan ketganidan hayron emas va Maurisio Pochettinoning ta'sirini istisno qilmadi",
     "📋 Premyer-liganing to‘rtta o‘yini uchun boshlang‘ich tarkiblar: o‘yinlar oldidan barcha o‘zgarishlar",
     "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yinni bekor qilishni talab qilishdi va jamoaning chiqish yo‘lini to‘sib qo‘yishdi",
@@ -521,8 +522,58 @@
     "🔍 APL VAR vajlarini ochiqladi: Nima uchun «Chelsi» «Liverpul» bilan o‘yinda ikkita penalti olmadi?",
     "🗣 Maurisio Pochettino namoyishchilar «Manchester Yunayted»ni bazada uch yarim soat ushlab turishganini so‘zlab berdi",
     "📊 Brunu Fernandesh «Manchester Yunayted» tarixida noyob natijaga erishgan ikkinchi futbolchiga aylandi",
-    "💡 Moyses Kaysedoning yarimhimoyaga qaytishi: Xabi Alonso «Liverpul»ni qanday mag‘lub etdi?"
+    "💡 Moyses Kaysedoning yarimhimoyaga qaytishi: Xabi Alonso «Liverpul»ni qanday mag‘lub etdi?",
+    "📊 Unai Emeri aql bovar qilmas o‘yinda «Aston Villa»ning tarixiy rekordini o‘rnatdi",
+    "🗣 Jo Koul Moyses Kaysedoni dunyoning eng yaxshi tayanch yarimhimoyachisi deb atadi",
+    "🗣 «Adashib qolgan bolakayga o‘xshardi»: Stiv Makmanaman Bredli Barkolyani keskin tanqid qildi",
+    "👀 Alexandro Garnachoda «Aston Villa»dagi muvaffaqiyatsizlikdan so‘ng faoliyatini davom ettirish uchun ikkita variant paydo bo‘ldi",
+    "⚽️ «Tottenxem» APL 14-turida «Arsenal»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
+    "📊 Xabi Alonso to‘rtta o‘zaro bahsda ilk bor «Liverpul»ni mag‘lub etdi",
+    "🗣 Sesk Fabregas futbolchilik faoliyatida eng ko‘p nimadan afsuslanishini tan oldi"
   ],
-  "queue": [],
-  "gemini_next": 1796535098.6620479
+  "queue": [
+    {
+      "title": "🗣 Jo Koul Moyses Kaysedoni dunyoning eng yaxshi tayanch yarimhimoyachisi deb atadi",
+      "body": "«Chelsi»ning sobiq yarimhimoyachisi Jo Koul «Liverpul» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng Moyses Kaysedoni o‘z pozitsiyasida dunyoning eng yaxshi futbolchisi deb atadi. U ekvadorlikning o‘yinga ta’sirini Klod Makelele va N'Golo Kante bilan taqqosladi.\n\n«U o‘z pozitsiyasida dunyoda eng zo‘ri. Jamoa uchun ahamiyati beqiyos», — dedi Koul TNT Sports efirida.\n\nKaysedo «Liverpul» bilan o‘yinda bitta gol urdi va Estevaoga assist berdi. Shuningdek, to‘pga teginish (90), yaratilgan golli vaziyatlar (5) va uzatmalar (70 tadan 61 tasi aniq) bo‘yicha uchrashuvning eng yaxshi futbolchisiga aylandi.",
+      "image": "https://britball.net/_nw/149/07764614.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzho_koul_nazval_mojsesa_kajsedo_luchshim_opornym_poluzashhitnikom_mira/2026-12-06-14963"
+    },
+    {
+      "title": "🗣 «Adashib qolgan bolakayga o‘xshardi»: Stiv Makmanaman Bredli Barkolyani keskin tanqid qildi",
+      "body": "«Liverpul» va «Real»ning sobiq yarimhimoyachisi Stiv Makmanaman «Chelsi»dan uchralgan 0:3 hisobidagi mag‘lubiyatdan so‘ng Bredli Barkolyani qattiq tanqid qildi. Fransuz vingeri 60-daqiqada ikkinchi sariq kartochka tufayli maydondan chetlatilgan edi.\n\n«Ba’zida uning tana tili hafsalani pir qiladi. Bugun u o‘zini mutlaqo yo‘qotib qo‘ygan bolakayga o‘xshardi», — dedi Makmanaman.\n\nBarkolya bahsda bironta ham golli vaziyat yarata olmadi va to‘pni 8 marta yo‘qotdi. Diskvalifikatsiya sabab u APLdagi keyingi «Lids»ga qarshi o‘yinni o‘tkazib yuboradi, ammo YEChLda «Portu» bilan o‘ynashi mumkin.",
+      "image": "https://britball.net/_nw/149/48431701.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vygljadel_kak_poterjannyj_rebjonok_stiv_makmanaman_zhjostko_raskritikoval_brehdli_barkolja/2026-12-06-14964"
+    },
+    {
+      "title": "👀 Alexandro Garnachoda «Aston Villa»dagi muvaffaqiyatsizlikdan so‘ng faoliyatini davom ettirish uchun ikkita variant paydo bo‘ldi",
+      "body": "Alexandro Garnacho yanvar oyidayoq «Aston Villa»ni tark etishi mumkin. Sport Witness ma’lumotlariga ko‘ra, argentinalik futbolchida faoliyatini davom ettirish uchun ikkita variant paydo bo‘lgan va uning ijarasi muddatidan oldin bekor qilinishi ehtimoli bor.\n\nGarnacho o‘tgan yozda «Chelsi»dan Birmingem klubiga o‘tgan edi, biroq jamoada mustahkam o‘rin egallay olmadi va kam o‘yin amaliyotiga ega bo‘lmoqda.\n\nHozircha vingerning kelajagi yana so‘roq ostida turibdi, ijara shartnomasini bekor qilish bo‘yicha rasmiy qaror hali qabul qilinmagan.",
+      "image": "https://britball.net/_nw/149/21589635.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/u_alekhandro_garnacho_pojavilis_dva_varianta_prodolzhenija_karery_posle_neudachi_v_aston_ville/2026-12-06-14965"
+    },
+    {
+      "title": "⚽️ «Tottenxem» APL 14-turida «Arsenal»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
+      "body": "Angliya Premyer-ligasining 14-turi doirasida Shimoliy London derbisi bo‘lib o‘tadi: «Tottenxem» o‘z maydonida «Arsenal»ni qabul qiladi.\n\nUchrashuv «Tottenxem Xotspur Stedium» arenasida bo‘lib o‘tadi. O‘yin Toshkent vaqti bilan soat 21:30 da start oladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/955/9/share/e74608_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459559-tottenxem-primet-arsenal-v-14-m-ture-apl-nachalo-matcha-1930.html"
+    },
+    {
+      "title": "📊 Xabi Alonso to‘rtta o‘zaro bahsda ilk bor «Liverpul»ni mag‘lub etdi",
+      "body": "Londonning «Chelsi» klubi bosh murabbiyi Xabi Alonso murabbiylik faoliyatida ilk marotaba «Liverpul» ustidan g‘alaba qozondi. APL 14-turi doirasidagi bahsda «ko‘klar» «Stemford Brij»da 3:0 hisobida zafar quchdi.\n\nIspaniyalik mutaxassis bungacha mersisaydliklarga qarshi uch o‘yinda g‘alaba qozonolmagan edi: «Bayer» va «Real» bilan YEChLda yutqazgan, «Chelsi» bilan esa Liga kubogida durang o‘ynab (1:1), penaltilar seriyasida imkoniyatni boy bergandi (5:6).\n\nBu natijadan so‘ng «Chelsi» 22 ochko bilan 6-o‘ringa ko‘tarildi, «Liverpul» esa 25 ochko bilan 3-pog‘onada qoldi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/h/l/habi-alonso-vpervye-obygral-liverpul-za-chetyre-ochnyh-matcha_1796533177998379141.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728258-habi-alonso-vpervye-obygral-liverpul-za-chetyre-ochnyh-matcha.html"
+    },
+    {
+      "title": "🗣 Sesk Fabregas futbolchilik faoliyatida eng ko‘p nimadan afsuslanishini tan oldi",
+      "body": "«Komo» bosh murabbiyi Sesk Fabregas «Arsenal»da Arsen Venger qo‘l ostida o‘tkazgan davrlarini iliqlik bilan esladi va fransiyalik mutaxassisni «ikkinchi otasi» deb atadi.\n\n«Venger yoshlarga ishonardi. U menga millionlab bolalar orzu qiladigan narsani — professional futbolchi bo‘lish uchun ilk imkoniyatni berdi», — dedi Fabregas.\n\nShu bilan birga, mutaxassis faoliyatidagi eng katta armoni «Arsenal» bilan Premyer-liga chempioni bo‘la olmagani ekanini aytdi: «Hayotimda eng ko‘p afsuslanadigan narsa — «Arsenal» bilan Angliya chempioni bo‘lmaganimdir».",
+      "image": "https://img.championat.com/s/1200x630/news/big/l/l/sesk-fabregas-priznalsya-o-chyom-bolshe-vsego-zhaleet-v-svoej-futbolnoj-karere_17965351231226834153.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728264-sesk-fabregas-priznalsya-o-chyom-bolshe-vsego-zhaleet-v-svoej-futbolnoj-karere-kopiya.html"
+    }
+  ],
+  "gemini_next": 1796537762.760497
 }
