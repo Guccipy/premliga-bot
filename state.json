@@ -231,7 +231,11 @@
       15010,
       15011,
       15012,
-      15014
+      15014,
+      14993,
+      14994,
+      14995,
+      14996
     ],
     "sportsru": [
       1117451981,
@@ -385,7 +389,8 @@
       1117459925,
       1117460009,
       1117460024,
-      1117460127
+      1117460127,
+      1117460347
     ],
     "championat": [
       6718334,
@@ -525,18 +530,13 @@
       6728902,
       6728972,
       6728990,
-      6729008
+      6729008,
+      6729210,
+      6729248,
+      6729274
     ]
   },
   "recent_titles": [
-    "📊 «Man Siti» oxirgi 6 ta o‘yinda faqat 1 ta g‘alaba qozondi. Navbatdagi o‘yin — YEChLda «Barselona»ga qarshi",
-    "⚡️ Rafinya ushbu mavsumda top-5 ligalarda eng ko‘p gol urdi. «Barsa» vingerida La Liganing 15 o‘yinida 21 ta gol bor",
-    "🗣 Mareska «Brentford» bilan 1:1 haqida: «Man Siti» o‘yinni nazorat qildi, ammo omadimiz kelmadi. Umuman olganda to‘g‘ri yo‘nalishda ketmoqdamiz»,",
-    "📊 Xoland APL tarixidagi eng yaxshi to‘purarlar ro‘yxatida 20-o‘ringa ko‘tarildi — uning hisobida 146 ta o‘yinda 124 ta gol bor. Rekord Shirerga tegishli — 260",
-    "🔍 APL VAR vajlarini ochiqladi: Nima uchun «Chelsi» «Liverpul» bilan o‘yinda ikkita penalti olmadi?",
-    "🗣 Maurisio Pochettino namoyishchilar «Manchester Yunayted»ni bazada uch yarim soat ushlab turishganini so‘zlab berdi",
-    "📊 Brunu Fernandesh «Manchester Yunayted» tarixida noyob natijaga erishgan ikkinchi futbolchiga aylandi",
-    "💡 Moyses Kaysedoning yarimhimoyaga qaytishi: Xabi Alonso «Liverpul»ni qanday mag‘lub etdi?",
     "📊 Unai Emeri aql bovar qilmas o‘yinda «Aston Villa»ning tarixiy rekordini o‘rnatdi",
     "🗣 Jo Koul Moyses Kaysedoni dunyoning eng yaxshi tayanch yarimhimoyachisi deb atadi",
     "🗣 «Adashib qolgan bolakayga o‘xshardi»: Stiv Makmanaman Bredli Barkolyani keskin tanqid qildi",
@@ -588,8 +588,66 @@
     "🗣 Marko Palestra «Liverpul»ga qarshi o‘yinni «Chelsi»dagi eng yaxshi ishtiroki deb atadi",
     "🗣 «Aston Villa» murabbiyi Emeri «Kristal Pelas»ga qarshi o‘yindagi 0:3 hisobidagi kambek haqida gapirdi",
     "📊 «Aston Villa» APL tarixida ilk bor o‘yin davomida uchta gol farqi bilan ortda borib, mag‘lubiyatdan qutulib qoldi",
-    "⚽️ «Sanderlend» safarda «Nyukasl Yunayted»ni minimal hisobda mag‘lub etdi"
+    "⚽️ «Sanderlend» safarda «Nyukasl Yunayted»ni minimal hisobda mag‘lub etdi",
+    "🗣 Sesk Fabregas Joze Mourinyu uni «Chelsi»ga o‘tishga qanday ko‘ndirganini so‘zlab berdi",
+    "🗣 Maurisio Pochettino «Manchestr Yunayted» va muxlislar o‘rtasidagi munosabatlarni tiklashga va’da berdi",
+    "🗣 Mikel Arteta «Arsenal»ning «Tottenxem»ga qarshi o‘yinlardagi muvaffaqiyati sirini oshkor qildi",
+    "🗣 Kaysedo «Liverpul»ga qarshi o‘yinda Alonso va «Chelsi» fanatlarini hayratda qoldirdi",
+    "💰 «Man Siti» iyul oyida moliyaviy qoidabuzarliklarda aybdor deb topilishini bilgan. Shundan so‘ng klub transferlarga 420 mln funtdan ortiq mablag‘ sarflagan",
+    "⚽️ «Tottenxem» — «Arsenal»: Kudus 37-daqiqada mezbonlarni oldinga olib chiqdi",
+    "🗣 «Jamoamiz ko‘rsatgan o‘yindan faxrlanaman». «Chelsi» yarim himoyachisi Kaysedo — «Liverpul» ustidan qozonilgan g‘alaba haqida",
+    "⚽️ «Tottenxem» — «Arsenal»: Magalyaynsh 74-daqiqada hisobni tenglashtirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796581238.5495033
+  "queue": [
+    {
+      "title": "🗣 Maurisio Pochettino «Manchestr Yunayted» va muxlislar o‘rtasidagi munosabatlarni tiklashga va’da berdi",
+      "body": "«Manchestr Yunayted» bosh murabbiyi Maurisio Pochettino Angliya Premyer-ligasining 14-turidan o‘rin olgan «Koventri»ga qarshi o‘yin oldidan bo‘lib o‘tgan namoyishdan so‘ng klub va muxlislar o‘rtasidagi munosabatlarni tiklamoqchi.\n\nKlub egalaridan norozi fanatlar Kerringtondagi mashg‘ulot bazasida jamoa avtobusini to‘sib qo‘yishgan edi. Oqibatda uchrashuv boshlanishi 95 minutga kechikdi. Pochettino shaxsan namoyishchilar oldiga chiqib, futbolchilarni «Old Trafford»ga qo‘yib yuborishni so‘ragan.\n\nArgentinalik mutaxassis jamoa, klub va muxlislar o‘rtasida «ko‘prik qurmoqchi» ekanini aytdi. Muxlislarning Gleyzerlar oilasidan noroziligi saqlanib qolayotganiga qaramay, «MYu» «Koventri»ni 3:1 hisobida mag‘lub etdi (Mateus Kunya dubl qayd etdi, yana bir golni Brunu Fernandesh urdi). Bu Pochettinoning mankunianliklar postidagi 5 ta o‘yindagi ilk g‘alabasi bo‘ldi.",
+      "image": "https://britball.net/_nw/149/51335124.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/maurisio_pochettino_poobeshhal_vosstanovit_otnoshenija_mezhdu_manchester_junajted_i_bolelshhikami/2026-12-06-14994"
+    },
+    {
+      "title": "🗣 Mikel Arteta «Arsenal»ning «Tottenxem»ga qarshi o‘yinlardagi muvaffaqiyati sirini oshkor qildi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Shimoliy London derbisining alohida ahamiyati haqida gapirdi. 2011-yilda «Arsenal»ga o‘tganidan so‘ng, klub xodimi Vik Akers va Shon O’Konnor ispanga bu qarama-qarshilik qanchalik muhimligini tushunishga yordam berishgan.\n\nArteta boshchiligida «Arsenal» «Tottenxem»ga qarshi 13 ta o‘yin o‘tkazib, 9 ta g‘alaba, 3 ta mag‘lubiyat va 1 ta durang qayd etgan. Futbolchi sifatida esa u 9 ta derbida qatnashib, 5 bor g‘alaba qozongan. Yakshanba kuni «Arsenal» o‘z tarixida ilk bor «Tottenxem» ustidan safarda ketma-ket beshinchi g‘alabaga erishishi mumkin.\n\nUshbu bellashuv chempionlik poygasi uchun ham katta ahamiyatga ega. Ketma-ket uchta durangdan so‘ng «Arsenal»ning eng yaqin ta’qibchidan ustunligi 4 ochkogacha qisqardi.",
+      "image": "https://britball.net/_nw/149/10713000.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/mikel_arteta_raskryl_sekret_uspekha_arsenala_v_matchakh_protiv_tottenkhehma/2026-12-06-14995"
+    },
+    {
+      "title": "🗣 Kaysedo «Liverpul»ga qarshi o‘yinda Alonso va «Chelsi» fanatlarini hayratda qoldirdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso Premyer-liganing 14-turida «Liverpul» ustidan qozonilgan g‘alaba (3:0)da Moyses Kaysedoning o‘yinini yuqori baholadi. Ekvadorlik yarim himoyachi 17-daqiqada Pedru Netuning burchakdan uzatgan to‘pini bosh bilan darvozaga yo‘llab, hisobni ochdi.\n\nKaysedo himoyada ham samarali harakat qildi: u 4 ta to‘p olib qo‘yish va 4 ta to‘pni egallashni amalga oshirib, bu ko‘rsatkichlar bo‘yicha jamoada eng yaxshisi bo‘ldi. Alonso Moyses ustunlik qilgani, kuchli o‘ynagani va to‘p bilan ko‘p mehnati haqida ta’kidladi.\n\nEkvadorlik futbolchi teletranslyator versiyasiga ko‘ra uchrashuvning eng yaxshi o‘yinchisi deb topildi, shuningdek, «Chelsi» ilovasidagi so‘rovnomada fanatlarning 85% dan ortiq ovozini yig‘di. Ta’kidlash joizki, u oldingi ikki o‘yinda markaziy himoyachi pozitsiyasida to‘p surgandi.",
+      "image": "https://britball.net/_nw/149/40625434.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kajsedo_pokoril_alonso_i_bolelshhikov_chelsi_v_matche_protiv_liverpulja/2026-12-06-14996"
+    },
+    {
+      "title": "💰 «Man Siti» iyul oyida moliyaviy qoidabuzarliklarda aybdor deb topilishini bilgan. Shundan so‘ng klub transferlarga 420 mln funtdan ortiq mablag‘ sarflagan",
+      "body": "«Manchester Siti» moliyaviy qoidabuzarliklar bo‘yicha aybdor deb topilishini bilganidan so‘ng, yozgi transfer kampaniyasiga 420 million funtdan ortiq mablag‘ sarflagan.\n\nAPL Mustaqil komissiyasining e’lon qilingan 958 sahifali qaror matnida qayd etilishicha, «Man Siti» va Premyer-liga qaror loyihasini va dastlabki ilovalarni 20-iyuldayoq olishgan. Hujjatda hukm loyihasi mavjud edi — demak, «shaharliklar» aksariyat ayblovlar bo‘yicha aybdor deb topilishlarini bilishgan.\n\nQaror loyihasini olgach, klub transferlarga taxminan 423 mln funt sarfladi. Jumladan, Enso Fernandes (125 mln), Ayyub Buaddi (81,4 mln), shuningdek Iliman Ndiaye, Alan Andrade va Xeronimo Rulji xarid qilindi. Elliot Andersonning 116 mln funtlik transferi esa qaror olingunga qadar kelishilgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/034/7/share/401512_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460347-man-siti-v-iyule-uznal-chto-budet-priznan-vinovnym-v-finansovyx-narush.html"
+    },
+    {
+      "title": "⚽️ «Tottenxem» — «Arsenal»: Kudus 37-daqiqada mezbonlarni oldinga olib chiqdi",
+      "body": "Angliya Premyer-ligasining 2026/2027-yilgi mavsumi 14-turida «Tottenxem» va «Arsenal» jamoalari to‘qnash kelmoqda. Bellashuv Londondagi «Tottenxem Xotspur» stadionida bo‘lib o‘tmoqda. Uchrashuvda Maykl Oliver bosh hakamlik qilmoqda.\n\nUchrashuv Toshkent vaqti bilan 21:30 da boshlandi. 37-daqiqada Moxammed Kudus hisobni ochib, mezbonlarni oldinga olib chiqdi — 1:0.\n\n«Arsenal» 13 o‘yindan so‘ng 30 ochko jamg‘argan holda musobaqa jadvalida birinchi o‘rinni egallab turibdi. «Tottenxem» esa 19 ochko bilan APL jadvalining 10-pog‘onasidan joy olgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/l/k/tottenhem-arsenal-kudus-vyvel-hozyaev-vperyod-na-37-j-minute_17965771671939869622.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6729210-tottenhem-arsenal-kudus-vyvel-hozyaev-vperyod-na-38-j-minute.html"
+    },
+    {
+      "title": "🗣 «Jamoamiz ko‘rsatgan o‘yindan faxrlanaman». «Chelsi» yarim himoyachisi Kaysedo — «Liverpul» ustidan qozonilgan g‘alaba haqida",
+      "body": "«Chelsi» yarim himoyachisi Moyses Kaysedo Angliya Premyer-ligasining 14-turida «Liverpul»ga qarshi kechgan o‘yindan (3:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Bellashuv Londondagi «Stemford Bridj» stadionida bo‘lib o‘tdi.\n\n«Bu ajoyib edi, jamoamiz ko‘rsatgan o‘yindan faxrlanaman, biz yaxshi o‘ynadik. Uchrashuv oson kechmasligini tushunardik — «Liverpul»ga qarshi o‘ynash qanchalik qiyinligini hamma biladi. Jamoamiz buni uddaladi, men juda xursandman», — dedi Kaysedo.\n\nUshbu g‘alabadan so‘ng «Chelsi» o‘z ochkolari sonini 22 taga yetkazib, Angliya chempionati turnir jadvalida yettinchi o‘rinda bormoqda.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/k/gorzhus-vystupleniem-nashej-komandy-havbek-chelsi-kajsedo-o-pobede-nad-liverpulem_17965793071188940602.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6729248-gorzhus-vystupleniem-nashej-komandy-havbek-chelsi-kajsedo-o-pobede-nad-liverpulem.html"
+    },
+    {
+      "title": "⚽️ «Tottenxem» — «Arsenal»: Magalyaynsh 74-daqiqada hisobni tenglashtirdi",
+      "body": "Angliya Premyer-ligasining 2026/2027-yilgi mavsumi 14-turidan o‘rin olgan «Tottenxem» va «Arsenal» o‘yini davom etmoqda. Bellashuv Londondagi «Tottenxem Xotspur» stadionida o‘tkazilmoqda. Bosh hakam — Maykl Oliver.\n\nO‘yin Toshkent vaqti bilan 21:30 da boshlandi. Uchrashuvning 74-daqiqasida Gabriel Magalyaynsh gol urib, hisobni 1:1 ko‘rinishiga keltirdi.\n\n«Arsenal» 13 ta uchrashuvda 30 ochko to‘plagan holda turnir jadvalida yetakchilik qilmoqda. «Tottenxem» esa 19 ochko bilan APL jadvalining 10-o‘rnini egallab turibdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/x/h/tottenhem-arsenal-magalyajns-sravnyal-schyot-na-74-j-minute_17965803471293861951.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6729274-tottenhem-arsenal-magalyajns-sravnyal-schyot-na-74-j-minute.html"
+    }
+  ],
+  "gemini_next": 1796584015.0256178
 }
