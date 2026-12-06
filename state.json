@@ -640,14 +640,6 @@
   ],
   "queue": [
     {
-      "title": "🏌️ Pep Gvardiolaning «Man Siti»dan keyingi hayoti: golf, oila va katta futbolga qaytish",
-      "short": "Gvardiola «Siti»dan keyingi hayoti haqida",
-      "body": "Pep Gvardiola 2026-yilning may oyida «Manchester Siti»ni tark etgach, murabbiylik faoliyatida uzoq tanaffus qilishga qaror qildi. Ispaniyalik mutaxassis 10 yil davomida mankuniylar bilan 20 ta sovrin yutganidan so‘ng, vaqtini oilasi va do‘stlariga bag‘ishlamoqda.\n\nU hozircha yangi jamoa qidirmayapti va Italiya terma jamoasining taklifini rad etgan. Gvardiola golf o‘ynamoqda, sayohat qilmoqda va hayotdan zavqlanmoqda. Uning ta’kidlashicha, «hech narsa qilmaslik» aynan u orzu qilgan mashg‘ulotdir, biroq u kelajakda murabbiylikka qaytish sanasini hali belgilamagan.",
-      "image": "https://britball.net/_nw/150/26826045.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zhizn_pepa_gvardioly_posle_manchester_siti_golf_samba_semja_i_vozvrashhenie_v_bolshoj_futbol/2026-12-06-15013"
-    },
-    {
       "title": "🗣 Arteta «Tottenxem» bilan 1:1 haqida: ««Arsenal» birinchi bo‘limda ustunlik qildi, lekin keskinlik yetishmadi»",
       "short": "Arteta Tottenxem bilan durang haqida",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Tottenxem» bilan kechgan derbidagi durangdan (1:1) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. U shogirdlarining har uch kunda namoyish etayotgan fidoyiligi va mehnatini yuqori baholadi.\n\nArtetaning ta’kidlashicha, jamoa birinchi bo‘limda ustunlik qilgan bo‘lsa-da, ularga hujumda keskinlik va ba’zi futbolchilarning to‘g‘ri joylashuvi yetishmadi. Tanaffusda u o‘yinni to‘g‘rilashga harakat qilgan va jamoa raqib mudofaasini yorib o‘tishga qodirligini ko‘rsatgan, ammo «Tottenxem» kabi ayyor raqib ularni jazolagan.",
@@ -743,6 +735,10 @@
       {
         "short": "Bavariya va Liverpul Papeni kuzatmoqda",
         "link": "https://t.me/premliga_uz/316"
+      },
+      {
+        "short": "Gvardiola «Siti»dan keyingi hayoti haqida",
+        "link": "https://t.me/premliga_uz/317"
       }
     ]
   },
