@@ -208,7 +208,10 @@
       14974,
       14975,
       14976,
-      14977
+      14977,
+      14978,
+      14979,
+      14980
     ],
     "sportsru": [
       1117451981,
@@ -353,7 +356,9 @@
       1117459480,
       1117459559,
       1117459645,
-      1117459700
+      1117459700,
+      1117459730,
+      1117459743
     ],
     "championat": [
       6718334,
@@ -482,16 +487,12 @@
       6728264,
       6728266,
       6728436,
-      6728446
+      6728446,
+      6728512,
+      6728568
     ]
   },
   "recent_titles": [
-    "❌ «Liverpul» «Lids»ga qarshi o‘yin oldidan Aleksis Mak Allister va Bredli Barkolyani yo‘qotadi",
-    "🗣 Levi Kolvill Moyses Kaysedoni o‘zi birga o‘ynagan eng yaxshi futbolchi deb atadi",
-    "👀 «Latsio» va «Napoli» «Chelsi» yarimhimoyachisi Valentin Barkoga qiziqmoqda",
-    "🗣 Brunu «MYu» muxlislarining noroziligi haqida: «Aytadigan gapim yo‘q. Men bu yerga o‘yinga e’tibor qaratish uchun kelganman. «Koventri»dan uzr so‘raymiz»",
-    "🗣 «Liverpul» bosh murabbiyi Barkolya chetlatilganidan so‘ng hakamlarning izchillik yo‘qligini tanqid qildi",
-    "⚽️ «Aston Villa» APL doirasida «Kristal Pelas» bilan o‘yinda 0:3 hisobidan qaytdi",
     "🗣 Pochettino «MYu» muxlislarining «Koventri» bilan o‘yin oldidan noroziliklari haqida: «Ikkala jamoa uchun ham eng yaxshi vaziyat emas. Hozir bor e'tiborimizni qaratganmiz, shu yerdamiz va maydonga tushishga tayyormiz»",
     "🤕 Yoro «Koventri»ga qarshi o‘yinda jarohat oldi. «MYu» himoyachisi 4-daqiqada almashtirildi",
     "⚽️ «Aston Villa» 0:3 dan qaytdi, «Xall» «Bornmut»ni yengdi, «Lids» «Ipsvich»dan ustun keldi",
@@ -545,8 +546,50 @@
     "🗣 Daniel Farke «Lids» futbolchilari qanday qilib «Ipsvich» qopqoniga tushganini tushuntirdi",
     "🎙 Maykl Karrikning sobiq yordamchisi murabbiylik faoliyatidagi ilk iste’fosini qanday boshdan kechirganini so‘zlab berdi",
     "🗣 Avram Gleyzer «MYu» fanatlari namoyishi haqida: «Ko‘rganlarimdan hafsalam pir bo‘ldi, lekin ularni ayblamayman, ular juda ehtirosli. Oldinga harakat qilamiz»",
-    "🗣 Riise «Milan»ga qarshi YChL finallari haqida: «2007-yilda «Liverpul» 2005-yildagiga qaraganda g‘alabaga ko‘proq ishongandi»"
+    "🗣 Riise «Milan»ga qarshi YChL finallari haqida: «2007-yilda «Liverpul» 2005-yildagiga qaraganda g‘alabaga ko‘proq ishongandi»",
+    "🗣 «Qachon faoliyatimni yakunlashni o‘zim hal qilaman»: Dominik Kalvert-Lyuin o‘z tanqidchilariga javob berdi",
+    "🗣 Jeymi Karrager «Chelsi» «Liverpul»ga qarshi o‘yinda nima uchun bunchalik ko‘p erkinlikka ega bo‘lganini tushuntirdi",
+    "🗣 Rio Ferdinand «MYu» fanatlarining norozilik namoyishi Leni Yoro jarohatiga sabab bo‘lgan bo‘lishi mumkinligini taxmin qildi",
+    "🗣 Jeymi Rednapp: ««MYu» egalariga muxlislar qiziq emas, Gleyzerlar mas’uliyatni INEOS’ga ag‘darishdi. Klub mazaxga aylandi, vaziyatni o‘zgartirish kerak»",
+    "💬 Runining o‘g‘li otasining «MYu» natijalari haqidagi savoliga javob berdi: «Buni bilmaganing ma’qul». Ueyn aloqasiz shou finaliga chiqdi",
+    "💣 «Liverpul» va «Chelsi» Job Bellingemni o‘z safiga qo‘shib olish uchun kurashishi mumkin — TEAMtalk"
   ],
-  "queue": [],
-  "gemini_next": 1796552766.400014
+  "queue": [
+    {
+      "title": "🗣 Jeymi Karrager «Chelsi» «Liverpul»ga qarshi o‘yinda nima uchun bunchalik ko‘p erkinlikka ega bo‘lganini tushuntirdi",
+      "body": "«Liverpul»ning sobiq himoyachisi Jeymi Karrager «Chelsi»dan uchralgan 0:3 hisobidagi mag‘lubiyatdan so‘ng mersisaydliklar yarimhimoyasini tanqid qildi. Ekspertning fikricha, «Chelsi» hujumchilari birinchi bo‘limda kutilgandan ko‘ra ancha ko‘p bo‘sh hududlarga ega bo‘lishgan.\n\n««Liverpul» yarimhimoyasi o‘zi kutgandek ishlamadi va bu birinchi bo‘limda ayniqsa yaqqol ko‘rindi», — deydi Karrager.\n\nMaykl Braun ham mersisaydliklar o‘yinni omadsiz boshlaganini va Bredli Barkolyaning chetlatilishi vaziyatni yanada og‘irlashtirganini ta’kidladi.",
+      "image": "https://britball.net/_nw/149/87093410.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhejmi_karrager_rasskazal_pochemu_chelsi_poluchil_stolko_svobody_v_matche_s_liverpulem/2026-12-06-14979"
+    },
+    {
+      "title": "🗣 Rio Ferdinand «MYu» fanatlarining norozilik namoyishi Leni Yoro jarohatiga sabab bo‘lgan bo‘lishi mumkinligini taxmin qildi",
+      "body": "«Manchester Yunayted» afsonasi Rio Ferdinand fransiyalik himoyachi Leni Yoro «Koventri»ga qarshi o‘yinda (3:1) olgan jarohati uchun jamoa avtobusini to‘sib qo‘ygan fanatlardan juda g‘azabda bo‘lishi mumkinligini bildirdi.\n\nNamoyish sababli uchrashuv 95 daqiqaga kechikib boshlandi. Yoro esa allaqachon 4-daqiqada sonining orqa mushagidan jarohat olib, maydonni tark etishga majbur bo‘ldi.\n\n«Yoro maydondan chiqib ketayotib: «Ushbu lanati norozilik tayyorgarligimni yo‘qqa chiqardi, shu sababli jarohat oldim», deb o‘ylagani aniq», — dedi Ferdinand o‘z YouTube kanalida.",
+      "image": "https://britball.net/_nw/149/28156882.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/rio_ferdinand_dopustil_chto_protest_bolelshhikov_mju_mog_stat_prichinoj_travmy_leni_joro/2026-12-06-14980"
+    },
+    {
+      "title": "🗣 Jeymi Rednapp: ««MYu» egalariga muxlislar qiziq emas, Gleyzerlar mas’uliyatni INEOS’ga ag‘darishdi. Klub mazaxga aylandi, vaziyatni o‘zgartirish kerak»",
+      "body": "Angliya terma jamoasining sobiq yarimhimoyachisi Jeymi Rednapp «Manchester Yunayted» egalarini keskin tanqid qildi. Uning fikricha, klub xo‘jayinlarini ishqibozlarning pozitsiyasi umuman qiziqtirmaydi.\n\n«Gleyzerlar AQShda yashashadi va bu yerda nima bo‘layotganini hatto ko‘rishmaydi ham. Ular barcha mas’uliyatni Jim Retkliff va INEOS zimmasiga yuklashdi, lekin ular ham uddalay olishmayapti. «MYu» butun futbol olamida mazaxga aylandi, vaziyatni zudlik bilan o‘zgartirish zarur», — dedi Rednapp Sky Sports efirida.\n\nHozirda mankunianliklar APLda 14 ta o‘yindan so‘ng 11 ochko to‘plagan holda 18-o‘rinni egallab turishibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/973/0/share/65414b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459730-dzhejmi-rednapp-vladelczam-myu-net-dela-do-bolelshhikov-glejzery-perel.html"
+    },
+    {
+      "title": "💬 Runining o‘g‘li otasining «MYu» natijalari haqidagi savoliga javob berdi: «Buni bilmaganing ma’qul». Ueyn aloqasiz shou finaliga chiqdi",
+      "body": "Angliya terma jamoasining sobiq hujumchisi Ueyn Runining o‘g‘li otasiga «Manchester Yunayted»ning joriy natijalari haqida gapirishni istamadi. Sobiq futbolchi hozirda Avstraliya djuglilarida o‘tkazilayotgan va tashqi olam bilan aloqa cheklangan realiti-shouda qatnashmoqda.\n\n5-dekabr kuni Runining oldiga oilasi tashrif buyurdi. Ueyn kenja o‘g‘li Kassdan «MYu»ning ishlari qanday ketayotganini so‘raganida, u: «Buni bilmaganing ma’qul», deb javob qaytardi.\n\nRooney 12-noyabrdan beri ushbu shouda ishtirok etib kelmoqda va finalga yo‘l olgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/974/3/share/1052ee_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459743-syn-runi-otvetil-na-vopros-otcza-o-rezultatax-myu-tebe-luchshe-etogo-n.html"
+    },
+    {
+      "title": "💣 «Liverpul» va «Chelsi» Job Bellingemni o‘z safiga qo‘shib olish uchun kurashishi mumkin — TEAMtalk",
+      "body": "«Liverpul», «Arsenal» va «Chelsi» Dortmundning «Borussiya» jamoasi yarimhimoyachisi Job Bellingemga bo‘lgan qiziqishini oshirdi. Bu haqda TEAMtalk nashri xabar bermoqda.\n\nManbaning ta’kidlashicha, 21 yoshli futbolchi Angliyaga qaytishga shoshilmayapti, chunki u «nemislar» ustozi Niko Kovach bilan yaxshi munosabatda.\n\nUshbu mavsumda Bellingem barcha turnirlarda 19 ta o‘yinda maydonga tushib, 3 ta golli uzatmaga mualliflik qildi. Uning amaldagi shartnomasi 2030-yil yozigacha mo‘ljallangan, bozor qiymati esa 40 million yevroni tashkil etadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/o/f/liverpul-i-chelsi-mogut-poborotsya-za-podpisanie-dzhoba-bellingema-teamtalk_1796553023296717596.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728568-liverpul-i-chelsi-mogut-poborotsya-za-podpisanie-dzhoba-bellingema-teamtalk.html"
+    }
+  ],
+  "gemini_next": 1796557877.0388918
 }
