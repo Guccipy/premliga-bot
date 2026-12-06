@@ -226,7 +226,11 @@
       15008,
       14990,
       14991,
-      14992
+      14992,
+      15009,
+      15010,
+      15011,
+      15012
     ],
     "sportsru": [
       1117451981,
@@ -516,15 +520,14 @@
       6728694,
       6728402,
       6728868,
-      6728886
+      6728886,
+      6728902,
+      6728972,
+      6728990,
+      6729008
     ]
   },
   "recent_titles": [
-    "🗣 «Yakuniy hisobdan juda hafsalam pir bo‘ldi». Van Deyk — «Chelsi»dan uchralgan mag‘lubiyat haqida",
-    "😬 «Manchester Siti» himoyadagi qo‘pol xato sabab «Brentford» ustidan g‘alabani qo‘ldan boy berdi",
-    "📊 Xolandda joriy mavsum «Man Siti» va Norvegiya safida 25 ta o‘yinda 23 ta gol bor. Hujumchi APL to‘purarlari poygasida peshqadamlik qilmoqda",
-    "📊 Xoland bir klub safida APLda London jamoalari mehmonida urilgan gollar bo‘yicha Runining rekordini takrorladi — 28 ta gol",
-    "🗣 Pochettino Yoroning «Koventri» bilan o‘yinning 2-daqiqasidagi jarohati haqida: «Ehtimol, sabab tayyorlanishga vaqtimiz bo‘lmaganidadir. Yana 5–10 daqiqa kutishga nima xalaqit berdi? Buni tushunmayman»",
     "📊 «Man Siti» oxirgi 6 ta o‘yinda faqat 1 ta g‘alaba qozondi. Navbatdagi o‘yin — YEChLda «Barselona»ga qarshi",
     "⚡️ Rafinya ushbu mavsumda top-5 ligalarda eng ko‘p gol urdi. «Barsa» vingerida La Liganing 15 o‘yinida 21 ta gol bor",
     "🗣 Mareska «Brentford» bilan 1:1 haqida: «Man Siti» o‘yinni nazorat qildi, ammo omadimiz kelmadi. Umuman olganda to‘g‘ri yo‘nalishda ketmoqdamiz»,",
@@ -579,8 +582,42 @@
     "🗣 Sesk Fabregas «Arsenal»da Tyerri Anri bilan muvaffaqiyatli juftlik hosil qilgani sirini oshkor qildi",
     "📄 APL «Siti» ishi bo‘yicha mustaqil komissiyaning 958 sahifali qaror matnini e’lon qildi: «Apellyatsiya bo‘yicha qaror yangi yilda chiqariladi, sanksiyalar haqida — keyinroq»",
     "🗣 «Man Siti» APLning moliyaviy qoidabuzarliklar bo‘yicha hujjatlarni e’lon qilganiga munosabat bildirdi: «Qaror matni faktlarni baholashda jiddiy xatolar borligini tasdiqlaydi. To‘lovlar liga qoidalariga mos bo‘lgan»",
-    "📄 «Siti» direktori Pirs «doim yolg‘on gapirgan» va daromadlarni yashirish sxemasiga rahbarlik qilgan, klub mutasaddilari esa qasam ichib yolg‘on gapirishgan — komissiya qarori"
+    "📄 «Siti» direktori Pirs «doim yolg‘on gapirgan» va daromadlarni yashirish sxemasiga rahbarlik qilgan, klub mutasaddilari esa qasam ichib yolg‘on gapirishgan — komissiya qarori",
+    "📋 «Tottenxem» va «Arsenal» Shimoliy London derbisi uchun asosiy tarkiblarni e’lon qildi",
+    "🗣 Marko Palestra «Liverpul»ga qarshi o‘yinni «Chelsi»dagi eng yaxshi ishtiroki deb atadi",
+    "🗣 «Aston Villa» murabbiyi Emeri «Kristal Pelas»ga qarshi o‘yindagi 0:3 hisobidagi kambek haqida gapirdi",
+    "📊 «Aston Villa» APL tarixida ilk bor o‘yin davomida uchta gol farqi bilan ortda borib, mag‘lubiyatdan qutulib qoldi",
+    "⚽️ «Sanderlend» safarda «Nyukasl Yunayted»ni minimal hisobda mag‘lub etdi"
   ],
-  "queue": [],
-  "gemini_next": 1796573732.470734
+  "queue": [
+    {
+      "title": "🗣 Marko Palestra «Liverpul»ga qarshi o‘yinni «Chelsi»dagi eng yaxshi ishtiroki deb atadi",
+      "body": "«Chelsi» himoyachisi Marko Palestra APL doirasida «Liverpul» ustidan qozonilgan yirik g‘alabadan (3:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Uchrashuvda Moyses Kaysedo hisobni ochgan bo‘lsa, zaxiradan tushgan Emanuel Emega va Estevao hisobni yiriklashtirishgan edi.\n\n«Ishonamanki, bu «Chelsi»dagi eng yaxshi o‘yinim bo‘ldi, ammo menga hali vaqt kerakligini tushunaman. Birinchi kundan beri jamoadoshlarim, murabbiy va barcha xodimlar menga maydondan tashqarida ham yordam berishmoqda», — dedi 21 yoshli italiyalik futbolchi.\n\nShuningdek, Palestra «Liverpul» qiyin raqib bo‘lganini hamda muxlislarning qo‘llab-quvvatlashi muhim rol o‘ynaganini ta’kidladi.",
+      "image": "https://britball.net/_nw/150/57212314.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/marko_palestra_nazval_match_protiv_liverpulja_svoim_luchshim_vystupleniem_za_chelsi/2026-12-06-15011"
+    },
+    {
+      "title": "🗣 «Aston Villa» murabbiyi Emeri «Kristal Pelas»ga qarshi o‘yindagi 0:3 hisobidagi kambek haqida gapirdi",
+      "body": "«Aston Villa» bosh murabbiyi Unai Emeri APL 14-turida «Kristal Pelas» bilan o‘yindagi durang (3:3) haqida fikr bildirdi. Uning ta’kidlashicha, birinchi bo‘limda jamoa qiyinchilikka uchragan va dastlabki o‘tkazib yuborilgan goldan so‘ng o‘ziga kela olmagan.\n\n«Birinchi bo‘limni yakunlaganimiz juda salbiy tuyg‘ular uyg‘otdi. Ammo ikkinchi bo‘limda futbolchilar fantastik munosabat bildirishdi, jasur o‘ynashdi va faqat gol urish haqida o‘ylashdi. Muxlislarimiz ikkinchi bo‘limda biz bilan qolib, energiya berishgani juda muhim edi», — dedi Emeri.\n\nShuningdek, murabbiy bunday kambekdan so‘ng olingan bir ochko muhimligini va jamoaning APLdagi mag‘lubiyatsiz seriyasi 10 ta o‘yinga yetganini qo‘shimcha qildi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/e/s/trener-aston-villy-emeri-vyskazalsya-o-kambeke-s-0-3-v-matche-s-kristal-pelas_17965687912017798543.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728902-trener-aston-villy-emeri-podvyol-itogi-matcha-s-kristal-pelas.html"
+    },
+    {
+      "title": "📊 «Aston Villa» APL tarixida ilk bor o‘yin davomida uchta gol farqi bilan ortda borib, mag‘lubiyatdan qutulib qoldi",
+      "body": "Birmingemning «Aston Villa» klubi o‘z tarixida birinchi marta Premyer-liga o‘yinida uchta gol farqi bilan mag‘lub bo‘layotgan holda mag‘lubiyatdan qochishga muvaffaq bo‘ldi. Bu haqda Squawka statistik portali xabar bermoqda.\n\nTarixiy voqea APL 14-turidan o‘rin olgan «Kristal Pelas»ga qarshi bahsda (3:3) yuz berdi. Birinchi bo‘limdan so‘ng mehmonlar Matetaning dubli va Pinoning goli evaziga 3:0 hisobida oldinda borishayotgan edi.\n\nBiroq zaxiradan maydonga tushgan futbolchilar o‘yinni saqlab qolishdi: 79-daqiqada Alisson, 84-daqiqada 17 yoshli Brayan Madjo hamda 90+5-daqiqada Mbaye gol urib, hisobni tenglashtirishdi. Shu tariqa Unai Emeri jamoasi mag‘lubiyatsiz seriyasini 10 ta o‘yinga yetkazdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/q/z/aston-villa-vpervye-v-istorii-apl-ne-proigrala-ustupaya-v-tri-myacha-po-hodu-matcha_17965696221943132479.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728972-aston-villa-vpervye-v-istorii-apl-ne-proigrala-ustupaya-v-tri-myacha-po-hodu-matcha.html"
+    },
+    {
+      "title": "⚽️ «Sanderlend» safarda «Nyukasl Yunayted»ni minimal hisobda mag‘lub etdi",
+      "body": "Angliya Premyer-ligasining 14-turida «Nyukasl Yunayted» o‘z maydonida «Sanderlend»ni qabul qildi. «Sent-Djeyms Park»da bo‘lib o‘tgan uchrashuv mehmonlarning 1:0 hisobidagi g‘alabasi bilan yakunlandi.\n\nO‘yin taqdirini hal qilgan vaziyat birinchi bo‘limga qo‘shib berilgan vaqtda sodir bo‘ldi. «Nyukasl» himoyachisi Amar Dedich o‘z jarima maydonchasi ichida Uilson Izidorga nisbatan fol ishlatdi. VAR tekshiruvidan so‘ng bosh hakam Pol Tirni penalti belgiladi va Dedichga sariq kartochka ko‘rsatdi. 45+5-daqiqada Tray Xyum 11 metrlik zarbani aniq amalga oshirdi.\n\nUshbu g‘alabadan so‘ng «Sanderlend» ochkolarini 12 taga yetkazib, 18-o‘ringa ko‘tarildi. 19 ochkoga ega «Nyukasl» esa 12-pog‘onada bormoqda.",
+      "image": "https://st.championat.com/i/share.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6729008-nyukasl-yunajted-sanderlend-rezultat-matcha-6-dekabrya-2026-schet-0-1-9-j-tur-apl-2026-2027.html"
+    }
+  ],
+  "gemini_next": 1796576493.0477126
 }
