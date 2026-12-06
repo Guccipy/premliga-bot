@@ -627,7 +627,7 @@
     "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari"
   ],
   "queue": [],
-  "gemini_next": 1796591170.7818675,
+  "gemini_next": 1796592061.1441326,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -698,5 +698,5 @@
     ]
   },
   "digest_sent": "",
-  "last_error": "2026-12-06 20:56 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-06 21:11 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
