@@ -197,7 +197,10 @@
       14962,
       14963,
       14964,
-      14965
+      14965,
+      14966,
+      14967,
+      14968
     ],
     "sportsru": [
       1117451981,
@@ -466,14 +469,11 @@
       6728202,
       6728256,
       6728258,
-      6728264
+      6728264,
+      6728266
     ]
   },
   "recent_titles": [
-    "🗣 Garet Sautgeyt Jeyson Uilkoksning «Manchester Yunayted»dan ketganidan hayron emas va Maurisio Pochettinoning ta'sirini istisno qilmadi",
-    "📋 Premyer-liganing to‘rtta o‘yini uchun boshlang‘ich tarkiblar: o‘yinlar oldidan barcha o‘zgarishlar",
-    "🚫 «Manchester Yunayted» muxlislari «Koventri» bilan o‘yinni bekor qilishni talab qilishdi va jamoaning chiqish yo‘lini to‘sib qo‘yishdi",
-    "🟥 Barkolya «Chelsi» bilan o‘yinda 9 daqiqa ichida 2 ta sariq kartochka olib, maydondan chetlatildi. Bredli dastlabkisinini to‘pni tepib yuborgani, ikkinchisini Chavarriyaga nisbatan qoidabuzarlik uchun oldi",
     "🚫 «MYu» muxlislari jamoa natijalariga norozilik sifatida «Koventri» bilan o‘yinni to‘xtatmoqchi (The Athletic)",
     "⚽️ «Chelsi» — «Liverpul»: Emega 82-daqiqada mezbonlarning ikkinchi golini urdi",
     "🚌 «MYu» uchinchi urinishda «Koventri» bilan o‘yinga bazadan chiqa oldi. Politsiya muxlislarni kuch bilan surib chiqardi",
@@ -529,8 +529,34 @@
     "👀 Alexandro Garnachoda «Aston Villa»dagi muvaffaqiyatsizlikdan so‘ng faoliyatini davom ettirish uchun ikkita variant paydo bo‘ldi",
     "⚽️ «Tottenxem» APL 14-turida «Arsenal»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
     "📊 Xabi Alonso to‘rtta o‘zaro bahsda ilk bor «Liverpul»ni mag‘lub etdi",
-    "🗣 Sesk Fabregas futbolchilik faoliyatida eng ko‘p nimadan afsuslanishini tan oldi"
+    "🗣 Sesk Fabregas futbolchilik faoliyatida eng ko‘p nimadan afsuslanishini tan oldi",
+    "⚖️ Sud mojarosi «Vest Xem»ga Yuri Albertoni tekinga o‘z safiga qo‘shib olishga yordam berishi mumkin",
+    "🗣 Sergey Yakirovich «Xall Siti»ning «Bornmut» bilan o‘yindagi muvaffaqiyatining taktik sirini oshkor qildi",
+    "🗣 Tomas Frank «Kristal Pelas» nima uchun yana o‘yin oxirida o‘zini yo‘qotib qo‘yganini tushuntirdi",
+    "📊 Andoni Iraolada «Chelsi»ga qarshi yettita o‘yinda faqat bitta g‘alaba bor"
   ],
-  "queue": [],
-  "gemini_next": 1796537762.760497
+  "queue": [
+    {
+      "title": "🗣 Sergey Yakirovich «Xall Siti»ning «Bornmut» bilan o‘yindagi muvaffaqiyatining taktik sirini oshkor qildi",
+      "body": "«Xall Siti» APLdagi so‘nggi to‘rtta o‘yinining uchta-sida g‘alaba qozondi. «Bornmut» ustidan qozonilgan 2:0 hisobidagi g‘alabadan so‘ng jamoa bosh murabbiyi Sergey Yakirovich 5-3-2 taktik sxemasiga o‘tish raqibning qanotlardagi ustunligini zararsizlantirishga yordam berganini tushuntirdi.\n\nUchrashuvda Lyuk Gurna-Duat va Mohamed Bellumi gollar urishdi. Himoyachi Semi Adjayi esa 13 ta himoya harakati (7 ta uzoqlashtirish, 4 ta olib qo‘yish, 2 ta egallash) bajarib, barchadan o‘zib ketdi.\n\nYakirovich Adjayi va Nobel Mendining harakatlarini alohida e’tirof etdi. Nigeriyalik himoyachi joriy mavsum APLning barcha o‘yinlarida qatnashib, jamoasiga 5 ta «quruq» o‘yin o‘tkazishga yordam berdi.",
+      "image": "https://britball.net/_nw/149/95268935.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sergej_jakirovich_raskryl_takticheskij_sekret_uspekha_khall_siti_v_matche_s_bornmutom/2026-12-06-14967"
+    },
+    {
+      "title": "🗣 Tomas Frank «Kristal Pelas» nima uchun yana o‘yin oxirida o‘zini yo‘qotib qo‘yganini tushuntirdi",
+      "body": "«Kristal Pelas» «Chelsi»ga yutqazgach, «Aston Villa» bilan mehmondagi o‘yinda (3:3) 3 ta golli ustunlikni boy berdi. Bosh murabbiy Tomas Frank jamoada turnir jadvalidagi holat sabab psixologik muammolar borligini tan oldi.\n\n«Ularning 79-daqiqadagi birinchi goligacha o‘yinni nazorat qilayotgandik, keyin esa asabiylashish paydo bo‘ldi», — dedi Frank. Shundan so‘ng londonliklar raqib yarim maydonida to‘pga biror marta ham tegina olishmadi. Mbaye qo‘shib berilgan vaqtda hisobni tenglashtirdi.\n\n«Pelas» APL tarixida ilk bor 3 to‘p farqi bilan oldinda borib g‘alabani boy berdi. Jamoa 14 turda 35 ta gol o‘tkazdi — bu klub tarixidagi eng yomon natija.",
+      "image": "https://britball.net/_nw/149/56954849.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tomas_frank_objasnil_pochemu_kristal_pehlas_snova_razvalilsja_v_koncovke_matcha/2026-12-06-14968"
+    },
+    {
+      "title": "📊 Andoni Iraolada «Chelsi»ga qarshi yettita o‘yinda faqat bitta g‘alaba bor",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Chelsi»ga qarshi o‘zaro o‘yinlarda noxush statistikaga ega. Londonliklarga qarshi 7 ta uchrashuvda ispaniyalik mutaxassis faqat 1 marotaba g‘alaba qozongan (Liga kubogida penaltilar seriyasida), 3 bor mag‘lub bo‘lib, 4 marotaba durang o‘ynagan.\n\nAPL 14-turida «Stemford Bridj»dagi so‘nggi bahsda mersisaydliklar 0:3 hisobida imkoniyatni boy berishdi.\n\nIraola 2026-yilning 4-iyunida 2 yillik shartnoma imzolab, Arne Slot o‘rniga «Liverpul» ustozi bo‘lgan edi. Bungacha u uch yil «Bornmut»da ishlagan va «Chelsi»ga qarshi APLdagi 6 o‘yinlik g‘alabasiz seriyasi aynan o‘sha yerda boshlangan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/o/k/u-andoni-iraoly-lish-odna-pobeda-v-semi-matchah-protiv-chelsi_17965339351613290911.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728266-u-andoni-iraoly-lish-odna-pobeda-v-semi-matchah-protiv-chelsi.html"
+    }
+  ],
+  "gemini_next": 1796542888.545339
 }
