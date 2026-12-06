@@ -238,7 +238,10 @@
       14996,
       14997,
       14998,
-      15000
+      15000,
+      15001,
+      15002,
+      15004
     ],
     "sportsru": [
       1117451981,
@@ -396,7 +399,10 @@
       1117460347,
       1117460180,
       1117460400,
-      1117460407
+      1117460407,
+      1117460427,
+      1117460441,
+      1117460444
     ],
     "championat": [
       6718334,
@@ -541,7 +547,9 @@
       6729248,
       6729274,
       6729298,
-      6729290
+      6729290,
+      6729328,
+      6729392
     ]
   },
   "recent_titles": [
@@ -611,10 +619,48 @@
     "📊 «Arsenal» 2022-yil may oyidan beri «Tottenxem»ga yutqazmayapti — so‘nggi 9 ta o‘yinda 7 g‘alaba va 2 durang",
     "📊 «Arsenal» APL 14-turidan so‘ng «Man Siti»dan 4 ochkoga o‘zib ketmoqda. «Liverpul» 6, «Brayton» 7, «Chelsi» 9, «MYu» 20 ochko ortda",
     "📉 «Arsenal» ketma-ket 5 o‘yinda g‘alaba qozona olmayapti — bunday seriya o‘tgan mavsumdan oldingi mavsumdan beri bo‘lmagandi. Oldinda «Real» bilan bahs",
-    "🤝 «Tottenxem» va «Arsenal» APL 14-turidagi Shimoliy London derbisida durang o‘ynadi"
+    "🤝 «Tottenxem» va «Arsenal» APL 14-turidagi Shimoliy London derbisida durang o‘ynadi",
+    "🗣 Sisse Soboslainining «Real»ga ehtimoliy o‘tishi haqida fikr bildirdi",
+    "🗣 Arteta bilan ochiq suhbat Maduekega «Arsenal»da o‘zini ko‘rsatishga yordam berdi",
+    "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
+    "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
+    "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari"
   ],
-  "queue": [],
-  "gemini_next": 1796587573.5935595,
+  "queue": [
+    {
+      "title": "🗣 Arteta bilan ochiq suhbat Maduekega «Arsenal»da o‘zini ko‘rsatishga yordam berdi",
+      "short": "Arteta bilan suhbat Maduekega yordam berdi",
+      "body": "«Arsenal» vingeri Noni Madueke mavsum boshida Mikel Arteta bilan ochiqcha gaplashib olgani ularning munosabatlarini va o‘zining maydondagi o‘yinini yaxshilashga yordam berganini aytdi.\n\nMavsum oldidan ular bir-birlaridan nima kutayotganini muhokama qilib olishgan. Madueke murabbiyning ishonchi va jamoadoshlarining qo‘llab-quvvatlashini o‘z o‘sishining asosiy omillari deb atadi. Shuningdek, u xristianlik e’tiqodi ham unga kamtar bo‘lib qolishga yordam berishini ta’kidladi. Ushbu mavsumda vinger ko‘proq o‘yin amaliyotiga ega bo‘lmoqda.",
+      "image": "https://britball.net/_nw/150/68230483.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/otkrovennyj_razgovor_s_artetoj_pomog_maduehke_raskrytsja_v_arsenale/2026-12-06-15002"
+    },
+    {
+      "title": "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
+      "short": "Xabi Alonso «Chelsi»ga Ramonni olib kelmoqchi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso «Komo» markaziy himoyachisi Xakobo Ramonni safiga qo‘shib olmoqchi, deb xabar beradi TuttoMercatoWeb. Mutaxassis 21 yoshli futbolchini «Chelsi»ning mudofaadagi muammolariga yechim sifatida ko‘rmoqda va Trevo Chalobani qo‘yib yuborishni xato bo‘lgan deb hisoblaydi.\n\nAlonso Ramon bilan 2018/19 yilgi mavsumda Madridning «Real» akademiyasida birga ishlagan. Ushbu mavsumda Ramon 4 ta gol urdi (bittasi YeChLda «MYu» darvozasiga). Uning pas oshirish aniqligi 92,7% ni tashkil etadi. «Komo» futbolchini 50 mln yevroga baholamoqda.",
+      "image": "https://britball.net/_nw/150/12840867.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khabi_alonso_khochet_podpisat_v_chelsi_svoego_byvshego_vospitannika_iz_madridskogo_reala/2026-12-06-15004"
+    },
+    {
+      "title": "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
+      "short": "De Zerbi «Arsenal» bilan durang haqida",
+      "body": "«Tottenxem» bosh murabbiyi Roberto De Zerbi APL 14-turida «Arsenal» bilan qayd etilgan durang (1:1) haqida fikr bildirdi. U o‘yindan mamnunligini, lekin jamoasi g‘alabaga loyiq bo‘lganini ta’kidladi.\n\n«Ajoyib o‘yin bo‘ldi! Biz xafamiz, chunki g‘alaba qozonishimiz mumkin edi. Jamoa qurish jarayoni bir necha oy oldin boshlandi, shuning uchun xotirjamlikni saqlashimiz kerak. Har bir o‘yinda istalgan raqib bilan bellasha olamiz, lekin barqarorlik zarur», — dedi De Zerbi. Murabbiy, shuningdek, Dominik Solanke, Pedro Porro va Jeyms Meddisonning o‘yinini alohida e’tirof etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/044/4/share/079261_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460444-de-dzerbi-ob-11-s-arsenalom-otlichnaya-igra-dvux-bolshix-komand-totten.html"
+    },
+    {
+      "title": "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari",
+      "short": "APL 14-tur o‘yinlari natijalari",
+      "body": "Angliya Premyer-ligasining 2026/2027-yilgi mavsumida 14-tur bahslari yakunlandi. Turnir jadvalini 31 ochko bilan «Arsenal» boshqarib bormoqda, «Manchester Siti» 27 ochko bilan ikkinchi, «Liverpul» esa 25 ochko bilan uchinchi o‘rinda bormoqda.\n\n5-dekabr natijalari: «Chelsi» — «Liverpul» 3:0, «Bornmut» — «Xall Siti» 0:2, «Aston Villa» — «Kristal Pelas» 3:3, «Lids» — «Ipsvich» 2:1, «MYu» — «Koventri Siti» 3:1, «Nottingem Forest» — «Brayton» 0:0, «Brentford» — «Man Siti» 1:1.\n6-dekabr natijalari: «Nyukasl» — «Sanderlend» 0:1, «Everton» — «Fulxem» 2:2, «Tottenxem» — «Arsenal» 1:1.",
+      "image": "https://img.championat.com/s/1200x630/news/big/y/y/rezultaty-matchej-14-go-tura-chempionata-anglii-2026-2027-po-futbolu_1796583740476539093.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6729328-rezultaty-matchej-14-go-tura-chempionata-anglii-po-futbolu-2026-2027.html"
+    }
+  ],
+  "gemini_next": 1796590282.77518,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -622,7 +668,15 @@
     "«Арсенал» не проигрывает «Тоттенхэму» с мая 2022 года – 7 побед и 2 ничьих в 9 последних матчах",
     "«Арсенал» на 4 очка опережает «Ман Сити» после 14 туров АПЛ. «Ливерпуль» отстает на 6, «Брайтон» – на 7, «Челси» – на 9, «МЮ» – на 20",
     "«Арсенал» не побеждает 5 матчей – такой серии не было с позапрошлого сезона. Дальше – встреча с «Реалом»",
-    "«Тоттенхэм» и «Арсенал» сыграли вничью в дерби Северного Лондона в 14-м туре АПЛ"
+    "«Тоттенхэм» и «Арсенал» сыграли вничью в дерби Северного Лондона в 14-м туре АПЛ",
+    "Сиссе высказался о возможном переходе Собослаи в «Реал»",
+    "Откровенный разговор с Артетой помог Мадуэке раскрыться в «Арсенале»",
+    "Хаби Алонсо хочет подписать в «Челси» своего бывшего воспитанника из мадридского «Реала»",
+    "«Арсенал» впервые с 1998-го сыграл вничью пять матчей подряд",
+    "«Сити» скрыл 8 млн фунтов выплат Манчини с помощью соглашения с «Аль-Джазирой», имя Роберто 325 раз упоминается в решении комиссии. Туре выплатили 7,4 млн через компанию Селюка",
+    "Де Дзерби об 1:1 с «Арсеналом»: «Отличная игра двух больших команд. «Тоттенхэм» заслуживал победы, мы строим команду, этот процесс начался всего несколько месяцев назад»",
+    "Результаты матчей 14-го тура чемпионата Англии — 2026/2027 по футболу",
+    "«Арсенал» и «Тоттенхэм Хотспур» сыграли вничью впервые за шесть матчей"
   ],
   "daily": {
     "2026-12-07": [
@@ -653,9 +707,12 @@
       {
         "short": "Shimoliy London derbisida durang qayd etildi",
         "link": "https://t.me/premliga_uz/310"
+      },
+      {
+        "short": "Sisse Soboslainining «Real»ga o‘tishi haqida",
+        "link": "https://t.me/premliga_uz/311"
       }
     ]
   },
-  "digest_sent": "",
-  "last_error": "2026-12-06 19:56 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": ""
 }
