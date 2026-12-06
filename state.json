@@ -241,7 +241,10 @@
       15000,
       15001,
       15002,
-      15004
+      15004,
+      15005,
+      15007,
+      15013
     ],
     "sportsru": [
       1117451981,
@@ -402,7 +405,10 @@
       1117460407,
       1117460427,
       1117460441,
-      1117460444
+      1117460444,
+      1117460445,
+      1117460502,
+      1117460511
     ],
     "championat": [
       6718334,
@@ -549,7 +555,9 @@
       6729298,
       6729290,
       6729328,
-      6729392
+      6729392,
+      6729448,
+      6729476
     ]
   },
   "recent_titles": [
@@ -624,10 +632,39 @@
     "🗣 Arteta bilan ochiq suhbat Maduekega «Arsenal»da o‘zini ko‘rsatishga yordam berdi",
     "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
     "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
-    "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari"
+    "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari",
+    "🎯 «Bavariya» va «Liverpul» 17 yoshli braziliyalik iqtidor Eduardo Papeni o‘z safiga qo‘shib olmoqchi",
+    "🏌️ Pep Gvardiolaning «Man Siti»dan keyingi hayoti: golf, oila va katta futbolga qaytish",
+    "🗣 Arteta «Tottenxem» bilan 1:1 haqida: ««Arsenal» birinchi bo‘limda ustunlik qildi, lekin keskinlik yetishmadi»",
+    "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»"
   ],
-  "queue": [],
-  "gemini_next": 1796596850.0197527,
+  "queue": [
+    {
+      "title": "🏌️ Pep Gvardiolaning «Man Siti»dan keyingi hayoti: golf, oila va katta futbolga qaytish",
+      "short": "Gvardiola «Siti»dan keyingi hayoti haqida",
+      "body": "Pep Gvardiola 2026-yilning may oyida «Manchester Siti»ni tark etgach, murabbiylik faoliyatida uzoq tanaffus qilishga qaror qildi. Ispaniyalik mutaxassis 10 yil davomida mankuniylar bilan 20 ta sovrin yutganidan so‘ng, vaqtini oilasi va do‘stlariga bag‘ishlamoqda.\n\nU hozircha yangi jamoa qidirmayapti va Italiya terma jamoasining taklifini rad etgan. Gvardiola golf o‘ynamoqda, sayohat qilmoqda va hayotdan zavqlanmoqda. Uning ta’kidlashicha, «hech narsa qilmaslik» aynan u orzu qilgan mashg‘ulotdir, biroq u kelajakda murabbiylikka qaytish sanasini hali belgilamagan.",
+      "image": "https://britball.net/_nw/150/26826045.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zhizn_pepa_gvardioly_posle_manchester_siti_golf_samba_semja_i_vozvrashhenie_v_bolshoj_futbol/2026-12-06-15013"
+    },
+    {
+      "title": "🗣 Arteta «Tottenxem» bilan 1:1 haqida: ««Arsenal» birinchi bo‘limda ustunlik qildi, lekin keskinlik yetishmadi»",
+      "short": "Arteta Tottenxem bilan durang haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Tottenxem» bilan kechgan derbidagi durangdan (1:1) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. U shogirdlarining har uch kunda namoyish etayotgan fidoyiligi va mehnatini yuqori baholadi.\n\nArtetaning ta’kidlashicha, jamoa birinchi bo‘limda ustunlik qilgan bo‘lsa-da, ularga hujumda keskinlik va ba’zi futbolchilarning to‘g‘ri joylashuvi yetishmadi. Tanaffusda u o‘yinni to‘g‘rilashga harakat qilgan va jamoa raqib mudofaasini yorib o‘tishga qodirligini ko‘rsatgan, ammo «Tottenxem» kabi ayyor raqib ularni jazolagan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/044/5/share/62fdc8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460445-arteta-pro-11-s-tottenxemom-arsenal-dominiroval-v-1-m-tajme-no-ne-xvat.html"
+    },
+    {
+      "title": "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»",
+      "short": "Arbeloa Mikolenko va King jarohati haqida",
+      "body": "«Fulxem» bosh murabbiyi Alvaro Arbeloa «Everton»ga qarshi o‘yinda (2:2) Vitaliy Mikolenkoning podkatidan so‘ng 19 yoshli Djoshua Kingning jarohat olgani borasida gapirishdan bosh tortdi. Bosh hakam Sem Barrott ukrainalik himoyachini jazolamagan edi.\n\nO‘yindan so‘ng Arbeloa Kingning to‘pig‘i shikastlanganini tasdiqladi. Murabbiy o‘zining taxminlarini oshkor qilsa, sanksiyalarga uchrashi va Ispaniyaga qaytarib yuborilishi mumkinligiga shama qildi. U yosh futbolchi ushbu jarohat sabab qancha vaqtni o‘tkazib yuborishi noma’lumligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/051/1/share/fabadf_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460511-arbeloa-o-tom-chto-sudya-ne-nakazal-mikolenko-za-podkat-privedshij-k-t.html"
+    }
+  ],
+  "gemini_next": 1796599851.4137425,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -643,7 +680,15 @@
     "«Сити» скрыл 8 млн фунтов выплат Манчини с помощью соглашения с «Аль-Джазирой», имя Роберто 325 раз упоминается в решении комиссии. Туре выплатили 7,4 млн через компанию Селюка",
     "Де Дзерби об 1:1 с «Арсеналом»: «Отличная игра двух больших команд. «Тоттенхэм» заслуживал победы, мы строим команду, этот процесс начался всего несколько месяцев назад»",
     "Результаты матчей 14-го тура чемпионата Англии — 2026/2027 по футболу",
-    "«Арсенал» и «Тоттенхэм Хотспур» сыграли вничью впервые за шесть матчей"
+    "«Арсенал» и «Тоттенхэм Хотспур» сыграли вничью впервые за шесть матчей",
+    "«Бавария» и «Ливерпуль» заинтересованы в подписании 17-летнего бразильского таланта Эдуардо Папе",
+    "Болельщики обрушились на Рио Фердинанда после его обвинений в адрес фанатов «Манчестер Юнайтед»",
+    "Жизнь Пепа Гвардиолы после «Манчестер Сити»: гольф, самба, семья и возвращение в большой футбол",
+    "Артета про 1:1 с «Тоттенхэмом»: «Арсенал» доминировал в 1-м тайме, но не хватало остроты. В перерыве хотел подправить пару моментов, чтобы мы доминировали сильнее»",
+    "Артета после 5 ничьих подряд: «Сейчас декабрь, «Арсенал» проиграл один матч. Сколько в Европе команд с одним поражением?»",
+    "Арбелоа о том, что судья не наказал Миколенко за подкат, приведший к травме игрока «Фулхэма»: «Лучше промолчу, иначе меня отправят обратно в Испанию»",
+    "Де Дзерби извинился перед Артетой за празднование гола перед скамейкой «Арсенала»",
+    "«Тоттенхэм Хотспур» не смог обыграть «Арсенал» в девятом матче подряд"
   ],
   "daily": {
     "2026-12-07": [
@@ -694,9 +739,12 @@
       {
         "short": "APL 14-tur o‘yinlari natijalari",
         "link": "https://t.me/premliga_uz/315"
+      },
+      {
+        "short": "Bavariya va Liverpul Papeni kuzatmoqda",
+        "link": "https://t.me/premliga_uz/316"
       }
     ]
   },
-  "digest_sent": "",
-  "last_error": "2026-12-06 21:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": ""
 }
