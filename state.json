@@ -613,16 +613,7 @@
     "📉 «Arsenal» ketma-ket 5 o‘yinda g‘alaba qozona olmayapti — bunday seriya o‘tgan mavsumdan oldingi mavsumdan beri bo‘lmagandi. Oldinda «Real» bilan bahs",
     "🤝 «Tottenxem» va «Arsenal» APL 14-turidagi Shimoliy London derbisida durang o‘ynadi"
   ],
-  "queue": [
-    {
-      "title": "🤝 «Tottenxem» va «Arsenal» APL 14-turidagi Shimoliy London derbisida durang o‘ynadi",
-      "short": "Shimoliy London derbisida durang qayd etildi",
-      "body": "Angliya Premyer-ligasining 14-turi doirasida bo‘lib o‘tgan Shimoliy London derbisida «Tottenxem» o‘z maydonida «Arsenal»ni qabul qildi. Maykl Oliver boshqargan uchrashuv 1:1 hisobidagi durang bilan yakunlandi.\n\nBahsning 37-daqiqasida Endryu Robertson uzatmasidan so‘ng Muhammad Kudus akrobatik zarba bilan mezbonlarni oldinga olib chiqdi. 74-daqiqada esa Deklan Raysning jarima to‘pidan yetkazgan uzatmasini Gabriel Magalyaynsh bosh bilan darvozaga kiritib, muvozanatni tikladi. «Arsenal» 31 ochko bilan yakka peshqadam bo‘lib turibdi, «shporlar» esa 20 ochko bilan 10-pog‘onada bormoqda.",
-      "image": "https://img.championat.com/s/1200x630/news/big/y/u/tottenhem-i-arsenal-sygrali-vnichyu-v-derbi-severnogo-londona-v-14-m-ture-apl_17965819741378355534.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6729290-tottenhem-i-arsenal-sygrali-vnichyu-v-derbi-severnogo-londona-v-14-m-ture-apl.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796586764.4191756,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -658,6 +649,10 @@
       {
         "short": "«Arsenal» 5 o‘yinda g‘alaba qozonolmadi",
         "link": "https://t.me/premliga_uz/309"
+      },
+      {
+        "short": "Shimoliy London derbisida durang qayd etildi",
+        "link": "https://t.me/premliga_uz/310"
       }
     ]
   },
