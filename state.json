@@ -223,7 +223,10 @@
       14999,
       15003,
       15006,
-      15008
+      15008,
+      14990,
+      14991,
+      14992
     ],
     "sportsru": [
       1117451981,
@@ -374,7 +377,10 @@
       1117459808,
       1117459827,
       1117459846,
-      1117459925
+      1117459925,
+      1117460009,
+      1117460024,
+      1117460127
     ],
     "championat": [
       6718334,
@@ -508,15 +514,12 @@
       6728568,
       6728634,
       6728694,
-      6728402
+      6728402,
+      6728868,
+      6728886
     ]
   },
   "recent_titles": [
-    "📊 «Chelsi» o‘z maydonida ketma-ket uchinchi bor «Liverpul»ni mag‘lub etdi",
-    "🚨 Manchester politsiyasi «MYu» fanatlari noroziligi haqida: «Bir kishi hibsga olindi. Kamida ikki politsiyachi jarohat oldi — xayriyatki, og‘ir emas»",
-    "🗣 Lempard «MYu»dan uchralgan 1:3 haqida: «O‘yin kechikishi «Koventri»ga ta’sir qilgan-qilmaganini muhokama qilmoqchi emasman. 1-bo‘limda raqibdan ancha ortda qoldik, 2-bo‘limda esa yaxshiroq o‘ynab, hisobni tenglashtirishimiz mumkin edi»",
-    "🗣 Pochettino norozilik bildirayotgan «MYu» fanatiga: «Hozir birga bo‘lishimiz kerak, chunki bo‘ron markazidamiz. Norozilikni keyinroq bildirishingiz mumkin, biz siz tomoningizda bo‘lamiz»",
-    "🗣 Pochettino «MYu»ning norozi fanatlari bilan suhbati haqida: «Men o‘zimni hurmat bilan tutdim, ular ham. «MYu» o‘yinga o‘z vaqtida yetib borishni istagandi — shu jumladan «Koventri»ga hurmat yuzasidan»",
     "🗣 «Yakuniy hisobdan juda hafsalam pir bo‘ldi». Van Deyk — «Chelsi»dan uchralgan mag‘lubiyat haqida",
     "😬 «Manchester Siti» himoyadagi qo‘pol xato sabab «Brentford» ustidan g‘alabani qo‘ldan boy berdi",
     "📊 Xolandda joriy mavsum «Man Siti» va Norvegiya safida 25 ta o‘yinda 23 ta gol bor. Hujumchi APL to‘purarlari poygasida peshqadamlik qilmoqda",
@@ -571,8 +574,42 @@
     "🎯 Mikel Arteta yanvar oyida «Arsenal» tarkibini kuchaytirish niyatida ekanligini aytdi",
     "👨‍⚖️ UEFA «Aston Villa» va «PSJ» o‘rtasidagi Chempionlar ligasi o‘yiniga ispan hakamini tayinladi",
     "🗣 Sesk Fabregas Arsen Venger nima uchun uni biroz aqldan ozgan deb hisoblaganini so‘zlab berdi",
-    "🏥 «Arsenal»ning sobiq futbolchisi shartnomasiz qolishdan qo‘rqib, saraton kasalligini yashirgan"
+    "🏥 «Arsenal»ning sobiq futbolchisi shartnomasiz qolishdan qo‘rqib, saraton kasalligini yashirgan",
+    "📉 «Ipsvich» Angliya Premyer-ligasining antirekordiga yaqinlashdi",
+    "🗣 Sesk Fabregas «Arsenal»da Tyerri Anri bilan muvaffaqiyatli juftlik hosil qilgani sirini oshkor qildi",
+    "📄 APL «Siti» ishi bo‘yicha mustaqil komissiyaning 958 sahifali qaror matnini e’lon qildi: «Apellyatsiya bo‘yicha qaror yangi yilda chiqariladi, sanksiyalar haqida — keyinroq»",
+    "🗣 «Man Siti» APLning moliyaviy qoidabuzarliklar bo‘yicha hujjatlarni e’lon qilganiga munosabat bildirdi: «Qaror matni faktlarni baholashda jiddiy xatolar borligini tasdiqlaydi. To‘lovlar liga qoidalariga mos bo‘lgan»",
+    "📄 «Siti» direktori Pirs «doim yolg‘on gapirgan» va daromadlarni yashirish sxemasiga rahbarlik qilgan, klub mutasaddilari esa qasam ichib yolg‘on gapirishgan — komissiya qarori"
   ],
-  "queue": [],
-  "gemini_next": 1796570934.7114341
+  "queue": [
+    {
+      "title": "🗣 Sesk Fabregas «Arsenal»da Tyerri Anri bilan muvaffaqiyatli juftlik hosil qilgani sirini oshkor qildi",
+      "body": "«Arsenal»ning sobiq yarimhimoyachisi Sesk Fabregas London klubida birga o‘ynagan davrida Tyerri Anri bilan qanday qilib ajoyib o‘zaro tushunishga erishganini so‘zlab berdi. APL Shon-sharaf zaliga kiritilganidan so‘ng ispaniyalik uzoqni ko‘ra olishi va Anrining harakatlari pas berish yo‘nalishi hamda vaqtini oldindan aniqlashga yordam berganini ta’kidladi.\n\nFabregasning so‘zlariga ko‘ra, eng muhimi — bu aldamchi yurish va tezlashish vaqtini to‘g‘ri tanlash. U hujumchilarda aynan shu jihatni qadrlashini hamda fransiyalik hujumchining futboliy intellekti yuqori bo‘lganini aytib o‘tdi.\n\nFabregas «Arsenal» safida APLdagi 212 ta o‘yinda 70 ta golli uzatmani amalga oshirgan. Uning hisobida APLda jami 111 ta assist bor va u ushbu ko‘rsatkich bo‘yicha turnir tarixida uchinchi o‘rinni egallab turibdi.",
+      "image": "https://britball.net/_nw/149/94875958.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sesk_fabregas_raskryl_sekret_uspeshnoj_igry_v_svjazke_s_terri_anri_v_arsenale/2026-12-06-14991"
+    },
+    {
+      "title": "📄 APL «Siti» ishi bo‘yicha mustaqil komissiyaning 958 sahifali qaror matnini e’lon qildi: «Apellyatsiya bo‘yicha qaror yangi yilda chiqariladi, sanksiyalar haqida — keyinroq»",
+      "body": "Angliya Premyer-ligasi «Manchester Siti» ishi bo‘yicha mustaqil komissiyaning 958 sahifadan iborat to‘liq qaror matnini e’lon qildi. Avvalroq komissiya klubni moliyaviy qoidalarni buzish bo‘yicha deyarli barcha ayblovlarda aybdor deb topgani ma’lum bo‘lgan edi.\n\nHujjat e’lon qilinishiga komissiya va mustaqil apellyatsiya kengashining roziligi hamda konfidentsial ma’lumotlarni tahrirlash jarayoni yakunlangani sabab bo‘ldi. «Manchester Siti» o‘z aybini tan olmay, oktyabr oyida apellyatsiya bergan edi. Yaqin orada uch kishidan iborat kengash ushbu apellyatsiyani ko‘rib chiqadi va qaror yangi yilda e’lon qilinishi kutilmoqda.\n\nSanksiyalarni qo‘llash masalasi mustaqil komissiya huzuridagi alohida yopiq eshituvlarda ko‘rib chiqiladi. APL rahbariyati jarayonning barcha bosqichlarini imkon qadar tezroq yakunlashga intilayotganini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/000/9/share/7119b8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460009-apl-opublikovala-958-stranichnyj-tekst-resheniya-nezavisimoj-komissii-.html"
+    },
+    {
+      "title": "🗣 «Man Siti» APLning moliyaviy qoidabuzarliklar bo‘yicha hujjatlarni e’lon qilganiga munosabat bildirdi: «Qaror matni faktlarni baholashda jiddiy xatolar borligini tasdiqlaydi. To‘lovlar liga qoidalariga mos bo‘lgan»",
+      "body": "«Manchester Siti» Angliya Premyer-ligasi klubning moliyaviy qoidabuzarliklari bo‘yicha komissiya qarorining to‘liq matnini e’lon qilganidan so‘ng rasmiy bayonot berdi. Klub komissiya taqdim etilgan dalillarni asossiz ravishda rad etganini ta’kidladi.\n\nBayonotda aytilishicha, Abu-Dabidagi homiylar va ularning aksiyadori — Abu-Dabi hukumati klub egasi homiylik shartnomalarini moliyalashtirmaganini tasdiqlagan. Hujjatlarga ko‘ra, ushbu shartnomalar bo‘yicha mablag‘larning bir qismi emiratda turizmni rivojlantirish va investitsiyalarni jalb qilish bo‘yicha davlat strategiyasiga muvofiq ajratilgan. Shu sababli barcha to‘lovlar APL qoidalariga mos kelgan va hisobotlarda to‘g‘ri aks ettirilgan.\n\n«Manchester Siti» komissiya qarori huquq va faktlarni talqin qilishda jiddiy xatolardan iborat ekanini va uni ishonchli deb bo‘lmasligini bildirib, apellyatsiya jarayonida o‘z pozitsiyasini himoya qilishda davom etishini ma’lum qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/002/4/share/412acf_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460024-man-siti-o-publikaczii-apl-dokumentov-po-delu-o-finansovom-narushenii-.html"
+    },
+    {
+      "title": "📄 «Siti» direktori Pirs «doim yolg‘on gapirgan» va daromadlarni yashirish sxemasiga rahbarlik qilgan, klub mutasaddilari esa qasam ichib yolg‘on gapirishgan — komissiya qarori",
+      "body": "APL mustaqil komissiyasi «Man Siti» ishi bo‘yicha chiqargan qarorida klub direktori Saymon Pirs «doim yolg‘on gapirganini» va moliyalashtirish manbalarini yashirish sxemasining asosiy tashkilotchisi bo‘lganini ta’kidladi. E’lon qilingan 958 sahifali hujjatda u daromadlarni oshirib ko‘rsatish sxemasidagi markaziy figura sifatida ko‘rsatilgan.\n\nShuningdek, hujjatda klubning yuqori martabali rahbarlari, jumladan klub raisi Xaldun Al Muborak va bosh direktor Ferran Soriano qasam ichgan holda yolg‘on guvohlik bergani qayd etilgan. Sxemadan xabardor kishilar doirasi tor bo‘lsada, u eng yuqori darajada ma’qullangani aytilmoqda.\n\nShu bilan birga, komissiya «Manchester Siti» egasi shayx Mansur ushbu yashirish sxemasi haqida bilmagan va bu jarayon uning xabarisiz amalga oshirilgan degan xulosaga keldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/012/7/share/27ed81_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460127-direktor-siti-pirs-postoyanno-vral-i-rukovodil-sxemoj-po-sokrytiyu-dox.html"
+    }
+  ],
+  "gemini_next": 1796573732.470734
 }
