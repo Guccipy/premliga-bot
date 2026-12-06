@@ -200,7 +200,15 @@
       14965,
       14966,
       14967,
-      14968
+      14968,
+      14970,
+      14971,
+      14972,
+      14973,
+      14974,
+      14975,
+      14976,
+      14977
     ],
     "sportsru": [
       1117451981,
@@ -343,7 +351,9 @@
       1117459470,
       1117459472,
       1117459480,
-      1117459559
+      1117459559,
+      1117459645,
+      1117459700
     ],
     "championat": [
       6718334,
@@ -471,17 +481,11 @@
       6728258,
       6728264,
       6728266,
-      6728436
+      6728436,
+      6728446
     ]
   },
   "recent_titles": [
-    "🚫 «MYu» muxlislari jamoa natijalariga norozilik sifatida «Koventri» bilan o‘yinni to‘xtatmoqchi (The Athletic)",
-    "⚽️ «Chelsi» — «Liverpul»: Emega 82-daqiqada mezbonlarning ikkinchi golini urdi",
-    "🚌 «MYu» uchinchi urinishda «Koventri» bilan o‘yinga bazadan chiqa oldi. Politsiya muxlislarni kuch bilan surib chiqardi",
-    "🗣 «Old Trafford»dagi «MYu» muxlislari «Gleyzerlar ketishini istaymiz» deb hayqirmoqda. «Koventri» bilan o‘yin boshlanishi noroziliklar sabab kechiktirildi",
-    "🗣 Alonso «Liverpul» ustidan qozonilgan 3:0 haqida: «Chelsi» aynan shunday g‘alaba qozonishi kerak edi — ishonchli, yaxshi o‘yin ko‘rsatib. Vazifamiz — barqarorlikka erishish. Bu hali ham uzoq yo‘l va unda to‘siqlar bo‘ladi»",
-    "🗣 Iraola 0:3 haqida: «Chelsi» g‘alabaga loyiq edi. Men hafsalam pir bo‘ldi, ayniqsa «Liverpul»ning birinchi bo‘limdagi o‘yinidan. Bu mavsumdagi eng yomon bo‘lim»",
-    "🏟 «Manchester Yunayted» stadionga yetib keldi, «Koventri Siti» bilan APL o‘yini Toshkent vaqti bilan 21:35 da boshlanadi",
     "❌ «Liverpul» «Lids»ga qarshi o‘yin oldidan Aleksis Mak Allister va Bredli Barkolyani yo‘qotadi",
     "🗣 Levi Kolvill Moyses Kaysedoni o‘zi birga o‘ynagan eng yaxshi futbolchi deb atadi",
     "👀 «Latsio» va «Napoli» «Chelsi» yarimhimoyachisi Valentin Barkoga qiziqmoqda",
@@ -534,8 +538,58 @@
     "⚖️ Sud mojarosi «Vest Xem»ga Yuri Albertoni tekinga o‘z safiga qo‘shib olishga yordam berishi mumkin",
     "🗣 Sergey Yakirovich «Xall Siti»ning «Bornmut» bilan o‘yindagi muvaffaqiyatining taktik sirini oshkor qildi",
     "🗣 Tomas Frank «Kristal Pelas» nima uchun yana o‘yin oxirida o‘zini yo‘qotib qo‘yganini tushuntirdi",
-    "📊 Andoni Iraolada «Chelsi»ga qarshi yettita o‘yinda faqat bitta g‘alaba bor"
+    "📊 Andoni Iraolada «Chelsi»ga qarshi yettita o‘yinda faqat bitta g‘alaba bor",
+    "🎙 Frenk Lempard «Manchester Yunayted»ga qarshi o‘yin bo‘lib o‘tishiga ishonmay qo‘yganini tan oldi",
+    "🗣 Virdjil van Deyk «Chelsi»ning birinchi goli bekor qilinishi kerak edi deb hisoblaydi",
+    "📊 24 ta zarba va birorta ham gol yo‘q: Marko Roze «Bornmut»ning kutilmagan mag‘lubiyatini tushuntirdi",
+    "🗣 Daniel Farke «Lids» futbolchilari qanday qilib «Ipsvich» qopqoniga tushganini tushuntirdi",
+    "🎙 Maykl Karrikning sobiq yordamchisi murabbiylik faoliyatidagi ilk iste’fosini qanday boshdan kechirganini so‘zlab berdi",
+    "🗣 Avram Gleyzer «MYu» fanatlari namoyishi haqida: «Ko‘rganlarimdan hafsalam pir bo‘ldi, lekin ularni ayblamayman, ular juda ehtirosli. Oldinga harakat qilamiz»",
+    "🗣 Riise «Milan»ga qarshi YChL finallari haqida: «2007-yilda «Liverpul» 2005-yildagiga qaraganda g‘alabaga ko‘proq ishongandi»"
   ],
-  "queue": [],
-  "gemini_next": 1796549789.5280414
+  "queue": [
+    {
+      "title": "🗣 Virdjil van Deyk «Chelsi»ning birinchi goli bekor qilinishi kerak edi deb hisoblaydi",
+      "body": "«Liverpul» kapitani Virdjil van Deyk APL 14-turida «Chelsi» urgan ilk gol bekor qilinishi kerak edi deb hisoblaydi. 17-daqiqada Moyses Kaysedo burchak uzatmasidan so‘ng gol urgan joyda «Liverpul» futbolchilari Van Deykka nisbatan blok qo‘llanilganini aytib e’tiroz bildirishgandi.\n\nVan Deyk bu vaziyat mavsum oldidan tushuntirilgan qoidalarga zid bo‘lganini ta’kidladi. Shu bilan birga, niderlandiyalik himoyachi 0:3 hisobidagi mag‘lubiyatda faqat hakamlarni ayblamadi.\n\nU jamoa birinchi bo‘limda ko‘p xatolarga yo‘l qo‘yganini va mehmonda ancha yaxshiroq o‘ynashi shartligini qo‘shimcha qildi.",
+      "image": "https://britball.net/_nw/149/08022157.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/virdzhil_van_dejk_zajavil_chto_pervyj_gol_chelsi_dolzhen_byl_byt_otmenjon/2026-12-06-14974"
+    },
+    {
+      "title": "📊 24 ta zarba va birorta ham gol yo‘q: Marko Roze «Bornmut»ning kutilmagan mag‘lubiyatini tushuntirdi",
+      "body": "«Bornmut» bosh murabbiyi Marko Roze o‘z maydonida «Xall Siti»dan uchralgan kutilmagan mag‘lubiyat (0:2) sabablarini tushuntirdi. Germaniyalik mutaxassis ko‘plab vaziyatlar yaratilganiga qaramay, hal qiluvchi pallalarda aniqlik yetishmaganini tan oldi.\n\n«Bornmut» darvoza tomon 24 ta zarba berdi (8 tasi aniq), ammo gol ura olmadi. O‘yin oxirida Jastin Klyuyvert va Amin Adlining gollari ofsayd sabab bekor qilindi, Eli Junior Krupi esa ustunni poyladi.\n\nBu mag‘lubiyat «Bornmut» uchun APLdagi oxirgi 8 ta o‘yindagi birinchisi bo‘ldi va jamoaning 12 o‘yinlik mag‘lubiyatsiz seriyasiga chek qo‘ydi.",
+      "image": "https://britball.net/_nw/149/68345559.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/24_udara_i_ni_odnogo_gola_marko_roze_objasnil_neozhidannoe_porazhenie_bornmuta/2026-12-06-14975"
+    },
+    {
+      "title": "🗣 Daniel Farke «Lids» futbolchilari qanday qilib «Ipsvich» qopqoniga tushganini tushuntirdi",
+      "body": "«Lids» bosh murabbiyi Daniel Farke «Ipsvich» ustidan qozonilgan g‘alabaga (2:1) qaramay, jamoa o‘yinining ayrim jihatlaridan norozi bo‘ldi. Dominich Kalvert-Lyuin 4-daqiqada hisobni ochgan bo‘lsa-da, «Lids» ustunlikni oshira olmadi.\n\nIkkinchi bo‘limda Florentinu Luish hisobni tenglashtirdi, g‘alaba golini esa hakam tomonidan qo‘shib berilgan vaqtda yana Kalvert-Lyuin urdi. Farkening ta’kidlashicha, yarim soatlik o‘yindan so‘ng futbolchilar hakamlar qarorlari haqida tortishuvlarga chalg‘ib, o‘ta emotsional bo‘lib ketishgan.\n\nShuningdek, murabbiy Okafor jarohati sabab to‘liq yugura olmagani uchun tanaffusda almashtirilganini aytdi.",
+      "image": "https://britball.net/_nw/149/09288439.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/daniehl_farke_objasnil_kak_futbolisty_lidsa_popalis_v_lovushku_ipsvicha/2026-12-06-14976"
+    },
+    {
+      "title": "🎙 Maykl Karrikning sobiq yordamchisi murabbiylik faoliyatidagi ilk iste’fosini qanday boshdan kechirganini so‘zlab berdi",
+      "body": "«Manchester Yunayted» murabbiylar shtabining sobiq a’zosi Trevis Binnion klubdan bo‘shatilgani va Maykl Karrik bilan birga ishlagani haqida gapirib berdi. 40 yoshli mutaxassis «Old Trafford»dan ketganidan 19 kun o‘tib Birinchi ligadagi «Blekpul» murabbiyiga aylandi.\n\nBinnion o‘z faoliyatida ilk bor ishdan bo‘shatilganini tan oldi. U ruhiy jihatdan tezda qayta moslashishga majbur bo‘lganini ta’kidladi.\n\nMuvaffaqiyatsiz yakunga qaramay, Binnion Karrikning insoniy va professional fazilatlarini yuqori baholadi. 2022-yilda Binnion «MYu» yoshlar jamoasi bilan Angliya Yoshlar kubogida g‘olib chiqqandi.",
+      "image": "https://britball.net/_nw/149/18421803.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/byvshij_pomoshhnik_majkla_karrika_rasskazal_kak_perezhil_pervoe_uvolnenie_v_trenerskoj_karere/2026-12-06-14977"
+    },
+    {
+      "title": "🗣 Avram Gleyzer «MYu» fanatlari namoyishi haqida: «Ko‘rganlarimdan hafsalam pir bo‘ldi, lekin ularni ayblamayman, ular juda ehtirosli. Oldinga harakat qilamiz»",
+      "body": "«Manchester Yunayted» hammulki Avram Gleyzer «Koventri»ga qarshi o‘yin oldidan klub fanatlari o‘tkazgan namoyish haqida fikr bildirdi. Muxlislar jamoa avtobusini to‘sib qo‘ygani sababli o‘yin rejalashtirilganidan bir yarim soat kechikib boshlandi va 3:1 hisobida «MYu» g‘alabasi bilan yakunlandi.\n\nGleyzer ko‘rganlaridan hafsalasi pir bo‘lganini, ammo fanatlar juda ehtirosli va tushkunlikda ekanini, shu bois ularni ayblamasligini aytdi.\n\nMuxlislarning u klubni tark etishi borasidagi talablari yoki jamoani sotish ehtimoli haqidagi savollarga Gleyzer javob berishdan bosh tortdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/964/5/share/4850fa_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459645-avram-glejzer-o-proteste-fanatov-myu-razocharovan-uvidennym-no-ne-viny.html"
+    },
+    {
+      "title": "🗣 Riise «Milan»ga qarshi YChL finallari haqida: «2007-yilda «Liverpul» 2005-yildagiga qaraganda g‘alabaga ko‘proq ishongandi»",
+      "body": "«Liverpul»ning sobiq himoyachisi Yon-Arne Riise Chempionlar ligasining «Milan»ga qarshi finallari haqidagi xotiralari bilan o‘rtoqlashdi. Jamoalar ikki bor to‘qnash kelishgan: 2005-yilda penaltilar seriyasida «Liverpul», 2007-yilda esa 2:1 hisobida «Milan» zafar quchgan.\n\nRiise 2005-yilgi finalda «Milan», 2007-yilda esa «Liverpul» g‘alabaga loyiqroq bo‘lganini ta’kidladi.\n\nShuningdek, u 2005-yilda Vladimir Shmitser hisobni 2:3 qilganidan so‘ng «Milan» o‘yinchilari bir-biri bilan tortisha boshlaganini va bu «Liverpul»ga qo‘shimcha kuch bag‘ishlaganini eslab o‘tdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/970/0/share/9ebbe5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459700-riise-o-finalax-lch-protiv-milana-v-2007-godu-my-verili-v-pobedu-bolsh.html"
+    }
+  ],
+  "gemini_next": 1796552766.400014
 }
