@@ -628,14 +628,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
-      "short": "Xabi Alonso «Chelsi»ga Ramonni olib kelmoqchi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso «Komo» markaziy himoyachisi Xakobo Ramonni safiga qo‘shib olmoqchi, deb xabar beradi TuttoMercatoWeb. Mutaxassis 21 yoshli futbolchini «Chelsi»ning mudofaadagi muammolariga yechim sifatida ko‘rmoqda va Trevo Chalobani qo‘yib yuborishni xato bo‘lgan deb hisoblaydi.\n\nAlonso Ramon bilan 2018/19 yilgi mavsumda Madridning «Real» akademiyasida birga ishlagan. Ushbu mavsumda Ramon 4 ta gol urdi (bittasi YeChLda «MYu» darvozasiga). Uning pas oshirish aniqligi 92,7% ni tashkil etadi. «Komo» futbolchini 50 mln yevroga baholamoqda.",
-      "image": "https://britball.net/_nw/150/12840867.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/khabi_alonso_khochet_podpisat_v_chelsi_svoego_byvshego_vospitannika_iz_madridskogo_reala/2026-12-06-15004"
-    },
-    {
       "title": "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
       "short": "De Zerbi «Arsenal» bilan durang haqida",
       "body": "«Tottenxem» bosh murabbiyi Roberto De Zerbi APL 14-turida «Arsenal» bilan qayd etilgan durang (1:1) haqida fikr bildirdi. U o‘yindan mamnunligini, lekin jamoasi g‘alabaga loyiq bo‘lganini ta’kidladi.\n\n«Ajoyib o‘yin bo‘ldi! Biz xafamiz, chunki g‘alaba qozonishimiz mumkin edi. Jamoa qurish jarayoni bir necha oy oldin boshlandi, shuning uchun xotirjamlikni saqlashimiz kerak. Har bir o‘yinda istalgan raqib bilan bellasha olamiz, lekin barqarorlik zarur», — dedi De Zerbi. Murabbiy, shuningdek, Dominik Solanke, Pedro Porro va Jeyms Meddisonning o‘yinini alohida e’tirof etdi.",
@@ -707,6 +699,10 @@
       {
         "short": "Arteta bilan suhbat Maduekega yordam berdi",
         "link": "https://t.me/premliga_uz/312"
+      },
+      {
+        "short": "Xabi Alonso «Chelsi»ga Ramonni olib kelmoqchi",
+        "link": "https://t.me/premliga_uz/313"
       }
     ]
   },
