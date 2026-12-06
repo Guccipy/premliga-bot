@@ -189,7 +189,11 @@
       14955,
       14956,
       14957,
-      14981
+      14981,
+      14958,
+      14959,
+      14960,
+      14961
     ],
     "sportsru": [
       1117451981,
@@ -453,14 +457,11 @@
       6727982,
       6728016,
       6728036,
-      6728198
+      6728198,
+      6728202
     ]
   },
   "recent_titles": [
-    "🎯 «Arsenal» Adam Uortonning 75 million funtlik transferi bo‘yicha muzokaralarni faollashtirdi",
-    "🗣 Deklan Rays «Arsenal»ni «Tottenxem» bilan derbi oldidan asosiy muammoni to‘g‘rilashga chaqirdi",
-    "⚠️ Van Deyk «Liverpul» jarima maydonchasida Uelbekning oyog‘iga tegdi. Huper burchak to‘pi belgiladi, VAR aralashmadi",
-    "🗣 «Bu «MYu» men 70-yillarda quyi ligaga tushib ketgan jamoadan ham yomonroq. Himoyaning o‘zi yo‘q». Klub sobiq futbolchisi Makkalliog 19-o‘rin haqida",
     "⚽️ «Chelsi» — «Liverpul»: Kaysedo 17-daqiqada mezbonlarni oldinga olib chiqdi",
     "🗣 Maurisio Pochettino «Manchester Yunayted»ning norozilik bildirayotgan muxlislari bilan uchrashdi",
     "📝 Den Bern «Nyu-Kasl» bilan shartnomasini 2028-yilgacha uzaytirdi",
@@ -516,8 +517,34 @@
     "📊 «Man Siti» oxirgi 6 ta o‘yinda faqat 1 ta g‘alaba qozondi. Navbatdagi o‘yin — YEChLda «Barselona»ga qarshi",
     "⚡️ Rafinya ushbu mavsumda top-5 ligalarda eng ko‘p gol urdi. «Barsa» vingerida La Liganing 15 o‘yinida 21 ta gol bor",
     "🗣 Mareska «Brentford» bilan 1:1 haqida: «Man Siti» o‘yinni nazorat qildi, ammo omadimiz kelmadi. Umuman olganda to‘g‘ri yo‘nalishda ketmoqdamiz»,",
-    "📊 Xoland APL tarixidagi eng yaxshi to‘purarlar ro‘yxatida 20-o‘ringa ko‘tarildi — uning hisobida 146 ta o‘yinda 124 ta gol bor. Rekord Shirerga tegishli — 260"
+    "📊 Xoland APL tarixidagi eng yaxshi to‘purarlar ro‘yxatida 20-o‘ringa ko‘tarildi — uning hisobida 146 ta o‘yinda 124 ta gol bor. Rekord Shirerga tegishli — 260",
+    "🔍 APL VAR vajlarini ochiqladi: Nima uchun «Chelsi» «Liverpul» bilan o‘yinda ikkita penalti olmadi?",
+    "🗣 Maurisio Pochettino namoyishchilar «Manchester Yunayted»ni bazada uch yarim soat ushlab turishganini so‘zlab berdi",
+    "📊 Brunu Fernandesh «Manchester Yunayted» tarixida noyob natijaga erishgan ikkinchi futbolchiga aylandi",
+    "💡 Moyses Kaysedoning yarimhimoyaga qaytishi: Xabi Alonso «Liverpul»ni qanday mag‘lub etdi?"
   ],
-  "queue": [],
-  "gemini_next": 1796530253.594895
+  "queue": [
+    {
+      "title": "🗣 Maurisio Pochettino namoyishchilar «Manchester Yunayted»ni bazada uch yarim soat ushlab turishganini so‘zlab berdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino «Koventri»ga qarshi o‘yin (3:1) oldidan yuzaga kelgan vaziyat haqida gapirdi. Klub egalariga qarshi norozilik bildirgan yuzga yaqin namoyishchilar Karringtondagi bazadan chiqish yo‘lini to‘sib qo‘yishgan.\n\nPochettinoning ta’kidlashicha, jamoa uch yarim soatdan ortiq vaqt davomida bazadan chiqib, stadionga yo‘l ololmagan. Oqibatda mankunianliklar «Old Trafford»ga Toshkent vaqti bilan 20:30 da yetib kelishgan va o‘yin Toshkent vaqti bilan 21:35 da boshlangan.\n\nShunga qaramay, «MYu» o‘yinni ishonchli boshladi — Kunya dubl qayd etdi, Brunu esa hisobni 3:0 ga yetkazdi. Bu Pochettinoning APLda «MYu» murabbiyi sifatidagi ilk g‘alabasi bo‘ldi.",
+      "image": "https://britball.net/_nw/149/18493540.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/maurisio_pochettino_rasskazal_kak_protestujushhie_na_tri_s_polovinoj_chasa_zablokirovali_manchester_junajted_na_baze/2026-12-06-14959"
+    },
+    {
+      "title": "📊 Brunu Fernandesh «Manchester Yunayted» tarixida noyob natijaga erishgan ikkinchi futbolchiga aylandi",
+      "body": "«Manchester Yunayted» sardori Brunu Fernandesh «Koventri»ga qarshi o‘yinda (3:1) ajoyib statistik ko‘rsatkichga erishdi. Portugaliyalik futbolchi APLning bitta o‘yinida kamida uchta golda ishtirok etish bo‘yicha klub tarixida 10 martalik marrani zabt etgan ikkinchi o‘yinchi bo‘ldi.\n\nOpta ma’lumotlariga ko‘ra, ilgari faqat Ueyn Runi bunday natijaga erishgan. Afsonaviy hujumchi hisobida uch va undan ortiq mahsuldor harakat amalga oshirilgan 18 ta o‘yin bor.\n\nBrunu ushbu natijasi bilan Gari Nevill tomonidan bildirilgan tanqidlarga javob berdi. Ushbu g‘alaba evaziga «MYu» APL tarixidagi eng uzun 11 o‘yinlik g‘alabasiz seriyasiga barham berdi.",
+      "image": "https://britball.net/_nw/149/18494576.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/brunu_fernandesh_stal_vtorym_futbolistom_v_istorii_manchester_junajted_s_unikalnym_dostizheniem/2026-12-06-14960"
+    },
+    {
+      "title": "💡 Moyses Kaysedoning yarimhimoyaga qaytishi: Xabi Alonso «Liverpul»ni qanday mag‘lub etdi?",
+      "body": "«Chelsi»ning «Liverpul» ustidan qozongan 3:0 hisobidagi yirik g‘alabasi Xabi Alonso qo‘l ostidagi eng ishonchli o‘yinlardan biriga aylandi. Ispaniyalik mutaxassis Moyses Kaysedoni yarimhimoya markaziga Romeo Laviya yoniga joylashtirib, himoya va yarimhimoya o‘rtasida muvozanat o‘rnatdi.\n\nMarkaziy himoyada Josh Achimpong va Levi Kolvill harakat qilishdi. Kaysedo Netuning burchakdan uzatmasidan so‘ng hisobni ham ochdi.\n\n«Chelsi» raqib darvozasi sari 23 ta zarba yo‘lladi (shulardan 10 tasi aniq), «Liverpul» esa faqat 9 ta zarba yo‘llay oldi. Ikkinchi bo‘limda Bredli Barkolyaning chetlatilishi mezonni yengillashtirgan bo‘lsa-da, «Chelsi» teng tarkiblarda ham tashabbusga ega edi.",
+      "image": "https://britball.net/_nw/149/65194415.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vozvrashhenie_mojsesa_kajsedo_v_poluzashhitu_kak_khabi_alonso_pereigral_liverpul/2026-12-06-14961"
+    }
+  ],
+  "gemini_next": 1796535098.6620479
 }
