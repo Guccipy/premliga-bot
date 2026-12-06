@@ -651,14 +651,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
-      "short": "«MYu» fanatlari namoyishlarni davom ettirmoqchi",
-      "body": "«Manchester Yunayted» ishqibozlari klub rahbariyati ular bilan muloqot boshlamaguncha e’tiroz aksiyalarini davom ettirish niyatida. Shanba kuni niqobli namoyishchilar Karringtondagi baza yo‘llarini to‘sib qo‘yishgani sababli, Maurisio Pochettino va futbolchilar «Koventri» bilan o‘yinga ikki soatdan ortiq vaqt davomida jo‘nab keta olishmadi.\n\nUshbu kechikishga qaramay, mankunianliklar 3:1 hisobida g‘alaba qozonishdi. Sky News nashriga bergan intervyusida muxlislardan biri rahbariyatning reaksiyasini hurmatsizlik deb atadi va klub egalari hech qachon fanatlar bilan muloqot qilmaganini ta’kidladi.\n\nIshqiboz yangi aksiyalar rejalashtirilganini tasdiqladi. U rahbariyat ularning noroziligini tushunmaguncha hamda o‘zgarishlar bo‘lmaguncha ortga chekinmasliklarini va ushbu urushni davom ettirishlarini aytdi.",
-      "image": "https://britball.net/_nw/150/91816889.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/oni_nachali_ehtu_vojnu_fanaty_manchester_junajted_poobeshhali_prodolzhit_protesty/2026-12-06-15016"
-    },
-    {
       "title": "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
       "short": "Manchini «Siti»ning qoidabuzarliklari haqida gapirdi",
       "body": "«Manchester Siti»ning sobiq bosh murabbiyi Roberto Manchini klubning moliyaviy qoidabuzarliklari atrofidagi surishtiruvlar uning muammosi emasligini ma’lum qildi. Mustaqil komissiya hisobotida Manchini 2009-yildan 2013-yilgacha bo‘lgan davrda maoshining bir qismini noqonuniy ravishda olganidan xabardor bo‘lgani aytilgan edi.\n\n«Men bu haqida ko‘p marta gapirganman. Qo‘shimcha qiladigan gapim yo‘q. Bu mening emas, «Manchester Siti»ning muammolari. Ular men bilan emas, klub bilan gaplashishlari kerak», — dedi Italiya terma jamoasi murabbiyi Rai telekanaliga bergan intervyusida.\n\nKomissiya qarorida ta’kidlanishicha, «Siti» «Al-Jazira» bilan kelishuv orqali Manchining 8 million funtlik to‘lovlarini yashirgan. Uning ismi hujjatlarda 325 marta tilga olingan.",
@@ -775,6 +767,10 @@
       {
         "short": "Teddi Sheringem Gleyzerni tanqid qildi",
         "link": "https://t.me/premliga_uz/320"
+      },
+      {
+        "short": "«MYu» fanatlari namoyishlarni davom ettirmoqchi",
+        "link": "https://t.me/premliga_uz/321"
       }
     ]
   },
