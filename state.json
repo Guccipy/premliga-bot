@@ -649,16 +649,7 @@
     "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
     "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»",
-      "short": "«Barnet» murabbiyi «MYu» bilan o‘ynamoqchi",
-      "body": "Angliya to‘rtinchi divizioni vakili «Barnet» jamoasi bosh murabbiyi Din Brennan Angliya kubogida «Manchester Yunayted»ga qarshi to‘qnash kelishni xohlayotganini bildirdi. Uning jamoasi turnirning ikkinchi bosqichida «Plimut Parkvey»ni 1:0 hisobida mag‘lub etib, keyingi bosqichga yo‘l oldi.\n\nUchinchi raundda qaysi jamoa bilan o‘ynashni istashi haqidagi savolga murabbiy shunday javob berdi: «Biz «Man Yunayted» tushsa, xursand bo‘lardik. Hozir barcha «MYu» bilan o‘ynashga qarshi emas. Ularning sport formasiga bir qarang».\n\nBrennan «MYu»ga hurmatsizlik qilmoqchi emasligini, ammo «Arsenal» yoki «Man Siti» kabi jamoalar raqib bo‘lsa, o‘yin juda og‘ir kechishini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/056/4/share/ab1c60_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460564-trener-barneta-iz-4-j-ligi-anglii-byli-by-rady-sygrat-s-myu-v-kubke-se.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796604676.4723265,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -767,6 +758,10 @@
       {
         "short": "Manchini «Siti»ning qoidabuzarliklari haqida gapirdi",
         "link": "https://t.me/premliga_uz/322"
+      },
+      {
+        "short": "«Barnet» murabbiyi «MYu» bilan o‘ynamoqchi",
+        "link": "https://t.me/premliga_uz/323"
       }
     ]
   },
