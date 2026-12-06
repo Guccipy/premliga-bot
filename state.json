@@ -638,16 +638,7 @@
     "🗣 Arteta «Tottenxem» bilan 1:1 haqida: ««Arsenal» birinchi bo‘limda ustunlik qildi, lekin keskinlik yetishmadi»",
     "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»",
-      "short": "Arbeloa Mikolenko va King jarohati haqida",
-      "body": "«Fulxem» bosh murabbiyi Alvaro Arbeloa «Everton»ga qarshi o‘yinda (2:2) Vitaliy Mikolenkoning podkatidan so‘ng 19 yoshli Djoshua Kingning jarohat olgani borasida gapirishdan bosh tortdi. Bosh hakam Sem Barrott ukrainalik himoyachini jazolamagan edi.\n\nO‘yindan so‘ng Arbeloa Kingning to‘pig‘i shikastlanganini tasdiqladi. Murabbiy o‘zining taxminlarini oshkor qilsa, sanksiyalarga uchrashi va Ispaniyaga qaytarib yuborilishi mumkinligiga shama qildi. U yosh futbolchi ushbu jarohat sabab qancha vaqtni o‘tkazib yuborishi noma’lumligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/051/1/share/fabadf_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460511-arbeloa-o-tom-chto-sudya-ne-nakazal-mikolenko-za-podkat-privedshij-k-t.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796599851.4137425,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -735,6 +726,10 @@
       {
         "short": "Arteta Tottenxem bilan durang haqida",
         "link": "https://t.me/premliga_uz/318"
+      },
+      {
+        "short": "Arbeloa Mikolenko va King jarohati haqida",
+        "link": "https://t.me/premliga_uz/319"
       }
     ]
   },
