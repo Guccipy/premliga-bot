@@ -615,14 +615,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Arsenal» APL 14-turidan so‘ng «Man Siti»dan 4 ochkoga o‘zib ketmoqda. «Liverpul» 6, «Brayton» 7, «Chelsi» 9, «MYu» 20 ochko ortda",
-      "short": "«Arsenal» peshqadamlikni saqlab qolmoqda",
-      "body": "APL 14-turi yakunlariga ko‘ra «Arsenal»ning eng yaqin ta’qibchisidan farqi o‘zgarmadi. Mikel Arteta shogirdlari «Tottenxem» bilan durang o‘ynadi (1:1), 2-o‘rindagi «Manchester Siti» ham «Brentford» bilan ochko bo‘lishdi (1:1). «Kanonirlar» hisobida 31 ochko, «shaharliklar»da 27 ochko bor.\n\n3-o‘rindagi «Liverpul» 25 ochkoga ega. Keyingi o‘rinlarda «Brayton» (24), «Lids» (23), «Brentford» (22) va «Chelsi» (22) bormoqda. Xavfli hududda esa «Sanderlend» (12), «Manchester Yunayted» (11) va «Kristal Pelas» (8) joy olgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/040/0/share/d7e48e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460400-arsenal-na-4-ochka-operezhaet-man-siti-posle-14-turov-apl-liverpul-ots.html"
-    },
-    {
       "title": "📉 «Arsenal» ketma-ket 5 o‘yinda g‘alaba qozona olmayapti — bunday seriya o‘tgan mavsumdan oldingi mavsumdan beri bo‘lmagandi. Oldinda «Real» bilan bahs",
       "short": "«Arsenal» 5 o‘yinda g‘alaba qozonolmadi",
       "body": "«Arsenal» qatorasiga beshta uchrashuvdan beri g‘alaba qozona olmayapti. Mikel Arteta jamoasi APLda «Tottenxem» bilan durang o‘ynadi (1:1). Bungacha «to‘pchilar» «Brentford» (1:1), «Manchester Siti» (2:2), Dortmundning «Borussiya»si (1:1) va «Nyukasl» (2:2) bilan ham durang qayd etishgandi.\n\nOxirgi marta «Arsenal» bunday 5 o‘yinlik g‘alabasiz seriyani 2024/25-yilgi mavsum oxirida o‘tkazgan edi. Endilikda londonliklar 9-dekabr kuni Chempionlar ligasida «Real» bilan kuch sinashadi.",
@@ -666,6 +658,10 @@
       {
         "short": "«Arsenal» «Tottenxem»ga 9 o‘yindirki yutqazmayapti",
         "link": "https://t.me/premliga_uz/307"
+      },
+      {
+        "short": "«Arsenal» peshqadamlikni saqlab qolmoqda",
+        "link": "https://t.me/premliga_uz/308"
       }
     ]
   },
