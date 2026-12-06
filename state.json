@@ -615,14 +615,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Noni Madueke o‘zi qarshi o‘ynagan eng yaxshi futbolchi nomini aytdi",
-      "short": "Madueke eng kuchli raqibini aytdi",
-      "body": "«Arsenal» hujumchisi Noni Madueke o‘zi to‘qnash kelgan eng kuchli raqib sifatida «Manchester Siti» yarimhimoyachisi Kevin De Bryuyneni ko‘rsatdi. Ingliz futbolchisi belgiyalik yulduzning to‘pga egalik qilgan har lahzasida xavfli vaziyat yarata olish qobiliyatini alohida e’tirof etdi.\n\nShuningdek, Madueke «Arsenal» tarixidagi eng buyuk to‘rt futbolchi safiga Tyerri Anri, Dennis Bergkamp, Aleksis Sanches va Mesut O‘zilni kiritdi. Mashg‘ulotlarda esa u Maylz Lyuis-Skelliga qarshi raqobatlashishni yoqtirishini qo‘shimcha qildi.",
-      "image": "https://britball.net/_nw/150/32813335.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/noni_maduehke_nazval_luchshego_futbolista_protiv_kotorogo_emu_dovodilos_igrat/2026-12-06-15000"
-    },
-    {
       "title": "📊 «Arsenal» 2022-yil may oyidan beri «Tottenxem»ga yutqazmayapti — so‘nggi 9 ta o‘yinda 7 g‘alaba va 2 durang",
       "short": "«Arsenal» «Tottenxem»ga 9 o‘yindirki yutqazmayapti",
       "body": "«Arsenal» uch yarim yildan oshiq vaqt davomida «Tottenxem»ga mag‘lub bo‘lmay kelmoqda. APL 14-turi doirasidagi bugungi Shimoliy London derbisi 1:1 hisobidagi durang bilan yakunlandi.\n\nUshbu natijadan so‘ng «kanonirlar»ning «shporlar»ga qarshi mag‘lubiyatsiz seriyasi 9 ta o‘yinga yetdi — 7 g‘alaba va 2 durang. «Tottenxem» so‘nggi bor «Arsenal» ustidan 2022-yilning 12-mayida Premyer-liga bahsida g‘alaba qozongan edi (3:0).",
@@ -674,6 +666,10 @@
       {
         "short": "Pochettino «MYu»ga Mitchellni olib kelmoqchi",
         "link": "https://t.me/premliga_uz/305"
+      },
+      {
+        "short": "Madueke eng kuchli raqibini aytdi",
+        "link": "https://t.me/premliga_uz/306"
       }
     ]
   },
