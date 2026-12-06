@@ -614,7 +614,7 @@
     "🤝 «Tottenxem» va «Arsenal» APL 14-turidagi Shimoliy London derbisida durang o‘ynadi"
   ],
   "queue": [],
-  "gemini_next": 1796586764.4191756,
+  "gemini_next": 1796587573.5935595,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -656,5 +656,6 @@
       }
     ]
   },
-  "digest_sent": ""
+  "digest_sent": "",
+  "last_error": "2026-12-06 19:56 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
