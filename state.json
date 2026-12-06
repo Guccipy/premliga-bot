@@ -211,7 +211,8 @@
       14977,
       14978,
       14979,
-      14980
+      14980,
+      14969
     ],
     "sportsru": [
       1117451981,
@@ -358,7 +359,9 @@
       1117459645,
       1117459700,
       1117459730,
-      1117459743
+      1117459743,
+      1117459808,
+      1117459827
     ],
     "championat": [
       6718334,
@@ -489,14 +492,11 @@
       6728436,
       6728446,
       6728512,
-      6728568
+      6728568,
+      6728634
     ]
   },
   "recent_titles": [
-    "🗣 Pochettino «MYu» muxlislarining «Koventri» bilan o‘yin oldidan noroziliklari haqida: «Ikkala jamoa uchun ham eng yaxshi vaziyat emas. Hozir bor e'tiborimizni qaratganmiz, shu yerdamiz va maydonga tushishga tayyormiz»",
-    "🤕 Yoro «Koventri»ga qarshi o‘yinda jarohat oldi. «MYu» himoyachisi 4-daqiqada almashtirildi",
-    "⚽️ «Aston Villa» 0:3 dan qaytdi, «Xall» «Bornmut»ni yengdi, «Lids» «Ipsvich»dan ustun keldi",
-    "🗣 Xabi Alonso «Chelsi» «Liverpul» bilan o‘yinda penalti tepishi kerak edi deb hisoblaydi",
     "👀 «Manchester Yunayted» va «Chelsi» Ilya Zabarniyga qiziqmoqda",
     "⚽️ Kunya «Koventri» bilan o‘yinning 10-daqiqasiga qadar dubl qayd etdi — har ikki gol Brunu pasidan so‘ng. «MYu» hujumchisida bu mavsum 19 o‘yinda 6 ta gol bor",
     "👕 «Koventri» «MYu» bilan o‘yin oldidan MINIBUS promokodi orqali futbolkalarni chegirma bilan sotdi. Mankunianliklar muxlislar noroziligi tufayli o‘yinga mikroavtobuslarda borishga uringan edi",
@@ -552,8 +552,34 @@
     "🗣 Rio Ferdinand «MYu» fanatlarining norozilik namoyishi Leni Yoro jarohatiga sabab bo‘lgan bo‘lishi mumkinligini taxmin qildi",
     "🗣 Jeymi Rednapp: ««MYu» egalariga muxlislar qiziq emas, Gleyzerlar mas’uliyatni INEOS’ga ag‘darishdi. Klub mazaxga aylandi, vaziyatni o‘zgartirish kerak»",
     "💬 Runining o‘g‘li otasining «MYu» natijalari haqidagi savoliga javob berdi: «Buni bilmaganing ma’qul». Ueyn aloqasiz shou finaliga chiqdi",
-    "💣 «Liverpul» va «Chelsi» Job Bellingemni o‘z safiga qo‘shib olish uchun kurashishi mumkin — TEAMtalk"
+    "💣 «Liverpul» va «Chelsi» Job Bellingemni o‘z safiga qo‘shib olish uchun kurashishi mumkin — TEAMtalk",
+    "🗣 Devid Moyes Tyerno Barrining surunkali jarohati va ehtimoliy operatsiyasi haqida gapirdi",
+    "🗣 Alonso Palestra haqida: «U «Liverpul»ga qarshi eng yaxshi o‘yinini ko‘rsatdi. Uning salohiyati ulkan, u hali rivojlanish jarayonida»",
+    "👨‍⚖️ Tyurpen «Barselona» va «Man Siti» o‘rtasidagi YeChL o‘yiniga bosh hakam etib tayinlandi",
+    "🗣 «Men braziliyalikman, bu men uchun odatiy hol». Kunya — «Manchester Yunayted» fanatlari namoyishi haqida"
   ],
-  "queue": [],
-  "gemini_next": 1796557877.0388918
+  "queue": [
+    {
+      "title": "🗣 Alonso Palestra haqida: «U «Liverpul»ga qarshi eng yaxshi o‘yinini ko‘rsatdi. Uning salohiyati ulkan, u hali rivojlanish jarayonida»",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 14-turida «Liverpul» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng Marko Palestraning harakatlarini yuqori baholadi. 21 yoshli yarimhimoyachi bahsda 73 daqiqa harakat qildi.\n\n«Uning uchun juda xursandman, chunki bu uning Premer-ligadagi ilk mavsumi. Unda kuch bor, butun qanotni yopib harakat qila oladi va raqib himoyasiga bosim o‘tkazishni biladi. Palestra hali rivojlanish jarayonida, ammo bugun o‘zining eng yaxshi o‘yinini o‘tkazdi», — dedi Alonso.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/980/8/share/c2d596_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459808-alonso-o-palestre-pokazal-svoyu-luchshuyu-igru-protiv-liverpulya-u-neg.html"
+    },
+    {
+      "title": "👨‍⚖️ Tyurpen «Barselona» va «Man Siti» o‘rtasidagi YeChL o‘yiniga bosh hakam etib tayinlandi",
+      "body": "Frantsiyalik hakam Kleman Tyurpen Chempionlar ligasining «Barselona» hamda «Manchester Siti» jamoalari o‘rtasidagi bahsini boshqarib boradi.\n\nKataloniyaliklar Tyurpen boshqargan 6 ta uchrashuvda 3 ta g‘alaba, 2 ta mag‘lubiyat va 1 ta durang qayd etgan. «Shaharliklar» esa uning qo‘l ostidagi 8 ta o‘yinda 4 bor g‘alaba qozonib, 1 marta durang o‘ynagan va 3 marta mag‘lub bo‘lgan.\n\n«Barselona» va «Manchester Siti» o‘yini Toshkent vaqti bilan 8 dekabrdan 9 dekabrga o‘tar kechasi, soat 01:00 da boshlanadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/745/982/7/share/3753dc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117459827-tyurpen-naznachen-glavnym-arbitrom-na-match-barselony-i-man-siti-v-lch.html"
+    },
+    {
+      "title": "🗣 «Men braziliyalikman, bu men uchun odatiy hol». Kunya — «Manchester Yunayted» fanatlari namoyishi haqida",
+      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya «Koventri» bilan o‘yin (3:1) oldidan muxlislarning baza yo‘lini to‘sib qo‘ygani uni ajablantirmaganini aytdi. Ushbu bahs 95 daqiqaga kechiktirilgan, Kunya esa uchrashuvda dubl qayd etgandi.\n\n«Men braziliyalikman, shuning uchun bu men uchun odatiy hol. Buni yurakka yaqin olmayman. Voqea futbolchilarga qarshi qaratilmaganini bilaman va fanatlarning noroziligini to‘liq tushunaman», — dedi Kunya.\n\nMuxlislar Gleyzerlar oilasi va Jim Rettkliffga, shuningdek yangi stadion loyihasiga qarshi norozilik bildirmoqda.",
+      "image": "https://img.championat.com/s/1200x630/news/big/l/b/ya-brazilec-dlya-menya-eto-privychno-kunya-o-protestah-fanatov-manchester-yunajted_17965565771353029640.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6728634-ya-brazilec-dlya-menya-eto-privychno-kunya-o-protestah-fanatov-manchester-yunajted.html"
+    }
+  ],
+  "gemini_next": 1796562989.348974
 }
