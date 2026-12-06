@@ -628,14 +628,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta bilan ochiq suhbat Maduekega «Arsenal»da o‘zini ko‘rsatishga yordam berdi",
-      "short": "Arteta bilan suhbat Maduekega yordam berdi",
-      "body": "«Arsenal» vingeri Noni Madueke mavsum boshida Mikel Arteta bilan ochiqcha gaplashib olgani ularning munosabatlarini va o‘zining maydondagi o‘yinini yaxshilashga yordam berganini aytdi.\n\nMavsum oldidan ular bir-birlaridan nima kutayotganini muhokama qilib olishgan. Madueke murabbiyning ishonchi va jamoadoshlarining qo‘llab-quvvatlashini o‘z o‘sishining asosiy omillari deb atadi. Shuningdek, u xristianlik e’tiqodi ham unga kamtar bo‘lib qolishga yordam berishini ta’kidladi. Ushbu mavsumda vinger ko‘proq o‘yin amaliyotiga ega bo‘lmoqda.",
-      "image": "https://britball.net/_nw/150/68230483.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/otkrovennyj_razgovor_s_artetoj_pomog_maduehke_raskrytsja_v_arsenale/2026-12-06-15002"
-    },
-    {
       "title": "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
       "short": "Xabi Alonso «Chelsi»ga Ramonni olib kelmoqchi",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso «Komo» markaziy himoyachisi Xakobo Ramonni safiga qo‘shib olmoqchi, deb xabar beradi TuttoMercatoWeb. Mutaxassis 21 yoshli futbolchini «Chelsi»ning mudofaadagi muammolariga yechim sifatida ko‘rmoqda va Trevo Chalobani qo‘yib yuborishni xato bo‘lgan deb hisoblaydi.\n\nAlonso Ramon bilan 2018/19 yilgi mavsumda Madridning «Real» akademiyasida birga ishlagan. Ushbu mavsumda Ramon 4 ta gol urdi (bittasi YeChLda «MYu» darvozasiga). Uning pas oshirish aniqligi 92,7% ni tashkil etadi. «Komo» futbolchini 50 mln yevroga baholamoqda.",
@@ -711,6 +703,10 @@
       {
         "short": "Sisse Soboslainining «Real»ga o‘tishi haqida",
         "link": "https://t.me/premliga_uz/311"
+      },
+      {
+        "short": "Arteta bilan suhbat Maduekega yordam berdi",
+        "link": "https://t.me/premliga_uz/312"
       }
     ]
   },
