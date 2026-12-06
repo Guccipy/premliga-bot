@@ -11,6 +11,16 @@ Ish tartibi (har 5 daqiqada ishga tushadi):
        - tayyor postlarni navbatga qo'yadi.
   3. Hammasini state.json fayliga yozib qo'yadi.
 
+Takrorlanishga qarshi ikki qavat himoya:
+  - Gemini'dan oldin: yangi maqola sarlavhasi oxirgi 150 ta asl sarlavha bilan solishtiriladi,
+    asosiy so'zlarning ko'pi bir xil bo'lsa, maqola tashlanadi (Gemini limiti ham tejaladi);
+  - Gemini: oxirgi 80 ta joylangan sarlavhani ko'rib, mazmuni bir xil yangilikni belgilaydi.
+
+Kunlik ro'yxat (Toshkent vaqti bilan): 23:52 dan keyin tarjima ham, oddiy post ham chiqmaydi.
+23:52-23:59 oralig'ida rasm ostida kun davomidagi hamma postlar ro'yxati joylanadi (har rasmda
+15 tadan, raqamlash davom etadi: 1-15, 16-30, ...), har bir qisqa sarlavha o'sha postga havola bo'ladi. Navbatda qolgan postlar yarim tundan keyin chiqadi.
+Rasm: papkada digest.jpg bo'lsa o'sha, bo'lmasa robot sanali rasmni o'zi yasaydi.
+
 Nega shunday: Gemini bepul tarifida bir modelga kuniga atigi ~20 ta so'rov beriladi.
 Bitta so'rovda 8 tagacha yangilik tarjima qilinsa, kuniga ~150 ta post sig'adi,
 navbat esa postlarni kanalga tekis (har 5 daqiqada bittadan) chiqaradi.
@@ -56,8 +66,14 @@ HEADERS = {
 }
 CAPTION_LIMIT = 1024  # Telegram rasm ostidagi matn chegarasi
 KEEP_IDS = 300
-KEEP_TITLES = 60
+KEEP_TITLES = 80
+KEEP_ORIGINALS = 150  # takrorni aniqlash uchun saqlanadigan asl (ruscha) sarlavhalar
 MAX_QUEUE = 30
+TASHKENT = 5 * 3600  # Toshkent vaqti = UTC+5
+DIGEST_FROM = 23 * 60 + 52  # 23:52 dan keyin tarjima yo'q, kunlik ro'yxat chiqadi
+DIGEST_GRACE = 30  # 23:52-23:59 o'tkazib yuborilsa, ro'yxat 00:30 gacha chiqariladi
+DIGEST_PER_POST = 15  # bitta rasm ostidagi yangiliklar soni
+SHORT_MAX = 55  # ro'yxatdagi qisqa sarlavhaning eng ko'p uzunligi (15 tasi 1024 belgiga sig'adi)
 
 DRY_RUN = os.getenv("DRY_RUN") == "1"
 NO_TRANSLATE = os.getenv("NO_TRANSLATE") == "1"
@@ -102,6 +118,9 @@ def load_state():
     state.setdefault("recent_titles", [])
     state.setdefault("queue", [])
     state.setdefault("gemini_next", 0)
+    state.setdefault("recent_originals", [])
+    state.setdefault("daily", {})  # {"2026-12-06": [{"short", "link"}, ...]}
+    state.setdefault("digest_sent", "")
     return state
 
 
@@ -114,6 +133,43 @@ def mark_seen(state, key, article_id):
     if article_id not in ids:
         ids.append(article_id)
     state["seen"][key] = ids[-KEEP_IDS:]
+
+
+# ---------------------------------------------------------------- takrorni aniqlash
+
+# Ko'p sarlavhada uchraydigan, ma'no bermaydigan so'zlar (5 harfgacha qisqartirilgan holda)
+_STOP_STEMS = {
+    "котор", "после", "также", "будет", "может", "этого", "более", "очень", "своей", "свое",
+    "заяви", "сообщ", "счита", "назва", "расск", "говор", "ответ", "проти", "перед", "время",
+    "матч", "матча", "матче", "игры", "игре", "клуб", "клуба", "клубе", "команд", "сезон",
+    "сезона", "тренер", "главн", "англи", "премь", "лиги", "лига", "футбо", "with", "after",
+    "from", "that", "this", "have", "will", "says", "said", "over",
+}
+
+
+def title_stems(text):
+    """Sarlavhaning asosiy so'zlari (kelishik qo'shimchalari farq qilmasligi uchun 5 harfgacha)."""
+    words = re.findall(r"[a-zа-я0-9]+", (text or "").lower().replace("ё", "е"))
+    stems = {w[:5] for w in words if len(w) >= 4}
+    return stems - _STOP_STEMS
+
+
+def same_story(a, b):
+    """Ikki sarlavha bitta yangilik haqidami: asosiy so'zlarning ko'pchiligi bir xil."""
+    common = a & b
+    return len(common) >= 3 and len(common) >= 0.6 * min(len(a), len(b))
+
+
+def find_local_duplicate(title, recent_originals):
+    stems = title_stems(title)
+    for other in reversed(recent_originals):
+        if same_story(stems, title_stems(other)):
+            return other
+    return None
+
+
+def remember_original(state, title):
+    state["recent_originals"] = (state["recent_originals"] + [title])[-KEEP_ORIGINALS:]
 
 
 # ---------------------------------------------------------------- saytlarni o'qish
@@ -302,8 +358,18 @@ Rules:
   add 4 hours in winter, 3 in summer. These sources are Russian media: a clock time of a match or event with NO
   time zone (e.g. "матч начнётся в 20:00") is Moscow time - add 2 hours. Match minutes (45:00) and scores (2:1)
   are not clock times - leave them. Never mention Moscow or London time.
-- "duplicate": true if the article reports the same event as one of the already-published headlines below,
-  OR as an EARLIER article in this same list; otherwise false.
+- "short": a very short version of the title for a daily news list: 3-7 words, at most 55 characters, no emoji,
+  the same meaning (keep negations). Example: "Pochettino MYu muxlislariga va'da berdi".
+- DUPLICATES - the channel must never publish the same story twice. Different sites write the same news with
+  different wording, different quotes, extra details or another angle - that is STILL the same story.
+  An article is a duplicate when its main subject (the same person or club) AND its core news are the same as in
+  one of the already-published headlines below, OR as in an EARLIER article in this same list. Examples of the
+  same story: two reports of the same statement, interview or press conference; the same transfer rumour or
+  interest; the same injury; the same match result or the same player's performance in that match; the same
+  official decision and reports about its content. NOT a duplicate: a genuinely new development (a rumour becomes
+  an official signing, a new goal in a live match, a different person's reaction).
+  "duplicate_of": copy the headline (or the id of the earlier article) it repeats, or "" if none.
+  "duplicate": true if "duplicate_of" is not empty. When in doubt, mark it as a duplicate.
 
 Already-published headlines (most recent last):
 {recent}
@@ -312,7 +378,7 @@ Articles:
 {articles}
 
 Answer with JSON only, one item per article, in the same order, keeping each "id":
-{{"items": [{{"id": "...", "duplicate": false, "title": "...", "body": "..."}}]}}"""
+{{"items": [{{"id": "...", "duplicate_of": "", "duplicate": false, "title": "...", "short": "...", "body": "..."}}]}}"""
 
 _working_model = None
 
@@ -357,11 +423,12 @@ def translate_batch(batch, recent_titles):
     )
     prompt = PROMPT.format(
         count=len(batch),
-        recent="\n".join(f"- {t}" for t in recent_titles[-40:]) or "(none)",
+        recent="\n".join(f"- {t}" for t in recent_titles[-KEEP_TITLES:]) or "(none)",
         articles=articles_text,
     )
 
     models = [m for m in dict.fromkeys([_working_model, os.getenv("GEMINI_MODEL"), DEFAULT_MODEL]) if m]
+    # all_quota: hamma ishlaydigan modellarning limiti tugaganmi ("404 - model yo'q" hisobga kirmaydi)
     tried, last_error, all_quota, discovered = set(), None, True, False
     while models:
         model = models.pop(0)
@@ -383,12 +450,16 @@ def translate_batch(batch, recent_titles):
                 print(f"  Gemini ({model}): {len(result)} ta yangilik tayyor")
                 return result
             except Exception as e:  # noqa: BLE001 - keyingi urinish yoki modelga o'tamiz
-                last_error = e
                 text = str(e)
                 print(f"  Gemini xatosi ({model}, {attempt + 1}-urinish): {text[:300]}")
                 quota = "429" in text or "RESOURCE_EXHAUSTED" in text
-                all_quota = all_quota and quota
-                if quota or "404" in text or "NOT_FOUND" in text:
+                missing = "404" in text or "NOT_FOUND" in text
+                if not missing:
+                    last_error = f"{model}: {text}"
+                    all_quota = all_quota and quota
+                elif last_error is None:
+                    last_error = f"{model}: {text}"
+                if quota or missing:
                     break  # bu modelning limiti tugagan yoki u yo'q - keyingi modelga
                 time.sleep(5)
         if not models and not discovered:
@@ -438,28 +509,180 @@ def telegram(method, **kwargs):
 FATAL_TELEGRAM = ("chat not found", "Unauthorized", "rights", "kicked", "not a member")
 
 
-def post(caption, image_url):
+def post(caption, image_url=None, photo=None):
+    """Postni joylaydi va uning raqamini (message_id) qaytaradi."""
     if DRY_RUN:
-        print("  [DRY_RUN] rasm:", image_url)
+        print("  [DRY_RUN] rasm:", image_url or ("(yasalgan rasm)" if photo else None))
         print("  " + caption.replace("\n", "\n  "))
-        return
+        return None
     chat_id = os.environ["TELEGRAM_CHANNEL"]
-    if image_url:
+    if image_url or photo:
         try:
-            photo = download_image(image_url)
-            telegram(
+            if photo is None:
+                photo = download_image(image_url)
+            result = telegram(
                 "sendPhoto",
                 data={"chat_id": chat_id, "caption": caption, "parse_mode": "HTML"},
                 files={"photo": ("photo.jpg", photo, "image/jpeg")},
             )
-            return
+            return result["result"]["message_id"]
         except TelegramError as e:
             if any(word in str(e) for word in FATAL_TELEGRAM):
                 raise  # bot/kanal muammosi - matn bilan ham o'tmaydi
             print(f"  Rasm bilan yuborilmadi ({e}), faqat matn yuboriladi")
         except Exception as e:  # noqa: BLE001 - rasm bo'lmasa matnni yuboramiz
             print(f"  Rasm bilan yuborilmadi ({e}), faqat matn yuboriladi")
-    telegram("sendMessage", data={"chat_id": chat_id, "text": caption, "parse_mode": "HTML"})
+    result = telegram(
+        "sendMessage",
+        data={"chat_id": chat_id, "text": caption, "parse_mode": "HTML",
+              "link_preview_options": json.dumps({"is_disabled": True})},
+    )
+    return result["result"]["message_id"]
+
+
+# ---------------------------------------------------------------- kunlik ro'yxat (23:52-23:59)
+
+def tashkent_now():
+    return time.gmtime(time.time() + TASHKENT)
+
+
+def tashkent_date(offset_days=0):
+    return time.strftime("%Y-%m-%d", time.gmtime(time.time() + TASHKENT + offset_days * 86400))
+
+
+def post_link(message_id):
+    """Kanal postiga havola: https://t.me/premliga_uz/123"""
+    channel = os.getenv("TELEGRAM_CHANNEL", "")
+    if not message_id or not channel:
+        return ""
+    if channel.startswith("@"):
+        return f"https://t.me/{channel[1:]}/{message_id}"
+    if channel.startswith("-100"):
+        return f"https://t.me/c/{channel[4:]}/{message_id}"
+    return ""
+
+
+def short_title(item):
+    """Ro'yxat uchun qisqa sarlavha: Gemini bergan 'short', bo'lmasa sarlavhaning o'zi (emoji'siz)."""
+    text = (item.get("short") or "").strip()
+    if not text:
+        text = re.sub(r"^[^\w«\"']+", "", item["title"]).strip()
+    return cut(text, SHORT_MAX)
+
+
+def cut(text, limit):
+    if len(text) > limit:
+        text = text[: limit - 1].rsplit(" ", 1)[0] + "…"
+    return text
+
+
+def remember_posted(state, item, message_id):
+    link = post_link(message_id)
+    if not link:
+        return
+    day = tashkent_date()
+    state["daily"].setdefault(day, []).append({"short": short_title(item), "link": link})
+    # Faqat bugun va kechagi kun kerak
+    for old in sorted(state["daily"])[:-2]:
+        del state["daily"][old]
+
+
+def _visible_len(text):
+    """Telegram matn uzunligini UTF-16 birliklarida, HTML teglarisiz sanaydi."""
+    plain = html.unescape(re.sub(r"<[^>]+>", "", text))
+    return len(plain.encode("utf-16-le")) // 2
+
+
+def digest_parts(day, items):
+    """Ro'yxatni 15 tadan bo'laklarga ajratadi, har biri alohida rasm ostiga (1024 belgi) sig'adi.
+
+    Raqamlash bo'laklar bo'ylab davom etadi: 1-15, 16-30, 31-45, ...
+    """
+    d = time.strptime(day, "%Y-%m-%d")
+    header = f"<b>📅 {time.strftime('%d.%m.%Y', d)} - kundagi yangiliklar!</b>\n\n"
+    signature = os.getenv("CHANNEL_SIGNATURE") or os.getenv("TELEGRAM_CHANNEL", "")
+    tail = f"\n\n👉 {html.escape(signature)}" if signature else ""
+    parts = []
+    for start in range(0, len(items), DIGEST_PER_POST):
+        chunk = items[start:start + DIGEST_PER_POST]
+        limit = SHORT_MAX
+        while True:
+            lines = [
+                f'{n}. <a href="{html.escape(it["link"], quote=True)}">'
+                f'{html.escape(cut(it["short"], limit))}</a>'
+                for n, it in enumerate(chunk, start + 1)
+            ]
+            text = header + "\n".join(lines) + tail
+            # Ehtiyot uchun: baribir sig'masa, sarlavhalarni yana qisqartiramiz
+            if _visible_len(text) <= CAPTION_LIMIT or limit <= 20:
+                break
+            limit -= 5
+        parts.append(text)
+    return parts
+
+
+def make_digest_image(day):
+    """Ro'yxat uchun rasm: papkada digest.jpg bo'lsa o'sha, bo'lmasa sanali oddiy rasm yasaladi."""
+    custom = Path(__file__).parent / "digest.jpg"
+    if custom.exists():
+        return custom.read_bytes()
+    from PIL import ImageDraw, ImageFont
+
+    w, h = 1280, 720
+    img = Image.new("RGB", (w, h), (56, 0, 60))  # to'q binafsha
+    draw = ImageDraw.Draw(img)
+    for i in range(h):  # pastga qarab ochiladigan fon
+        draw.line([(0, i), (w, i)], fill=(56 + i // 12, 0, 60 + i // 10))
+
+    def font(size):
+        for path in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"):
+            try:
+                return ImageFont.truetype(path, size)
+            except OSError:
+                continue
+        return ImageFont.load_default(size=size)
+
+    d = time.strptime(day, "%Y-%m-%d")
+    texts = [
+        ("PREMLIGA UZ", font(64), (0, 255, 133)),
+        ("KUN YANGILIKLARI", font(96), (255, 255, 255)),
+        (time.strftime("%d.%m.%Y", d), font(72), (255, 255, 255)),
+    ]
+    y = 150
+    for text, f, color in texts:
+        box = draw.textbbox((0, 0), text, font=f)
+        draw.text(((w - (box[2] - box[0])) / 2, y), text, font=f, fill=color)
+        y += (box[3] - box[1]) + 80
+    out = io.BytesIO()
+    img.save(out, "JPEG", quality=90)
+    return out.getvalue()
+
+
+def send_digest(state, day):
+    """Kunning hamma postlarini bitta rasm ostida ro'yxat qilib joylaydi."""
+    items = state["daily"].get(day, [])
+    if not items:
+        print(f"{day}: kunlik ro'yxat uchun post yo'q")
+        state["digest_sent"] = day
+        return
+    parts = digest_parts(day, items)
+    try:
+        photo = make_digest_image(day)
+    except Exception as e:  # noqa: BLE001 - rasm yasalmasa ham ro'yxat chiqsin
+        print(f"  Ro'yxat rasmi yasalmadi ({e})")
+        photo = None
+    state["digest_sent"] = day  # xato bo'lsa ham qayta-qayta yubormaslik uchun
+    try:
+        for i, part in enumerate(parts):
+            if i:
+                time.sleep(3)
+            post(part, photo=photo)  # har bir bo'lak bir xil rasm ostida
+    except TelegramError as e:
+        if any(word in str(e) for word in FATAL_TELEGRAM):
+            raise
+        print(f"Kunlik ro'yxat to'liq joylanmadi: {e}")
+        return
+    print(f"Kunlik ro'yxat joylandi: {day}, {len(items)} ta yangilik")
 
 
 # ---------------------------------------------------------------- asosiy ish
@@ -470,7 +693,8 @@ def post_from_queue(state):
             return
         item = state["queue"][0]
         try:
-            post(build_caption(item["title"], item["body"]), item.get("image"))
+            message_id = post(build_caption(item["title"], item["body"]), item.get("image"))
+            remember_posted(state, item, message_id)
             print(f"Joylandi: {item['title']}  (navbatda yana {len(state['queue']) - 1} ta)")
         except TelegramError as e:
             if any(word in str(e) for word in FATAL_TELEGRAM):
@@ -505,6 +729,19 @@ def refill_queue(state):
                 batch += read_articles(source, state, new[:n])
             except Exception as e:  # noqa: BLE001
                 print(f"{source['name']}: xato - {e}")
+
+    # Boshqa saytda allaqachon chiqqan (yoki shu to'plamda bor) yangilikni Gemini'ga yubormaymiz
+    unique = []
+    for key, article_id, article in batch:
+        twin = find_local_duplicate(
+            article["title"], state["recent_originals"] + [a["title"] for _, _, a in unique]
+        )
+        if twin:
+            print(f"  Takroriy (boshqa saytda bor: {twin[:60]}), o'tkazib yuborildi: {article['title']}")
+            mark_seen(state, key, article_id)
+            continue
+        unique.append((key, article_id, article))
+    batch = unique
     save_state(state)
     if not batch:
         return
@@ -520,11 +757,14 @@ def refill_queue(state):
         except TranslatorUnavailable as e:
             pause = 3600 if e.quota else 600
             state["gemini_next"] = time.time() + pause
+            # Oxirgi xatoni xotiraga yozamiz: GitHub'dagi state.json'da login'siz ko'rinadi
+            state["last_error"] = f"{time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} | {e}"[:500]
             print(f"Gemini ishlamayapti, {pause // 60} daqiqadan keyin qayta urinamiz: {e}")
             return
         # Saytlarda yana kutib turgan maqolalar bo'lsa, Gemini'ni tezroq qayta chaqiramiz
         interval = BACKLOG_INTERVAL if backlog else GEMINI_INTERVAL
         state["gemini_next"] = time.time() + interval
+        state.pop("last_error", None)
         if backlog:
             print(f"Saytlarda yana yangiliklar kutib turibdi, keyingi tarjima {interval // 60} daqiqadan keyin")
 
@@ -535,12 +775,16 @@ def refill_queue(state):
             print(f"  Gemini javobida yo'q, keyingi safar: {article['url']}")
             continue
         mark_seen(state, key, article_id)
-        if r.get("duplicate"):
-            print(f"  Takroriy, o'tkazib yuborildi: {r['title']}")
+        remember_original(state, article["title"])
+        dup_of = str(r.get("duplicate_of") or "").strip()
+        if dup_of.lower() in ("none", "null", "no", "false", "-", "—"):
+            dup_of = ""
+        if str(r.get("duplicate")).lower() == "true" or dup_of:
+            print(f"  Takroriy ({dup_of[:60]}), o'tkazib yuborildi: {r['title']}")
             continue
         state["queue"].append(
-            {"title": r["title"], "body": r["body"], "image": article["image"],
-             "source": article["source_name"], "url": article["url"]}
+            {"title": r["title"], "short": r.get("short") or "", "body": r["body"],
+             "image": article["image"], "source": article["source_name"], "url": article["url"]}
         )
         state["recent_titles"] = (state["recent_titles"] + [r["title"]])[-KEEP_TITLES:]
         added += 1
@@ -551,6 +795,23 @@ def refill_queue(state):
 def main():
     state = load_state()
     try:
+        now = tashkent_now()
+        minute = now.tm_hour * 60 + now.tm_min
+        if minute >= DIGEST_FROM:
+            # 23:52-23:59: tarjima ham, oddiy post ham yo'q - faqat kunlik ro'yxat
+            today = tashkent_date()
+            if state["digest_sent"] != today:
+                send_digest(state, today)
+            else:
+                print("Kunlik ro'yxat joylangan, yangi kungacha tanaffus")
+            save_state(state)
+            return
+        yesterday = tashkent_date(-1)
+        if minute < DIGEST_GRACE and state["digest_sent"] < yesterday and state["daily"].get(yesterday):
+            # 23:52-23:59 dagi ishga tushish o'tkazib yuborilgan bo'lsa (GitHub kechiksa)
+            send_digest(state, yesterday)
+            save_state(state)
+
         post_from_queue(state)
 
         wait = state["gemini_next"] - time.time()

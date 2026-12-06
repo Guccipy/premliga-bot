@@ -54,20 +54,35 @@ Shundan keyin robot har 15 daqiqada o'zi ishlaydi.
 ---
 
 ## Qanday ishlaydi
-- **Birinchi ishga tushishda** har bir saytdan faqat eng yangi bitta maqola joylanadi,
-  qolganlari "ko'rilgan" deb belgilanadi. Shunday qilib kanal eski yangiliklar bilan to'lib ketmaydi.
-- **Keyingi safarlar** har bir saytdan ko'pi bilan 3 ta yangi maqola joylanadi.
-- **Takrorlanishga qarshi:** Gemini oxirgi joylangan sarlavhalarni ko'radi. Agar boshqa saytdan
-  kelgan maqola o'sha voqea haqida bo'lsa, uni o'tkazib yuboradi.
-- **Xotira:** joylangan maqolalar `state.json` faylida saqlanadi, GitHub uni har safar yangilaydi.
+- **Navbat:** robot har 5 daqiqada navbatdan **bitta** tayyor postni kanalga joylaydi,
+  shuning uchun postlar kanalga tekis tushadi.
+- **Gemini taxminan har 75 daqiqada bir marta** chaqiriladi, saytlarda yangilik ko'p to'planib
+  qolsa har 40 daqiqada. Robot saytlardan 8 tagacha yangi maqolani yig'adi va hammasini
+  **bitta so'rovda** tarjima qildiradi. Bepul tarifda bir modelga kuniga ~20 ta so'rov beriladi,
+  shuning uchun limit shunday tejaladi.
+- **Tartib:** maqolalar eskisidan boshlab olinadi, shuning uchun hech biri o'tkazib yuborilmaydi.
+  8 ta joy saytlar orasida teng bo'linadi. Bitta saytda 8 tadan ko'p maqola to'planib qolsa,
+  eng eskilari eskirgan deb tashlanadi.
+- **Limit tugasa,** robot boshqa bepul "flash" modelga o'tadi. Ular ham ishlamasa, bir soat kutadi.
+- **Takrorlanishga qarshi (2 qavat):** avval robot yangi sarlavhani boshqa saytlarda chiqqan
+  sarlavhalar bilan o'zi solishtiradi va asosiy so'zlari bir xil bo'lsa tashlaydi. Keyin Gemini oxirgi
+  80 ta joylangan sarlavhani ko'rib, so'zlari boshqa bo'lsa ham mazmuni bir xil yangilikni tashlab yuboradi.
+- **Kunlik ro'yxat:** Toshkent vaqti bilan 23:52 dan keyin yangi tarjima ham, oddiy post ham chiqmaydi.
+  23:52–23:59 da bitta rasm ostida kun davomidagi hamma yangiliklar ro'yxati joylanadi, har bir qisqa
+  sarlavha o'sha postga havola. Bitta rasm ostiga 15 ta yangilik sig'adi: ko'p bo'lsa, xuddi shu rasm
+  bilan yana post chiqadi va raqamlash davom etadi (1–15, 16–30, 31–45, ...). O'z rasmingizni ishlatmoqchi bo'lsangiz, repoga `digest.jpg` nomli rasm yuklang.
+- **Xotira:** ko'rilgan maqolalar va navbat `state.json` faylida saqlanadi, GitHub uni har safar yangilaydi.
+- ⚠️ **`main.py`ni GitHub'da qo'lda tahrirlamang.** Bitta qator o'chib ketsa ham robot to'xtab qoladi.
+  O'zgartirish kerak bo'lsa, Claude'dan so'rang.
 
 ## O'zgartirish mumkin bo'lgan narsalar
 - **Post uslubi:** `main.py` ichidagi `PROMPT` matni.
 - **Saytlar:** `sources.py`.
 - **Tezlik:** `.github/workflows/news.yml` ichidagi `cron`.
 - **Gemini modeli:** Settings → Secrets and variables → Actions → **Variables** bo'limida
-  `GEMINI_MODEL` qo'shing (masalan `gemini-2.5-flash`).
-  Default holatda `gemini-flash-latest` ishlatiladi.
+  `GEMINI_MODEL` qo'shing (masalan `gemini-3.8-flash`).
+  Default holatda `gemini-3.8-flash` ishlatiladi. Agar Google uni ham yopsa,
+  robot mavjud "flash" modellar ro'yxatini o'zi so'rab, eng yangisini tanlaydi.
 
 ## Kompyuterda sinash (ixtiyoriy)
 ```powershell
