@@ -280,7 +280,13 @@
       15052,
       15053,
       15054,
-      15055
+      15055,
+      15056,
+      15057,
+      15058,
+      15059,
+      15060,
+      15061
     ],
     "sportsru": [
       1117451981,
@@ -462,7 +468,10 @@
       1117460965,
       1117460972,
       1117461003,
-      1117461029
+      1117461029,
+      1117461035,
+      1117461059,
+      1117461061
     ],
     "championat": [
       6718334,
@@ -618,15 +627,11 @@
       6729686,
       6730124,
       6730150,
-      6730118
+      6730118,
+      6730348
     ]
   },
   "recent_titles": [
-    "🧤 Devid Simen Rayya Ispaniya terma jamoasining asosiy darvozaboni bo‘lishi kerak deb hisoblaydi",
-    "🎈 Futbolda quvnoq gaz: nima uchun futbolchilar azot oksidini tanlashadi va bu ularning faoliyatiga qanday xavf soladi",
-    "🧠 Xabi Alonso «Chelsi»da ikkinchi imkoniyatga ega bo‘ldi: murabbiy «Real»dagi omadsizlikdan so‘ng qaysi xatolarni takrorlamasligi kerak?",
-    "📊 «Brentford» «Arsenal» va «Manchester Siti»ga aynan bir xil sekundda gol urdi: bunday moslik ehtimoli — 0,017%",
-    "⚡️ «Manchester Siti» «Barselona»ga qarshi o‘yinga tayyorgarlik rejasini o‘zgartirdi",
     "🗣 Kanchelskis «MYu»dagi amaliyot haqida: «Yaqin kunlarda borish-bormasligimni hal qilamiz. Pochettino rad etadi deb o‘ylamayman»",
     "📊 Kaysedo gol va assist bilan «Chelsi» — «Liverpul» o‘yinining eng yaxshi futbolchisi bo‘ldi",
     "🧤 «MYu» «River Pleyt» darvozaboniga qiziqmoqda, Pochettino Lammensga raqobat o‘rnatmoqchi — Nikson",
@@ -701,10 +706,48 @@
     "🗣 Gari Lineker Mikel Artetani «Arsenal»ning bosh iqtidorini ushlab turmaslikka chaqirdi",
     "📊 Angliya futbolini o‘zgartirgan ikki himoyachi: Endryu Robertson va Trent Aleksander-Arnold rekordining tarixi",
     "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
-    "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs"
+    "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs",
+    "🔄 Nik Voltemade «Nyukasl»dan ketganidan so‘ng yana o‘zini topdi",
+    "⚡️ «Nyukasl» Fransishku Konseysauning «Yuventus» bilan kelishmovchiligidan foydalanib qolishi mumkin",
+    "🔄 Viktor Osimxen «Galatasaray»ni tark etishi mumkin: Turkiyada «Manchestr Yunayted»ning qiziqishi muhokama qilinmoqda",
+    "🗣 Xansi Flik: «Xoland — jismoniy holat bo‘yicha eng yaxshilardan biri, lekin «Barsa» uni to‘xtatishga qodir»",
+    "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi"
   ],
-  "queue": [],
-  "gemini_next": 1796652720.9053254,
+  "queue": [
+    {
+      "title": "⚡️ «Nyukasl» Fransishku Konseysauning «Yuventus» bilan kelishmovchiligidan foydalanib qolishi mumkin",
+      "short": "Nyukasl Konseysauni nishonga olgan",
+      "body": "Tuttosport xabariga ko‘ra, «Yuventus» Angliya klublari qiziqayotgan portugaliyalik vinger Fransishku Konseysau bilan shartnomani uzaytirish bo‘yicha muzokaralarni to‘xtatib qo‘ydi. «Nyukasl» bundan unumli foydalanishi mumkin.\n\nTurinliklar vingerning narxini 60 million yevroga baholamoqda. Shu bilan birga, «Yuventus» «Nyukasl»dan ijaraga olingan Nik Voltemadeni saqlab qolishni istaydi va Konseysauni ushbu bitimga qo‘shish variantini ko‘rib chiqmoqda.\n\nLa Gazzetta dello Sport ma’lumotiga ko‘ra, futbolchi agenti Jorje Mendes Konseysau nomzodini «Nyukasl»ga taklif qilgan. Futbolchining o‘zi Turinda baxtli, ammo klublar o‘rtasida hali rasmiy muzokaralar boshlanmagan.",
+      "image": "https://britball.net/_nw/150/42808216.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/njukasl_mozhet_vospolzovatsja_raznoglasijami_fransishku_konsejsau_s_juventusom/2026-12-07-15060"
+    },
+    {
+      "title": "🔄 Viktor Osimxen «Galatasaray»ni tark etishi mumkin: Turkiyada «Manchestr Yunayted»ning qiziqishi muhokama qilinmoqda",
+      "short": "MYu Osimxenga qiziqish bildirmoqda",
+      "body": "Turkiyalik jurnalist Serxat Ulueren Telegol ko‘rsatuvida nigeriyalik hujumchi Viktor Osimxenning vakillari «Manchester Yunayted» bilan aloqaga chiqqan bo‘lishi mumkinligi haqida xabar berdi. Jurnalistning fikricha, «Galatasaray» prezidenti Dursun Ozbek forvardni 100 million yevro yoki undan qimmatroqqa sotishga rozi bo‘lishi mumkin.\n\n«Manchester Yunayted» Benyamin Sheshkoning jarohati tufayli hujum chizig‘ini kuchaytirish variantlarini ko‘rib chiqmoqda. Biroq Osimxenning yuqori narxi va maoshi yanvarda ushbu transferga to‘sqinlik qilishi mumkin.\n\nHozircha «Manchester Yunayted» bilan yangi aloqalar haqidagi ma’lumot tasdiqlanmagan. Klublar o‘rtasida rasmiy taklif yoki muzokaralar o‘tkazilganicha yo‘q.",
+      "image": "https://britball.net/_nw/150/75201401.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/viktor_osimkhen_mozhet_pokinut_galatasaraj_v_turcii_obsuzhdajut_interes_manchester_junajted/2026-12-07-15061"
+    },
+    {
+      "title": "🗣 Xansi Flik: «Xoland — jismoniy holat bo‘yicha eng yaxshilardan biri, lekin «Barsa» uni to‘xtatishga qodir»",
+      "short": "Flik Xolandni to'xtatishga ishonmoqda",
+      "body": "«Barselona» bosh murabbiyi Xansi Flik Chempionlar ligasi guruh bosqichida «Manchester Siti»ga qarshi kechadigan o‘yin oldidan Erling Xoland haqida o‘z fikrlari bilan o‘rtoqlashdi.\n\nFlikning ta’kidlashicha, Xoland jismoniy ko‘rsatkichlari va jarima maydonchasidagi o‘yini bo‘yicha ajoyib futbolchi. Ammo murabbiy «Barselona» uni to‘xtatishga qodirligiga ishonmoqda va buni maydonda isbotlamoqchi.\n\nU «Selta» ustidan qozonilgan 4:1 hisobidagi g‘alabadan so‘ng jamoa «Man Siti» bilan o‘yinda ham xuddi shunday yuqori saviyani ko‘rsatishi hamda himoyadan hujumga o‘tishda diqqatli bo‘lishi kerakligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/103/5/share/557bc5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461035-xansi-flik-xoland-odin-iz-luchshix-v-plane-fizicheskix-dannyx-no-barsa.html"
+    },
+    {
+      "title": "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi",
+      "short": "Man Siti rahbarlari tekshirilmoqda",
+      "body": "Angliya mustaqil futbol regulyatori (IFR) moliyaviy qoidabuzarliklar bo‘yicha «Manchester Siti» rasmiylariga nisbatan tekshiruv boshladi.\n\nJurnalist Rob Xarrisning xabar berishicha, tekshiruvlar mustaqil komissiya xulosalariga ko‘ra klubning moliyaviy nayranglariga aloqador bo‘lgan rahbarlarga nisbatan o‘tkazilmoqda. Regulyator komissiyaning 958 sahifali qarorini batafsil o‘rganib chiqdi.\n\nIFR vakilining bayonotida aytilishicha, qaror matni ba’zi shaxslarning regulyator mezonlariga mos kelishi bo‘yicha xavotirlarga asos beradi. Shuning uchun Futbol boshqaruvi to‘g‘risidagi qonunga muvofiq, ularning munosibligi rasman baholanmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/105/9/share/42e077_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461059-nezavisimyj-futbolnyj-regulyator-anglii-nachal-proverku-prigodnosti-ru.html"
+    }
+  ],
+  "gemini_next": 1796655451.8837245,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -769,7 +812,15 @@
     "Морган о «Ман Сити»: «Кучка хнычущих лжецов и мошенников, опозоривших британский футбол. Предлагаю прекратить лгать, признать содеянное и понести наказание»",
     "«Ливерпулю» одобрили сделку с консорциумом Безоса. У FSG остается мажоритарная доля и операционный контроль над клубом",
     "Инвесторы из Саудовской Аравии провели предварительные переговоры о покупке «МЮ». Глейзеры рассчитывают получить 8 млрд долларов (Бен Джейкобс)",
-    "Роналду – в шорт-листе премии лучшему игроку на Ближнем Востоке от Globe Soccer Awards. Сафонов и Куртуа претендуют на приз лучшему вратарю, Хвича и Кейн – на звание лучшего форварда"
+    "Роналду – в шорт-листе премии лучшему игроку на Ближнем Востоке от Globe Soccer Awards. Сафонов и Куртуа претендуют на приз лучшему вратарю, Хвича и Кейн – на звание лучшего форварда",
+    "Джефф Безос входит в число владельцев «Ливерпуля»: сделка на £2 млрд одобрена",
+    "Ник Вольтемаде вновь обрёл себя после ухода из «Ньюкасла»",
+    "«Ньюкасл» может воспользоваться разногласиями Франсишку Консейсау с «Ювентусом»",
+    "Виктор Осимхен может покинуть «Галатасарай»: в Турции обсуждают интерес «Манчестер Юнайтед»",
+    "Ханси Флик: «Холанд – один из лучших в плане физических данных, но «Барса» способна его остановить. Мы отлично сыграли с «Сельтой» и хотим показать такой же уровень в матче с «Ман Сити»",
+    "Футбольный регулятор Англии начал проверку пригодности руководителей «Ман Сити», упомянутых в решении независимой комиссии",
+    "Гари Невилл: «МЮ» превратился в настоящий цирк. Приходится слышать, что манкунианцы больше не гранд – мол, не надо сравнивать их с «Баварией». Это вызывает гнев»",
+    "Артета — о пяти ничьих: есть способ лучше прервать эту серию, чем в матче с «Реалом»?"
   ],
   "daily": {
     "2026-12-07": [
@@ -964,6 +1015,10 @@
       {
         "short": "Saudiyaliklar MYuni sotib olmoqchi",
         "link": "https://t.me/premliga_uz/353"
+      },
+      {
+        "short": "Voltemade o'ziga bo'lgan ishonchni qaytardi",
+        "link": "https://t.me/premliga_uz/354"
       }
     ]
   },
