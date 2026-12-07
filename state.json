@@ -722,14 +722,6 @@
   ],
   "queue": [
     {
-      "title": "🏥 Yoro mushak jarohati sabab bir necha haftani o‘tkazib yuboradi. «MYu» APLning «Koventri» bilan o‘yinni qo‘shimcha kechiktirishni rad etganidan norozi",
-      "short": "Yoro jarohat oldi, MYu APLdan norozi",
-      "body": "«Manchester Yunayted» himoyachisi Leni Yoro mushak jarohati sababli bir necha haftani o‘tkazib yuboradi. 21 yoshli fransiyalik futbolchi APLning «Koventri»ga qarshi o‘yinining (3:1) 4-daqiqasida almashtirildi. Ushbu uchrashuv mankunianliklar fanatlarining namoyishi sabab rejalashtirilgandan bir yarim soat kech boshlangan edi.\n\nO‘yin «MYu» futbolchilari chigil yozdi mashg‘ulotlarini boshlaganidan 21 daqiqa o‘tib start oldi. Klub vakillari APLdan o‘yin boshlanishini yana biroz kechiktirishni so‘rashgan, ammo rad javobini olishgan. Mankunianliklar futbolchining jarohati liga uchrashuv vaqtini surishdan bosh tortgani sababli yuzaga kelgan deb hisoblamoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/107/3/share/dec80b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461073-joro-propustit-neskolko-nedel-iz-za-myshechnoj-travmy-myu-nedovolen-ot.html"
-    },
-    {
       "title": "🏆 Angliya iyun oyida Norvegiyani mag‘lub etsa, Millatlar ligasi final o‘yinlariga mezbonlik qiladi. O‘yinlar «MYu» va «Everton» stadionlarida bo‘lib o‘tadi (Rob Xarris)",
       "short": "Angliya Millatlar ligasiga mezbonlik qilishi mumkin",
       "body": "Sky Sports jurnalisti Rob Xarrisning xabar berishicha, Angliya iyun oyida bo‘lib o‘tadigan Millatlar ligasining final bosqichi o‘yinlariga mezbonlik qilishi mumkin. Bu Tomas Tuxel jamoasi mart oyida chorak finalda Norvegiyani mag‘lub etgan taqdirda yuz beradi.\n\nTurnirning hal qiluvchi bosqichida chorak finalning to‘rtta g‘olibi ishtirok etadi. Bellashuvlarni o‘tkazish uchun «Manchester Yunayted»ning «Old Trafford» hamda «Everton»ning «Xill Dikinson» stadionlaridan foydalanilishi rejalashtirilgan.",
@@ -1061,6 +1053,10 @@
       {
         "short": "Rodri Xoland va Rafinya haqida gapirdi",
         "link": "https://t.me/premliga_uz/359"
+      },
+      {
+        "short": "Yoro jarohat oldi, MYu APLdan norozi",
+        "link": "https://t.me/premliga_uz/360"
       }
     ]
   },
