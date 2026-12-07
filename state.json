@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14558,
-      14557,
-      14556,
       14555,
       14554,
       14553,
@@ -298,7 +295,12 @@
       15070,
       15071,
       15072,
-      15078
+      15078,
+      15073,
+      15074,
+      15075,
+      15076,
+      15077
     ],
     "sportsru": [
       1117451981,
@@ -493,7 +495,8 @@
       1117461170,
       1117461232,
       1117461336,
-      1117461417
+      1117461417,
+      1117461487
     ],
     "championat": [
       6718334,
@@ -657,15 +660,12 @@
       6730398,
       6730478,
       6730514,
-      6730658
+      6730658,
+      6730768,
+      6730806
     ]
   },
   "recent_titles": [
-    "⚽️ «Sanderlend» safarda «Nyukasl Yunayted»ni minimal hisobda mag‘lub etdi",
-    "🗣 Sesk Fabregas Joze Mourinyu uni «Chelsi»ga o‘tishga qanday ko‘ndirganini so‘zlab berdi",
-    "🗣 Maurisio Pochettino «Manchestr Yunayted» va muxlislar o‘rtasidagi munosabatlarni tiklashga va’da berdi",
-    "🗣 Mikel Arteta «Arsenal»ning «Tottenxem»ga qarshi o‘yinlardagi muvaffaqiyati sirini oshkor qildi",
-    "🗣 Kaysedo «Liverpul»ga qarshi o‘yinda Alonso va «Chelsi» fanatlarini hayratda qoldirdi",
     "💰 «Man Siti» iyul oyida moliyaviy qoidabuzarliklarda aybdor deb topilishini bilgan. Shundan so‘ng klub transferlarga 420 mln funtdan ortiq mablag‘ sarflagan",
     "⚽️ «Tottenxem» — «Arsenal»: Kudus 37-daqiqada mezbonlarni oldinga olib chiqdi",
     "🗣 «Jamoamiz ko‘rsatgan o‘yindan faxrlanaman». «Chelsi» yarim himoyachisi Kaysedo — «Liverpul» ustidan qozonilgan g‘alaba haqida",
@@ -740,10 +740,48 @@
     "🗣 «Manchestr Siti»ga amalga oshmagan transfer va Mbappe bilan konflikt: Neymar PSJdan ketgani tafsilotlarini oshkor qildi",
     "🏆 FA Kubogining 3-raundida «Chelsi» «MYu» bilan, «Liverpul» «Nottingem» bilan, «Arsenal» «Bredford» bilan, «Man Siti» «Ekseter» bilan o‘ynaydi",
     "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
-    "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida"
+    "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida",
+    "🗣 Mark Gexi 115 ta ayblov bo‘yicha qarordan so‘ng «Manchestr Siti»ga o‘tganidan afsuslanmayotganini aytdi",
+    "📊 VAR xatolari bo‘lmaganida «Chelsi» APLda to‘rtta pog‘onaga yuqorilagan bo‘lardi",
+    "📊 Diogu Dalot ochiq o‘yindan vaziyatlar yaratish bo‘yicha APLning eng yaxshi himoyachisiga aylandi",
+    "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
+    "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»"
   ],
-  "queue": [],
-  "gemini_next": 1796676115.2777793,
+  "queue": [
+    {
+      "title": "📊 VAR xatolari bo‘lmaganida «Chelsi» APLda to‘rtta pog‘onaga yuqorilagan bo‘lardi",
+      "short": "VAR’siz «Chelsi» APLda 3-o‘ringa ko‘tarilardi",
+      "body": "Squawka tahliliy portali VAR hakamlarining xatolarini chiqarib tashlagan holda APLning 14-turidan keyingi muqobil jadvalini taqdim etdi. Unga ko‘ra, hakamlar qaroridan eng ko‘p jabr ko‘rgan jamoa «Chelsi» bo‘ldi — London klubi foydasiga ishlamagan qarorlar balansi minus to‘rtni tashkil etdi.\n\nMuqobil jadvalda «Chelsi» 7-o‘rindan 3-o‘ringa ko‘tarilib, 25 ochkoga ega bo‘lardi. «Arsenal» 28 ochko bilan peshqadamlikni saqlab qolgan, «Manchestr Siti» 27 ochko bilan ikkinchi o‘rinda joylashgan. «Liverpul» esa to‘rtta pog‘ona pastlab, 23 ochko bilan 7-o‘ringa tushib ketgan.",
+      "image": "https://britball.net/_nw/150/85190861.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_podnjalsja_by_na_chetyre_pozicii_v_apl_bez_oshibok_var/2026-12-07-15074"
+    },
+    {
+      "title": "📊 Diogu Dalot ochiq o‘yindan vaziyatlar yaratish bo‘yicha APLning eng yaxshi himoyachisiga aylandi",
+      "short": "Dalot vaziyat yaratishda APLda tengsiz",
+      "body": "«Manchestr Yunayted» himoyachisi Diogu Dalot joriy mavsumda ochiq o‘yindan golli vaziyatlar yaratish bo‘yicha Angliya Premer-ligasining barcha himoyachilari orasida yetakchilik qilmoqda. Statman Dave ma'lumotlariga ko‘ra, portugaliyalik futbolchi hisobida 19 ta shunday vaziyat mavjud.\n\n«Koventri Siti»ga qarshi o‘yinda (3:1) Dalot 90 daqiqa maydonda harakat qildi. U Brunu Fernandeshga golli uzatma berishdan tashqari, 86 marta to‘pga tegindi hamda 10 marta to‘pni jamoasiga qaytarib olib berdi. Bu g‘alaba Maurisio Pochettino uchun «MYu» bosh murabbiyi sifatidagi birinchi APL g‘alabasi bo‘ldi.",
+      "image": "https://britball.net/_nw/150/72150165.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/diogu_dalot_stal_luchshim_zashhitnikom_apl_po_kolichestvu_sozdannykh_momentov_s_igry/2026-12-07-15077"
+    },
+    {
+      "title": "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
+      "short": "Mareska «Siti»ni tark eta olmaydi",
+      "body": "«Manchestr Siti» bosh murabbiyi Enso Mareska klubga APL moliyaviy qoidalarini buzgani uchun sanksiyalar topshirilgan taqdirda ham shartnomasini bekor qila olmaydi. The Telegraph nashrining xabar berishicha, uning kelishuvida bunday holatlar ko‘zda tutilmagan.\n\nMareskaning mehnat shartnomasida ochkolarni olib tashlash yoki jamoani Premer-ligadan chetlatish kabi ssenariylar yuz berganda klubni tark etishga ruxsat beruvchi bandlar yo‘q. Mutaxassis iyun oyida «Siti» bilan uch yillik shartnoma imzolagan edi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/m/i/mareska-ne-smozhet-pokinut-man-siti-v-sluchae-nalozheniya-sankcij-na-klub-the-telegraph_17966732091641912827.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730768-mareska-ne-smozhet-pokinut-man-siti-v-sluchae-nalozheniya-sankcij-na-klub-the-telegraph.html"
+    },
+    {
+      "title": "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»",
+      "short": "Martines «Villa»ning taklifini rad etdi",
+      "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines yozgi transfer oynasida nima uchun «Aston Villa»ni tark etishga qaror qilganini tushuntirib berdi. U Birmingem klubida bir xillikdan charchaganini va qulaylik zonasida qolib ketganini ta'kidladi.\n\nMartinesning so‘zlariga ko‘ra, klub unga qolishi uchun ko‘proq maosh va uzoqroq muddatli shartnoma taklif qilgan, biroq u buni rad etgan. Darvozabon boshqa jamoaga yordam berishni hamda futbolchi sifatida o‘sishda davom etishni istaganini bildirdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/f/emiliano-martines-v-aston-ville-predlagali-bolshe-deneg-no-ya-otkazalsya_17966763011229908363.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730806-emiliano-martines-v-aston-ville-predlagali-bolshe-deneg-no-ya-otkazalsya.html"
+    }
+  ],
+  "gemini_next": 1796678857.9629319,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -839,7 +877,15 @@
     "«Челси» сыграет с «МЮ» в 3-м раунде Кубке Англии, «Ливерпуль» – с «Ноттингемом», «Арсенал» – с «Брэдфордом», «Ман Сити» – с «Эксетером»",
     "Холанд — о ничьей «Манчестер Сити» с «Брентфордом»: обидная осечка в концовке",
     "Почеттино — о разговоре с фанатом у базы «МЮ»: мы достаточно смелы",
-    "«Аль-Ахли» Cперцяна и «Фламенго» — в числе номинантов на премию лучшему клубу года от GSA"
+    "«Аль-Ахли» Cперцяна и «Фламенго» — в числе номинантов на премию лучшему клубу года от GSA",
+    "Марк Гехи не жалеет о переходе в «Манчестер Сити» после вердикта по 115 обвинениям",
+    "«Челси» поднялся бы на четыре позиции в АПЛ без ошибок VAR",
+    "Руководству «Манчестер Сити» грозит отстранение после вердикта по 115 обвинениям",
+    "Объявлены номинанты на Globe Soccer Awards 2026: Месси, Мбаппе, Ямаль и Кейн поборются за главную награду",
+    "Диогу Далот стал лучшим защитником АПЛ по количеству созданных моментов с игры",
+    "Пирс Морган: «Я презираю не «Ман Сити», а жуликов, которые своими постыдными действиями разрушили репутацию клуба»",
+    "Мареска не сможет покинуть «Ман Сити» в случае наложения санкций на клуб — The Telegraph",
+    "Эмилиано Мартинес: в «Астон Вилле» предлагали больше денег, но я отказался"
   ],
   "daily": {
     "2026-12-07": [
@@ -1128,9 +1174,12 @@
       {
         "short": "Globe Soccer Awards yil klubi nomzodlarini e'lon qildi",
         "link": "https://t.me/premliga_uz/381"
+      },
+      {
+        "short": "Mark Gexi «Man Siti»ga o‘tganidan afsuslanmaydi",
+        "link": "https://t.me/premliga_uz/382"
       }
     ]
   },
-  "digest_sent": "2026-12-07",
-  "last_error": "2026-12-07 20:31 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-07"
 }
