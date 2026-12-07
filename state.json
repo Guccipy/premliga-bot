@@ -714,7 +714,7 @@
     "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi"
   ],
   "queue": [],
-  "gemini_next": 1796655451.8837245,
+  "gemini_next": 1796659288.2345824,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -1005,5 +1005,6 @@
       }
     ]
   },
-  "digest_sent": ""
+  "digest_sent": "",
+  "last_error": "2026-12-07 15:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
