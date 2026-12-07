@@ -684,14 +684,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Gabriel «Tottenxem» bilan derbida «Arsenal» rekordini takrorladi, lekin natijadan ko‘ngli tolmagan",
-      "short": "Gabriel rekordni takrorladi ammo ko'ngli to'lmadi",
-      "body": "«Arsenal» himoyachisi Gabriel Shimoliy London derbisida «Tottenxem»ga gol urib (1:1), klub tarixdagi himoyachilar to‘purarligi bo‘yicha rekordni takrorladi. Braziliyalik futbolchi APLdagi 22-golini urib, Loran Kosyelni bilan tenglashib oldi.\n\nDerbi 37-daqiqada Kudusning goli bilan boshlandi, 74-daqiqada esa Gabriel Deklan Raysning jarima zarbasidan uzatgan to‘pini bosh bilan darvozaga joyladi. O‘yin oxirida Pedro Porro ustun va to‘singa zarba berib, «kanonirlar»ni mag‘lubiyatdan saqlab qoldi.\n\nGabriel gol urganidan faxrlanishini, lekin g‘alaba qozona olmaganlaridan biroz hafsalasi pir bo‘lganini aytdi. U Raysning ajoyib uzatmasi uchun minnatdorchilik bildirdi va kelajakda klub tarixiga kirishda davom etmoqchi ekanini ta’kidladi.",
-      "image": "https://britball.net/_nw/150/47177029.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/gabriehl_povtoril_rekord_arsenala_v_derbi_s_tottenkhehmom_no_ostalsja_nedovolen/2026-12-07-15043"
-    },
-    {
       "title": "🗣 Moxammed Kudus o‘zining ajoyib goli va «Arsenal» ustidan boy berilgan g‘alaba haqida gapirdi",
       "short": "Kudus ajoyib goli va boy berilgan g'alaba haqida",
       "body": "«Tottenxem» vingeri Moxammed Kudus Shimoliy London derbisida «Arsenal» bilan 1:1 hisobidagi durangdan so‘ng jamoasi g‘alabaga loyiq bo‘lganini aytdi. Ganaylik futbolchi 37-daqiqada Endryu Robertsonning uzatmasidan so‘ng akrobatik uslubda supergol muallifiga aylandi.\n\nUshbu gol Kudus uchun mavsumdagisi birinchisi bo‘ldi, Robertson esa APLdagi 64-assistini qayd etib, himoyachilar orasida Trent Aleksander-Arnoldga yetib oldi. 74-daqiqada Gabriel hisobni tenglashtirdi, bahs oxirida esa Pedro Porro ustun va to‘singa zarba berdi.\n\nO‘yindan so‘ng Kudus jamoa ko‘proq narsaga loyiq bo‘lganini va o‘z goli instinktiv ravishda yuz berganini ta’kidladi. Shuningdek, u sherigi Dominik Solankenning ulkan mehnatini alohida e’tirof etdi.",
@@ -904,6 +896,10 @@
       {
         "short": "Fil Foden yanvarda Man Sitini tark etishi mumkin",
         "link": "https://t.me/premliga_uz/335"
+      },
+      {
+        "short": "Gabriel rekordni takrorladi ammo ko'ngli to'lmadi",
+        "link": "https://t.me/premliga_uz/336"
       }
     ]
   },
