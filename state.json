@@ -684,14 +684,6 @@
   ],
   "queue": [
     {
-      "title": "💣 Fil Foden yanvar oyidayoq «Manchester Siti»ni tark etishi mumkin",
-      "short": "Fil Foden yanvarda Man Sitini tark etishi mumkin",
-      "body": "«Manchester Siti» yarim himoyachisi Fil Fodenning klubdagi kelajagi so‘roq ostida qolmoqda. Insayderlar bergan ma’lumotga ko‘ra, 26 yoshli futbolchi yanvar oyidagi transfer oynasidayoq jonajon jamoasini tark etishi mumkin.\n\nEnzo Fernandes va Rayan Sherki kelgach, Fodenning asosiy tarkibdagi o‘rni zaiflashdi. U «Lids» bilan o‘yinda zaxirada qoldi, «Brentford» bilan bahsda (1:1) esa faqat 55-daqiqada maydonga tushdi. O‘yin amaliyotining yetishmasligi sababli u Angliya terma jamoasi qaydnomasidan ham tushib qoldi.\n\nEnzo Mareska ham yanvarda yetarlicha o‘ynamayotgan ba’zi futbolchilar jamoani tark etishi mumkinligini inkor etmayapti. Fodendan tashqari Rayan Ait-Nuri va Riko Lyuis ham shular jumlasidandir.",
-      "image": "https://britball.net/_nw/150/00027643.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fil_foden_mozhet_pokinut_manchester_siti_uzhe_v_janvare/2026-12-07-15042"
-    },
-    {
       "title": "📊 Gabriel «Tottenxem» bilan derbida «Arsenal» rekordini takrorladi, lekin natijadan ko‘ngli tolmagan",
       "short": "Gabriel rekordni takrorladi ammo ko'ngli to'lmadi",
       "body": "«Arsenal» himoyachisi Gabriel Shimoliy London derbisida «Tottenxem»ga gol urib (1:1), klub tarixdagi himoyachilar to‘purarligi bo‘yicha rekordni takrorladi. Braziliyalik futbolchi APLdagi 22-golini urib, Loran Kosyelni bilan tenglashib oldi.\n\nDerbi 37-daqiqada Kudusning goli bilan boshlandi, 74-daqiqada esa Gabriel Deklan Raysning jarima zarbasidan uzatgan to‘pini bosh bilan darvozaga joyladi. O‘yin oxirida Pedro Porro ustun va to‘singa zarba berib, «kanonirlar»ni mag‘lubiyatdan saqlab qoldi.\n\nGabriel gol urganidan faxrlanishini, lekin g‘alaba qozona olmaganlaridan biroz hafsalasi pir bo‘lganini aytdi. U Raysning ajoyib uzatmasi uchun minnatdorchilik bildirdi va kelajakda klub tarixiga kirishda davom etmoqchi ekanini ta’kidladi.",
@@ -908,6 +900,10 @@
       {
         "short": "Mbaye Emerining kambek haqidagi so'zlarini aytdi",
         "link": "https://t.me/premliga_uz/334"
+      },
+      {
+        "short": "Fil Foden yanvarda Man Sitini tark etishi mumkin",
+        "link": "https://t.me/premliga_uz/335"
       }
     ]
   },
