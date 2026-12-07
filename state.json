@@ -684,14 +684,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Moxammed Kudus o‘zining ajoyib goli va «Arsenal» ustidan boy berilgan g‘alaba haqida gapirdi",
-      "short": "Kudus ajoyib goli va boy berilgan g'alaba haqida",
-      "body": "«Tottenxem» vingeri Moxammed Kudus Shimoliy London derbisida «Arsenal» bilan 1:1 hisobidagi durangdan so‘ng jamoasi g‘alabaga loyiq bo‘lganini aytdi. Ganaylik futbolchi 37-daqiqada Endryu Robertsonning uzatmasidan so‘ng akrobatik uslubda supergol muallifiga aylandi.\n\nUshbu gol Kudus uchun mavsumdagisi birinchisi bo‘ldi, Robertson esa APLdagi 64-assistini qayd etib, himoyachilar orasida Trent Aleksander-Arnoldga yetib oldi. 74-daqiqada Gabriel hisobni tenglashtirdi, bahs oxirida esa Pedro Porro ustun va to‘singa zarba berdi.\n\nO‘yindan so‘ng Kudus jamoa ko‘proq narsaga loyiq bo‘lganini va o‘z goli instinktiv ravishda yuz berganini ta’kidladi. Shuningdek, u sherigi Dominik Solankenning ulkan mehnatini alohida e’tirof etdi.",
-      "image": "https://britball.net/_nw/150/76531153.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mokhammed_kudus_rasskazal_o_svojom_gole_shedevre_i_upushhennoj_pobede_nad_arsenalom/2026-12-07-15044"
-    },
-    {
       "title": "🗣 Morgan «Man Siti» ishi bo‘yicha qaror haqida: «Endi nima deysan, Pep? Yolg‘onchi va firibgarlarni qoralash vaqti keldi»",
       "short": "Morgan Gvardiolani firibgarlarni qoralashga chaqirdi",
       "body": "Taniqli teleboshlovchi va «Arsenal» muxlisi Pirs Morgan «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha 958 sahifali qaror matni e’lon qilingach, Pep Gvardiolaga murojaat qildi.\n\nSentyabr oyida Pep klub atrofidagi voqealarga munosabat bildirib, har doim jamoa, egalari, futbolchilar va fanatlar tomonida bo‘lishini hamda birga kurashishini aytgan edi.\n\nPirs Morgan esa ijtimoiy tarmoqda shunday deb yozdi: «Endi nima deysan, Pep? Sen ishlagan yolg‘onchi va firibgarlarni qoralash vaqti keldi — aks holda ismingga umrbod dog‘ tushirasan».",
@@ -900,6 +892,10 @@
       {
         "short": "Gabriel rekordni takrorladi ammo ko'ngli to'lmadi",
         "link": "https://t.me/premliga_uz/336"
+      },
+      {
+        "short": "Kudus ajoyib goli va boy berilgan g'alaba haqida",
+        "link": "https://t.me/premliga_uz/337"
       }
     ]
   },
