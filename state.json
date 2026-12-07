@@ -274,7 +274,13 @@
       15045,
       15046,
       15047,
-      15048
+      15048,
+      15049,
+      15051,
+      15052,
+      15053,
+      15054,
+      15055
     ],
     "sportsru": [
       1117451981,
@@ -451,7 +457,12 @@
       1117460868,
       1117460882,
       1117460906,
-      1117460943
+      1117460943,
+      1117460955,
+      1117460965,
+      1117460972,
+      1117461003,
+      1117461029
     ],
     "championat": [
       6718334,
@@ -611,11 +622,6 @@
     ]
   },
   "recent_titles": [
-    "💣 «Liverpul» va «Chelsi» Job Bellingemni o‘z safiga qo‘shib olish uchun kurashishi mumkin — TEAMtalk",
-    "🗣 Devid Moyes Tyerno Barrining surunkali jarohati va ehtimoliy operatsiyasi haqida gapirdi",
-    "🗣 Alonso Palestra haqida: «U «Liverpul»ga qarshi eng yaxshi o‘yinini ko‘rsatdi. Uning salohiyati ulkan, u hali rivojlanish jarayonida»",
-    "👨‍⚖️ Tyurpen «Barselona» va «Man Siti» o‘rtasidagi YeChL o‘yiniga bosh hakam etib tayinlandi",
-    "🗣 «Men braziliyalikman, bu men uchun odatiy hol». Kunya — «Manchester Yunayted» fanatlari namoyishi haqida",
     "🧤 Devid Simen Rayya Ispaniya terma jamoasining asosiy darvozaboni bo‘lishi kerak deb hisoblaydi",
     "🎈 Futbolda quvnoq gaz: nima uchun futbolchilar azot oksidini tanlashadi va bu ularning faoliyatiga qanday xavf soladi",
     "🧠 Xabi Alonso «Chelsi»da ikkinchi imkoniyatga ega bo‘ldi: murabbiy «Real»dagi omadsizlikdan so‘ng qaysi xatolarni takrorlamasligi kerak?",
@@ -690,10 +696,48 @@
     "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
     "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
     "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
-    "🗣 Rodjers «Liverpul»ga qarshi 3:0 o‘yinidan oldingi yig‘ilishlar haqida: «Bir-birimizning ko‘zimizga qarab, hamma narsani o‘z nomi bilan atadik»"
+    "🗣 Rodjers «Liverpul»ga qarshi 3:0 o‘yinidan oldingi yig‘ilishlar haqida: «Bir-birimizning ko‘zimizga qarab, hamma narsani o‘z nomi bilan atadik»",
+    "📝 «Chelsi» Estevao uchun yangi shartnoma tayyorlamoqdami? Fabricio Romano vaziyatga oydinlik kiritdi",
+    "🗣 Gari Lineker Mikel Artetani «Arsenal»ning bosh iqtidorini ushlab turmaslikka chaqirdi",
+    "📊 Angliya futbolini o‘zgartirgan ikki himoyachi: Endryu Robertson va Trent Aleksander-Arnold rekordining tarixi",
+    "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
+    "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs"
   ],
-  "queue": [],
-  "gemini_next": 1796650008.0940583,
+  "queue": [
+    {
+      "title": "🗣 Gari Lineker Mikel Artetani «Arsenal»ning bosh iqtidorini ushlab turmaslikka chaqirdi",
+      "short": "Lineker Artetani Doumanga imkon berishga chaqirdi",
+      "body": "Angliya terma jamoasining sobiq hujumchisi Gari Lineker Mikel Artetani jasorat ko‘rsatib, 16 yoshli Maks Doumanga ko‘proq o‘yin amaliyoti berishga chaqirdi. Ekspert \"Tottenxem\" murabbiyi Roberto De Zerbining yoshlarga bo‘lgan ishonchini misol qilib keltirdi.\n\n\"Arsenal\" ketma-ket 5 ta o‘yinda g‘alaba qozona olmadi, biroq baribir APL jadvalida \"Man Siti\"dan 4 ochko oldinda bormoqda. Bukayo Saka jarohat olgach, jamoa hujumida keskinlik yetishmayapti, zaxiradan tushayotgan Noni Madueke esa barqaror o‘yin ko‘rsata olmayapti.\n\nLineker Artetaning ehtiyotkorligini ta'kidlab, tez orada 17 yoshga to‘ladigan Doumanga imkoniyat berish va unga ko‘proq erkinlik taqdim etish vaqti kelganini aytdi.",
+      "image": "https://britball.net/_nw/150/63622882.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/gari_lineker_prizval_mikelja_artetu_perestat_sderzhivat_glavnyj_talant_arsenala/2026-12-07-15054"
+    },
+    {
+      "title": "📊 Angliya futbolini o‘zgartirgan ikki himoyachi: Endryu Robertson va Trent Aleksander-Arnold rekordining tarixi",
+      "short": "Robertson va Trent assistlar bo'yicha tenglashdi",
+      "body": "Endryu Robertson Premer-liga tarixida himoyachilar orasida golli uzatmalar soni bo‘yicha Trent Aleksander-Arnoldga yetib oldi. \"Liverpul\"ning sobiq jamoadoshlari hisobida 64 tadan assist bor, biroq ular bu natijaga mutlaqo har xil uslubda erishgan.\n\nRobertson o‘zining 64-uzatmasini \"Tottenxem\" tarkibida bajardi. Shotlandiyalik futbolchi 56 ta assistni \"Liverpul\"da amalga oshirgan bo‘lsa, London klubida 13 ta o‘yinda 4 ta golli pas berishga ulgurdi.\n\nTrent maydon chukuridan ajoyib paslar uzatib, markaziy yarim himoyachi rolini bajarsa, Robertson qanot bo‘ylab tezkor reydlari va o‘z vaqtida amalga oshirilgan uzatmalari bilan raqib himoyasini parchalaydi.",
+      "image": "https://britball.net/_nw/150/97726004.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dva_zashhitnika_izmenivshie_anglijskij_futbol_istorija_rekorda_ehndrju_robertsona_i_trenta_aleksandera_arnolda/2026-12-07-15055"
+    },
+    {
+      "title": "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
+      "short": "Liverpul Bezos konsorsiumidan rozilik oldi",
+      "body": "\"Liverpul\" 1892 Holdings konsorsiumi bilan tuzilgan bitim barcha zaruriy tartibga soluvchi organlar, jumladan Mustaqil futbol regulyatori va APL tomonidan tasdiqlanganini e'lon qildi. Ushbu konsorsium investorlari orasida milliarder Jeff Bezos ham bor.\n\nYozda ma'lum bo‘lganidek, Amit Bhatiya boshchiligidagi konsorsium klubning 30% aksiyasini 1,65 milliard funt sterlingga sotib olgan edi. Bitim rasman yakunlanish arafasida.\n\nShunga qaramay, Fenway Sports Group (FSG) kompaniyasi \"Liverpul\"ning aksiyalari aksariyat qismini va operatsion nazoratini o‘zida saqlab qoladi. Yangi sarmoyalar klubning uzoq muddatli maqsadlariga xizmat qiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/097/2/share/430ca7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460972-liverpulyu-odobrili-sdelku-s-konsorcziumom-bezosa-u-fsg-ostaetsya-mazh.html"
+    },
+    {
+      "title": "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs",
+      "short": "Saudiyaliklar MYuni sotib olmoqchi",
+      "body": "Jurnalist Ben Djeykobsning xabar berishicha, o‘tgan oyda Saudiya Arabistonidan kelgan xususiy investorlar konsorsiumi \"Manchester Yunayted\" aksiyalarini sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazgan.\n\nKelajakda ushbu bitimga Saudiya Arabistoni davlati ham to‘g‘ridan-to‘g‘ri moliyaviy bo‘lmagan yordam ko‘rsatishi mumkin. Shuningdek, BAA va Bahrayn investorlari ham klubga qiziqish bildirgan.\n\nGlazeyrlar oilasi \"Manchester Yunayted\"ni sotishdan taxminan 8 milliard dollar ishlab olishni rejalashtirmoqda. Avvalroq Glazeyrlarga \"Al-Ittixod\" aksiyalarini sotib olish taklif qilingan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/100/3/share/fd34c6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461003-investory-iz-saudovskoj-aravii-proveli-predvaritelnye-peregovory-o-pok.html"
+    }
+  ],
+  "gemini_next": 1796652720.9053254,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -750,7 +794,15 @@
     "Энрике, Флик, Артета, де ла Фуэнте и Фабрегас – в шорт-листе премии лучшему тренеру года от Globe Soccer Awards",
     "Габриэл – лучший игрок матча «Тоттенхэма» с «Арсеналом» с 8.1 по Индексу ГОЛа. У Хавертца 6.5, Робертсон – лучший у «шпор» с 7.4",
     "Роджерс о собраниях «Челси» перед 3:0 с «Ливерпулем»: «Мы смотрели друг другу в глаза и называли вещи своими именами. Мы стали требовательнее друг к другу»",
-    "Объявлены финалисты на звание лучшего футболиста 2026 года по версии Globe Soccer Awards"
+    "Объявлены финалисты на звание лучшего футболиста 2026 года по версии Globe Soccer Awards",
+    "Венсан Компани хочет возродить карьеру Фила Фодена в «Баварии»",
+    "«Челси» готовит новый контракт для Эстевао? Фабрицио Романо прояснил ситуацию",
+    "Гари Линекер призвал Микеля Артету перестать сдерживать главный талант «Арсенала»",
+    "Два защитника, изменившие английский футбол: история рекорда Эндрю Робертсона и Трента Александера-Арнольда",
+    "Морган о «Ман Сити»: «Кучка хнычущих лжецов и мошенников, опозоривших британский футбол. Предлагаю прекратить лгать, признать содеянное и понести наказание»",
+    "«Ливерпулю» одобрили сделку с консорциумом Безоса. У FSG остается мажоритарная доля и операционный контроль над клубом",
+    "Инвесторы из Саудовской Аравии провели предварительные переговоры о покупке «МЮ». Глейзеры рассчитывают получить 8 млрд долларов (Бен Джейкобс)",
+    "Роналду – в шорт-листе премии лучшему игроку на Ближнем Востоке от Globe Soccer Awards. Сафонов и Куртуа претендуют на приз лучшему вратарю, Хвича и Кейн – на звание лучшего форварда"
   ],
   "daily": {
     "2026-12-07": [
@@ -925,6 +977,10 @@
       {
         "short": "Rodjers «Chelsi»dagi ichki yig'ilishlar haqida",
         "link": "https://t.me/premliga_uz/348"
+      },
+      {
+        "short": "Romano Estevao kelajagi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/349"
       }
     ]
   },
