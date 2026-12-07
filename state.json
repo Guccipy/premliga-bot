@@ -738,14 +738,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 FA Kubogining 3-raundida «Chelsi» «MYu» bilan, «Liverpul» «Nottingem» bilan, «Arsenal» «Bredford» bilan, «Man Siti» «Ekseter» bilan o‘ynaydi",
-      "short": "FA Kubogi 3-raund qur'asi tashlandi",
-      "body": "Angliya kubogining 3-raundi uchun qur’a tashlash marosimi bo‘lib o‘tdi. Ushbu bosqichda 32 ta uchrashuv o‘tkaziladi.\n\nQur'a natijalariga ko‘ra, markaziy bahsda «Chelsi» va «Manchester Yunayted» jamoalari to‘qnash keladi. Shuningdek, «Nottingem Forest» — «Liverpul», «Bredford» — «Arsenal», «Ekseter» — «Manchester Siti», «Mansfild Taun» — «Tottenxem», «Volverxempton» — «Everton» hamda «Lids» — «Kristal Pelas» kabi juftliklar hosil bo‘ldi.\n\nAngliya kubogi 3-raund uchrashuvlari 9-10 yanvar kunlari bo‘lib o‘tishi rejalashtirilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/141/7/share/1e54a8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461417-chelsi-sygraet-s-myu-v-3-m-raunde-kubke-anglii-liverpul-s-nottingemom-.html"
-    },
-    {
       "title": "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
       "short": "Xoland Brentford bilan durang haqida gapirdi",
       "body": "«Manchestr Siti» hujumchisi Erling Xoland APL 14-turida «Brentford»ga qarshi kechgan mehmondagi o‘yinda (1:1) qo‘ldan boy berilgan g‘alabaga munosabat bildirdi.\n\n«So‘nggi daqiqalardagi alamli ochko yo‘qotilishi, ammo biz birgalikda oldinga harakat qilishda davom etamiz. Kecha bizni qo‘llab-quvvatlash uchun kelgan barchaga rahmat», — deb yozdi Xoland X ijtimoiy tarmog‘idagi sahifasida.\n\nUshbu bahsda norvegiyalik hujumchi 45-daqiqada penaltini aniq amalga oshirib, joriy mavsumdagi 12-golini urgan edi. Biroq 88-daqiqada mezbonlar Igor Tyagoning goli evaziga durangni ta'minladi. 14 turdan so‘ng «Siti» 27 ochko bilan 2-o‘rinda bormoqda.",
@@ -1135,6 +1127,10 @@
       {
         "short": "Neymar PSJdan ketgani tafsilotlarini aytdi",
         "link": "https://t.me/premliga_uz/378"
+      },
+      {
+        "short": "FA Kubogi 3-raund qur'asi tashlandi",
+        "link": "https://t.me/premliga_uz/379"
       }
     ]
   },
