@@ -270,7 +270,11 @@
       15041,
       15042,
       15043,
-      15044
+      15044,
+      15045,
+      15046,
+      15047,
+      15048
     ],
     "sportsru": [
       1117451981,
@@ -444,7 +448,10 @@
       1117460817,
       1117460850,
       1117460864,
-      1117460868
+      1117460868,
+      1117460882,
+      1117460906,
+      1117460943
     ],
     "championat": [
       6718334,
@@ -599,17 +606,11 @@
       6729662,
       6729686,
       6730124,
-      6730150
+      6730150,
+      6730118
     ]
   },
   "recent_titles": [
-    "🗣 Avram Gleyzer «MYu» fanatlari namoyishi haqida: «Ko‘rganlarimdan hafsalam pir bo‘ldi, lekin ularni ayblamayman, ular juda ehtirosli. Oldinga harakat qilamiz»",
-    "🗣 Riise «Milan»ga qarshi YChL finallari haqida: «2007-yilda «Liverpul» 2005-yildagiga qaraganda g‘alabaga ko‘proq ishongandi»",
-    "🗣 «Qachon faoliyatimni yakunlashni o‘zim hal qilaman»: Dominik Kalvert-Lyuin o‘z tanqidchilariga javob berdi",
-    "🗣 Jeymi Karrager «Chelsi» «Liverpul»ga qarshi o‘yinda nima uchun bunchalik ko‘p erkinlikka ega bo‘lganini tushuntirdi",
-    "🗣 Rio Ferdinand «MYu» fanatlarining norozilik namoyishi Leni Yoro jarohatiga sabab bo‘lgan bo‘lishi mumkinligini taxmin qildi",
-    "🗣 Jeymi Rednapp: ««MYu» egalariga muxlislar qiziq emas, Gleyzerlar mas’uliyatni INEOS’ga ag‘darishdi. Klub mazaxga aylandi, vaziyatni o‘zgartirish kerak»",
-    "💬 Runining o‘g‘li otasining «MYu» natijalari haqidagi savoliga javob berdi: «Buni bilmaganing ma’qul». Ueyn aloqasiz shou finaliga chiqdi",
     "💣 «Liverpul» va «Chelsi» Job Bellingemni o‘z safiga qo‘shib olish uchun kurashishi mumkin — TEAMtalk",
     "🗣 Devid Moyes Tyerno Barrining surunkali jarohati va ehtimoliy operatsiyasi haqida gapirdi",
     "🗣 Alonso Palestra haqida: «U «Liverpul»ga qarshi eng yaxshi o‘yinini ko‘rsatdi. Uning salohiyati ulkan, u hali rivojlanish jarayonida»",
@@ -682,10 +683,66 @@
     "🗣 Morgan «Man Siti» ishi bo‘yicha qaror haqida: «Endi nima deysan, Pep? Yolg‘onchi va firibgarlarni qoralash vaqti keldi»",
     "🗣 «Leipzig» vingeri Nusa: «MYu» — eng buyuk klublardan biri. «Old Trafford»dagi YeChL o‘yini — bu orzu»",
     "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
-    "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»"
+    "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»",
+    "🃏 Jokerdan ham ko‘proq: Nima uchun Emanuel Emega «Chelsi»ning asosiy hujumchisiga aylanishi mumkin",
+    "🗣 22 yillik sukunatga qarshi bitta suhbat: Gari Nevill Maurisio Pochettinoning harakatiga tan berdi",
+    "🗣 «Ular nima haqida gapirayotganini tushunishmaydi»: Morgan Rodjers Kol Palmerni himoya qildi",
+    "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
+    "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
+    "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
+    "🗣 Rodjers «Liverpul»ga qarshi 3:0 o‘yinidan oldingi yig‘ilishlar haqida: «Bir-birimizning ko‘zimizga qarab, hamma narsani o‘z nomi bilan atadik»"
   ],
-  "queue": [],
-  "gemini_next": 1796647332.2429163,
+  "queue": [
+    {
+      "title": "🗣 22 yillik sukunatga qarshi bitta suhbat: Gari Nevill Maurisio Pochettinoning harakatiga tan berdi",
+      "short": "Nevill Pochettinoning harakatiga tan berdi",
+      "body": "«Manchester Yunayted» afsonasi Gari Nevill «Koventri» bilan o‘yin oldidan norozilik bildirayotgan fanatlar oldiga shaxsan chiqqan Maurisio Pochettinoning harakatini yuqori baholadi. Sobiq kapitanining fikricha, argentinalik mutaxassis klub egalarida yillardan beri yetishmayotgan fazilatlarni ko‘rsatdi.\n\nRetro Reds 1878 birlashmasi Karringtondagi mashg‘ulot bazasi chiqishini to‘sib qo‘ygani sababli APL o‘yini 95 daqiqaga kechikdi. Pochettino avtobusda o‘tirmay, fanatlar bilan shaxsan gaplashib, ularning e’tirozlarini tingladi.\n\nNevillning ta’kidlashicha, Pochettino 22 yil davomida Gleyzerlardan ko‘ra fanatlar bilan ko‘proq muloqot qildi. Muxlislar bilan uchrashuvdan so‘ng «MYu» «Koventri»ni 3:1 hisobida mag‘lub etdi.",
+      "image": "https://britball.net/_nw/150/98457636.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/odin_razgovor_protiv_22_let_molchanija_gari_nevill_voskhitilsja_postupkom_maurisio_pochettino/2026-12-07-15046"
+    },
+    {
+      "title": "🗣 «Ular nima haqida gapirayotganini tushunishmaydi»: Morgan Rodjers Kol Palmerni himoya qildi",
+      "short": "Rodjers Palmerni tanqidlardan himoya qildi",
+      "body": "«Chelsi» yarim himoyachisi Morgan Rodjers Kol Palmerga nisbatan bildirilayotgan tanqidlarga keskin javob berdi. Angliyalik futbolchining hisoblashicha, gollar va assistlarning yo‘qligi jamoadoshining Xabi Alonso jamoasiga qo‘shayotgan real hissasini aks ettirmaydi.\n\nPalmer so‘nggi 11 ta o‘yinda bor-yo‘g‘i bitta gol urdi. Rodjersning ta’kidlashicha, tanqid qilayotganlar o‘yinni to‘liq 90 daqiqa tomosha qilishlari kerak, chunki Kol baribir maydon markazini bog‘lab turibdi va raqiblarga katta muammolar tug‘dirmoqda.\n\n«Har bir futbolchida pasayish davri bo‘ladi, lekin bu u o‘z ishini bajarmayapti degani emas», — dedi Rodjers.",
+      "image": "https://britball.net/_nw/150/85454358.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/oni_ne_ponimajut_o_chjom_govorjat_morgan_rodzhers_vstupilsja_za_koula_palmera/2026-12-07-15047"
+    },
+    {
+      "title": "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
+      "short": "Emeri PSJga qarshi o'yin haqida",
+      "body": "«Aston Villa» Chempionlar ligasining umumiylashgan bosqichi 6-turida amaldagi g‘olib PSJni qabul qiladi. Unai Emeri shogirdlari 2025-yilning aprel oyida «Villa Park»da parijliklarni mag‘lub etishgan edi.\n\nFransiya klubi 5 turda 13 ochko jamg‘arib, umumiy jadvalda 2-o‘rinni egallab turibdi. Birmingemliklar esa YeChLdagi oxirgi ikki o‘yinda «Barselona» (0:3) va «Galatasaroy»ga (0:1) imkoniyatni boy berishdi.\n\nO‘yin 8-dekabr kuni «Villa Park» stadionida bo‘lib o‘tadi. Uchrashuv Toshkent vaqti bilan ertasi kuni soat 01:00 da start oladi.",
+      "image": "https://britball.net/_nw/150/81103228.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/aston_villa_pszh_unai_ehmeri_brosaet_vyzov_chempionu_evropy/2026-12-07-15048"
+    },
+    {
+      "title": "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
+      "short": "Globe Soccer Awards yil murabbiyi nomzodlari",
+      "body": "Globe Soccer Awards 2026-yilning eng yaxshi murabbiyi sovrini uchun da’vogarlar short-listini e’lon qildi.\n\nFinalchilar ro‘yxatidan Mikel Arteta («Arsenal»), Kristian Kivu («Inter»), Luis Enrike («PSJ»), Fransesk Fabregas («Komo»), Xansi Flik («Barselona»), Luis de la Fuente (Ispaniya terma jamoasi), Vensan Kompani («Bavariya») va Pere Romeu («Barselona» ayollar jamoasi) o‘rin oldi.\n\nMukofotlash marosimi 28-dekabr kuni bo‘lib o‘tadi. O‘tgan yili ushbu sovringa Luis Enrike loyiq ko‘rilgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/088/2/share/d596ff_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460882-enrike-flik-arteta-de-la-fuente-i-fabregas-v-short-liste-premii-luchsh.html"
+    },
+    {
+      "title": "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
+      "short": "Gabriel Shimoliy London derbisining eng yaxshisi",
+      "body": "«Arsenal» himoyachisi Gabriel Magalyaynsh APL 15-turidan o‘rin olgan «Tottenxem»ga qarshi o‘yinda (1:1) GOL indeksi bo‘yicha eng yuqori — 8,1 ball oldi. U 74-daqiqada hisobni tenglashtirgan edi.\n\n«Kanonirlar» safida Deklan Rays 7,7, Eberechi Eze 7,5 ballga loyiq ko‘rildi. Kay Xaverts esa 6,5 ball oldi.\n\n«Shporlar» tarkibida eng yaxshi ko‘rsatkichni Robertson (7,4) qayd etdi. Gol muallifi Moxammed Kudus 7,0 ballga ega bo‘ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/090/6/share/b0022f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460906-gabriel-luchshij-igrok-matcha-tottenxema-s-arsenalom-s-8-1-po-indeksu-.html"
+    },
+    {
+      "title": "🗣 Rodjers «Liverpul»ga qarshi 3:0 o‘yinidan oldingi yig‘ilishlar haqida: «Bir-birimizning ko‘zimizga qarab, hamma narsani o‘z nomi bilan atadik»",
+      "short": "Rodjers «Chelsi»dagi ichki yig'ilishlar haqida",
+      "body": "«Chelsi» yarim himoyachisi Morgan Rodjers APL 14-turida «Liverpul» ustidan qozonilgan yirik g‘alaba (3:0) oldidan jamoada bo‘lib o‘tgan ichki yig‘ilishlar haqida gapirib berdi.\n\nFutbolchining so‘zlariga ko‘ra, o‘tgan hafta davomida jamoa a’zolari bir-biriga nisbatan talabchanlikni oshirishgan va ochiqcha muloqot qilishgan.\n\n«Biz bir-birimizning ko‘zimizga tik qarab, hamma narsani o‘z nomi bilan atadik. Har kim natija uchun mas’uliyatni o‘z zimmasiga olishi kerak edi. Yoki gapga quloq solasan, aks holda shunchaki o‘ynamaysan», — dedi Rodjers.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/094/3/share/864f4f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460943-rodzhers-o-sobraniyax-chelsi-pered-30-s-liverpulem-my-smotreli-drug-dr.html"
+    }
+  ],
+  "gemini_next": 1796650008.0940583,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -734,7 +791,15 @@
     "Морган о тексте решения по делу «Ман Сити»: «Что скажешь теперь, Пеп? Пришло время осудить лжецов и мошенников, на которых ты работал, – иначе навсегда запятнаешь себя»",
     "Вингер «Лейпцига» Нуса: «МЮ» остается «МЮ» – это один из крупнейших клубов. Готовлюсь к тому, что они будут на пике уверенности. Матч ЛЧ на «Олд Траффорд» – это мечта»",
     "Месси, Кейн, Ямаль, Мбаппе, Хвича, Холанд, Беллингем, Олисе – в шорт-листе премии лучшему игроку года от Globe Soccer Awards",
-    "Невилл о протесте фанатов «МЮ»: «Эти события будут помнить и через 50, и через 100 лет. Это станет частью фольклора и легенд. Болельщики больше не ощущают причастности к клубу»"
+    "Невилл о протесте фанатов «МЮ»: «Эти события будут помнить и через 50, и через 100 лет. Это станет частью фольклора и легенд. Болельщики больше не ощущают причастности к клубу»",
+    "Больше, чем джокер: Почему Эмануэль Эмега может стать главным нападающим «Челси»",
+    "Один разговор против 22 лет молчания: Гари Невилл восхитился поступком Маурисио Почеттино",
+    "«Они не понимают, о чём говорят»: Морган Роджерс вступился за Коула Палмера",
+    "«Астон Вилла» - ПСЖ: Унаи Эмери бросает вызов чемпиону Европы",
+    "Энрике, Флик, Артета, де ла Фуэнте и Фабрегас – в шорт-листе премии лучшему тренеру года от Globe Soccer Awards",
+    "Габриэл – лучший игрок матча «Тоттенхэма» с «Арсеналом» с 8.1 по Индексу ГОЛа. У Хавертца 6.5, Робертсон – лучший у «шпор» с 7.4",
+    "Роджерс о собраниях «Челси» перед 3:0 с «Ливерпулем»: «Мы смотрели друг другу в глаза и называли вещи своими именами. Мы стали требовательнее друг к другу»",
+    "Объявлены финалисты на звание лучшего футболиста 2026 года по версии Globe Soccer Awards"
   ],
   "daily": {
     "2026-12-07": [
@@ -881,9 +946,12 @@
       {
         "short": "Nevill MYu fanatlarining namoyishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/341"
+      },
+      {
+        "short": "Emega «Chelsi»ning asosiy hujumchisiga aylanishi mumkin",
+        "link": "https://t.me/premliga_uz/342"
       }
     ]
   },
-  "digest_sent": "",
-  "last_error": "2026-12-07 12:32 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": ""
 }
