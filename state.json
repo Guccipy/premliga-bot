@@ -293,7 +293,11 @@
       15064,
       15065,
       15066,
-      15067
+      15067,
+      15068,
+      15070,
+      15071,
+      15072
     ],
     "sportsru": [
       1117451981,
@@ -651,7 +655,8 @@
       6730368,
       6730398,
       6730478,
-      6730514
+      6730514,
+      6730658
     ]
   },
   "recent_titles": [
@@ -737,7 +742,7 @@
     "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida"
   ],
   "queue": [],
-  "gemini_next": 1796674494.896259,
+  "gemini_next": 1796675192.5558949,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -1125,5 +1130,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-07"
+  "digest_sent": "2026-12-07",
+  "last_error": "2026-12-07 20:16 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
