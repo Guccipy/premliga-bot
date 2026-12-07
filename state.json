@@ -264,7 +264,13 @@
       15033,
       15020,
       15036,
-      15037
+      15037,
+      15039,
+      15040,
+      15041,
+      15042,
+      15043,
+      15044
     ],
     "sportsru": [
       1117451981,
@@ -434,7 +440,11 @@
       1117460564,
       1117460618,
       1117460632,
-      1117460942
+      1117460942,
+      1117460817,
+      1117460850,
+      1117460864,
+      1117460868
     ],
     "championat": [
       6718334,
@@ -591,14 +601,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Sergey Yakirovich «Xall Siti»ning «Bornmut» bilan o‘yindagi muvaffaqiyatining taktik sirini oshkor qildi",
-    "🗣 Tomas Frank «Kristal Pelas» nima uchun yana o‘yin oxirida o‘zini yo‘qotib qo‘yganini tushuntirdi",
-    "📊 Andoni Iraolada «Chelsi»ga qarshi yettita o‘yinda faqat bitta g‘alaba bor",
-    "🎙 Frenk Lempard «Manchester Yunayted»ga qarshi o‘yin bo‘lib o‘tishiga ishonmay qo‘yganini tan oldi",
-    "🗣 Virdjil van Deyk «Chelsi»ning birinchi goli bekor qilinishi kerak edi deb hisoblaydi",
-    "📊 24 ta zarba va birorta ham gol yo‘q: Marko Roze «Bornmut»ning kutilmagan mag‘lubiyatini tushuntirdi",
-    "🗣 Daniel Farke «Lids» futbolchilari qanday qilib «Ipsvich» qopqoniga tushganini tushuntirdi",
-    "🎙 Maykl Karrikning sobiq yordamchisi murabbiylik faoliyatidagi ilk iste’fosini qanday boshdan kechirganini so‘zlab berdi",
     "🗣 Avram Gleyzer «MYu» fanatlari namoyishi haqida: «Ko‘rganlarimdan hafsalam pir bo‘ldi, lekin ularni ayblamayman, ular juda ehtirosli. Oldinga harakat qilamiz»",
     "🗣 Riise «Milan»ga qarshi YChL finallari haqida: «2007-yilda «Liverpul» 2005-yildagiga qaraganda g‘alabaga ko‘proq ishongandi»",
     "🗣 «Qachon faoliyatimni yakunlashni o‘zim hal qilaman»: Dominik Kalvert-Lyuin o‘z tanqidchilariga javob berdi",
@@ -670,10 +672,75 @@
     "🗣 Ian Rayt «Tottenxem» bilan durangdan so‘ng «Arsenal»ni yanvarda yangi futbolchi sotib olishga chaqirdi",
     "🛡 Fanat Omar Berradaning uyiga kelganidan so‘ng «Manchester Yunayted» xavfsizlik xizmati kuchaytirildi",
     "🎯 «Aston Villa» Jon Merkadoni o‘z transfer maqsadlari ro‘yxatiga kiritdi",
-    "🎯 «Everton» Destini Udodjini yanvar oyidagi transfer niyatlari ro‘yxatiga kiritdi"
+    "🎯 «Everton» Destini Udodjini yanvar oyidagi transfer niyatlari ro‘yxatiga kiritdi",
+    "🗣 Ibragim Mbaye Unai Emerining «Aston Villa»ni 0:3 hisobidan kambek qilishga ruhlantirgan so‘zlarini oshkor qildi",
+    "💣 Fil Foden yanvar oyidayoq «Manchester Siti»ni tark etishi mumkin",
+    "📊 Gabriel «Tottenxem» bilan derbida «Arsenal» rekordini takrorladi, lekin natijadan ko‘ngli tolmagan",
+    "🗣 Moxammed Kudus o‘zining ajoyib goli va «Arsenal» ustidan boy berilgan g‘alaba haqida gapirdi",
+    "🗣 Morgan «Man Siti» ishi bo‘yicha qaror haqida: «Endi nima deysan, Pep? Yolg‘onchi va firibgarlarni qoralash vaqti keldi»",
+    "🗣 «Leipzig» vingeri Nusa: «MYu» — eng buyuk klublardan biri. «Old Trafford»dagi YeChL o‘yini — bu orzu»",
+    "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
+    "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»"
   ],
-  "queue": [],
-  "gemini_next": 1796642964.6106987,
+  "queue": [
+    {
+      "title": "💣 Fil Foden yanvar oyidayoq «Manchester Siti»ni tark etishi mumkin",
+      "short": "Fil Foden yanvarda Man Sitini tark etishi mumkin",
+      "body": "«Manchester Siti» yarim himoyachisi Fil Fodenning klubdagi kelajagi so‘roq ostida qolmoqda. Insayderlar bergan ma’lumotga ko‘ra, 26 yoshli futbolchi yanvar oyidagi transfer oynasidayoq jonajon jamoasini tark etishi mumkin.\n\nEnzo Fernandes va Rayan Sherki kelgach, Fodenning asosiy tarkibdagi o‘rni zaiflashdi. U «Lids» bilan o‘yinda zaxirada qoldi, «Brentford» bilan bahsda (1:1) esa faqat 55-daqiqada maydonga tushdi. O‘yin amaliyotining yetishmasligi sababli u Angliya terma jamoasi qaydnomasidan ham tushib qoldi.\n\nEnzo Mareska ham yanvarda yetarlicha o‘ynamayotgan ba’zi futbolchilar jamoani tark etishi mumkinligini inkor etmayapti. Fodendan tashqari Rayan Ait-Nuri va Riko Lyuis ham shular jumlasidandir.",
+      "image": "https://britball.net/_nw/150/00027643.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fil_foden_mozhet_pokinut_manchester_siti_uzhe_v_janvare/2026-12-07-15042"
+    },
+    {
+      "title": "📊 Gabriel «Tottenxem» bilan derbida «Arsenal» rekordini takrorladi, lekin natijadan ko‘ngli tolmagan",
+      "short": "Gabriel rekordni takrorladi ammo ko'ngli to'lmadi",
+      "body": "«Arsenal» himoyachisi Gabriel Shimoliy London derbisida «Tottenxem»ga gol urib (1:1), klub tarixdagi himoyachilar to‘purarligi bo‘yicha rekordni takrorladi. Braziliyalik futbolchi APLdagi 22-golini urib, Loran Kosyelni bilan tenglashib oldi.\n\nDerbi 37-daqiqada Kudusning goli bilan boshlandi, 74-daqiqada esa Gabriel Deklan Raysning jarima zarbasidan uzatgan to‘pini bosh bilan darvozaga joyladi. O‘yin oxirida Pedro Porro ustun va to‘singa zarba berib, «kanonirlar»ni mag‘lubiyatdan saqlab qoldi.\n\nGabriel gol urganidan faxrlanishini, lekin g‘alaba qozona olmaganlaridan biroz hafsalasi pir bo‘lganini aytdi. U Raysning ajoyib uzatmasi uchun minnatdorchilik bildirdi va kelajakda klub tarixiga kirishda davom etmoqchi ekanini ta’kidladi.",
+      "image": "https://britball.net/_nw/150/47177029.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/gabriehl_povtoril_rekord_arsenala_v_derbi_s_tottenkhehmom_no_ostalsja_nedovolen/2026-12-07-15043"
+    },
+    {
+      "title": "🗣 Moxammed Kudus o‘zining ajoyib goli va «Arsenal» ustidan boy berilgan g‘alaba haqida gapirdi",
+      "short": "Kudus ajoyib goli va boy berilgan g'alaba haqida",
+      "body": "«Tottenxem» vingeri Moxammed Kudus Shimoliy London derbisida «Arsenal» bilan 1:1 hisobidagi durangdan so‘ng jamoasi g‘alabaga loyiq bo‘lganini aytdi. Ganaylik futbolchi 37-daqiqada Endryu Robertsonning uzatmasidan so‘ng akrobatik uslubda supergol muallifiga aylandi.\n\nUshbu gol Kudus uchun mavsumdagisi birinchisi bo‘ldi, Robertson esa APLdagi 64-assistini qayd etib, himoyachilar orasida Trent Aleksander-Arnoldga yetib oldi. 74-daqiqada Gabriel hisobni tenglashtirdi, bahs oxirida esa Pedro Porro ustun va to‘singa zarba berdi.\n\nO‘yindan so‘ng Kudus jamoa ko‘proq narsaga loyiq bo‘lganini va o‘z goli instinktiv ravishda yuz berganini ta’kidladi. Shuningdek, u sherigi Dominik Solankenning ulkan mehnatini alohida e’tirof etdi.",
+      "image": "https://britball.net/_nw/150/76531153.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/mokhammed_kudus_rasskazal_o_svojom_gole_shedevre_i_upushhennoj_pobede_nad_arsenalom/2026-12-07-15044"
+    },
+    {
+      "title": "🗣 Morgan «Man Siti» ishi bo‘yicha qaror haqida: «Endi nima deysan, Pep? Yolg‘onchi va firibgarlarni qoralash vaqti keldi»",
+      "short": "Morgan Gvardiolani firibgarlarni qoralashga chaqirdi",
+      "body": "Taniqli teleboshlovchi va «Arsenal» muxlisi Pirs Morgan «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha 958 sahifali qaror matni e’lon qilingach, Pep Gvardiolaga murojaat qildi.\n\nSentyabr oyida Pep klub atrofidagi voqealarga munosabat bildirib, har doim jamoa, egalari, futbolchilar va fanatlar tomonida bo‘lishini hamda birga kurashishini aytgan edi.\n\nPirs Morgan esa ijtimoiy tarmoqda shunday deb yozdi: «Endi nima deysan, Pep? Sen ishlagan yolg‘onchi va firibgarlarni qoralash vaqti keldi — aks holda ismingga umrbod dog‘ tushirasan».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/081/7/share/e76c8b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460817-morgan-o-tekste-resheniya-po-delu-man-siti-chto-skazhesh-teper-pep-pri.html"
+    },
+    {
+      "title": "🗣 «Leipzig» vingeri Nusa: «MYu» — eng buyuk klublardan biri. «Old Trafford»dagi YeChL o‘yini — bu orzu»",
+      "short": "Nusa YeChLdagi MYu bilan o'yin haqida gapirdi",
+      "body": "«Leipzig» vingeri Antonio Nusa 8-dekabr kuni Chempionlar ligasi guruh bosqichida «Manchester Yunayted»ga qarshi bo‘lib o‘tadigan o‘yin haqida o‘z fikrlari bilan o‘rtoqlashdi.\n\nU «Old Trafford» kabi ulkan stadionda o‘ynash va YeChL muhitidan bahramand bo‘lish barcha futbolchilar uchun orzu ekanini ta’kidladi.\n\nNusa «MYu»da muammolar borligini tan olsada, ularni hamon dunyoning eng katta klublaridan biri deb hisoblaydi va raqib o‘yinga yuqori ishonch bilan yetib kelishiga tayyorlanayotganini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/085/0/share/8d931f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460850-vinger-lejpcziga-nusa-myu-ostaetsya-myu-eto-odin-iz-krupnejshix-klubov.html"
+    },
+    {
+      "title": "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
+      "short": "Globe Soccer Awards nomzodlari e'lon qilindi",
+      "body": "Globe Soccer Awards tashkiloti 2026-yilning eng yaxshi futbolchisi sovrini uchun da’vogarlar short-listini e’lon qildi.\n\nFinalchilar qatoridan Usmon Dembele, Ashraf Hakimi, Xvicha Kvaratsxeliya, Vitinya (hammasi — PSJ), Jud Bellingem, Kilian Mbappe (ikkisi — «Real»), Pau Kubarsi, Lamine Yamal, Rodri (hammasi — «Barselona»), Bukayo Saka («Arsenal»), Erling Xoland («Man Siti»), Garri Keyn, Maykl Olise (ikkisi — «Bavariya») va Lionel Messi («Inter Mayami») joy oldi.\n\nO‘tgan yili ushbu mukofotni Usmon Dembele qo‘lga kiritgan edi. G‘oliblarni taqdirlash marosimi 2026-yil 28-dekabr kuni bo‘lib o‘tadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/086/4/share/27d9bc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460864-messi-kejn-yamal-mbappe-xvicha-xolandbellingem-olise-v-short-liste-pre.html"
+    },
+    {
+      "title": "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»",
+      "short": "Nevill MYu fanatlarining namoyishi haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq futbolchisi Gari Nevill klub muxlislarining norozilik namoyishlariga munosabat bildirdi. «Koventri»ga qarshi o‘yindan oldin fanatlar jamoa avtobusini to‘sib qo‘ygani sababli uchrashuv 1,5 soatga kechikib boshlangan edi.\n\nNevillning ta’kidlashicha, agar muxlislar jamoa avtobusini to‘sib qo‘yish darajasiga yetgan bo‘lsa, klub egalari vaziyat ustida jiddiy o‘ylab ko‘rishlari kerak. Fanatlar o‘zlarini klubga daxldor his qilmay qo‘ygani uchun ham shunday keskin choraga qo‘l urishgan.\n\nNevill bu voqea 50-100 yildan keyin ham futbol klubi tarixidagi muhim va afsonaviy lahza sifatida eslanishini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/086/8/share/a394c9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117460868-nevill-o-proteste-fanatov-myu-eti-sobytiya-budut-pomnit-i-cherez-50-i-.html"
+    }
+  ],
+  "gemini_next": 1796645550.2384982,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -714,7 +781,15 @@
     "Иан Райт призвал «Арсенал» подписать игрока в январе после ничьей с «Тоттенхэмом»",
     "Служба безопасности «Манчестер Юнайтед» усилена после визита фаната к Омару Берраде",
     "«Астон Вилла» включила Джона Меркадо в список трансферных целей",
-    "«Эвертон» включил Дестини Удоджи в список трансферных целей на январь"
+    "«Эвертон» включил Дестини Удоджи в список трансферных целей на январь",
+    "Ибрагим Мбайе раскрыл слова Унаи Эмери, вдохновившие «Астон Виллу» на камбэк с 0:3",
+    "Фил Фоден может покинуть «Манчестер Сити» уже в январе",
+    "Габриэль повторил рекорд «Арсенала» в дерби с «Тоттенхэмом», но остался недоволен",
+    "Мохаммед Кудус рассказал о своём голе-шедевре и упущенной победе над «Арсеналом»",
+    "Морган о тексте решения по делу «Ман Сити»: «Что скажешь теперь, Пеп? Пришло время осудить лжецов и мошенников, на которых ты работал, – иначе навсегда запятнаешь себя»",
+    "Вингер «Лейпцига» Нуса: «МЮ» остается «МЮ» – это один из крупнейших клубов. Готовлюсь к тому, что они будут на пике уверенности. Матч ЛЧ на «Олд Траффорд» – это мечта»",
+    "Месси, Кейн, Ямаль, Мбаппе, Хвича, Холанд, Беллингем, Олисе – в шорт-листе премии лучшему игроку года от Globe Soccer Awards",
+    "Невилл о протесте фанатов «МЮ»: «Эти события будут помнить и через 50, и через 100 лет. Это станет частью фольклора и легенд. Болельщики больше не ощущают причастности к клубу»"
   ],
   "daily": {
     "2026-12-07": [
@@ -829,9 +904,12 @@
       {
         "short": "Everton Udodjini niyat qilmoqda",
         "link": "https://t.me/premliga_uz/333"
+      },
+      {
+        "short": "Mbaye Emerining kambek haqidagi so'zlarini aytdi",
+        "link": "https://t.me/premliga_uz/334"
       }
     ]
   },
-  "digest_sent": "",
-  "last_error": "2026-12-07 11:19 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": ""
 }
