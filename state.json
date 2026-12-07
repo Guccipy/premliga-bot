@@ -259,7 +259,9 @@
       15028,
       15029,
       15030,
-      15031
+      15031,
+      15032,
+      15033
     ],
     "sportsru": [
       1117451981,
@@ -667,7 +669,7 @@
     "🎯 «Everton» Destini Udodjini yanvar oyidagi transfer niyatlari ro‘yxatiga kiritdi"
   ],
   "queue": [],
-  "gemini_next": 1796639190.875637,
+  "gemini_next": 1796640197.1088839,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -827,5 +829,5 @@
     ]
   },
   "digest_sent": "",
-  "last_error": "2026-12-07 10:16 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-07 10:33 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
