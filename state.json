@@ -694,14 +694,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Ular nima haqida gapirayotganini tushunishmaydi»: Morgan Rodjers Kol Palmerni himoya qildi",
-      "short": "Rodjers Palmerni tanqidlardan himoya qildi",
-      "body": "«Chelsi» yarim himoyachisi Morgan Rodjers Kol Palmerga nisbatan bildirilayotgan tanqidlarga keskin javob berdi. Angliyalik futbolchining hisoblashicha, gollar va assistlarning yo‘qligi jamoadoshining Xabi Alonso jamoasiga qo‘shayotgan real hissasini aks ettirmaydi.\n\nPalmer so‘nggi 11 ta o‘yinda bor-yo‘g‘i bitta gol urdi. Rodjersning ta’kidlashicha, tanqid qilayotganlar o‘yinni to‘liq 90 daqiqa tomosha qilishlari kerak, chunki Kol baribir maydon markazini bog‘lab turibdi va raqiblarga katta muammolar tug‘dirmoqda.\n\n«Har bir futbolchida pasayish davri bo‘ladi, lekin bu u o‘z ishini bajarmayapti degani emas», — dedi Rodjers.",
-      "image": "https://britball.net/_nw/150/85454358.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/oni_ne_ponimajut_o_chjom_govorjat_morgan_rodzhers_vstupilsja_za_koula_palmera/2026-12-07-15047"
-    },
-    {
       "title": "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
       "short": "Emeri PSJga qarshi o'yin haqida",
       "body": "«Aston Villa» Chempionlar ligasining umumiylashgan bosqichi 6-turida amaldagi g‘olib PSJni qabul qiladi. Unai Emeri shogirdlari 2025-yilning aprel oyida «Villa Park»da parijliklarni mag‘lub etishgan edi.\n\nFransiya klubi 5 turda 13 ochko jamg‘arib, umumiy jadvalda 2-o‘rinni egallab turibdi. Birmingemliklar esa YeChLdagi oxirgi ikki o‘yinda «Barselona» (0:3) va «Galatasaroy»ga (0:1) imkoniyatni boy berishdi.\n\nO‘yin 8-dekabr kuni «Villa Park» stadionida bo‘lib o‘tadi. Uchrashuv Toshkent vaqti bilan ertasi kuni soat 01:00 da start oladi.",
@@ -946,6 +938,10 @@
       {
         "short": "Nevill Pochettinoning harakatiga tan berdi",
         "link": "https://t.me/premliga_uz/343"
+      },
+      {
+        "short": "Rodjers Palmerni tanqidlardan himoya qildi",
+        "link": "https://t.me/premliga_uz/344"
       }
     ]
   },
