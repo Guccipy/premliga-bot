@@ -730,14 +730,6 @@
   ],
   "queue": [
     {
-      "title": "👔 Favoritlar uchun noqulay: Alvaro Arbeloa «Fulxem» xarakterini qanday o‘zgartirmoqda",
-      "short": "Arbeloa Fulxemni o'zgartirmoqda",
-      "body": "«Fulxem» turnir jadvalida murakkab vaziyatda bo‘lishiga qaramay, mehmonda ochko jamg‘arishda davom etmoqda. Alvaro Arbeloa jamoasi safarda ketma-ket 5 ta o‘yindan beri mag‘lub bo‘lmayapti.\n\nUshbu seriya davomida «Fulxem» «Koventri»ni mag‘lub etdi hamda «Manchester Siti», «Aston Villa», «Tottenxem» va «Everton» bilan durang o‘ynadi. Jamoa mehmondagi 15 ochkodan 7 tasini qo‘lga kiritdi.\n\n«Tottenxem» bilan 1:1 hisobidagi o‘yinda raqib to‘pga 57% egalik qilib, 12 ta zarba bergan bo‘lsa-da, kutilgan gollar (xG) bo‘yicha ustunlik «Fulxem» tomonda bo‘ldi — 0,85 ga qarshi 0,49. Arbeloa jamoada hali barqarorlikka erishishi kerak, ammo ularning o‘yini allaqachon e’tiborga loyiq.",
-      "image": "https://britball.net/_nw/150/56613282.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/neudobnyj_dlja_favoritov_kak_alvaro_arbeloa_menjaet_kharakter_fulkhehma/2026-12-07-15063"
-    },
-    {
       "title": "🚌 «MYu» «RB Leypsig» bilan o‘yinga odatdagidek boradi — Pochettino",
       "short": "MYu stadionga odatdagidek boradi",
       "body": "«Manchester Yunayted» Chempionlar ligasidagi «RB Leypsig»ga qarshi o‘yin oldidan «Old Trafford»ga odatdagidek yo‘l oladi. Bu haqida jamoa bosh murabbiyi Maurisio Pochettino ma’lum qildi.\n\nEslatib o‘tamiz, avvalroq «MYu» muxlislari APLdagi «Koventri»ga qarshi o‘yin (3:1) oldidan bazada jamoa avtobusini to‘sib qo‘ygani sababli uchrashuv 1,5 soatga kechiktirilgan edi.\n\n«Yo‘q, biz rejamizga amal qilamiz va hammasi yaxshi bo‘lishiga, o‘yinga o‘z vaqtida yetib borishimizga umid qilamiz. Xavfsizlik xizmati bilan aloqadamiz va hozircha hech narsani o‘zgartirmaymiz», — dedi Pochettino. O‘yin 8-dekabr kuni Toshkent vaqti bilan 01:00 da (ertasi kuni) boshlanadi.",
@@ -1089,6 +1081,10 @@
       {
         "short": "Arsenal va Real Madrid bahsi",
         "link": "https://t.me/premliga_uz/366"
+      },
+      {
+        "short": "Arbeloa Fulxemni o'zgartirmoqda",
+        "link": "https://t.me/premliga_uz/367"
       }
     ]
   },
