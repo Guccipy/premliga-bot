@@ -730,14 +730,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Arsenal» — «Real Madrid»: Joze Mourinyu revansh uchun Londonga qaytmoqda",
-      "short": "Arsenal va Real Madrid bahsi",
-      "body": "Chempionlar ligasi umumiy bosqichining kutilgan o‘yinlaridan birida «Arsenal» va «Real Madrid» to‘qnash keladi. Joze Mourinyuning Londonga qaytishi uchrashuvga alohida qiziqish bag‘ishlamoqda.\n\nMadrid klubi 5 turda maksimal 15 ochko jamg‘arib, jadvalda peshqadamlik qilmoqda. «Arsenal» esa 11 ochko bilan 7-o‘rinda bormoqda. O‘tgan turda ispaniyaliklar PSVni 5:1 hisobida tor-mor etgan bo‘lsa, Mikel Arteta jamoasi «Borussiya Dortmund» bilan durang o‘ynadi (1:1).\n\nJamoalarning so‘nggi bahsi 2024/25-yilgi mavsum YeChL chorak finalida o‘tgan bo‘lib, unda «Arsenal» 3:0 va 2:1 hisoblarida zafar quchgandi. O‘yin 9-dekabr kuni Toshkent vaqti bilan 01:00 da (ertasi kuni) boshlanadi.",
-      "image": "https://britball.net/_nw/150/43076799.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_real_madrid_zhoze_mourinju_vozvrashhaetsja_v_london_za_revanshem/2026-12-07-15062"
-    },
-    {
       "title": "👔 Favoritlar uchun noqulay: Alvaro Arbeloa «Fulxem» xarakterini qanday o‘zgartirmoqda",
       "short": "Arbeloa Fulxemni o'zgartirmoqda",
       "body": "«Fulxem» turnir jadvalida murakkab vaziyatda bo‘lishiga qaramay, mehmonda ochko jamg‘arishda davom etmoqda. Alvaro Arbeloa jamoasi safarda ketma-ket 5 ta o‘yindan beri mag‘lub bo‘lmayapti.\n\nUshbu seriya davomida «Fulxem» «Koventri»ni mag‘lub etdi hamda «Manchester Siti», «Aston Villa», «Tottenxem» va «Everton» bilan durang o‘ynadi. Jamoa mehmondagi 15 ochkodan 7 tasini qo‘lga kiritdi.\n\n«Tottenxem» bilan 1:1 hisobidagi o‘yinda raqib to‘pga 57% egalik qilib, 12 ta zarba bergan bo‘lsa-da, kutilgan gollar (xG) bo‘yicha ustunlik «Fulxem» tomonda bo‘ldi — 0,85 ga qarshi 0,49. Arbeloa jamoada hali barqarorlikka erishishi kerak, ammo ularning o‘yini allaqachon e’tiborga loyiq.",
@@ -1093,6 +1085,10 @@
       {
         "short": "Barselona va Man Siti bahsi",
         "link": "https://t.me/premliga_uz/365"
+      },
+      {
+        "short": "Arsenal va Real Madrid bahsi",
+        "link": "https://t.me/premliga_uz/366"
       }
     ]
   },
