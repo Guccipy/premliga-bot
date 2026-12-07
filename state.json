@@ -730,14 +730,6 @@
   ],
   "queue": [
     {
-      "title": "🚌 «MYu» «RB Leypsig» bilan o‘yinga odatdagidek boradi — Pochettino",
-      "short": "MYu stadionga odatdagidek boradi",
-      "body": "«Manchester Yunayted» Chempionlar ligasidagi «RB Leypsig»ga qarshi o‘yin oldidan «Old Trafford»ga odatdagidek yo‘l oladi. Bu haqida jamoa bosh murabbiyi Maurisio Pochettino ma’lum qildi.\n\nEslatib o‘tamiz, avvalroq «MYu» muxlislari APLdagi «Koventri»ga qarshi o‘yin (3:1) oldidan bazada jamoa avtobusini to‘sib qo‘ygani sababli uchrashuv 1,5 soatga kechiktirilgan edi.\n\n«Yo‘q, biz rejamizga amal qilamiz va hammasi yaxshi bo‘lishiga, o‘yinga o‘z vaqtida yetib borishimizga umid qilamiz. Xavfsizlik xizmati bilan aloqadamiz va hozircha hech narsani o‘zgartirmaymiz», — dedi Pochettino. O‘yin 8-dekabr kuni Toshkent vaqti bilan 01:00 da (ertasi kuni) boshlanadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/123/2/share/21f9f8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461232-myu-budet-dobiratsya-do-old-trafford-na-match-s-lejpczigom-kak-obychno.html"
-    },
-    {
       "title": "🗣 Peti Pasga «MYu»ga o‘tmaslikni maslahat berdi: «Bu karyera uchun katta tavakkalchilik»",
       "short": "Peti Pasni MYuga o'tmaslikka chaqirdi",
       "body": "«Chelsi»ning sobiq futbolchisi Emmanuel Peti Niko Pasga «Manchester Yunayted»ga o‘tish qarorini qabul qilishdan oldin yaxshilab o‘ylab ko‘rishni maslahat berdi.\n\n«Har qanday futbolchi qayerdadir porlab qolsa, «MYu» darhol uni sotib olmoqchi bo‘ladi. «Chelsi»da ham xuddi shunday. Lekin ularga aniq qarash kerak! Niko Pas — ajoyib futbolchi, ammo «MYu» hozir u uchun mos muhit emas deb o‘ylayman. Bu karyera uchun katta tavakkalchilik bo‘ladi», — dedi Peti.\n\nPeti «Komo»da Fabregas qo‘l ostida Pas yaxshi rivojlanayotganini ta’kidlab, «MYu» endi avvalgi mavqeiga ega emasligini qo‘shimcha qildi.",
@@ -1085,6 +1077,10 @@
       {
         "short": "Arbeloa Fulxemni o'zgartirmoqda",
         "link": "https://t.me/premliga_uz/367"
+      },
+      {
+        "short": "MYu stadionga odatdagidek boradi",
+        "link": "https://t.me/premliga_uz/368"
       }
     ]
   },
