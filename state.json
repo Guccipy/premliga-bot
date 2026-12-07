@@ -713,16 +713,7 @@
     "🗣 Xansi Flik: «Xoland — jismoniy holat bo‘yicha eng yaxshilardan biri, lekin «Barsa» uni to‘xtatishga qodir»",
     "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi"
   ],
-  "queue": [
-    {
-      "title": "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi",
-      "short": "Man Siti rahbarlari tekshirilmoqda",
-      "body": "Angliya mustaqil futbol regulyatori (IFR) moliyaviy qoidabuzarliklar bo‘yicha «Manchester Siti» rasmiylariga nisbatan tekshiruv boshladi.\n\nJurnalist Rob Xarrisning xabar berishicha, tekshiruvlar mustaqil komissiya xulosalariga ko‘ra klubning moliyaviy nayranglariga aloqador bo‘lgan rahbarlarga nisbatan o‘tkazilmoqda. Regulyator komissiyaning 958 sahifali qarorini batafsil o‘rganib chiqdi.\n\nIFR vakilining bayonotida aytilishicha, qaror matni ba’zi shaxslarning regulyator mezonlariga mos kelishi bo‘yicha xavotirlarga asos beradi. Shuning uchun Futbol boshqaruvi to‘g‘risidagi qonunga muvofiq, ularning munosibligi rasman baholanmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/105/9/share/42e077_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461059-nezavisimyj-futbolnyj-regulyator-anglii-nachal-proverku-prigodnosti-ru.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796655451.8837245,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1007,6 +998,10 @@
       {
         "short": "Flik Xolandni to'xtatishga ishonmoqda",
         "link": "https://t.me/premliga_uz/357"
+      },
+      {
+        "short": "Man Siti rahbarlari tekshirilmoqda",
+        "link": "https://t.me/premliga_uz/358"
       }
     ]
   },
