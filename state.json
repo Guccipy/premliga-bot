@@ -598,7 +598,8 @@
       6729492,
       6729662,
       6729686,
-      6730124
+      6730124,
+      6730150
     ]
   },
   "recent_titles": [
@@ -684,7 +685,7 @@
     "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»"
   ],
   "queue": [],
-  "gemini_next": 1796646600.3099146,
+  "gemini_next": 1796647332.2429163,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -884,5 +885,5 @@
     ]
   },
   "digest_sent": "",
-  "last_error": "2026-12-07 12:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-07 12:32 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
