@@ -722,14 +722,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Maresca «Siti» ishi haqida: «Klub rahbariyatidagi barchaga ishonaman. Hozir eng muhimi — «Barsa»ga qarshi o‘yin»",
-      "short": "Maresca Siti ishi va Barsa haqida",
-      "body": "«Manchester Siti» bosh murabbiyi Enso Maresca klubning moliyaviy qoidabuzarliklari bo‘yicha ishi haqida fikr bildirdi. Kecha APL mustaqil komissiyaning 958 sahifali qarorini e’lon qilgan edi.\n\nMaresca klub rahbariyatidagi barcha insonlarga to‘liq ishonishi sababli «Man Siti»ga kelganini va bu borada hech narsa o‘zgarmaganini aytdi. Shuningdek, u barcha shov-shuvlarga qaramay, jamoa bor e’tiborini Chempionlar ligasidagi «Barselona»ga qarshi muhim o‘yinga qaratganini ta’kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/109/5/share/da98f9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461095-mareska-o-dele-siti-ya-doveryayu-vsem-v-rukovodstve-kluba-slozhno-pros.html"
-    },
-    {
       "title": "🗣 Maresca Xoland va «Barsa» haqida: «U dunyodagi eng yaxshi hujumchi, Erling «Man Siti»da qolganidan baxtiyor»",
       "short": "Maresca Xolandning kelajagi haqida gapirdi",
       "body": "«Manchester Siti» bosh murabbiyi Enso Maresca «Barselona»ning Erling Xolandga bo‘lgan qiziqishi haqidagi savolga javob berdi. Ertaga jamoalar Chempionlar ligasi 6-turida to‘qnash kelishadi.\n\nMarescaning fikricha, har qanday klub egasi yoki fanati Xolandni o‘z jamoasida ko‘rishni xohlaydi, chunki u dunyodagi eng yaxshi hujumchidir. Murabbiy 26 yoshli hujumchi «Man Siti»da qolayotganidan juda xursand ekanini va jamoa ham undan mamnunligini qo‘shimcha qildi.",
@@ -1053,6 +1045,10 @@
       {
         "short": "Angliya Millatlar ligasiga mezbonlik qilishi mumkin",
         "link": "https://t.me/premliga_uz/361"
+      },
+      {
+        "short": "Maresca Siti ishi va Barsa haqida",
+        "link": "https://t.me/premliga_uz/362"
       }
     ]
   },
