@@ -703,16 +703,7 @@
     "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
     "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs"
   ],
-  "queue": [
-    {
-      "title": "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs",
-      "short": "Saudiyaliklar MYuni sotib olmoqchi",
-      "body": "Jurnalist Ben Djeykobsning xabar berishicha, o‘tgan oyda Saudiya Arabistonidan kelgan xususiy investorlar konsorsiumi \"Manchester Yunayted\" aksiyalarini sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazgan.\n\nKelajakda ushbu bitimga Saudiya Arabistoni davlati ham to‘g‘ridan-to‘g‘ri moliyaviy bo‘lmagan yordam ko‘rsatishi mumkin. Shuningdek, BAA va Bahrayn investorlari ham klubga qiziqish bildirgan.\n\nGlazeyrlar oilasi \"Manchester Yunayted\"ni sotishdan taxminan 8 milliard dollar ishlab olishni rejalashtirmoqda. Avvalroq Glazeyrlarga \"Al-Ittixod\" aksiyalarini sotib olish taklif qilingan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/100/3/share/fd34c6_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461003-investory-iz-saudovskoj-aravii-proveli-predvaritelnye-peregovory-o-pok.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796652720.9053254,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -969,6 +960,10 @@
       {
         "short": "Liverpul Bezos konsorsiumidan rozilik oldi",
         "link": "https://t.me/premliga_uz/352"
+      },
+      {
+        "short": "Saudiyaliklar MYuni sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/353"
       }
     ]
   },
