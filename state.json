@@ -748,7 +748,7 @@
     "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»"
   ],
   "queue": [],
-  "gemini_next": 1796686555.0320153,
+  "gemini_next": 1796690445.2591386,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -1165,5 +1165,5 @@
     ]
   },
   "digest_sent": "2026-12-07",
-  "last_error": "2026-12-07 23:25 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-07 23:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
