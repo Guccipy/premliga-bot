@@ -749,14 +749,6 @@
   ],
   "queue": [
     {
-      "title": "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
-      "short": "Mareska «Siti»ni tark eta olmaydi",
-      "body": "«Manchestr Siti» bosh murabbiyi Enso Mareska klubga APL moliyaviy qoidalarini buzgani uchun sanksiyalar topshirilgan taqdirda ham shartnomasini bekor qila olmaydi. The Telegraph nashrining xabar berishicha, uning kelishuvida bunday holatlar ko‘zda tutilmagan.\n\nMareskaning mehnat shartnomasida ochkolarni olib tashlash yoki jamoani Premer-ligadan chetlatish kabi ssenariylar yuz berganda klubni tark etishga ruxsat beruvchi bandlar yo‘q. Mutaxassis iyun oyida «Siti» bilan uch yillik shartnoma imzolagan edi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/m/i/mareska-ne-smozhet-pokinut-man-siti-v-sluchae-nalozheniya-sankcij-na-klub-the-telegraph_17966732091641912827.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730768-mareska-ne-smozhet-pokinut-man-siti-v-sluchae-nalozheniya-sankcij-na-klub-the-telegraph.html"
-    },
-    {
       "title": "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»",
       "short": "Martines «Villa»ning taklifini rad etdi",
       "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines yozgi transfer oynasida nima uchun «Aston Villa»ni tark etishga qaror qilganini tushuntirib berdi. U Birmingem klubida bir xillikdan charchaganini va qulaylik zonasida qolib ketganini ta'kidladi.\n\nMartinesning so‘zlariga ko‘ra, klub unga qolishi uchun ko‘proq maosh va uzoqroq muddatli shartnoma taklif qilgan, biroq u buni rad etgan. Darvozabon boshqa jamoaga yordam berishni hamda futbolchi sifatida o‘sishda davom etishni istaganini bildirdi.",
@@ -1170,6 +1162,10 @@
       {
         "short": "Dalot vaziyat yaratishda APLda tengsiz",
         "link": "https://t.me/premliga_uz/384"
+      },
+      {
+        "short": "Mareska «Siti»ni tark eta olmaydi",
+        "link": "https://t.me/premliga_uz/385"
       }
     ]
   },
