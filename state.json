@@ -747,16 +747,7 @@
     "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
     "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»",
-      "short": "Martines «Villa»ning taklifini rad etdi",
-      "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines yozgi transfer oynasida nima uchun «Aston Villa»ni tark etishga qaror qilganini tushuntirib berdi. U Birmingem klubida bir xillikdan charchaganini va qulaylik zonasida qolib ketganini ta'kidladi.\n\nMartinesning so‘zlariga ko‘ra, klub unga qolishi uchun ko‘proq maosh va uzoqroq muddatli shartnoma taklif qilgan, biroq u buni rad etgan. Darvozabon boshqa jamoaga yordam berishni hamda futbolchi sifatida o‘sishda davom etishni istaganini bildirdi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/a/f/emiliano-martines-v-aston-ville-predlagali-bolshe-deneg-no-ya-otkazalsya_17966763011229908363.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730806-emiliano-martines-v-aston-ville-predlagali-bolshe-deneg-no-ya-otkazalsya.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796678857.9629319,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1166,6 +1157,10 @@
       {
         "short": "Mareska «Siti»ni tark eta olmaydi",
         "link": "https://t.me/premliga_uz/385"
+      },
+      {
+        "short": "Martines «Villa»ning taklifini rad etdi",
+        "link": "https://t.me/premliga_uz/386"
       }
     ]
   },
