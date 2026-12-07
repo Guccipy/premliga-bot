@@ -738,14 +738,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
-      "short": "Xoland Brentford bilan durang haqida gapirdi",
-      "body": "«Manchestr Siti» hujumchisi Erling Xoland APL 14-turida «Brentford»ga qarshi kechgan mehmondagi o‘yinda (1:1) qo‘ldan boy berilgan g‘alabaga munosabat bildirdi.\n\n«So‘nggi daqiqalardagi alamli ochko yo‘qotilishi, ammo biz birgalikda oldinga harakat qilishda davom etamiz. Kecha bizni qo‘llab-quvvatlash uchun kelgan barchaga rahmat», — deb yozdi Xoland X ijtimoiy tarmog‘idagi sahifasida.\n\nUshbu bahsda norvegiyalik hujumchi 45-daqiqada penaltini aniq amalga oshirib, joriy mavsumdagi 12-golini urgan edi. Biroq 88-daqiqada mezbonlar Igor Tyagoning goli evaziga durangni ta'minladi. 14 turdan so‘ng «Siti» 27 ochko bilan 2-o‘rinda bormoqda.",
-      "image": "https://img.championat.com/s/1200x630/news/big/a/u/holand-o-nichej-manchester-siti-s-brentfordom-obidnaya-osechka-v-koncovke_17966586151199638473.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730398-holand-o-nichej-manchester-siti-s-brentfordom-obidnaya-osechka-v-koncovke.html"
-    },
-    {
       "title": "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida",
       "short": "Globe Soccer Awards yil klubi nomzodlarini e'lon qildi",
       "body": "Globe Soccer Awards marosimi tashkilotchilari X ijtimoiy tarmog‘ida yilning eng yaxshi klubi nomiga nomzodlarni e’lon qildi.\n\nRo‘yxatga «Al-Ahli» (Saudiya Arabistoni), «Flamengo» (Braziliya), «Barselona» (Ispaniya), «Arsenal» (Angliya), PSJ (Fransiya) va «Bavariya» (Germaniya) jamoalari kiritildi.\n\nMukofotlash marosimi joriy yilning 28-dekabr kuni Dubayda bo‘lib o‘tadi. Ushbu nominatorlikda rekordchi «Real Madrid» hisoblanib, u besh marta yilning eng yaxshi klubi deb topilgan.",
@@ -1131,6 +1123,10 @@
       {
         "short": "FA Kubogi 3-raund qur'asi tashlandi",
         "link": "https://t.me/premliga_uz/379"
+      },
+      {
+        "short": "Xoland Brentford bilan durang haqida gapirdi",
+        "link": "https://t.me/premliga_uz/380"
       }
     ]
   },
