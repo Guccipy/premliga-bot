@@ -684,14 +684,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Leipzig» vingeri Nusa: «MYu» — eng buyuk klublardan biri. «Old Trafford»dagi YeChL o‘yini — bu orzu»",
-      "short": "Nusa YeChLdagi MYu bilan o'yin haqida gapirdi",
-      "body": "«Leipzig» vingeri Antonio Nusa 8-dekabr kuni Chempionlar ligasi guruh bosqichida «Manchester Yunayted»ga qarshi bo‘lib o‘tadigan o‘yin haqida o‘z fikrlari bilan o‘rtoqlashdi.\n\nU «Old Trafford» kabi ulkan stadionda o‘ynash va YeChL muhitidan bahramand bo‘lish barcha futbolchilar uchun orzu ekanini ta’kidladi.\n\nNusa «MYu»da muammolar borligini tan olsada, ularni hamon dunyoning eng katta klublaridan biri deb hisoblaydi va raqib o‘yinga yuqori ishonch bilan yetib kelishiga tayyorlanayotganini aytdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/085/0/share/8d931f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460850-vinger-lejpcziga-nusa-myu-ostaetsya-myu-eto-odin-iz-krupnejshix-klubov.html"
-    },
-    {
       "title": "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
       "short": "Globe Soccer Awards nomzodlari e'lon qilindi",
       "body": "Globe Soccer Awards tashkiloti 2026-yilning eng yaxshi futbolchisi sovrini uchun da’vogarlar short-listini e’lon qildi.\n\nFinalchilar qatoridan Usmon Dembele, Ashraf Hakimi, Xvicha Kvaratsxeliya, Vitinya (hammasi — PSJ), Jud Bellingem, Kilian Mbappe (ikkisi — «Real»), Pau Kubarsi, Lamine Yamal, Rodri (hammasi — «Barselona»), Bukayo Saka («Arsenal»), Erling Xoland («Man Siti»), Garri Keyn, Maykl Olise (ikkisi — «Bavariya») va Lionel Messi («Inter Mayami») joy oldi.\n\nO‘tgan yili ushbu mukofotni Usmon Dembele qo‘lga kiritgan edi. G‘oliblarni taqdirlash marosimi 2026-yil 28-dekabr kuni bo‘lib o‘tadi.",
@@ -892,6 +884,10 @@
       {
         "short": "Morgan Gvardiolani firibgarlarni qoralashga chaqirdi",
         "link": "https://t.me/premliga_uz/338"
+      },
+      {
+        "short": "Nusa YeChLdagi MYu bilan o'yin haqida gapirdi",
+        "link": "https://t.me/premliga_uz/339"
       }
     ]
   },
