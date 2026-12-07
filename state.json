@@ -694,14 +694,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
-      "short": "Emeri PSJga qarshi o'yin haqida",
-      "body": "«Aston Villa» Chempionlar ligasining umumiylashgan bosqichi 6-turida amaldagi g‘olib PSJni qabul qiladi. Unai Emeri shogirdlari 2025-yilning aprel oyida «Villa Park»da parijliklarni mag‘lub etishgan edi.\n\nFransiya klubi 5 turda 13 ochko jamg‘arib, umumiy jadvalda 2-o‘rinni egallab turibdi. Birmingemliklar esa YeChLdagi oxirgi ikki o‘yinda «Barselona» (0:3) va «Galatasaroy»ga (0:1) imkoniyatni boy berishdi.\n\nO‘yin 8-dekabr kuni «Villa Park» stadionida bo‘lib o‘tadi. Uchrashuv Toshkent vaqti bilan ertasi kuni soat 01:00 da start oladi.",
-      "image": "https://britball.net/_nw/150/81103228.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/aston_villa_pszh_unai_ehmeri_brosaet_vyzov_chempionu_evropy/2026-12-07-15048"
-    },
-    {
       "title": "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
       "short": "Globe Soccer Awards yil murabbiyi nomzodlari",
       "body": "Globe Soccer Awards 2026-yilning eng yaxshi murabbiyi sovrini uchun da’vogarlar short-listini e’lon qildi.\n\nFinalchilar ro‘yxatidan Mikel Arteta («Arsenal»), Kristian Kivu («Inter»), Luis Enrike («PSJ»), Fransesk Fabregas («Komo»), Xansi Flik («Barselona»), Luis de la Fuente (Ispaniya terma jamoasi), Vensan Kompani («Bavariya») va Pere Romeu («Barselona» ayollar jamoasi) o‘rin oldi.\n\nMukofotlash marosimi 28-dekabr kuni bo‘lib o‘tadi. O‘tgan yili ushbu sovringa Luis Enrike loyiq ko‘rilgan edi.",
@@ -942,6 +934,10 @@
       {
         "short": "Rodjers Palmerni tanqidlardan himoya qildi",
         "link": "https://t.me/premliga_uz/344"
+      },
+      {
+        "short": "Emeri PSJga qarshi o'yin haqida",
+        "link": "https://t.me/premliga_uz/345"
       }
     ]
   },
