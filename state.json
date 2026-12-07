@@ -666,16 +666,7 @@
     "🎯 «Aston Villa» Jon Merkadoni o‘z transfer maqsadlari ro‘yxatiga kiritdi",
     "🎯 «Everton» Destini Udodjini yanvar oyidagi transfer niyatlari ro‘yxatiga kiritdi"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Everton» Destini Udodjini yanvar oyidagi transfer niyatlari ro‘yxatiga kiritdi",
-      "short": "Everton Udodjini niyat qilmoqda",
-      "body": "«Everton» yanvar oyidagi transfer oynasida «Tottenxem» himoyachisi Destini Udodjini o‘z safiga qo‘shib olish imkoniyatini ko‘rib chiqmoqda. Bu haqda Football Insider xabar bermoqda.\n\n24 yoshli kelib chiqishi nigeriyalik bo‘lgan italiyalik futbolchi Liverpul klubi qishda sotib olishga urinib ko‘rishi mumkin bo‘lgan o‘yinchilar ro‘yxatidan joy oldi.\n\nUdodji «Tottenxem»ga 2022-yilning avgustida kelib qo‘shilgan bo‘lib, uning amaldagi shartnomasi 2030-yilning iyunigacha mo‘ljallangan. Transfermarkt uning qiymatini 21 million funt sterlingga baholamoqda.",
-      "image": "https://britball.net/_nw/150/99703078.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehverton_vkljuchil_destini_udodzhi_v_spisok_transfernykh_celej_na_janvar/2026-12-07-15031"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796638033.184627,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -828,6 +819,10 @@
       {
         "short": "Aston Villa Merkadoga qiziqmoqda",
         "link": "https://t.me/premliga_uz/332"
+      },
+      {
+        "short": "Everton Udodjini niyat qilmoqda",
+        "link": "https://t.me/premliga_uz/333"
       }
     ]
   },
