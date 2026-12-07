@@ -722,14 +722,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Maresca Xoland va «Barsa» haqida: «U dunyodagi eng yaxshi hujumchi, Erling «Man Siti»da qolganidan baxtiyor»",
-      "short": "Maresca Xolandning kelajagi haqida gapirdi",
-      "body": "«Manchester Siti» bosh murabbiyi Enso Maresca «Barselona»ning Erling Xolandga bo‘lgan qiziqishi haqidagi savolga javob berdi. Ertaga jamoalar Chempionlar ligasi 6-turida to‘qnash kelishadi.\n\nMarescaning fikricha, har qanday klub egasi yoki fanati Xolandni o‘z jamoasida ko‘rishni xohlaydi, chunki u dunyodagi eng yaxshi hujumchidir. Murabbiy 26 yoshli hujumchi «Man Siti»da qolayotganidan juda xursand ekanini va jamoa ham undan mamnunligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/114/3/share/3cbc20_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461143-mareska-o-xolande-i-barse-on-luchshij-napadayushhij-v-mire-lyuboj-vlad.html"
-    },
-    {
       "title": "🗣 Rodri «Man Siti» ishi haqida: «Shu yillar davomida maydonda ko‘rsatgan o‘yinimiz ajoyib edi»",
       "short": "Rodri Man Siti ishi bo‘yicha fikr bildirdi",
       "body": "Ilgari «Manchester Siti»da o‘ynagan «Barselona» yarim himoyachisi Rodri ingliz klubining moliyaviy qoidabuzarliklari bo‘yicha sud qaroriga munosabat bildirdi.\n\nRodri futbol haqida gapirish ma’qulligini va yillar davomida futbolchilar maydonda ajoyib o‘yin ko‘rsatganini aytdi. Uning so‘zlariga ko‘ra, jamoa o‘z qo‘lidan kelgan barcha narsani nazorat qilgan va maydonda borini bergan.",
@@ -1049,6 +1041,10 @@
       {
         "short": "Maresca Siti ishi va Barsa haqida",
         "link": "https://t.me/premliga_uz/362"
+      },
+      {
+        "short": "Maresca Xolandning kelajagi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/363"
       }
     ]
   },
