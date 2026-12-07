@@ -414,7 +414,8 @@
       1117460547,
       1117460526,
       1117460564,
-      1117460618
+      1117460618,
+      1117460632
     ],
     "championat": [
       6718334,
@@ -565,11 +566,12 @@
       6729448,
       6729476,
       6729484,
-      6729492
+      6729492,
+      6729662,
+      6729686
     ]
   },
   "recent_titles": [
-    "🗣 Jo Koul Moyses Kaysedoni dunyoning eng yaxshi tayanch yarimhimoyachisi deb atadi",
     "🗣 «Adashib qolgan bolakayga o‘xshardi»: Stiv Makmanaman Bredli Barkolyani keskin tanqid qildi",
     "👀 Alexandro Garnachoda «Aston Villa»dagi muvaffaqiyatsizlikdan so‘ng faoliyatini davom ettirish uchun ikkita variant paydo bo‘ldi",
     "⚽️ «Tottenxem» APL 14-turida «Arsenal»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
@@ -648,10 +650,11 @@
     "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
     "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
     "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»",
-    "🗣 Arteta ketma-ket 5 durangdan so‘ng: ««Arsenal»ni «Real»ga qarshi o‘yin kutmoqda. Ushbu seriyani buzish uchun ideal fursat emasmi?»"
+    "🗣 Arteta ketma-ket 5 durangdan so‘ng: ««Arsenal»ni «Real»ga qarshi o‘yin kutmoqda. Ushbu seriyani buzish uchun ideal fursat emasmi?»",
+    "🟥 «Nyukasl» himoyachisi Dedich APL tarixida zaxiradan tushib, 1-bo‘limda qizil kartochka olgan ilk futbolchi bo‘ldi"
   ],
   "queue": [],
-  "gemini_next": 1796619052.0353656,
+  "gemini_next": 1796623923.6510491,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -681,7 +684,10 @@
     "Манчини о нарушениях «Сити» при выплатах ему: «Это не мои проблемы, а клуба. Я уже много раз это говорил»",
     "Тренер «Барнета» из 4-й лиги Англии: «Были бы рады сыграть с «МЮ» в Кубке. Сейчас все были бы рады – посмотрите на их форму»",
     "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»",
-    "Артета после 5 ничьих подряд: «Арсенал» ждет матч против «Реала». Разве не идеальный момент, чтобы прервать эту серию?»"
+    "Артета после 5 ничьих подряд: «Арсенал» ждет матч против «Реала». Разве не идеальный момент, чтобы прервать эту серию?»",
+    "Защитник «Ньюкасла» Дедич первым в истории АПЛ получил красную карточку в 1-м тайме после выхода на замену",
+    "Манчини отреагировал на расследование АПЛ в отношении «Манчестер Сити», где есть его имя",
+    "«Если думаете иначе, надевайте бутсы и идите туда». Артета ответил на критику «Арсенала»"
   ],
   "daily": {
     "2026-12-07": [
@@ -768,6 +774,10 @@
       {
         "short": "Arteta seriyani buzish uchun fursat haqida",
         "link": "https://t.me/premliga_uz/324"
+      },
+      {
+        "short": "Dedich APLda antirekord o‘rnatdi",
+        "link": "https://t.me/premliga_uz/325"
       }
     ]
   },
