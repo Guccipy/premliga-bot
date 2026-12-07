@@ -705,14 +705,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
-      "short": "Liverpul Bezos konsorsiumidan rozilik oldi",
-      "body": "\"Liverpul\" 1892 Holdings konsorsiumi bilan tuzilgan bitim barcha zaruriy tartibga soluvchi organlar, jumladan Mustaqil futbol regulyatori va APL tomonidan tasdiqlanganini e'lon qildi. Ushbu konsorsium investorlari orasida milliarder Jeff Bezos ham bor.\n\nYozda ma'lum bo‘lganidek, Amit Bhatiya boshchiligidagi konsorsium klubning 30% aksiyasini 1,65 milliard funt sterlingga sotib olgan edi. Bitim rasman yakunlanish arafasida.\n\nShunga qaramay, Fenway Sports Group (FSG) kompaniyasi \"Liverpul\"ning aksiyalari aksariyat qismini va operatsion nazoratini o‘zida saqlab qoladi. Yangi sarmoyalar klubning uzoq muddatli maqsadlariga xizmat qiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/097/2/share/430ca7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460972-liverpulyu-odobrili-sdelku-s-konsorcziumom-bezosa-u-fsg-ostaetsya-mazh.html"
-    },
-    {
       "title": "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs",
       "short": "Saudiyaliklar MYuni sotib olmoqchi",
       "body": "Jurnalist Ben Djeykobsning xabar berishicha, o‘tgan oyda Saudiya Arabistonidan kelgan xususiy investorlar konsorsiumi \"Manchester Yunayted\" aksiyalarini sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazgan.\n\nKelajakda ushbu bitimga Saudiya Arabistoni davlati ham to‘g‘ridan-to‘g‘ri moliyaviy bo‘lmagan yordam ko‘rsatishi mumkin. Shuningdek, BAA va Bahrayn investorlari ham klubga qiziqish bildirgan.\n\nGlazeyrlar oilasi \"Manchester Yunayted\"ni sotishdan taxminan 8 milliard dollar ishlab olishni rejalashtirmoqda. Avvalroq Glazeyrlarga \"Al-Ittixod\" aksiyalarini sotib olish taklif qilingan edi.",
@@ -973,6 +965,10 @@
       {
         "short": "Robertson va Trent assistlar bo'yicha tenglashdi",
         "link": "https://t.me/premliga_uz/351"
+      },
+      {
+        "short": "Liverpul Bezos konsorsiumidan rozilik oldi",
+        "link": "https://t.me/premliga_uz/352"
       }
     ]
   },
