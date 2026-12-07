@@ -749,14 +749,6 @@
   ],
   "queue": [
     {
-      "title": "📊 VAR xatolari bo‘lmaganida «Chelsi» APLda to‘rtta pog‘onaga yuqorilagan bo‘lardi",
-      "short": "VAR’siz «Chelsi» APLda 3-o‘ringa ko‘tarilardi",
-      "body": "Squawka tahliliy portali VAR hakamlarining xatolarini chiqarib tashlagan holda APLning 14-turidan keyingi muqobil jadvalini taqdim etdi. Unga ko‘ra, hakamlar qaroridan eng ko‘p jabr ko‘rgan jamoa «Chelsi» bo‘ldi — London klubi foydasiga ishlamagan qarorlar balansi minus to‘rtni tashkil etdi.\n\nMuqobil jadvalda «Chelsi» 7-o‘rindan 3-o‘ringa ko‘tarilib, 25 ochkoga ega bo‘lardi. «Arsenal» 28 ochko bilan peshqadamlikni saqlab qolgan, «Manchestr Siti» 27 ochko bilan ikkinchi o‘rinda joylashgan. «Liverpul» esa to‘rtta pog‘ona pastlab, 23 ochko bilan 7-o‘ringa tushib ketgan.",
-      "image": "https://britball.net/_nw/150/85190861.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_podnjalsja_by_na_chetyre_pozicii_v_apl_bez_oshibok_var/2026-12-07-15074"
-    },
-    {
       "title": "📊 Diogu Dalot ochiq o‘yindan vaziyatlar yaratish bo‘yicha APLning eng yaxshi himoyachisiga aylandi",
       "short": "Dalot vaziyat yaratishda APLda tengsiz",
       "body": "«Manchestr Yunayted» himoyachisi Diogu Dalot joriy mavsumda ochiq o‘yindan golli vaziyatlar yaratish bo‘yicha Angliya Premer-ligasining barcha himoyachilari orasida yetakchilik qilmoqda. Statman Dave ma'lumotlariga ko‘ra, portugaliyalik futbolchi hisobida 19 ta shunday vaziyat mavjud.\n\n«Koventri Siti»ga qarshi o‘yinda (3:1) Dalot 90 daqiqa maydonda harakat qildi. U Brunu Fernandeshga golli uzatma berishdan tashqari, 86 marta to‘pga tegindi hamda 10 marta to‘pni jamoasiga qaytarib olib berdi. Bu g‘alaba Maurisio Pochettino uchun «MYu» bosh murabbiyi sifatidagi birinchi APL g‘alabasi bo‘ldi.",
@@ -1178,6 +1170,10 @@
       {
         "short": "Mark Gexi «Man Siti»ga o‘tganidan afsuslanmaydi",
         "link": "https://t.me/premliga_uz/382"
+      },
+      {
+        "short": "VAR’siz «Chelsi» APLda 3-o‘ringa ko‘tarilardi",
+        "link": "https://t.me/premliga_uz/383"
       }
     ]
   },
