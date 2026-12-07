@@ -722,14 +722,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Angliya iyun oyida Norvegiyani mag‘lub etsa, Millatlar ligasi final o‘yinlariga mezbonlik qiladi. O‘yinlar «MYu» va «Everton» stadionlarida bo‘lib o‘tadi (Rob Xarris)",
-      "short": "Angliya Millatlar ligasiga mezbonlik qilishi mumkin",
-      "body": "Sky Sports jurnalisti Rob Xarrisning xabar berishicha, Angliya iyun oyida bo‘lib o‘tadigan Millatlar ligasining final bosqichi o‘yinlariga mezbonlik qilishi mumkin. Bu Tomas Tuxel jamoasi mart oyida chorak finalda Norvegiyani mag‘lub etgan taqdirda yuz beradi.\n\nTurnirning hal qiluvchi bosqichida chorak finalning to‘rtta g‘olibi ishtirok etadi. Bellashuvlarni o‘tkazish uchun «Manchester Yunayted»ning «Old Trafford» hamda «Everton»ning «Xill Dikinson» stadionlaridan foydalanilishi rejalashtirilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/107/4/share/840217_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461074-angliya-primet-finalnye-matchi-ligi-naczij-esli-pobedit-norvegiyu-v-iy.html"
-    },
-    {
       "title": "🗣 Maresca «Siti» ishi haqida: «Klub rahbariyatidagi barchaga ishonaman. Hozir eng muhimi — «Barsa»ga qarshi o‘yin»",
       "short": "Maresca Siti ishi va Barsa haqida",
       "body": "«Manchester Siti» bosh murabbiyi Enso Maresca klubning moliyaviy qoidabuzarliklari bo‘yicha ishi haqida fikr bildirdi. Kecha APL mustaqil komissiyaning 958 sahifali qarorini e’lon qilgan edi.\n\nMaresca klub rahbariyatidagi barcha insonlarga to‘liq ishonishi sababli «Man Siti»ga kelganini va bu borada hech narsa o‘zgarmaganini aytdi. Shuningdek, u barcha shov-shuvlarga qaramay, jamoa bor e’tiborini Chempionlar ligasidagi «Barselona»ga qarshi muhim o‘yinga qaratganini ta’kidladi.",
@@ -1057,6 +1049,10 @@
       {
         "short": "Yoro jarohat oldi, MYu APLdan norozi",
         "link": "https://t.me/premliga_uz/360"
+      },
+      {
+        "short": "Angliya Millatlar ligasiga mezbonlik qilishi mumkin",
+        "link": "https://t.me/premliga_uz/361"
       }
     ]
   },
