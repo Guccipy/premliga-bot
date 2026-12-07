@@ -289,7 +289,11 @@
       15061,
       15050,
       15062,
-      15063
+      15063,
+      15064,
+      15065,
+      15066,
+      15067
     ],
     "sportsru": [
       1117451981,
@@ -483,7 +487,8 @@
       1117461143,
       1117461170,
       1117461232,
-      1117461336
+      1117461336,
+      1117461417
     ],
     "championat": [
       6718334,
@@ -643,17 +648,13 @@
       6730348,
       6730360,
       6730364,
-      6730368
+      6730368,
+      6730398,
+      6730478,
+      6730514
     ]
   },
   "recent_titles": [
-    "📄 APL «Siti» ishi bo‘yicha mustaqil komissiyaning 958 sahifali qaror matnini e’lon qildi: «Apellyatsiya bo‘yicha qaror yangi yilda chiqariladi, sanksiyalar haqida — keyinroq»",
-    "🗣 «Man Siti» APLning moliyaviy qoidabuzarliklar bo‘yicha hujjatlarni e’lon qilganiga munosabat bildirdi: «Qaror matni faktlarni baholashda jiddiy xatolar borligini tasdiqlaydi. To‘lovlar liga qoidalariga mos bo‘lgan»",
-    "📄 «Siti» direktori Pirs «doim yolg‘on gapirgan» va daromadlarni yashirish sxemasiga rahbarlik qilgan, klub mutasaddilari esa qasam ichib yolg‘on gapirishgan — komissiya qarori",
-    "📋 «Tottenxem» va «Arsenal» Shimoliy London derbisi uchun asosiy tarkiblarni e’lon qildi",
-    "🗣 Marko Palestra «Liverpul»ga qarshi o‘yinni «Chelsi»dagi eng yaxshi ishtiroki deb atadi",
-    "🗣 «Aston Villa» murabbiyi Emeri «Kristal Pelas»ga qarshi o‘yindagi 0:3 hisobidagi kambek haqida gapirdi",
-    "📊 «Aston Villa» APL tarixida ilk bor o‘yin davomida uchta gol farqi bilan ortda borib, mag‘lubiyatdan qutulib qoldi",
     "⚽️ «Sanderlend» safarda «Nyukasl Yunayted»ni minimal hisobda mag‘lub etdi",
     "🗣 Sesk Fabregas Joze Mourinyu uni «Chelsi»ga o‘tishga qanday ko‘ndirganini so‘zlab berdi",
     "🗣 Maurisio Pochettino «Manchestr Yunayted» va muxlislar o‘rtasidagi munosabatlarni tiklashga va’da berdi",
@@ -726,10 +727,66 @@
     "⚔️ «Arsenal» — «Real Madrid»: Joze Mourinyu revansh uchun Londonga qaytmoqda",
     "👔 Favoritlar uchun noqulay: Alvaro Arbeloa «Fulxem» xarakterini qanday o‘zgartirmoqda",
     "🚌 «MYu» «RB Leypsig» bilan o‘yinga odatdagidek boradi — Pochettino",
-    "🗣 Peti Pasga «MYu»ga o‘tmaslikni maslahat berdi: «Bu karyera uchun katta tavakkalchilik»"
+    "🗣 Peti Pasga «MYu»ga o‘tmaslikni maslahat berdi: «Bu karyera uchun katta tavakkalchilik»",
+    "⚽️ «Liverpul» — «Porto»: Andoni Iraola «Chelsi»dan uchralgan yirik mag‘lubiyatdan so‘ng o‘zini oqlashga harakat qiladi",
+    "🛡 Yevropa ligasi g‘olibidan PSJ zaxirasigacha: Lyuka Din taslim bo‘lmoqchi emas",
+    "💰 «Lids» kolumbiyalik hujumchi uchun Shotlandiya futboli transfer rekordini o‘rnatishga majbur bo‘ladi",
+    "🗣 «Manchestr Siti»ga amalga oshmagan transfer va Mbappe bilan konflikt: Neymar PSJdan ketgani tafsilotlarini oshkor qildi",
+    "🏆 FA Kubogining 3-raundida «Chelsi» «MYu» bilan, «Liverpul» «Nottingem» bilan, «Arsenal» «Bredford» bilan, «Man Siti» «Ekseter» bilan o‘ynaydi",
+    "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
+    "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida"
   ],
-  "queue": [],
-  "gemini_next": 1796670719.7491763,
+  "queue": [
+    {
+      "title": "🛡 Yevropa ligasi g‘olibidan PSJ zaxirasigacha: Lyuka Din taslim bo‘lmoqchi emas",
+      "short": "Lyuka Din PSJda taslim bo‘lmoqchi emas",
+      "body": "Lyuka Dinning PSJga qaytishi hozircha u kutganidek kechmayapti, biroq 33 yoshli fransiyalik himoyachi yangi klub izlamoqchi emas va Luis Enrike jamoasida o‘zini ko‘rsatish niyatida.\n\nO‘tgan yozda Din Yevropa ligasidagi g‘alabadan so‘ng «Aston Villa»ni tark etgan edi. Parijliklar 10 million yevro tovon pulini to‘lab, u bilan 3 yillik shartnoma tuzgan. Birmingem klubidagi faoliyati davomida u 182 ta o‘yinda 4 ta gol urib, 24 ta golli uzatma bergan.\n\nL’Équipe xabariga ko‘ra, PSJ rahbariyati yanvar oyida Dinni sotishni rejalashtirmayapti. Futbolchining o‘zi ham jamoadan ketmoqchi emas va mavsumning ikkinchi yarmida imkoniyat kutmoqda.",
+      "image": "https://britball.net/_nw/150/80363455.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/iz_pobeditelej_ligi_evropy_v_zapasnye_pszh_ljuka_din_ne_nameren_sdavatsja/2026-12-07-15065"
+    },
+    {
+      "title": "💰 «Lids» kolumbiyalik hujumchi uchun Shotlandiya futboli transfer rekordini o‘rnatishga majbur bo‘ladi",
+      "short": "Lids Shotlandiya rekordini o‘rnatishi kerak",
+      "body": "«Lids» «Seltik» hujumchisi Kamilo Duranga qiziqish bildirmoqda. Football Insider xabariga ko‘ra, 24 yoshli kolumbiyalik futbolchining transferi ingliz klubiga Shotlandiya futboli uchun rekord summaga tushishi mumkin.\n\nDuran yozda Ozarbayjonning «Qarabağ» klubidan taxminan 6 million funt evaziga «Seltik»ga o‘tgan edi. U barcha musobaqalardagi 26 ta o‘yinda 19 ta gol urdi va 6 ta golli uzatma berdi. «Lids» ustozi Daniel Farke hujum chizig‘ini kuchaytirmoqchi.\n\n«Seltik» bosh murabbiyi Martin O’Nil yanvar oyida kolumbiyalikning ketishiga keskin qarshi. Jurnalist Pit O’Rurkning xabariga ko‘ra, hujumchining minimal narxi 25 million funtni tashkil qiladi va yozgacha 30 million funtgacha oshishi mumkin.",
+      "image": "https://britball.net/_nw/150/00041334.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/lidsu_pridjotsja_pobit_transfernyj_rekord_shotlandskogo_futbola_radi_kolumbijskogo_napadajushhego/2026-12-07-15066"
+    },
+    {
+      "title": "🗣 «Manchestr Siti»ga amalga oshmagan transfer va Mbappe bilan konflikt: Neymar PSJdan ketgani tafsilotlarini oshkor qildi",
+      "short": "Neymar PSJdan ketgani tafsilotlarini aytdi",
+      "body": "Neymar 2023-yilning yozida PSJdan majburiy ketishi tafsilotlarini so‘zlab berdi. Band TV telekanaliga bergan intervyusida braziliyalik hujumchi «Manchestr Siti» va «Barselona» bilan muzokaralar olib borganini tasdiqladi. Biroq ingliz klubi moliyaviy sabablarga ko‘ra bitimni amalga oshira olmagan, kataloniyaliklarda esa mablag‘ bo‘lmagan.\n\nU «Al-Hilol»ga o‘tish dastlabki rejasida bo‘lmaganini va PSJda qolmoqchi bo‘lganini ta’kidladi: «Men «Al-Hilol»ga o‘tishni xohlaganmidim? Yo‘q. Men PSJda qolmoqchi edim, lekin u yerda meni qoldirishni istashmadi». Bosh murabbiy Luis Enrike unga rejalariga kirmasligini ochiq aytgan.\n\nShuningdek, Neymar Kilian Mbappe bilan munosabatlari Lionel Messi Parijga kelganidan so‘ng yomonlashganini bildirdi. Penalti tepish borasida ham ularning o‘rtasida kelishmovchiliklar yuzaga kelgan.",
+      "image": "https://britball.net/_nw/150/65354487.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sorvavshijsja_transfer_v_manchester_siti_i_konflikt_s_kilianom_mbappe_nejmar_raskryl_podrobnosti_ukhoda_iz_pszh/2026-12-07-15067"
+    },
+    {
+      "title": "🏆 FA Kubogining 3-raundida «Chelsi» «MYu» bilan, «Liverpul» «Nottingem» bilan, «Arsenal» «Bredford» bilan, «Man Siti» «Ekseter» bilan o‘ynaydi",
+      "short": "FA Kubogi 3-raund qur'asi tashlandi",
+      "body": "Angliya kubogining 3-raundi uchun qur’a tashlash marosimi bo‘lib o‘tdi. Ushbu bosqichda 32 ta uchrashuv o‘tkaziladi.\n\nQur'a natijalariga ko‘ra, markaziy bahsda «Chelsi» va «Manchester Yunayted» jamoalari to‘qnash keladi. Shuningdek, «Nottingem Forest» — «Liverpul», «Bredford» — «Arsenal», «Ekseter» — «Manchester Siti», «Mansfild Taun» — «Tottenxem», «Volverxempton» — «Everton» hamda «Lids» — «Kristal Pelas» kabi juftliklar hosil bo‘ldi.\n\nAngliya kubogi 3-raund uchrashuvlari 9-10 yanvar kunlari bo‘lib o‘tishi rejalashtirilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/141/7/share/1e54a8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461417-chelsi-sygraet-s-myu-v-3-m-raunde-kubke-anglii-liverpul-s-nottingemom-.html"
+    },
+    {
+      "title": "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
+      "short": "Xoland Brentford bilan durang haqida gapirdi",
+      "body": "«Manchestr Siti» hujumchisi Erling Xoland APL 14-turida «Brentford»ga qarshi kechgan mehmondagi o‘yinda (1:1) qo‘ldan boy berilgan g‘alabaga munosabat bildirdi.\n\n«So‘nggi daqiqalardagi alamli ochko yo‘qotilishi, ammo biz birgalikda oldinga harakat qilishda davom etamiz. Kecha bizni qo‘llab-quvvatlash uchun kelgan barchaga rahmat», — deb yozdi Xoland X ijtimoiy tarmog‘idagi sahifasida.\n\nUshbu bahsda norvegiyalik hujumchi 45-daqiqada penaltini aniq amalga oshirib, joriy mavsumdagi 12-golini urgan edi. Biroq 88-daqiqada mezbonlar Igor Tyagoning goli evaziga durangni ta'minladi. 14 turdan so‘ng «Siti» 27 ochko bilan 2-o‘rinda bormoqda.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/u/holand-o-nichej-manchester-siti-s-brentfordom-obidnaya-osechka-v-koncovke_17966586151199638473.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730398-holand-o-nichej-manchester-siti-s-brentfordom-obidnaya-osechka-v-koncovke.html"
+    },
+    {
+      "title": "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida",
+      "short": "Globe Soccer Awards yil klubi nomzodlarini e'lon qildi",
+      "body": "Globe Soccer Awards marosimi tashkilotchilari X ijtimoiy tarmog‘ida yilning eng yaxshi klubi nomiga nomzodlarni e’lon qildi.\n\nRo‘yxatga «Al-Ahli» (Saudiya Arabistoni), «Flamengo» (Braziliya), «Barselona» (Ispaniya), «Arsenal» (Angliya), PSJ (Fransiya) va «Bavariya» (Germaniya) jamoalari kiritildi.\n\nMukofotlash marosimi joriy yilning 28-dekabr kuni Dubayda bo‘lib o‘tadi. Ushbu nominatorlikda rekordchi «Real Madrid» hisoblanib, u besh marta yilning eng yaxshi klubi deb topilgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/q/a/al-ahli-cpercyana-i-flamengo-v-chisle-nominantov-na-premiyu-luchshemu-klubu-goda-ot-gsa_1796661266388732706.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730514-al-ahli-cpercyana-i-flamengo-v-chisle-nominantov-na-premiyu-luchshemu-klubu-goda-ot-gsa.html"
+    }
+  ],
+  "gemini_next": 1796674494.896259,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -817,7 +874,15 @@
     "Пети не советует Пасу идти в «МЮ»: «Это будет лотереей, большим риском для карьеры. Это уже не тот клуб, что прежде. «Юнайтед» и «Челси» хотят заполучить любого блеснувшего игрока – а нужно видение»",
     "Артета — о ничьей с «Тоттенхэмом»: мы не рады этому очку",
     "Артета объяснил замены Эдегора и Хаверца в матче с «Тоттенхэмом»",
-    "Артета — о голах со стандартов: больше моментов, чем в прошлом сезоне, но забиваем меньше"
+    "Артета — о голах со стандартов: больше моментов, чем в прошлом сезоне, но забиваем меньше",
+    "«Ливерпуль» - «Порту»: Андони Ираола попытается реабилитироваться после разгрома от «Челси»",
+    "Из победителей Лиги Европы в запасные ПСЖ: Люка Динь не намерен сдаваться",
+    "«Лидсу» придётся побить трансферный рекорд шотландского футбола ради колумбийского нападающего",
+    "Сорвавшийся трансфер в «Манчестер Сити» и конфликт с Килианом Мбаппе: Неймар раскрыл подробности ухода из ПСЖ",
+    "«Челси» сыграет с «МЮ» в 3-м раунде Кубке Англии, «Ливерпуль» – с «Ноттингемом», «Арсенал» – с «Брэдфордом», «Ман Сити» – с «Эксетером»",
+    "Холанд — о ничьей «Манчестер Сити» с «Брентфордом»: обидная осечка в концовке",
+    "Почеттино — о разговоре с фанатом у базы «МЮ»: мы достаточно смелы",
+    "«Аль-Ахли» Cперцяна и «Фламенго» — в числе номинантов на премию лучшему клубу года от GSA"
   ],
   "daily": {
     "2026-12-07": [
@@ -1076,6 +1141,12 @@
       {
         "short": "Peti Pasni MYuga o'tmaslikka chaqirdi",
         "link": "https://t.me/premliga_uz/369"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "short": "Liverpul Portoga qarshi o‘ynaydi",
+        "link": "https://t.me/premliga_uz/375"
       }
     ]
   },
