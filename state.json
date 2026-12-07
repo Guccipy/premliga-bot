@@ -738,14 +738,6 @@
   ],
   "queue": [
     {
-      "title": "💰 «Lids» kolumbiyalik hujumchi uchun Shotlandiya futboli transfer rekordini o‘rnatishga majbur bo‘ladi",
-      "short": "Lids Shotlandiya rekordini o‘rnatishi kerak",
-      "body": "«Lids» «Seltik» hujumchisi Kamilo Duranga qiziqish bildirmoqda. Football Insider xabariga ko‘ra, 24 yoshli kolumbiyalik futbolchining transferi ingliz klubiga Shotlandiya futboli uchun rekord summaga tushishi mumkin.\n\nDuran yozda Ozarbayjonning «Qarabağ» klubidan taxminan 6 million funt evaziga «Seltik»ga o‘tgan edi. U barcha musobaqalardagi 26 ta o‘yinda 19 ta gol urdi va 6 ta golli uzatma berdi. «Lids» ustozi Daniel Farke hujum chizig‘ini kuchaytirmoqchi.\n\n«Seltik» bosh murabbiyi Martin O’Nil yanvar oyida kolumbiyalikning ketishiga keskin qarshi. Jurnalist Pit O’Rurkning xabariga ko‘ra, hujumchining minimal narxi 25 million funtni tashkil qiladi va yozgacha 30 million funtgacha oshishi mumkin.",
-      "image": "https://britball.net/_nw/150/00041334.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/lidsu_pridjotsja_pobit_transfernyj_rekord_shotlandskogo_futbola_radi_kolumbijskogo_napadajushhego/2026-12-07-15066"
-    },
-    {
       "title": "🗣 «Manchestr Siti»ga amalga oshmagan transfer va Mbappe bilan konflikt: Neymar PSJdan ketgani tafsilotlarini oshkor qildi",
       "short": "Neymar PSJdan ketgani tafsilotlarini aytdi",
       "body": "Neymar 2023-yilning yozida PSJdan majburiy ketishi tafsilotlarini so‘zlab berdi. Band TV telekanaliga bergan intervyusida braziliyalik hujumchi «Manchestr Siti» va «Barselona» bilan muzokaralar olib borganini tasdiqladi. Biroq ingliz klubi moliyaviy sabablarga ko‘ra bitimni amalga oshira olmagan, kataloniyaliklarda esa mablag‘ bo‘lmagan.\n\nU «Al-Hilol»ga o‘tish dastlabki rejasida bo‘lmaganini va PSJda qolmoqchi bo‘lganini ta’kidladi: «Men «Al-Hilol»ga o‘tishni xohlaganmidim? Yo‘q. Men PSJda qolmoqchi edim, lekin u yerda meni qoldirishni istashmadi». Bosh murabbiy Luis Enrike unga rejalariga kirmasligini ochiq aytgan.\n\nShuningdek, Neymar Kilian Mbappe bilan munosabatlari Lionel Messi Parijga kelganidan so‘ng yomonlashganini bildirdi. Penalti tepish borasida ham ularning o‘rtasida kelishmovchiliklar yuzaga kelgan.",
@@ -1143,6 +1135,10 @@
       {
         "short": "Lyuka Din PSJda taslim bo‘lmoqchi emas",
         "link": "https://t.me/premliga_uz/376"
+      },
+      {
+        "short": "Lids Shotlandiya rekordini o‘rnatishi kerak",
+        "link": "https://t.me/premliga_uz/377"
       }
     ]
   },
