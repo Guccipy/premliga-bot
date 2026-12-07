@@ -720,16 +720,7 @@
     "🗣 Maresca Xoland va «Barsa» haqida: «U dunyodagi eng yaxshi hujumchi, Erling «Man Siti»da qolganidan baxtiyor»",
     "🗣 Rodri «Man Siti» ishi haqida: «Shu yillar davomida maydonda ko‘rsatgan o‘yinimiz ajoyib edi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Rodri «Man Siti» ishi haqida: «Shu yillar davomida maydonda ko‘rsatgan o‘yinimiz ajoyib edi»",
-      "short": "Rodri Man Siti ishi bo‘yicha fikr bildirdi",
-      "body": "Ilgari «Manchester Siti»da o‘ynagan «Barselona» yarim himoyachisi Rodri ingliz klubining moliyaviy qoidabuzarliklari bo‘yicha sud qaroriga munosabat bildirdi.\n\nRodri futbol haqida gapirish ma’qulligini va yillar davomida futbolchilar maydonda ajoyib o‘yin ko‘rsatganini aytdi. Uning so‘zlariga ko‘ra, jamoa o‘z qo‘lidan kelgan barcha narsani nazorat qilgan va maydonda borini bergan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/117/0/share/7c971b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461170-rodri-o-dele-man-siti-to-chto-my-pokazyvali-na-pole-vse-eti-gody-bylo-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796664234.8463416,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1045,6 +1036,10 @@
       {
         "short": "Maresca Xolandning kelajagi haqida gapirdi",
         "link": "https://t.me/premliga_uz/363"
+      },
+      {
+        "short": "Rodri Man Siti ishi bo‘yicha fikr bildirdi",
+        "link": "https://t.me/premliga_uz/364"
       }
     ]
   },
