@@ -736,16 +736,7 @@
     "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
     "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida"
   ],
-  "queue": [
-    {
-      "title": "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida",
-      "short": "Globe Soccer Awards yil klubi nomzodlarini e'lon qildi",
-      "body": "Globe Soccer Awards marosimi tashkilotchilari X ijtimoiy tarmog‘ida yilning eng yaxshi klubi nomiga nomzodlarni e’lon qildi.\n\nRo‘yxatga «Al-Ahli» (Saudiya Arabistoni), «Flamengo» (Braziliya), «Barselona» (Ispaniya), «Arsenal» (Angliya), PSJ (Fransiya) va «Bavariya» (Germaniya) jamoalari kiritildi.\n\nMukofotlash marosimi joriy yilning 28-dekabr kuni Dubayda bo‘lib o‘tadi. Ushbu nominatorlikda rekordchi «Real Madrid» hisoblanib, u besh marta yilning eng yaxshi klubi deb topilgan.",
-      "image": "https://img.championat.com/s/1200x630/news/big/q/a/al-ahli-cpercyana-i-flamengo-v-chisle-nominantov-na-premiyu-luchshemu-klubu-goda-ot-gsa_1796661266388732706.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730514-al-ahli-cpercyana-i-flamengo-v-chisle-nominantov-na-premiyu-luchshemu-klubu-goda-ot-gsa.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796674494.896259,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1127,6 +1118,10 @@
       {
         "short": "Xoland Brentford bilan durang haqida gapirdi",
         "link": "https://t.me/premliga_uz/380"
+      },
+      {
+        "short": "Globe Soccer Awards yil klubi nomzodlarini e'lon qildi",
+        "link": "https://t.me/premliga_uz/381"
       }
     ]
   },
