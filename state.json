@@ -682,16 +682,7 @@
     "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
     "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»",
-      "short": "Nevill MYu fanatlarining namoyishi haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq futbolchisi Gari Nevill klub muxlislarining norozilik namoyishlariga munosabat bildirdi. «Koventri»ga qarshi o‘yindan oldin fanatlar jamoa avtobusini to‘sib qo‘ygani sababli uchrashuv 1,5 soatga kechikib boshlangan edi.\n\nNevillning ta’kidlashicha, agar muxlislar jamoa avtobusini to‘sib qo‘yish darajasiga yetgan bo‘lsa, klub egalari vaziyat ustida jiddiy o‘ylab ko‘rishlari kerak. Fanatlar o‘zlarini klubga daxldor his qilmay qo‘ygani uchun ham shunday keskin choraga qo‘l urishgan.\n\nNevill bu voqea 50-100 yildan keyin ham futbol klubi tarixidagi muhim va afsonaviy lahza sifatida eslanishini aytdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/086/8/share/a394c9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460868-nevill-o-proteste-fanatov-myu-eti-sobytiya-budut-pomnit-i-cherez-50-i-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796645550.2384982,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -884,6 +875,10 @@
       {
         "short": "Globe Soccer Awards nomzodlari e'lon qilindi",
         "link": "https://t.me/premliga_uz/340"
+      },
+      {
+        "short": "Nevill MYu fanatlarining namoyishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/341"
       }
     ]
   },
