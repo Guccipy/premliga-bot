@@ -668,14 +668,6 @@
   ],
   "queue": [
     {
-      "title": "🛡 Fanat Omar Berradaning uyiga kelganidan so‘ng «Manchester Yunayted» xavfsizlik xizmati kuchaytirildi",
-      "short": "MYu Berrada tufayli xavfsizlikni oshirdi",
-      "body": "«Manchester Yunayted» bosh direktori Omar Berradaning uyiga fanat kelib, u bilan gaplashishni talab qilganidan so‘ng klub xavfsizlik choralarini kuchaytirdi. Bu haqda The Sun nashri xabar bermoqda.\n\nVoqea Karringtondagi mashg‘ulot bazasida yuz bergan norozilik aksiyasidan bir kun oldin sodir bo‘lgan. Berradaning uyi oldida uni ikki qo‘riqchi to‘xtatib qolgan. Muxlis savollar ro‘yxatini topshirmoqchi bo‘lgan, ammo qo‘riqchilar uchrashuv uchun oldindan yozilish kerakligini aytishgan. Suhbat aks etgan video ijtimoiy tarmoqlarda keng tarqaldi.\n\nErtasi kuni 100 dan ortiq niqobli namoyishchilar klub avtobusini to‘sib qo‘ygan edi.",
-      "image": "https://britball.net/_nw/150/77017664.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/sluzhba_bezopasnosti_manchester_junajted_usilena_posle_vizita_fanata_k_omaru_berrade/2026-12-07-15029"
-    },
-    {
       "title": "🎯 «Aston Villa» Jon Merkadoni o‘z transfer maqsadlari ro‘yxatiga kiritdi",
       "short": "Aston Villa Merkadoga qiziqmoqda",
       "body": "«Aston Villa» Praga «Sparta»si vingeri Jon Merkadoni potentsial transfer maqsadlari ro‘yxatiga qo‘shdi. Bu haqda insayder Ekrem Konur xabar bermoqda.\n\nBirmingem klubi 24 yoshli ekvadorlik futbolchini diqqat bilan kuzatib bormoqda va hujum qanotlarini kuchaytirish variantlarini ko‘rib chiqmoqda.\n\nKlubning Merkadoga bo‘lgan qiziqishi hujum chizig‘idagi o‘zgarishlar bilan bog‘liq. Morgan Rojers «Chelsi»ga o‘tdi, ijaraga olingan Alexandro Garnacho esa hali kutilgan o‘yinni ko‘rsata olmadi. Shu sababli «Aston Villa» rahbariyati hujum qanotlarini kuchaytirishni ustuvor vazifa deb bilmoqda.",
@@ -836,6 +828,10 @@
       {
         "short": "Rayt «Arsenal»ni transferga chaqirdi",
         "link": "https://t.me/premliga_uz/330"
+      },
+      {
+        "short": "MYu Berrada tufayli xavfsizlikni oshirdi",
+        "link": "https://t.me/premliga_uz/331"
       }
     ]
   },
