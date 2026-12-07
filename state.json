@@ -413,7 +413,8 @@
       1117460511,
       1117460547,
       1117460526,
-      1117460564
+      1117460564,
+      1117460618
     ],
     "championat": [
       6718334,
@@ -568,7 +569,6 @@
     ]
   },
   "recent_titles": [
-    "📊 Unai Emeri aql bovar qilmas o‘yinda «Aston Villa»ning tarixiy rekordini o‘rnatdi",
     "🗣 Jo Koul Moyses Kaysedoni dunyoning eng yaxshi tayanch yarimhimoyachisi deb atadi",
     "🗣 «Adashib qolgan bolakayga o‘xshardi»: Stiv Makmanaman Bredli Barkolyani keskin tanqid qildi",
     "👀 Alexandro Garnachoda «Aston Villa»dagi muvaffaqiyatsizlikdan so‘ng faoliyatini davom ettirish uchun ikkita variant paydo bo‘ldi",
@@ -647,10 +647,11 @@
     "🗣 Teddi Sheringem Avram Gleyzerni keskin tanqid qildi va «Manchester Yunayted» APLdan chiqib ketishi mumkinligidan ogohlantirdi",
     "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
     "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
-    "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»"
+    "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»",
+    "🗣 Arteta ketma-ket 5 durangdan so‘ng: ««Arsenal»ni «Real»ga qarshi o‘yin kutmoqda. Ushbu seriyani buzish uchun ideal fursat emasmi?»"
   ],
   "queue": [],
-  "gemini_next": 1796614247.830959,
+  "gemini_next": 1796619052.0353656,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -679,7 +680,8 @@
     "«Они начали эту войну»: фанаты «Манчестер Юнайтед» пообещали продолжить протесты",
     "Манчини о нарушениях «Сити» при выплатах ему: «Это не мои проблемы, а клуба. Я уже много раз это говорил»",
     "Тренер «Барнета» из 4-й лиги Англии: «Были бы рады сыграть с «МЮ» в Кубке. Сейчас все были бы рады – посмотрите на их форму»",
-    "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»"
+    "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»",
+    "Артета после 5 ничьих подряд: «Арсенал» ждет матч против «Реала». Разве не идеальный момент, чтобы прервать эту серию?»"
   ],
   "daily": {
     "2026-12-07": [
@@ -762,9 +764,12 @@
       {
         "short": "«Barnet» murabbiyi «MYu» bilan o‘ynamoqchi",
         "link": "https://t.me/premliga_uz/323"
+      },
+      {
+        "short": "Arteta seriyani buzish uchun fursat haqida",
+        "link": "https://t.me/premliga_uz/324"
       }
     ]
   },
-  "digest_sent": "",
-  "last_error": "2026-12-07 03:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": ""
 }
