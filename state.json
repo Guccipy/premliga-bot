@@ -694,14 +694,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
-      "short": "Gabriel Shimoliy London derbisining eng yaxshisi",
-      "body": "«Arsenal» himoyachisi Gabriel Magalyaynsh APL 15-turidan o‘rin olgan «Tottenxem»ga qarshi o‘yinda (1:1) GOL indeksi bo‘yicha eng yuqori — 8,1 ball oldi. U 74-daqiqada hisobni tenglashtirgan edi.\n\n«Kanonirlar» safida Deklan Rays 7,7, Eberechi Eze 7,5 ballga loyiq ko‘rildi. Kay Xaverts esa 6,5 ball oldi.\n\n«Shporlar» tarkibida eng yaxshi ko‘rsatkichni Robertson (7,4) qayd etdi. Gol muallifi Moxammed Kudus 7,0 ballga ega bo‘ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/090/6/share/b0022f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460906-gabriel-luchshij-igrok-matcha-tottenxema-s-arsenalom-s-8-1-po-indeksu-.html"
-    },
-    {
       "title": "🗣 Rodjers «Liverpul»ga qarshi 3:0 o‘yinidan oldingi yig‘ilishlar haqida: «Bir-birimizning ko‘zimizga qarab, hamma narsani o‘z nomi bilan atadik»",
       "short": "Rodjers «Chelsi»dagi ichki yig'ilishlar haqida",
       "body": "«Chelsi» yarim himoyachisi Morgan Rodjers APL 14-turida «Liverpul» ustidan qozonilgan yirik g‘alaba (3:0) oldidan jamoada bo‘lib o‘tgan ichki yig‘ilishlar haqida gapirib berdi.\n\nFutbolchining so‘zlariga ko‘ra, o‘tgan hafta davomida jamoa a’zolari bir-biriga nisbatan talabchanlikni oshirishgan va ochiqcha muloqot qilishgan.\n\n«Biz bir-birimizning ko‘zimizga tik qarab, hamma narsani o‘z nomi bilan atadik. Har kim natija uchun mas’uliyatni o‘z zimmasiga olishi kerak edi. Yoki gapga quloq solasan, aks holda shunchaki o‘ynamaysan», — dedi Rodjers.",
@@ -934,6 +926,10 @@
       {
         "short": "Globe Soccer Awards yil murabbiyi nomzodlari",
         "link": "https://t.me/premliga_uz/346"
+      },
+      {
+        "short": "Gabriel Shimoliy London derbisining eng yaxshisi",
+        "link": "https://t.me/premliga_uz/347"
       }
     ]
   },
