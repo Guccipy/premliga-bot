@@ -715,14 +715,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ «Nyukasl» Fransishku Konseysauning «Yuventus» bilan kelishmovchiligidan foydalanib qolishi mumkin",
-      "short": "Nyukasl Konseysauni nishonga olgan",
-      "body": "Tuttosport xabariga ko‘ra, «Yuventus» Angliya klublari qiziqayotgan portugaliyalik vinger Fransishku Konseysau bilan shartnomani uzaytirish bo‘yicha muzokaralarni to‘xtatib qo‘ydi. «Nyukasl» bundan unumli foydalanishi mumkin.\n\nTurinliklar vingerning narxini 60 million yevroga baholamoqda. Shu bilan birga, «Yuventus» «Nyukasl»dan ijaraga olingan Nik Voltemadeni saqlab qolishni istaydi va Konseysauni ushbu bitimga qo‘shish variantini ko‘rib chiqmoqda.\n\nLa Gazzetta dello Sport ma’lumotiga ko‘ra, futbolchi agenti Jorje Mendes Konseysau nomzodini «Nyukasl»ga taklif qilgan. Futbolchining o‘zi Turinda baxtli, ammo klublar o‘rtasida hali rasmiy muzokaralar boshlanmagan.",
-      "image": "https://britball.net/_nw/150/42808216.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/njukasl_mozhet_vospolzovatsja_raznoglasijami_fransishku_konsejsau_s_juventusom/2026-12-07-15060"
-    },
-    {
       "title": "🔄 Viktor Osimxen «Galatasaray»ni tark etishi mumkin: Turkiyada «Manchestr Yunayted»ning qiziqishi muhokama qilinmoqda",
       "short": "MYu Osimxenga qiziqish bildirmoqda",
       "body": "Turkiyalik jurnalist Serxat Ulueren Telegol ko‘rsatuvida nigeriyalik hujumchi Viktor Osimxenning vakillari «Manchester Yunayted» bilan aloqaga chiqqan bo‘lishi mumkinligi haqida xabar berdi. Jurnalistning fikricha, «Galatasaray» prezidenti Dursun Ozbek forvardni 100 million yevro yoki undan qimmatroqqa sotishga rozi bo‘lishi mumkin.\n\n«Manchester Yunayted» Benyamin Sheshkoning jarohati tufayli hujum chizig‘ini kuchaytirish variantlarini ko‘rib chiqmoqda. Biroq Osimxenning yuqori narxi va maoshi yanvarda ushbu transferga to‘sqinlik qilishi mumkin.\n\nHozircha «Manchester Yunayted» bilan yangi aloqalar haqidagi ma’lumot tasdiqlanmagan. Klublar o‘rtasida rasmiy taklif yoki muzokaralar o‘tkazilganicha yo‘q.",
@@ -1019,6 +1011,10 @@
       {
         "short": "Voltemade o'ziga bo'lgan ishonchni qaytardi",
         "link": "https://t.me/premliga_uz/354"
+      },
+      {
+        "short": "Nyukasl Konseysauni nishonga olgan",
+        "link": "https://t.me/premliga_uz/355"
       }
     ]
   },
