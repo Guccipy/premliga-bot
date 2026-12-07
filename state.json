@@ -705,14 +705,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Gari Lineker Mikel Artetani «Arsenal»ning bosh iqtidorini ushlab turmaslikka chaqirdi",
-      "short": "Lineker Artetani Doumanga imkon berishga chaqirdi",
-      "body": "Angliya terma jamoasining sobiq hujumchisi Gari Lineker Mikel Artetani jasorat ko‘rsatib, 16 yoshli Maks Doumanga ko‘proq o‘yin amaliyoti berishga chaqirdi. Ekspert \"Tottenxem\" murabbiyi Roberto De Zerbining yoshlarga bo‘lgan ishonchini misol qilib keltirdi.\n\n\"Arsenal\" ketma-ket 5 ta o‘yinda g‘alaba qozona olmadi, biroq baribir APL jadvalida \"Man Siti\"dan 4 ochko oldinda bormoqda. Bukayo Saka jarohat olgach, jamoa hujumida keskinlik yetishmayapti, zaxiradan tushayotgan Noni Madueke esa barqaror o‘yin ko‘rsata olmayapti.\n\nLineker Artetaning ehtiyotkorligini ta'kidlab, tez orada 17 yoshga to‘ladigan Doumanga imkoniyat berish va unga ko‘proq erkinlik taqdim etish vaqti kelganini aytdi.",
-      "image": "https://britball.net/_nw/150/63622882.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/gari_lineker_prizval_mikelja_artetu_perestat_sderzhivat_glavnyj_talant_arsenala/2026-12-07-15054"
-    },
-    {
       "title": "📊 Angliya futbolini o‘zgartirgan ikki himoyachi: Endryu Robertson va Trent Aleksander-Arnold rekordining tarixi",
       "short": "Robertson va Trent assistlar bo'yicha tenglashdi",
       "body": "Endryu Robertson Premer-liga tarixida himoyachilar orasida golli uzatmalar soni bo‘yicha Trent Aleksander-Arnoldga yetib oldi. \"Liverpul\"ning sobiq jamoadoshlari hisobida 64 tadan assist bor, biroq ular bu natijaga mutlaqo har xil uslubda erishgan.\n\nRobertson o‘zining 64-uzatmasini \"Tottenxem\" tarkibida bajardi. Shotlandiyalik futbolchi 56 ta assistni \"Liverpul\"da amalga oshirgan bo‘lsa, London klubida 13 ta o‘yinda 4 ta golli pas berishga ulgurdi.\n\nTrent maydon chukuridan ajoyib paslar uzatib, markaziy yarim himoyachi rolini bajarsa, Robertson qanot bo‘ylab tezkor reydlari va o‘z vaqtida amalga oshirilgan uzatmalari bilan raqib himoyasini parchalaydi.",
@@ -981,6 +973,10 @@
       {
         "short": "Romano Estevao kelajagi haqida gapirdi",
         "link": "https://t.me/premliga_uz/349"
+      },
+      {
+        "short": "Lineker Artetani Doumanga imkon berishga chaqirdi",
+        "link": "https://t.me/premliga_uz/350"
       }
     ]
   },
