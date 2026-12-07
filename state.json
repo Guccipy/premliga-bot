@@ -668,14 +668,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Samir Nasri: «Rayan Sherkida hujumda Enzo Fernandesdan ko‘ra ko‘proq sehr bor»",
-      "short": "Nasri Sherkini Enzodan ustun qo'ydi",
-      "body": "«Manchester Siti»ning sobiq yarim himoyachisi Samir Nasri «Arsenal»ga qarshi o‘yin qaydnomasiga kiritilmagan Rayan Sherkini himoya qildi. Nasrining fikricha, fransiyalik futbolchi hujumkorlik borasida Enzo Fernandesdan ustunroq sehrga ega.\n\nNasri ilgari Enzo Mareska bilan «Chelsi»da birga ishlagan Fernandes bilan raqobatlashish Sherki uchun qiyinligini ta’kidladi. Uning aytishicha, klub Enzo uchun 140-150 million yevro to‘lagani sababli uni tarkibga tushirishga majbur bo‘lishmoqda.\n\nMavsum boshida Sherki 19 ta o‘yinda 8 ta gol va 3 ta uzatmani amalga oshirgan edi.",
-      "image": "https://britball.net/_nw/150/37889482.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/samir_nasri_u_rajana_sherki_bolshe_magii_v_atake_chem_u_ehnco_fernandesa/2026-12-07-15027"
-    },
-    {
       "title": "🗣 Ian Rayt «Tottenxem» bilan durangdan so‘ng «Arsenal»ni yanvarda yangi futbolchi sotib olishga chaqirdi",
       "short": "Rayt «Arsenal»ni transferga chaqirdi",
       "body": "«Arsenal»ning sobiq hujumchisi Ian Rayt «Tottenxem» bilan durangdan (1:1) so‘ng London klubini yanvar oyida tarkibni kuchaytirishga chaqirdi. U jamoaning o‘yinini tanqid qilib, yangi futbolchilar zarurligini ta’kidladi.\n\nRaytning fikricha, «Arsenal» uchrashuv davomida juda sekin harakat qildi va ko‘plab futbolchilar o‘z darajasida o‘ynay olmadi. U Gabrielning burchakdan urgan goli jamoani qutqarib qolganidan mamnunligini bildirdi, ammo Kalafyori va Timber yetarlicha foyda keltirmaganini aytdi.\n\nEkspert klub rahbariyatini 70–75 million funtdan qimmatroq turadigan va jamoaga tezlik bag‘ishlay oladigan futbolchini sotib olishga undadi.",
@@ -844,6 +836,10 @@
       {
         "short": "Napoli Zirkzeni niyat qilmoqda",
         "link": "https://t.me/premliga_uz/326"
+      },
+      {
+        "short": "Nasri Sherkini Enzodan ustun qo'ydi",
+        "link": "https://t.me/premliga_uz/328"
       }
     ]
   },
