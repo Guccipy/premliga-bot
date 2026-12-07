@@ -749,14 +749,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Diogu Dalot ochiq o‘yindan vaziyatlar yaratish bo‘yicha APLning eng yaxshi himoyachisiga aylandi",
-      "short": "Dalot vaziyat yaratishda APLda tengsiz",
-      "body": "«Manchestr Yunayted» himoyachisi Diogu Dalot joriy mavsumda ochiq o‘yindan golli vaziyatlar yaratish bo‘yicha Angliya Premer-ligasining barcha himoyachilari orasida yetakchilik qilmoqda. Statman Dave ma'lumotlariga ko‘ra, portugaliyalik futbolchi hisobida 19 ta shunday vaziyat mavjud.\n\n«Koventri Siti»ga qarshi o‘yinda (3:1) Dalot 90 daqiqa maydonda harakat qildi. U Brunu Fernandeshga golli uzatma berishdan tashqari, 86 marta to‘pga tegindi hamda 10 marta to‘pni jamoasiga qaytarib olib berdi. Bu g‘alaba Maurisio Pochettino uchun «MYu» bosh murabbiyi sifatidagi birinchi APL g‘alabasi bo‘ldi.",
-      "image": "https://britball.net/_nw/150/72150165.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/diogu_dalot_stal_luchshim_zashhitnikom_apl_po_kolichestvu_sozdannykh_momentov_s_igry/2026-12-07-15077"
-    },
-    {
       "title": "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
       "short": "Mareska «Siti»ni tark eta olmaydi",
       "body": "«Manchestr Siti» bosh murabbiyi Enso Mareska klubga APL moliyaviy qoidalarini buzgani uchun sanksiyalar topshirilgan taqdirda ham shartnomasini bekor qila olmaydi. The Telegraph nashrining xabar berishicha, uning kelishuvida bunday holatlar ko‘zda tutilmagan.\n\nMareskaning mehnat shartnomasida ochkolarni olib tashlash yoki jamoani Premer-ligadan chetlatish kabi ssenariylar yuz berganda klubni tark etishga ruxsat beruvchi bandlar yo‘q. Mutaxassis iyun oyida «Siti» bilan uch yillik shartnoma imzolagan edi.",
@@ -1174,6 +1166,10 @@
       {
         "short": "VAR’siz «Chelsi» APLda 3-o‘ringa ko‘tarilardi",
         "link": "https://t.me/premliga_uz/383"
+      },
+      {
+        "short": "Dalot vaziyat yaratishda APLda tengsiz",
+        "link": "https://t.me/premliga_uz/384"
       }
     ]
   },
