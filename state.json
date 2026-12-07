@@ -694,14 +694,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
-      "short": "Globe Soccer Awards yil murabbiyi nomzodlari",
-      "body": "Globe Soccer Awards 2026-yilning eng yaxshi murabbiyi sovrini uchun da’vogarlar short-listini e’lon qildi.\n\nFinalchilar ro‘yxatidan Mikel Arteta («Arsenal»), Kristian Kivu («Inter»), Luis Enrike («PSJ»), Fransesk Fabregas («Komo»), Xansi Flik («Barselona»), Luis de la Fuente (Ispaniya terma jamoasi), Vensan Kompani («Bavariya») va Pere Romeu («Barselona» ayollar jamoasi) o‘rin oldi.\n\nMukofotlash marosimi 28-dekabr kuni bo‘lib o‘tadi. O‘tgan yili ushbu sovringa Luis Enrike loyiq ko‘rilgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/088/2/share/d596ff_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460882-enrike-flik-arteta-de-la-fuente-i-fabregas-v-short-liste-premii-luchsh.html"
-    },
-    {
       "title": "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
       "short": "Gabriel Shimoliy London derbisining eng yaxshisi",
       "body": "«Arsenal» himoyachisi Gabriel Magalyaynsh APL 15-turidan o‘rin olgan «Tottenxem»ga qarshi o‘yinda (1:1) GOL indeksi bo‘yicha eng yuqori — 8,1 ball oldi. U 74-daqiqada hisobni tenglashtirgan edi.\n\n«Kanonirlar» safida Deklan Rays 7,7, Eberechi Eze 7,5 ballga loyiq ko‘rildi. Kay Xaverts esa 6,5 ball oldi.\n\n«Shporlar» tarkibida eng yaxshi ko‘rsatkichni Robertson (7,4) qayd etdi. Gol muallifi Moxammed Kudus 7,0 ballga ega bo‘ldi.",
@@ -938,6 +930,10 @@
       {
         "short": "Emeri PSJga qarshi o'yin haqida",
         "link": "https://t.me/premliga_uz/345"
+      },
+      {
+        "short": "Globe Soccer Awards yil murabbiyi nomzodlari",
+        "link": "https://t.me/premliga_uz/346"
       }
     ]
   },
