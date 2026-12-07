@@ -721,7 +721,7 @@
     "🗣 Rodri «Man Siti» ishi haqida: «Shu yillar davomida maydonda ko‘rsatgan o‘yinimiz ajoyib edi»"
   ],
   "queue": [],
-  "gemini_next": 1796664234.8463416,
+  "gemini_next": 1796667942.62035,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -1043,5 +1043,6 @@
       }
     ]
   },
-  "digest_sent": ""
+  "digest_sent": "",
+  "last_error": "2026-12-07 17:25 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
