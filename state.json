@@ -705,14 +705,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Angliya futbolini o‘zgartirgan ikki himoyachi: Endryu Robertson va Trent Aleksander-Arnold rekordining tarixi",
-      "short": "Robertson va Trent assistlar bo'yicha tenglashdi",
-      "body": "Endryu Robertson Premer-liga tarixida himoyachilar orasida golli uzatmalar soni bo‘yicha Trent Aleksander-Arnoldga yetib oldi. \"Liverpul\"ning sobiq jamoadoshlari hisobida 64 tadan assist bor, biroq ular bu natijaga mutlaqo har xil uslubda erishgan.\n\nRobertson o‘zining 64-uzatmasini \"Tottenxem\" tarkibida bajardi. Shotlandiyalik futbolchi 56 ta assistni \"Liverpul\"da amalga oshirgan bo‘lsa, London klubida 13 ta o‘yinda 4 ta golli pas berishga ulgurdi.\n\nTrent maydon chukuridan ajoyib paslar uzatib, markaziy yarim himoyachi rolini bajarsa, Robertson qanot bo‘ylab tezkor reydlari va o‘z vaqtida amalga oshirilgan uzatmalari bilan raqib himoyasini parchalaydi.",
-      "image": "https://britball.net/_nw/150/97726004.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dva_zashhitnika_izmenivshie_anglijskij_futbol_istorija_rekorda_ehndrju_robertsona_i_trenta_aleksandera_arnolda/2026-12-07-15055"
-    },
-    {
       "title": "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
       "short": "Liverpul Bezos konsorsiumidan rozilik oldi",
       "body": "\"Liverpul\" 1892 Holdings konsorsiumi bilan tuzilgan bitim barcha zaruriy tartibga soluvchi organlar, jumladan Mustaqil futbol regulyatori va APL tomonidan tasdiqlanganini e'lon qildi. Ushbu konsorsium investorlari orasida milliarder Jeff Bezos ham bor.\n\nYozda ma'lum bo‘lganidek, Amit Bhatiya boshchiligidagi konsorsium klubning 30% aksiyasini 1,65 milliard funt sterlingga sotib olgan edi. Bitim rasman yakunlanish arafasida.\n\nShunga qaramay, Fenway Sports Group (FSG) kompaniyasi \"Liverpul\"ning aksiyalari aksariyat qismini va operatsion nazoratini o‘zida saqlab qoladi. Yangi sarmoyalar klubning uzoq muddatli maqsadlariga xizmat qiladi.",
@@ -977,6 +969,10 @@
       {
         "short": "Lineker Artetani Doumanga imkon berishga chaqirdi",
         "link": "https://t.me/premliga_uz/350"
+      },
+      {
+        "short": "Robertson va Trent assistlar bo'yicha tenglashdi",
+        "link": "https://t.me/premliga_uz/351"
       }
     ]
   },
