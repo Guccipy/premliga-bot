@@ -684,14 +684,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
-      "short": "Globe Soccer Awards nomzodlari e'lon qilindi",
-      "body": "Globe Soccer Awards tashkiloti 2026-yilning eng yaxshi futbolchisi sovrini uchun da’vogarlar short-listini e’lon qildi.\n\nFinalchilar qatoridan Usmon Dembele, Ashraf Hakimi, Xvicha Kvaratsxeliya, Vitinya (hammasi — PSJ), Jud Bellingem, Kilian Mbappe (ikkisi — «Real»), Pau Kubarsi, Lamine Yamal, Rodri (hammasi — «Barselona»), Bukayo Saka («Arsenal»), Erling Xoland («Man Siti»), Garri Keyn, Maykl Olise (ikkisi — «Bavariya») va Lionel Messi («Inter Mayami») joy oldi.\n\nO‘tgan yili ushbu mukofotni Usmon Dembele qo‘lga kiritgan edi. G‘oliblarni taqdirlash marosimi 2026-yil 28-dekabr kuni bo‘lib o‘tadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/086/4/share/27d9bc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117460864-messi-kejn-yamal-mbappe-xvicha-xolandbellingem-olise-v-short-liste-pre.html"
-    },
-    {
       "title": "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»",
       "short": "Nevill MYu fanatlarining namoyishi haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq futbolchisi Gari Nevill klub muxlislarining norozilik namoyishlariga munosabat bildirdi. «Koventri»ga qarshi o‘yindan oldin fanatlar jamoa avtobusini to‘sib qo‘ygani sababli uchrashuv 1,5 soatga kechikib boshlangan edi.\n\nNevillning ta’kidlashicha, agar muxlislar jamoa avtobusini to‘sib qo‘yish darajasiga yetgan bo‘lsa, klub egalari vaziyat ustida jiddiy o‘ylab ko‘rishlari kerak. Fanatlar o‘zlarini klubga daxldor his qilmay qo‘ygani uchun ham shunday keskin choraga qo‘l urishgan.\n\nNevill bu voqea 50-100 yildan keyin ham futbol klubi tarixidagi muhim va afsonaviy lahza sifatida eslanishini aytdi.",
@@ -888,6 +880,10 @@
       {
         "short": "Nusa YeChLdagi MYu bilan o'yin haqida gapirdi",
         "link": "https://t.me/premliga_uz/339"
+      },
+      {
+        "short": "Globe Soccer Awards nomzodlari e'lon qilindi",
+        "link": "https://t.me/premliga_uz/340"
       }
     ]
   },
