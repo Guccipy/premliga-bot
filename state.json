@@ -728,16 +728,7 @@
     "🚌 «MYu» «RB Leypsig» bilan o‘yinga odatdagidek boradi — Pochettino",
     "🗣 Peti Pasga «MYu»ga o‘tmaslikni maslahat berdi: «Bu karyera uchun katta tavakkalchilik»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Peti Pasga «MYu»ga o‘tmaslikni maslahat berdi: «Bu karyera uchun katta tavakkalchilik»",
-      "short": "Peti Pasni MYuga o'tmaslikka chaqirdi",
-      "body": "«Chelsi»ning sobiq futbolchisi Emmanuel Peti Niko Pasga «Manchester Yunayted»ga o‘tish qarorini qabul qilishdan oldin yaxshilab o‘ylab ko‘rishni maslahat berdi.\n\n«Har qanday futbolchi qayerdadir porlab qolsa, «MYu» darhol uni sotib olmoqchi bo‘ladi. «Chelsi»da ham xuddi shunday. Lekin ularga aniq qarash kerak! Niko Pas — ajoyib futbolchi, ammo «MYu» hozir u uchun mos muhit emas deb o‘ylayman. Bu karyera uchun katta tavakkalchilik bo‘ladi», — dedi Peti.\n\nPeti «Komo»da Fabregas qo‘l ostida Pas yaxshi rivojlanayotganini ta’kidlab, «MYu» endi avvalgi mavqeiga ega emasligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/133/6/share/41c21e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461336-peti-ne-sovetuet-pasu-idti-v-myu-eto-budet-lotereej-bolshim-riskom-dly.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796670719.7491763,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1081,6 +1072,10 @@
       {
         "short": "MYu stadionga odatdagidek boradi",
         "link": "https://t.me/premliga_uz/368"
+      },
+      {
+        "short": "Peti Pasni MYuga o'tmaslikka chaqirdi",
+        "link": "https://t.me/premliga_uz/369"
       }
     ]
   },
