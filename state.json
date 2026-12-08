@@ -523,7 +523,8 @@
       1117462166,
       1117462219,
       1117462257,
-      1117462290
+      1117462290,
+      1117462336
     ],
     "championat": [
       6718334,
@@ -797,7 +798,7 @@
     "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi"
   ],
   "queue": [],
-  "gemini_next": 1796751735.407985,
+  "gemini_next": 1796755541.0164244,
   "recent_originals": [
     "Самир Насри: «У Райана Шерки больше магии в атаке, чем у Энцо Фернандеса»",
     "Иан Райт призвал «Арсенал» подписать игрока в январе после ничьей с «Тоттенхэмом»",
@@ -1484,5 +1485,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-07"
+  "digest_sent": "2026-12-07",
+  "last_error": "2026-12-08 17:45 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
