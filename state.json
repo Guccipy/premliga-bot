@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      14552,
-      14551,
-      14550,
-      14549,
-      14548,
-      14547,
-      14546,
       14543,
       14538,
       14535,
@@ -300,7 +293,14 @@
       15077,
       15079,
       15080,
-      15081
+      15081,
+      15083,
+      15084,
+      15085,
+      15086,
+      15087,
+      15088,
+      15089
     ],
     "sportsru": [
       1117451981,
@@ -500,7 +500,9 @@
       1117461546,
       1117461548,
       1117461552,
-      1117461587
+      1117461587,
+      1117461720,
+      1117461640
     ],
     "championat": [
       6718334,
@@ -670,16 +672,11 @@
       6730816,
       6730894,
       6730950,
-      6730970
+      6730970,
+      6731236
     ]
   },
   "recent_titles": [
-    "📊 «Arsenal» 2022-yil may oyidan beri «Tottenxem»ga yutqazmayapti — so‘nggi 9 ta o‘yinda 7 g‘alaba va 2 durang",
-    "📊 «Arsenal» APL 14-turidan so‘ng «Man Siti»dan 4 ochkoga o‘zib ketmoqda. «Liverpul» 6, «Brayton» 7, «Chelsi» 9, «MYu» 20 ochko ortda",
-    "📉 «Arsenal» ketma-ket 5 o‘yinda g‘alaba qozona olmayapti — bunday seriya o‘tgan mavsumdan oldingi mavsumdan beri bo‘lmagandi. Oldinda «Real» bilan bahs",
-    "🤝 «Tottenxem» va «Arsenal» APL 14-turidagi Shimoliy London derbisida durang o‘ynadi",
-    "🗣 Sisse Soboslainining «Real»ga ehtimoliy o‘tishi haqida fikr bildirdi",
-    "🗣 Arteta bilan ochiq suhbat Maduekega «Arsenal»da o‘zini ko‘rsatishga yordam berdi",
     "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
     "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
     "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari",
@@ -753,10 +750,57 @@
     "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
     "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi",
     "💶 «MYu» Fernandesni sotib oladigan bo‘lsa, 30 mln yevro to‘lashiga to‘g‘ri keladi. Bu «Espanol» to‘purarining tovon puli",
-    "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin"
+    "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin",
+    "🕊 «Liverpul» va «Portu» YeChL o‘yini oldidan Diogu Jota xotirasini yod etadi",
+    "🗣 Morgan Rodjers: ««Man Siti» bilan o‘yin yetakchilarga qanchalik yaqin ekanimizni ko‘rsatadi»",
+    "🗣 Vitinya «Vulverxempton»dagi omadsiz ijara unga kuchliroq bo‘lishga qanday yordam berganini aytib berdi",
+    "🗣 Erling Xoland «Arsenal»ni Edegalni qadrlashga chaqirdi: «Ular u haqida yaxshi qayg‘urishlari kerak»",
+    "🗣 Rud Gullit: «Zirkze «MYu»dan ketishi kerak, hozirgi o‘yin uslubi unga mos kelmaydi. Italiyaga yo‘l olsin»",
+    "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida"
   ],
-  "queue": [],
-  "gemini_next": 1796717447.8287728,
+  "queue": [
+    {
+      "title": "🗣 Morgan Rodjers: ««Man Siti» bilan o‘yin yetakchilarga qanchalik yaqin ekanimizni ko‘rsatadi»",
+      "short": "Rodjers Man Siti bilan o‘yin haqida",
+      "body": "«Chelsi» yarimhimoyachisi Morgan Rodjers «Manchester Siti»ga qarshi bo‘lajak uchrashuv londonliklarga Premer-liga yetakchilari fonida o‘z darajasini baholashga yordam beradi deb hisoblaydi. Bu haqda u «Liverpul» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng aytib o‘tdi.\n\n«Chelsi» ketma-ket ikki o‘yinda g‘alaba qozondi. Rodjersning ta'kidlashicha, «Liverpul»ga qarshi bahs ajoyib o‘tdi va jamoa o‘zini munosib ko‘rsatdi.\n\n«Manchester Siti» — juda kuchli jamoa. Mehmondagi o‘yin qiyin kechadi, ammo aynan shunday bahslarda o‘zimizni sinab ko‘rib, yetakchilardan qanchalik ortda qolayotganimizni tushunishni xohlaymiz», — dedi Rodjers.\n\n12-dekabr kuni «Chelsi» safarda APLda ikkinchi o‘rinda borayotgan «Man Siti» mehmoni bo‘ladi.",
+      "image": "https://britball.net/_nw/150/08190198.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/morgan_rodzhers_match_s_manchester_siti_pokazhet_naskolko_my_blizki_k_lideram/2026-12-08-15087"
+    },
+    {
+      "title": "🗣 Vitinya «Vulverxempton»dagi omadsiz ijara unga kuchliroq bo‘lishga qanday yordam berganini aytib berdi",
+      "short": "Vitinya Vulverxemptondagi ijarasi haqida",
+      "body": "«Pari Sen-Jermen» yarimhimoyachisi Vitinya 2020/21-yilgi mavsumda «Vulverxempton»dagi qiyin davr haqida gapirdi. Portugaliyalik futbolchining so‘zlariga ko‘ra, bu tajriba futbol nuqtai nazaridan kutilgan natijani bermagan bo‘lsa-da, uning ruhiy chidamliligini oshirishga yordam bergan.\n\nVitinya 2020-yil yozida «Portu»dan Angliya klubiga o‘tgan va raqobat sabab kam o‘yin amaliyotiga ega bo‘lgan.\n\n«Futbol nuqtai nazaridan va COVID tufayli bu qiyin davr edi. Ammo bu kelajakda menga juda yordam berdi deb o‘ylayman. Qiyinchiliklarga duch kelganingda o‘zingda borligini bilmagan kuchni topishing kerak», — dedi 26 yoshli futbolchi.",
+      "image": "https://britball.net/_nw/150/58086644.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vitinja_rasskazal_kak_neudachnaja_arenda_v_vulverkhehmptone_pomogla_emu_stat_silnee/2026-12-08-15088"
+    },
+    {
+      "title": "🗣 Erling Xoland «Arsenal»ni Edegalni qadrlashga chaqirdi: «Ular u haqida yaxshi qayg‘urishlari kerak»",
+      "short": "Xoland Arsenalni Edegalni qadrlashga chaqirdi",
+      "body": "«Manchester Siti» hujumchisi Erling Xoland «Arsenal»ni Martin Edegalni qadrlashga chaqirdi. Uning ta'kidlashicha, London klubi shunday futbolchiga ega bo‘lganidan juda omadli.\n\nEdegal jarohatlardan so‘ng o‘zining eng yaxshi formasiga qaytishda qiyinchiliklarga uchramoqda va «Tottenxem» bilan durangdan (1:1) so‘ng tanqidlarga uchradi.\n\n«Martin — terma jamoamiz sardori. U juda yaxshi yigit, katta qalbga ega. «Arsenal»ning omadi kelgan, ular u haqida yaxshi qayg‘urishlari kerak, chunki u bunga loyiq», — dedi Xoland TNT Sports'ga bergan intervyusida.",
+      "image": "https://britball.net/_nw/150/67760712.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehrling_kholand_prizval_arsenal_cenit_ehdegora_oni_dolzhny_khorosho_o_njom_zabotitsja/2026-12-08-15089"
+    },
+    {
+      "title": "🗣 Rud Gullit: «Zirkze «MYu»dan ketishi kerak, hozirgi o‘yin uslubi unga mos kelmaydi. Italiyaga yo‘l olsin»",
+      "short": "Gullit Zirkzeni MYudan ketishga chaqirdi",
+      "body": "«Milan»ning sobiq yarimhimoyachisi Rud Gullit «Manchester Yunayted» hujumchisi Joshua Zirkzeni klubni tark etishga chaqirdi. Joriy APL mavsumining 10 ta o‘yinida futbolchi hisobida 1 ta gol bor.\n\n«Muhimi bitta: Zirkze ketishi kerak. Italiyaga yo‘l olsin — bu unga mos keladi. Hozir u juda qiyin davrni boshdan kechirmoqda, ishlar o‘xshamayapti va muxlislarni ham o‘ziga qarata olmadi.\n\nU texnikali futbolchi, ammo hozirgi o o‘yin uslubi unga mos emas. Shuning uchun u dekabrdayoq ketib, Italiyada o‘ynaydi deb umid qilaman», — dedi Gullit.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/164/0/share/b5204b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461640-rud-gullit-zirkze-dolzhen-ujti-iz-myu-nyneshnij-stil-igry-emu-ne-podxo.html"
+    },
+    {
+      "title": "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida",
+      "short": "Martines Argentina terma jamoasi haqida",
+      "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines milliy terma jamoani tanqid qilayotgan muxlislar ularga hasad qilayotganini aytdi. Martinesning so‘zlariga ko‘ra, Skalonining shogirdlari maydonda bir yoqadan bosh chiqarib harakat qiladi.\n\n«Odamlar Argentina terma jamoasini tanqid qilishadi, chunki meningcha, ular ahilligimizga hasad qilishadi. Ular eng iqtidorli emasligimizni bilishadi. Futbolchilari yaxshiroq bo‘lgan terma jamoalar bor, lekin maydonda barchamiz itdek kurashamiz», — deydi Martines Romano keltirgan iqtibosda.\n\nMartines Argentina terma jamoasi safida 2022-yilgi jahon chempionati g‘olibi hisoblanadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/n/z/na-pole-my-vse-kak-sobaki-emiliano-martines-o-sbornoj-argentiny_1796716619157435401.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6731236-na-pole-my-vse-kak-sobaki-emiliano-martines-o-sbornoj-argentiny.html"
+    }
+  ],
+  "gemini_next": 1796720684.3755717,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -871,7 +915,14 @@
     "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ",
     "«МЮ» в случае покупки Фернандеса придется отдать 30 млн евро. Таковы отступные лучшего бомбардира «Эспаньола»",
     "«Арсенал» может купить полузащитника сборной Англии за € 90 млн",
-    "«Манчестер Юнайтед» может быть продан саудовцам. Стала известна возможная сумма"
+    "«Манчестер Юнайтед» может быть продан саудовцам. Стала известна возможная сумма",
+    "«Манчестер Сити» не включил в контракт Марески пункт о выходе из-за возможных санкций",
+    "«Ливерпуль» и «Порту» почтят память Диогу Жоты перед матчем Лиги чемпионов",
+    "Морган Роджерс: «Матч с «Манчестер Сити» покажет, насколько мы близки к лидерам»",
+    "Витинья рассказал, как неудачная аренда в «Вулверхэмптоне» помогла ему стать сильнее",
+    "Эрлинг Холанд призвал «Арсенал» ценить Эдегора: «Они должны хорошо о нём заботиться»",
+    "Руд Гуллит: «Зиркзе должен уйти из «МЮ», нынешний стиль игры ему не подходит. Пусть отправляется в Италию»",
+    "«На поле мы все как собаки». Эмилиано Мартинес — о сборной Аргентины"
   ],
   "daily": {
     "2026-12-07": [
@@ -1208,9 +1259,12 @@
       {
         "short": "Arsenal Uortonni 90 mln yevroga olmoqchi",
         "link": "https://t.me/premliga_uz/393"
+      },
+      {
+        "short": "Liverpul va Portu Jota xotirasini yod etadi",
+        "link": "https://t.me/premliga_uz/394"
       }
     ]
   },
-  "digest_sent": "2026-12-07",
-  "last_error": "2026-12-08 07:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-07"
 }
