@@ -1,15 +1,6 @@
 {
   "seen": {
     "britball": [
-      14543,
-      14538,
-      14535,
-      14533,
-      14532,
-      14526,
-      14525,
-      14530,
-      14559,
       14574,
       14575,
       14576,
@@ -300,7 +291,16 @@
       15086,
       15087,
       15088,
-      15089
+      15089,
+      15091,
+      15093,
+      15096,
+      15097,
+      15098,
+      15099,
+      15100,
+      15101,
+      15102
     ],
     "sportsru": [
       1117451981,
@@ -502,7 +502,8 @@
       1117461552,
       1117461587,
       1117461720,
-      1117461640
+      1117461640,
+      1117461761
     ],
     "championat": [
       6718334,
@@ -673,16 +674,12 @@
       6730894,
       6730950,
       6730970,
-      6731236
+      6731236,
+      6731252,
+      6731298
     ]
   },
   "recent_titles": [
-    "🎯 Xabi Alonso «Chelsi»ga «Real» akademiyasidagi sobiq shogirdini olib kelmoqchi",
-    "🗣 De Zerbi «Arsenal» bilan 1:1 haqida: «Ikki buyuk jamoaning ajoyib o‘yini. «Tottenxem» g‘alabaga loyiq edi, biz jamoa qurmoqdamiz»",
-    "⚽️ Futbol bo‘yicha Angliya chempionati 2026/2027-yilgi mavsumi 14-tur o‘yinlari natijalari",
-    "🎯 «Bavariya» va «Liverpul» 17 yoshli braziliyalik iqtidor Eduardo Papeni o‘z safiga qo‘shib olmoqchi",
-    "🏌️ Pep Gvardiolaning «Man Siti»dan keyingi hayoti: golf, oila va katta futbolga qaytish",
-    "🗣 Arteta «Tottenxem» bilan 1:1 haqida: ««Arsenal» birinchi bo‘limda ustunlik qildi, lekin keskinlik yetishmadi»",
     "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»",
     "🗣 Teddi Sheringem Avram Gleyzerni keskin tanqid qildi va «Manchester Yunayted» APLdan chiqib ketishi mumkinligidan ogohlantirdi",
     "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
@@ -756,10 +753,57 @@
     "🗣 Vitinya «Vulverxempton»dagi omadsiz ijara unga kuchliroq bo‘lishga qanday yordam berganini aytib berdi",
     "🗣 Erling Xoland «Arsenal»ni Edegalni qadrlashga chaqirdi: «Ular u haqida yaxshi qayg‘urishlari kerak»",
     "🗣 Rud Gullit: «Zirkze «MYu»dan ketishi kerak, hozirgi o‘yin uslubi unga mos kelmaydi. Italiyaga yo‘l olsin»",
-    "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida"
+    "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida",
+    "🎯 «Arsenal» Breno Sales uchun 10 mln yevro taklif qildi",
+    "🎯 «Yuventus» «Manchester Yunayted» futbolchisini sotib olmoqchi",
+    "🎯 Erling Xoland faoliyatini davom ettirish uchun yangi klub tanladi",
+    "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
+    "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
+    "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur"
   ],
-  "queue": [],
-  "gemini_next": 1796720684.3755717,
+  "queue": [
+    {
+      "title": "🎯 «Yuventus» «Manchester Yunayted» futbolchisini sotib olmoqchi",
+      "short": "Yuventus Sheshko transferiga qiziqish bildirmoqda",
+      "body": "«Yuventus» «Manchester Yunayted» hujumchisi Benyamin Sheshkoni yanvar oyidagi transfer oynasi uchun o‘z maqsadlari ro‘yxatiga kiritdi, deb xabar beradi La Gazzetta dello Sport. Turindagi klub bosh murabbiyi Luchano Spalletti yanvarda markaziy hujumchi pozitsiyasini kuchaytirmoqchi.\n\nBiroq hozircha mutaxassis uchun asosiy niyat Djanluka Skamakka bo‘lib turibdi. UYeFAning moliyaviy cheklovlari sababli «Yuventus» sloveniyalik hujumchini ma'lum shartlar bajarilganda sotib olish majburiyati bilan ijaraga olish variantini ko‘rib chiqishi mumkin.",
+      "image": "https://britball.net/_nw/150/96118467.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/juventus_zainteresovan_v_transfere_igroka_manchester_junajted/2026-12-08-15099"
+    },
+    {
+      "title": "🎯 Erling Xoland faoliyatini davom ettirish uchun yangi klub tanladi",
+      "short": "Xoland faoliyatini Barselonada davom ettirmoqchi",
+      "body": "«Manchester Siti» hujumchisi Erling Xoland 2027-yilda «Barselona»ga o‘tishni xohlamoqda va o‘z vakillaridan boshqa klublar bilan muzokaralarni to‘xtatishni so‘radi, deb xabar beradi El Nacional. Norvegiyalik futbolchi Rodri bilan yana birga o‘ynashni hamda Xansi-Diter Flik qo‘l ostida Lamin Yamal bilan bir jamoada harakat qilishni rejalashtirmoqda.\n\nXolandning rejalari ga Premer-liga moliyaviy qoidalarini buzganlik bo‘yicha tekshiruvlar yakunlariga ko‘ra «Man Siti»ga nisbatan jiddiy sanksiyalar qo‘llanishi ehtimoli ham ta'sir ko‘rsatmoqda. Biroq «Barselona» transfer va ish haqi uchun katta mablag‘ topishi kerak bo‘ladi.",
+      "image": "https://britball.net/_nw/151/66920312.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehrling_kholand_vybral_novyj_klub_dlja_prodolzhenija_karery/2026-12-08-15100"
+    },
+    {
+      "title": "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
+      "short": "Bornmut Krupini yanvarda sotishni rad etdi",
+      "body": "«Bornmut» «Arsenal»ning qiziqishiga qaramay, yanvar oyidagi transfer oynasida hujumchi Djunior Krupini sotmoqchi emas, deb xabar beradi TEAMtalk. 20 yoshli fransiyalik futbolchi atrofidagi vaziyatni «Arsenal»dan tashqari «Tottenxem», «Barselona» va PSJ ham kuzatib bormoqda.\n\n«Bornmut» rahbariyati yanvar oyida hujumchi bo‘yicha tushadigan barcha takliflarni rad etmoqchi. Jamoa bosh murabbiyi Marko Roze ham klub qishki transfer oynasida futbolchilarni sotishni rejalashtirmayotganini tasdiqladi.",
+      "image": "https://britball.net/_nw/151/66772192.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bornmut_otkazalsja_prodavat_zhuniora_krupi_v_janvare/2026-12-08-15102"
+    },
+    {
+      "title": "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
+      "short": "Fabregas Artetaning Arsenal dagi ishini maqtadi",
+      "body": "«Arsenal»ning sobiq yarimhimoyachisi Fransesk Fabregas London klubi bosh murabbiyi Mikel Artetaning faoliyati haqida fikr bildirdi. Arteta 2019-yilda «Arsenal»ni boshqargan edi. O‘tgan mavsumda «kanonirlar» uning qo‘l ostida Angliya chempioni bo‘lishdi va Chempionlar ligasi finaligacha yetib borishdi.\n\n«Mikel ajoyib ishni amalga oshirmoqda. U murakkab bir davrda keldi, sabr-toqat ko‘rsatdi va vaziyatni o‘zgartirish uchun kerakli vaqtga ega bo‘ldi. U o‘ziga bo‘lgan ishonchi baland yosh jamoa qurdi. Mikel futbolchilarga va umuman klubga ko‘p narsa berdi. Necha yillik rivojlanishdan so‘ng, ular nihoyat asosiy sovrinlarni yutishmoqda», — dedi Fabregas.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/176/1/share/ce215a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461761-fabregas-ob-artete-on-prishel-v-arsenal-v-slozhnyj-moment-poluchil-neo.html"
+    },
+    {
+      "title": "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
+      "short": "Amorim Brunu Fernandeshni Milanga olib kelmoqchi",
+      "body": "«Milan» yozda «Manchester Yunayted» yarimhimoyachisi Brunu Fernandeshni sotib olishni o‘z oldiga maqsad qilib qo‘ygan. Italiya klubi portugaliyalik futbolchini yozgi transfer oynasidagi asosiy niyat deb bilmoqda, deb xabar beradi jurnalist Ekrem Konur.\n\n«Milan» bosh murabbiyi Ruben Amorim yarimhimoyachi bilan yana birga ishlashni xohlaydi va uni jamoa uchun muhim o‘yinchi deb hisoblaydi. Yanvar oyidagi transfer varianti real deb qaralmayapti — milanliklar yozgacha vaziyatni kuzatishda davom etishadi. Hujumkor futbolchiga «Al-Hilol» ham qiziqmoqda.\n\nJoriy mavsumda Fernandesh «MYu» safida 19 ta o‘yinda maydonga tushib, 9 ta gol urdi va 5 ta golli uzatmani amalga oshirdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/o/w/trener-milana-amorim-nacelen-na-transfer-kapitana-manchester-yunajted-konur_1796719952821019585.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6731298-trener-milana-amorim-nacelen-na-transfer-kapitana-manchester-yunajted-konur.html"
+    }
+  ],
+  "gemini_next": 1796723310.601404,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -881,7 +925,15 @@
     "Витинья рассказал, как неудачная аренда в «Вулверхэмптоне» помогла ему стать сильнее",
     "Эрлинг Холанд призвал «Арсенал» ценить Эдегора: «Они должны хорошо о нём заботиться»",
     "Руд Гуллит: «Зиркзе должен уйти из «МЮ», нынешний стиль игры ему не подходит. Пусть отправляется в Италию»",
-    "«На поле мы все как собаки». Эмилиано Мартинес — о сборной Аргентины"
+    "«На поле мы все как собаки». Эмилиано Мартинес — о сборной Аргентины",
+    "«Арсенал» предложил 10 млн евро за Брено Салеса",
+    "«Ювентус» заинтересован в трансфере игрока «Манчестер Юнайтед»",
+    "Эрлинг Холанд выбрал новый клуб для продолжения карьеры",
+    "«Арсенал» и «Брайтон» заинтересованы в трансфере нападающего «Милана»",
+    "«Борнмут» отказался продавать Жуниора Крупи в январе",
+    "Фабрегас об Артете: «Он пришел в «Арсенал» в сложный момент, получил необходимое время и построил молодую команду. Они наконец-то выигрывают трофеи – ради этого все и затевалось»",
+    "Холанд поручил вести переговоры о трансфере только с одним клубом — indykaila News",
+    "Тренер «Милана» Аморим нацелен на трансфер капитана «Манчестер Юнайтед» — Конур"
   ],
   "daily": {
     "2026-12-07": [
@@ -1242,6 +1294,10 @@
       {
         "short": "Martines Argentina terma jamoasi haqida",
         "link": "https://t.me/premliga_uz/399"
+      },
+      {
+        "short": "Arsenal Sales uchun 10 mln yevro taklif qildi",
+        "link": "https://t.me/premliga_uz/400"
       }
     ]
   },
