@@ -769,14 +769,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Luis Enrike Ibragim Mbayening nima uchun PSJdan «Aston Villa»ga o‘tganini tushuntirdi",
-      "short": "Luis Enrike Mbaye PSJdan ketganini tushuntirdi",
-      "body": "PSJ bosh murabbiyi Luis Enrike 18 yoshli Ibragim Mbayening o‘tgan yozda nima uchun Parij klubini tark etganini aytib berdi. Ispaniyalik mutaxassisning ta'kidlashicha, futbolchi asosiy jamoada o‘z imkoniyatini kutishdan charchagan.\n\nEnrike Mbayening salohiyatini yuqori baholadi va uning ketganidan afsusda ekanini bildirdi. Mbaye 1-sentyabr kuni 55 million yevro evaziga «Aston Villa»ga o‘tgan edi. U Unai Emeri qo‘l ostida muntazam o‘yin amaliyotiga ega bo‘lib, dastlabki 17 ta o‘yinda 1 ta gol urdi va 5 ta golli uzatma berdi.",
-      "image": "https://britball.net/_nw/151/84618261.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/luis_ehnrike_objasnil_pochemu_ibragim_mbaje_pokinul_pszh_radi_aston_villy/2026-12-08-15107"
-    },
-    {
       "title": "🗣 Merino JChdagi shon-shuhrat, og‘ir jarohat va «Arsenal»da zaxirada qolayotgani haqida gapirdi",
       "short": "Merino JCh va Arsenal zaxirasi haqida gapirdi",
       "body": "«Arsenal» yarimhimoyachisi Mikel Merino 2026-yil sarhisobini qildi. U ushbu yilda oyoq jarohatini boshdan kechirdi, ota bo‘ldi va Ispaniya terma jamoasi bilan jahon chempionatida g‘olib chiqdi. Merino JCh pley-offida ketma-ket ikkita o‘yinda gol urdi.\n\nIspaniyalik futbolchi «Arsenal»da o‘yin amaliyoti kamligiga ko‘nikish oson emasligini tan oldi. Shuningdek, u jamoadagi o‘rni bo‘yicha De la Fuente yoki Arteta bilan alohida gaplashmaganini bildirdi. Londondiklar «Real»ga qarshi o‘yinga ketma-ket 5 ta durang seriyasi bilan yetib kelishmoqda.",
@@ -1354,6 +1346,10 @@
       {
         "short": "Everton Flako Lopes uchun kurashga qo'shildi",
         "link": "https://t.me/premliga_uz/410"
+      },
+      {
+        "short": "Luis Enrike Mbaye PSJdan ketganini tushuntirdi",
+        "link": "https://t.me/premliga_uz/411"
       }
     ]
   },
