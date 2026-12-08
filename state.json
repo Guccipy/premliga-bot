@@ -763,14 +763,6 @@
   ],
   "queue": [
     {
-      "title": "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
-      "short": "Bornmut Krupini yanvarda sotishni rad etdi",
-      "body": "«Bornmut» «Arsenal»ning qiziqishiga qaramay, yanvar oyidagi transfer oynasida hujumchi Djunior Krupini sotmoqchi emas, deb xabar beradi TEAMtalk. 20 yoshli fransiyalik futbolchi atrofidagi vaziyatni «Arsenal»dan tashqari «Tottenxem», «Barselona» va PSJ ham kuzatib bormoqda.\n\n«Bornmut» rahbariyati yanvar oyida hujumchi bo‘yicha tushadigan barcha takliflarni rad etmoqchi. Jamoa bosh murabbiyi Marko Roze ham klub qishki transfer oynasida futbolchilarni sotishni rejalashtirmayotganini tasdiqladi.",
-      "image": "https://britball.net/_nw/151/66772192.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bornmut_otkazalsja_prodavat_zhuniora_krupi_v_janvare/2026-12-08-15102"
-    },
-    {
       "title": "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
       "short": "Fabregas Artetaning Arsenal dagi ishini maqtadi",
       "body": "«Arsenal»ning sobiq yarimhimoyachisi Fransesk Fabregas London klubi bosh murabbiyi Mikel Artetaning faoliyati haqida fikr bildirdi. Arteta 2019-yilda «Arsenal»ni boshqargan edi. O‘tgan mavsumda «kanonirlar» uning qo‘l ostida Angliya chempioni bo‘lishdi va Chempionlar ligasi finaligacha yetib borishdi.\n\n«Mikel ajoyib ishni amalga oshirmoqda. U murakkab bir davrda keldi, sabr-toqat ko‘rsatdi va vaziyatni o‘zgartirish uchun kerakli vaqtga ega bo‘ldi. U o‘ziga bo‘lgan ishonchi baland yosh jamoa qurdi. Mikel futbolchilarga va umuman klubga ko‘p narsa berdi. Necha yillik rivojlanishdan so‘ng, ular nihoyat asosiy sovrinlarni yutishmoqda», — dedi Fabregas.",
@@ -1290,6 +1282,10 @@
       {
         "short": "Xoland faoliyatini Barselonada davom ettirmoqchi",
         "link": "https://t.me/premliga_uz/402"
+      },
+      {
+        "short": "Bornmut Krupini yanvarda sotishni rad etdi",
+        "link": "https://t.me/premliga_uz/403"
       }
     ]
   },
