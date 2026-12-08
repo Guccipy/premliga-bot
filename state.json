@@ -781,14 +781,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Bir o‘yinda 143 ta tegish: nima uchun 20 yoshli Djustin Yanssen «Liverpul» uchun ideal xarid bo‘lishi mumkin",
-      "short": "Yanssen «Liverpul» uchun ideal xaridmi",
-      "body": "«Liverpul» maydon markazini nazorat qilish muammosini hal etish uchun «Norshellann»ning 20 yoshli yarimhimoyachisi Djustin Yanssenga e'tibor qaratishi lozim. Daniyalik futbolchi har bir o‘yinda o‘rtacha 93 marta to‘pga tegadi.\n\n«Lyungbyu»ga qarshi uchrashuvda u 143 marta to‘pga tegib, 120 ta uzatmadan 115 tasini aniq amalga oshirdi va raqib undan biror marta ham to‘pni olib qo‘ya olmadi. Tahlilchilar uni Rodri, Modrich va Kroosga o‘xshatishmoqda. Hozircha «Liverpul»ning futbolchiga aniq qiziqishi haqida ma'lumot yo‘q.",
-      "image": "https://britball.net/_nw/151/14896524.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/143_kasanija_za_match_pochemu_20_letnij_dzhastin_janssen_mozhet_stat_idealnym_priobreteniem_liverpulja/2026-12-08-15117"
-    },
-    {
       "title": "🏆 Virtse — muxlislar talqini bo‘yicha noyabr oyida APLning eng yaxshi futbolchisi. «Liverpul» yarimhimoyachisida 4 o‘yinda 2+3",
       "short": "Virtse noyabrda APLning eng yaxshisi",
       "body": "«Liverpul» yarimhimoyachisi Florian Virtse muxlislar talqiniga ko‘ra Angliya Premyer-ligasining noyabr oyidagi eng yaxshi futbolchisi deb topildi. 23 yoshli germaniyalik futbolchi Angliya professional futbolchilar assotsiatsiyasi (PFA) so‘rovnomasida g‘olib bo‘ldi.\n\nO‘tgan oyda Virtse to‘rtta uchrashuvda qatnashib, o‘z hisobiga 2 ta gol va 3 ta golli uzatma yozdirib qo‘ydi.",
@@ -1433,6 +1425,10 @@
       {
         "short": "Mak Allisterning kelajagi hali noaniq",
         "link": "https://t.me/premliga_uz/426"
+      },
+      {
+        "short": "Yanssen «Liverpul» uchun ideal xaridmi",
+        "link": "https://t.me/premliga_uz/427"
       }
     ]
   },
