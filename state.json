@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14805,
-      14825,
-      14832,
       14813,
       14814,
       14823,
@@ -300,7 +297,10 @@
       15127,
       15128,
       15129,
-      15132
+      15132,
+      15131,
+      15133,
+      15134
     ],
     "sportsru": [
       1117451981,
@@ -524,7 +524,10 @@
       1117462219,
       1117462257,
       1117462290,
-      1117462336
+      1117462336,
+      1117462318,
+      1117462391,
+      1117462422
     ],
     "championat": [
       6718334,
@@ -712,16 +715,12 @@
       6731998,
       6732018,
       6732022,
-      6732034
+      6732034,
+      6732050,
+      6732094
     ]
   },
   "recent_titles": [
-    "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi",
-    "🗣 Rodri «Siti»ga qarshi o‘yin oldidan: «Xoland har qanday jamoaga mos keladi, u deyarli har bir tegishida gol uradi. Rafinya esa dunyoda hammadan ko‘ra yaxshiroq formada»",
-    "🏥 Yoro mushak jarohati sabab bir necha haftani o‘tkazib yuboradi. «MYu» APLning «Koventri» bilan o‘yinni qo‘shimcha kechiktirishni rad etganidan norozi",
-    "🏆 Angliya iyun oyida Norvegiyani mag‘lub etsa, Millatlar ligasi final o‘yinlariga mezbonlik qiladi. O‘yinlar «MYu» va «Everton» stadionlarida bo‘lib o‘tadi (Rob Xarris)",
-    "🗣 Maresca «Siti» ishi haqida: «Klub rahbariyatidagi barchaga ishonaman. Hozir eng muhimi — «Barsa»ga qarshi o‘yin»",
-    "🗣 Maresca Xoland va «Barsa» haqida: «U dunyodagi eng yaxshi hujumchi, Erling «Man Siti»da qolganidan baxtiyor»",
     "🗣 Rodri «Man Siti» ishi haqida: «Shu yillar davomida maydonda ko‘rsatgan o‘yinimiz ajoyib edi»",
     "⚔️ «Barselona» — «Manchester Siti»: Rodri sobiq klubiga qarshi",
     "⚔️ «Arsenal» — «Real Madrid»: Joze Mourinyu revansh uchun Londonga qaytmoqda",
@@ -795,19 +794,58 @@
     "🗣 Arteta Mourinyu haqida: «Joze tahsinga loyiq, u odamlar bilan til topisha oladi va aqlli ish tutadi. Lekin vazifa — uni mag‘lub etish emas, «Real»ni yutish»",
     "⚖️ Gabriel gol oldidan Donnarummaga nisbatan fol ishlatgan, hakam va VAR adashgan — KMI komissiyasi xulosasi",
     "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
-    "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi"
+    "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi",
+    "💬 «Hayotimni Iso Masihga bag‘ishladim»: Maksans Lakrua e'tiqod unga jarohatlarni yengishga qanday yordam berishini gapirib berdi",
+    "🤝 «Liverpul» 27 yoshida faoliyatini yakunlagan futbolchi oldidagi va'dasini bajardi",
+    "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
+    "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
+    "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
+    "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»"
   ],
-  "queue": [],
-  "gemini_next": 1796757517.4673297,
+  "queue": [
+    {
+      "title": "🤝 «Liverpul» 27 yoshida faoliyatini yakunlagan futbolchi oldidagi va'dasini bajardi",
+      "short": "Liverpul sobiq futbolchisiga yordam berdi",
+      "body": "«Liverpul» o‘z akademiyasining sobiq tarbiyalanuvchisi Paulinyu Alveshga 27 yoshida faoliyatini yakunlashga majbur bo‘lganidan so‘ng UEFA B murabbiylik litsenziyasini olishda yordam berdi. Portugaliyalik futbolchi 2018-yilda klubni tark etayotganida, akademiya rahbarlari unga har qanday vaziyatda yordam berishga va'da berishgan edi.\n\n2025-yil boshida Alveshda spondiloartrit tashxisi qo‘yildi va u deyarli olti oy davomida yo‘ra olmadi. Sobiq futbolchi murojaat qilganidan so‘ng, mersisaydliklar uni murabbiylik kurslariga yozdirib, klub bazasida amaliyot o‘tashini tashkillashtirishdi.",
+      "image": "https://britball.net/_nw/151/55830016.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_sderzhal_obeshhanie_pered_futbolistom_zavershivshim_kareru_v_27_let/2026-12-08-15133"
+    },
+    {
+      "title": "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
+      "short": "Aguero Siti va Barselona farqini aytdi",
+      "body": "«Manchester Siti» va «Barselona»ning sobiq hujumchisi Serxio Aguero YeChLdagi bo‘lajak to‘qnashuv oldidan ikki klubni taqqosladi. Argentinalik afsonaning ta'kidlashicha, ayni vaqtda maydonda jamoalar o‘rtasida farq yo‘q, ammo «Barselona» emblemasi va tarixi dunyo bo‘ylab baribir ustunroq mavqega ega.\n\nAgueroning fikricha, «Siti» qancha sovrin yutmasin, kataloniyaliklarning boy tarixi baribir katta ta'sirga ega bo‘lib qolaveradi. Shuningdek, u bo‘lajak o‘yinda durang qayd etilishini taxmin qildi.",
+      "image": "https://britball.net/_nw/151/62583890.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dazhe_mnogochislennye_trofei_ne_izmenjat_ehtogo_aguehro_rasskazal_o_razlichijakh_mezhdu_siti_i_barselonoj/2026-12-08-15134"
+    },
+    {
+      "title": "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
+      "short": "APL ko'rsatkichlari bo'yicha yetakchilar",
+      "body": "Football365 nashri statistik ma'lumotlarga tayanib APLning turli ko‘rsatkichlar bo‘yicha yetakchilarini e'lon qildi. Erling Xoland zarbalar (46) va kutilgan gollar (8,48 xG) bo‘yicha birinchi o‘rinda bormoqda.\n\n«Brayton» yarimhimoyachisi Paskal Gross eng ko‘p yugurgan (144,1 km) va eng ko‘p golli vaziyat yaratgan (10) futbolchi bo‘ldi. Florian Virtse uzatilgan kalit paslar (37), Muhammad Kudus aldamchi harakatlar (29), Kay Xaverts esa ofsaydlar soni (16) bo‘yicha yetakchilik qilmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/231/8/share/30cc12_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462318-xoland-lidiruet-v-apl-po-udaram-i-xg-gross-po-sozdannym-golevym-moment.html"
+    },
+    {
+      "title": "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
+      "short": "Pol Merson Arsenal haqida gapirdi",
+      "body": "Pol Mersonning hisoblashicha, hujumdagi muammolar «Arsenal»ga chempionlik unvonini himoya qilishda xalaqit bermaydi. Uning ta'kidlashicha, «kanonirlar» hattoki yomon o‘yin ko‘rsatgan taqdirlarida ham mag‘lubiyatga uchramayotgani ularga ishonch bag‘ishlamoqda.\n\nMerson «Arsenal»ni yaxshi sozlangan mashinaga o‘xshatdi va unga faqat biroz moy quyish kerakligini aytdi. Jamoa hozircha ideal o‘ynamayotgan bo‘lsa-da, baribir turnir jadvalida peshqadamlikni saqlab qolmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/242/2/share/29fcf8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462422-pol-merson-arsenal-eto-mashina-otlazhennyj-mexanizm-nuzhno-lish-dolit-.html"
+    },
+    {
+      "title": "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»",
+      "short": "Beker YeChLdagi maqsad haqida",
+      "body": "«Liverpul» posboni Alison Beker jamoasining joriy mavsumdagi maqsadlari bilan o‘rtoqlashdi. Uning so‘zlariga ko‘ra, hozirgi eng asosiy vazifa — «Portu»ni mag‘lub etish va YeChLda kuchli sakkiztalikka kirib, keyingi bosqichga yo‘llanma olishdir.\n\nBeker jamoa har bir musobaqada va har bir o‘yinda bosqichma-bosqich harakat qilishi lozimligini ta'kidladi. Uning fikricha, mavsum oxiri haqida o‘ylash diqqatni jamlashga xalaqit beradi, shu sababli sabr-toqat va mehnat zarur.",
+      "image": "https://img.championat.com/s/1200x630/news/big/g/b/vratar-liverpulya-beker-pervoocheryodnaya-zadacha-projti-v-sleduyuschij-etap-ligi-chempion_1796749311112406038.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732050-golkiper-liverpulya-beker-pervoocheryodnaya-zadacha-projti-v-sleduyuschij-raund-lch.html"
+    }
+  ],
+  "gemini_next": 1796760228.6236053,
   "recent_originals": [
-    "Самир Насри: «У Райана Шерки больше магии в атаке, чем у Энцо Фернандеса»",
-    "Иан Райт призвал «Арсенал» подписать игрока в январе после ничьей с «Тоттенхэмом»",
-    "Служба безопасности «Манчестер Юнайтед» усилена после визита фаната к Омару Берраде",
-    "«Астон Вилла» включила Джона Меркадо в список трансферных целей",
-    "«Эвертон» включил Дестини Удоджи в список трансферных целей на январь",
-    "Ибрагим Мбайе раскрыл слова Унаи Эмери, вдохновившие «Астон Виллу» на камбэк с 0:3",
-    "Фил Фоден может покинуть «Манчестер Сити» уже в январе",
-    "Габриэль повторил рекорд «Арсенала» в дерби с «Тоттенхэмом», но остался недоволен",
     "Мохаммед Кудус рассказал о своём голе-шедевре и упущенной победе над «Арсеналом»",
     "Морган о тексте решения по делу «Ман Сити»: «Что скажешь теперь, Пеп? Пришло время осудить лжецов и мошенников, на которых ты работал, – иначе навсегда запятнаешь себя»",
     "Вингер «Лейпцига» Нуса: «МЮ» остается «МЮ» – это один из крупнейших клубов. Готовлюсь к тому, что они будут на пике уверенности. Матч ЛЧ на «Олд Траффорд» – это мечта»",
@@ -949,267 +987,17 @@
     "Защитник «МЮ» Йоро пропустит не менее шести недель из-за травмы — Хан",
     "Экспертная комиссия АПЛ назвала ошибки в судействе во время матча «Арсенала» и «Ман Сити»",
     "«МЮ» может побороться с «Ливерпулем» за покупку защитника сборной Италии — TEAMtalk",
-    "Голкипер Алисон Бекер высказался о желании остаться в «Ливерпуле»"
+    "Голкипер Алисон Бекер высказался о желании остаться в «Ливерпуле»",
+    "«Я посвятил свою жизнь Иисусу Христу»: Максанс Лакруа рассказал, как вера помогает ему преодолевать травмы",
+    "«Ливерпуль» сдержал обещание перед футболистом, завершившим карьеру в 27 лет",
+    "Даже многочисленные трофеи не изменят этого: Агуэро рассказал о различиях между «Сити» и «Барселоной»",
+    "Холанд лидирует в АПЛ по ударам и xG, Гросс – по созданным голевым моментам и пробегу, Виртц – по ключевым пасам, Хавертц – по офсайдам, Кудус – по обводкам, Цолакис – по сэйвам",
+    "Игроки «МЮ» по отдельности приедут на «Олд Траффорд» перед матчем с «Лейпцигом» – чтобы избежать повторения ситуации с протестующими фанатами (The Sun)",
+    "Пол Мерсон: «Арсенал» – это машина, отлаженный механизм, нужно лишь долить масла. Они не проигрывают, даже когда играют плохо, и статус непобедимой команды придает уверенности»",
+    "Вратарь «Ливерпуля» Бекер: первоочерёдная задача — пройти в следующий этап Лиги чемпионов",
+    "Голкипер «Ливерпуля» Алисон Бекер ответил, до какого возраста планирует играть"
   ],
   "daily": {
-    "2026-12-07": [
-      {
-        "short": "Emega Kaysedoning hurmati sababini aytdi",
-        "link": "https://t.me/premliga_uz/304"
-      },
-      {
-        "short": "Pochettino «MYu»ga Mitchellni olib kelmoqchi",
-        "link": "https://t.me/premliga_uz/305"
-      },
-      {
-        "short": "Madueke eng kuchli raqibini aytdi",
-        "link": "https://t.me/premliga_uz/306"
-      },
-      {
-        "short": "«Arsenal» «Tottenxem»ga 9 o‘yindirki yutqazmayapti",
-        "link": "https://t.me/premliga_uz/307"
-      },
-      {
-        "short": "«Arsenal» peshqadamlikni saqlab qolmoqda",
-        "link": "https://t.me/premliga_uz/308"
-      },
-      {
-        "short": "«Arsenal» 5 o‘yinda g‘alaba qozonolmadi",
-        "link": "https://t.me/premliga_uz/309"
-      },
-      {
-        "short": "Shimoliy London derbisida durang qayd etildi",
-        "link": "https://t.me/premliga_uz/310"
-      },
-      {
-        "short": "Sisse Soboslainining «Real»ga o‘tishi haqida",
-        "link": "https://t.me/premliga_uz/311"
-      },
-      {
-        "short": "Arteta bilan suhbat Maduekega yordam berdi",
-        "link": "https://t.me/premliga_uz/312"
-      },
-      {
-        "short": "Xabi Alonso «Chelsi»ga Ramonni olib kelmoqchi",
-        "link": "https://t.me/premliga_uz/313"
-      },
-      {
-        "short": "De Zerbi «Arsenal» bilan durang haqida",
-        "link": "https://t.me/premliga_uz/314"
-      },
-      {
-        "short": "APL 14-tur o‘yinlari natijalari",
-        "link": "https://t.me/premliga_uz/315"
-      },
-      {
-        "short": "Bavariya va Liverpul Papeni kuzatmoqda",
-        "link": "https://t.me/premliga_uz/316"
-      },
-      {
-        "short": "Gvardiola «Siti»dan keyingi hayoti haqida",
-        "link": "https://t.me/premliga_uz/317"
-      },
-      {
-        "short": "Arteta Tottenxem bilan durang haqida",
-        "link": "https://t.me/premliga_uz/318"
-      },
-      {
-        "short": "Arbeloa Mikolenko va King jarohati haqida",
-        "link": "https://t.me/premliga_uz/319"
-      },
-      {
-        "short": "Teddi Sheringem Gleyzerni tanqid qildi",
-        "link": "https://t.me/premliga_uz/320"
-      },
-      {
-        "short": "«MYu» fanatlari namoyishlarni davom ettirmoqchi",
-        "link": "https://t.me/premliga_uz/321"
-      },
-      {
-        "short": "Manchini «Siti»ning qoidabuzarliklari haqida gapirdi",
-        "link": "https://t.me/premliga_uz/322"
-      },
-      {
-        "short": "«Barnet» murabbiyi «MYu» bilan o‘ynamoqchi",
-        "link": "https://t.me/premliga_uz/323"
-      },
-      {
-        "short": "Arteta seriyani buzish uchun fursat haqida",
-        "link": "https://t.me/premliga_uz/324"
-      },
-      {
-        "short": "Dedich APLda antirekord o‘rnatdi",
-        "link": "https://t.me/premliga_uz/325"
-      },
-      {
-        "short": "Napoli Zirkzeni niyat qilmoqda",
-        "link": "https://t.me/premliga_uz/326"
-      },
-      {
-        "short": "Nasri Sherkini Enzodan ustun qo'ydi",
-        "link": "https://t.me/premliga_uz/328"
-      },
-      {
-        "short": "Rayt «Arsenal»ni transferga chaqirdi",
-        "link": "https://t.me/premliga_uz/330"
-      },
-      {
-        "short": "MYu Berrada tufayli xavfsizlikni oshirdi",
-        "link": "https://t.me/premliga_uz/331"
-      },
-      {
-        "short": "Aston Villa Merkadoga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/332"
-      },
-      {
-        "short": "Everton Udodjini niyat qilmoqda",
-        "link": "https://t.me/premliga_uz/333"
-      },
-      {
-        "short": "Mbaye Emerining kambek haqidagi so'zlarini aytdi",
-        "link": "https://t.me/premliga_uz/334"
-      },
-      {
-        "short": "Fil Foden yanvarda Man Sitini tark etishi mumkin",
-        "link": "https://t.me/premliga_uz/335"
-      },
-      {
-        "short": "Gabriel rekordni takrorladi ammo ko'ngli to'lmadi",
-        "link": "https://t.me/premliga_uz/336"
-      },
-      {
-        "short": "Kudus ajoyib goli va boy berilgan g'alaba haqida",
-        "link": "https://t.me/premliga_uz/337"
-      },
-      {
-        "short": "Morgan Gvardiolani firibgarlarni qoralashga chaqirdi",
-        "link": "https://t.me/premliga_uz/338"
-      },
-      {
-        "short": "Nusa YeChLdagi MYu bilan o'yin haqida gapirdi",
-        "link": "https://t.me/premliga_uz/339"
-      },
-      {
-        "short": "Globe Soccer Awards nomzodlari e'lon qilindi",
-        "link": "https://t.me/premliga_uz/340"
-      },
-      {
-        "short": "Nevill MYu fanatlarining namoyishi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/341"
-      },
-      {
-        "short": "Emega «Chelsi»ning asosiy hujumchisiga aylanishi mumkin",
-        "link": "https://t.me/premliga_uz/342"
-      },
-      {
-        "short": "Nevill Pochettinoning harakatiga tan berdi",
-        "link": "https://t.me/premliga_uz/343"
-      },
-      {
-        "short": "Rodjers Palmerni tanqidlardan himoya qildi",
-        "link": "https://t.me/premliga_uz/344"
-      },
-      {
-        "short": "Emeri PSJga qarshi o'yin haqida",
-        "link": "https://t.me/premliga_uz/345"
-      },
-      {
-        "short": "Globe Soccer Awards yil murabbiyi nomzodlari",
-        "link": "https://t.me/premliga_uz/346"
-      },
-      {
-        "short": "Gabriel Shimoliy London derbisining eng yaxshisi",
-        "link": "https://t.me/premliga_uz/347"
-      },
-      {
-        "short": "Rodjers «Chelsi»dagi ichki yig'ilishlar haqida",
-        "link": "https://t.me/premliga_uz/348"
-      },
-      {
-        "short": "Romano Estevao kelajagi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/349"
-      },
-      {
-        "short": "Lineker Artetani Doumanga imkon berishga chaqirdi",
-        "link": "https://t.me/premliga_uz/350"
-      },
-      {
-        "short": "Robertson va Trent assistlar bo'yicha tenglashdi",
-        "link": "https://t.me/premliga_uz/351"
-      },
-      {
-        "short": "Liverpul Bezos konsorsiumidan rozilik oldi",
-        "link": "https://t.me/premliga_uz/352"
-      },
-      {
-        "short": "Saudiyaliklar MYuni sotib olmoqchi",
-        "link": "https://t.me/premliga_uz/353"
-      },
-      {
-        "short": "Voltemade o'ziga bo'lgan ishonchni qaytardi",
-        "link": "https://t.me/premliga_uz/354"
-      },
-      {
-        "short": "Nyukasl Konseysauni nishonga olgan",
-        "link": "https://t.me/premliga_uz/355"
-      },
-      {
-        "short": "MYu Osimxenga qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/356"
-      },
-      {
-        "short": "Flik Xolandni to'xtatishga ishonmoqda",
-        "link": "https://t.me/premliga_uz/357"
-      },
-      {
-        "short": "Man Siti rahbarlari tekshirilmoqda",
-        "link": "https://t.me/premliga_uz/358"
-      },
-      {
-        "short": "Rodri Xoland va Rafinya haqida gapirdi",
-        "link": "https://t.me/premliga_uz/359"
-      },
-      {
-        "short": "Yoro jarohat oldi, MYu APLdan norozi",
-        "link": "https://t.me/premliga_uz/360"
-      },
-      {
-        "short": "Angliya Millatlar ligasiga mezbonlik qilishi mumkin",
-        "link": "https://t.me/premliga_uz/361"
-      },
-      {
-        "short": "Maresca Siti ishi va Barsa haqida",
-        "link": "https://t.me/premliga_uz/362"
-      },
-      {
-        "short": "Maresca Xolandning kelajagi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/363"
-      },
-      {
-        "short": "Rodri Man Siti ishi bo‘yicha fikr bildirdi",
-        "link": "https://t.me/premliga_uz/364"
-      },
-      {
-        "short": "Barselona va Man Siti bahsi",
-        "link": "https://t.me/premliga_uz/365"
-      },
-      {
-        "short": "Arsenal va Real Madrid bahsi",
-        "link": "https://t.me/premliga_uz/366"
-      },
-      {
-        "short": "Arbeloa Fulxemni o'zgartirmoqda",
-        "link": "https://t.me/premliga_uz/367"
-      },
-      {
-        "short": "MYu stadionga odatdagidek boradi",
-        "link": "https://t.me/premliga_uz/368"
-      },
-      {
-        "short": "Peti Pasni MYuga o'tmaslikka chaqirdi",
-        "link": "https://t.me/premliga_uz/369"
-      }
-    ],
     "2026-12-08": [
       {
         "short": "Liverpul Portoga qarshi o‘ynaydi",
@@ -1483,8 +1271,13 @@
         "short": "Alison «Liverpul»da qolmoqchi",
         "link": "https://t.me/premliga_uz/445"
       }
+    ],
+    "2026-12-09": [
+      {
+        "short": "Maksans Lakrua e'tiqodi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/451"
+      }
     ]
   },
-  "digest_sent": "2026-12-08",
-  "last_error": "2026-12-08 19:08 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-08"
 }
