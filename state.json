@@ -771,14 +771,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
-      "short": "Runi realiti shouda g olib bo ldi",
-      "body": "Angliya terma jamoasining sobiq hujumchisi Ueyn Runi «I’m a Celebrity... Get Me Out of Here!» shousida g'olib chiqdi. ITV telekanalining ushbu dasturi tirik qolish haqidagi realiti-shou bo'lib, unda yulduzlar uch hafta davomida Avstraliya djunglisida tashqi olam bilan aloqasiz yashaydilar.\n\nFinalda Runi teleboshlovchi Xloya Bervouz va komik Li Frensisni ortda qoldirdi. Qizig'i shundaki, 2024-yilda «Manchester Yunayted» va «Everton» sobiq futbolchisining rafiqasi Kolin Runi ushbu shouda ikkinchi o'rinni egallagan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/188/1/share/f7ae0c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461881-runi-stal-pobeditelem-realiti-shou-na-vyzhivanie-v-avstralijskix-dzhun.html"
-    },
-    {
       "title": "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi",
       "short": "Robinyoga jazoni o tish rejimi yumshatildi",
       "body": "«Real» va «Manchester Siti» sobiq hujumchisi Robinyoga Braziliya qamoqxonasida jazoni o'tash sharoitlari yumshatildi. Sud braziliyalik futbolchiga yarim ochiq rejimga o'tishga ruxsat berdi. Bu rejim mahbusning kunduzi tashqarida ishlashi, lekin kechasi va dam olish kunlari qamoqxonaga qaytishini ko'zda tutadi.\n\nEndi qamoqxona direktori Robinyoning qoidalarga rioya qilayotgani va o'zini yaxshi tutayotganini tasdiqlashi kerak. Eslatib o'tamiz, 2024-yilda Robinyo guruh bo'lib zo'rlash ayblovi bilan 9 yilga ozodlikdan mahrum etilgan edi.",
@@ -1370,6 +1362,10 @@
       {
         "short": "Fofana Chelsi da boshqa o ynamasligi mumkin",
         "link": "https://t.me/premliga_uz/418"
+      },
+      {
+        "short": "Runi realiti shouda g olib bo ldi",
+        "link": "https://t.me/premliga_uz/419"
       }
     ]
   },
