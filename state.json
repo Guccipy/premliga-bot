@@ -761,16 +761,7 @@
     "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
     "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
-      "short": "Amorim Brunu Fernandeshni Milanga olib kelmoqchi",
-      "body": "«Milan» yozda «Manchester Yunayted» yarimhimoyachisi Brunu Fernandeshni sotib olishni o‘z oldiga maqsad qilib qo‘ygan. Italiya klubi portugaliyalik futbolchini yozgi transfer oynasidagi asosiy niyat deb bilmoqda, deb xabar beradi jurnalist Ekrem Konur.\n\n«Milan» bosh murabbiyi Ruben Amorim yarimhimoyachi bilan yana birga ishlashni xohlaydi va uni jamoa uchun muhim o‘yinchi deb hisoblaydi. Yanvar oyidagi transfer varianti real deb qaralmayapti — milanliklar yozgacha vaziyatni kuzatishda davom etishadi. Hujumkor futbolchiga «Al-Hilol» ham qiziqmoqda.\n\nJoriy mavsumda Fernandesh «MYu» safida 19 ta o‘yinda maydonga tushib, 9 ta gol urdi va 5 ta golli uzatmani amalga oshirdi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/o/w/trener-milana-amorim-nacelen-na-transfer-kapitana-manchester-yunajted-konur_1796719952821019585.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6731298-trener-milana-amorim-nacelen-na-transfer-kapitana-manchester-yunajted-konur.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796723310.601404,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1282,6 +1273,10 @@
       {
         "short": "Fabregas Artetaning Arsenal dagi ishini maqtadi",
         "link": "https://t.me/premliga_uz/404"
+      },
+      {
+        "short": "Amorim Brunu Fernandeshni Milanga olib kelmoqchi",
+        "link": "https://t.me/premliga_uz/405"
       }
     ]
   },
