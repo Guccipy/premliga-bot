@@ -760,14 +760,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Erling Xoland «Arsenal»ni Edegalni qadrlashga chaqirdi: «Ular u haqida yaxshi qayg‘urishlari kerak»",
-      "short": "Xoland Arsenalni Edegalni qadrlashga chaqirdi",
-      "body": "«Manchester Siti» hujumchisi Erling Xoland «Arsenal»ni Martin Edegalni qadrlashga chaqirdi. Uning ta'kidlashicha, London klubi shunday futbolchiga ega bo‘lganidan juda omadli.\n\nEdegal jarohatlardan so‘ng o‘zining eng yaxshi formasiga qaytishda qiyinchiliklarga uchramoqda va «Tottenxem» bilan durangdan (1:1) so‘ng tanqidlarga uchradi.\n\n«Martin — terma jamoamiz sardori. U juda yaxshi yigit, katta qalbga ega. «Arsenal»ning omadi kelgan, ular u haqida yaxshi qayg‘urishlari kerak, chunki u bunga loyiq», — dedi Xoland TNT Sports'ga bergan intervyusida.",
-      "image": "https://britball.net/_nw/150/67760712.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehrling_kholand_prizval_arsenal_cenit_ehdegora_oni_dolzhny_khorosho_o_njom_zabotitsja/2026-12-08-15089"
-    },
-    {
       "title": "🗣 Rud Gullit: «Zirkze «MYu»dan ketishi kerak, hozirgi o‘yin uslubi unga mos kelmaydi. Italiyaga yo‘l olsin»",
       "short": "Gullit Zirkzeni MYudan ketishga chaqirdi",
       "body": "«Milan»ning sobiq yarimhimoyachisi Rud Gullit «Manchester Yunayted» hujumchisi Joshua Zirkzeni klubni tark etishga chaqirdi. Joriy APL mavsumining 10 ta o‘yinida futbolchi hisobida 1 ta gol bor.\n\n«Muhimi bitta: Zirkze ketishi kerak. Italiyaga yo‘l olsin — bu unga mos keladi. Hozir u juda qiyin davrni boshdan kechirmoqda, ishlar o‘xshamayapti va muxlislarni ham o‘ziga qarata olmadi.\n\nU texnikali futbolchi, ammo hozirgi o o‘yin uslubi unga mos emas. Shuning uchun u dekabrdayoq ketib, Italiyada o‘ynaydi deb umid qilaman», — dedi Gullit.",
@@ -1255,6 +1247,10 @@
       {
         "short": "Vitinya Vulverxemptondagi ijarasi haqida",
         "link": "https://t.me/premliga_uz/396"
+      },
+      {
+        "short": "Xoland Arsenalni Edegalni qadrlashga chaqirdi",
+        "link": "https://t.me/premliga_uz/397"
       }
     ]
   },
