@@ -766,14 +766,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Everton» «Chelsi»ning sobiq hujumchisini sotib olishga umid qilmoqda",
-      "short": "Everton Abraxamni sotib olmoqchi",
-      "body": "«Everton» yanvar oyidagi transfer oynasida «Aston Villa» hujumchisi Temmi Abraxamni maqbul summaga sotib olishiga ishonmoqda. Liverpulliklar o‘tgan yozda ham ingliz futbolchisini o‘z safiga qo‘shib olishga urinib ko‘rgan edi.\n\nBirmingem klubi 29 yoshli hujumchi bo‘yicha takliflarni ko‘rib chiqishga tayyor. Abraxam Unai Emeri jamoasida uchinchi tanlovga aylanib qoldi va joriy APL mavsumida bor-yo‘g‘i 71 daqiqa maydonda harakat qildi.\n\n«Everton» bosh murabbiyi Devid Moyes hujum chizig‘ini kuchaytirishni qishki transfer oynasidagi ustuvor vazifa deb bilmoqda.",
-      "image": "https://britball.net/_nw/151/10883115.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehverton_rasschityvaet_kupit_byvshego_napadajushhego_chelsi/2026-12-08-15105"
-    },
-    {
       "title": "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi",
       "short": "Pikford 90 ming funt jarimaga tortildi",
       "body": "«Everton» va Angliya terma jamoasi darvozaboni Djordan Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt sterling (108 ming yevro) miqdorida jarimaga tortildi.\n\nVoqea 14-aprel kuni Cheshir grafligidagi Knatsford shahri yaqinida sodir bo‘lgan. Futbolchi ruxsat etilgan maksimal tezlik 48 km/soat bo‘lgan joyda taxminan 80 km/soat tezlikda harakatlangan va «Yo‘l bering» belgisiga e'tibor bermay, ikki avtomobil bilan to‘qnashuv xavfini yuzaga keltirgan.\n\nPikford aybini muddatidan oldin soddalashtirilgan tartibda tan olgan. Sudda uning advokati haydovchilik mahoratini oshirish kursidan yozdagi bandlik sabab o‘ta olmaganini tushuntirdi.",
@@ -1307,6 +1299,10 @@
       {
         "short": "Arsenal o'zining asosiy niyatini belgiladi",
         "link": "https://t.me/premliga_uz/406"
+      },
+      {
+        "short": "Everton Abraxamni sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/408"
       }
     ]
   },
