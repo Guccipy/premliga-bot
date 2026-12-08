@@ -785,14 +785,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 Saudiya siyosatchisi Al-Shayx «Derbi Kaunti»ni sotib olishga yaqin turibdi — Ben Djeykobs",
-      "short": "Al-Shayx Derbi Kauntini sotib olmoqda",
-      "body": "Saudiya Arabistoni Qirollik devoni maslahatchisi Turki ibn Abdul-Muxsin Al ash-Shayx Чемпионшипda so‘nggi o‘rinda borayotgan «Derbi Kaunti» klubini sotib olish bo‘yicha muzokaralar olib bormoqda.\n\nInsayder Ben Djeykobsning xabar berishicha, muzokaralar yakuniy bosqichga kirgan va tomonlar shu haftada kelishuvga erishishga umid qilmoqda.\n\n«Derbi Kaunti» 19 turdan so‘ng 12 ochko to‘plagan holda turnir jadvalining eng oxirgi pog‘onasini egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/210/6/share/b778a2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462106-saudovskij-shejx-xochet-kupit-derbi-kaunti-s-poslednego-mesta-v-chempi.html"
-    },
-    {
       "title": "🗣 Arteta Raysning «Real»ga jarima zarbalaridan urgan dublini yodga oldi: «60 000 tomoshabin to‘pni darvozaga kiritgandek bo‘lgandi»",
       "short": "Arteta Real bilan o‘yin haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta YeChLning 6-turida «Real Madrid»ga qarshi kechadigan chorshanba kungi o‘yin oldidan «Emireyts»dagi avvalgi to‘qnashuv muhitini takrorlashga umid qilmoqda.\n\nO‘tgan mavsum chorak finalida «kanonirlar» 3:0 hisobida g‘alaba qozongan, Deklan Rays jarima zarbalaridan dubl qayd etgandi. Arteta o‘sha lahzalarni shunday eslaydi: «Ikkinchi zarba vaqtida 60 000 tomoshabin to‘pni ilib olib, darvoza to‘riga joylagandek tuyuldi».\n\n«Ertaga libos, shortik va butsalaringizni kiyib, biz bilan birga o‘ynang. Ushbu hisni yana takrorlashni istaymiz», — deya murojaat qildi murabbiy.",
@@ -1461,6 +1453,10 @@
       {
         "short": "Stounzning Interdagi omadsiz starti",
         "link": "https://t.me/premliga_uz/434"
+      },
+      {
+        "short": "Al-Shayx Derbi Kauntini sotib olmoqda",
+        "link": "https://t.me/premliga_uz/435"
       }
     ]
   },
