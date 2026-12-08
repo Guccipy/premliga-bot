@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      14574,
-      14575,
-      14576,
-      14581,
-      14582,
-      14583,
       14584,
       14585,
       14580,
@@ -300,7 +294,13 @@
       15099,
       15100,
       15101,
-      15102
+      15102,
+      15090,
+      15103,
+      15092,
+      15104,
+      15105,
+      15106
     ],
     "sportsru": [
       1117451981,
@@ -503,7 +503,9 @@
       1117461587,
       1117461720,
       1117461640,
-      1117461761
+      1117461761,
+      1117461837,
+      1117461816
     ],
     "championat": [
       6718334,
@@ -676,13 +678,11 @@
       6730970,
       6731236,
       6731252,
-      6731298
+      6731298,
+      6731324
     ]
   },
   "recent_titles": [
-    "🗣 Arbeloa Mikolenkoning podkatidan so‘ng: «Yaxshisi sukut saqlayman, aks holda meni Ispaniyaga qaytarib yuborishadi»",
-    "🗣 Teddi Sheringem Avram Gleyzerni keskin tanqid qildi va «Manchester Yunayted» APLdan chiqib ketishi mumkinligidan ogohlantirdi",
-    "🗣 «Ular bu urushni boshlashdi»: «Manchester Yunayted» fanatlari namoyishlarni davom ettirishga va’da berishdi",
     "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
     "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»",
     "🗣 Arteta ketma-ket 5 durangdan so‘ng: ««Arsenal»ni «Real»ga qarshi o‘yin kutmoqda. Ushbu seriyani buzish uchun ideal fursat emasmi?»",
@@ -759,10 +759,30 @@
     "🎯 Erling Xoland faoliyatini davom ettirish uchun yangi klub tanladi",
     "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
     "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
-    "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur"
+    "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
+    "🎯 «Arsenal» hujumni kuchaytirish uchun asosiy transfer niyatini belgilab oldi",
+    "🎯 «Everton» «Chelsi»ning sobiq hujumchisini sotib olishga umid qilmoqda",
+    "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi"
   ],
-  "queue": [],
-  "gemini_next": 1796723310.601404,
+  "queue": [
+    {
+      "title": "🎯 «Everton» «Chelsi»ning sobiq hujumchisini sotib olishga umid qilmoqda",
+      "short": "Everton Abraxamni sotib olmoqchi",
+      "body": "«Everton» yanvar oyidagi transfer oynasida «Aston Villa» hujumchisi Temmi Abraxamni maqbul summaga sotib olishiga ishonmoqda. Liverpulliklar o‘tgan yozda ham ingliz futbolchisini o‘z safiga qo‘shib olishga urinib ko‘rgan edi.\n\nBirmingem klubi 29 yoshli hujumchi bo‘yicha takliflarni ko‘rib chiqishga tayyor. Abraxam Unai Emeri jamoasida uchinchi tanlovga aylanib qoldi va joriy APL mavsumida bor-yo‘g‘i 71 daqiqa maydonda harakat qildi.\n\n«Everton» bosh murabbiyi Devid Moyes hujum chizig‘ini kuchaytirishni qishki transfer oynasidagi ustuvor vazifa deb bilmoqda.",
+      "image": "https://britball.net/_nw/151/10883115.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehverton_rasschityvaet_kupit_byvshego_napadajushhego_chelsi/2026-12-08-15105"
+    },
+    {
+      "title": "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi",
+      "short": "Pikford 90 ming funt jarimaga tortildi",
+      "body": "«Everton» va Angliya terma jamoasi darvozaboni Djordan Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt sterling (108 ming yevro) miqdorida jarimaga tortildi.\n\nVoqea 14-aprel kuni Cheshir grafligidagi Knatsford shahri yaqinida sodir bo‘lgan. Futbolchi ruxsat etilgan maksimal tezlik 48 km/soat bo‘lgan joyda taxminan 80 km/soat tezlikda harakatlangan va «Yo‘l bering» belgisiga e'tibor bermay, ikki avtomobil bilan to‘qnashuv xavfini yuzaga keltirgan.\n\nPikford aybini muddatidan oldin soddalashtirilgan tartibda tan olgan. Sudda uning advokati haydovchilik mahoratini oshirish kursidan yozdagi bandlik sabab o‘ta olmaganini tushuntirdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/m/c/golkiper-sbornoj-anglii-pikford-oshtrafovan-na-gbp-90-tys-za-narushenie-pdd-the-athletic_1796721609711584623.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6731324-golkiper-sbornoj-anglii-pikford-oshtrafovan-na-gbp-90-tysyach-za-narushenie-pdd-the-athletic.html"
+    }
+  ],
+  "gemini_next": 1796726120.5250745,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -892,7 +912,13 @@
     "«Борнмут» отказался продавать Жуниора Крупи в январе",
     "Фабрегас об Артете: «Он пришел в «Арсенал» в сложный момент, получил необходимое время и построил молодую команду. Они наконец-то выигрывают трофеи – ради этого все и затевалось»",
     "Холанд поручил вести переговоры о трансфере только с одним клубом — indykaila News",
-    "Тренер «Милана» Аморим нацелен на трансфер капитана «Манчестер Юнайтед» — Конур"
+    "Тренер «Милана» Аморим нацелен на трансфер капитана «Манчестер Юнайтед» — Конур",
+    "«Манчестер Юнайтед» заинтересован в нападающем «Эспаньола» Роберто Фернандесе",
+    "«Арсенал» определился с главной трансферной целью для усиления атаки",
+    "«Эвертон» рассчитывает купить бывшего нападающего «Челси»",
+    "Британский адвокат назвал решение независимой комиссии разрушительным для «Манчестер Сити»",
+    "Эми Мартинес о сборной Аргентины: «Мы не самая сильная команда, но в штрафной все словно регбисты. Лисандро – боец, Ромеро неуступчив, Тальяфико – охотничий пес»",
+    "Голкипер сборной Англии Пикфорд оштрафован на £ 90 тыс. за нарушение ПДД — The Athletic"
   ],
   "daily": {
     "2026-12-07": [
@@ -1277,6 +1303,10 @@
       {
         "short": "Amorim Brunu Fernandeshni Milanga olib kelmoqchi",
         "link": "https://t.me/premliga_uz/405"
+      },
+      {
+        "short": "Arsenal o'zining asosiy niyatini belgiladi",
+        "link": "https://t.me/premliga_uz/406"
       }
     ]
   },
