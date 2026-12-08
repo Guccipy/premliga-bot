@@ -796,16 +796,7 @@
     "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
     "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi"
   ],
-  "queue": [
-    {
-      "title": "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi",
-      "short": "Alison «Liverpul»da qolmoqchi",
-      "body": "«Liverpul» darvozaboni Alison Beker klubdagi kelajagi borasida fikr bildirdi. Braziliyalik posbonning mersisaydliklar bilan amaldagi shartnomasi 2027-yil yozigacha mo‘ljallangan.\n\nAlison o‘zining klubda qolish istagi o‘zgarmaganini va rahbariyat ham shunday niyatda ekanini ta'kidladi. Tomonlar kelajak rejalari va yangi bitim bo‘yicha muzokaralarni davom ettirmoqda.\n\nDarvozabon shartnoma masalasi uning o‘yiniga ta'sir qilishini xohlamasligini hamda jamoa va muxlislar uchun borini berib o‘ynashda davom etishini qo‘shimcha qildi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/o/d/golkiper-alison-beker-vyskaz.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732034-golkiper-alison-beker-vyskazalsya-o-zhelanii-ostatsya-v-liverpule.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796751735.407985,
   "recent_originals": [
     "Самир Насри: «У Райана Шерки больше магии в атаке, чем у Энцо Фернандеса»",
@@ -1486,6 +1477,10 @@
       {
         "short": "«MYu» va «Liverpul» Udojiga qiziqmoqda",
         "link": "https://t.me/premliga_uz/444"
+      },
+      {
+        "short": "Alison «Liverpul»da qolmoqchi",
+        "link": "https://t.me/premliga_uz/445"
       }
     ]
   },
