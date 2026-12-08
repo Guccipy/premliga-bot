@@ -771,14 +771,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ O‘xshamagan penalti, kulgi va muxlislar g‘azabi: Uesli Fofana «Chelsi»da boshqa o‘ynamasligi mumkin",
-      "short": "Fofana Chelsi da boshqa o ynamasligi mumkin",
-      "body": "«Chelsi»ning sobiq himoyachisi Frank Lebyof Uesli Fofana «Liverpul»ga qarshi o'yindagi penaltidan adashganidan so'ng intervyuda kulganidan keyin muxlislar ishonchini qaytarishi qiyin bo'lishini aytdi. Muxlislar e'tirozlari fonida 25 yoshli fransuz yanvar oyidayoq sotilishi taxmin qilinmoqda.\n\nFofana Angliya liga kubogi o'yinida penaltini darvozadan ancha yuqoriga tepib yuborgan edi. Intervyuda u bundan fojia yasamasligini va hamma narsaga kulib qarashini aytgan. Lebyof fikricha, bu munosabat uning «Chelsi»dagi kelajagiga nuqta qo'yishi mumkin.",
-      "image": "https://britball.net/_nw/151/53334436.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/neudachnyj_penalti_smekh_i_gnev_bolelshhikov_uehsli_fofana_mozhet_bolshe_ne_sygrat_za_chelsi/2026-12-08-15121"
-    },
-    {
       "title": "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
       "short": "Runi realiti shouda g olib bo ldi",
       "body": "Angliya terma jamoasining sobiq hujumchisi Ueyn Runi «I’m a Celebrity... Get Me Out of Here!» shousida g'olib chiqdi. ITV telekanalining ushbu dasturi tirik qolish haqidagi realiti-shou bo'lib, unda yulduzlar uch hafta davomida Avstraliya djunglisida tashqi olam bilan aloqasiz yashaydilar.\n\nFinalda Runi teleboshlovchi Xloya Bervouz va komik Li Frensisni ortda qoldirdi. Qizig'i shundaki, 2024-yilda «Manchester Yunayted» va «Everton» sobiq futbolchisining rafiqasi Kolin Runi ushbu shouda ikkinchi o'rinni egallagan edi.",
@@ -1374,6 +1366,10 @@
       {
         "short": "Merson MYu hujumini maqtadi",
         "link": "https://t.me/premliga_uz/417"
+      },
+      {
+        "short": "Fofana Chelsi da boshqa o ynamasligi mumkin",
+        "link": "https://t.me/premliga_uz/418"
       }
     ]
   },
