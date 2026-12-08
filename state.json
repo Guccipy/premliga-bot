@@ -536,7 +536,15 @@
       1117462555,
       1117462556,
       1117462600,
-      1117462612
+      1117462612,
+      1117462662,
+      1117462713,
+      1117462770,
+      1117462773,
+      1117462782,
+      1117462811,
+      1117462813,
+      1117462823
     ],
     "championat": [
       6718334,
@@ -817,7 +825,7 @@
     "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»"
   ],
   "queue": [],
-  "gemini_next": 1796770547.171153,
+  "gemini_next": 1796774470.3802764,
   "recent_originals": [
     "Больше, чем джокер: Почему Эмануэль Эмега может стать главным нападающим «Челси»",
     "Один разговор против 22 лет молчания: Гари Невилл восхитился поступком Маурисио Почеттино",
@@ -1285,5 +1293,5 @@
     ]
   },
   "digest_sent": "2026-12-08",
-  "last_error": "2026-12-08 21:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-08 23:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
