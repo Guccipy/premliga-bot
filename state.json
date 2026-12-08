@@ -788,16 +788,7 @@
     "🗣 «Man Siti» bosh direktori moliyaviy qoidabuzarliklar bo‘yicha ehtimoliy sanksiyalar haqida: «Albatta, xavotirda emasman»",
     "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»",
-      "short": "Iraola Barkolyaning qizil kartochkasi haqida",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APLning «Chelsi»ga qarshi o‘yinida (0:3) Bredli Barkolyaning maydondan chetlatilishiga munosabat bildirdi.\n\nU ba'zan odam jahl otiga minishini va o‘z hissiyotlarini jilovlay bilishi kerakligini aytdi. Murabbiyning ta'kidlashicha, Barkolya «Sanderlend»ga gol urgach, ajoyib davrni boshdan kechirayotgan edi va «Chelsi» bilan bahsdan umidlari katta bo‘lgan, lekin mag‘lubiyatdan so‘ng uning hafsalasi pir bo‘ldi.\n\nIraola keyingi o‘yinlarda ijobiy jihatlarga e'tibor qaratish hamda kuchliroq bo‘lishga harakat qilish zarurligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/216/6/share/f5c0d5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462166-iraola-ob-udalenii-barkolya-nuzhno-umet-kontrolirovat-emoczii-u-bredli.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796749093.4910672,
   "recent_originals": [
     "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»",
@@ -1462,6 +1453,10 @@
       {
         "short": "Soriano sanksiyalardan xavotirda emas",
         "link": "https://t.me/premliga_uz/439"
+      },
+      {
+        "short": "Iraola Barkolyaning qizil kartochkasi haqida",
+        "link": "https://t.me/premliga_uz/441"
       }
     ]
   },
