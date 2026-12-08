@@ -752,16 +752,7 @@
     "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
     "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi",
-      "short": "Enrike PSJning YeChLdagi maqsadi haqida",
-      "body": "PSJ bosh murabbiyi Luis Enrike YeChL 6-turi doirasidagi «Aston Villa»ga qarshi o‘yin oldidan jamoaning umumiy bosqichda kuchli sakkizlikka kirishi qanchalik muhimligi haqida gapirdi.\n\nUning ta'kidlashicha, oxir-oqibat turnirda g‘olib chiqish uddalansa, top-8 ga kirish yoki kirmaslik unchalik muhim emas. Sakkizlikka kirish shunchaki pley-offda bitta bosqich kamroq o‘ynashni anglatadi. Enrikening maqsadi — Angliyaga g‘alaba uchun kelgan jamoasi bilan uchrashuvda zafar quchish.\n\n«Aston Villa» va PSJ o‘rtasidagi bahs 8-dekabr kuni ertasi kuni Toshkent vaqti bilan soat 01:00 da Birmingemda bo‘lib o‘tadi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/h/l/no-kto-znaet-luis-enrike-vyskazalsya-o-popadanii-pszh-v-top-8-obschego-etapa-lch_17966874421261052008.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730894-no-kto-znaet-luis-enrike-vyskazalsya-o-popadanii-pszh-v-top-8-obschego-etapa-lch.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796697196.9045815,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1199,6 +1190,10 @@
       {
         "short": "«Man Siti»ga ochkolar ayirilishi xavf solmoqda",
         "link": "https://t.me/premliga_uz/390"
+      },
+      {
+        "short": "Enrike PSJning YeChLdagi maqsadi haqida",
+        "link": "https://t.me/premliga_uz/391"
       }
     ]
   },
