@@ -767,16 +767,7 @@
     "📝 Rays va «Arsenal» shartnomani 2031-yilgacha uzaytirdi. Deklan haftasiga 350 000 funt maosh oladi — Saka bilan birga jamoada eng ko‘p",
     "⛔️ «Zenit» Delgadoning 12-15 mln yevrolik transferidan voz kechdi. Uniki «Chelsi» va «Aston Villa» kuzatmoqda"
   ],
-  "queue": [
-    {
-      "title": "⛔️ «Zenit» Delgadoning 12-15 mln yevrolik transferidan voz kechdi. Uniki «Chelsi» va «Aston Villa» kuzatmoqda",
-      "short": "Zenit Delgadoni sotib olishdan voz kechdi",
-      "body": "«Zenit» «Boka Xuniors» tayanch yarimhimoyachisi Milton Delgadoni sotib olishdan voz kechdi. Insayder Anar Ibragimovning xabar berishicha, 23 yoshli futbolchining nomzodi agentlar tomonidan taklif qilingan bo‘lib, transfer 12-15 million yevroga baholangan edi.\n\nSankt-Peterburg klubidagilar Delgado Vilmar Barriosdan kuchliroq bo‘lishiga shubha qilishgan. Shuningdek, Milton xizmatlariga «Chelsi», «Aston Villa», «Fenerbaxche» va «Inter Mayami» klublari ham qiziqish bildirmoqda. Delgado Argentina chempionatining joriy mavsumida 31 ta o‘yinda 8 ta sariq kartochka oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/187/4/share/28765b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461874-zenit-otkazalsya-ot-transfera-delgado-za-12-15-mln-evro-opornika-boki-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796730726.654196,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1338,6 +1329,10 @@
       {
         "short": "Rays Arsenal bilan shartnomani 2031-yilgacha uzaytirdi",
         "link": "https://t.me/premliga_uz/414"
+      },
+      {
+        "short": "Zenit Delgadoni sotib olishdan voz kechdi",
+        "link": "https://t.me/premliga_uz/415"
       }
     ]
   },
