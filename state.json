@@ -771,14 +771,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «MYu» xavfli hududda, ammo uning hujumi APL peshqadaminikidan qo‘rqinchliroq: Pol Merson sababini tushuntirdi",
-      "short": "Merson MYu hujumini maqtadi",
-      "body": "«Arsenal» afsonasi Pol Mersonning ta'kidlashicha, raqiblar APLda peshqadamlik qilayotgan «kanonirlar» hujumidan ko'ra, xavfli hududda borayotgan «Manchester Yunayted»ning hujum triosidan ko'proq hayiqishadi.\n\nMerson Sky Sports efirida «Arsenal» hujum chizig'i raqiblarda qo'rquv uyg'otmasligini aytdi. Uning fikricha, Brayan Mbemo va Mateus Kunya kabi futbolchilarga ega «MYu» hujumchilaridan himoyalanish qiyinroq. Shuningdek, Merson «Arsenal» Trossardni 18 million funtga sotgani xato bo'lganini va o'rniga kelgan Xristos Tsolis undan kuchli emasligini ta'kidladi.",
-      "image": "https://britball.net/_nw/151/56537682.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_v_zone_vyleta_no_ego_ataka_strashnee_ataki_lidera_apl_pol_merson_objasnil_pochemu/2026-12-08-15118"
-    },
-    {
       "title": "⚠️ O‘xshamagan penalti, kulgi va muxlislar g‘azabi: Uesli Fofana «Chelsi»da boshqa o‘ynamasligi mumkin",
       "short": "Fofana Chelsi da boshqa o ynamasligi mumkin",
       "body": "«Chelsi»ning sobiq himoyachisi Frank Lebyof Uesli Fofana «Liverpul»ga qarshi o'yindagi penaltidan adashganidan so'ng intervyuda kulganidan keyin muxlislar ishonchini qaytarishi qiyin bo'lishini aytdi. Muxlislar e'tirozlari fonida 25 yoshli fransuz yanvar oyidayoq sotilishi taxmin qilinmoqda.\n\nFofana Angliya liga kubogi o'yinida penaltini darvozadan ancha yuqoriga tepib yuborgan edi. Intervyuda u bundan fojia yasamasligini va hamma narsaga kulib qarashini aytgan. Lebyof fikricha, bu munosabat uning «Chelsi»dagi kelajagiga nuqta qo'yishi mumkin.",
@@ -1378,6 +1370,10 @@
       {
         "short": "Liverpul Svenssonga qiziqish bildirmoqda",
         "link": "https://t.me/premliga_uz/416"
+      },
+      {
+        "short": "Merson MYu hujumini maqtadi",
+        "link": "https://t.me/premliga_uz/417"
       }
     ]
   },
