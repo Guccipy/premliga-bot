@@ -785,14 +785,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
-      "short": "Liverpul Shevalyega qiziqish bildirmoqda",
-      "body": "«Liverpul» qishki transfer oynasida «PSJ» darvozaboni Lyuka Shevalyeni o‘z safiga qo‘shib olish variantini ko‘rib chiqmoqda. Mersisaydliklar bu borada «Aston Villa» va «Tottenxem» tomonidan raqobatga duch kelishi mumkin.\n\nJurnalist Ekrem Konur ma'lumotiga ko‘ra, ushbu klublarning barchasi 25 yoshli posbonni ijaraga olishga tayyor, biroq hozircha aniq taklif berilmagan. Parij klubi Shevalyening ketishiga ruxsat berishdan oldin Matvey Safonovga zaxira posboni topmoqchi.\n\nJoriy mavsumda Shevalye biror marotaba ham rasmiy o‘yinda maydonga tushgani yo‘q. Transfermarkt portaliga ko‘ra, uning bozor qiymati 18 million yevroni tashkil etadi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/c/j/liverpul-mozhet-podpisat-shevale-pszh-hochet-najti-dublyora-dlya-safonova-konur_1796740476876751203.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6731818-liverpul-mozhet-podpisat-shevale-pszh-hochet-najti-dublyora-dlya-safonova-konur.html"
-    },
-    {
       "title": "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk",
       "short": "Liverpul Mamardashvilini qo‘yib yuborishga tayyor",
       "body": "«Liverpul» darvozabon Georgiy Mamardashvilini qo‘yib yuborishga tayyor. TEAMtalk nashri xabariga ko‘ra, gruziyalik posbon yanvar oyidayoq jamoani tark etishi mumkin. Davogarlar orasida «Nottingem Forest» bor.\n\nBraziliyalik darvozabon Alisson yangi shartnoma imzolashga yaqin turibdi, shu sababli Mamardashvilining vakillari boshqa variantlarni o‘rganishmoqda. Shuningdek, «Atletiko» va «Napoli» ham ushbu vaziyatni kuzatmoqda.\n\nBundan tashqari, «Liverpul» 33 million yevroga «Genk»dan 18 yoshli darvozabon Lukka Brugmansni sotib olgani ham gruziyalik futbolchining kelajagiga ta'sir ko‘rsatmoqda.",
@@ -1453,6 +1445,10 @@
       {
         "short": "Arteta Real bilan o‘yin haqida gapirdi",
         "link": "https://t.me/premliga_uz/436"
+      },
+      {
+        "short": "Liverpul Shevalyega qiziqish bildirmoqda",
+        "link": "https://t.me/premliga_uz/437"
       }
     ]
   },
