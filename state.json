@@ -764,16 +764,7 @@
     "🎯 «Everton» «Chelsi»ning sobiq hujumchisini sotib olishga umid qilmoqda",
     "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi"
   ],
-  "queue": [
-    {
-      "title": "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi",
-      "short": "Pikford 90 ming funt jarimaga tortildi",
-      "body": "«Everton» va Angliya terma jamoasi darvozaboni Djordan Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt sterling (108 ming yevro) miqdorida jarimaga tortildi.\n\nVoqea 14-aprel kuni Cheshir grafligidagi Knatsford shahri yaqinida sodir bo‘lgan. Futbolchi ruxsat etilgan maksimal tezlik 48 km/soat bo‘lgan joyda taxminan 80 km/soat tezlikda harakatlangan va «Yo‘l bering» belgisiga e'tibor bermay, ikki avtomobil bilan to‘qnashuv xavfini yuzaga keltirgan.\n\nPikford aybini muddatidan oldin soddalashtirilgan tartibda tan olgan. Sudda uning advokati haydovchilik mahoratini oshirish kursidan yozdagi bandlik sabab o‘ta olmaganini tushuntirdi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/m/c/golkiper-sbornoj-anglii-pikford-oshtrafovan-na-gbp-90-tys-za-narushenie-pdd-the-athletic_1796721609711584623.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6731324-golkiper-sbornoj-anglii-pikford-oshtrafovan-na-gbp-90-tysyach-za-narushenie-pdd-the-athletic.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796726120.5250745,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1303,6 +1294,10 @@
       {
         "short": "Everton Abraxamni sotib olmoqchi",
         "link": "https://t.me/premliga_uz/408"
+      },
+      {
+        "short": "Pikford 90 ming funt jarimaga tortildi",
+        "link": "https://t.me/premliga_uz/409"
       }
     ]
   },
