@@ -755,16 +755,7 @@
     "💶 «MYu» Fernandesni sotib oladigan bo‘lsa, 30 mln yevro to‘lashiga to‘g‘ri keladi. Bu «Espanol» to‘purarining tovon puli",
     "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin",
-      "short": "Arsenal Uortonni 90 mln yevroga olmoqchi",
-      "body": "«Arsenal» «Kristal Pelas» va Angliya terma jamoasi yarimhimoyachisi Adam Uortonga qiziqish bildirmoqda. 22 yoshli ingliz futbolchisi, shuningdek, «Liverpul», «Manchester Yunayted» va «Real Madrid»ning transfer maqsadlari ro‘yxatiga kiritilgan.\n\n«Kristal Pelas» rahbariyati yarimhimoyachi bilan yanvardagi transfer oynasida xayrlashmoqchi emas va uni yozda ham saqlab qolishni afzal ko‘radi. Biroq klub top-jamoalar qiziqishi sabab kelib tushgan takliflarni ko‘rib chiqishga majbur bo‘lishi mumkinligini tushunadi hamda futbolchi uchun taxminan 90 million yevro olmoqchi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/v/a/arsenal-mozhet-kupit-poluzaschitnika-sbornoj-anglii-za-eur-90-mln_17966980201447235527.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730950-arsenal-mozhet-kupit-poluzaschitnika-sbornoj-anglii.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796709657.802193,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1213,6 +1204,10 @@
       {
         "short": "MYu Fernandes uchun 30 mln yevro beradi",
         "link": "https://t.me/premliga_uz/392"
+      },
+      {
+        "short": "Arsenal Uortonni 90 mln yevroga olmoqchi",
+        "link": "https://t.me/premliga_uz/393"
       }
     ]
   },
