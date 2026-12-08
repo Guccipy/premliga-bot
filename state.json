@@ -776,14 +776,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 Bruno Fernandesning 67 mln funtlik o‘rinbosari: «MYu» Baturina uchun kurashda «Bavariya»ga yutqazib qo‘yishi mumkin",
-      "short": "MYu Baturina uchun kurashda yutqazishi mumkin",
-      "body": "«Manchester Yunayted» «Komo» yarimhimoyachisi Martin Baturinani Bruno Fernandesning o‘rnini bosuvchi nomzod sifatida ko‘rmoqda. Ammo «Bavariya» xorvatiyalik futbolchi bo‘yicha Italiya klubi bilan bog‘lanib, poygada oldinga o‘tib oldi.\n\n23 yoshli futbolchining narxi 80 million yevroga (67 mln funt sterling) baholanmoqda. Bu esa moliyaviy cheklovlar sababli «MYu» uchun yanvarda xaridni amalga oshirishni qiyinlashtiradi.\n\nYarimhimoyachiga shuningdek «Chelsi», «Tottenxem» va «Aston Villa» ham qiziqmoqda. «Komo» esa yetakchisini mavsum o‘rtasida sotmoqchi emas.",
-      "image": "https://britball.net/_nw/151/47989027.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/preemnik_brunu_fernandesha_za_67_mln_funtov_manchester_junajted_riskuet_proigrat_borbu_bavarii/2026-12-08-15111"
-    },
-    {
       "title": "🗣 Andrey Arshavin: «Mostovoyning taniqliligi menikidan pastroq. APLni butun dunyo tomosha qilardi»",
       "short": "Arshavin Mostovoy bilan mashhurligini solishtirdi",
       "body": "Rossiya terma jamoasining sobiq vingeri Andrey Arshavin o‘zining Aleksandr Mostovoydan ko‘ra mashhurroq ekanini ta'kidladi.\n\n«U o‘ynagan vaqtlarda futbolni faqat radioda eshitishardi va ba'zida televizorda ko‘rsatishardi. Mostovoyning taniqliligi ob'ektiv ravishda mendan pastroq. Mening davrimda APLni arab dunyosi, osiyoliklar va Amerika — barcha tomosha qilardi. Unikini esa faqat Ispaniya ko‘rgan», — dedi Arshavin.",
@@ -1396,6 +1388,10 @@
       {
         "short": "Espanol Fernandes-Pardoni ijaraga olmoqchi",
         "link": "https://t.me/premliga_uz/421"
+      },
+      {
+        "short": "MYu Baturina uchun kurashda yutqazishi mumkin",
+        "link": "https://t.me/premliga_uz/423"
       }
     ]
   },
