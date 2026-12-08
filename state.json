@@ -807,16 +807,7 @@
     "🗣 «Pochettino — futbol odami, u JChda o‘ynagan. «MYu»dagi vaziyatni o‘nglay olsa, faqat u eplaydi. Maurisio madaniyat yarata oladi». Xargrivz murabbiy haqida",
     "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»",
-      "short": "Mourinyu Negreyra va «Siti» ishi haqida gapirdi",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu «Arsenal»ga qarshi o‘yin oldidan jamoasining so‘nggi natijalari va Negreyra ishi haqida to‘xtalib o‘tdi.\n\n«Bilbaodagi o‘yin — menga eng katta qanoat bag‘ishlagan bahslardan biri. Artetaga havasim keladi, u «Arsenal»da yetti yildan beri ishlamoqda, men esa «Real»da besh oydan beri murabbiyman. Besh oyda 10 g‘alaba va birgina «Alaves»dan mag‘lubiyat bo‘ldi», — dedi Joze.\n\nShuningdek, u Ispaniyadagi shov-shuvli ishni tilga oldi: «Biz Angliyadalarmiz, bu yerda Negreyra va «Barselona» emas, «Siti» ishi haqida gaplashishadi. Ularning 8,6 million yevro haqida bilishidan manfaatdor emasmiz».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/251/0/share/81a094_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462510-mourinyu-pered-matchem-s-arsenalom-my-v-anglii-zdes-govoryat-o-dele-si.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796762782.3640523,
   "recent_originals": [
     "Больше, чем джокер: Почему Эмануэль Эмега может стать главным нападающим «Челси»",
@@ -1277,6 +1268,10 @@
       {
         "short": "Xargrivz Pochettino «MYu»ni o‘nglashiga ishonmoqda",
         "link": "https://t.me/premliga_uz/458"
+      },
+      {
+        "short": "Mourinyu Negreyra va «Siti» ishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/459"
       }
     ]
   },
