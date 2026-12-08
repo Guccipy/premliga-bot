@@ -754,14 +754,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
-      "short": "«Man Siti»ga ochkolar ayirilishi xavf solmoqda",
-      "body": "Jurnalist Ben Djeykobs «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha e'lon qilingan 958 sahifali hujjatning muhim tafsilotlarini keltirib o‘tdi. Qarorga ko‘ra, klub uchta davr mobaynida PSR qoidalarini mos ravishda 206, 186 va 282 million funtga buzgan.\n\nMuqaddam pretsedentlarga tayanilsa, ushbu raqamlarning o‘ziyoq klubdan jiddiy ravishda ochkolar olib tashlanishiga ishora qilmoqda. Shuningdek, rahbariyat xodimlari tergov davomida ketma-ket yolg‘on ko‘rsatuv bergani aniqlangan.\n\n«Siti» holat boshqacha talqin qilinganini da'vo qilishda davom etmoqda, biroq tergovga xalaqit berishga bo‘lgan urinishlar va soxtalashtirilgan hujjatlar klub zarariga xizmat qilishi mumkin.",
-      "image": "https://img.championat.com/s/1200x630/news/big/r/v/manchester-siti-grozit-snyatie-ochkov-po-itogam-958-stranichnogo-verdikta-dzhejkobs_1796676658324912910.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6730816-manchester-siti-grozit-snyatie-ochkov-po-itogam-958-stranichnogo-verdikta-dzhejkobs.html"
-    },
-    {
       "title": "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi",
       "short": "Enrike PSJning YeChLdagi maqsadi haqida",
       "body": "PSJ bosh murabbiyi Luis Enrike YeChL 6-turi doirasidagi «Aston Villa»ga qarshi o‘yin oldidan jamoaning umumiy bosqichda kuchli sakkizlikka kirishi qanchalik muhimligi haqida gapirdi.\n\nUning ta'kidlashicha, oxir-oqibat turnirda g‘olib chiqish uddalansa, top-8 ga kirish yoki kirmaslik unchalik muhim emas. Sakkizlikka kirish shunchaki pley-offda bitta bosqich kamroq o‘ynashni anglatadi. Enrikening maqsadi — Angliyaga g‘alaba uchun kelgan jamoasi bilan uchrashuvda zafar quchish.\n\n«Aston Villa» va PSJ o‘rtasidagi bahs 8-dekabr kuni ertasi kuni Toshkent vaqti bilan soat 01:00 da Birmingemda bo‘lib o‘tadi.",
@@ -1203,6 +1195,10 @@
       {
         "short": "Sisse «Arsenal» va «Brayton» nishonida",
         "link": "https://t.me/premliga_uz/389"
+      },
+      {
+        "short": "«Man Siti»ga ochkolar ayirilishi xavf solmoqda",
+        "link": "https://t.me/premliga_uz/390"
       }
     ]
   },
