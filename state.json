@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14588,
-      14818,
-      14819,
-      14820,
-      14821,
       14799,
       14800,
       14802,
@@ -300,7 +295,12 @@
       15107,
       15108,
       15109,
-      15116
+      15116,
+      15123,
+      15094,
+      15118,
+      15121,
+      15125
     ],
     "sportsru": [
       1117451981,
@@ -507,7 +507,9 @@
       1117461837,
       1117461816,
       1117461853,
-      1117461874
+      1117461874,
+      1117461881,
+      1117461945
     ],
     "championat": [
       6718334,
@@ -686,11 +688,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Ian Rayt «Tottenxem» bilan durangdan so‘ng «Arsenal»ni yanvarda yangi futbolchi sotib olishga chaqirdi",
-    "🛡 Fanat Omar Berradaning uyiga kelganidan so‘ng «Manchester Yunayted» xavfsizlik xizmati kuchaytirildi",
-    "🎯 «Aston Villa» Jon Merkadoni o‘z transfer maqsadlari ro‘yxatiga kiritdi",
-    "🎯 «Everton» Destini Udodjini yanvar oyidagi transfer niyatlari ro‘yxatiga kiritdi",
-    "🗣 Ibragim Mbaye Unai Emerining «Aston Villa»ni 0:3 hisobidan kambek qilishga ruhlantirgan so‘zlarini oshkor qildi",
     "💣 Fil Foden yanvar oyidayoq «Manchester Siti»ni tark etishi mumkin",
     "📊 Gabriel «Tottenxem» bilan derbida «Arsenal» rekordini takrorladi, lekin natijadan ko‘ngli tolmagan",
     "🗣 Moxammed Kudus o‘zining ajoyib goli va «Arsenal» ustidan boy berilgan g‘alaba haqida gapirdi",
@@ -765,10 +762,48 @@
     "🗣 Merino JChdagi shon-shuhrat, og‘ir jarohat va «Arsenal»da zaxirada qolayotgani haqida gapirdi",
     "⚡️ Lionel Messining Djeyms Milnerni tiz cho‘ktirgan va Pep Gvardiolani boshini ushlashga majbur qilgan finti",
     "📝 Rays va «Arsenal» shartnomani 2031-yilgacha uzaytirdi. Deklan haftasiga 350 000 funt maosh oladi — Saka bilan birga jamoada eng ko‘p",
-    "⛔️ «Zenit» Delgadoning 12-15 mln yevrolik transferidan voz kechdi. Uniki «Chelsi» va «Aston Villa» kuzatmoqda"
+    "⛔️ «Zenit» Delgadoning 12-15 mln yevrolik transferidan voz kechdi. Uniki «Chelsi» va «Aston Villa» kuzatmoqda",
+    "🎯 «Liverpul» Daniel Svensson transferiga qiziqish bildirmoqda",
+    "🗣 «MYu» xavfli hududda, ammo uning hujumi APL peshqadaminikidan qo‘rqinchliroq: Pol Merson sababini tushuntirdi",
+    "⚠️ O‘xshamagan penalti, kulgi va muxlislar g‘azabi: Uesli Fofana «Chelsi»da boshqa o‘ynamasligi mumkin",
+    "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
+    "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi"
   ],
-  "queue": [],
-  "gemini_next": 1796730726.654196,
+  "queue": [
+    {
+      "title": "🗣 «MYu» xavfli hududda, ammo uning hujumi APL peshqadaminikidan qo‘rqinchliroq: Pol Merson sababini tushuntirdi",
+      "short": "Merson MYu hujumini maqtadi",
+      "body": "«Arsenal» afsonasi Pol Mersonning ta'kidlashicha, raqiblar APLda peshqadamlik qilayotgan «kanonirlar» hujumidan ko'ra, xavfli hududda borayotgan «Manchester Yunayted»ning hujum triosidan ko'proq hayiqishadi.\n\nMerson Sky Sports efirida «Arsenal» hujum chizig'i raqiblarda qo'rquv uyg'otmasligini aytdi. Uning fikricha, Brayan Mbemo va Mateus Kunya kabi futbolchilarga ega «MYu» hujumchilaridan himoyalanish qiyinroq. Shuningdek, Merson «Arsenal» Trossardni 18 million funtga sotgani xato bo'lganini va o'rniga kelgan Xristos Tsolis undan kuchli emasligini ta'kidladi.",
+      "image": "https://britball.net/_nw/151/56537682.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_v_zone_vyleta_no_ego_ataka_strashnee_ataki_lidera_apl_pol_merson_objasnil_pochemu/2026-12-08-15118"
+    },
+    {
+      "title": "⚠️ O‘xshamagan penalti, kulgi va muxlislar g‘azabi: Uesli Fofana «Chelsi»da boshqa o‘ynamasligi mumkin",
+      "short": "Fofana Chelsi da boshqa o ynamasligi mumkin",
+      "body": "«Chelsi»ning sobiq himoyachisi Frank Lebyof Uesli Fofana «Liverpul»ga qarshi o'yindagi penaltidan adashganidan so'ng intervyuda kulganidan keyin muxlislar ishonchini qaytarishi qiyin bo'lishini aytdi. Muxlislar e'tirozlari fonida 25 yoshli fransuz yanvar oyidayoq sotilishi taxmin qilinmoqda.\n\nFofana Angliya liga kubogi o'yinida penaltini darvozadan ancha yuqoriga tepib yuborgan edi. Intervyuda u bundan fojia yasamasligini va hamma narsaga kulib qarashini aytgan. Lebyof fikricha, bu munosabat uning «Chelsi»dagi kelajagiga nuqta qo'yishi mumkin.",
+      "image": "https://britball.net/_nw/151/53334436.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/neudachnyj_penalti_smekh_i_gnev_bolelshhikov_uehsli_fofana_mozhet_bolshe_ne_sygrat_za_chelsi/2026-12-08-15121"
+    },
+    {
+      "title": "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
+      "short": "Runi realiti shouda g olib bo ldi",
+      "body": "Angliya terma jamoasining sobiq hujumchisi Ueyn Runi «I’m a Celebrity... Get Me Out of Here!» shousida g'olib chiqdi. ITV telekanalining ushbu dasturi tirik qolish haqidagi realiti-shou bo'lib, unda yulduzlar uch hafta davomida Avstraliya djunglisida tashqi olam bilan aloqasiz yashaydilar.\n\nFinalda Runi teleboshlovchi Xloya Bervouz va komik Li Frensisni ortda qoldirdi. Qizig'i shundaki, 2024-yilda «Manchester Yunayted» va «Everton» sobiq futbolchisining rafiqasi Kolin Runi ushbu shouda ikkinchi o'rinni egallagan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/188/1/share/f7ae0c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461881-runi-stal-pobeditelem-realiti-shou-na-vyzhivanie-v-avstralijskix-dzhun.html"
+    },
+    {
+      "title": "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi",
+      "short": "Robinyoga jazoni o tish rejimi yumshatildi",
+      "body": "«Real» va «Manchester Siti» sobiq hujumchisi Robinyoga Braziliya qamoqxonasida jazoni o'tash sharoitlari yumshatildi. Sud braziliyalik futbolchiga yarim ochiq rejimga o'tishga ruxsat berdi. Bu rejim mahbusning kunduzi tashqarida ishlashi, lekin kechasi va dam olish kunlari qamoqxonaga qaytishini ko'zda tutadi.\n\nEndi qamoqxona direktori Robinyoning qoidalarga rioya qilayotgani va o'zini yaxshi tutayotganini tasdiqlashi kerak. Eslatib o'tamiz, 2024-yilda Robinyo guruh bo'lib zo'rlash ayblovi bilan 9 yilga ozodlikdan mahrum etilgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/194/5/share/af9607_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461945-sud-razreshil-robino-perejti-na-poluotkrytyj-rezhim-otbyvaniya-nakazan.html"
+    }
+  ],
+  "gemini_next": 1796735639.2412024,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -912,7 +947,13 @@
     "Финт Лионеля Месси, который поставил Джеймса Милнера на колени и заставил Пепа Гвардиолу схватиться за голову",
     "Райс и «Арсенал» продлили контракт до 2031 года. Деклан будет получать 350 000 фунтов в неделю – больше всех в команде наряду с Сака",
     "«Зенит» отказался от трансфера Дельгадо за 12-15 млн евро. Опорника «Боки» сине-бело-голубым предлагали агенты, им интересуются «Челси» и «Астон Вилла» (Анар Ибрагимов)",
-    "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом"
+    "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом",
+    "«Ливерпуль» заинтересован в трансфере Даниэля Свенссона",
+    "«Манчестер Юнайтед» в зоне вылета, но его атака страшнее атаки лидера АПЛ: Пол Мерсон объяснил почему",
+    "Неудачный пенальти, смех и гнев болельщиков: Уэсли Фофана может больше не сыграть за «Челси»",
+    "Безупречный «Реал» против непобедимого «Арсенала»: прогнозируемые составы на матч Лиги чемпионов",
+    "Руни стал победителем реалити-шоу на выживание в австралийских джунглях",
+    "Суд разрешил Робиньо перейти на полуоткрытый режим отбывания наказания. В 2024-м экс-форварда приговорили к 9 годам за групповое изнасилование"
   ],
   "daily": {
     "2026-12-07": [
@@ -1333,6 +1374,10 @@
       {
         "short": "Zenit Delgadoni sotib olishdan voz kechdi",
         "link": "https://t.me/premliga_uz/415"
+      },
+      {
+        "short": "Liverpul Svenssonga qiziqish bildirmoqda",
+        "link": "https://t.me/premliga_uz/416"
       }
     ]
   },
