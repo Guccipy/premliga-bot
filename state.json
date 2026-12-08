@@ -804,14 +804,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
-      "short": "APL ko'rsatkichlari bo'yicha yetakchilar",
-      "body": "Football365 nashri statistik ma'lumotlarga tayanib APLning turli ko‘rsatkichlar bo‘yicha yetakchilarini e'lon qildi. Erling Xoland zarbalar (46) va kutilgan gollar (8,48 xG) bo‘yicha birinchi o‘rinda bormoqda.\n\n«Brayton» yarimhimoyachisi Paskal Gross eng ko‘p yugurgan (144,1 km) va eng ko‘p golli vaziyat yaratgan (10) futbolchi bo‘ldi. Florian Virtse uzatilgan kalit paslar (37), Muhammad Kudus aldamchi harakatlar (29), Kay Xaverts esa ofsaydlar soni (16) bo‘yicha yetakchilik qilmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/231/8/share/30cc12_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462318-xoland-lidiruet-v-apl-po-udaram-i-xg-gross-po-sozdannym-golevym-moment.html"
-    },
-    {
       "title": "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
       "short": "Pol Merson Arsenal haqida gapirdi",
       "body": "Pol Mersonning hisoblashicha, hujumdagi muammolar «Arsenal»ga chempionlik unvonini himoya qilishda xalaqit bermaydi. Uning ta'kidlashicha, «kanonirlar» hattoki yomon o‘yin ko‘rsatgan taqdirlarida ham mag‘lubiyatga uchramayotgani ularga ishonch bag‘ishlamoqda.\n\nMerson «Arsenal»ni yaxshi sozlangan mashinaga o‘xshatdi va unga faqat biroz moy quyish kerakligini aytdi. Jamoa hozircha ideal o‘ynamayotgan bo‘lsa-da, baribir turnir jadvalida peshqadamlikni saqlab qolmoqda.",
@@ -1268,6 +1260,10 @@
       {
         "short": "Aguero Siti va Barselona farqini aytdi",
         "link": "https://t.me/premliga_uz/453"
+      },
+      {
+        "short": "APL ko'rsatkichlari bo'yicha yetakchilar",
+        "link": "https://t.me/premliga_uz/454"
       }
     ]
   },
