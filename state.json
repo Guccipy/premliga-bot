@@ -804,14 +804,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
-      "short": "Aguero Siti va Barselona farqini aytdi",
-      "body": "«Manchester Siti» va «Barselona»ning sobiq hujumchisi Serxio Aguero YeChLdagi bo‘lajak to‘qnashuv oldidan ikki klubni taqqosladi. Argentinalik afsonaning ta'kidlashicha, ayni vaqtda maydonda jamoalar o‘rtasida farq yo‘q, ammo «Barselona» emblemasi va tarixi dunyo bo‘ylab baribir ustunroq mavqega ega.\n\nAgueroning fikricha, «Siti» qancha sovrin yutmasin, kataloniyaliklarning boy tarixi baribir katta ta'sirga ega bo‘lib qolaveradi. Shuningdek, u bo‘lajak o‘yinda durang qayd etilishini taxmin qildi.",
-      "image": "https://britball.net/_nw/151/62583890.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dazhe_mnogochislennye_trofei_ne_izmenjat_ehtogo_aguehro_rasskazal_o_razlichijakh_mezhdu_siti_i_barselonoj/2026-12-08-15134"
-    },
-    {
       "title": "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
       "short": "APL ko'rsatkichlari bo'yicha yetakchilar",
       "body": "Football365 nashri statistik ma'lumotlarga tayanib APLning turli ko‘rsatkichlar bo‘yicha yetakchilarini e'lon qildi. Erling Xoland zarbalar (46) va kutilgan gollar (8,48 xG) bo‘yicha birinchi o‘rinda bormoqda.\n\n«Brayton» yarimhimoyachisi Paskal Gross eng ko‘p yugurgan (144,1 km) va eng ko‘p golli vaziyat yaratgan (10) futbolchi bo‘ldi. Florian Virtse uzatilgan kalit paslar (37), Muhammad Kudus aldamchi harakatlar (29), Kay Xaverts esa ofsaydlar soni (16) bo‘yicha yetakchilik qilmoqda.",
@@ -1272,6 +1264,10 @@
       {
         "short": "Liverpul sobiq futbolchisiga yordam berdi",
         "link": "https://t.me/premliga_uz/452"
+      },
+      {
+        "short": "Aguero Siti va Barselona farqini aytdi",
+        "link": "https://t.me/premliga_uz/453"
       }
     ]
   },
