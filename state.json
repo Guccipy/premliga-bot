@@ -804,14 +804,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 «Liverpul» 27 yoshida faoliyatini yakunlagan futbolchi oldidagi va'dasini bajardi",
-      "short": "Liverpul sobiq futbolchisiga yordam berdi",
-      "body": "«Liverpul» o‘z akademiyasining sobiq tarbiyalanuvchisi Paulinyu Alveshga 27 yoshida faoliyatini yakunlashga majbur bo‘lganidan so‘ng UEFA B murabbiylik litsenziyasini olishda yordam berdi. Portugaliyalik futbolchi 2018-yilda klubni tark etayotganida, akademiya rahbarlari unga har qanday vaziyatda yordam berishga va'da berishgan edi.\n\n2025-yil boshida Alveshda spondiloartrit tashxisi qo‘yildi va u deyarli olti oy davomida yo‘ra olmadi. Sobiq futbolchi murojaat qilganidan so‘ng, mersisaydliklar uni murabbiylik kurslariga yozdirib, klub bazasida amaliyot o‘tashini tashkillashtirishdi.",
-      "image": "https://britball.net/_nw/151/55830016.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_sderzhal_obeshhanie_pered_futbolistom_zavershivshim_kareru_v_27_let/2026-12-08-15133"
-    },
-    {
       "title": "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
       "short": "Aguero Siti va Barselona farqini aytdi",
       "body": "«Manchester Siti» va «Barselona»ning sobiq hujumchisi Serxio Aguero YeChLdagi bo‘lajak to‘qnashuv oldidan ikki klubni taqqosladi. Argentinalik afsonaning ta'kidlashicha, ayni vaqtda maydonda jamoalar o‘rtasida farq yo‘q, ammo «Barselona» emblemasi va tarixi dunyo bo‘ylab baribir ustunroq mavqega ega.\n\nAgueroning fikricha, «Siti» qancha sovrin yutmasin, kataloniyaliklarning boy tarixi baribir katta ta'sirga ega bo‘lib qolaveradi. Shuningdek, u bo‘lajak o‘yinda durang qayd etilishini taxmin qildi.",
@@ -1276,6 +1268,10 @@
       {
         "short": "Maksans Lakrua e'tiqodi haqida gapirdi",
         "link": "https://t.me/premliga_uz/451"
+      },
+      {
+        "short": "Liverpul sobiq futbolchisiga yordam berdi",
+        "link": "https://t.me/premliga_uz/452"
       }
     ]
   },
