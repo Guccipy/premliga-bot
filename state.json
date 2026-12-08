@@ -774,16 +774,7 @@
     "🗣 Andrey Arshavin: «Mostovoyning taniqliligi menikidan pastroq. APLni butun dunyo tomosha qilardi»",
     "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi"
   ],
-  "queue": [
-    {
-      "title": "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi",
-      "short": "Man Siti Espanol stadionida shug‘ullandi",
-      "body": "«Manchester Siti» Chempionlar ligasi 6-turi doirasida «Barselona»ga qarshi o‘yin oldidan ayg‘oqchilik xavfi sabab «Kamp Nou»da mashg‘ulot o‘tkazishdan voz kechdi va «Espanol» stadionida shug‘ullandi.\n\nUchrashuv bugun Barselonada bo‘lib o‘tadi va Toshkent vaqti bilan ertasi kuni soat 01:00 da boshlanadi.\n\nEnso Mareska matbuot anjumanida shanba kuni «Brentford» bilan o‘yindan so‘ng tiklanish mashg‘ulotlarini mehmonxonada o‘tkazishgani va o‘yinga tayyorgarlik uchun alohida stadion tanlashganini tushuntirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/197/4/share/589aac_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461974-man-siti-trenirovalsya-na-stadione-espanola-pered-matchem-s-barsoj-opa.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796738501.8509731,
   "recent_originals": [
     "Сиссе высказался о возможном переходе Собослаи в «Реал»",
@@ -1388,6 +1379,10 @@
       {
         "short": "Arshavin Mostovoy bilan mashhurligini solishtirdi",
         "link": "https://t.me/premliga_uz/424"
+      },
+      {
+        "short": "Man Siti Espanol stadionida shug‘ullandi",
+        "link": "https://t.me/premliga_uz/425"
       }
     ]
   },
