@@ -779,16 +779,7 @@
     "🗣 Emiliano Martines: «Birmingem — xunuk, qabriston-shahar. Ob-havo sabab Angliyada qolmayman: soat to‘rtdayoq kun qorong‘u bo‘ladi, martgacha hamma yoq kulrang. Kechasi kino ko‘raman yoki Call of Duty o‘ynayman»",
     "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur",
-      "short": "«Chelsi» «Real» himoyachisiga qiziqmoqda",
-      "body": "«Chelsi» Malo Gyusto o‘rniga o‘ng qanot himoyachisi sifatida «Real»ning 28 yoshli futbolchisi Trent Aleksander-Arnold nomzodini ko‘rib chiqmoqda. Joze Mourinyu tizimida ingliz futbolchisi Valverde va Dumfrisdan keyin uchinchi hisoblanadi.\n\nO‘yin amaliyoti kamligidan norozi bo‘lgan Aleksander-Arnold APLga qaytishga qarshi emas. «Chelsi» shuningdek Pedro Porro, Jyul Kunde va Sael Kumbedini ham baholamoqda, ammo «Real» futbolchisi Xabi Alonso modeli uchun eng istiqbolli variant bo‘lib turibdi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/a/l/chelsi-ischet-zaschitnika-vmesto-malo-gyusto-i-prismatrivaetsya-k-futbolistu-reala-konur_17967361121292834689.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6731704-chelsi-ischet-zaschitnika-vmesto-malo-gyusto-i-prismatrivaetsya-k-futbolistu-reala-konur.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796741203.2574577,
   "recent_originals": [
     "«Арсенал» и «Тоттенхэм Хотспур» сыграли вничью впервые за шесть матчей",
@@ -1417,6 +1408,10 @@
       {
         "short": "Martines Angliya va Birmingem haqida",
         "link": "https://t.me/premliga_uz/430"
+      },
+      {
+        "short": "«Chelsi» «Real» himoyachisiga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/431"
       }
     ]
   },
