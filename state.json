@@ -520,7 +520,10 @@
       1117462133,
       1117462168,
       1117462152,
-      1117462166
+      1117462166,
+      1117462219,
+      1117462257,
+      1117462290
     ],
     "championat": [
       6718334,
@@ -703,14 +706,15 @@
       6731818,
       6731830,
       6731868,
-      6731906
+      6731906,
+      6731966,
+      6731998,
+      6732018,
+      6732022,
+      6732034
     ]
   },
   "recent_titles": [
-    "🔄 Nik Voltemade «Nyukasl»dan ketganidan so‘ng yana o‘zini topdi",
-    "⚡️ «Nyukasl» Fransishku Konseysauning «Yuventus» bilan kelishmovchiligidan foydalanib qolishi mumkin",
-    "🔄 Viktor Osimxen «Galatasaray»ni tark etishi mumkin: Turkiyada «Manchestr Yunayted»ning qiziqishi muhokama qilinmoqda",
-    "🗣 Xansi Flik: «Xoland — jismoniy holat bo‘yicha eng yaxshilardan biri, lekin «Barsa» uni to‘xtatishga qodir»",
     "⚖️ Angliya futbol regulyatori mustaqil komissiya qarorida tilga olingan «Man Siti» rahbarlarini tekshirishni boshladi",
     "🗣 Rodri «Siti»ga qarshi o‘yin oldidan: «Xoland har qanday jamoaga mos keladi, u deyarli har bir tegishida gol uradi. Rafinya esa dunyoda hammadan ko‘ra yaxshiroq formada»",
     "🏥 Yoro mushak jarohati sabab bir necha haftani o‘tkazib yuboradi. «MYu» APLning «Koventri» bilan o‘yinni qo‘shimcha kechiktirishni rad etganidan norozi",
@@ -786,19 +790,40 @@
     "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
     "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk",
     "🗣 «Man Siti» bosh direktori moliyaviy qoidabuzarliklar bo‘yicha ehtimoliy sanksiyalar haqida: «Albatta, xavotirda emasman»",
-    "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»"
+    "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»",
+    "🗣 Arteta Mourinyu haqida: «Joze tahsinga loyiq, u odamlar bilan til topisha oladi va aqlli ish tutadi. Lekin vazifa — uni mag‘lub etish emas, «Real»ni yutish»",
+    "⚖️ Gabriel gol oldidan Donnarummaga nisbatan fol ishlatgan, hakam va VAR adashgan — KMI komissiyasi xulosasi",
+    "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
+    "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796749093.4910672,
+  "queue": [
+    {
+      "title": "⚖️ Gabriel gol oldidan Donnarummaga nisbatan fol ishlatgan, hakam va VAR adashgan — KMI komissiyasi xulosasi",
+      "short": "KMI «Arsenal» o‘yinidagi xatolarni tasdiqladi",
+      "body": "APLning asosiy epizodlarni tahlil qiluvchi mustaqil komissiyasi (KMI) «Arsenal» va «Manchestr Siti» o‘rtasidagi bahsda (2:2) yo‘l qo‘yilgan hakamlik xatolarini ko‘rib chiqdi.\n\nKomissiya ekspertlarining ko‘pchilik ovozi bilan (4:1) «Arsenal» himoyachisi Gabriel to‘pga yetib borishidan oldin «Siti» darvozaboni Janluidji Donnarummaning bosh qismiga zarba bergani va fol ishlatgani ta'kidlandi.\n\nShuningdek, komissiya maydondagi hakam Jon Bruks hamda VAR tizimi qo‘pol xatoga yo‘l qo‘ygani va epizodga aralashishi kerak bo‘lgani haqida qaror chiqardi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/229/0/share/4d9bc5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462290-gabriel-sfolil-na-donnarumme-pered-golom-sudya-i-var-oshiblis-tak-bols.html"
+    },
+    {
+      "title": "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
+      "short": "«MYu» va «Liverpul» Udojiga qiziqmoqda",
+      "body": "«Manchester Yunayted», «Liverpul» va «Everton» «Tottenxem» hamda Italiya terma jamoasi chap qanot himoyachisi Destini Udoji transferi bo‘yicha vositachilar bilan aloqaga chiqdi.\n\n«Shporlar» rahbariyati 24 yoshli futbolchini sotishga oshiqmayapti va uni mavsum o‘rtasida qo‘yib yuborish uchun katta summa yoki maxsus shartlar talab qilishi kutilmoqda.\n\nUdoji joriy mavsumda barcha musobaqalarda 10 ta o‘yinda maydonga tushgan. Uning «Tottenxem» bilan amaldagi shartnomasi 2030-yil yozigacha mo‘ljallangan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/j/b/myu-mozhet-poborotsya-s-liverpulem-za-pokupku-zaschitnika-sbornoj-italii-teamtalk_17967479231987185709.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732022-myu-mozhet-poborotsya-s-liverpulem-za-pokupku-zaschitnika-sbornoj-italii-teamtalk.html"
+    },
+    {
+      "title": "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi",
+      "short": "Alison «Liverpul»da qolmoqchi",
+      "body": "«Liverpul» darvozaboni Alison Beker klubdagi kelajagi borasida fikr bildirdi. Braziliyalik posbonning mersisaydliklar bilan amaldagi shartnomasi 2027-yil yozigacha mo‘ljallangan.\n\nAlison o‘zining klubda qolish istagi o‘zgarmaganini va rahbariyat ham shunday niyatda ekanini ta'kidladi. Tomonlar kelajak rejalari va yangi bitim bo‘yicha muzokaralarni davom ettirmoqda.\n\nDarvozabon shartnoma masalasi uning o‘yiniga ta'sir qilishini xohlamasligini hamda jamoa va muxlislar uchun borini berib o‘ynashda davom etishini qo‘shimcha qildi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/o/d/golkiper-alison-beker-vyskaz.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732034-golkiper-alison-beker-vyskazalsya-o-zhelanii-ostatsya-v-liverpule.html"
+    }
+  ],
+  "gemini_next": 1796751735.407985,
   "recent_originals": [
-    "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»",
-    "Артета после 5 ничьих подряд: «Арсенал» ждет матч против «Реала». Разве не идеальный момент, чтобы прервать эту серию?»",
-    "Защитник «Ньюкасла» Дедич первым в истории АПЛ получил красную карточку в 1-м тайме после выхода на замену",
-    "Манчини отреагировал на расследование АПЛ в отношении «Манчестер Сити», где есть его имя",
-    "«Если думаете иначе, надевайте бутсы и идите туда». Артета ответил на критику «Арсенала»",
-    "«Наполи» рассматривает возможность подписания Джошуа Зиркзе в январе — Романо",
-    "Роберто Де Дзерби: «Я разочарован результатом»",
-    "Роберто Манчини прокомментировал финансовое дело «Манчестер Сити»: «Им нужно говорить с клубом»",
     "Самир Насри: «У Райана Шерки больше магии в атаке, чем у Энцо Фернандеса»",
     "Иан Райт призвал «Арсенал» подписать игрока в январе после ничьей с «Тоттенхэмом»",
     "Служба безопасности «Манчестер Юнайтед» усилена после визита фаната к Омару Берраде",
@@ -940,7 +965,15 @@
     "Гендиректор «Ман Сити» о возможных санкциях по делу о финансовых нарушениях: «Я не беспокоюсь, разумеется»",
     "Ираола об удалении Барколя в  игре с «Челси»: «Нужно уметь контролировать эмоции. У Брэдли были большие ожидания после гола «Сандерленду». Стоит сосредоточиться на позитиве»",
     "Школа у базы «Манчестер Юнайтед» отменила уроки из-за риска новых протестов фанатов клуба",
-    "«Я только что посмотрел все результаты». Уэйн Руни — после возвращения из джунглей"
+    "«Я только что посмотрел все результаты». Уэйн Руни — после возвращения из джунглей",
+    "Артета о Моуринью: «Жозе достоин восхищения, он умеет находить общий язык с людьми и действует умно. Но задача – не победить его, а обыграть «Реал»",
+    "Мерсон считает, что атака «Арсенала» уступает даже «МЮ»: «Нападение и близко не на уровне других 4–5 клубов АПЛ, и Артету надо посвятить в рыцари за феноменальную работу»",
+    "Габриэл сфолил на Доннарумме перед голом, судья и ВАР ошиблись. Так решила комиссия по ключевым инцидентам",
+    "«Манчестер Юнайтед» нацелился на форварда сборной Испании с отступными в € 30 млн — AS",
+    "Защитник «МЮ» Йоро пропустит не менее шести недель из-за травмы — Хан",
+    "Экспертная комиссия АПЛ назвала ошибки в судействе во время матча «Арсенала» и «Ман Сити»",
+    "«МЮ» может побороться с «Ливерпулем» за покупку защитника сборной Италии — TEAMtalk",
+    "Голкипер Алисон Бекер высказался о желании остаться в «Ливерпуле»"
   ],
   "daily": {
     "2026-12-07": [
@@ -1457,6 +1490,10 @@
       {
         "short": "Iraola Barkolyaning qizil kartochkasi haqida",
         "link": "https://t.me/premliga_uz/441"
+      },
+      {
+        "short": "Arteta Mourinyu va «Real» haqida",
+        "link": "https://t.me/premliga_uz/442"
       }
     ]
   },
