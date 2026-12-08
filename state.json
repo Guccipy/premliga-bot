@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14584,
-      14585,
-      14580,
-      14586,
-      14587,
       14588,
       14818,
       14819,
@@ -300,7 +295,12 @@
       15092,
       15104,
       15105,
-      15106
+      15106,
+      15095,
+      15107,
+      15108,
+      15109,
+      15116
     ],
     "sportsru": [
       1117451981,
@@ -505,7 +505,9 @@
       1117461640,
       1117461761,
       1117461837,
-      1117461816
+      1117461816,
+      1117461853,
+      1117461874
     ],
     "championat": [
       6718334,
@@ -679,16 +681,11 @@
       6731236,
       6731252,
       6731298,
-      6731324
+      6731324,
+      6731418
     ]
   },
   "recent_titles": [
-    "🗣 Manchini «Siti»ning to‘lovlar bo‘yicha qoidabuzarliklari haqida: «Bu mening emas, klubning muammosi. Buni ko‘p marta aytganman»",
-    "🗣 Angliya 4-ligasi vakili «Barnet» murabbiyi: «Angliya kubogida «MYu» bilan o‘ynashdan xursand bo‘lardik. Hozir hamma xursand bo‘lardi — ularning sport formasiga qarang»",
-    "🗣 Arteta ketma-ket 5 durangdan so‘ng: ««Arsenal»ni «Real»ga qarshi o‘yin kutmoqda. Ushbu seriyani buzish uchun ideal fursat emasmi?»",
-    "🟥 «Nyukasl» himoyachisi Dedich APL tarixida zaxiradan tushib, 1-bo‘limda qizil kartochka olgan ilk futbolchi bo‘ldi",
-    "🇮🇹 «Napoli» yanvar oyida Joshua Zirkzening transferini ko‘rib chiqmoqda — Romano",
-    "🗣 Samir Nasri: «Rayan Sherkida hujumda Enzo Fernandesdan ko‘ra ko‘proq sehr bor»",
     "🗣 Ian Rayt «Tottenxem» bilan durangdan so‘ng «Arsenal»ni yanvarda yangi futbolchi sotib olishga chaqirdi",
     "🛡 Fanat Omar Berradaning uyiga kelganidan so‘ng «Manchester Yunayted» xavfsizlik xizmati kuchaytirildi",
     "🎯 «Aston Villa» Jon Merkadoni o‘z transfer maqsadlari ro‘yxatiga kiritdi",
@@ -762,10 +759,57 @@
     "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
     "🎯 «Arsenal» hujumni kuchaytirish uchun asosiy transfer niyatini belgilab oldi",
     "🎯 «Everton» «Chelsi»ning sobiq hujumchisini sotib olishga umid qilmoqda",
-    "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi"
+    "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi",
+    "🎯 «Everton» Flako Lopes uchun kurashga qo‘shildi",
+    "🗣 Luis Enrike Ibragim Mbayening nima uchun PSJdan «Aston Villa»ga o‘tganini tushuntirdi",
+    "🗣 Merino JChdagi shon-shuhrat, og‘ir jarohat va «Arsenal»da zaxirada qolayotgani haqida gapirdi",
+    "⚡️ Lionel Messining Djeyms Milnerni tiz cho‘ktirgan va Pep Gvardiolani boshini ushlashga majbur qilgan finti",
+    "📝 Rays va «Arsenal» shartnomani 2031-yilgacha uzaytirdi. Deklan haftasiga 350 000 funt maosh oladi — Saka bilan birga jamoada eng ko‘p",
+    "⛔️ «Zenit» Delgadoning 12-15 mln yevrolik transferidan voz kechdi. Uniki «Chelsi» va «Aston Villa» kuzatmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1796726120.5250745,
+  "queue": [
+    {
+      "title": "🗣 Luis Enrike Ibragim Mbayening nima uchun PSJdan «Aston Villa»ga o‘tganini tushuntirdi",
+      "short": "Luis Enrike Mbaye PSJdan ketganini tushuntirdi",
+      "body": "PSJ bosh murabbiyi Luis Enrike 18 yoshli Ibragim Mbayening o‘tgan yozda nima uchun Parij klubini tark etganini aytib berdi. Ispaniyalik mutaxassisning ta'kidlashicha, futbolchi asosiy jamoada o‘z imkoniyatini kutishdan charchagan.\n\nEnrike Mbayening salohiyatini yuqori baholadi va uning ketganidan afsusda ekanini bildirdi. Mbaye 1-sentyabr kuni 55 million yevro evaziga «Aston Villa»ga o‘tgan edi. U Unai Emeri qo‘l ostida muntazam o‘yin amaliyotiga ega bo‘lib, dastlabki 17 ta o‘yinda 1 ta gol urdi va 5 ta golli uzatma berdi.",
+      "image": "https://britball.net/_nw/151/84618261.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/luis_ehnrike_objasnil_pochemu_ibragim_mbaje_pokinul_pszh_radi_aston_villy/2026-12-08-15107"
+    },
+    {
+      "title": "🗣 Merino JChdagi shon-shuhrat, og‘ir jarohat va «Arsenal»da zaxirada qolayotgani haqida gapirdi",
+      "short": "Merino JCh va Arsenal zaxirasi haqida gapirdi",
+      "body": "«Arsenal» yarimhimoyachisi Mikel Merino 2026-yil sarhisobini qildi. U ushbu yilda oyoq jarohatini boshdan kechirdi, ota bo‘ldi va Ispaniya terma jamoasi bilan jahon chempionatida g‘olib chiqdi. Merino JCh pley-offida ketma-ket ikkita o‘yinda gol urdi.\n\nIspaniyalik futbolchi «Arsenal»da o‘yin amaliyoti kamligiga ko‘nikish oson emasligini tan oldi. Shuningdek, u jamoadagi o‘rni bo‘yicha De la Fuente yoki Arteta bilan alohida gaplashmaganini bildirdi. Londondiklar «Real»ga qarshi o‘yinga ketma-ket 5 ta durang seriyasi bilan yetib kelishmoqda.",
+      "image": "https://britball.net/_nw/151/48192371.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/merino_o_slave_na_chempionate_mira_tjazheloj_travme_i_zhizni_v_kachestve_zapasnogo_igroka_arsenala/2026-12-08-15109"
+    },
+    {
+      "title": "⚡️ Lionel Messining Djeyms Milnerni tiz cho‘ktirgan va Pep Gvardiolani boshini ushlashga majbur qilgan finti",
+      "short": "Messining Milnerga qarshi afsonaviy finti",
+      "body": "«Barselona» va «Manchester Siti» o‘rtasidagi bo‘lajak uchrashuv 2015-yilgi YeChL 1/8 final javob o‘yinidagi Lionel Messining ajoyib o‘yinini yodga solmoqda. O‘shanda argentinalik futbolchi Dani Alves bilan kombinatsiyadan so‘ng aldamchi harakat evaziga to‘pni Djeyms Milnerning oyoqlari orasidan o‘tkazib yuborgan edi.\n\nAngliyalik futbolchi tiz cho‘kib qolgan, minbar de turgan Pep Gvardiola esa hayratdan boshini ushlab kulib yuborgandi. O‘shanda Messi Ivan Rakitichga golli uzatma bergan va «Barselona» 1:0 hisobida g‘alaba qozonib, chorak finalga chiqqan hamda yakunda turnirda zafar quchgan edi.",
+      "image": "https://britball.net/_nw/151/65188749.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fint_lionelja_messi_kotoryj_postavil_dzhejmsa_milnera_na_koleni_i_zastavil_pepa_gvardiolu_skhvatitsja_za_golovu/2026-12-08-15116"
+    },
+    {
+      "title": "📝 Rays va «Arsenal» shartnomani 2031-yilgacha uzaytirdi. Deklan haftasiga 350 000 funt maosh oladi — Saka bilan birga jamoada eng ko‘p",
+      "short": "Rays Arsenal bilan shartnomani 2031-yilgacha uzaytirdi",
+      "body": "Deklan Rays «Arsenal» bilan yangi uzoq muddatli shartnoma imzoladi. BBC xabariga ko‘ra, yarimhimoyachi bilan kelishuv 2031-yilning yozigacha amal qiladi. Uning avvalgi shartnomasi 2028-yilda yakunlanishi kerak edi.\n\nYangi bitimga ko‘ra, Raysning maoshi haftasiga 240 mingdan 350 ming funt sterlinggacha oshadi. Bu uni Bukayo Saka bilan birga jamoaning eng ko‘p maosh oladigan futbolchisiga aylantiradi. Deklan «Arsenal»da o‘zining 4-mavsumini o‘tkazmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/185/3/share/df7c04_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461853-rajs-i-arsenal-prodlili-kontrakt-do-2031-goda-deklan-budet-poluchat-35.html"
+    },
+    {
+      "title": "⛔️ «Zenit» Delgadoning 12-15 mln yevrolik transferidan voz kechdi. Uniki «Chelsi» va «Aston Villa» kuzatmoqda",
+      "short": "Zenit Delgadoni sotib olishdan voz kechdi",
+      "body": "«Zenit» «Boka Xuniors» tayanch yarimhimoyachisi Milton Delgadoni sotib olishdan voz kechdi. Insayder Anar Ibragimovning xabar berishicha, 23 yoshli futbolchining nomzodi agentlar tomonidan taklif qilingan bo‘lib, transfer 12-15 million yevroga baholangan edi.\n\nSankt-Peterburg klubidagilar Delgado Vilmar Barriosdan kuchliroq bo‘lishiga shubha qilishgan. Shuningdek, Milton xizmatlariga «Chelsi», «Aston Villa», «Fenerbaxche» va «Inter Mayami» klublari ham qiziqish bildirmoqda. Delgado Argentina chempionatining joriy mavsumida 31 ta o‘yinda 8 ta sariq kartochka oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/187/4/share/28765b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461874-zenit-otkazalsya-ot-transfera-delgado-za-12-15-mln-evro-opornika-boki-.html"
+    }
+  ],
+  "gemini_next": 1796730726.654196,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -901,7 +945,15 @@
     "«Эвертон» рассчитывает купить бывшего нападающего «Челси»",
     "Британский адвокат назвал решение независимой комиссии разрушительным для «Манчестер Сити»",
     "Эми Мартинес о сборной Аргентины: «Мы не самая сильная команда, но в штрафной все словно регбисты. Лисандро – боец, Ромеро неуступчив, Тальяфико – охотничий пес»",
-    "Голкипер сборной Англии Пикфорд оштрафован на £ 90 тыс. за нарушение ПДД — The Athletic"
+    "Голкипер сборной Англии Пикфорд оштрафован на £ 90 тыс. за нарушение ПДД — The Athletic",
+    "«Эвертон» включился в борьбу за Флако Лопеса",
+    "Луис Энрике объяснил, почему Ибрагим Мбайе покинул ПСЖ ради «Астон Виллы»",
+    "Маурисио Почеттино призвал «Манчестер Юнайтед» забыть о протестах и сосредоточиться на Лиге чемпионов",
+    "Мерино о славе на чемпионате мира, тяжелой травме и жизни в качестве запасного игрока «Арсенала»",
+    "Финт Лионеля Месси, который поставил Джеймса Милнера на колени и заставил Пепа Гвардиолу схватиться за голову",
+    "Райс и «Арсенал» продлили контракт до 2031 года. Деклан будет получать 350 000 фунтов в неделю – больше всех в команде наряду с Сака",
+    "«Зенит» отказался от трансфера Дельгадо за 12-15 млн евро. Опорника «Боки» сине-бело-голубым предлагали агенты, им интересуются «Челси» и «Астон Вилла» (Анар Ибрагимов)",
+    "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом"
   ],
   "daily": {
     "2026-12-07": [
@@ -1298,6 +1350,10 @@
       {
         "short": "Pikford 90 ming funt jarimaga tortildi",
         "link": "https://t.me/premliga_uz/409"
+      },
+      {
+        "short": "Everton Flako Lopes uchun kurashga qo'shildi",
+        "link": "https://t.me/premliga_uz/410"
       }
     ]
   },
