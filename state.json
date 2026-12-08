@@ -769,14 +769,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Merino JChdagi shon-shuhrat, og‘ir jarohat va «Arsenal»da zaxirada qolayotgani haqida gapirdi",
-      "short": "Merino JCh va Arsenal zaxirasi haqida gapirdi",
-      "body": "«Arsenal» yarimhimoyachisi Mikel Merino 2026-yil sarhisobini qildi. U ushbu yilda oyoq jarohatini boshdan kechirdi, ota bo‘ldi va Ispaniya terma jamoasi bilan jahon chempionatida g‘olib chiqdi. Merino JCh pley-offida ketma-ket ikkita o‘yinda gol urdi.\n\nIspaniyalik futbolchi «Arsenal»da o‘yin amaliyoti kamligiga ko‘nikish oson emasligini tan oldi. Shuningdek, u jamoadagi o‘rni bo‘yicha De la Fuente yoki Arteta bilan alohida gaplashmaganini bildirdi. Londondiklar «Real»ga qarshi o‘yinga ketma-ket 5 ta durang seriyasi bilan yetib kelishmoqda.",
-      "image": "https://britball.net/_nw/151/48192371.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/merino_o_slave_na_chempionate_mira_tjazheloj_travme_i_zhizni_v_kachestve_zapasnogo_igroka_arsenala/2026-12-08-15109"
-    },
-    {
       "title": "⚡️ Lionel Messining Djeyms Milnerni tiz cho‘ktirgan va Pep Gvardiolani boshini ushlashga majbur qilgan finti",
       "short": "Messining Milnerga qarshi afsonaviy finti",
       "body": "«Barselona» va «Manchester Siti» o‘rtasidagi bo‘lajak uchrashuv 2015-yilgi YeChL 1/8 final javob o‘yinidagi Lionel Messining ajoyib o‘yinini yodga solmoqda. O‘shanda argentinalik futbolchi Dani Alves bilan kombinatsiyadan so‘ng aldamchi harakat evaziga to‘pni Djeyms Milnerning oyoqlari orasidan o‘tkazib yuborgan edi.\n\nAngliyalik futbolchi tiz cho‘kib qolgan, minbar de turgan Pep Gvardiola esa hayratdan boshini ushlab kulib yuborgandi. O‘shanda Messi Ivan Rakitichga golli uzatma bergan va «Barselona» 1:0 hisobida g‘alaba qozonib, chorak finalga chiqqan hamda yakunda turnirda zafar quchgan edi.",
@@ -1350,6 +1342,10 @@
       {
         "short": "Luis Enrike Mbaye PSJdan ketganini tushuntirdi",
         "link": "https://t.me/premliga_uz/411"
+      },
+      {
+        "short": "Merino JCh va Arsenal zaxirasi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/412"
       }
     ]
   },
