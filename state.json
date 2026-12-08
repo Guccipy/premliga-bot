@@ -754,14 +754,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Yurist Eshkroft: «Siti»ning komissiya xulosalariga e'tiroz bildirishi ehtimoldan juda yiroq»",
-      "short": "Eshkroft «Siti»ning imkoniyatlarini baholadi",
-      "body": "Twenty Essex birlashmasi yuristi Maykl Eshkroftning ta'kidlashicha, «Manchester Siti»ning moliyaviy qoidabuzarliklar bo‘yicha mustaqil komissiya qaroriga qarshi apellyatsiyada g‘alaba qozonish imkoniyati keskin kamaygan. 958 sahifali hujjatda barcha tafsilotlar ochiqlangan.\n\nUning so‘zlariga ko‘ra, komissiya xulosalari juda asosli ko‘rinadi. Xususan, «Siti»ning bir qancha asosiy guvohlari, jumladan klub rahbarlari yolg‘on ko‘rsatuv bergani va komissiyani chalg‘itishga uringani aniqlangan.\n\nShuningdek, klub himoyasining asosiy vajlari soxtalashtirilgani ta'kidlangan. Shu sababli apellyatsiya jarayonida «Siti»ning muvaffaqiyat qozonishi dargumon.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/154/6/share/d9d331_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461546-yurist-eshkroft-krajne-maloveroyatno-chto-siti-udastsya-osporit-sokrus.html"
-    },
-    {
       "title": "🎯 «Arsenal» va «Brayton» «Milan»ning eng yaxshi to‘purari Sissega qiziqish bildirmoqda",
       "short": "Sisse «Arsenal» va «Brayton» nishonida",
       "body": "«Milan» vingeri Alfadjo Sisse Angliya klublari e'tiborini tortdi. Sky Sports xabariga ko‘ra, 20 yoshli futbolchining harakatlarini «Arsenal» va «Brayton» skautlari kuzatib bormoqda.\n\nItaliyalik iqtidorni yanvar oyidagi transfer oynasida sotib olish oson bo‘lmaydi, biroq bunday ehtimol istisno etilmayapti.\n\nUshbu mavsumda Sisse barcha turnirlarda 17 ta o‘yinda maydonga tushib, 10 ta gol urdi. U hozirda «rossonerilar» tarkibidagi eng yaxshi to‘purar bo‘lib turibdi.",
@@ -1211,6 +1203,10 @@
       {
         "short": "APL 14-turining eng yaxshisi nomzodlari",
         "link": "https://t.me/premliga_uz/387"
+      },
+      {
+        "short": "Eshkroft «Siti»ning imkoniyatlarini baholadi",
+        "link": "https://t.me/premliga_uz/388"
       }
     ]
   },
