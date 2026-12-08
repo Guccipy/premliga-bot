@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      14804,
       14807,
       14815,
       14830,
@@ -300,7 +299,8 @@
       15119,
       15120,
       15122,
-      15124
+      15124,
+      15126
     ],
     "sportsru": [
       1117451981,
@@ -517,7 +517,10 @@
       1117461992,
       1117462030,
       1117462106,
-      1117462133
+      1117462133,
+      1117462168,
+      1117462152,
+      1117462166
     ],
     "championat": [
       6718334,
@@ -698,12 +701,12 @@
       6731646,
       6731704,
       6731818,
-      6731830
+      6731830,
+      6731868,
+      6731906
     ]
   },
   "recent_titles": [
-    "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
-    "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs",
     "🔄 Nik Voltemade «Nyukasl»dan ketganidan so‘ng yana o‘zini topdi",
     "⚡️ «Nyukasl» Fransishku Konseysauning «Yuventus» bilan kelishmovchiligidan foydalanib qolishi mumkin",
     "🔄 Viktor Osimxen «Galatasaray»ni tark etishi mumkin: Turkiyada «Manchestr Yunayted»ning qiziqishi muhokama qilinmoqda",
@@ -781,16 +784,22 @@
     "🤝 Saudiya siyosatchisi Al-Shayx «Derbi Kaunti»ni sotib olishga yaqin turibdi — Ben Djeykobs",
     "🗣 Arteta Raysning «Real»ga jarima zarbalaridan urgan dublini yodga oldi: «60 000 tomoshabin to‘pni darvozaga kiritgandek bo‘lgandi»",
     "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
-    "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk"
+    "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk",
+    "🗣 «Man Siti» bosh direktori moliyaviy qoidabuzarliklar bo‘yicha ehtimoliy sanksiyalar haqida: «Albatta, xavotirda emasman»",
+    "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»"
   ],
-  "queue": [],
-  "gemini_next": 1796743910.878408,
+  "queue": [
+    {
+      "title": "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»",
+      "short": "Iraola Barkolyaning qizil kartochkasi haqida",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APLning «Chelsi»ga qarshi o‘yinida (0:3) Bredli Barkolyaning maydondan chetlatilishiga munosabat bildirdi.\n\nU ba'zan odam jahl otiga minishini va o‘z hissiyotlarini jilovlay bilishi kerakligini aytdi. Murabbiyning ta'kidlashicha, Barkolya «Sanderlend»ga gol urgach, ajoyib davrni boshdan kechirayotgan edi va «Chelsi» bilan bahsdan umidlari katta bo‘lgan, lekin mag‘lubiyatdan so‘ng uning hafsalasi pir bo‘ldi.\n\nIraola keyingi o‘yinlarda ijobiy jihatlarga e'tibor qaratish hamda kuchliroq bo‘lishga harakat qilish zarurligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/216/6/share/f5c0d5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462166-iraola-ob-udalenii-barkolya-nuzhno-umet-kontrolirovat-emoczii-u-bredli.html"
+    }
+  ],
+  "gemini_next": 1796749093.4910672,
   "recent_originals": [
-    "«Тоттенхэм Хотспур» не смог обыграть «Арсенал» в девятом матче подряд",
-    "Тедди Шерингем раскритиковал Аврама Глейзера и предупредил о возможном вылете «Манчестер Юнайтед» из АПЛ",
-    "«Они начали эту войну»: фанаты «Манчестер Юнайтед» пообещали продолжить протесты",
-    "Манчини о нарушениях «Сити» при выплатах ему: «Это не мои проблемы, а клуба. Я уже много раз это говорил»",
-    "Тренер «Барнета» из 4-й лиги Англии: «Были бы рады сыграть с «МЮ» в Кубке. Сейчас все были бы рады – посмотрите на их форму»",
     "Тренер «Арсенала» Артета высказался о ничейном результате в матче с «Тоттенхэмом»",
     "Артета после 5 ничьих подряд: «Арсенал» ждет матч против «Реала». Разве не идеальный момент, чтобы прервать эту серию?»",
     "Защитник «Ньюкасла» Дедич первым в истории АПЛ получил красную карточку в 1-м тайме после выхода на замену",
@@ -935,7 +944,12 @@
     "Саудовский политик Аль-Шейх близок к покупке «Дерби Каунти» с последнего места в Чемпионшипе (Бен Джейкобс)",
     "Артета о дубле Райса «Реалу» со штрафных: «На втором ударе было ощущение, что 60 000 зрителей подхватили мяч и отправили в сетку. Хотим повторить это чувство»",
     "«Ливерпуль» может подписать Шевалье, «ПСЖ» хочет найти дублёра для Сафонова — Конур",
-    "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk"
+    "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk",
+    "Алиссон может остаться, Мамардашвили уйти: «Ливерпуль» присматривается к запасному вратарю ПСЖ",
+    "Гендиректор «Ман Сити» о возможных санкциях по делу о финансовых нарушениях: «Я не беспокоюсь, разумеется»",
+    "Ираола об удалении Барколя в  игре с «Челси»: «Нужно уметь контролировать эмоции. У Брэдли были большие ожидания после гола «Сандерленду». Стоит сосредоточиться на позитиве»",
+    "Школа у базы «Манчестер Юнайтед» отменила уроки из-за риска новых протестов фанатов клуба",
+    "«Я только что посмотрел все результаты». Уэйн Руни — после возвращения из джунглей"
   ],
   "daily": {
     "2026-12-07": [
@@ -1444,6 +1458,10 @@
       {
         "short": "Liverpul Mamardashvilini qo‘yib yuborishga tayyor",
         "link": "https://t.me/premliga_uz/438"
+      },
+      {
+        "short": "Soriano sanksiyalardan xavotirda emas",
+        "link": "https://t.me/premliga_uz/439"
       }
     ]
   },
