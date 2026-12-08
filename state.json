@@ -758,16 +758,7 @@
     "🗣 Rud Gullit: «Zirkze «MYu»dan ketishi kerak, hozirgi o‘yin uslubi unga mos kelmaydi. Italiyaga yo‘l olsin»",
     "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida",
-      "short": "Martines Argentina terma jamoasi haqida",
-      "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines milliy terma jamoani tanqid qilayotgan muxlislar ularga hasad qilayotganini aytdi. Martinesning so‘zlariga ko‘ra, Skalonining shogirdlari maydonda bir yoqadan bosh chiqarib harakat qiladi.\n\n«Odamlar Argentina terma jamoasini tanqid qilishadi, chunki meningcha, ular ahilligimizga hasad qilishadi. Ular eng iqtidorli emasligimizni bilishadi. Futbolchilari yaxshiroq bo‘lgan terma jamoalar bor, lekin maydonda barchamiz itdek kurashamiz», — deydi Martines Romano keltirgan iqtibosda.\n\nMartines Argentina terma jamoasi safida 2022-yilgi jahon chempionati g‘olibi hisoblanadi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/n/z/na-pole-my-vse-kak-sobaki-emiliano-martines-o-sbornoj-argentiny_1796716619157435401.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6731236-na-pole-my-vse-kak-sobaki-emiliano-martines-o-sbornoj-argentiny.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796720684.3755717,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1247,6 +1238,10 @@
       {
         "short": "Gullit Zirkzeni MYudan ketishga chaqirdi",
         "link": "https://t.me/premliga_uz/398"
+      },
+      {
+        "short": "Martines Argentina terma jamoasi haqida",
+        "link": "https://t.me/premliga_uz/399"
       }
     ]
   },
