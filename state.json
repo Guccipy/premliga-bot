@@ -760,14 +760,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Vitinya «Vulverxempton»dagi omadsiz ijara unga kuchliroq bo‘lishga qanday yordam berganini aytib berdi",
-      "short": "Vitinya Vulverxemptondagi ijarasi haqida",
-      "body": "«Pari Sen-Jermen» yarimhimoyachisi Vitinya 2020/21-yilgi mavsumda «Vulverxempton»dagi qiyin davr haqida gapirdi. Portugaliyalik futbolchining so‘zlariga ko‘ra, bu tajriba futbol nuqtai nazaridan kutilgan natijani bermagan bo‘lsa-da, uning ruhiy chidamliligini oshirishga yordam bergan.\n\nVitinya 2020-yil yozida «Portu»dan Angliya klubiga o‘tgan va raqobat sabab kam o‘yin amaliyotiga ega bo‘lgan.\n\n«Futbol nuqtai nazaridan va COVID tufayli bu qiyin davr edi. Ammo bu kelajakda menga juda yordam berdi deb o‘ylayman. Qiyinchiliklarga duch kelganingda o‘zingda borligini bilmagan kuchni topishing kerak», — dedi 26 yoshli futbolchi.",
-      "image": "https://britball.net/_nw/150/58086644.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/vitinja_rasskazal_kak_neudachnaja_arenda_v_vulverkhehmptone_pomogla_emu_stat_silnee/2026-12-08-15088"
-    },
-    {
       "title": "🗣 Erling Xoland «Arsenal»ni Edegalni qadrlashga chaqirdi: «Ular u haqida yaxshi qayg‘urishlari kerak»",
       "short": "Xoland Arsenalni Edegalni qadrlashga chaqirdi",
       "body": "«Manchester Siti» hujumchisi Erling Xoland «Arsenal»ni Martin Edegalni qadrlashga chaqirdi. Uning ta'kidlashicha, London klubi shunday futbolchiga ega bo‘lganidan juda omadli.\n\nEdegal jarohatlardan so‘ng o‘zining eng yaxshi formasiga qaytishda qiyinchiliklarga uchramoqda va «Tottenxem» bilan durangdan (1:1) so‘ng tanqidlarga uchradi.\n\n«Martin — terma jamoamiz sardori. U juda yaxshi yigit, katta qalbga ega. «Arsenal»ning omadi kelgan, ular u haqida yaxshi qayg‘urishlari kerak, chunki u bunga loyiq», — dedi Xoland TNT Sports'ga bergan intervyusida.",
@@ -1259,6 +1251,10 @@
       {
         "short": "Rodjers Man Siti bilan o‘yin haqida",
         "link": "https://t.me/premliga_uz/395"
+      },
+      {
+        "short": "Vitinya Vulverxemptondagi ijarasi haqida",
+        "link": "https://t.me/premliga_uz/396"
       }
     ]
   },
