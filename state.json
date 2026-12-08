@@ -499,7 +499,8 @@
       1117461487,
       1117461546,
       1117461548,
-      1117461552
+      1117461552,
+      1117461587
     ],
     "championat": [
       6718334,
@@ -667,12 +668,12 @@
       6730768,
       6730806,
       6730816,
-      6730894
+      6730894,
+      6730950,
+      6730970
     ]
   },
   "recent_titles": [
-    "🤝 Pochettino o‘zining asosiy ittifoqchisini qaytarmoqchi: Pol Mitchell «Manchester Yunayted»ni qayta oyoqqa turg‘azishga qanday yordam berishi mumkin",
-    "🗣 Noni Madueke o‘zi qarshi o‘ynagan eng yaxshi futbolchi nomini aytdi",
     "📊 «Arsenal» 2022-yil may oyidan beri «Tottenxem»ga yutqazmayapti — so‘nggi 9 ta o‘yinda 7 g‘alaba va 2 durang",
     "📊 «Arsenal» APL 14-turidan so‘ng «Man Siti»dan 4 ochkoga o‘zib ketmoqda. «Liverpul» 6, «Brayton» 7, «Chelsi» 9, «MYu» 20 ochko ortda",
     "📉 «Arsenal» ketma-ket 5 o‘yinda g‘alaba qozona olmayapti — bunday seriya o‘tgan mavsumdan oldingi mavsumdan beri bo‘lmagandi. Oldinda «Real» bilan bahs",
@@ -750,10 +751,21 @@
     "⚖️ Yurist Eshkroft: «Siti»ning komissiya xulosalariga e'tiroz bildirishi ehtimoldan juda yiroq»",
     "🎯 «Arsenal» va «Brayton» «Milan»ning eng yaxshi to‘purari Sissega qiziqish bildirmoqda",
     "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
-    "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi"
+    "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi",
+    "💶 «MYu» Fernandesni sotib oladigan bo‘lsa, 30 mln yevro to‘lashiga to‘g‘ri keladi. Bu «Espanol» to‘purarining tovon puli",
+    "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin"
   ],
-  "queue": [],
-  "gemini_next": 1796704846.9674945,
+  "queue": [
+    {
+      "title": "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin",
+      "short": "Arsenal Uortonni 90 mln yevroga olmoqchi",
+      "body": "«Arsenal» «Kristal Pelas» va Angliya terma jamoasi yarimhimoyachisi Adam Uortonga qiziqish bildirmoqda. 22 yoshli ingliz futbolchisi, shuningdek, «Liverpul», «Manchester Yunayted» va «Real Madrid»ning transfer maqsadlari ro‘yxatiga kiritilgan.\n\n«Kristal Pelas» rahbariyati yarimhimoyachi bilan yanvardagi transfer oynasida xayrlashmoqchi emas va uni yozda ham saqlab qolishni afzal ko‘radi. Biroq klub top-jamoalar qiziqishi sabab kelib tushgan takliflarni ko‘rib chiqishga majbur bo‘lishi mumkinligini tushunadi hamda futbolchi uchun taxminan 90 million yevro olmoqchi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/v/a/arsenal-mozhet-kupit-poluzaschitnika-sbornoj-anglii-za-eur-90-mln_17966980201447235527.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730950-arsenal-mozhet-kupit-poluzaschitnika-sbornoj-anglii.html"
+    }
+  ],
+  "gemini_next": 1796709657.802193,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -865,7 +877,10 @@
     "«У Шерки больше атакующей магии, чем у Энцо, но Мареска будет оправдываться балансом в команде. Тяжело конкурировать с сыном тренера, купленным за 140 млн». Насри об игроках «Ман Сити»",
     "«Арсеналу» и «Брайтону» интересен лучший бомбардир «Милана» Сиссе. 20-летний вингер забил 10 голов в 17 матчах сезона",
     "«Манчестер Сити» грозит снятие очков по итогам 958-страничного вердикта — Джейкобс",
-    "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ"
+    "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ",
+    "«МЮ» в случае покупки Фернандеса придется отдать 30 млн евро. Таковы отступные лучшего бомбардира «Эспаньола»",
+    "«Арсенал» может купить полузащитника сборной Англии за € 90 млн",
+    "«Манчестер Юнайтед» может быть продан саудовцам. Стала известна возможная сумма"
   ],
   "daily": {
     "2026-12-07": [
@@ -1194,9 +1209,12 @@
       {
         "short": "Enrike PSJning YeChLdagi maqsadi haqida",
         "link": "https://t.me/premliga_uz/391"
+      },
+      {
+        "short": "MYu Fernandes uchun 30 mln yevro beradi",
+        "link": "https://t.me/premliga_uz/392"
       }
     ]
   },
-  "digest_sent": "2026-12-07",
-  "last_error": "2026-12-08 03:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-07"
 }
