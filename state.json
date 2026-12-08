@@ -798,14 +798,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Gabriel gol oldidan Donnarummaga nisbatan fol ishlatgan, hakam va VAR adashgan — KMI komissiyasi xulosasi",
-      "short": "KMI «Arsenal» o‘yinidagi xatolarni tasdiqladi",
-      "body": "APLning asosiy epizodlarni tahlil qiluvchi mustaqil komissiyasi (KMI) «Arsenal» va «Manchestr Siti» o‘rtasidagi bahsda (2:2) yo‘l qo‘yilgan hakamlik xatolarini ko‘rib chiqdi.\n\nKomissiya ekspertlarining ko‘pchilik ovozi bilan (4:1) «Arsenal» himoyachisi Gabriel to‘pga yetib borishidan oldin «Siti» darvozaboni Janluidji Donnarummaning bosh qismiga zarba bergani va fol ishlatgani ta'kidlandi.\n\nShuningdek, komissiya maydondagi hakam Jon Bruks hamda VAR tizimi qo‘pol xatoga yo‘l qo‘ygani va epizodga aralashishi kerak bo‘lgani haqida qaror chiqardi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/229/0/share/4d9bc5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462290-gabriel-sfolil-na-donnarumme-pered-golom-sudya-i-var-oshiblis-tak-bols.html"
-    },
-    {
       "title": "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
       "short": "«MYu» va «Liverpul» Udojiga qiziqmoqda",
       "body": "«Manchester Yunayted», «Liverpul» va «Everton» «Tottenxem» hamda Italiya terma jamoasi chap qanot himoyachisi Destini Udoji transferi bo‘yicha vositachilar bilan aloqaga chiqdi.\n\n«Shporlar» rahbariyati 24 yoshli futbolchini sotishga oshiqmayapti va uni mavsum o‘rtasida qo‘yib yuborish uchun katta summa yoki maxsus shartlar talab qilishi kutilmoqda.\n\nUdoji joriy mavsumda barcha musobaqalarda 10 ta o‘yinda maydonga tushgan. Uning «Tottenxem» bilan amaldagi shartnomasi 2030-yil yozigacha mo‘ljallangan.",
@@ -1494,6 +1486,10 @@
       {
         "short": "Arteta Mourinyu va «Real» haqida",
         "link": "https://t.me/premliga_uz/442"
+      },
+      {
+        "short": "KMI «Arsenal» o‘yinidagi xatolarni tasdiqladi",
+        "link": "https://t.me/premliga_uz/443"
       }
     ]
   },
