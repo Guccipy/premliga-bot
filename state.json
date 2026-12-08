@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14555,
-      14554,
-      14553,
       14552,
       14551,
       14550,
@@ -300,7 +297,10 @@
       15074,
       15075,
       15076,
-      15077
+      15077,
+      15079,
+      15080,
+      15081
     ],
     "sportsru": [
       1117451981,
@@ -496,7 +496,10 @@
       1117461232,
       1117461336,
       1117461417,
-      1117461487
+      1117461487,
+      1117461546,
+      1117461548,
+      1117461552
     ],
     "championat": [
       6718334,
@@ -662,15 +665,12 @@
       6730514,
       6730658,
       6730768,
-      6730806
+      6730806,
+      6730816,
+      6730894
     ]
   },
   "recent_titles": [
-    "💰 «Man Siti» iyul oyida moliyaviy qoidabuzarliklarda aybdor deb topilishini bilgan. Shundan so‘ng klub transferlarga 420 mln funtdan ortiq mablag‘ sarflagan",
-    "⚽️ «Tottenxem» — «Arsenal»: Kudus 37-daqiqada mezbonlarni oldinga olib chiqdi",
-    "🗣 «Jamoamiz ko‘rsatgan o‘yindan faxrlanaman». «Chelsi» yarim himoyachisi Kaysedo — «Liverpul» ustidan qozonilgan g‘alaba haqida",
-    "⚽️ «Tottenxem» — «Arsenal»: Magalyaynsh 74-daqiqada hisobni tenglashtirdi",
-    "🗣 Emanuel Emega nima uchun Moyses Kaysedo «Chelsi» futbolchilarining hurmatiga sazovor bo‘lganini tushuntirdi",
     "🤝 Pochettino o‘zining asosiy ittifoqchisini qaytarmoqchi: Pol Mitchell «Manchester Yunayted»ni qayta oyoqqa turg‘azishga qanday yordam berishi mumkin",
     "🗣 Noni Madueke o‘zi qarshi o‘ynagan eng yaxshi futbolchi nomini aytdi",
     "📊 «Arsenal» 2022-yil may oyidan beri «Tottenxem»ga yutqazmayapti — so‘nggi 9 ta o‘yinda 7 g‘alaba va 2 durang",
@@ -745,10 +745,48 @@
     "📊 VAR xatolari bo‘lmaganida «Chelsi» APLda to‘rtta pog‘onaga yuqorilagan bo‘lardi",
     "📊 Diogu Dalot ochiq o‘yindan vaziyatlar yaratish bo‘yicha APLning eng yaxshi himoyachisiga aylandi",
     "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
-    "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»"
+    "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»",
+    "🏅 APL 14-turining eng yaxshi futbolchisi unvoniga sakkiz nomzodni e'lon qildi",
+    "⚖️ Yurist Eshkroft: «Siti»ning komissiya xulosalariga e'tiroz bildirishi ehtimoldan juda yiroq»",
+    "🎯 «Arsenal» va «Brayton» «Milan»ning eng yaxshi to‘purari Sissega qiziqish bildirmoqda",
+    "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
+    "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796694349.0971029,
+  "queue": [
+    {
+      "title": "⚖️ Yurist Eshkroft: «Siti»ning komissiya xulosalariga e'tiroz bildirishi ehtimoldan juda yiroq»",
+      "short": "Eshkroft «Siti»ning imkoniyatlarini baholadi",
+      "body": "Twenty Essex birlashmasi yuristi Maykl Eshkroftning ta'kidlashicha, «Manchester Siti»ning moliyaviy qoidabuzarliklar bo‘yicha mustaqil komissiya qaroriga qarshi apellyatsiyada g‘alaba qozonish imkoniyati keskin kamaygan. 958 sahifali hujjatda barcha tafsilotlar ochiqlangan.\n\nUning so‘zlariga ko‘ra, komissiya xulosalari juda asosli ko‘rinadi. Xususan, «Siti»ning bir qancha asosiy guvohlari, jumladan klub rahbarlari yolg‘on ko‘rsatuv bergani va komissiyani chalg‘itishga uringani aniqlangan.\n\nShuningdek, klub himoyasining asosiy vajlari soxtalashtirilgani ta'kidlangan. Shu sababli apellyatsiya jarayonida «Siti»ning muvaffaqiyat qozonishi dargumon.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/154/6/share/d9d331_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461546-yurist-eshkroft-krajne-maloveroyatno-chto-siti-udastsya-osporit-sokrus.html"
+    },
+    {
+      "title": "🎯 «Arsenal» va «Brayton» «Milan»ning eng yaxshi to‘purari Sissega qiziqish bildirmoqda",
+      "short": "Sisse «Arsenal» va «Brayton» nishonida",
+      "body": "«Milan» vingeri Alfadjo Sisse Angliya klublari e'tiborini tortdi. Sky Sports xabariga ko‘ra, 20 yoshli futbolchining harakatlarini «Arsenal» va «Brayton» skautlari kuzatib bormoqda.\n\nItaliyalik iqtidorni yanvar oyidagi transfer oynasida sotib olish oson bo‘lmaydi, biroq bunday ehtimol istisno etilmayapti.\n\nUshbu mavsumda Sisse barcha turnirlarda 17 ta o‘yinda maydonga tushib, 10 ta gol urdi. U hozirda «rossonerilar» tarkibidagi eng yaxshi to‘purar bo‘lib turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/155/2/share/088e65_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461552-arsenalu-i-brajtonu-interesen-luchshij-bombardir-milana-sisse-20-letni.html"
+    },
+    {
+      "title": "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
+      "short": "«Man Siti»ga ochkolar ayirilishi xavf solmoqda",
+      "body": "Jurnalist Ben Djeykobs «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha e'lon qilingan 958 sahifali hujjatning muhim tafsilotlarini keltirib o‘tdi. Qarorga ko‘ra, klub uchta davr mobaynida PSR qoidalarini mos ravishda 206, 186 va 282 million funtga buzgan.\n\nMuqaddam pretsedentlarga tayanilsa, ushbu raqamlarning o‘ziyoq klubdan jiddiy ravishda ochkolar olib tashlanishiga ishora qilmoqda. Shuningdek, rahbariyat xodimlari tergov davomida ketma-ket yolg‘on ko‘rsatuv bergani aniqlangan.\n\n«Siti» holat boshqacha talqin qilinganini da'vo qilishda davom etmoqda, biroq tergovga xalaqit berishga bo‘lgan urinishlar va soxtalashtirilgan hujjatlar klub zarariga xizmat qilishi mumkin.",
+      "image": "https://img.championat.com/s/1200x630/news/big/r/v/manchester-siti-grozit-snyatie-ochkov-po-itogam-958-stranichnogo-verdikta-dzhejkobs_1796676658324912910.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730816-manchester-siti-grozit-snyatie-ochkov-po-itogam-958-stranichnogo-verdikta-dzhejkobs.html"
+    },
+    {
+      "title": "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi",
+      "short": "Enrike PSJning YeChLdagi maqsadi haqida",
+      "body": "PSJ bosh murabbiyi Luis Enrike YeChL 6-turi doirasidagi «Aston Villa»ga qarshi o‘yin oldidan jamoaning umumiy bosqichda kuchli sakkizlikka kirishi qanchalik muhimligi haqida gapirdi.\n\nUning ta'kidlashicha, oxir-oqibat turnirda g‘olib chiqish uddalansa, top-8 ga kirish yoki kirmaslik unchalik muhim emas. Sakkizlikka kirish shunchaki pley-offda bitta bosqich kamroq o‘ynashni anglatadi. Enrikening maqsadi — Angliyaga g‘alaba uchun kelgan jamoasi bilan uchrashuvda zafar quchish.\n\n«Aston Villa» va PSJ o‘rtasidagi bahs 8-dekabr kuni ertasi kuni Toshkent vaqti bilan soat 01:00 da Birmingemda bo‘lib o‘tadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/h/l/no-kto-znaet-luis-enrike-vyskazalsya-o-popadanii-pszh-v-top-8-obschego-etapa-lch_17966874421261052008.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6730894-no-kto-znaet-luis-enrike-vyskazalsya-o-popadanii-pszh-v-top-8-obschego-etapa-lch.html"
+    }
+  ],
+  "gemini_next": 1796697196.9045815,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -852,7 +890,15 @@
     "Диогу Далот стал лучшим защитником АПЛ по количеству созданных моментов с игры",
     "Пирс Морган: «Я презираю не «Ман Сити», а жуликов, которые своими постыдными действиями разрушили репутацию клуба»",
     "Мареска не сможет покинуть «Ман Сити» в случае наложения санкций на клуб — The Telegraph",
-    "Эмилиано Мартинес: в «Астон Вилле» предлагали больше денег, но я отказался"
+    "Эмилиано Мартинес: в «Астон Вилле» предлагали больше денег, но я отказался",
+    "АПЛ объявила восемь претендентов на звание лучшего игрока 14-го тура",
+    "«Арсенал» повторил антирекорд 1998 года: тогда клуб упустил чемпионство",
+    "«Челси» против «Манчестер Юнайтед»: состоялась жеребьёвка третьего раунда Кубка Англии",
+    "Юрист Эшкрофт: «Крайне маловероятно, что «Сити» удастся оспорить сокрушительные выводы комиссии»",
+    "«У Шерки больше атакующей магии, чем у Энцо, но Мареска будет оправдываться балансом в команде. Тяжело конкурировать с сыном тренера, купленным за 140 млн». Насри об игроках «Ман Сити»",
+    "«Арсеналу» и «Брайтону» интересен лучший бомбардир «Милана» Сиссе. 20-летний вингер забил 10 голов в 17 матчах сезона",
+    "«Манчестер Сити» грозит снятие очков по итогам 958-страничного вердикта — Джейкобс",
+    "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ"
   ],
   "daily": {
     "2026-12-07": [
@@ -1161,9 +1207,12 @@
       {
         "short": "Martines «Villa»ning taklifini rad etdi",
         "link": "https://t.me/premliga_uz/386"
+      },
+      {
+        "short": "APL 14-turining eng yaxshisi nomzodlari",
+        "link": "https://t.me/premliga_uz/387"
       }
     ]
   },
-  "digest_sent": "2026-12-07",
-  "last_error": "2026-12-08 00:45 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-07"
 }
