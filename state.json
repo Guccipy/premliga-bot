@@ -781,14 +781,6 @@
   ],
   "queue": [
     {
-      "title": "🚫 «MYu» bazasini to‘sgan fanatlar guruhi «Leypsig» bilan o‘yin oldidan aksiya o‘tkazishni rejalashtirmayapti. Karringtonda xavf sabab maxsus maktabda darslar bekor qilindi",
-      "short": "«MYu» fanatlari «Leypsig» oldidan aksiya o‘tkazmaydi",
-      "body": "«Koventri» bilan o‘yin oldidan jamoani bazada to‘sib qo‘ygan RetroReds1878 fanatlar birlashmasi «RB Leypsig» bilan o‘yin oldidan norozilik aksiyalarini o‘tkazishni rejalashtirmayotganini tasdiqladi. YeChL doirasidagi bahs bugun «Old Trafford»da Toshkent vaqti bilan ertasi kuni soat 01:00 da boshlanadi.\n\nEhtimoliy namoyishlar xavfi sabab Karringtondagi baza yaqinidagi alohida ehtiyojli bolalar maktabi yopilgan edi. Muxlislar guruhi o‘z kampaniyasi bolalarga xalaqit bermasligini va aksiyalar faqat tinch yo‘l bilan davom etishini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/199/2/share/54b262_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461992-gruppa-fanatov-myu-blokirovavshaya-komandu-na-baze-ne-planiruet-akczij.html"
-    },
-    {
       "title": "🗣 Emiliano Martines: «Birmingem — xunuk, qabriston-shahar. Ob-havo sabab Angliyada qolmayman: soat to‘rtdayoq kun qorong‘u bo‘ladi, martgacha hamma yoq kulrang. Kechasi kino ko‘raman yoki Call of Duty o‘ynayman»",
       "short": "Martines Angliya va Birmingem haqida",
       "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines Angliyadagi hayoti haqida gapirdi. Futbolchi ob-havo sababli faoliyatini yakunlagach bu yerda qolmoqchi emasligini aytdi, chunki soat to‘rtdayoq kun qorong‘ulashadi va martgacha hamma yoq kulrang bo‘ladi.\n\nU Birmingemni juda xunuk va «qabriston-shahar» deb atadi hamda Londonni afzal ko‘rishini bildirdi. Martinesning so‘zlariga ko‘ra, bolalari uxlagach, u kechalarini kino ko‘rish va do‘stlari bilan Call of Duty o‘ynash bilan o‘tkazadi.",
@@ -1425,6 +1417,10 @@
       {
         "short": "Virtse noyabrda APLning eng yaxshisi",
         "link": "https://t.me/premliga_uz/428"
+      },
+      {
+        "short": "«MYu» fanatlari «Leypsig» oldidan aksiya o‘tkazmaydi",
+        "link": "https://t.me/premliga_uz/429"
       }
     ]
   },
