@@ -756,7 +756,7 @@
     "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin"
   ],
   "queue": [],
-  "gemini_next": 1796713533.268108,
+  "gemini_next": 1796717447.8287728,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -1212,5 +1212,5 @@
     ]
   },
   "digest_sent": "2026-12-07",
-  "last_error": "2026-12-08 06:05 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-08 07:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
