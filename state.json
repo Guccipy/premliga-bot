@@ -804,14 +804,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
-      "short": "Pol Merson Arsenal haqida gapirdi",
-      "body": "Pol Mersonning hisoblashicha, hujumdagi muammolar «Arsenal»ga chempionlik unvonini himoya qilishda xalaqit bermaydi. Uning ta'kidlashicha, «kanonirlar» hattoki yomon o‘yin ko‘rsatgan taqdirlarida ham mag‘lubiyatga uchramayotgani ularga ishonch bag‘ishlamoqda.\n\nMerson «Arsenal»ni yaxshi sozlangan mashinaga o‘xshatdi va unga faqat biroz moy quyish kerakligini aytdi. Jamoa hozircha ideal o‘ynamayotgan bo‘lsa-da, baribir turnir jadvalida peshqadamlikni saqlab qolmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/242/2/share/29fcf8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462422-pol-merson-arsenal-eto-mashina-otlazhennyj-mexanizm-nuzhno-lish-dolit-.html"
-    },
-    {
       "title": "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»",
       "short": "Beker YeChLdagi maqsad haqida",
       "body": "«Liverpul» posboni Alison Beker jamoasining joriy mavsumdagi maqsadlari bilan o‘rtoqlashdi. Uning so‘zlariga ko‘ra, hozirgi eng asosiy vazifa — «Portu»ni mag‘lub etish va YeChLda kuchli sakkiztalikka kirib, keyingi bosqichga yo‘llanma olishdir.\n\nBeker jamoa har bir musobaqada va har bir o‘yinda bosqichma-bosqich harakat qilishi lozimligini ta'kidladi. Uning fikricha, mavsum oxiri haqida o‘ylash diqqatni jamlashga xalaqit beradi, shu sababli sabr-toqat va mehnat zarur.",
@@ -1264,6 +1256,10 @@
       {
         "short": "APL ko'rsatkichlari bo'yicha yetakchilar",
         "link": "https://t.me/premliga_uz/454"
+      },
+      {
+        "short": "Pol Merson Arsenal haqida gapirdi",
+        "link": "https://t.me/premliga_uz/455"
       }
     ]
   },
