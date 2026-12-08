@@ -769,14 +769,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Lionel Messining Djeyms Milnerni tiz cho‘ktirgan va Pep Gvardiolani boshini ushlashga majbur qilgan finti",
-      "short": "Messining Milnerga qarshi afsonaviy finti",
-      "body": "«Barselona» va «Manchester Siti» o‘rtasidagi bo‘lajak uchrashuv 2015-yilgi YeChL 1/8 final javob o‘yinidagi Lionel Messining ajoyib o‘yinini yodga solmoqda. O‘shanda argentinalik futbolchi Dani Alves bilan kombinatsiyadan so‘ng aldamchi harakat evaziga to‘pni Djeyms Milnerning oyoqlari orasidan o‘tkazib yuborgan edi.\n\nAngliyalik futbolchi tiz cho‘kib qolgan, minbar de turgan Pep Gvardiola esa hayratdan boshini ushlab kulib yuborgandi. O‘shanda Messi Ivan Rakitichga golli uzatma bergan va «Barselona» 1:0 hisobida g‘alaba qozonib, chorak finalga chiqqan hamda yakunda turnirda zafar quchgan edi.",
-      "image": "https://britball.net/_nw/151/65188749.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fint_lionelja_messi_kotoryj_postavil_dzhejmsa_milnera_na_koleni_i_zastavil_pepa_gvardiolu_skhvatitsja_za_golovu/2026-12-08-15116"
-    },
-    {
       "title": "📝 Rays va «Arsenal» shartnomani 2031-yilgacha uzaytirdi. Deklan haftasiga 350 000 funt maosh oladi — Saka bilan birga jamoada eng ko‘p",
       "short": "Rays Arsenal bilan shartnomani 2031-yilgacha uzaytirdi",
       "body": "Deklan Rays «Arsenal» bilan yangi uzoq muddatli shartnoma imzoladi. BBC xabariga ko‘ra, yarimhimoyachi bilan kelishuv 2031-yilning yozigacha amal qiladi. Uning avvalgi shartnomasi 2028-yilda yakunlanishi kerak edi.\n\nYangi bitimga ko‘ra, Raysning maoshi haftasiga 240 mingdan 350 ming funt sterlinggacha oshadi. Bu uni Bukayo Saka bilan birga jamoaning eng ko‘p maosh oladigan futbolchisiga aylantiradi. Deklan «Arsenal»da o‘zining 4-mavsumini o‘tkazmoqda.",
@@ -1346,6 +1338,10 @@
       {
         "short": "Merino JCh va Arsenal zaxirasi haqida gapirdi",
         "link": "https://t.me/premliga_uz/412"
+      },
+      {
+        "short": "Messining Milnerga qarshi afsonaviy finti",
+        "link": "https://t.me/premliga_uz/413"
       }
     ]
   },
