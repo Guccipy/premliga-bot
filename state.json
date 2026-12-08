@@ -769,16 +769,7 @@
     "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
     "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi"
   ],
-  "queue": [
-    {
-      "title": "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi",
-      "short": "Robinyoga jazoni o tish rejimi yumshatildi",
-      "body": "«Real» va «Manchester Siti» sobiq hujumchisi Robinyoga Braziliya qamoqxonasida jazoni o'tash sharoitlari yumshatildi. Sud braziliyalik futbolchiga yarim ochiq rejimga o'tishga ruxsat berdi. Bu rejim mahbusning kunduzi tashqarida ishlashi, lekin kechasi va dam olish kunlari qamoqxonaga qaytishini ko'zda tutadi.\n\nEndi qamoqxona direktori Robinyoning qoidalarga rioya qilayotgani va o'zini yaxshi tutayotganini tasdiqlashi kerak. Eslatib o'tamiz, 2024-yilda Robinyo guruh bo'lib zo'rlash ayblovi bilan 9 yilga ozodlikdan mahrum etilgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/194/5/share/af9607_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461945-sud-razreshil-robino-perejti-na-poluotkrytyj-rezhim-otbyvaniya-nakazan.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796735639.2412024,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
@@ -1366,6 +1357,10 @@
       {
         "short": "Runi realiti shouda g olib bo ldi",
         "link": "https://t.me/premliga_uz/419"
+      },
+      {
+        "short": "Robinyoga jazoni o tish rejimi yumshatildi",
+        "link": "https://t.me/premliga_uz/420"
       }
     ]
   },
