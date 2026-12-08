@@ -763,14 +763,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
-      "short": "Fabregas Artetaning Arsenal dagi ishini maqtadi",
-      "body": "«Arsenal»ning sobiq yarimhimoyachisi Fransesk Fabregas London klubi bosh murabbiyi Mikel Artetaning faoliyati haqida fikr bildirdi. Arteta 2019-yilda «Arsenal»ni boshqargan edi. O‘tgan mavsumda «kanonirlar» uning qo‘l ostida Angliya chempioni bo‘lishdi va Chempionlar ligasi finaligacha yetib borishdi.\n\n«Mikel ajoyib ishni amalga oshirmoqda. U murakkab bir davrda keldi, sabr-toqat ko‘rsatdi va vaziyatni o‘zgartirish uchun kerakli vaqtga ega bo‘ldi. U o‘ziga bo‘lgan ishonchi baland yosh jamoa qurdi. Mikel futbolchilarga va umuman klubga ko‘p narsa berdi. Necha yillik rivojlanishdan so‘ng, ular nihoyat asosiy sovrinlarni yutishmoqda», — dedi Fabregas.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/176/1/share/ce215a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461761-fabregas-ob-artete-on-prishel-v-arsenal-v-slozhnyj-moment-poluchil-neo.html"
-    },
-    {
       "title": "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
       "short": "Amorim Brunu Fernandeshni Milanga olib kelmoqchi",
       "body": "«Milan» yozda «Manchester Yunayted» yarimhimoyachisi Brunu Fernandeshni sotib olishni o‘z oldiga maqsad qilib qo‘ygan. Italiya klubi portugaliyalik futbolchini yozgi transfer oynasidagi asosiy niyat deb bilmoqda, deb xabar beradi jurnalist Ekrem Konur.\n\n«Milan» bosh murabbiyi Ruben Amorim yarimhimoyachi bilan yana birga ishlashni xohlaydi va uni jamoa uchun muhim o‘yinchi deb hisoblaydi. Yanvar oyidagi transfer varianti real deb qaralmayapti — milanliklar yozgacha vaziyatni kuzatishda davom etishadi. Hujumkor futbolchiga «Al-Hilol» ham qiziqmoqda.\n\nJoriy mavsumda Fernandesh «MYu» safida 19 ta o‘yinda maydonga tushib, 9 ta gol urdi va 5 ta golli uzatmani amalga oshirdi.",
@@ -1286,6 +1278,10 @@
       {
         "short": "Bornmut Krupini yanvarda sotishni rad etdi",
         "link": "https://t.me/premliga_uz/403"
+      },
+      {
+        "short": "Fabregas Artetaning Arsenal dagi ishini maqtadi",
+        "link": "https://t.me/premliga_uz/404"
       }
     ]
   },
