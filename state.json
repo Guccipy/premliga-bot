@@ -798,14 +798,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
-      "short": "«MYu» va «Liverpul» Udojiga qiziqmoqda",
-      "body": "«Manchester Yunayted», «Liverpul» va «Everton» «Tottenxem» hamda Italiya terma jamoasi chap qanot himoyachisi Destini Udoji transferi bo‘yicha vositachilar bilan aloqaga chiqdi.\n\n«Shporlar» rahbariyati 24 yoshli futbolchini sotishga oshiqmayapti va uni mavsum o‘rtasida qo‘yib yuborish uchun katta summa yoki maxsus shartlar talab qilishi kutilmoqda.\n\nUdoji joriy mavsumda barcha musobaqalarda 10 ta o‘yinda maydonga tushgan. Uning «Tottenxem» bilan amaldagi shartnomasi 2030-yil yozigacha mo‘ljallangan.",
-      "image": "https://img.championat.com/s/1200x630/news/big/j/b/myu-mozhet-poborotsya-s-liverpulem-za-pokupku-zaschitnika-sbornoj-italii-teamtalk_17967479231987185709.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732022-myu-mozhet-poborotsya-s-liverpulem-za-pokupku-zaschitnika-sbornoj-italii-teamtalk.html"
-    },
-    {
       "title": "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi",
       "short": "Alison «Liverpul»da qolmoqchi",
       "body": "«Liverpul» darvozaboni Alison Beker klubdagi kelajagi borasida fikr bildirdi. Braziliyalik posbonning mersisaydliklar bilan amaldagi shartnomasi 2027-yil yozigacha mo‘ljallangan.\n\nAlison o‘zining klubda qolish istagi o‘zgarmaganini va rahbariyat ham shunday niyatda ekanini ta'kidladi. Tomonlar kelajak rejalari va yangi bitim bo‘yicha muzokaralarni davom ettirmoqda.\n\nDarvozabon shartnoma masalasi uning o‘yiniga ta'sir qilishini xohlamasligini hamda jamoa va muxlislar uchun borini berib o‘ynashda davom etishini qo‘shimcha qildi.",
@@ -1490,6 +1482,10 @@
       {
         "short": "KMI «Arsenal» o‘yinidagi xatolarni tasdiqladi",
         "link": "https://t.me/premliga_uz/443"
+      },
+      {
+        "short": "«MYu» va «Liverpul» Udojiga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/444"
       }
     ]
   },
