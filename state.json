@@ -754,14 +754,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Arsenal» va «Brayton» «Milan»ning eng yaxshi to‘purari Sissega qiziqish bildirmoqda",
-      "short": "Sisse «Arsenal» va «Brayton» nishonida",
-      "body": "«Milan» vingeri Alfadjo Sisse Angliya klublari e'tiborini tortdi. Sky Sports xabariga ko‘ra, 20 yoshli futbolchining harakatlarini «Arsenal» va «Brayton» skautlari kuzatib bormoqda.\n\nItaliyalik iqtidorni yanvar oyidagi transfer oynasida sotib olish oson bo‘lmaydi, biroq bunday ehtimol istisno etilmayapti.\n\nUshbu mavsumda Sisse barcha turnirlarda 17 ta o‘yinda maydonga tushib, 10 ta gol urdi. U hozirda «rossonerilar» tarkibidagi eng yaxshi to‘purar bo‘lib turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/155/2/share/088e65_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461552-arsenalu-i-brajtonu-interesen-luchshij-bombardir-milana-sisse-20-letni.html"
-    },
-    {
       "title": "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
       "short": "«Man Siti»ga ochkolar ayirilishi xavf solmoqda",
       "body": "Jurnalist Ben Djeykobs «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha e'lon qilingan 958 sahifali hujjatning muhim tafsilotlarini keltirib o‘tdi. Qarorga ko‘ra, klub uchta davr mobaynida PSR qoidalarini mos ravishda 206, 186 va 282 million funtga buzgan.\n\nMuqaddam pretsedentlarga tayanilsa, ushbu raqamlarning o‘ziyoq klubdan jiddiy ravishda ochkolar olib tashlanishiga ishora qilmoqda. Shuningdek, rahbariyat xodimlari tergov davomida ketma-ket yolg‘on ko‘rsatuv bergani aniqlangan.\n\n«Siti» holat boshqacha talqin qilinganini da'vo qilishda davom etmoqda, biroq tergovga xalaqit berishga bo‘lgan urinishlar va soxtalashtirilgan hujjatlar klub zarariga xizmat qilishi mumkin.",
@@ -1207,6 +1199,10 @@
       {
         "short": "Eshkroft «Siti»ning imkoniyatlarini baholadi",
         "link": "https://t.me/premliga_uz/388"
+      },
+      {
+        "short": "Sisse «Arsenal» va «Brayton» nishonida",
+        "link": "https://t.me/premliga_uz/389"
       }
     ]
   },
