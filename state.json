@@ -753,7 +753,7 @@
     "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi"
   ],
   "queue": [],
-  "gemini_next": 1796700934.682049,
+  "gemini_next": 1796704846.9674945,
   "recent_originals": [
     "Эмануэль Эмега объяснил, почему Мойсес Кайседо заслужил уважение футболистов «Челси»",
     "Почеттино хочет вернуть своего главного союзника: как Пол Митчелл может помочь возродить «Манчестер Юнайтед»",
@@ -1198,5 +1198,5 @@
     ]
   },
   "digest_sent": "2026-12-07",
-  "last_error": "2026-12-08 02:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-08 03:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
