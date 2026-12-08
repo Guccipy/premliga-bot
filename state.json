@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14808,
-      14811,
-      14812,
-      14824,
-      14826,
       14827,
       14828,
       14797,
@@ -300,7 +295,12 @@
       15125,
       15082,
       15110,
-      15111
+      15111,
+      15112,
+      15113,
+      15114,
+      15115,
+      15117
     ],
     "sportsru": [
       1117451981,
@@ -512,7 +512,10 @@
       1117461945,
       1117461962,
       1117461970,
-      1117461974
+      1117461974,
+      1117461990,
+      1117461992,
+      1117462030
     ],
     "championat": [
       6718334,
@@ -689,16 +692,12 @@
       6731324,
       6731418,
       6731448,
-      6731586
+      6731586,
+      6731646,
+      6731704
     ]
   },
   "recent_titles": [
-    "🗣 «Leipzig» vingeri Nusa: «MYu» — eng buyuk klublardan biri. «Old Trafford»dagi YeChL o‘yini — bu orzu»",
-    "🏆 Messi, Keyn, Yamal, Mbappe, Xoland va Bellingem Globe Soccer Awards yilning eng yaxshi futbolchisi nomzodlari ro‘yxatiga kirdi",
-    "🗣 Nevill «MYu» fanatlari namoyishi haqida: «Bu voqealar 50 va 100 yildan keyin ham afsonaga aylanadi»",
-    "🃏 Jokerdan ham ko‘proq: Nima uchun Emanuel Emega «Chelsi»ning asosiy hujumchisiga aylanishi mumkin",
-    "🗣 22 yillik sukunatga qarshi bitta suhbat: Gari Nevill Maurisio Pochettinoning harakatiga tan berdi",
-    "🗣 «Ular nima haqida gapirayotganini tushunishmaydi»: Morgan Rodjers Kol Palmerni himoya qildi",
     "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
     "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
     "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
@@ -772,18 +771,58 @@
     "🔄 «Espanol» «Nyukasl»dan Fernandes-Pardoni ijaraga olmoqchi",
     "🎯 Bruno Fernandesning 67 mln funtlik o‘rinbosari: «MYu» Baturina uchun kurashda «Bavariya»ga yutqazib qo‘yishi mumkin",
     "🗣 Andrey Arshavin: «Mostovoyning taniqliligi menikidan pastroq. APLni butun dunyo tomosha qilardi»",
-    "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi"
+    "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi",
+    "⚪️ «Real» chekinmoqda, ammo Aleksis Mak Allisterning «Liverpul»dagi kelajagi hali noaniq",
+    "📊 Bir o‘yinda 143 ta tegish: nima uchun 20 yoshli Djustin Yanssen «Liverpul» uchun ideal xarid bo‘lishi mumkin",
+    "🏆 Virtse — muxlislar talqini bo‘yicha noyabr oyida APLning eng yaxshi futbolchisi. «Liverpul» yarimhimoyachisida 4 o‘yinda 2+3",
+    "🚫 «MYu» bazasini to‘sgan fanatlar guruhi «Leypsig» bilan o‘yin oldidan aksiya o‘tkazishni rejalashtirmayapti. Karringtonda xavf sabab maxsus maktabda darslar bekor qilindi",
+    "🗣 Emiliano Martines: «Birmingem — xunuk, qabriston-shahar. Ob-havo sabab Angliyada qolmayman: soat to‘rtdayoq kun qorong‘u bo‘ladi, martgacha hamma yoq kulrang. Kechasi kino ko‘raman yoki Call of Duty o‘ynayman»",
+    "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur"
   ],
-  "queue": [],
-  "gemini_next": 1796738501.8509731,
+  "queue": [
+    {
+      "title": "📊 Bir o‘yinda 143 ta tegish: nima uchun 20 yoshli Djustin Yanssen «Liverpul» uchun ideal xarid bo‘lishi mumkin",
+      "short": "Yanssen «Liverpul» uchun ideal xaridmi",
+      "body": "«Liverpul» maydon markazini nazorat qilish muammosini hal etish uchun «Norshellann»ning 20 yoshli yarimhimoyachisi Djustin Yanssenga e'tibor qaratishi lozim. Daniyalik futbolchi har bir o‘yinda o‘rtacha 93 marta to‘pga tegadi.\n\n«Lyungbyu»ga qarshi uchrashuvda u 143 marta to‘pga tegib, 120 ta uzatmadan 115 tasini aniq amalga oshirdi va raqib undan biror marta ham to‘pni olib qo‘ya olmadi. Tahlilchilar uni Rodri, Modrich va Kroosga o‘xshatishmoqda. Hozircha «Liverpul»ning futbolchiga aniq qiziqishi haqida ma'lumot yo‘q.",
+      "image": "https://britball.net/_nw/151/14896524.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/143_kasanija_za_match_pochemu_20_letnij_dzhastin_janssen_mozhet_stat_idealnym_priobreteniem_liverpulja/2026-12-08-15117"
+    },
+    {
+      "title": "🏆 Virtse — muxlislar talqini bo‘yicha noyabr oyida APLning eng yaxshi futbolchisi. «Liverpul» yarimhimoyachisida 4 o‘yinda 2+3",
+      "short": "Virtse noyabrda APLning eng yaxshisi",
+      "body": "«Liverpul» yarimhimoyachisi Florian Virtse muxlislar talqiniga ko‘ra Angliya Premyer-ligasining noyabr oyidagi eng yaxshi futbolchisi deb topildi. 23 yoshli germaniyalik futbolchi Angliya professional futbolchilar assotsiatsiyasi (PFA) so‘rovnomasida g‘olib bo‘ldi.\n\nO‘tgan oyda Virtse to‘rtta uchrashuvda qatnashib, o‘z hisobiga 2 ta gol va 3 ta golli uzatma yozdirib qo‘ydi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/199/0/share/bdf09a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461990-virtcz-luchshij-igrok-apl-v-noyabre-po-versii-bolelshhikov-u-xavbeka-l.html"
+    },
+    {
+      "title": "🚫 «MYu» bazasini to‘sgan fanatlar guruhi «Leypsig» bilan o‘yin oldidan aksiya o‘tkazishni rejalashtirmayapti. Karringtonda xavf sabab maxsus maktabda darslar bekor qilindi",
+      "short": "«MYu» fanatlari «Leypsig» oldidan aksiya o‘tkazmaydi",
+      "body": "«Koventri» bilan o‘yin oldidan jamoani bazada to‘sib qo‘ygan RetroReds1878 fanatlar birlashmasi «RB Leypsig» bilan o‘yin oldidan norozilik aksiyalarini o‘tkazishni rejalashtirmayotganini tasdiqladi. YeChL doirasidagi bahs bugun «Old Trafford»da Toshkent vaqti bilan ertasi kuni soat 01:00 da boshlanadi.\n\nEhtimoliy namoyishlar xavfi sabab Karringtondagi baza yaqinidagi alohida ehtiyojli bolalar maktabi yopilgan edi. Muxlislar guruhi o‘z kampaniyasi bolalarga xalaqit bermasligini va aksiyalar faqat tinch yo‘l bilan davom etishini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/199/2/share/54b262_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117461992-gruppa-fanatov-myu-blokirovavshaya-komandu-na-baze-ne-planiruet-akczij.html"
+    },
+    {
+      "title": "🗣 Emiliano Martines: «Birmingem — xunuk, qabriston-shahar. Ob-havo sabab Angliyada qolmayman: soat to‘rtdayoq kun qorong‘u bo‘ladi, martgacha hamma yoq kulrang. Kechasi kino ko‘raman yoki Call of Duty o‘ynayman»",
+      "short": "Martines Angliya va Birmingem haqida",
+      "body": "«Chelsi» va Argentina terma jamoasi darvozaboni Emiliano Martines Angliyadagi hayoti haqida gapirdi. Futbolchi ob-havo sababli faoliyatini yakunlagach bu yerda qolmoqchi emasligini aytdi, chunki soat to‘rtdayoq kun qorong‘ulashadi va martgacha hamma yoq kulrang bo‘ladi.\n\nU Birmingemni juda xunuk va «qabriston-shahar» deb atadi hamda Londonni afzal ko‘rishini bildirdi. Martinesning so‘zlariga ko‘ra, bolalari uxlagach, u kechalarini kino ko‘rish va do‘stlari bilan Call of Duty o‘ynash bilan o‘tkazadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/203/0/share/d2301e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462030-emi-martines-o-zhizni-v-anglii-ne-ostanus-zdes-iz-za-pogody-temneet-uz.html"
+    },
+    {
+      "title": "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur",
+      "short": "«Chelsi» «Real» himoyachisiga qiziqmoqda",
+      "body": "«Chelsi» Malo Gyusto o‘rniga o‘ng qanot himoyachisi sifatida «Real»ning 28 yoshli futbolchisi Trent Aleksander-Arnold nomzodini ko‘rib chiqmoqda. Joze Mourinyu tizimida ingliz futbolchisi Valverde va Dumfrisdan keyin uchinchi hisoblanadi.\n\nO‘yin amaliyoti kamligidan norozi bo‘lgan Aleksander-Arnold APLga qaytishga qarshi emas. «Chelsi» shuningdek Pedro Porro, Jyul Kunde va Sael Kumbedini ham baholamoqda, ammo «Real» futbolchisi Xabi Alonso modeli uchun eng istiqbolli variant bo‘lib turibdi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/a/l/chelsi-ischet-zaschitnika-vmesto-malo-gyusto-i-prismatrivaetsya-k-futbolistu-reala-konur_17967361121292834689.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6731704-chelsi-ischet-zaschitnika-vmesto-malo-gyusto-i-prismatrivaetsya-k-futbolistu-reala-konur.html"
+    }
+  ],
+  "gemini_next": 1796741203.2574577,
   "recent_originals": [
-    "Сиссе высказался о возможном переходе Собослаи в «Реал»",
-    "Откровенный разговор с Артетой помог Мадуэке раскрыться в «Арсенале»",
-    "Хаби Алонсо хочет подписать в «Челси» своего бывшего воспитанника из мадридского «Реала»",
-    "«Арсенал» впервые с 1998-го сыграл вничью пять матчей подряд",
-    "«Сити» скрыл 8 млн фунтов выплат Манчини с помощью соглашения с «Аль-Джазирой», имя Роберто 325 раз упоминается в решении комиссии. Туре выплатили 7,4 млн через компанию Селюка",
-    "Де Дзерби об 1:1 с «Арсеналом»: «Отличная игра двух больших команд. «Тоттенхэм» заслуживал победы, мы строим команду, этот процесс начался всего несколько месяцев назад»",
-    "Результаты матчей 14-го тура чемпионата Англии — 2026/2027 по футболу",
     "«Арсенал» и «Тоттенхэм Хотспур» сыграли вничью впервые за шесть матчей",
     "«Бавария» и «Ливерпуль» заинтересованы в подписании 17-летнего бразильского таланта Эдуардо Папе",
     "Болельщики обрушились на Рио Фердинанда после его обвинений в адрес фанатов «Манчестер Юнайтед»",
@@ -926,7 +965,14 @@
     "Андрей Аршавин: «Узнаваемость Мостового ниже, чем у меня,. АПЛ смотрели все – арабский мир, азиаты, Америка. А его кто? Испания только. Когда он играл, футбол слушали по радио»",
     "«Ман Сити», опасаясь слежки на «Камп Ноу», тренировался на стадионе «Эспаньола» перед матчем с «Барсой»",
     "Тренер «Комо» и экс‑игрок «Арсенала» Фабрегас оценил работу Артеты и успехи «канониров»",
-    "«Хочу оставить след в истории клуба». Деклан Райс высказался о целях в «Арсенале»"
+    "«Хочу оставить след в истории клуба». Деклан Райс высказался о целях в «Арсенале»",
+    "«Реал» отступает, но будущее Алексиса Мак Аллистера в «Ливерпуле» ещё не определено",
+    "143 касания за матч: почему 20-летний Джастин Янссен может стать идеальным приобретением «Ливерпуля»",
+    "Виртц – лучший игрок АПЛ в ноябре по версии болельщиков. У хавбека «Ливерпуля» 2+3 за 4 матча",
+    "Группа фанатов «МЮ», блокировавшая команду на базе, не планирует акций перед игрой с «Лейпцигом». В Каррингтоне из-за рисков отменили занятия в школе для детей с особенностями здоровья",
+    "Эмилиано Мартинес: «Бирмингем – уродливый, город-кладбище. Не останусь в Англии из-за погоды: темнеет уже в четыре дня, до марта все серое. Вечером я смотрю фильм или играю в Call of Duty»",
+    "«Барселона» обозначила обязательное условие для трансфера Холанда — TT",
+    "«Челси» ищет защитника вместо Мало Гюсто и присматривается к футболисту «Реала» — Конур"
   ],
   "daily": {
     "2026-12-07": [
@@ -1383,6 +1429,10 @@
       {
         "short": "Man Siti Espanol stadionida shug‘ullandi",
         "link": "https://t.me/premliga_uz/425"
+      },
+      {
+        "short": "Mak Allisterning kelajagi hali noaniq",
+        "link": "https://t.me/premliga_uz/426"
       }
     ]
   },
