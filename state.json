@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14813,
-      14814,
-      14823,
       14803,
       14817,
       14809,
@@ -300,7 +297,10 @@
       15132,
       15131,
       15133,
-      15134
+      15134,
+      15136,
+      15135,
+      15137
     ],
     "sportsru": [
       1117451981,
@@ -527,7 +527,10 @@
       1117462336,
       1117462318,
       1117462391,
-      1117462422
+      1117462422,
+      1117462481,
+      1117462506,
+      1117462510
     ],
     "championat": [
       6718334,
@@ -717,13 +720,12 @@
       6732022,
       6732034,
       6732050,
-      6732094
+      6732094,
+      6732106,
+      6732104
     ]
   },
   "recent_titles": [
-    "🗣 Rodri «Man Siti» ishi haqida: «Shu yillar davomida maydonda ko‘rsatgan o‘yinimiz ajoyib edi»",
-    "⚔️ «Barselona» — «Manchester Siti»: Rodri sobiq klubiga qarshi",
-    "⚔️ «Arsenal» — «Real Madrid»: Joze Mourinyu revansh uchun Londonga qaytmoqda",
     "👔 Favoritlar uchun noqulay: Alvaro Arbeloa «Fulxem» xarakterini qanday o‘zgartirmoqda",
     "🚌 «MYu» «RB Leypsig» bilan o‘yinga odatdagidek boradi — Pochettino",
     "🗣 Peti Pasga «MYu»ga o‘tmaslikni maslahat berdi: «Bu karyera uchun katta tavakkalchilik»",
@@ -800,16 +802,31 @@
     "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
     "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
     "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
-    "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»"
+    "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»",
+    "🗣 Emmanuel Peti «Arsenal»ga trebl yutishga yordam beradigan transferni aytdi",
+    "🗣 «Pochettino — futbol odami, u JChda o‘ynagan. «MYu»dagi vaziyatni o‘nglay olsa, faqat u eplaydi. Maurisio madaniyat yarata oladi». Xargrivz murabbiy haqida",
+    "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»"
   ],
-  "queue": [],
-  "gemini_next": 1796760228.6236053,
+  "queue": [
+    {
+      "title": "🗣 «Pochettino — futbol odami, u JChda o‘ynagan. «MYu»dagi vaziyatni o‘nglay olsa, faqat u eplaydi. Maurisio madaniyat yarata oladi». Xargrivz murabbiy haqida",
+      "short": "Xargrivz Pochettino «MYu»ni o‘nglashiga ishonmoqda",
+      "body": "«Manchester Yunayted» sobiq yarimhimoyachisi Ouen Xargrivz Maurisio Pochettinoning «qizil iblislar» boshqaruviga kelishiga munosabat bildirdi.\n\n«Uning futbol odami ekani juda yaxshi, u o‘yinni futbolchi sifatida yaxshi biladi. Agar dunyoda kimdir bu vaziyatni o‘nglashga qodir bo‘lsa, bu faqat u. U katta klublarni boshqargan va yulduzlar bilan ishlagan», — dedi Xargrivz.\n\nSobiq futbolchining ta'kidlashicha, «Sautgempton» va «Tottenxem»ni qurgan Maurisioga uch yillik muddat berilsa, u klubda to‘g‘ri muhit shakllantirib, muammolarni hal qila oladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/250/6/share/ea747b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462506-pochettino-futbolnyj-chelovek-on-igral-na-chm-esli-kto-to-i-sposoben-s.html"
+    },
+    {
+      "title": "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»",
+      "short": "Mourinyu Negreyra va «Siti» ishi haqida gapirdi",
+      "body": "«Real» bosh murabbiyi Joze Mourinyu «Arsenal»ga qarshi o‘yin oldidan jamoasining so‘nggi natijalari va Negreyra ishi haqida to‘xtalib o‘tdi.\n\n«Bilbaodagi o‘yin — menga eng katta qanoat bag‘ishlagan bahslardan biri. Artetaga havasim keladi, u «Arsenal»da yetti yildan beri ishlamoqda, men esa «Real»da besh oydan beri murabbiyman. Besh oyda 10 g‘alaba va birgina «Alaves»dan mag‘lubiyat bo‘ldi», — dedi Joze.\n\nShuningdek, u Ispaniyadagi shov-shuvli ishni tilga oldi: «Biz Angliyadalarmiz, bu yerda Negreyra va «Barselona» emas, «Siti» ishi haqida gaplashishadi. Ularning 8,6 million yevro haqida bilishidan manfaatdor emasmiz».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/251/0/share/81a094_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462510-mourinyu-pered-matchem-s-arsenalom-my-v-anglii-zdes-govoryat-o-dele-si.html"
+    }
+  ],
+  "gemini_next": 1796762782.3640523,
   "recent_originals": [
-    "Мохаммед Кудус рассказал о своём голе-шедевре и упущенной победе над «Арсеналом»",
-    "Морган о тексте решения по делу «Ман Сити»: «Что скажешь теперь, Пеп? Пришло время осудить лжецов и мошенников, на которых ты работал, – иначе навсегда запятнаешь себя»",
-    "Вингер «Лейпцига» Нуса: «МЮ» остается «МЮ» – это один из крупнейших клубов. Готовлюсь к тому, что они будут на пике уверенности. Матч ЛЧ на «Олд Траффорд» – это мечта»",
-    "Месси, Кейн, Ямаль, Мбаппе, Хвича, Холанд, Беллингем, Олисе – в шорт-листе премии лучшему игроку года от Globe Soccer Awards",
-    "Невилл о протесте фанатов «МЮ»: «Эти события будут помнить и через 50, и через 100 лет. Это станет частью фольклора и легенд. Болельщики больше не ощущают причастности к клубу»",
     "Больше, чем джокер: Почему Эмануэль Эмега может стать главным нападающим «Челси»",
     "Один разговор против 22 лет молчания: Гари Невилл восхитился поступком Маурисио Почеттино",
     "«Они не понимают, о чём говорят»: Морган Роджерс вступился за Коула Палмера",
@@ -954,7 +971,12 @@
     "Игроки «МЮ» по отдельности приедут на «Олд Траффорд» перед матчем с «Лейпцигом» – чтобы избежать повторения ситуации с протестующими фанатами (The Sun)",
     "Пол Мерсон: «Арсенал» – это машина, отлаженный механизм, нужно лишь долить масла. Они не проигрывают, даже когда играют плохо, и статус непобедимой команды придает уверенности»",
     "Вратарь «Ливерпуля» Бекер: первоочерёдная задача — пройти в следующий этап Лиги чемпионов",
-    "Голкипер «Ливерпуля» Алисон Бекер ответил, до какого возраста планирует играть"
+    "Голкипер «Ливерпуля» Алисон Бекер ответил, до какого возраста планирует играть",
+    "Эммануэль Пети назвал трансфер, который поможет «Арсеналу» выиграть требл",
+    "Гол «Арсенала» следовало отменить: АПЛ признала две грубые судейские ошибки",
+    "«Почеттино – футбольный человек, он играл на ЧМ. Если кто-то и способен справиться с ситуацией в «МЮ», то это он. Маурисио умеет выстраивать культуру». Харгривз о тренере",
+    "Моуринью перед матчем с «Арсеналом»: «Мы в Англии, здесь говорят о деле «Сити», а не о Негрейре и «Барсе». Не будем поднимать эту тему здесь. Мы не хотим, чтобы они узнали о 8,6 млн евро»",
+    "Вратарь «Челси» Мартинес: не хочу жить в Англии. Терпеть не могу местную погоду"
   ],
   "daily": {
     "2026-12-08": [
@@ -1255,6 +1277,10 @@
       {
         "short": "Beker YeChLdagi maqsad haqida",
         "link": "https://t.me/premliga_uz/456"
+      },
+      {
+        "short": "Peti «Arsenal»ga trebl keltiradigan transferni aytdi",
+        "link": "https://t.me/premliga_uz/457"
       }
     ]
   },
