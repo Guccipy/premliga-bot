@@ -785,14 +785,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Jarohatlar va antirekord: Jon Stounzning «Siti»dan ketgach «Inter»dagi qiyin davri",
-      "short": "Stounzning Interdagi omadsiz starti",
-      "body": "«Manchestr Siti» sobiq himoyachisi Jon Stounzning «Inter»dagi dastlabki oylari qiyin kechmoqda. 32 yoshli futbolchi navbatdagi og‘ir jarohatga uchradi, Milan klubi esa so‘nggi 12 yildagi eng yomon himoya ko‘rsatkichini qayd etmoqda.\n\nYozda erkin agent sifatida kelgan Stounz joriy mavsumda bor-yo‘g‘i 355 daqiqa o‘ynadi. Sentabrda olgan jarohati sabab u deyarli ikki oyni o‘tkazib yubordi. «Inter» A Seriyaning 14 ta o‘yinida 21 ta gol o‘tkazib yuborgan.\n\nFrosinone bilan 4:4 hisobidagi durangdan so‘ng bosh murabbiy Kristian Kivu jamoa himoyada ishlashi kerakligini ta'kidladi. SportMediaset xabariga ko‘ra, klub yanvarda yangi himoyachi sotib olish haqida o‘ylamoqda.",
-      "image": "https://britball.net/_nw/151/20359693.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/travmy_istoricheskij_antirekord_i_problemy_v_oborone_neprostoe_nachalo_dzhona_stounza_v_intere_posle_ukhoda_iz_siti/2026-12-08-15124"
-    },
-    {
       "title": "🤝 Saudiya siyosatchisi Al-Shayx «Derbi Kaunti»ni sotib olishga yaqin turibdi — Ben Djeykobs",
       "short": "Al-Shayx Derbi Kauntini sotib olmoqda",
       "body": "Saudiya Arabistoni Qirollik devoni maslahatchisi Turki ibn Abdul-Muxsin Al ash-Shayx Чемпионшипda so‘nggi o‘rinda borayotgan «Derbi Kaunti» klubini sotib olish bo‘yicha muzokaralar olib bormoqda.\n\nInsayder Ben Djeykobsning xabar berishicha, muzokaralar yakuniy bosqichga kirgan va tomonlar shu haftada kelishuvga erishishga umid qilmoqda.\n\n«Derbi Kaunti» 19 turdan so‘ng 12 ochko to‘plagan holda turnir jadvalining eng oxirgi pog‘onasini egallab turibdi.",
@@ -1465,6 +1457,10 @@
       {
         "short": "Mbappe Londonga uchishga tayyor",
         "link": "https://t.me/premliga_uz/433"
+      },
+      {
+        "short": "Stounzning Interdagi omadsiz starti",
+        "link": "https://t.me/premliga_uz/434"
       }
     ]
   },
