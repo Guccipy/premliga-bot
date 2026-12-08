@@ -802,16 +802,7 @@
     "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
     "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»",
-      "short": "Beker YeChLdagi maqsad haqida",
-      "body": "«Liverpul» posboni Alison Beker jamoasining joriy mavsumdagi maqsadlari bilan o‘rtoqlashdi. Uning so‘zlariga ko‘ra, hozirgi eng asosiy vazifa — «Portu»ni mag‘lub etish va YeChLda kuchli sakkiztalikka kirib, keyingi bosqichga yo‘llanma olishdir.\n\nBeker jamoa har bir musobaqada va har bir o‘yinda bosqichma-bosqich harakat qilishi lozimligini ta'kidladi. Uning fikricha, mavsum oxiri haqida o‘ylash diqqatni jamlashga xalaqit beradi, shu sababli sabr-toqat va mehnat zarur.",
-      "image": "https://img.championat.com/s/1200x630/news/big/g/b/vratar-liverpulya-beker-pervoocheryodnaya-zadacha-projti-v-sleduyuschij-etap-ligi-chempion_1796749311112406038.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732050-golkiper-liverpulya-beker-pervoocheryodnaya-zadacha-projti-v-sleduyuschij-raund-lch.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796760228.6236053,
   "recent_originals": [
     "Мохаммед Кудус рассказал о своём голе-шедевре и упущенной победе над «Арсеналом»",
@@ -1260,6 +1251,10 @@
       {
         "short": "Pol Merson Arsenal haqida gapirdi",
         "link": "https://t.me/premliga_uz/455"
+      },
+      {
+        "short": "Beker YeChLdagi maqsad haqida",
+        "link": "https://t.me/premliga_uz/456"
       }
     ]
   },
