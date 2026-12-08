@@ -763,14 +763,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 Erling Xoland faoliyatini davom ettirish uchun yangi klub tanladi",
-      "short": "Xoland faoliyatini Barselonada davom ettirmoqchi",
-      "body": "«Manchester Siti» hujumchisi Erling Xoland 2027-yilda «Barselona»ga o‘tishni xohlamoqda va o‘z vakillaridan boshqa klublar bilan muzokaralarni to‘xtatishni so‘radi, deb xabar beradi El Nacional. Norvegiyalik futbolchi Rodri bilan yana birga o‘ynashni hamda Xansi-Diter Flik qo‘l ostida Lamin Yamal bilan bir jamoada harakat qilishni rejalashtirmoqda.\n\nXolandning rejalari ga Premer-liga moliyaviy qoidalarini buzganlik bo‘yicha tekshiruvlar yakunlariga ko‘ra «Man Siti»ga nisbatan jiddiy sanksiyalar qo‘llanishi ehtimoli ham ta'sir ko‘rsatmoqda. Biroq «Barselona» transfer va ish haqi uchun katta mablag‘ topishi kerak bo‘ladi.",
-      "image": "https://britball.net/_nw/151/66920312.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehrling_kholand_vybral_novyj_klub_dlja_prodolzhenija_karery/2026-12-08-15100"
-    },
-    {
       "title": "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
       "short": "Bornmut Krupini yanvarda sotishni rad etdi",
       "body": "«Bornmut» «Arsenal»ning qiziqishiga qaramay, yanvar oyidagi transfer oynasida hujumchi Djunior Krupini sotmoqchi emas, deb xabar beradi TEAMtalk. 20 yoshli fransiyalik futbolchi atrofidagi vaziyatni «Arsenal»dan tashqari «Tottenxem», «Barselona» va PSJ ham kuzatib bormoqda.\n\n«Bornmut» rahbariyati yanvar oyida hujumchi bo‘yicha tushadigan barcha takliflarni rad etmoqchi. Jamoa bosh murabbiyi Marko Roze ham klub qishki transfer oynasida futbolchilarni sotishni rejalashtirmayotganini tasdiqladi.",
@@ -1294,6 +1286,10 @@
       {
         "short": "Yuventus Sheshko transferiga qiziqish bildirmoqda",
         "link": "https://t.me/premliga_uz/401"
+      },
+      {
+        "short": "Xoland faoliyatini Barselonada davom ettirmoqchi",
+        "link": "https://t.me/premliga_uz/402"
       }
     ]
   },
