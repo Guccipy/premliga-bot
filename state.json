@@ -783,16 +783,7 @@
     "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
     "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk"
   ],
-  "queue": [
-    {
-      "title": "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk",
-      "short": "Liverpul Mamardashvilini qo‘yib yuborishga tayyor",
-      "body": "«Liverpul» darvozabon Georgiy Mamardashvilini qo‘yib yuborishga tayyor. TEAMtalk nashri xabariga ko‘ra, gruziyalik posbon yanvar oyidayoq jamoani tark etishi mumkin. Davogarlar orasida «Nottingem Forest» bor.\n\nBraziliyalik darvozabon Alisson yangi shartnoma imzolashga yaqin turibdi, shu sababli Mamardashvilining vakillari boshqa variantlarni o‘rganishmoqda. Shuningdek, «Atletiko» va «Napoli» ham ushbu vaziyatni kuzatmoqda.\n\nBundan tashqari, «Liverpul» 33 million yevroga «Genk»dan 18 yoshli darvozabon Lukka Brugmansni sotib olgani ham gruziyalik futbolchining kelajagiga ta'sir ko‘rsatmoqda.",
-      "image": "https://img.championat.com/s/1200x630/news/big/d/r/liverpul-prinyal-reshenie-ob-uhode-mamardashvili-tri-kluba-interesuyutsya-teamtalk_17967408451270686234.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6731830-liverpul-prinyal-reshenie-ob-uhode-mamardashvili-tri-kluba-interesuyutsya-teamtalk.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796743910.878408,
   "recent_originals": [
     "«Тоттенхэм Хотспур» не смог обыграть «Арсенал» в девятом матче подряд",
@@ -1449,6 +1440,10 @@
       {
         "short": "Liverpul Shevalyega qiziqish bildirmoqda",
         "link": "https://t.me/premliga_uz/437"
+      },
+      {
+        "short": "Liverpul Mamardashvilini qo‘yib yuborishga tayyor",
+        "link": "https://t.me/premliga_uz/438"
       }
     ]
   },
