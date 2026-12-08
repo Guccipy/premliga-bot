@@ -763,14 +763,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Yuventus» «Manchester Yunayted» futbolchisini sotib olmoqchi",
-      "short": "Yuventus Sheshko transferiga qiziqish bildirmoqda",
-      "body": "«Yuventus» «Manchester Yunayted» hujumchisi Benyamin Sheshkoni yanvar oyidagi transfer oynasi uchun o‘z maqsadlari ro‘yxatiga kiritdi, deb xabar beradi La Gazzetta dello Sport. Turindagi klub bosh murabbiyi Luchano Spalletti yanvarda markaziy hujumchi pozitsiyasini kuchaytirmoqchi.\n\nBiroq hozircha mutaxassis uchun asosiy niyat Djanluka Skamakka bo‘lib turibdi. UYeFAning moliyaviy cheklovlari sababli «Yuventus» sloveniyalik hujumchini ma'lum shartlar bajarilganda sotib olish majburiyati bilan ijaraga olish variantini ko‘rib chiqishi mumkin.",
-      "image": "https://britball.net/_nw/150/96118467.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/juventus_zainteresovan_v_transfere_igroka_manchester_junajted/2026-12-08-15099"
-    },
-    {
       "title": "🎯 Erling Xoland faoliyatini davom ettirish uchun yangi klub tanladi",
       "short": "Xoland faoliyatini Barselonada davom ettirmoqchi",
       "body": "«Manchester Siti» hujumchisi Erling Xoland 2027-yilda «Barselona»ga o‘tishni xohlamoqda va o‘z vakillaridan boshqa klublar bilan muzokaralarni to‘xtatishni so‘radi, deb xabar beradi El Nacional. Norvegiyalik futbolchi Rodri bilan yana birga o‘ynashni hamda Xansi-Diter Flik qo‘l ostida Lamin Yamal bilan bir jamoada harakat qilishni rejalashtirmoqda.\n\nXolandning rejalari ga Premer-liga moliyaviy qoidalarini buzganlik bo‘yicha tekshiruvlar yakunlariga ko‘ra «Man Siti»ga nisbatan jiddiy sanksiyalar qo‘llanishi ehtimoli ham ta'sir ko‘rsatmoqda. Biroq «Barselona» transfer va ish haqi uchun katta mablag‘ topishi kerak bo‘ladi.",
@@ -1298,6 +1290,10 @@
       {
         "short": "Arsenal Sales uchun 10 mln yevro taklif qildi",
         "link": "https://t.me/premliga_uz/400"
+      },
+      {
+        "short": "Yuventus Sheshko transferiga qiziqish bildirmoqda",
+        "link": "https://t.me/premliga_uz/401"
       }
     ]
   },
