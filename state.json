@@ -776,14 +776,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Andrey Arshavin: «Mostovoyning taniqliligi menikidan pastroq. APLni butun dunyo tomosha qilardi»",
-      "short": "Arshavin Mostovoy bilan mashhurligini solishtirdi",
-      "body": "Rossiya terma jamoasining sobiq vingeri Andrey Arshavin o‘zining Aleksandr Mostovoydan ko‘ra mashhurroq ekanini ta'kidladi.\n\n«U o‘ynagan vaqtlarda futbolni faqat radioda eshitishardi va ba'zida televizorda ko‘rsatishardi. Mostovoyning taniqliligi ob'ektiv ravishda mendan pastroq. Mening davrimda APLni arab dunyosi, osiyoliklar va Amerika — barcha tomosha qilardi. Unikini esa faqat Ispaniya ko‘rgan», — dedi Arshavin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/197/0/share/b4020b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117461970-andrej-arshavin-kogda-mostovoj-igral-futbol-slushali-tolko-po-radio-eg.html"
-    },
-    {
       "title": "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi",
       "short": "Man Siti Espanol stadionida shug‘ullandi",
       "body": "«Manchester Siti» Chempionlar ligasi 6-turi doirasida «Barselona»ga qarshi o‘yin oldidan ayg‘oqchilik xavfi sabab «Kamp Nou»da mashg‘ulot o‘tkazishdan voz kechdi va «Espanol» stadionida shug‘ullandi.\n\nUchrashuv bugun Barselonada bo‘lib o‘tadi va Toshkent vaqti bilan ertasi kuni soat 01:00 da boshlanadi.\n\nEnso Mareska matbuot anjumanida shanba kuni «Brentford» bilan o‘yindan so‘ng tiklanish mashg‘ulotlarini mehmonxonada o‘tkazishgani va o‘yinga tayyorgarlik uchun alohida stadion tanlashganini tushuntirdi.",
@@ -1392,6 +1384,10 @@
       {
         "short": "MYu Baturina uchun kurashda yutqazishi mumkin",
         "link": "https://t.me/premliga_uz/423"
+      },
+      {
+        "short": "Arshavin Mostovoy bilan mashhurligini solishtirdi",
+        "link": "https://t.me/premliga_uz/424"
       }
     ]
   },
