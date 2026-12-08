@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      14827,
-      14828,
-      14797,
-      14822,
       14804,
       14807,
       14815,
@@ -300,7 +296,11 @@
       15113,
       15114,
       15115,
-      15117
+      15117,
+      15119,
+      15120,
+      15122,
+      15124
     ],
     "sportsru": [
       1117451981,
@@ -515,7 +515,9 @@
       1117461974,
       1117461990,
       1117461992,
-      1117462030
+      1117462030,
+      1117462106,
+      1117462133
     ],
     "championat": [
       6718334,
@@ -694,17 +696,12 @@
       6731448,
       6731586,
       6731646,
-      6731704
+      6731704,
+      6731818,
+      6731830
     ]
   },
   "recent_titles": [
-    "⚔️ «Aston Villa» — PSJ: Unai Emeri Yevropa chempioniga chorlov tashlamoqda",
-    "🏆 Enrike, Flik, Arteta, de la Fuente va Fabregas — Globe Soccer Awards yil murabbiyi sovriniga nomzodlar ro‘yxatida",
-    "📊 Gabriel GOL indeksi bo‘yicha «Tottenxem» — «Arsenal» o‘yinining eng yaxshi futbolchisi bo‘ldi",
-    "🗣 Rodjers «Liverpul»ga qarshi 3:0 o‘yinidan oldingi yig‘ilishlar haqida: «Bir-birimizning ko‘zimizga qarab, hamma narsani o‘z nomi bilan atadik»",
-    "📝 «Chelsi» Estevao uchun yangi shartnoma tayyorlamoqdami? Fabricio Romano vaziyatga oydinlik kiritdi",
-    "🗣 Gari Lineker Mikel Artetani «Arsenal»ning bosh iqtidorini ushlab turmaslikka chaqirdi",
-    "📊 Angliya futbolini o‘zgartirgan ikki himoyachi: Endryu Robertson va Trent Aleksander-Arnold rekordining tarixi",
     "🤝 «Liverpul» Bezos konsorsiumining bitimi uchun rozilik oldi. FSG nazoratni o‘zida saqlab qoladi",
     "💰 Saudiya Arabistoni investorlari «MYu»ni sotib olish bo‘yicha dastlabki muzokaralarni o‘tkazdi — Ben Djeykobs",
     "🔄 Nik Voltemade «Nyukasl»dan ketganidan so‘ng yana o‘zini topdi",
@@ -777,19 +774,67 @@
     "🏆 Virtse — muxlislar talqini bo‘yicha noyabr oyida APLning eng yaxshi futbolchisi. «Liverpul» yarimhimoyachisida 4 o‘yinda 2+3",
     "🚫 «MYu» bazasini to‘sgan fanatlar guruhi «Leypsig» bilan o‘yin oldidan aksiya o‘tkazishni rejalashtirmayapti. Karringtonda xavf sabab maxsus maktabda darslar bekor qilindi",
     "🗣 Emiliano Martines: «Birmingem — xunuk, qabriston-shahar. Ob-havo sabab Angliyada qolmayman: soat to‘rtdayoq kun qorong‘u bo‘ladi, martgacha hamma yoq kulrang. Kechasi kino ko‘raman yoki Call of Duty o‘ynayman»",
-    "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur"
+    "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur",
+    "💬 Kastello Lukeba «Manchestr Yunayted»ga o‘tishi haqidagi mish-mishlarga munosabat bildirdi",
+    "✈️ Kilian Mbappe «Arsenal»ga qarshi o‘yinni o‘tkazib yuborish xavfiga qaramay, Londonga uchishga tayyor",
+    "📉 Jarohatlar va antirekord: Jon Stounzning «Siti»dan ketgach «Inter»dagi qiyin davri",
+    "🤝 Saudiya siyosatchisi Al-Shayx «Derbi Kaunti»ni sotib olishga yaqin turibdi — Ben Djeykobs",
+    "🗣 Arteta Raysning «Real»ga jarima zarbalaridan urgan dublini yodga oldi: «60 000 tomoshabin to‘pni darvozaga kiritgandek bo‘lgandi»",
+    "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
+    "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk"
   ],
-  "queue": [],
-  "gemini_next": 1796741203.2574577,
+  "queue": [
+    {
+      "title": "✈️ Kilian Mbappe «Arsenal»ga qarshi o‘yinni o‘tkazib yuborish xavfiga qaramay, Londonga uchishga tayyor",
+      "short": "Mbappe Londonga uchishga tayyor",
+      "body": "«Real Madrid» hujumchisi Kilian Mbappe salomatligida muammolar bo‘lishiga qaramay, Chempionlar ligasi doirasidagi «Arsenal»ga qarshi o‘yinga jamoa bilan Londonga yo‘l olmoqchi.\n\nJoze Mourinyu agar jamoaga yordam kerak bo‘lsa, fransiyalik futbolchini zaxiradan maydonga tushirish ehtimolini inkor etmayapti. Mbappe hozirda fizioterapevtlar bilan mashg‘ulot o‘tkazmoqda va tibbiy ko‘riklardan o‘tmoqda.\n\nShuningdek, Ibraima Konate to‘liq mashg‘ulotlarga qaytdi va chorshanba kungi o‘yinda qatnashishi kutilmoqda. Rodrigo va Raul Asensio esa tiklanish jarayonini davom ettirmoqda.",
+      "image": "https://britball.net/_nw/151/62652180.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kilian_mbappe_gotov_otpravitsja_v_london_nesmotrja_na_risk_propustit_match_s_arsenalom/2026-12-08-15122"
+    },
+    {
+      "title": "📉 Jarohatlar va antirekord: Jon Stounzning «Siti»dan ketgach «Inter»dagi qiyin davri",
+      "short": "Stounzning Interdagi omadsiz starti",
+      "body": "«Manchestr Siti» sobiq himoyachisi Jon Stounzning «Inter»dagi dastlabki oylari qiyin kechmoqda. 32 yoshli futbolchi navbatdagi og‘ir jarohatga uchradi, Milan klubi esa so‘nggi 12 yildagi eng yomon himoya ko‘rsatkichini qayd etmoqda.\n\nYozda erkin agent sifatida kelgan Stounz joriy mavsumda bor-yo‘g‘i 355 daqiqa o‘ynadi. Sentabrda olgan jarohati sabab u deyarli ikki oyni o‘tkazib yubordi. «Inter» A Seriyaning 14 ta o‘yinida 21 ta gol o‘tkazib yuborgan.\n\nFrosinone bilan 4:4 hisobidagi durangdan so‘ng bosh murabbiy Kristian Kivu jamoa himoyada ishlashi kerakligini ta'kidladi. SportMediaset xabariga ko‘ra, klub yanvarda yangi himoyachi sotib olish haqida o‘ylamoqda.",
+      "image": "https://britball.net/_nw/151/20359693.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/travmy_istoricheskij_antirekord_i_problemy_v_oborone_neprostoe_nachalo_dzhona_stounza_v_intere_posle_ukhoda_iz_siti/2026-12-08-15124"
+    },
+    {
+      "title": "🤝 Saudiya siyosatchisi Al-Shayx «Derbi Kaunti»ni sotib olishga yaqin turibdi — Ben Djeykobs",
+      "short": "Al-Shayx Derbi Kauntini sotib olmoqda",
+      "body": "Saudiya Arabistoni Qirollik devoni maslahatchisi Turki ibn Abdul-Muxsin Al ash-Shayx Чемпионшипda so‘nggi o‘rinda borayotgan «Derbi Kaunti» klubini sotib olish bo‘yicha muzokaralar olib bormoqda.\n\nInsayder Ben Djeykobsning xabar berishicha, muzokaralar yakuniy bosqichga kirgan va tomonlar shu haftada kelishuvga erishishga umid qilmoqda.\n\n«Derbi Kaunti» 19 turdan so‘ng 12 ochko to‘plagan holda turnir jadvalining eng oxirgi pog‘onasini egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/210/6/share/b778a2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462106-saudovskij-shejx-xochet-kupit-derbi-kaunti-s-poslednego-mesta-v-chempi.html"
+    },
+    {
+      "title": "🗣 Arteta Raysning «Real»ga jarima zarbalaridan urgan dublini yodga oldi: «60 000 tomoshabin to‘pni darvozaga kiritgandek bo‘lgandi»",
+      "short": "Arteta Real bilan o‘yin haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta YeChLning 6-turida «Real Madrid»ga qarshi kechadigan chorshanba kungi o‘yin oldidan «Emireyts»dagi avvalgi to‘qnashuv muhitini takrorlashga umid qilmoqda.\n\nO‘tgan mavsum chorak finalida «kanonirlar» 3:0 hisobida g‘alaba qozongan, Deklan Rays jarima zarbalaridan dubl qayd etgandi. Arteta o‘sha lahzalarni shunday eslaydi: «Ikkinchi zarba vaqtida 60 000 tomoshabin to‘pni ilib olib, darvoza to‘riga joylagandek tuyuldi».\n\n«Ertaga libos, shortik va butsalaringizni kiyib, biz bilan birga o‘ynang. Ushbu hisni yana takrorlashni istaymiz», — deya murojaat qildi murabbiy.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/213/3/share/bacc74_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462133-arteta-o-duble-rajsa-realu-so-shtrafnyx-na-vtorom-udare-bylo-oshhushhe.html"
+    },
+    {
+      "title": "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
+      "short": "Liverpul Shevalyega qiziqish bildirmoqda",
+      "body": "«Liverpul» qishki transfer oynasida «PSJ» darvozaboni Lyuka Shevalyeni o‘z safiga qo‘shib olish variantini ko‘rib chiqmoqda. Mersisaydliklar bu borada «Aston Villa» va «Tottenxem» tomonidan raqobatga duch kelishi mumkin.\n\nJurnalist Ekrem Konur ma'lumotiga ko‘ra, ushbu klublarning barchasi 25 yoshli posbonni ijaraga olishga tayyor, biroq hozircha aniq taklif berilmagan. Parij klubi Shevalyening ketishiga ruxsat berishdan oldin Matvey Safonovga zaxira posboni topmoqchi.\n\nJoriy mavsumda Shevalye biror marotaba ham rasmiy o‘yinda maydonga tushgani yo‘q. Transfermarkt portaliga ko‘ra, uning bozor qiymati 18 million yevroni tashkil etadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/c/j/liverpul-mozhet-podpisat-shevale-pszh-hochet-najti-dublyora-dlya-safonova-konur_1796740476876751203.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6731818-liverpul-mozhet-podpisat-shevale-pszh-hochet-najti-dublyora-dlya-safonova-konur.html"
+    },
+    {
+      "title": "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk",
+      "short": "Liverpul Mamardashvilini qo‘yib yuborishga tayyor",
+      "body": "«Liverpul» darvozabon Georgiy Mamardashvilini qo‘yib yuborishga tayyor. TEAMtalk nashri xabariga ko‘ra, gruziyalik posbon yanvar oyidayoq jamoani tark etishi mumkin. Davogarlar orasida «Nottingem Forest» bor.\n\nBraziliyalik darvozabon Alisson yangi shartnoma imzolashga yaqin turibdi, shu sababli Mamardashvilining vakillari boshqa variantlarni o‘rganishmoqda. Shuningdek, «Atletiko» va «Napoli» ham ushbu vaziyatni kuzatmoqda.\n\nBundan tashqari, «Liverpul» 33 million yevroga «Genk»dan 18 yoshli darvozabon Lukka Brugmansni sotib olgani ham gruziyalik futbolchining kelajagiga ta'sir ko‘rsatmoqda.",
+      "image": "https://img.championat.com/s/1200x630/news/big/d/r/liverpul-prinyal-reshenie-ob-uhode-mamardashvili-tri-kluba-interesuyutsya-teamtalk_17967408451270686234.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6731830-liverpul-prinyal-reshenie-ob-uhode-mamardashvili-tri-kluba-interesuyutsya-teamtalk.html"
+    }
+  ],
+  "gemini_next": 1796743910.878408,
   "recent_originals": [
-    "«Арсенал» и «Тоттенхэм Хотспур» сыграли вничью впервые за шесть матчей",
-    "«Бавария» и «Ливерпуль» заинтересованы в подписании 17-летнего бразильского таланта Эдуардо Папе",
-    "Болельщики обрушились на Рио Фердинанда после его обвинений в адрес фанатов «Манчестер Юнайтед»",
-    "Жизнь Пепа Гвардиолы после «Манчестер Сити»: гольф, самба, семья и возвращение в большой футбол",
-    "Артета про 1:1 с «Тоттенхэмом»: «Арсенал» доминировал в 1-м тайме, но не хватало остроты. В перерыве хотел подправить пару моментов, чтобы мы доминировали сильнее»",
-    "Артета после 5 ничьих подряд: «Сейчас декабрь, «Арсенал» проиграл один матч. Сколько в Европе команд с одним поражением?»",
-    "Арбелоа о том, что судья не наказал Миколенко за подкат, приведший к травме игрока «Фулхэма»: «Лучше промолчу, иначе меня отправят обратно в Испанию»",
-    "Де Дзерби извинился перед Артетой за празднование гола перед скамейкой «Арсенала»",
     "«Тоттенхэм Хотспур» не смог обыграть «Арсенал» в девятом матче подряд",
     "Тедди Шерингем раскритиковал Аврама Глейзера и предупредил о возможном вылете «Манчестер Юнайтед» из АПЛ",
     "«Они начали эту войну»: фанаты «Манчестер Юнайтед» пообещали продолжить протесты",
@@ -931,7 +976,15 @@
     "Группа фанатов «МЮ», блокировавшая команду на базе, не планирует акций перед игрой с «Лейпцигом». В Каррингтоне из-за рисков отменили занятия в школе для детей с особенностями здоровья",
     "Эмилиано Мартинес: «Бирмингем – уродливый, город-кладбище. Не останусь в Англии из-за погоды: темнеет уже в четыре дня, до марта все серое. Вечером я смотрю фильм или играю в Call of Duty»",
     "«Барселона» обозначила обязательное условие для трансфера Холанда — TT",
-    "«Челси» ищет защитника вместо Мало Гюсто и присматривается к футболисту «Реала» — Конур"
+    "«Челси» ищет защитника вместо Мало Гюсто и присматривается к футболисту «Реала» — Конур",
+    "Кастелло Лукеба отреагировал на слухи о трансфере в «Манчестер Юнайтед»",
+    "Деклан Райс вошёл в клуб миллионеров АПЛ, но до зарплаты Эрлинга Холанда ему ещё далеко",
+    "Килиан Мбаппе готов отправиться в Лондон, несмотря на риск пропустить матч с «Арсеналом»",
+    "Травмы, исторический антирекорд и проблемы в обороне: непростое начало Джона Стоунза в «Интере» после ухода из «Сити»",
+    "Саудовский политик Аль-Шейх близок к покупке «Дерби Каунти» с последнего места в Чемпионшипе (Бен Джейкобс)",
+    "Артета о дубле Райса «Реалу» со штрафных: «На втором ударе было ощущение, что 60 000 зрителей подхватили мяч и отправили в сетку. Хотим повторить это чувство»",
+    "«Ливерпуль» может подписать Шевалье, «ПСЖ» хочет найти дублёра для Сафонова — Конур",
+    "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk"
   ],
   "daily": {
     "2026-12-07": [
@@ -1412,6 +1465,10 @@
       {
         "short": "«Chelsi» «Real» himoyachisiga qiziqmoqda",
         "link": "https://t.me/premliga_uz/431"
+      },
+      {
+        "short": "Lukeba MYuga o‘tishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/432"
       }
     ]
   },
