@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14803,
-      14817,
-      14809,
       14810,
       14798,
       14795,
@@ -300,7 +297,10 @@
       15134,
       15136,
       15135,
-      15137
+      15137,
+      15138,
+      15139,
+      15140
     ],
     "sportsru": [
       1117451981,
@@ -544,7 +544,8 @@
       1117462782,
       1117462811,
       1117462813,
-      1117462823
+      1117462823,
+      1117462828
     ],
     "championat": [
       6718334,
@@ -739,7 +740,15 @@
       6732104,
       6732132,
       6732172,
-      6732224
+      6732224,
+      6732244,
+      6732296,
+      6732314,
+      6732402,
+      6732424,
+      6732446,
+      6732456,
+      6732486
     ]
   },
   "recent_titles": [
@@ -825,7 +834,7 @@
     "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»"
   ],
   "queue": [],
-  "gemini_next": 1796774470.3802764,
+  "gemini_next": 1796804585.251751,
   "recent_originals": [
     "Больше, чем джокер: Почему Эмануэль Эмега может стать главным нападающим «Челси»",
     "Один разговор против 22 лет молчания: Гари Невилл восхитился поступком Маурисио Почеттино",
@@ -1293,5 +1302,5 @@
     ]
   },
   "digest_sent": "2026-12-08",
-  "last_error": "2026-12-08 23:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-09 07:23 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
