@@ -846,14 +846,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «Leypsig» bilan 1:1 haqida: «Yaxshi o‘yin. «MYu» yuta olmagani achinarli. Barcha holatlarga qaramay, jamoa juda yaxshi kurashdi»",
-      "short": "Pochettino «Leypsig» bilan durang haqida",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Chempionlar ligasi umumiy bosqichi 6-turida «RB Leypsig» bilan durang (1:1) haqida fikr bildirdi.\n\n«Bu yaxshi o‘yin bo‘ldi. G‘alaba qozona olmaganimiz achinarli. Barcha sharoitlarni hisobga olsak, yaxshi natija ko‘rsatdik. Vaziyatlarga qaramay jamoa ajoyib kurashdi va maydonda yaxlit kuch bo‘la oldi», — dedi mutaxassis.\n\nPochettino, shuningdek, jamoaga kelganidan beri 3 haftadan kamroq vaqt ichida 6 ta bahsda maydonga tushishganini va taqvim nihoyatda tig‘iz ekanini aytib, asosiy maqsad pley-offga yo‘l olish ekanini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/284/1/share/0a6760_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462841-pochettino-ob-11-s-lejpczigom-xoroshaya-igra-zhal-chto-myu-ne-vyigral-.html"
-    },
-    {
       "title": "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
       "short": "Flik YeChLda g‘alabalar bo‘yicha rekord o‘rnatdi",
       "body": "«Manchester Siti»ga qarshi o‘yin Xansi Flik uchun Chempionlar ligasidagi 50-yubiley uchrashuv bo‘ldi. Germaniyalik mutaxassis boshchiligidagi «Barselona» umumiy bosqichning 6-turida «shaharliklar»ni 2:1 hisobida mag‘lub etdi.\n\nBu Flikning musobaqadagi 50-bahsi bo‘lib, u mazkur oraliqda 37 ta g‘alaba qozondi — bu Chempionlar ligasi tarixidagi eng yaxshi natijadir.\n\nReytingda ikkinchi o‘rinda Tomas Tuxel bormoqda, u dastlabki 50 ta bellashuvda 32 ta g‘alabaga erishgan edi.",
@@ -1382,6 +1374,10 @@
       {
         "short": "Luis Enrike «Aston Villa» bilan o‘yinni tanqid qildi",
         "link": "https://t.me/premliga_uz/468"
+      },
+      {
+        "short": "Pochettino «Leypsig» bilan durang haqida",
+        "link": "https://t.me/premliga_uz/469"
       }
     ]
   },
