@@ -846,14 +846,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
-      "short": "Safonov bahsli vaziyat va jarohati haqida gapirdi",
-      "body": "PSJ posboni Matvey Safonov Chempionlar ligasi umumiy bosqich 6-turida «Aston Villa» bilan kechgan mehmondagi durang (1:1) yakunida yuz bergan ehtimoliy qoidabuzarlik holatiga to‘xtaldi.\n\nBahs so‘ngida fol ishlatgani haqidagi savolga darvozabon shunday javob berdi: «Ishonchim komil emas, takroriy lavhani ko‘rishim kerak. Kichik jarohatim bor. O‘ylaymanki, keyingi o‘yinda boshqa qo‘lqoplardan foydalanaman».\n\nSafonov joriy mavsumda parijliklar safida barcha musobaqalarda 22 ta uchrashuv o‘tkazib, 21 ta to‘p o‘tkazib yubordi va 6 marta darvozasini daxlsiz saqlab qoldi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/h/j/u-menya-nebolshoj-ushib-safonov-otvetil-na-vopros-o-vozmozhnom-fole-v-koncovke-matcha-lch_1796780958903882215.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732510-u-menya-nebolshoj-ushib-safonov-otvetil-na-vopros-o-vozmozhnom-fole-v-koncovke-matcha-lch.html"
-    },
-    {
       "title": "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi",
       "short": "Safonov PSJning taktikasi haqida gapirdi",
       "body": "PSJ darvozaboni Matvey Safonov «Aston Villa» bilan durangdan (1:1) so‘ng parijliklarning taktik tajribalari haqida gapirdi.\n\nFutbolchilarning pozitsiya almashgani vaziyatni qiyinlashtirgan-qiyinlashtirmagani so‘ralganda, u shunday dedi: «Biz bu o‘yinga tayyorlangan edik va nima qilish kerakligini bilardik. Bosim o‘tkazishga va to‘pni nazorat qilishga uringanimiz ko‘ringan bo‘lsa kerak, ammo bugun boshqa o‘yinlarga nisbatan biroz qiyinroq bo‘ldi. Raqib juda yaxshi o‘ynab, bizga ma'lum muammolar tug‘dirdi».\n\nDarvozabon joriy mavsumda PSJ safida barcha turnirlarda 22 ta uchrashuv o‘tkazgan.",
@@ -1370,6 +1362,10 @@
       {
         "short": "Safonov «Aston Villa» bilan durang haqida",
         "link": "https://t.me/premliga_uz/471"
+      },
+      {
+        "short": "Safonov bahsli vaziyat va jarohati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/472"
       }
     ]
   },
