@@ -863,16 +863,7 @@
     "📜 Tiago Silva Shotlandiya assotsiatsiyasi orqali A kategoriyasidagi murabbiylik litsenziyasini qo‘lga kiritdi: «Katta maqsadlarim va rivojlanishga bo‘lgan kuchli xohishim bor»",
     "🗣 Mikel Arteta: «YeChL finalidagi mag‘lubiyat menga qattiq ta'sir qildi. Penaltilar seriyasida yutqazish — bitmaydigan jarohat. Uni faqat g‘alaba bilan davolash mumkin»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mikel Arteta: «YeChL finalidagi mag‘lubiyat menga qattiq ta'sir qildi. Penaltilar seriyasida yutqazish — bitmaydigan jarohat. Uni faqat g‘alaba bilan davolash mumkin»",
-      "short": "Arteta YeChL finalidagi mag'lubiyat haqida",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta o‘tgan mavsumdagi Chempionlar ligasi finalida PSJdan uchralgan mag‘lubiyat (1:1, penaltilar bo‘yicha 3:4) haqida gapirdi.\n\nU ushbu mag‘lubiyat o‘ziga juda og‘ir ta'sir qilganini va jamoa qilgan barcha mehnatlaridan so‘ng penaltilar seriyasida yutqazish bitmaydigan jarohat bo‘lib qolganini ta'kidladi. Artetanining so‘zlariga ko‘ra, bu yarani faqat turnirda g‘alaba qozonish orqali davolash mumkin va jamoa buning uchun bor imkoniyatini ishga soladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/326/7/share/ba7a3b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463267-mikel-arteta-porazhenie-v-finale-lch-silno-menya-zadelo-proigrat-po-pe.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796823097.4631906,
   "recent_originals": [
     "«Челси» сыграет с «МЮ» в 3-м раунде Кубке Англии, «Ливерпуль» – с «Ноттингемом», «Арсенал» – с «Брэдфордом», «Ман Сити» – с «Эксетером»",
@@ -1485,6 +1476,10 @@
       {
         "short": "Tiago Silva murabbiylik litsenziyasini oldi",
         "link": "https://t.me/premliga_uz/498"
+      },
+      {
+        "short": "Arteta YeChL finalidagi mag'lubiyat haqida",
+        "link": "https://t.me/premliga_uz/499"
       }
     ]
   },
