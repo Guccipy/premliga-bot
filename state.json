@@ -861,14 +861,6 @@
   ],
   "queue": [
     {
-      "title": "🎮 Garnacho GTA VI o‘yinini oxirigacha o‘tib bo‘lganini ko‘rsatdi — buning uchun taxminan 50 soat kerak. «Aston Villa» vingeri 31-oktyabrdan beri maydonga tushgani yo‘q",
-      "short": "Garnacho GTA VI o‘yinini to‘liq o‘tib bo‘ldi",
-      "body": "«Chelsi»dan «Aston Villa»ga ijaraga berilgan vinger Alexandro Garnacho GTA VI o‘yinining asosiy syujetini to‘liq yakunlaganini ma'lum qildi. U ijtimoiy tarmoqda o‘yin yakunlangani haqidagi skrinshotni joylashtirdi.\n\nGTA VI o‘yini 19-noyabr kuni chiqqan edi. HowLongToBeat sayti bahosiga ko‘ra, o‘yinning asosiy syujetini o‘tib chiqish uchun o‘rtacha 53 soat vaqt talab etiladi.\n\nGarnacho 31-oktyabrdan beri maydonga tushmadi — o‘shanda u APLda «Fulxem»ga qarshi o‘yinda (1:1) atigi 3 daqiqa o‘ynagan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/316/4/share/8cce6e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463164-garnacho-proshel-syuzhetku-gta-vi-dlya-etogo-nuzhno-okolo-50-chasov-vi.html"
-    },
-    {
       "title": "🗣 Kurtua «Man Siti» ishi haqida: «Ular maydonda halol g‘alaba qozonishgan, ammo direktorlar tomonidan firibgarlik bo‘lgan bo‘lsa, oqibatlari bo‘lishi kerak»",
       "short": "Kurtua «Man Siti» ishi haqida gapirdi",
       "body": "«Real» darvozaboni Tibo Kurtua «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha ochilgan ish haqida o‘z fikrini bildirdi. Yakshanba kuni APL mustaqil komissiyaning 958 sahifali to‘liq qarorini e'lon qilgan edi. Sentyabrda klub moliyaviy qoidalarni buzganlikda aybdor deb topilgandi.\n\n«Biz Bernardu Silva bilan ba'zan bu haqda hazillashamiz. U har doim: «Biz maydonda g‘alaba qozonganmiz», deydi va men unga qo‘shilaman. Ular maydonda halol va munosib g‘alaba qozonishgan, buni inkor etib bo‘lmaydi», — dedi Kurtua.\n\n«Lekin, albatta, agar direktorlar tomonidan firibgarlik sodir etilgan bo‘lsa, buning qandaydir oqibatlari bo‘lishi kerak», — deya qo‘shimcha qildi u.",
@@ -1465,6 +1457,10 @@
       {
         "short": "Nima uchun APLni hamon tomosha qilish kerak?",
         "link": "https://t.me/premliga_uz/487"
+      },
+      {
+        "short": "Garnacho GTA VI o‘yinini to‘liq o‘tib bo‘ldi",
+        "link": "https://t.me/premliga_uz/488"
       }
     ]
   },
