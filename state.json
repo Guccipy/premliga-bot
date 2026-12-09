@@ -303,11 +303,6 @@
       15189
     ],
     "sportsru": [
-      1117451981,
-      1117451947,
-      1117451888,
-      1117451872,
-      1117451854,
       1117451813,
       1117451808,
       1117451792,
@@ -594,7 +589,20 @@
       1117464009,
       1117464059,
       1117464085,
-      1117464098
+      1117464098,
+      1117464101,
+      1117464125,
+      1117464149,
+      1117464154,
+      1117464166,
+      1117464173,
+      1117464185,
+      1117464204,
+      1117464208,
+      1117464210,
+      1117464214,
+      1117464215,
+      1117464218
     ],
     "championat": [
       6718334,
@@ -810,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Man Siti» bosh direktori moliyaviy qoidabuzarliklar bo‘yicha ehtimoliy sanksiyalar haqida: «Albatta, xavotirda emasman»",
-    "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»",
-    "🗣 Arteta Mourinyu haqida: «Joze tahsinga loyiq, u odamlar bilan til topisha oladi va aqlli ish tutadi. Lekin vazifa — uni mag‘lub etish emas, «Real»ni yutish»",
-    "⚖️ Gabriel gol oldidan Donnarummaga nisbatan fol ishlatgan, hakam va VAR adashgan — KMI komissiyasi xulosasi",
-    "🎯 «MYu» Italiya terma jamoasi himoyachisi uchun «Liverpul» bilan kurashishi mumkin — TEAMtalk",
-    "🗣 Darvozabon Alison Beker «Liverpul»da qolish istagi haqida gapirdi",
-    "💬 «Hayotimni Iso Masihga bag‘ishladim»: Maksans Lakrua e'tiqod unga jarohatlarni yengishga qanday yordam berishini gapirib berdi",
     "🤝 «Liverpul» 27 yoshida faoliyatini yakunlagan futbolchi oldidagi va'dasini bajardi",
     "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
     "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
@@ -889,19 +890,67 @@
     "🗣 Fabregas «Betis» bilan 0:0 haqida: «YeChL darajasi yuqori, «Komo» ajoyib o‘yin o‘tkazdi. Futbolchilarim bilan faxrlanaman»",
     "📉 «Arsenal» — YeChL tarixida o‘z uyidagi o‘yinning 4-daqiqasidayoq 0:2 hisobida ortda qolgan ilk jamoa",
     "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
-    "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi"
+    "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi",
+    "🗣 Morgan Mbanpening «Arsenal»ga urgan dubli haqida: «Kilian — geniy. U menga Ronaldomi juda eslatadi»",
+    "📊 «Real» Vinisius asosiy tarkibda tushmagan barcha 7 ta o‘yinda g‘alaba qozondi",
+    "📉 «Arsenal» 6 ta o‘yindan beri g‘alaba qozonmayapti. Arteta jamoasida so‘nggi bir oyda mag‘lubiyat va 5 ta durang bor",
+    "📉 «Liverpul» YeChLdagi 6 o‘yinda 4 g‘alaba fonida 2-mag‘lubiyatni qabul qilib oldi. Navbatda — «Inter»ga qarshi safar o‘yini",
+    "🛑 «Real» o‘z tarixida ilk bor «Arsenal»ni mag‘lub etdi — uchta mag‘lubiyat va bir durangdan so‘ng",
+    "❌ APL klublarida YeChL 6-turida birorta ham g‘alaba yo‘q. «Arsenal», «Man Siti» va «Liverpul» yutqazdi, «MYu» hamda «Aston Villa» durang o‘ynadi",
+    "🗣 Valverde «Arsenal» bilan 4:2 haqida: ««Real» ikkinchi bo‘limda faolroq harakat qilib, yana bir nechta gol urishi mumkin edi. Biz diqqatni jamlagandik va burchak zarbalarida himoyalanish qanchalik qiyinligini bilardik»"
   ],
-  "queue": [],
-  "gemini_next": 1796854655.5895586,
+  "queue": [
+    {
+      "title": "📊 «Real» Vinisius asosiy tarkibda tushmagan barcha 7 ta o‘yinda g‘alaba qozondi",
+      "short": "Real Vinisiussiz 7 ta o‘yinda yutdi",
+      "body": "«Real» Vinisius Junior asosiy tarkibda maydonga tushmagan barcha uchrashuvlarda yuz foizlik natija ko‘rsatmoqda. Jamoa braziliyalik futbolchisiz boshlagan 7 ta o‘yinning barchasida g‘alaba qozondi.\n\nYeChL doirasidagi «Arsenal»ga qarshi bahsda (4:2) vinger zaxirada qoldi.\n\nBungacha u diskvalifikatsiya sabab La Liganing 4 ta o‘yinini («Sevilya» 4:1, «Barselona» 2:1, «Rasing» 3:0, «Valensiya» 3:0) o‘tkazib yuborgan, «Vilyarreal» (1:0) va «Selta» (2:1) bilan bahslarda esa zaxiradan maydonga tushgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/418/5/share/c83a88_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464185-real-vyigral-vse-4-matcha-bez-vinisiusa-v-starte.html"
+    },
+    {
+      "title": "📉 «Arsenal» 6 ta o‘yindan beri g‘alaba qozonmayapti. Arteta jamoasida so‘nggi bir oyda mag‘lubiyat va 5 ta durang bor",
+      "short": "Arsenal 6 o‘yindan beri yuta olmayapti",
+      "body": "«Arsenal»ning g‘alabasiz seriyasi 6 ta uchrashuvga yetdi. Mikel Arteta shogirdlari o‘z maydonida kechgan YeChL bahsida «Real»ga 2:4 hisobida imkoniyatni boy berishdi.\n\nBungacha londonliklar ketma-ket 5 marta durang o‘ynashgandi: «Tottenxem» (1:1), «Brentford» (1:1), «Manchester Siti» (2:2), «Borussiya» (1:1) va «Nyukasl» (2:2). So‘nggi g‘alaba 7-noyabr kuni «Xall»ga qarshi o‘yinda (1:0) qo‘lga kiritilgan.\n\n13-dekabr kuni «Arsenal» «Bornmut» bilan kuch sinishadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/420/4/share/f5a486_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464204-arsenal-ne-vyigryvaet-6-matchej-porazhenie-i-5-nichix.html"
+    },
+    {
+      "title": "📉 «Liverpul» YeChLdagi 6 o‘yinda 4 g‘alaba fonida 2-mag‘lubiyatni qabul qilib oldi. Navbatda — «Inter»ga qarshi safar o‘yini",
+      "short": "Liverpul YeChLda 2-bor mag‘lub bo‘ldi",
+      "body": "«Liverpul» Chempionlar ligasi umumiy bosqichining 6-turida 80-daqiqagacha 1:0 hisobida oldinda borayotganiga qaramay, «Portu»ga 1:2 hisobida yutqazib qo‘ydi.\n\nBu Andoni Iraola jamoasi uchun joriy YeChL turniridagi ikkinchi mag‘lubiyat bo‘ldi. Bungacha mersisaydliklar faqat 4-noyabr kuni «Fenerbahche»ga imkoniyatni boy berishgan edi (2:3).\n\n19-yanvar kuni «Liverpul» YeChLning 7-turida mehmonda «Inter» mehmoni bo‘ladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/420/8/share/9906bd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464208-u-liverpulya-2-e-porazhenie-pri-4-pobedax-v-6-matchax-lch-dalshe-vyezd.html"
+    },
+    {
+      "title": "🛑 «Real» o‘z tarixida ilk bor «Arsenal»ni mag‘lub etdi — uchta mag‘lubiyat va bir durangdan so‘ng",
+      "short": "Real tarixda ilk bor Arsenalni yutdi",
+      "body": "«Real» o‘z tarixida birinchi marotaba «Arsenal» ustidan g‘alaba qozondi. Joze Mourinyu shogirdlari Chempionlar ligasi doirasida «Emireyts»da kechgan bahsda 4:2 hisobida zafar quchib, londonliklarga qarshi omadsiz seriyaga chek qo‘yishdi.\n\nBungacha o‘tkazilgan uchrashuvlarda «kanonirlar» madridliklar ustidan uch bor g‘alaba qozonishgan va bir marta durang qayd etilgandi. «Real» u o‘yinlarda bor-yo‘g‘i bitta gol urgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/421/0/share/06df67_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464210-real-vpervye-obygral-arsenal-posle-trex-porazhenij-i-nichej.html"
+    },
+    {
+      "title": "❌ APL klublarida YeChL 6-turida birorta ham g‘alaba yo‘q. «Arsenal», «Man Siti» va «Liverpul» yutqazdi, «MYu» hamda «Aston Villa» durang o‘ynadi",
+      "short": "APL klublari YeChL 6-turida yuta olmadi",
+      "body": "Angliya Premyer-ligasi jamoalarining hech biriga Chempionlar ligasi umumiy bosqichining 6-turida g‘alaba qozonish nasib etmadi.\n\n«Arsenal» «Real»ga (2:4), «Liverpul» esa «Portu»ga (1:2) imkoniyatni boy berdi. Seshanba kuni «Manchester Siti» «Barselona»ga yutqazgan edi (1:2), «Manchester Yunayted» «RB Leypsig» bilan (1:1), «Aston Villa» esa «PSJ» bilan durang o‘ynadi (1:1).\n\n6 tur yakunlariga ko‘ra, «Liverpul» musobaqa jadvalining top-8 ligasiga kirgan yagona APL klubi bo‘lib turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/421/4/share/038582_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464214-u-klubov-apl-net-pobed-v-6-m-ture-lch-arsenal-man-siti-i-liverpul-proi.html"
+    },
+    {
+      "title": "🗣 Valverde «Arsenal» bilan 4:2 haqida: ««Real» ikkinchi bo‘limda faolroq harakat qilib, yana bir nechta gol urishi mumkin edi. Biz diqqatni jamlagandik va burchak zarbalarida himoyalanish qanchalik qiyinligini bilardik»",
+      "short": "Valverde Arsenal bilan o o‘yin haqida",
+      "body": "«Real» kapitani Federiko Valverde YeChL 6-turida «Arsenal» ustidan qozonilgan g‘alaba (4:2) haqida fikr bildirdi. Urugvaylik yarimhimoyachi 19-daqiqada Mbanpe goliga uzatma bergan edi.\n\n«Maydonga diqqatli bo‘lib tushdik va hisobda oldinga chiqib olgach, hammasi osonlashdi. Burchak zarbalaridan so‘ng gol o‘tkazib bosimga uchradik. Ikkinchi bo‘limda to‘p uzatishda sabrliroq bo‘ldik. Faolroq o‘ynaganimizda yana bir nechta gol urishimiz mumkin edi.\n\nKilianga yordam kerak emas, birga-bir vaziyatlarda u doim ustunlikka ega», — dedi Valverde.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/421/5/share/b09edd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464215-valverde-o-42-s-arsenalom-real-mog-zabit-eshhe-neskolko-golov-vo-2-j-t.html"
+    }
+  ],
+  "gemini_next": 1796859377.4219496,
   "recent_originals": [
-    "Фабрегас об Артете: «Он пришел в «Арсенал» в сложный момент, получил необходимое время и построил молодую команду. Они наконец-то выигрывают трофеи – ради этого все и затевалось»",
-    "Холанд поручил вести переговоры о трансфере только с одним клубом — indykaila News",
-    "Тренер «Милана» Аморим нацелен на трансфер капитана «Манчестер Юнайтед» — Конур",
-    "«Манчестер Юнайтед» заинтересован в нападающем «Эспаньола» Роберто Фернандесе",
-    "«Арсенал» определился с главной трансферной целью для усиления атаки",
-    "«Эвертон» рассчитывает купить бывшего нападающего «Челси»",
-    "Британский адвокат назвал решение независимой комиссии разрушительным для «Манчестер Сити»",
-    "Эми Мартинес о сборной Аргентины: «Мы не самая сильная команда, но в штрафной все словно регбисты. Лисандро – боец, Ромеро неуступчив, Тальяфико – охотничий пес»",
     "Голкипер сборной Англии Пикфорд оштрафован на £ 90 тыс. за нарушение ПДД — The Athletic",
     "«Эвертон» включился в борьбу за Флако Лопеса",
     "Луис Энрике объяснил, почему Ибрагим Мбайе покинул ПСЖ ради «Астон Виллы»",
@@ -1043,7 +1092,15 @@
     "Фабрегас про 0:0 с «Бетисом»: «Уровень ЛЧ высок, «Комо» провел отличный матч. Я горжусь игроками, мы проявили характер»",
     "«Арсенал» – первая команда в истории ЛЧ, уступавшая 0:2 дома к 4-й минуте",
     "Дьокереш забил в ЛЧ в 3-м матче подряд – «Реалу». Голов в сезоне АПЛ по-прежнему нет",
-    "«Арсенал» пропустил 4 гола за матч впервые с 2023 года"
+    "«Арсенал» пропустил 4 гола за матч впервые с 2023 года",
+    "Морган о дубле Мбаппе «Арсеналу»: «Килиан – гений. Очень напоминает Роналдо»",
+    "«Реал» выиграл все 7 матчей без Винисиуса в старте",
+    "«Арсенал» не выигрывает 6 матчей. У команды Артеты поражение и 5 ничьих за последний месяц",
+    "У «Ливерпуля» 2-е поражение при 4 победах в 6 матчах ЛЧ. Дальше – выезд к «Интеру»",
+    "«Реал» впервые обыграл «Арсенал» – после трех поражений и ничьей",
+    "У клубов АПЛ нет побед в 6-м туре ЛЧ. «Арсенал», «Ман Сити» и «Ливерпуль» проиграли, «МЮ» и «Астон Вилла» сыграли вничью",
+    "Вальверде о 4:2 с «Арсеналом»: «Реал» мог забить еще несколько голов во 2-й тайме, действуя активнее. Мы были сосредоточены, знали, как сложно защищаться на угловых»",
+    "6 матчей без побед – худшая серия «Арсенала» с 2019-го. При Артете такое впервые"
   ],
   "daily": {
     "2026-12-09": [
@@ -1344,6 +1401,10 @@
       {
         "short": "Arsenal oʻz darvozasidan 4 gol oʻtkazdi",
         "link": "https://t.me/premliga_uz/531"
+      },
+      {
+        "short": "Morgan Mbappeni Ronalduga o‘xshatdi",
+        "link": "https://t.me/premliga_uz/532"
       }
     ]
   },
