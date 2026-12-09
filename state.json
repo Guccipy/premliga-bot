@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      14877,
       14878,
       14879,
       14880,
@@ -300,15 +299,10 @@
       15186,
       15187,
       15188,
-      15189
+      15189,
+      15176
     ],
     "sportsru": [
-      1117451813,
-      1117451808,
-      1117451792,
-      1117451782,
-      1117451771,
-      1117451769,
       1117451758,
       1117451751,
       1117451748,
@@ -602,7 +596,13 @@
       1117464210,
       1117464214,
       1117464215,
-      1117464218
+      1117464218,
+      1117464224,
+      1117464228,
+      1117464225,
+      1117464226,
+      1117464232,
+      1117464238
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤝 «Liverpul» 27 yoshida faoliyatini yakunlagan futbolchi oldidagi va'dasini bajardi",
-    "🗣 Ko‘plab sovrinlar ham buni o‘zgartirmaydi: Aguero «Siti» va «Barselona» o‘rtasidagi farq haqida gapirdi",
-    "📊 Xoland zarbalar va xG bo‘yicha, Gross vaziyatlar va masofa bo‘yicha, Virtse esa kalit uzatmalar bo‘yicha APLda yetakchilik qilmoqda",
-    "🗣 Pol Merson: ««Arsenal» — bu mashina, faqat ozgina moy quyish kerak. Ular yomon o‘ynaganda ham mag‘lub bo‘lishmayapti»",
-    "🗣 «Liverpul» darvozaboni Beker: «Birinchi galdagi vazifa — Chempionlar ligasining keyingi bosqichiga chiqish»",
     "🗣 Emmanuel Peti «Arsenal»ga trebl yutishga yordam beradigan transferni aytdi",
     "🗣 «Pochettino — futbol odami, u JChda o‘ynagan. «MYu»dagi vaziyatni o‘nglay olsa, faqat u eplaydi. Maurisio madaniyat yarata oladi». Xargrivz murabbiy haqida",
     "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»",
@@ -897,16 +892,49 @@
     "📉 «Liverpul» YeChLdagi 6 o‘yinda 4 g‘alaba fonida 2-mag‘lubiyatni qabul qilib oldi. Navbatda — «Inter»ga qarshi safar o‘yini",
     "🛑 «Real» o‘z tarixida ilk bor «Arsenal»ni mag‘lub etdi — uchta mag‘lubiyat va bir durangdan so‘ng",
     "❌ APL klublarida YeChL 6-turida birorta ham g‘alaba yo‘q. «Arsenal», «Man Siti» va «Liverpul» yutqazdi, «MYu» hamda «Aston Villa» durang o‘ynadi",
-    "🗣 Valverde «Arsenal» bilan 4:2 haqida: ««Real» ikkinchi bo‘limda faolroq harakat qilib, yana bir nechta gol urishi mumkin edi. Biz diqqatni jamlagandik va burchak zarbalarida himoyalanish qanchalik qiyinligini bilardik»"
+    "🗣 Valverde «Arsenal» bilan 4:2 haqida: ««Real» ikkinchi bo‘limda faolroq harakat qilib, yana bir nechta gol urishi mumkin edi. Biz diqqatni jamlagandik va burchak zarbalarida himoyalanish qanchalik qiyinligini bilardik»",
+    "🗣 Duayt York nima uchun muxlislarning e'tirozlari «Manchester Yunayted»ga foyda keltirgan bo'lishi mumkinligini tushuntirdi",
+    "🗣 Mourinyu «Arsenal» bilan 4:2 haqida: «Ajoyib o‘yin, shogirdlarim haqida salbiy hech narsa deya olmayman, juda mamnunman. «Real» ilk bor pley-off raundida o‘ynamaydi va 1-o‘rinni egallashi mumkin»",
+    "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
+    "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
+    "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»"
   ],
-  "queue": [],
-  "gemini_next": 1796859377.4219496,
+  "queue": [
+    {
+      "title": "🗣 Mourinyu «Arsenal» bilan 4:2 haqida: «Ajoyib o‘yin, shogirdlarim haqida salbiy hech narsa deya olmayman, juda mamnunman. «Real» ilk bor pley-off raundida o‘ynamaydi va 1-o‘rinni egallashi mumkin»",
+      "short": "Mourinyu «Arsenal» ustidan g‘alaba haqida gapirdi",
+      "body": "«Real» bosh murabbiyi Joze Mourinyu Chempionlar ligasining 6-turida «Arsenal» ustidan qozonilgan 4:2 hisobidagi g‘alaba haqida fikr bildirdi. U uchrashuv ajoyib o‘tganini va o‘z futbolchilari haqida hech qanday salbiy gap ayta olmasligini ta'kidladi.\n\nMourinyuning ta'kidlashicha, «Real» «Arsenal» himoyasidagi bo‘sh hududlardan unumli foydalangan va o‘yinni juda aqlli boshqargan. Shuningdek, u o‘zining 200-o‘yinini o‘tkazganini, jamoa 18 ochko to‘plab, o‘z tarixida ilk bor o‘tish pley-off raundida o‘ynamasdan to‘g‘ridan-to‘g‘ri keyingi bosqichga chiqqanini va hatto 1-o‘rinni egallashi mumkinligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/422/5/share/642b3f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464225-mourinyu-o-42-s-arsenalom-neveroyatnyj-match-ne-mogu-skazat-nichego-ne.html"
+    },
+    {
+      "title": "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
+      "short": "Bellingem «Arsenal» ustidan g‘alaba haqida",
+      "body": "«Real» yarimhimoyachisi Jud Bellingem Chempionlar ligasida «Arsenal» mag‘lub etilgan (4:2) o‘yindan so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. U aprel oyidagi mag‘lubiyat va Deklan Raysning urgan jarima zarbalari butun hafta davomida ko‘z oldidan ketmaganini tan oldi.\n\nBellingemning so‘zlariga ko‘ra, jamoa boshqalar qatorida o‘sha mag‘lubiyat uchun qasos olishni ham juda xohlagan. U «Real» har doim sovringa da'vogar deb hisoblanishini, ammo so‘nggi yillardagi natijalardan so‘ng jamoada baribir nimandir isbotlash ishtiyoqi kuchli ekanini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/422/6/share/0ceb2d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464226-bellingem-posle-42-s-arsenalom-shtrafnye-rajsa-stoyali-pered-glazami-v.html"
+    },
+    {
+      "title": "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
+      "short": "Iraola «Portu»dan uchralgan mag‘lubiyat haqida",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola Chempionlar ligasida «Portu»dan uchralgan 1:2 hisobidagi mag‘lubiyatga munosabat bildirdi. U jamoasi 80 daqiqa davomida ajoyib o‘yin ko‘rsatganini va uchrashuvni to‘liq nazorat qilganini aytdi.\n\nIraolaning ta'kidlashicha, hatto durang hisobi ham o‘yin mantig‘iga to‘g‘ri kelmas edi, mag‘lubiyat esa mutlaqo adolatsiz bo‘ldi. Shuningdek, u Florian Virtz va Barkolyaning o‘yinini alohida e'tirof etib, oldinda top-8 likka kirish uchun muhim o‘yinlar kutayotganini va endi diqqatni «Lids»ga qarshi uchrashuvga qaratish lozimligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/423/2/share/e4d063_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464232-iraola-o-porazhenii-ot-portu-liverpul-byl-ochen-xorosh-80-minut-kontro.html"
+    },
+    {
+      "title": "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
+      "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Chempionlar ligasida «Real»dan uchralgan mag‘lubiyatdan (2:4) so‘ng o‘z hafsalasi pir bo‘lganini yashirmadi. U jamoasining o‘z xatolari sabab o‘yinni boy bergani va gollarni osonlikcha o‘tkazib yuborganidan afsusda ekanini aytdi.\n\nArtetaning ta'kidlashicha, jamoa yaxshi reaksiyaga kirishib, hisobni qisqartirgan bo‘lsa-da, standart vaziyatlarda va himoyadagi intizomsizlik tufayli o‘z ishini o‘zi qiyinlashtirib qo‘ydi. U raqibning yuqori mahoratga ega ekanini va o‘z xatolari tufayli vaziyatni o‘nglash juda murakkab bo‘lib ketganini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/423/8/share/dceb8d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464238-artera-pro-24-s-realom-ya-razocharovan-i-rezultatom-i-tem-kak-arsenal-.html"
+    }
+  ],
+  "gemini_next": 1796864236.381218,
   "recent_originals": [
-    "Голкипер сборной Англии Пикфорд оштрафован на £ 90 тыс. за нарушение ПДД — The Athletic",
-    "«Эвертон» включился в борьбу за Флако Лопеса",
-    "Луис Энрике объяснил, почему Ибрагим Мбайе покинул ПСЖ ради «Астон Виллы»",
-    "Маурисио Почеттино призвал «Манчестер Юнайтед» забыть о протестах и сосредоточиться на Лиге чемпионов",
-    "Мерино о славе на чемпионате мира, тяжелой травме и жизни в качестве запасного игрока «Арсенала»",
     "Финт Лионеля Месси, который поставил Джеймса Милнера на колени и заставил Пепа Гвардиолу схватиться за голову",
     "Райс и «Арсенал» продлили контракт до 2031 года. Деклан будет получать 350 000 фунтов в неделю – больше всех в команде наряду с Сака",
     "«Зенит» отказался от трансфера Дельгадо за 12-15 млн евро. Опорника «Боки» сине-бело-голубым предлагали агенты, им интересуются «Челси» и «Астон Вилла» (Анар Ибрагимов)",
@@ -1051,7 +1079,12 @@
     "«Реал» впервые обыграл «Арсенал» – после трех поражений и ничьей",
     "У клубов АПЛ нет побед в 6-м туре ЛЧ. «Арсенал», «Ман Сити» и «Ливерпуль» проиграли, «МЮ» и «Астон Вилла» сыграли вничью",
     "Вальверде о 4:2 с «Арсеналом»: «Реал» мог забить еще несколько голов во 2-й тайме, действуя активнее. Мы были сосредоточены, знали, как сложно защищаться на угловых»",
-    "6 матчей без побед – худшая серия «Арсенала» с 2019-го. При Артете такое впервые"
+    "6 матчей без побед – худшая серия «Арсенала» с 2019-го. При Артете такое впервые",
+    "Дуайт Йорк объяснил почему протесты болельщиков могли пойти на пользу «Манчестер Юнайтед»",
+    "Моуринью о 4:2 с «Арсеналом»: «Невероятный матч, не могу сказать ничего негативного о своих игроках, я очень доволен. «Реал» впервые не будет играть в плей-офф и может стать 1-м»",
+    "Беллингем после 4:2 с «Арсеналом»: «Штрафные Райса стояли перед глазами всю неделю – хотелось победить, чтобы отомстить, в том числе. «Реалу» есть что доказывать»",
+    "Ираола о поражении от «Порту»: «Ливерпуль» был очень хорош 80 минут, контролировал игру. Даже 1:1 было бы несправедливо, а уж 1:2 – тем более»",
+    "Артера про 2:4 с «Реалом»: «Я разочарован и результатом, и тем, как «Арсенал» отдал игру, и тем, как пропускал. Из-за наших ошибок задача стала слишком сложной»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1380,6 +1413,10 @@
       {
         "short": "Valverde Arsenal bilan o o‘yin haqida",
         "link": "https://t.me/premliga_uz/538"
+      },
+      {
+        "short": "Duayt York e'tirozlar «MYu»ga foyda berganini aytdi",
+        "link": "https://t.me/premliga_uz/539"
       }
     ]
   },
