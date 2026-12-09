@@ -584,7 +584,17 @@
       1117463745,
       1117463749,
       1117463765,
-      1117463792
+      1117463792,
+      1117463818,
+      1117463847,
+      1117463870,
+      1117463921,
+      1117463937,
+      1117463942,
+      1117464009,
+      1117464059,
+      1117464085,
+      1117464098
     ],
     "championat": [
       6718334,
@@ -800,14 +810,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur",
-    "💬 Kastello Lukeba «Manchestr Yunayted»ga o‘tishi haqidagi mish-mishlarga munosabat bildirdi",
-    "✈️ Kilian Mbappe «Arsenal»ga qarshi o‘yinni o‘tkazib yuborish xavfiga qaramay, Londonga uchishga tayyor",
-    "📉 Jarohatlar va antirekord: Jon Stounzning «Siti»dan ketgach «Inter»dagi qiyin davri",
-    "🤝 Saudiya siyosatchisi Al-Shayx «Derbi Kaunti»ni sotib olishga yaqin turibdi — Ben Djeykobs",
-    "🗣 Arteta Raysning «Real»ga jarima zarbalaridan urgan dublini yodga oldi: «60 000 tomoshabin to‘pni darvozaga kiritgandek bo‘lgandi»",
-    "🎯 «Liverpul» Shevalyeni sotib olishi mumkin, «PSJ» esa Safonovga o‘rinbosar qidirmoqda — Konur",
-    "🔄 «Liverpul» Mamardashvilining ketishi bo‘yicha qaror qabul qildi, unga uchta klub qiziqmoqda — TEAMtalk",
     "🗣 «Man Siti» bosh direktori moliyaviy qoidabuzarliklar bo‘yicha ehtimoliy sanksiyalar haqida: «Albatta, xavotirda emasman»",
     "🗣 Iraola Barkolyaning «Chelsi»ga qarshi o‘yindagi chetlatilishi haqida: «Hissiyotlarni nazorat qilishni bilish kerak. Bredlida «Sanderlend»ga urgan golidan so‘ng katta umidlar bor edi. Pozitivga e'tibor qaratish lozim»",
     "🗣 Arteta Mourinyu haqida: «Joze tahsinga loyiq, u odamlar bilan til topisha oladi va aqlli ish tutadi. Lekin vazifa — uni mag‘lub etish emas, «Real»ni yutish»",
@@ -879,19 +881,76 @@
     "🗣 «Xolandni «Barsa»da ko‘rishni xohlamayman — ular ushbu usiz ham dunyoning eng yaxshilaridan biri. Agar u «Lids»ga o‘tsa, bu futbolga bo‘lgan ishonchimni qaytarardi». Boshlovchi Stelling Erling haqida",
     "🗣 Roten «PSJ» haqida: «Due va Xvichaning jarohatlaridan so‘ng ular YeChL favoritligini yo‘qotdi. Hujumda hech kim mas'uliyatni o‘ziga olmadi. Dembele o‘sishi kerak, barcha munosabatini o‘zgartirishi lozim»",
     "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
-    "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»"
+    "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»",
+    "⚡️ Ngumoha «Liverpul» safida 50 ta o‘yin o‘tkazgan eng yosh futbolchiga aylandi. 18 yoshli vingerga «Bavariya» da'vogarlik qilmoqda",
+    "⚽️ «Real» «Emireyts»dagi o‘yinning dastlabki 4 daqiqasida «Arsenal»ga ikkita gol urdi",
+    "🔥 Mbappe YeChLda 78-golini urdi va 28 yoshgacha urilgan gollar bo‘yicha Messining rekordini yangiladi",
+    "👔 Mourinyu «Real» boshqaruvida 200-rasmiy o‘yinini o‘tkazmoqda",
+    "🗣 Fabregas «Betis» bilan 0:0 haqida: «YeChL darajasi yuqori, «Komo» ajoyib o‘yin o‘tkazdi. Futbolchilarim bilan faxrlanaman»",
+    "📉 «Arsenal» — YeChL tarixida o‘z uyidagi o‘yinning 4-daqiqasidayoq 0:2 hisobida ortda qolgan ilk jamoa",
+    "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
+    "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi"
   ],
-  "queue": [],
-  "gemini_next": 1796849848.678736,
+  "queue": [
+    {
+      "title": "⚽️ «Real» «Emireyts»dagi o‘yinning dastlabki 4 daqiqasida «Arsenal»ga ikkita gol urdi",
+      "short": "Real Arsenalga 4 daqiqada 2 gol urdi",
+      "body": "«Real» Chempionlar ligasi umumiy bosqichi doirasida «Arsenal»ga qarshi kechayotgan «Emireyts»dagi bahsni shiddatli boshladi. Joze Mourinyu shogirdlari 4-daqiqagayoq 2:0 hisobida oldinga chiqib olishdi.\n\nO‘yinning 2-daqiqasida Kilian Mbappe Yan Diomandening uzatmasidan so‘ng hisobni ochgan bo‘lsa, oradan ikki daqiqa o‘tib kot-d'ivuarlik futbolchining o‘zi darvozani ishg‘ol qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/392/1/share/e8f6a9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463921-real-zabil-arsenalu-dva-gola-za-4-minuty-matcha-na-emirejts.html"
+    },
+    {
+      "title": "🔥 Mbappe YeChLda 78-golini urdi va 28 yoshgacha urilgan gollar bo‘yicha Messining rekordini yangiladi",
+      "short": "Mbappe Messining rekordini yangiladi",
+      "body": "«Real» hujumchisi Kilian Mbappe «Arsenal»ga qarshi kechayotgan Chempionlar ligasi o‘yinida o‘zining musobaqadagi 77 va 78-gollarini urdi. U 2-daqiqada hisobni ochgan bo‘lsa, 19-daqiqada dublini rasmiylashtirdi.\n\nFransuz hujumchisi ushbu natija evaziga 28 yoshgacha YeChLda gol urish bo‘yicha Lionel Messining rekordini avval takrorladi, so‘ngra yangiladi.\n\nMbappe musobaqa tarixidagi eng yaxshi to‘purarlar ro‘yxatida 5-o‘rinda bormoqda. Undan oldinda faqat Karim Benzema (90), Robert Levandovski (109), Lionel Messi (129) va Krishtianu Ronaldu (140) bor.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/393/7/share/732fcf_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463937-mbappe-zabil-77-j-myach-v-lch-i-povtoril-rekord-messi-po-golam-do-28-l.html"
+    },
+    {
+      "title": "👔 Mourinyu «Real» boshqaruvida 200-rasmiy o‘yinini o‘tkazmoqda",
+      "short": "Mourinyu Realda 200-oʻyinini oʻtkazmoqda",
+      "body": "«Real» bosh murabbiyi Joze Mourinyu uchun Chempionlar ligasining 6-turidan o‘rin olgan «Arsenal»ga qarshi uchrashuv alohida ahamiyat kasb etmoqda. Bu u uchun madridliklar murabbiyi sifatidagi 200-rasmiy o‘yindir.\n\nPortugaliyalik mutaxassis joriy mavsum boshlanishidan oldin ikkinchi bor «qirollik klubi» ruliga o‘tirgandi. U ilgari 2010-yildan 2013-yilgacha ham «Real»ni boshqargan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/394/2/share/1a6826_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463942-u-mourinyu-200-j-oficzialnyj-match-vo-glave-reala-s-arsenalom-v-lch.html"
+    },
+    {
+      "title": "🗣 Fabregas «Betis» bilan 0:0 haqida: «YeChL darajasi yuqori, «Komo» ajoyib o‘yin o‘tkazdi. Futbolchilarim bilan faxrlanaman»",
+      "short": "Fabregas Betis bilan durang haqida gapirdi",
+      "body": "«Komo» bosh murabbiyi Sesk Fabregas Chempionlar ligasining 6-turida «Betis» bilan qayd etilgan durang (0:0) haqida fikr bildirdi. U o‘z jamoasining harakatlaridan va ko‘rsatgan xarakteridan mamnun ekanini ta'kidladi.\n\n«Biz kuchli raqibga qarshi xarakter ko‘rsatib, jamoaviy tarzda himoyalandik va hujum qildik. «Arsenal» va «Chelsi»da o‘ynagan paytlarimda ham Ispaniya jamoalariga qarshi ko‘p o‘ynaganman, u yerda daraja doimo yuqori bo‘lgan. Barcha futbolchilarim bilan faxrlanaman», — dedi Fabregas.\n\n«Komo» ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti va gol urolmayapti.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/400/9/share/4082bb_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464009-fabregas-pro-00-s-betisom-uroven-lch-vysok-komo-provel-otlichnyj-match.html"
+    },
+    {
+      "title": "📉 «Arsenal» — YeChL tarixida o‘z uyidagi o‘yinning 4-daqiqasidayoq 0:2 hisobida ortda qolgan ilk jamoa",
+      "short": "Arsenal YeChLda antirekord oʻrnatdi",
+      "body": "«Arsenal» Chempionlar ligasida noxush rekord muallifiga aylandi. Londonliklar o‘z maydonida «Real»ga qarshi kechayotgan uchrashuvning dastlabki 4 daqiqasidayoq o‘z darvozasidan ikkita to‘p olib chiqdi.\n\nUchrashuvning 2-daqiqasida Kilian Mbappe hisobni ochgan bo‘lsa, 4-daqiqada Yan Diomande «Arsenal» darvozasini ishg‘ol qildi. Chempionlar ligasi tarixida hali hech bir jamoa o‘z uyidagi o‘yinda 4-daqiqagayoq 0:2 hisobida yutqazib ko‘rmagan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/405/9/share/966ee5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464059-arsenal-pervaya-komanda-v-istorii-lch-ustupavshaya-02-doma-k-4-j-minut.html"
+    },
+    {
+      "title": "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
+      "short": "Dyokeresh YeChLda ketma-ket gol urmoqda",
+      "body": "«Arsenal» hujumchisi Viktor Dyokeresh Chempionlar ligasi 6-turidan o‘rin olgan «Real»ga qarshi uchrashuvning 38-daqiqasida Deklan Raysning uzatmasidan so‘ng darvozani ishg‘ol qildi. Shvetsiyalik forvard yevrokuboklarning ketma-ket uchinchi o‘yinida gol urmoqda.\n\nU bundan avval «Dortmund» (1:1) va «Slaviya» (2:1) bilan o‘yinlarda ham ajralib turgan edi. Umuman olganda, Dyokeresh joriy mavsumda barcha musobaqalardagi 20 ta o‘yinda 4 ta gol urdi (biri Liga kubogida «Flitvud»ga).\n\nBiroq hujumchi APLning 11 ta o‘yinida biror marotaba ham raqiblar darvozasini ishg‘ol qila olgani yo‘q.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/408/5/share/45fd55_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464085-dokeresh-zabil-v-lch-v-3-m-matche-podryad-realu-golov-v-sezone-apl-po-.html"
+    },
+    {
+      "title": "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi",
+      "short": "Arsenal oʻz darvozasidan 4 gol oʻtkazdi",
+      "body": "«Arsenal» uch yildan beri ilk marotaba bir uchrashuvda o‘z darvozasidan 4 ta to‘p o‘tkazib yubordi. Mikel Arteta shogirdlari Chempionlar ligasi doirasidagi «Real»ga qarshi kechayotgan uy uchrashuvining birinchi bo‘limidayoq 4 ta gol o‘tkazdi.\n\nSo‘nggi bor «kanonirlar» bir o‘yinda 4 ta golni 2023-yilning aprel oyida o‘tkazib yuborishgandi. O‘shanda «Manchester Siti» APL doirasidagi bahsda «Arsenal»ni 4:1 hisobida mag‘lub etgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/409/8/share/31ac2a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464098-arsenal-propustil-4-gola-za-match-vpervye-s-2023-goda.html"
+    }
+  ],
+  "gemini_next": 1796854655.5895586,
   "recent_originals": [
-    "Эрлинг Холанд призвал «Арсенал» ценить Эдегора: «Они должны хорошо о нём заботиться»",
-    "Руд Гуллит: «Зиркзе должен уйти из «МЮ», нынешний стиль игры ему не подходит. Пусть отправляется в Италию»",
-    "«На поле мы все как собаки». Эмилиано Мартинес — о сборной Аргентины",
-    "«Арсенал» предложил 10 млн евро за Брено Салеса",
-    "«Ювентус» заинтересован в трансфере игрока «Манчестер Юнайтед»",
-    "Эрлинг Холанд выбрал новый клуб для продолжения карьеры",
-    "«Арсенал» и «Брайтон» заинтересованы в трансфере нападающего «Милана»",
-    "«Борнмут» отказался продавать Жуниора Крупи в январе",
     "Фабрегас об Артете: «Он пришел в «Арсенал» в сложный момент, получил необходимое время и построил молодую команду. Они наконец-то выигрывают трофеи – ради этого все и затевалось»",
     "Холанд поручил вести переговоры о трансфере только с одним клубом — indykaila News",
     "Тренер «Милана» Аморим нацелен на трансфер капитана «Манчестер Юнайтед» — Конур",
@@ -1033,7 +1092,15 @@
     "Ротен о «ПСЖ»: «Они перестали быть фаворитами ЛЧ после травм Дуэ и Хвичи. Никто в атаке не взял игру на себя. Дембеле должен прибавить, всем надо изменить отношение»",
     "«В комнате стало холодно, и надо мной склонилась тень старухи. Я выбежал – и больше ни ногой. И сейчас иногда вижу лица – пишут, это связано с «третьим глазом». Экс-форвард «Ньюкасла» Куинн о паранормальном",
     "Эдегор о «Реале»: «Матчи против них – особенные. Находиться там в юном возрасте было невероятно ценно, я много научился. Главное – добиться победы после ничьей с «Тоттенхэмом»",
-    "«Прекратите лгать 🤥». Мартинес выложил пост BBC c его цитатой, где он называет Бирмингем городом-кладбищем"
+    "«Прекратите лгать 🤥». Мартинес выложил пост BBC c его цитатой, где он называет Бирмингем городом-кладбищем",
+    "Нгумоа стал самым молодым игроком «Ливерпуля» с 50 матчами за клуб. 18-летнего вингера хочет подписать «Бавария",
+    "«Реал» забил «Арсеналу» два гола за 4 минуты матча на «Эмирейтс»",
+    "Мбаппе забил 77-й и 78-й мячи в ЛЧ и побил рекорд Месси по голам до 28-летия. Килиан идет 5-м в списке лучших бомбардиров в истории турнира",
+    "У Моуринью 200-й официальный матч во главе «Реала» – с «Арсеналом» в ЛЧ",
+    "Фабрегас про 0:0 с «Бетисом»: «Уровень ЛЧ высок, «Комо» провел отличный матч. Я горжусь игроками, мы проявили характер»",
+    "«Арсенал» – первая команда в истории ЛЧ, уступавшая 0:2 дома к 4-й минуте",
+    "Дьокереш забил в ЛЧ в 3-м матче подряд – «Реалу». Голов в сезоне АПЛ по-прежнему нет",
+    "«Арсенал» пропустил 4 гола за матч впервые с 2023 года"
   ],
   "daily": {
     "2026-12-09": [
@@ -1302,6 +1369,10 @@
       {
         "short": "Edegor «Real»ga qarshi o‘yin oldidan fikr bildirdi",
         "link": "https://t.me/premliga_uz/523"
+      },
+      {
+        "short": "Ngumoha Liverpulda rekord oʻrnatdi",
+        "link": "https://t.me/premliga_uz/524"
       }
     ]
   },
