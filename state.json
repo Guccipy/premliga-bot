@@ -859,16 +859,7 @@
     "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
     "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»",
-      "short": "Shvartser Mourinyuning sovg‘asi haqida gapirdi",
-      "body": "«Chelsi»ning sobiq darvozaboni Mark Shvartser Joze Mourinyu bilan birga ishlagan davrlarini yodga oldi.\n\n«Men 2015-yilda Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Mourinyu menga kubokning nusxasini sovg‘a qilgan edi. Joze shunday inson. O‘rtada o‘zaro hurmat bo‘lsa, u siz uchun har qanday narsaga tayyor. 40 yoshda «Chelsi»ga kelib, shunday jamoaga tushish aqlbovar qilmas edi», — dedi Shvartser.\n\nShvartserning ta'kidlashicha, Mourinyu xatolarni ochiq ko‘rsatgan va tanqidni qabul qilib, uni tuzatadigan va olg‘a intiladigan futbolchilarni juda qadrlagan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/324/0/share/b5b03e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463240-eks-vratar-chelsi-shvarczer-o-mourinyu-ya-ne-poluchil-medal-za-pobedu-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796820101.0531955,
   "recent_originals": [
     "Пети не советует Пасу идти в «МЮ»: «Это будет лотереей, большим риском для карьеры. Это уже не тот клуб, что прежде. «Юнайтед» и «Челси» хотят заполучить любого блеснувшего игрока – а нужно видение»",
@@ -1453,6 +1444,10 @@
       {
         "short": "«MYu» ketma-ket 17 o‘yinda gol o‘tkazdi",
         "link": "https://t.me/premliga_uz/490"
+      },
+      {
+        "short": "Shvartser Mourinyuning sovg‘asi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/491"
       }
     ]
   },
