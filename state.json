@@ -841,14 +841,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Rafinyada so‘nggi 4 o‘yinda 7 ta gol — bugun «Siti» darvozasiga gol urdi. «Barsa» forvardi mavsumdagi 20 o‘yinda 26 ta gol urdi",
-      "short": "Rafinya 4 o‘yinda 7 ta gol urdi",
-      "body": "«Barselona» vingeri Rafinya ketma-ket to‘rtta o‘yinda gol urishga muvaffaq bo‘ldi. Braziliyalik hujumchi Chempionlar ligasining 6-turida «Manchester Siti»ga qarshi bahsda (2:1) jamoasining g‘alaba to‘pini kiritdi.\n\nBungacha u «Deportivo»ga qarshi xet-trik, «Atletiko» bilan o‘yinda bir gol va «Selta»ga qarshi bahsda dubl qayd etgan edi. Joriy mavsumda Rafinya «Barselona» safida 20 ta o‘yinda maydonga tushib, 26 ta gol urishga erishdi. Shulardan 5 tasi Chempionlar ligasi hisobiga to‘g‘ri keladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/283/2/share/f39116_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462832-u-rafini-7-myachej-v-4-poslednix-matchax-segodnya-gol-v-matche-s-siti-.html"
-    },
-    {
       "title": "📊 «Man Siti» «Barselona»ga qarshi 7 o‘yindan 6 tasida mag‘lub bo‘ldi",
       "short": "«Siti» «Barsa»ga 7 o‘yindan 6 tasida yutqazdi",
       "body": "«Barselona» «Manchester Siti»ga qarshi o‘zaro bahslarda mutlaq ustunlik qilmoqda. Xansi Flik jamoasi Chempionlar ligasining 6-turida «shaharliklar»ni 2:1 hisobida mag‘lub etdi.\n\nKlublar umumiy hisobda yetti marta to‘qnash kelishgan bo‘lib, «ko‘k-anorranglilar» oltita g‘alabani qo‘lga kiritgan (to‘plar nisbati 13:3). «Man Siti» faqat bir marta — 2016-yilning noyabrida kataloniyaliklarni 3:1 hisobida mag‘lub eta olgan, xolos.",
@@ -1341,6 +1333,10 @@
       {
         "short": "«Barselona»dan ketma-ket 9 ta g‘alaba",
         "link": "https://t.me/premliga_uz/463"
+      },
+      {
+        "short": "Rafinya 4 o‘yinda 7 ta gol urdi",
+        "link": "https://t.me/premliga_uz/464"
       }
     ]
   },
