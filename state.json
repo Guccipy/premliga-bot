@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14855,
-      14856,
-      14858,
       14860,
       14861,
       14862,
@@ -300,7 +297,10 @@
       15167,
       15168,
       15169,
-      15170
+      15170,
+      15172,
+      15165,
+      15171
     ],
     "sportsru": [
       1117451981,
@@ -557,7 +557,12 @@
       1117463093,
       1117463130,
       1117463150,
-      1117463159
+      1117463159,
+      1117463181,
+      1117463164,
+      1117463191,
+      1117463211,
+      1117463240
     ],
     "championat": [
       6718334,
@@ -773,12 +778,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Erling Xoland «Arsenal»ni Edegalni qadrlashga chaqirdi: «Ular u haqida yaxshi qayg‘urishlari kerak»",
-    "🗣 Rud Gullit: «Zirkze «MYu»dan ketishi kerak, hozirgi o‘yin uslubi unga mos kelmaydi. Italiyaga yo‘l olsin»",
-    "🗣 «Maydonda barchamiz itdek kurashamiz». Emiliano Martines — Argentina terma jamoasi haqida",
-    "🎯 «Arsenal» Breno Sales uchun 10 mln yevro taklif qildi",
-    "🎯 «Yuventus» «Manchester Yunayted» futbolchisini sotib olmoqchi",
-    "🎯 Erling Xoland faoliyatini davom ettirish uchun yangi klub tanladi",
     "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
     "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
     "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
@@ -852,17 +851,58 @@
     "🗣 Antonio Nusa «RB Leypsig» «Manchester Yunayted» ustidan g‘alabaga loyiq edi deb hisoblaydi",
     "🌟 Meyson Maunt «Manchester Yunayted»dagi eng yaxshi o‘yinini o‘tkazdi: Ouen Xargrivz va Maurisio Pochettino hayratda",
     "🗣 Suness Fergyuson o‘rniga «MYu»ni boshqarishi mumkin edi: ««Reynjers» xo‘jayini 1989-yilda klubni sotib olmoqchi bo‘lgan va mening tayinlovimni muhokama qilgandi. «Liverpul»ga qarshi o‘yinda meni tasavvur qila olasizmi?»",
-    "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»"
+    "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»",
+    "🔴 «Liverpul» «Bavariya»ning qiziqishi fonida Dominik Soboslayga ehtimoliy o‘rinbosar bilan shartnoma imzolab bo‘lgan",
+    "👀 Chempionlik poygasi intrigasi deyarli o‘lgan bo‘lsa ham, nima uchun APLni hamon tomosha qilish kerak?",
+    "🎮 Garnacho GTA VI o‘yinini oxirigacha o‘tib bo‘lganini ko‘rsatdi — buning uchun taxminan 50 soat kerak. «Aston Villa» vingeri 31-oktyabrdan beri maydonga tushgani yo‘q",
+    "🗣 Kurtua «Man Siti» ishi haqida: «Ular maydonda halol g‘alaba qozonishgan, ammo direktorlar tomonidan firibgarlik bo‘lgan bo‘lsa, oqibatlari bo‘lishi kerak»",
+    "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
+    "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»"
   ],
-  "queue": [],
-  "gemini_next": 1796815313.9988105,
+  "queue": [
+    {
+      "title": "👀 Chempionlik poygasi intrigasi deyarli o‘lgan bo‘lsa ham, nima uchun APLni hamon tomosha qilish kerak?",
+      "short": "Nima uchun APLni hamon tomosha qilish kerak?",
+      "body": "Bu mavsumda APLdagi futbol sifati va chempionlik poygasi yo‘qligi tanqid qilinayotganiga qaramay, Football365 nashri premyer-ligani tomosha qilish uchun oltita sababni keltirib o‘tdi.\n\nAPLda mag‘lub bo‘lmagan jamoa qolmadi, «Arsenal»dan tashqari barcha kamida ikki marta yutqazdi. Shuningdek, Jeyms Meddisonning qaytishi, Florian Virtz va Rayan Sherki o‘yinlari zavq bag‘ishlamoqda.\n\nKlub apellyatsiyasining javobi yanvar yoki fevralda kutilmoqda. Pastki o‘rinlar uchun kurash o‘ta keskin, «MYu» esa xavfli hududda. Maks Douman, Rio Ngumoa va Luka Uilyams-Barnett kabi yoshlar esa jasur va ijodkor o‘yin ko‘rsatmoqda.",
+      "image": "https://britball.net/_nw/151/60928382.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pochemu_apl_vsjo_eshhjo_stoit_smotret_dazhe_esli_chempionskaja_intriga_pochti_umerla/2026-12-09-15171"
+    },
+    {
+      "title": "🎮 Garnacho GTA VI o‘yinini oxirigacha o‘tib bo‘lganini ko‘rsatdi — buning uchun taxminan 50 soat kerak. «Aston Villa» vingeri 31-oktyabrdan beri maydonga tushgani yo‘q",
+      "short": "Garnacho GTA VI o‘yinini to‘liq o‘tib bo‘ldi",
+      "body": "«Chelsi»dan «Aston Villa»ga ijaraga berilgan vinger Alexandro Garnacho GTA VI o‘yinining asosiy syujetini to‘liq yakunlaganini ma'lum qildi. U ijtimoiy tarmoqda o‘yin yakunlangani haqidagi skrinshotni joylashtirdi.\n\nGTA VI o‘yini 19-noyabr kuni chiqqan edi. HowLongToBeat sayti bahosiga ko‘ra, o‘yinning asosiy syujetini o‘tib chiqish uchun o‘rtacha 53 soat vaqt talab etiladi.\n\nGarnacho 31-oktyabrdan beri maydonga tushmadi — o‘shanda u APLda «Fulxem»ga qarshi o‘yinda (1:1) atigi 3 daqiqa o‘ynagan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/316/4/share/8cce6e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463164-garnacho-proshel-syuzhetku-gta-vi-dlya-etogo-nuzhno-okolo-50-chasov-vi.html"
+    },
+    {
+      "title": "🗣 Kurtua «Man Siti» ishi haqida: «Ular maydonda halol g‘alaba qozonishgan, ammo direktorlar tomonidan firibgarlik bo‘lgan bo‘lsa, oqibatlari bo‘lishi kerak»",
+      "short": "Kurtua «Man Siti» ishi haqida gapirdi",
+      "body": "«Real» darvozaboni Tibo Kurtua «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha ochilgan ish haqida o‘z fikrini bildirdi. Yakshanba kuni APL mustaqil komissiyaning 958 sahifali to‘liq qarorini e'lon qilgan edi. Sentyabrda klub moliyaviy qoidalarni buzganlikda aybdor deb topilgandi.\n\n«Biz Bernardu Silva bilan ba'zan bu haqda hazillashamiz. U har doim: «Biz maydonda g‘alaba qozonganmiz», deydi va men unga qo‘shilaman. Ular maydonda halol va munosib g‘alaba qozonishgan, buni inkor etib bo‘lmaydi», — dedi Kurtua.\n\n«Lekin, albatta, agar direktorlar tomonidan firibgarlik sodir etilgan bo‘lsa, buning qandaydir oqibatlari bo‘lishi kerak», — deya qo‘shimcha qildi u.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/319/1/share/796985_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463191-kurtua-o-dele-man-siti-oni-chestno-pobezhdali-na-pole-no-esli-bylo-mos.html"
+    },
+    {
+      "title": "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
+      "short": "«MYu» ketma-ket 17 o‘yinda gol o‘tkazdi",
+      "body": "«Manchester Yunayted» Chempionlar ligasining umumiy bosqich 6-turida Maurisio Pochettino boshchiligida «RB Leypsig» bilan 1:1 hisobida durang o‘ynab, ketma-ket 17-o‘yinda o‘z darvozasidan gol olib chiqdi. Mankunianliklar 10-sentyabrdan beri quruq o‘yin o‘tkaza olmayapti — o‘shanda ular «Sabah»ni 4:0 hisobida mag‘lub etishgandi.\n\nKetma-ket 17 ta o‘yinda gol o‘tkazib yuborish — «Yunayted»ning 1963/64-yilgi mavsumdan berigi eng yomon antirekordidir.\n\nO‘sha mavsumda klub oktyabrdan fevralgacha bo‘lgan davrda ketma-ket 22 ta o‘yinda gol o‘tkazib yuborgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/321/1/share/282a9c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463211-myu-propustil-v-17-matchax-podryad-eto-xudshaya-seriya-kluba-s-sezona-.html"
+    },
+    {
+      "title": "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»",
+      "short": "Shvartser Mourinyuning sovg‘asi haqida gapirdi",
+      "body": "«Chelsi»ning sobiq darvozaboni Mark Shvartser Joze Mourinyu bilan birga ishlagan davrlarini yodga oldi.\n\n«Men 2015-yilda Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Mourinyu menga kubokning nusxasini sovg‘a qilgan edi. Joze shunday inson. O‘rtada o‘zaro hurmat bo‘lsa, u siz uchun har qanday narsaga tayyor. 40 yoshda «Chelsi»ga kelib, shunday jamoaga tushish aqlbovar qilmas edi», — dedi Shvartser.\n\nShvartserning ta'kidlashicha, Mourinyu xatolarni ochiq ko‘rsatgan va tanqidni qabul qilib, uni tuzatadigan va olg‘a intiladigan futbolchilarni juda qadrlagan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/324/0/share/b5b03e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463240-eks-vratar-chelsi-shvarczer-o-mourinyu-ya-ne-poluchil-medal-za-pobedu-.html"
+    }
+  ],
+  "gemini_next": 1796820101.0531955,
   "recent_originals": [
-    "Мареска о Холанде и «Барсе»: «Он лучший нападающий в мире, любой владелец клуба или болельщик хочет видеть его в своей команде! Эрлинг счастлив остаться в «Ман Сити»",
-    "Родри о деле «Ман Сити»: «То, что мы показывали на поле все эти годы, было великолепно. Мы контролировали то, что могли»",
-    "«Барселона» - «Манчестер Сити»: Родри против бывшего клуба",
-    "«Арсенал» - «Реал Мадрид»: Жозе Моуринью возвращается в Лондон за реваншем",
-    "Неудобный для фаворитов: как Альваро Арбелоа меняет характер «Фулхэма»",
-    "«МЮ» будет добираться до «Олд Траффорд» на матч с «Лейпцигом» как обычно, заявил Почеттино: «Надеемся, что все будет хорошо и мы приедем на игру вовремя»",
     "Пети не советует Пасу идти в «МЮ»: «Это будет лотереей, большим риском для карьеры. Это уже не тот клуб, что прежде. «Юнайтед» и «Челси» хотят заполучить любого блеснувшего игрока – а нужно видение»",
     "Артета — о ничьей с «Тоттенхэмом»: мы не рады этому очку",
     "Артета объяснил замены Эдегора и Хаверца в матче с «Тоттенхэмом»",
@@ -1006,7 +1046,13 @@
     "Мэйсон Маунт провёл свой лучший матч за «Манчестер Юнайтед»: Оуэн Харгривз и Маурисио Почеттино в восторге",
     "Палмер и Роджерс с 12 женщинами и еще 4 мужчинами пытались заселиться в отель в 5 утра. Полиция выпроводила их – Коул пригласил компанию к себе (The Sun)",
     "Сунесс мог возглавить «МЮ» вместо Фергюсона: «Владелец «Рейнджерс» в 1989-м собирался купить клуб и обсуждал мое назначение. Представляете меня в матче против «Ливерпуля»?»",
-    "Энцо не будет праздновать, если забьет «Челси»: «Всегда нужно проявлять уважение. Уверен, это будет отличный матч, я снова увижусь с бывшими одноклубниками»"
+    "Энцо не будет праздновать, если забьет «Челси»: «Всегда нужно проявлять уважение. Уверен, это будет отличный матч, я снова увижусь с бывшими одноклубниками»",
+    "«Ливерпуль» уже подписал потенциальную замену Доминику Собослаи на фоне интереса «Баварии»",
+    "Почему АПЛ всё ещё стоит смотреть, даже если чемпионская интрига почти умерла",
+    "Гарначо показал, что прошел GTA VI – для этого нужно около 50 часов. Вингер «Астон Виллы» не выходил на поле с 31 октября",
+    "Куртуа о деле «Ман Сити»: «Они честно побеждали на поле, но если было мошенничество со стороны директоров, то должны быть последствия»",
+    "«МЮ» пропустил в 17 матчах подряд – это худшая серия клуба с сезона-1963/64",
+    "Экс-вратарь «Челси» Шварцер о Моуринью: «Я не получил медаль за победу в Кубке лиги, но Жозе подарил мне копию трофея. Он готов сделать что угодно, если уважение взаимно»"
   ],
   "daily": {
     "2026-12-08": [
@@ -1419,6 +1465,10 @@
       {
         "short": "Entso «Chelsi»ga qarshi o‘yin haqida",
         "link": "https://t.me/premliga_uz/485"
+      },
+      {
+        "short": "«Liverpul» Soboslayga o‘rinbosar topib qo‘ydi",
+        "link": "https://t.me/premliga_uz/486"
       }
     ]
   },
