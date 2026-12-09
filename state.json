@@ -881,16 +881,7 @@
     "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
     "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»",
-      "short": "Edegor «Real»ga qarshi o‘yin oldidan fikr bildirdi",
-      "body": "«Arsenal» sardori Martin Edegor Chempionlar ligasi 6-turida sobiq jamoasi «Real»ga qarshi kechadigan bahs oldidan o‘z xotiralari bilan o‘rtoqlashdi. U 2015–2021 yillarda Madrid klubi tizimida bo‘lgan. Uchrashuv Toshkent vaqti bilan ertasi kuni 01:00 da boshlanadi.\n\n««Real»ga qarshi o‘yinlar men uchun alohida ahamiyatga ega. 16 yoshimda u yerga o‘tib, birinchi jamoa bilan mashg‘ulot o‘tkazish katta tajriba bo‘lgan. Hozirgi eng muhim vazifamiz — «Tottenxem» bilan 1:1 hisobidagi durangdan so‘ng «Real»ni mag‘lub etish», — dedi 27 yoshli yarimhimoyachi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/376/5/share/a06426_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463765-edegor-o-reale-matchi-protiv-nix-osobennye-naxoditsya-tam-v-yunom-vozr.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796849848.678736,
   "recent_originals": [
     "Эрлинг Холанд призвал «Арсенал» ценить Эдегора: «Они должны хорошо о нём заботиться»",
@@ -1307,6 +1298,10 @@
       {
         "short": "Kuinn g‘ayritabiiy hodisalar haqida gapirib berdi",
         "link": "https://t.me/premliga_uz/522"
+      },
+      {
+        "short": "Edegor «Real»ga qarshi o‘yin oldidan fikr bildirdi",
+        "link": "https://t.me/premliga_uz/523"
       }
     ]
   },
