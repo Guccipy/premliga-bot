@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
-      "short": "Iraola «Portu»dan uchralgan mag‘lubiyat haqida",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola Chempionlar ligasida «Portu»dan uchralgan 1:2 hisobidagi mag‘lubiyatga munosabat bildirdi. U jamoasi 80 daqiqa davomida ajoyib o‘yin ko‘rsatganini va uchrashuvni to‘liq nazorat qilganini aytdi.\n\nIraolaning ta'kidlashicha, hatto durang hisobi ham o‘yin mantig‘iga to‘g‘ri kelmas edi, mag‘lubiyat esa mutlaqo adolatsiz bo‘ldi. Shuningdek, u Florian Virtz va Barkolyaning o‘yinini alohida e'tirof etib, oldinda top-8 likka kirish uchun muhim o‘yinlar kutayotganini va endi diqqatni «Lids»ga qarshi uchrashuvga qaratish lozimligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/423/2/share/e4d063_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464232-iraola-o-porazhenii-ot-portu-liverpul-byl-ochen-xorosh-80-minut-kontro.html"
-    },
-    {
       "title": "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
       "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta Chempionlar ligasida «Real»dan uchralgan mag‘lubiyatdan (2:4) so‘ng o‘z hafsalasi pir bo‘lganini yashirmadi. U jamoasining o‘z xatolari sabab o‘yinni boy bergani va gollarni osonlikcha o‘tkazib yuborganidan afsusda ekanini aytdi.\n\nArtetaning ta'kidlashicha, jamoa yaxshi reaksiyaga kirishib, hisobni qisqartirgan bo‘lsa-da, standart vaziyatlarda va himoyadagi intizomsizlik tufayli o‘z ishini o‘zi qiyinlashtirib qo‘ydi. U raqibning yuqori mahoratga ega ekanini va o‘z xatolari tufayli vaziyatni o‘nglash juda murakkab bo‘lib ketganini qo‘shimcha qildi.",
@@ -1409,6 +1401,10 @@
       {
         "short": "Bellingem «Arsenal» ustidan g‘alaba haqida",
         "link": "https://t.me/premliga_uz/541"
+      },
+      {
+        "short": "Iraola «Portu»dan uchralgan mag‘lubiyat haqida",
+        "link": "https://t.me/premliga_uz/542"
       }
     ]
   },
