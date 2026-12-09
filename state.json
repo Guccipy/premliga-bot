@@ -861,14 +861,6 @@
   ],
   "queue": [
     {
-      "title": "👀 Chempionlik poygasi intrigasi deyarli o‘lgan bo‘lsa ham, nima uchun APLni hamon tomosha qilish kerak?",
-      "short": "Nima uchun APLni hamon tomosha qilish kerak?",
-      "body": "Bu mavsumda APLdagi futbol sifati va chempionlik poygasi yo‘qligi tanqid qilinayotganiga qaramay, Football365 nashri premyer-ligani tomosha qilish uchun oltita sababni keltirib o‘tdi.\n\nAPLda mag‘lub bo‘lmagan jamoa qolmadi, «Arsenal»dan tashqari barcha kamida ikki marta yutqazdi. Shuningdek, Jeyms Meddisonning qaytishi, Florian Virtz va Rayan Sherki o‘yinlari zavq bag‘ishlamoqda.\n\nKlub apellyatsiyasining javobi yanvar yoki fevralda kutilmoqda. Pastki o‘rinlar uchun kurash o‘ta keskin, «MYu» esa xavfli hududda. Maks Douman, Rio Ngumoa va Luka Uilyams-Barnett kabi yoshlar esa jasur va ijodkor o‘yin ko‘rsatmoqda.",
-      "image": "https://britball.net/_nw/151/60928382.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pochemu_apl_vsjo_eshhjo_stoit_smotret_dazhe_esli_chempionskaja_intriga_pochti_umerla/2026-12-09-15171"
-    },
-    {
       "title": "🎮 Garnacho GTA VI o‘yinini oxirigacha o‘tib bo‘lganini ko‘rsatdi — buning uchun taxminan 50 soat kerak. «Aston Villa» vingeri 31-oktyabrdan beri maydonga tushgani yo‘q",
       "short": "Garnacho GTA VI o‘yinini to‘liq o‘tib bo‘ldi",
       "body": "«Chelsi»dan «Aston Villa»ga ijaraga berilgan vinger Alexandro Garnacho GTA VI o‘yinining asosiy syujetini to‘liq yakunlaganini ma'lum qildi. U ijtimoiy tarmoqda o‘yin yakunlangani haqidagi skrinshotni joylashtirdi.\n\nGTA VI o‘yini 19-noyabr kuni chiqqan edi. HowLongToBeat sayti bahosiga ko‘ra, o‘yinning asosiy syujetini o‘tib chiqish uchun o‘rtacha 53 soat vaqt talab etiladi.\n\nGarnacho 31-oktyabrdan beri maydonga tushmadi — o‘shanda u APLda «Fulxem»ga qarshi o‘yinda (1:1) atigi 3 daqiqa o‘ynagan edi.",
@@ -1469,6 +1461,10 @@
       {
         "short": "«Liverpul» Soboslayga o‘rinbosar topib qo‘ydi",
         "link": "https://t.me/premliga_uz/486"
+      },
+      {
+        "short": "Nima uchun APLni hamon tomosha qilish kerak?",
+        "link": "https://t.me/premliga_uz/487"
       }
     ]
   },
