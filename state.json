@@ -873,16 +873,7 @@
     "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
     "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»"
   ],
-  "queue": [
-    {
-      "title": "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
-      "short": "«MYu»ning tushib ketishi stadion qurilishiga ta'sir qilmaydi",
-      "body": "«Manchester Yunayted» hatto Premer-ligadan tushib ketgan taqdirda ham yangi stadion qurish rejasini amalga oshiradi. Bu haqda Old Trafford zonasini qayta tiklash korporatsiyasi raisi Sebastyan Kou ma'lum qildi.\n\nUning ta'kidlashicha, jamoaning hozirgi yomon natijalari 100 ming o‘rinli yangi arena va uning atrofidagi infratuzilmani rivojlantirishga ta'sir o‘tkazmaydi. Stadion qurilishi klub tomonidan moliyalashtiriladi va u butun hududning rivojlanishiga turtki beradi.\n\nLoyiha doirasida 15 000 ta yangi xonadon, universitetlar va savdo obyektlari barpo etilishi rejalashtirilgan. Kou bu loyihani London Olimpiya parki qurilishiga qiyosladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/357/1/share/6c9d56_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463571-vozmozhnyj-vylet-myu-ne-povliyaet-na-plany-po-stroitelstvu-stadiona-ar.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796840349.6232128,
   "recent_originals": [
     "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ",
@@ -1543,6 +1534,10 @@
       {
         "short": "ESPN Yevropa top-klublari tarkib chuqurligi…",
         "link": "https://t.me/premliga_uz/510"
+      },
+      {
+        "short": "«MYu»ning tushib ketishi stadion qurilishiga ta'sir…",
+        "link": "https://t.me/premliga_uz/511"
       }
     ]
   },
