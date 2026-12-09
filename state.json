@@ -568,7 +568,9 @@
       1117463257,
       1117463267,
       1117463302,
-      1117463326
+      1117463326,
+      1117463450,
+      1117463474
     ],
     "championat": [
       6718334,
@@ -784,8 +786,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «MYu» xavfli hududda, ammo uning hujumi APL peshqadaminikidan qo‘rqinchliroq: Pol Merson sababini tushuntirdi",
-    "⚠️ O‘xshamagan penalti, kulgi va muxlislar g‘azabi: Uesli Fofana «Chelsi»da boshqa o‘ynamasligi mumkin",
     "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
     "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi",
     "🔄 «Espanol» «Nyukasl»dan Fernandes-Pardoni ijaraga olmoqchi",
@@ -863,13 +863,22 @@
     "🔄 «Chelsi» Aleks Skott transferi uchun Valentin Barkoni qurbon qilishga tayyor",
     "😡 Bu dabdala va uyatli: Dion Dablin «Manchestr Yunayted»ning tanazzulidan g‘azabda",
     "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»",
-    "📊 Kamroq yugurib, ko‘proq tezlashish: Andoni Iraola «Liverpul»ining hayratlanarli paradoksi"
+    "📊 Kamroq yugurib, ko‘proq tezlashish: Andoni Iraola «Liverpul»ining hayratlanarli paradoksi",
+    "⚖️ «Man Siti» homiylari moliyaviy qoidabuzarliklar ishi sabab sudga bersa, APL klublarining ligaga moliyaviy yordam berish qaroriga qarshi chiqdi (The Athletic)",
+    "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»"
   ],
-  "queue": [],
-  "gemini_next": 1796830632.7448845,
+  "queue": [
+    {
+      "title": "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»",
+      "short": "Rafinya Xoland bilan suhbati haqida gapirdi",
+      "body": "«Barselona» vingeri Rafinya «Manchester Siti»ga qarshi bahsdan so‘ng Erling Xoland bilan o‘rtasidagi suhbat haqida gapirib berdi.\n\nYeChL umumiy bosqichining 6-turida kataloniyaliklar 2:1 hisobida g‘alaba qozondi. Norvegiyalik forvard 73-daqiqada gol urgan bo‘lsa, braziliyalik futbolchi 78-daqiqada g‘alaba to‘pini kiritdi.\n\n«Xoland meni o‘tkazilgan o‘yin va mavsum bilan tabrikladi hamda shu ruhda davom etishni maslahat berdi. U meni ancha vaqtdan beri — Angliyada o‘ynab yurgan paytlarimdan kuzatib kelayotganini aytdi», — dedi 2020–2022 yillarda «Lids» sharafini himoya qilgan Rafinya.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/347/4/share/cc941f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463474-rafinya-posle-21-s-siti-xoland-pozdravil-menya-i-posovetoval-prodolzha.html"
+    }
+  ],
+  "gemini_next": 1796835503.8572469,
   "recent_originals": [
-    "Эмилиано Мартинес: в «Астон Вилле» предлагали больше денег, но я отказался",
-    "АПЛ объявила восемь претендентов на звание лучшего игрока 14-го тура",
     "«Арсенал» повторил антирекорд 1998 года: тогда клуб упустил чемпионство",
     "«Челси» против «Манчестер Юнайтед»: состоялась жеребьёвка третьего раунда Кубка Англии",
     "Юрист Эшкрофт: «Крайне маловероятно, что «Сити» удастся оспорить сокрушительные выводы комиссии»",
@@ -1017,7 +1026,9 @@
     "Артета о Моуринью перед игрой с «Реалом»: «Один из величайших тренеров в истории. Жозе умеет находить с людьми общий язык, он всего добился своим трудом»",
     "«Ноттингем Форест» готов предложить £20 млн за недовольного вратаря «Ливерпуля»",
     "Дестини Удоджи удалил публикации из соцсетей на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»",
-    "Бегать меньше, ускоряться чаще: удивительный парадокс «Ливерпуля» Андони Ираолы"
+    "Бегать меньше, ускоряться чаще: удивительный парадокс «Ливерпуля» Андони Ираолы",
+    "«Ман Сити» выступил против решения клубов АПЛ финансово помочь лиге, если спонсоры «горожан» подадут в суд из-за дела о финансовых нарушениях (The Athletic)",
+    "Рафинья после 2:1 с «Сити»: «Холанд поздравил меня и посоветовал продолжать в том же духе. Он сказал, что следит за мной еще с выступлений в Англии»"
   ],
   "daily": {
     "2026-12-08": [
@@ -1506,6 +1517,10 @@
       {
         "short": "«Liverpul»ning APLdagi hayratlanarli paradoksi",
         "link": "https://t.me/premliga_uz/505"
+      },
+      {
+        "short": "«Siti» APL klublari qaroriga qarshi chiqdi",
+        "link": "https://t.me/premliga_uz/506"
       }
     ]
   },
