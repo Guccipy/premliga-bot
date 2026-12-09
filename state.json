@@ -883,14 +883,6 @@
   ],
   "queue": [
     {
-      "title": "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
-      "short": "Kuinn g‘ayritabiiy hodisalar haqida gapirib berdi",
-      "body": "«Nyukasl» va «Derbi Kaunti» sobiq hujumchisi Maykl Kuinn 1970-yillar oxirida ro‘y bergan g‘ayritabiiy voqeani esladi. U «Derbi»da o‘ynab yurganida eski viktorian uyida xona ijaraga olgan va u yerda qo‘rqinchli hodisaga duch kelgan.\n\nKuinnning aytishicha, xonada to‘satdan havo sovib ketgan, o‘zi esa falajlanib qolgandek harakatlana olmagan. So‘ng uning tepasida keksa ayol silueti paydo bo‘lgan. Shundan so‘ng u xonadan qochib chiqib, boshqa qaytib bormagan. Sobiq futbolchi hozir ham ba'zan uyquga ketayotganda yuzlarni ko‘rishini va g‘ayritabiiy olamga qiziqishini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/374/9/share/1a618d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463749-v-komnate-stalo-strashno-xolodno-i-nado-mnoj-sklonilas-ten-staruxi-ya-.html"
-    },
-    {
       "title": "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»",
       "short": "Edegor «Real»ga qarshi o‘yin oldidan fikr bildirdi",
       "body": "«Arsenal» sardori Martin Edegor Chempionlar ligasi 6-turida sobiq jamoasi «Real»ga qarshi kechadigan bahs oldidan o‘z xotiralari bilan o‘rtoqlashdi. U 2015–2021 yillarda Madrid klubi tizimida bo‘lgan. Uchrashuv Toshkent vaqti bilan ertasi kuni 01:00 da boshlanadi.\n\n««Real»ga qarshi o‘yinlar men uchun alohida ahamiyatga ega. 16 yoshimda u yerga o‘tib, birinchi jamoa bilan mashg‘ulot o‘tkazish katta tajriba bo‘lgan. Hozirgi eng muhim vazifamiz — «Tottenxem» bilan 1:1 hisobidagi durangdan so‘ng «Real»ni mag‘lub etish», — dedi 27 yoshli yarimhimoyachi.",
@@ -1311,6 +1303,10 @@
       {
         "short": "Roten «PSJ»ning YeChLdagi imkoniyatlarini baholadi",
         "link": "https://t.me/premliga_uz/521"
+      },
+      {
+        "short": "Kuinn g‘ayritabiiy hodisalar haqida gapirib berdi",
+        "link": "https://t.me/premliga_uz/522"
       }
     ]
   },
