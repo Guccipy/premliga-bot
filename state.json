@@ -841,14 +841,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Man Siti» «Barselona»ga qarshi 7 o‘yindan 6 tasida mag‘lub bo‘ldi",
-      "short": "«Siti» «Barsa»ga 7 o‘yindan 6 tasida yutqazdi",
-      "body": "«Barselona» «Manchester Siti»ga qarshi o‘zaro bahslarda mutlaq ustunlik qilmoqda. Xansi Flik jamoasi Chempionlar ligasining 6-turida «shaharliklar»ni 2:1 hisobida mag‘lub etdi.\n\nKlublar umumiy hisobda yetti marta to‘qnash kelishgan bo‘lib, «ko‘k-anorranglilar» oltita g‘alabani qo‘lga kiritgan (to‘plar nisbati 13:3). «Man Siti» faqat bir marta — 2016-yilning noyabrida kataloniyaliklarni 3:1 hisobida mag‘lub eta olgan, xolos.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/283/4/share/dc17f8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462834-man-siti-proigral-barselone-6-iz-7-matchej.html"
-    },
-    {
       "title": "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida",
       "short": "Le Parisien Safonov haqida",
       "body": "Le Parisien nashri Chempionlar ligasi 6-turidan o‘rin olgan «Aston Villa»ga qarshi bahsda (1:1) «PSJ» darvozaboni Matvey Safonovning o‘yiniga yuqori baho berdi.\n\n«Safonov: 7,5. U ajoyib o‘yin o‘tkazdi! Goreskaning yaqin burchakka yo‘llagan zarbasidan to‘p o‘tkazib yuborganiga qaramay, bir qator muhim seyvlarni amalga oshirdi. Uning sa'y-harakatlari evaziga «PSJ» g‘alabaga ishonishda davom etdi», — deb yozdi nashr. Darvozabon bahsni to‘liq o‘tkazib, bitta gol o‘tkazdi va oltita qutqaruv namoyish etdi.",
@@ -1337,6 +1329,10 @@
       {
         "short": "Rafinya 4 o‘yinda 7 ta gol urdi",
         "link": "https://t.me/premliga_uz/464"
+      },
+      {
+        "short": "«Siti» «Barsa»ga 7 o‘yindan 6 tasida yutqazdi",
+        "link": "https://t.me/premliga_uz/465"
       }
     ]
   },
