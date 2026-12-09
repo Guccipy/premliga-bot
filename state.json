@@ -849,16 +849,7 @@
     "🧤 «Jarohat bor degan shubha bilan». Safonovning rafiqasi YeChL o‘yinidan so‘ng Matveyning yirtilgan qo‘lqoplarini ko‘rsatdi",
     "🇸🇦 Saudiya konsorsiumi «MYu»ni 8-10 milliard dollarga sotib olish bo‘yicha muzokaralar olib bormoqda — Telegraph Sport"
   ],
-  "queue": [
-    {
-      "title": "🇸🇦 Saudiya konsorsiumi «MYu»ni 8-10 milliard dollarga sotib olish bo‘yicha muzokaralar olib bormoqda — Telegraph Sport",
-      "short": "Saudiya konsorsiumi «MYu»ni sotib olmoqchi",
-      "body": "Saudiya Arabistonidan bo‘lgan potensial investorlar konsorsiumi «Manchester Yunayted»ni sotib olishga qiziqish bildirmoqda. Bu haqda Telegraph Sport xabar berdi.\n\nBo‘lajak xaridorlar o‘rtasida ingliz klubini to‘liq o‘z tasarrufiga olish bo‘yicha dastlabki muzokaralar o‘tkazildi. Bitim qiymati 8 dan 10 milliard dollargacha (6,16 dan 7,7 milliard funtgacha) baholanmoqda. Manbaga ko‘ra, da'vogarlar klub sotilishi mumkinligiga yetarlicha ishonch hosil qilishgan.\n\nAyni paytda «MYu» xo‘jayinlari Gleyzerlar oilasi hisoblanadi. Agar kelishuv amalga oshsa, ushbu xarid jahon sporti tarixidagi eng qimmatlaridan biriga aylanadi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/u/s/saudovskij-konsorcium-vedyot-peregovory-o-pokupke-myu-za-8-10-mlrd-telegraph-sport_17967905401602092691.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732572-saudovskij-konsorcium-vedet-peregovory-o-pokupke-myu-za-8-10-mlrd-telegraph-sport.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796812616.3027384,
   "recent_originals": [
     "Артета — о пяти ничьих: есть способ лучше прервать эту серию, чем в матче с «Реалом»?",
@@ -1399,6 +1390,10 @@
       {
         "short": "Safonovning rafiqasi uning holati haqida yozdi",
         "link": "https://t.me/premliga_uz/479"
+      },
+      {
+        "short": "Saudiya konsorsiumi «MYu»ni sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/480"
       }
     ]
   },
