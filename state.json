@@ -851,14 +851,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 Transfer dayjesti: Nusa uchun 100 mln yevro, «MYu»ning Udogi bilan muzokaralari va «Chelsi»ning asosiy maqsadi",
-      "short": "APL klublarining transfer rejalari",
-      "body": "Fabritsio Romanoning ma'lum qilishicha, «MYu» vingeri Markus Reshfordning qishda ketishi dargumon, ammo u mavsum tugamasidanoq jamoani tark etishi mumkin. «Arsenal» qiziqayotgan Antonio Nusa uchun esa «RB Leyptsig» yanvarda 100 mln yevrodan ko‘proq talab qilishi kutilmoqda.\n\n«Chelsi» «Komo» markaziy himoyachisi Xakobo Ramonni kelasi yozgi asosiy nishonlaridan biri sifatida belgilab oldi. Unga «Real» ham da'vogarlik qilmoqda.\n\nTEAMtalk xabariga ko‘ra, «MYu» «Tottenxem» chap qanot himoyachisi Destini Udogi bilan muzokaralar o‘tkazgan. U «Arsenal» bilan bahsda qaydnomaga kirmagach, tarmoqlardan klub nomini o‘chirib tashlagan edi.",
-      "image": "https://britball.net/_nw/151/67492374.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/transfernyj_dajdzhest_100_mln_evro_za_nusu_peregovory_manchester_junajted_s_udogi_i_prioritetnaja_cel_chelsi/2026-12-09-15167"
-    },
-    {
       "title": "📉 «MYu»da mavsumning 21 ta o‘yinida 4 ta g‘alaba bor — bu klubning 1973/74 yilgi mavsumdan beri eng yomon natijasi",
       "short": "«MYu»dan 1973/74 yilgi mavsumdan beri eng yomon natija",
       "body": "«Manchester Yunayted» joriy mavsumdagi 21 ta o‘yindan bor-yo‘g‘i 4 tasida g‘alaba qozondi.\n\nMaurisio Pochettino shogirdlari YeChL 6-turida «RB Leyptsig» bilan 1:1 hisobida durang o‘ynadi. Bu mankunianliklar uchun barcha musobaqalardagi 7-durang bo‘ldi, shuningdek, ularning hisobida 10 ta mag‘lubiyat ham bor.\n\nMavsumning ilk 21 ta uchrashuvida bor-yo‘g‘i 4 ta g‘alabaga erishish — «Yunayted»ning 1973/74 yilgi mavsumdan buyon qayd etgan eng yomon ko‘rsatkichidir. O‘shanda ham jamoa xuddi shunday oraliqda 4 ta bahsda yutgan edi.",
@@ -1419,6 +1411,10 @@
       {
         "short": "«Liverpul» malilik iqtidor uchun kurashmoqda",
         "link": "https://t.me/premliga_uz/474"
+      },
+      {
+        "short": "APL klublarining transfer rejalari",
+        "link": "https://t.me/premliga_uz/475"
       }
     ]
   },
