@@ -576,7 +576,9 @@
       1117463550,
       1117463551,
       1117463567,
-      1117463571
+      1117463571,
+      1117463602,
+      1117463701
     ],
     "championat": [
       6718334,
@@ -792,8 +794,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Andrey Arshavin: «Mostovoyning taniqliligi menikidan pastroq. APLni butun dunyo tomosha qilardi»",
-    "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi",
     "⚪️ «Real» chekinmoqda, ammo Aleksis Mak Allisterning «Liverpul»dagi kelajagi hali noaniq",
     "📊 Bir o‘yinda 143 ta tegish: nima uchun 20 yoshli Djustin Yanssen «Liverpul» uchun ideal xarid bo‘lishi mumkin",
     "🏆 Virtse — muxlislar talqini bo‘yicha noyabr oyida APLning eng yaxshi futbolchisi. «Liverpul» yarimhimoyachisida 4 o‘yinda 2+3",
@@ -871,13 +871,22 @@
     "🏆 Rafinya gol bilan «Barsa» va «Man Siti» o‘yining eng yaxshi futbolchisi bo‘ldi — GOL Indeksi bo‘yicha 7,8 ball. Xolandda 7,3, eng yomonlari — Entso va O`Rayli (6,1)",
     "🗣 Pirs Morgan: «Man Siti» apellyatsiyada yutqazadi. Xayriya uchun 10 000 funt tikishga tayyorman»",
     "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
-    "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»"
+    "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
+    "🗣 Ten Xagning sobiq yordamchisi Maklaren: «Keyn va Rays bizni keyingi darajaga olib chiqishi mumkin edi va ular mavjud edi. Xarri bilan barcha turnirlarda g‘olib chiqardik. «Juda qarigan, juda qimmat» — bizga shunday javob berishdi»",
+    "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»"
   ],
-  "queue": [],
-  "gemini_next": 1796840349.6232128,
+  "queue": [
+    {
+      "title": "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»",
+      "short": "De Ligt «MYu»dagi o‘sish haqida gapirdi",
+      "body": "«Manchester Yunayted» himoyachisi Matteys de Ligt jamoaning Maurisio Pochettino qo‘l ostidagi natijalari haqida fikr bildirdi. Argentinalik mutaxassis kelganidan beri mankunianliklar 3 ta mag‘lubiyat, 2 ta durang va 1 ta g‘alabaga erishdi.\n\n«Biz hali ham uning g‘oyalariga moslashyapmiz. U bu yerda atigi ikki yarim haftadan beri ishlamoqda, lekin hozirning o‘zida ba'zi jabhalarda o‘sayotganimizni ko‘rish mumkin. Bu juda ijobiy holat.\n\nAlbatta, u ham, biz ham sehrgar emasmiz. Tajribamdan bilamanki, sabr — har qanday ishda muvaffaqiyat kalitidir. Boshidanoq mo‘jizalar kutish kerak emas, lekin men aniq o‘sishni ko‘rmoqdaman», — dedi de Ligt.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/370/1/share/5642af_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463701-de-ligt-ob-myu-pochettino-i-my-ne-volshebniki-ne-stoit-srazu-zhdat-chu.html"
+    }
+  ],
+  "gemini_next": 1796845127.5148585,
   "recent_originals": [
-    "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ",
-    "«МЮ» в случае покупки Фернандеса придется отдать 30 млн евро. Таковы отступные лучшего бомбардира «Эспаньола»",
     "«Арсенал» может купить полузащитника сборной Англии за € 90 млн",
     "«Манчестер Юнайтед» может быть продан саудовцам. Стала известна возможная сумма",
     "«Манчестер Сити» не включил в контракт Марески пункт о выходе из-за возможных санкций",
@@ -1025,7 +1034,9 @@
     "Пирс Морган: «Ман Сити» проиграет апелляцию. Готов поспорить на 10 000 фунтов на благотворительность»",
     "У «ПСЖ» самый глубокий состав среди 10 топ-клубов Европы по версии ESPN. «Реал» – 2-й, «Барселона» – 4-я, «Сити» – 6-й, «МЮ» – 10-й",
     "Рафинья хотел бы играть с Холандом: «Было бы просто потрясающе. Он один из лучших нападающих и игроков в мире – не только в этом сезоне»",
-    "Возможный вылет «МЮ» не повлияет на планы по строительству стадиона: «Арена – это катализатор регенерации района. Речь идет о 15 000 новых домов, об университетах, о возможностях для торговли»"
+    "Возможный вылет «МЮ» не повлияет на планы по строительству стадиона: «Арена – это катализатор регенерации района. Речь идет о 15 000 новых домов, об университетах, о возможностях для торговли»",
+    "Экс-помощник тен Хага Макларен: «Кейн и Райс могли вывести нас на следующий уровень и были доступны. С Харри мы выиграли бы все. «Слишком старый, слишком дорогой» – так нам ответили»",
+    "Де Лигт об «МЮ»: «Почеттино и мы не волшебники, не стоит сразу ждать чудес. Но я вижу прогресс, мы прибавляем»"
   ],
   "daily": {
     "2026-12-08": [
@@ -1538,6 +1549,10 @@
       {
         "short": "«MYu»ning tushib ketishi stadion qurilishiga ta'sir…",
         "link": "https://t.me/premliga_uz/511"
+      },
+      {
+        "short": "Maklaren Keyn va Rays transferi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/512"
       }
     ]
   },
