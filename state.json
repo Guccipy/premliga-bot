@@ -893,14 +893,6 @@
   ],
   "queue": [
     {
-      "title": "🔥 Mbappe YeChLda 78-golini urdi va 28 yoshgacha urilgan gollar bo‘yicha Messining rekordini yangiladi",
-      "short": "Mbappe Messining rekordini yangiladi",
-      "body": "«Real» hujumchisi Kilian Mbappe «Arsenal»ga qarshi kechayotgan Chempionlar ligasi o‘yinida o‘zining musobaqadagi 77 va 78-gollarini urdi. U 2-daqiqada hisobni ochgan bo‘lsa, 19-daqiqada dublini rasmiylashtirdi.\n\nFransuz hujumchisi ushbu natija evaziga 28 yoshgacha YeChLda gol urish bo‘yicha Lionel Messining rekordini avval takrorladi, so‘ngra yangiladi.\n\nMbappe musobaqa tarixidagi eng yaxshi to‘purarlar ro‘yxatida 5-o‘rinda bormoqda. Undan oldinda faqat Karim Benzema (90), Robert Levandovski (109), Lionel Messi (129) va Krishtianu Ronaldu (140) bor.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/393/7/share/732fcf_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463937-mbappe-zabil-77-j-myach-v-lch-i-povtoril-rekord-messi-po-golam-do-28-l.html"
-    },
-    {
       "title": "👔 Mourinyu «Real» boshqaruvida 200-rasmiy o‘yinini o‘tkazmoqda",
       "short": "Mourinyu Realda 200-oʻyinini oʻtkazmoqda",
       "body": "«Real» bosh murabbiyi Joze Mourinyu uchun Chempionlar ligasining 6-turidan o‘rin olgan «Arsenal»ga qarshi uchrashuv alohida ahamiyat kasb etmoqda. Bu u uchun madridliklar murabbiyi sifatidagi 200-rasmiy o‘yindir.\n\nPortugaliyalik mutaxassis joriy mavsum boshlanishidan oldin ikkinchi bor «qirollik klubi» ruliga o‘tirgandi. U ilgari 2010-yildan 2013-yilgacha ham «Real»ni boshqargan.",
@@ -1369,6 +1361,10 @@
       {
         "short": "Real Arsenalga 4 daqiqada 2 gol urdi",
         "link": "https://t.me/premliga_uz/525"
+      },
+      {
+        "short": "Mbappe Messining rekordini yangiladi",
+        "link": "https://t.me/premliga_uz/526"
       }
     ]
   },
