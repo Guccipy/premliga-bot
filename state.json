@@ -893,14 +893,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
-      "short": "Dyokeresh YeChLda ketma-ket gol urmoqda",
-      "body": "«Arsenal» hujumchisi Viktor Dyokeresh Chempionlar ligasi 6-turidan o‘rin olgan «Real»ga qarshi uchrashuvning 38-daqiqasida Deklan Raysning uzatmasidan so‘ng darvozani ishg‘ol qildi. Shvetsiyalik forvard yevrokuboklarning ketma-ket uchinchi o‘yinida gol urmoqda.\n\nU bundan avval «Dortmund» (1:1) va «Slaviya» (2:1) bilan o‘yinlarda ham ajralib turgan edi. Umuman olganda, Dyokeresh joriy mavsumda barcha musobaqalardagi 20 ta o‘yinda 4 ta gol urdi (biri Liga kubogida «Flitvud»ga).\n\nBiroq hujumchi APLning 11 ta o‘yinida biror marotaba ham raqiblar darvozasini ishg‘ol qila olgani yo‘q.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/408/5/share/45fd55_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464085-dokeresh-zabil-v-lch-v-3-m-matche-podryad-realu-golov-v-sezone-apl-po-.html"
-    },
-    {
       "title": "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi",
       "short": "Arsenal oʻz darvozasidan 4 gol oʻtkazdi",
       "body": "«Arsenal» uch yildan beri ilk marotaba bir uchrashuvda o‘z darvozasidan 4 ta to‘p o‘tkazib yubordi. Mikel Arteta shogirdlari Chempionlar ligasi doirasidagi «Real»ga qarshi kechayotgan uy uchrashuvining birinchi bo‘limidayoq 4 ta gol o‘tkazdi.\n\nSo‘nggi bor «kanonirlar» bir o‘yinda 4 ta golni 2023-yilning aprel oyida o‘tkazib yuborishgandi. O‘shanda «Manchester Siti» APL doirasidagi bahsda «Arsenal»ni 4:1 hisobida mag‘lub etgan edi.",
@@ -1353,6 +1345,10 @@
       {
         "short": "Arsenal YeChLda antirekord oʻrnatdi",
         "link": "https://t.me/premliga_uz/529"
+      },
+      {
+        "short": "Dyokeresh YeChLda ketma-ket gol urmoqda",
+        "link": "https://t.me/premliga_uz/530"
       }
     ]
   },
