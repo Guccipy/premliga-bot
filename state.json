@@ -893,14 +893,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ «Real» «Emireyts»dagi o‘yinning dastlabki 4 daqiqasida «Arsenal»ga ikkita gol urdi",
-      "short": "Real Arsenalga 4 daqiqada 2 gol urdi",
-      "body": "«Real» Chempionlar ligasi umumiy bosqichi doirasida «Arsenal»ga qarshi kechayotgan «Emireyts»dagi bahsni shiddatli boshladi. Joze Mourinyu shogirdlari 4-daqiqagayoq 2:0 hisobida oldinga chiqib olishdi.\n\nO‘yinning 2-daqiqasida Kilian Mbappe Yan Diomandening uzatmasidan so‘ng hisobni ochgan bo‘lsa, oradan ikki daqiqa o‘tib kot-d'ivuarlik futbolchining o‘zi darvozani ishg‘ol qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/392/1/share/e8f6a9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463921-real-zabil-arsenalu-dva-gola-za-4-minuty-matcha-na-emirejts.html"
-    },
-    {
       "title": "🔥 Mbappe YeChLda 78-golini urdi va 28 yoshgacha urilgan gollar bo‘yicha Messining rekordini yangiladi",
       "short": "Mbappe Messining rekordini yangiladi",
       "body": "«Real» hujumchisi Kilian Mbappe «Arsenal»ga qarshi kechayotgan Chempionlar ligasi o‘yinida o‘zining musobaqadagi 77 va 78-gollarini urdi. U 2-daqiqada hisobni ochgan bo‘lsa, 19-daqiqada dublini rasmiylashtirdi.\n\nFransuz hujumchisi ushbu natija evaziga 28 yoshgacha YeChLda gol urish bo‘yicha Lionel Messining rekordini avval takrorladi, so‘ngra yangiladi.\n\nMbappe musobaqa tarixidagi eng yaxshi to‘purarlar ro‘yxatida 5-o‘rinda bormoqda. Undan oldinda faqat Karim Benzema (90), Robert Levandovski (109), Lionel Messi (129) va Krishtianu Ronaldu (140) bor.",
@@ -1373,6 +1365,10 @@
       {
         "short": "Ngumoha Liverpulda rekord oʻrnatdi",
         "link": "https://t.me/premliga_uz/524"
+      },
+      {
+        "short": "Real Arsenalga 4 daqiqada 2 gol urdi",
+        "link": "https://t.me/premliga_uz/525"
       }
     ]
   },
