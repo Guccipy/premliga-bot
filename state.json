@@ -861,14 +861,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kurtua «Man Siti» ishi haqida: «Ular maydonda halol g‘alaba qozonishgan, ammo direktorlar tomonidan firibgarlik bo‘lgan bo‘lsa, oqibatlari bo‘lishi kerak»",
-      "short": "Kurtua «Man Siti» ishi haqida gapirdi",
-      "body": "«Real» darvozaboni Tibo Kurtua «Manchester Siti»ning moliyaviy qoidabuzarliklari bo‘yicha ochilgan ish haqida o‘z fikrini bildirdi. Yakshanba kuni APL mustaqil komissiyaning 958 sahifali to‘liq qarorini e'lon qilgan edi. Sentyabrda klub moliyaviy qoidalarni buzganlikda aybdor deb topilgandi.\n\n«Biz Bernardu Silva bilan ba'zan bu haqda hazillashamiz. U har doim: «Biz maydonda g‘alaba qozonganmiz», deydi va men unga qo‘shilaman. Ular maydonda halol va munosib g‘alaba qozonishgan, buni inkor etib bo‘lmaydi», — dedi Kurtua.\n\n«Lekin, albatta, agar direktorlar tomonidan firibgarlik sodir etilgan bo‘lsa, buning qandaydir oqibatlari bo‘lishi kerak», — deya qo‘shimcha qildi u.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/319/1/share/796985_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463191-kurtua-o-dele-man-siti-oni-chestno-pobezhdali-na-pole-no-esli-bylo-mos.html"
-    },
-    {
       "title": "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
       "short": "«MYu» ketma-ket 17 o‘yinda gol o‘tkazdi",
       "body": "«Manchester Yunayted» Chempionlar ligasining umumiy bosqich 6-turida Maurisio Pochettino boshchiligida «RB Leypsig» bilan 1:1 hisobida durang o‘ynab, ketma-ket 17-o‘yinda o‘z darvozasidan gol olib chiqdi. Mankunianliklar 10-sentyabrdan beri quruq o‘yin o‘tkaza olmayapti — o‘shanda ular «Sabah»ni 4:0 hisobida mag‘lub etishgandi.\n\nKetma-ket 17 ta o‘yinda gol o‘tkazib yuborish — «Yunayted»ning 1963/64-yilgi mavsumdan berigi eng yomon antirekordidir.\n\nO‘sha mavsumda klub oktyabrdan fevralgacha bo‘lgan davrda ketma-ket 22 ta o‘yinda gol o‘tkazib yuborgan edi.",
@@ -1461,6 +1453,10 @@
       {
         "short": "Garnacho GTA VI o‘yinini to‘liq o‘tib bo‘ldi",
         "link": "https://t.me/premliga_uz/488"
+      },
+      {
+        "short": "Kurtua «Man Siti» ishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/489"
       }
     ]
   },
