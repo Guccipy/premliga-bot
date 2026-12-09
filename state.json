@@ -578,7 +578,13 @@
       1117463567,
       1117463571,
       1117463602,
-      1117463701
+      1117463701,
+      1117463717,
+      1117463723,
+      1117463745,
+      1117463749,
+      1117463765,
+      1117463792
     ],
     "championat": [
       6718334,
@@ -794,11 +800,6 @@
     ]
   },
   "recent_titles": [
-    "⚪️ «Real» chekinmoqda, ammo Aleksis Mak Allisterning «Liverpul»dagi kelajagi hali noaniq",
-    "📊 Bir o‘yinda 143 ta tegish: nima uchun 20 yoshli Djustin Yanssen «Liverpul» uchun ideal xarid bo‘lishi mumkin",
-    "🏆 Virtse — muxlislar talqini bo‘yicha noyabr oyida APLning eng yaxshi futbolchisi. «Liverpul» yarimhimoyachisida 4 o‘yinda 2+3",
-    "🚫 «MYu» bazasini to‘sgan fanatlar guruhi «Leypsig» bilan o‘yin oldidan aksiya o‘tkazishni rejalashtirmayapti. Karringtonda xavf sabab maxsus maktabda darslar bekor qilindi",
-    "🗣 Emiliano Martines: «Birmingem — xunuk, qabriston-shahar. Ob-havo sabab Angliyada qolmayman: soat to‘rtdayoq kun qorong‘u bo‘ladi, martgacha hamma yoq kulrang. Kechasi kino ko‘raman yoki Call of Duty o‘ynayman»",
     "🎯 «Chelsi» Malo Gyusto o‘rniga himoyachi izlamoqda va «Real» futbolchisiga ko‘z tikmoqda — Konur",
     "💬 Kastello Lukeba «Manchestr Yunayted»ga o‘tishi haqidagi mish-mishlarga munosabat bildirdi",
     "✈️ Kilian Mbappe «Arsenal»ga qarshi o‘yinni o‘tkazib yuborish xavfiga qaramay, Londonga uchishga tayyor",
@@ -873,17 +874,49 @@
     "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
     "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
     "🗣 Ten Xagning sobiq yordamchisi Maklaren: «Keyn va Rays bizni keyingi darajaga olib chiqishi mumkin edi va ular mavjud edi. Xarri bilan barcha turnirlarda g‘olib chiqardik. «Juda qarigan, juda qimmat» — bizga shunday javob berishdi»",
-    "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»"
+    "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»",
+    "📊 CIES Batrakovni 53,6 mln yevroga baholamoqda — u dunyoning eng boy 10 klubiga tegishli bo‘lmagan eng qimmat yosh futbolchilar ro‘yxatida 31-o‘rinda. Kuchli uchlikda — Rayan, Esposito va Vushkovich",
+    "🗣 «Xolandni «Barsa»da ko‘rishni xohlamayman — ular ushbu usiz ham dunyoning eng yaxshilaridan biri. Agar u «Lids»ga o‘tsa, bu futbolga bo‘lgan ishonchimni qaytarardi». Boshlovchi Stelling Erling haqida",
+    "🗣 Roten «PSJ» haqida: «Due va Xvichaning jarohatlaridan so‘ng ular YeChL favoritligini yo‘qotdi. Hujumda hech kim mas'uliyatni o‘ziga olmadi. Dembele o‘sishi kerak, barcha munosabatini o‘zgartirishi lozim»",
+    "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
+    "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»"
   ],
-  "queue": [],
-  "gemini_next": 1796845127.5148585,
+  "queue": [
+    {
+      "title": "🗣 «Xolandni «Barsa»da ko‘rishni xohlamayman — ular ushbu usiz ham dunyoning eng yaxshilaridan biri. Agar u «Lids»ga o‘tsa, bu futbolga bo‘lgan ishonchimni qaytarardi». Boshlovchi Stelling Erling haqida",
+      "short": "Stelling Xolandning kelajagi haqida gapirdi",
+      "body": "Teleboshlovchi Djeff Stelling «Manchester Siti» moliyaviy qoidabuzarliklar uchun jazolangan taqdirda Erling Xolandning jamoadan ketish ehtimolini muhokama qildi. U norvegiyalik to‘purarning «Barselona»ga o‘tishiga qarshi ekanini bildirdi.\n\n«Barsa» bu mavsumda La Ligada 62 ta, Chempionlar ligasida 18 ta gol urdi, ularga Xoland kerak emas. «Arsenal» va «Tottenxem»ga markaziy hujumchi zarur. Ammo u bolaligida maktabga borgan «Lids»ga o‘tsa, ajoyib voqea bo‘lardi», — dedi Stelling. U shuningdek hazillashib, Xoland hozir Kalvert-Lyuinni tarkibdan siqib chiqara olishiga ishonch bildirmadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/372/3/share/85a7ef_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463723-ne-xochu-videt-xolanda-v-barse-oni-i-tak-odni-iz-luchshix-v-mire-esli-.html"
+    },
+    {
+      "title": "🗣 Roten «PSJ» haqida: «Due va Xvichaning jarohatlaridan so‘ng ular YeChL favoritligini yo‘qotdi. Hujumda hech kim mas'uliyatni o‘ziga olmadi. Dembele o‘sishi kerak, barcha munosabatini o‘zgartirishi lozim»",
+      "short": "Roten «PSJ»ning YeChLdagi imkoniyatlarini baholadi",
+      "body": "«PSJ»ning sobiq yarimhimoyachisi Jerom Roten Chempionlar ligasidagi «Aston Villa» bilan durangdan (1:1) so‘ng parijliklar o‘yinini tanqid qildi. Uning fikricha, Due va Xvicha Kvaratsxeliya jarohat olganidan keyin jamoa turnir favoriti bo‘lmay qoldi.\n\n«Kvara va Due o‘yinlarni ko‘p bor qutqargandi. Kecha maydonga tushgan hujumchilardan hech kim o‘yinni o‘z zimmasiga olmadi, hatto «Oltin to‘p» sohibi Usmon Dembele ham. Ikki yetakchi yo‘qligida aynan u o‘sishi kerak. Futbolchilar o‘z-o‘zini tanqid qilishi va munosabatini o‘zgartirishi shart», — dedi Roten.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/374/5/share/d60fba_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463745-roten-o-pszh-oni-perestali-byt-favoritami-lch-posle-travm-due-i-xvichi.html"
+    },
+    {
+      "title": "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
+      "short": "Kuinn g‘ayritabiiy hodisalar haqida gapirib berdi",
+      "body": "«Nyukasl» va «Derbi Kaunti» sobiq hujumchisi Maykl Kuinn 1970-yillar oxirida ro‘y bergan g‘ayritabiiy voqeani esladi. U «Derbi»da o‘ynab yurganida eski viktorian uyida xona ijaraga olgan va u yerda qo‘rqinchli hodisaga duch kelgan.\n\nKuinnning aytishicha, xonada to‘satdan havo sovib ketgan, o‘zi esa falajlanib qolgandek harakatlana olmagan. So‘ng uning tepasida keksa ayol silueti paydo bo‘lgan. Shundan so‘ng u xonadan qochib chiqib, boshqa qaytib bormagan. Sobiq futbolchi hozir ham ba'zan uyquga ketayotganda yuzlarni ko‘rishini va g‘ayritabiiy olamga qiziqishini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/374/9/share/1a618d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463749-v-komnate-stalo-strashno-xolodno-i-nado-mnoj-sklonilas-ten-staruxi-ya-.html"
+    },
+    {
+      "title": "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»",
+      "short": "Edegor «Real»ga qarshi o‘yin oldidan fikr bildirdi",
+      "body": "«Arsenal» sardori Martin Edegor Chempionlar ligasi 6-turida sobiq jamoasi «Real»ga qarshi kechadigan bahs oldidan o‘z xotiralari bilan o‘rtoqlashdi. U 2015–2021 yillarda Madrid klubi tizimida bo‘lgan. Uchrashuv Toshkent vaqti bilan ertasi kuni 01:00 da boshlanadi.\n\n««Real»ga qarshi o‘yinlar men uchun alohida ahamiyatga ega. 16 yoshimda u yerga o‘tib, birinchi jamoa bilan mashg‘ulot o‘tkazish katta tajriba bo‘lgan. Hozirgi eng muhim vazifamiz — «Tottenxem» bilan 1:1 hisobidagi durangdan so‘ng «Real»ni mag‘lub etish», — dedi 27 yoshli yarimhimoyachi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/376/5/share/a06426_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463765-edegor-o-reale-matchi-protiv-nix-osobennye-naxoditsya-tam-v-yunom-vozr.html"
+    }
+  ],
+  "gemini_next": 1796849848.678736,
   "recent_originals": [
-    "«Арсенал» может купить полузащитника сборной Англии за € 90 млн",
-    "«Манчестер Юнайтед» может быть продан саудовцам. Стала известна возможная сумма",
-    "«Манчестер Сити» не включил в контракт Марески пункт о выходе из-за возможных санкций",
-    "«Ливерпуль» и «Порту» почтят память Диогу Жоты перед матчем Лиги чемпионов",
-    "Морган Роджерс: «Матч с «Манчестер Сити» покажет, насколько мы близки к лидерам»",
-    "Витинья рассказал, как неудачная аренда в «Вулверхэмптоне» помогла ему стать сильнее",
     "Эрлинг Холанд призвал «Арсенал» ценить Эдегора: «Они должны хорошо о нём заботиться»",
     "Руд Гуллит: «Зиркзе должен уйти из «МЮ», нынешний стиль игры ему не подходит. Пусть отправляется в Италию»",
     "«На поле мы все как собаки». Эмилиано Мартинес — о сборной Аргентины",
@@ -1027,283 +1060,15 @@
     "Рафинья хотел бы играть с Холандом: «Было бы просто потрясающе. Он один из лучших нападающих и игроков в мире – не только в этом сезоне»",
     "Возможный вылет «МЮ» не повлияет на планы по строительству стадиона: «Арена – это катализатор регенерации района. Речь идет о 15 000 новых домов, об университетах, о возможностях для торговли»",
     "Экс-помощник тен Хага Макларен: «Кейн и Райс могли вывести нас на следующий уровень и были доступны. С Харри мы выиграли бы все. «Слишком старый, слишком дорогой» – так нам ответили»",
-    "Де Лигт об «МЮ»: «Почеттино и мы не волшебники, не стоит сразу ждать чудес. Но я вижу прогресс, мы прибавляем»"
+    "Де Лигт об «МЮ»: «Почеттино и мы не волшебники, не стоит сразу ждать чудес. Но я вижу прогресс, мы прибавляем»",
+    "CIES оценивает Батракова в 53,6 млн евро – он 31-й в списке самых дорогих молодых игроков, не принадлежащих 10 богатейшим клубам мира. В топ-3 – Райан, Эспозито и Вушкович",
+    "«Не хочу видеть Холанда в «Барсе» – они и так одни из лучших в мире. Если бы он перешел в «Лидс», это вернуло бы мне веру в футбол». Телеведущий Стеллинг об Эрлинге",
+    "Ротен о «ПСЖ»: «Они перестали быть фаворитами ЛЧ после травм Дуэ и Хвичи. Никто в атаке не взял игру на себя. Дембеле должен прибавить, всем надо изменить отношение»",
+    "«В комнате стало холодно, и надо мной склонилась тень старухи. Я выбежал – и больше ни ногой. И сейчас иногда вижу лица – пишут, это связано с «третьим глазом». Экс-форвард «Ньюкасла» Куинн о паранормальном",
+    "Эдегор о «Реале»: «Матчи против них – особенные. Находиться там в юном возрасте было невероятно ценно, я много научился. Главное – добиться победы после ничьей с «Тоттенхэмом»",
+    "«Прекратите лгать 🤥». Мартинес выложил пост BBC c его цитатой, где он называет Бирмингем городом-кладбищем"
   ],
   "daily": {
-    "2026-12-08": [
-      {
-        "short": "Liverpul Portoga qarshi o‘ynaydi",
-        "link": "https://t.me/premliga_uz/375"
-      },
-      {
-        "short": "Lyuka Din PSJda taslim bo‘lmoqchi emas",
-        "link": "https://t.me/premliga_uz/376"
-      },
-      {
-        "short": "Lids Shotlandiya rekordini o‘rnatishi kerak",
-        "link": "https://t.me/premliga_uz/377"
-      },
-      {
-        "short": "Neymar PSJdan ketgani tafsilotlarini aytdi",
-        "link": "https://t.me/premliga_uz/378"
-      },
-      {
-        "short": "FA Kubogi 3-raund qur'asi tashlandi",
-        "link": "https://t.me/premliga_uz/379"
-      },
-      {
-        "short": "Xoland Brentford bilan durang haqida gapirdi",
-        "link": "https://t.me/premliga_uz/380"
-      },
-      {
-        "short": "Globe Soccer Awards yil klubi nomzodlarini e'lon qildi",
-        "link": "https://t.me/premliga_uz/381"
-      },
-      {
-        "short": "Mark Gexi «Man Siti»ga o‘tganidan afsuslanmaydi",
-        "link": "https://t.me/premliga_uz/382"
-      },
-      {
-        "short": "VAR’siz «Chelsi» APLda 3-o‘ringa ko‘tarilardi",
-        "link": "https://t.me/premliga_uz/383"
-      },
-      {
-        "short": "Dalot vaziyat yaratishda APLda tengsiz",
-        "link": "https://t.me/premliga_uz/384"
-      },
-      {
-        "short": "Mareska «Siti»ni tark eta olmaydi",
-        "link": "https://t.me/premliga_uz/385"
-      },
-      {
-        "short": "Martines «Villa»ning taklifini rad etdi",
-        "link": "https://t.me/premliga_uz/386"
-      },
-      {
-        "short": "APL 14-turining eng yaxshisi nomzodlari",
-        "link": "https://t.me/premliga_uz/387"
-      },
-      {
-        "short": "Eshkroft «Siti»ning imkoniyatlarini baholadi",
-        "link": "https://t.me/premliga_uz/388"
-      },
-      {
-        "short": "Sisse «Arsenal» va «Brayton» nishonida",
-        "link": "https://t.me/premliga_uz/389"
-      },
-      {
-        "short": "«Man Siti»ga ochkolar ayirilishi xavf solmoqda",
-        "link": "https://t.me/premliga_uz/390"
-      },
-      {
-        "short": "Enrike PSJning YeChLdagi maqsadi haqida",
-        "link": "https://t.me/premliga_uz/391"
-      },
-      {
-        "short": "MYu Fernandes uchun 30 mln yevro beradi",
-        "link": "https://t.me/premliga_uz/392"
-      },
-      {
-        "short": "Arsenal Uortonni 90 mln yevroga olmoqchi",
-        "link": "https://t.me/premliga_uz/393"
-      },
-      {
-        "short": "Liverpul va Portu Jota xotirasini yod etadi",
-        "link": "https://t.me/premliga_uz/394"
-      },
-      {
-        "short": "Rodjers Man Siti bilan o‘yin haqida",
-        "link": "https://t.me/premliga_uz/395"
-      },
-      {
-        "short": "Vitinya Vulverxemptondagi ijarasi haqida",
-        "link": "https://t.me/premliga_uz/396"
-      },
-      {
-        "short": "Xoland Arsenalni Edegalni qadrlashga chaqirdi",
-        "link": "https://t.me/premliga_uz/397"
-      },
-      {
-        "short": "Gullit Zirkzeni MYudan ketishga chaqirdi",
-        "link": "https://t.me/premliga_uz/398"
-      },
-      {
-        "short": "Martines Argentina terma jamoasi haqida",
-        "link": "https://t.me/premliga_uz/399"
-      },
-      {
-        "short": "Arsenal Sales uchun 10 mln yevro taklif qildi",
-        "link": "https://t.me/premliga_uz/400"
-      },
-      {
-        "short": "Yuventus Sheshko transferiga qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/401"
-      },
-      {
-        "short": "Xoland faoliyatini Barselonada davom ettirmoqchi",
-        "link": "https://t.me/premliga_uz/402"
-      },
-      {
-        "short": "Bornmut Krupini yanvarda sotishni rad etdi",
-        "link": "https://t.me/premliga_uz/403"
-      },
-      {
-        "short": "Fabregas Artetaning Arsenal dagi ishini maqtadi",
-        "link": "https://t.me/premliga_uz/404"
-      },
-      {
-        "short": "Amorim Brunu Fernandeshni Milanga olib kelmoqchi",
-        "link": "https://t.me/premliga_uz/405"
-      },
-      {
-        "short": "Arsenal o'zining asosiy niyatini belgiladi",
-        "link": "https://t.me/premliga_uz/406"
-      },
-      {
-        "short": "Everton Abraxamni sotib olmoqchi",
-        "link": "https://t.me/premliga_uz/408"
-      },
-      {
-        "short": "Pikford 90 ming funt jarimaga tortildi",
-        "link": "https://t.me/premliga_uz/409"
-      },
-      {
-        "short": "Everton Flako Lopes uchun kurashga qo'shildi",
-        "link": "https://t.me/premliga_uz/410"
-      },
-      {
-        "short": "Luis Enrike Mbaye PSJdan ketganini tushuntirdi",
-        "link": "https://t.me/premliga_uz/411"
-      },
-      {
-        "short": "Merino JCh va Arsenal zaxirasi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/412"
-      },
-      {
-        "short": "Messining Milnerga qarshi afsonaviy finti",
-        "link": "https://t.me/premliga_uz/413"
-      },
-      {
-        "short": "Rays Arsenal bilan shartnomani 2031-yilgacha uzaytirdi",
-        "link": "https://t.me/premliga_uz/414"
-      },
-      {
-        "short": "Zenit Delgadoni sotib olishdan voz kechdi",
-        "link": "https://t.me/premliga_uz/415"
-      },
-      {
-        "short": "Liverpul Svenssonga qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/416"
-      },
-      {
-        "short": "Merson MYu hujumini maqtadi",
-        "link": "https://t.me/premliga_uz/417"
-      },
-      {
-        "short": "Fofana Chelsi da boshqa o ynamasligi mumkin",
-        "link": "https://t.me/premliga_uz/418"
-      },
-      {
-        "short": "Runi realiti shouda g olib bo ldi",
-        "link": "https://t.me/premliga_uz/419"
-      },
-      {
-        "short": "Robinyoga jazoni o tish rejimi yumshatildi",
-        "link": "https://t.me/premliga_uz/420"
-      },
-      {
-        "short": "Espanol Fernandes-Pardoni ijaraga olmoqchi",
-        "link": "https://t.me/premliga_uz/421"
-      },
-      {
-        "short": "MYu Baturina uchun kurashda yutqazishi mumkin",
-        "link": "https://t.me/premliga_uz/423"
-      },
-      {
-        "short": "Arshavin Mostovoy bilan mashhurligini solishtirdi",
-        "link": "https://t.me/premliga_uz/424"
-      },
-      {
-        "short": "Man Siti Espanol stadionida shug‘ullandi",
-        "link": "https://t.me/premliga_uz/425"
-      },
-      {
-        "short": "Mak Allisterning kelajagi hali noaniq",
-        "link": "https://t.me/premliga_uz/426"
-      },
-      {
-        "short": "Yanssen «Liverpul» uchun ideal xaridmi",
-        "link": "https://t.me/premliga_uz/427"
-      },
-      {
-        "short": "Virtse noyabrda APLning eng yaxshisi",
-        "link": "https://t.me/premliga_uz/428"
-      },
-      {
-        "short": "«MYu» fanatlari «Leypsig» oldidan aksiya o‘tkazmaydi",
-        "link": "https://t.me/premliga_uz/429"
-      },
-      {
-        "short": "Martines Angliya va Birmingem haqida",
-        "link": "https://t.me/premliga_uz/430"
-      },
-      {
-        "short": "«Chelsi» «Real» himoyachisiga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/431"
-      },
-      {
-        "short": "Lukeba MYuga o‘tishi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/432"
-      },
-      {
-        "short": "Mbappe Londonga uchishga tayyor",
-        "link": "https://t.me/premliga_uz/433"
-      },
-      {
-        "short": "Stounzning Interdagi omadsiz starti",
-        "link": "https://t.me/premliga_uz/434"
-      },
-      {
-        "short": "Al-Shayx Derbi Kauntini sotib olmoqda",
-        "link": "https://t.me/premliga_uz/435"
-      },
-      {
-        "short": "Arteta Real bilan o‘yin haqida gapirdi",
-        "link": "https://t.me/premliga_uz/436"
-      },
-      {
-        "short": "Liverpul Shevalyega qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/437"
-      },
-      {
-        "short": "Liverpul Mamardashvilini qo‘yib yuborishga tayyor",
-        "link": "https://t.me/premliga_uz/438"
-      },
-      {
-        "short": "Soriano sanksiyalardan xavotirda emas",
-        "link": "https://t.me/premliga_uz/439"
-      },
-      {
-        "short": "Iraola Barkolyaning qizil kartochkasi haqida",
-        "link": "https://t.me/premliga_uz/441"
-      },
-      {
-        "short": "Arteta Mourinyu va «Real» haqida",
-        "link": "https://t.me/premliga_uz/442"
-      },
-      {
-        "short": "KMI «Arsenal» o‘yinidagi xatolarni tasdiqladi",
-        "link": "https://t.me/premliga_uz/443"
-      },
-      {
-        "short": "«MYu» va «Liverpul» Udojiga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/444"
-      },
-      {
-        "short": "Alison «Liverpul»da qolmoqchi",
-        "link": "https://t.me/premliga_uz/445"
-      }
-    ],
     "2026-12-09": [
       {
         "short": "Maksans Lakrua e'tiqodi haqida gapirdi",
@@ -1548,6 +1313,12 @@
       {
         "short": "De Ligt «MYu»dagi o‘sish haqida gapirdi",
         "link": "https://t.me/premliga_uz/513"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "short": "Dunyoning eng qimmat U23 futbolchilari reytingi",
+        "link": "https://t.me/premliga_uz/519"
       }
     ]
   },
