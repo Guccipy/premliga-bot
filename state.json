@@ -867,14 +867,6 @@
   ],
   "queue": [
     {
-      "title": "😡 Bu dabdala va uyatli: Dion Dablin «Manchestr Yunayted»ning tanazzulidan g‘azabda",
-      "short": "Dablin «MYu»ning natijalarini tanqid qildi",
-      "body": "«Manchestr Yunayted»ning sobiq hujumchisi Dion Dablin jamoa natijalariga bo‘lgan talablar pasayib ketganidan narazi bo‘ldi. Uning fikricha, hozirgi inqirozli vaziyatda ham Maurisio Pochettino futbolchilar oldiga Premyer-liganing kuchli sakkiztaligiga kirish vazifasini qo‘yishi shart.\n\n«Koventri» ustidan qozonilgan g‘alabadan (3:1) so‘ng «MYu» 19-o‘rinda bormoqda. Dablin TEAMtalk’ga bergan intervyusida 17-o‘rinni egallash tamoman qabul qilib bo‘lmas natija ekanini ta'kidladi. U, shuningdek, Bruno Fernandesning maydondagi e'tirozlari jamoadoshlariga salbiy ta'sir ko‘rsatayotganini, ammo uni sotish yangi muammolarni keltirib chiqarishini aytdi.",
-      "image": "https://britball.net/_nw/151/57830794.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehto_uzhasno_i_pozorno_dion_dablin_vozmushhjon_padeniem_manchester_junajted/2026-12-09-15186"
-    },
-    {
       "title": "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»",
       "short": "Eriksen 34 yoshida faoliyatini yakunladi",
       "body": "Kristian Eriksen professional futboldagi faoliyatini yakunlaganini e'lon qildi. Daniyalik yarimhimoyachi bu faqat o‘zining shaxsiy qarori ekanini, shifokorlar yoki boshqa hech kim bunga majburlamaganini ta'kidladi.\n\nU Odenseda terma jamoa o‘yinida hushidan ketgani va kardioverter-defibrillyator o‘rnatilgani ruhiy jihatdan futbolni tugatish haqida o‘ylashga turtki berganini tan oldi. Eriksen o‘zi to‘p surgan barcha klublarga, jumladan «Totenxem», «Inter», «Brentford» va «Manchestr Yunayted»ga hamda muxlislarga ko‘rsatgan qo‘llab-quvvatlovi uchun minnatdorchilik bildirdi.",
@@ -1511,6 +1503,10 @@
       {
         "short": "«Chelsi» Skott uchun Barkoni berishi mumkin",
         "link": "https://t.me/premliga_uz/502"
+      },
+      {
+        "short": "Dablin «MYu»ning natijalarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/503"
       }
     ]
   },
