@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ APL klublarida YeChL 6-turida birorta ham g‘alaba yo‘q. «Arsenal», «Man Siti» va «Liverpul» yutqazdi, «MYu» hamda «Aston Villa» durang o‘ynadi",
-      "short": "APL klublari YeChL 6-turida yuta olmadi",
-      "body": "Angliya Premyer-ligasi jamoalarining hech biriga Chempionlar ligasi umumiy bosqichining 6-turida g‘alaba qozonish nasib etmadi.\n\n«Arsenal» «Real»ga (2:4), «Liverpul» esa «Portu»ga (1:2) imkoniyatni boy berdi. Seshanba kuni «Manchester Siti» «Barselona»ga yutqazgan edi (1:2), «Manchester Yunayted» «RB Leypsig» bilan (1:1), «Aston Villa» esa «PSJ» bilan durang o‘ynadi (1:1).\n\n6 tur yakunlariga ko‘ra, «Liverpul» musobaqa jadvalining top-8 ligasiga kirgan yagona APL klubi bo‘lib turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/421/4/share/038582_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464214-u-klubov-apl-net-pobed-v-6-m-ture-lch-arsenal-man-siti-i-liverpul-proi.html"
-    },
-    {
       "title": "🗣 Valverde «Arsenal» bilan 4:2 haqida: ««Real» ikkinchi bo‘limda faolroq harakat qilib, yana bir nechta gol urishi mumkin edi. Biz diqqatni jamlagandik va burchak zarbalarida himoyalanish qanchalik qiyinligini bilardik»",
       "short": "Valverde Arsenal bilan o o‘yin haqida",
       "body": "«Real» kapitani Federiko Valverde YeChL 6-turida «Arsenal» ustidan qozonilgan g‘alaba (4:2) haqida fikr bildirdi. Urugvaylik yarimhimoyachi 19-daqiqada Mbanpe goliga uzatma bergan edi.\n\n«Maydonga diqqatli bo‘lib tushdik va hisobda oldinga chiqib olgach, hammasi osonlashdi. Burchak zarbalaridan so‘ng gol o‘tkazib bosimga uchradik. Ikkinchi bo‘limda to‘p uzatishda sabrliroq bo‘ldik. Faolroq o‘ynaganimizda yana bir nechta gol urishimiz mumkin edi.\n\nKilianga yordam kerak emas, birga-bir vaziyatlarda u doim ustunlikka ega», — dedi Valverde.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Real tarixda ilk bor Arsenalni yutdi",
         "link": "https://t.me/premliga_uz/536"
+      },
+      {
+        "short": "APL klublari YeChL 6-turida yuta olmadi",
+        "link": "https://t.me/premliga_uz/537"
       }
     ]
   },
