@@ -856,14 +856,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Antonio Nusa «RB Leypsig» «Manchester Yunayted» ustidan g‘alabaga loyiq edi deb hisoblaydi",
-      "short": "Nusa «MYu» bilan durang haqida",
-      "body": "«RB Leypsig» vingeri Antonio Nusa Chempionlar ligasida «Manchester Yunayted» bilan uchrashuvda (1:1) nemis klubi g‘alabaga munosib bo‘lganini ta'kidladi. Martin Demichelis shogirdlari o‘yinda 28 ta zarba yo‘llab, ikki marta to‘pni to‘singa tekkizishdi.\n\nNusaning aytishicha, jamoa uch ochkoga ham haqli edi, biroq vaziyatlardan to‘liq foydalana olmadi. Uchrashuvning eng yaxshi futbolchisi deb topilgan Brayan Gruda ham bir ochkodan to‘liq qoniqish hosil qilmaganini bildirdi.\n\nOlti turdan keyin «RB Leypsig» 7 ochko bilan 23-o‘rinda, «Manchester Yunayted» esa 8 ochko jamg‘argan holda 17-pog‘onada bormoqda.",
-      "image": "https://britball.net/_nw/151/52535924.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/antonio_nusa_schitaet_chto_rb_lejpcig_zasluzhival_pobedy_nad_manchester_junajted/2026-12-09-15169"
-    },
-    {
       "title": "🌟 Meyson Maunt «Manchester Yunayted»dagi eng yaxshi o‘yinini o‘tkazdi: Ouen Xargrivz va Maurisio Pochettino hayratda",
       "short": "Maunt «MYu»dagi eng yaxshi o‘yinini o‘tkazdi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Ouen Xargrivz Meyson Mauntni «RB Leypsig»ga qarshi YeChL bahsida (1:1) mankunianliklarning eng yaxshi futbolchisi deb atadi. Birinchi bo‘limda gol urgan Maunt maydon markazida Andrey Santos bilan ajoyib tandem hosil qildi.\n\nXargrivz Mauntning jamoaga katta naf keltirayotganini va bu uning «MYu» safidagi eng yaxshi o‘yini bo‘lishi mumkinligini ta'kidladi.\n\nMaurisio Pochettino ham Mauntning harakatlarini yuqori baholadi: «U so‘nggi ikki o‘yinda ajoyib to‘p surdi. Meyson — haqiqiy professional va turli pozitsiyalarda o‘ynay oladigan ko‘p qirrali futbolchi».",
@@ -1436,6 +1428,10 @@
       {
         "short": "Silvestr Yoroning «MYu»dagi o‘yini haqida",
         "link": "https://t.me/premliga_uz/481"
+      },
+      {
+        "short": "Nusa «MYu» bilan durang haqida",
+        "link": "https://t.me/premliga_uz/482"
       }
     ]
   },
