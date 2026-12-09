@@ -856,14 +856,6 @@
   ],
   "queue": [
     {
-      "title": "🌟 Meyson Maunt «Manchester Yunayted»dagi eng yaxshi o‘yinini o‘tkazdi: Ouen Xargrivz va Maurisio Pochettino hayratda",
-      "short": "Maunt «MYu»dagi eng yaxshi o‘yinini o‘tkazdi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Ouen Xargrivz Meyson Mauntni «RB Leypsig»ga qarshi YeChL bahsida (1:1) mankunianliklarning eng yaxshi futbolchisi deb atadi. Birinchi bo‘limda gol urgan Maunt maydon markazida Andrey Santos bilan ajoyib tandem hosil qildi.\n\nXargrivz Mauntning jamoaga katta naf keltirayotganini va bu uning «MYu» safidagi eng yaxshi o‘yini bo‘lishi mumkinligini ta'kidladi.\n\nMaurisio Pochettino ham Mauntning harakatlarini yuqori baholadi: «U so‘nggi ikki o‘yinda ajoyib to‘p surdi. Meyson — haqiqiy professional va turli pozitsiyalarda o‘ynay oladigan ko‘p qirrali futbolchi».",
-      "image": "https://britball.net/_nw/151/91814019.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mehjson_maunt_provjol_svoj_luchshij_match_za_manchester_junajted_ouehn_khargrivz_i_maurisio_pochettino_v_vostorge/2026-12-09-15170"
-    },
-    {
       "title": "🗣 Suness Fergyuson o‘rniga «MYu»ni boshqarishi mumkin edi: ««Reynjers» xo‘jayini 1989-yilda klubni sotib olmoqchi bo‘lgan va mening tayinlovimni muhokama qilgandi. «Liverpul»ga qarshi o‘yinda meni tasavvur qila olasizmi?»",
       "short": "Suness 1989 yilda «MYu»ga kelishi mumkin edi",
       "body": "«Liverpul»ning sobiq yarimhimoyachisi Grem Suness 1989-yilda ser Aleks Fergyuson o‘rniga «Manchester Yunayted» bosh murabbiyiga aylanishi mumkin bo‘lganini so‘zlab berdi.\n\nO‘sha davrda «Reynjers»ni boshqargan Sunessning aytishicha, Shotlandiya klubi egasi Devid Myurrey «MYu»ni sotib olmoqchi bo‘lgan. Ular tungi soat ikkida Myurreyning xonadonida uchrashib, Sunessning bosh murabbiy etib tayinlanishini muhokama qilishgan.\n\nBiroq ertalab Myurrey bir vaqtning o‘zida ikki Britaniya klubiga egalik qilish taqiqlangani bois «Reynjers»ni xavf ostiga qo‘ymaslik uchun bu kelishuvdan voz kechgan.",
@@ -1432,6 +1424,10 @@
       {
         "short": "Nusa «MYu» bilan durang haqida",
         "link": "https://t.me/premliga_uz/482"
+      },
+      {
+        "short": "Maunt «MYu»dagi eng yaxshi o‘yinini o‘tkazdi",
+        "link": "https://t.me/premliga_uz/483"
       }
     ]
   },
