@@ -865,16 +865,7 @@
     "😡 Bu dabdala va uyatli: Dion Dablin «Manchestr Yunayted»ning tanazzulidan g‘azabda",
     "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»"
   ],
-  "queue": [
-    {
-      "title": "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»",
-      "short": "Eriksen 34 yoshida faoliyatini yakunladi",
-      "body": "Kristian Eriksen professional futboldagi faoliyatini yakunlaganini e'lon qildi. Daniyalik yarimhimoyachi bu faqat o‘zining shaxsiy qarori ekanini, shifokorlar yoki boshqa hech kim bunga majburlamaganini ta'kidladi.\n\nU Odenseda terma jamoa o‘yinida hushidan ketgani va kardioverter-defibrillyator o‘rnatilgani ruhiy jihatdan futbolni tugatish haqida o‘ylashga turtki berganini tan oldi. Eriksen o‘zi to‘p surgan barcha klublarga, jumladan «Totenxem», «Inter», «Brentford» va «Manchestr Yunayted»ga hamda muxlislarga ko‘rsatgan qo‘llab-quvvatlovi uchun minnatdorchilik bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/330/2/share/cdee76_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463302-eriksen-zavershil-kareru-v-34-goda-eto-isklyuchitelno-moe-reshenie-ya-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796825903.9117732,
   "recent_originals": [
     "Диогу Далот стал лучшим защитником АПЛ по количеству созданных моментов с игры",
@@ -1507,6 +1498,10 @@
       {
         "short": "Dablin «MYu»ning natijalarini tanqid qildi",
         "link": "https://t.me/premliga_uz/503"
+      },
+      {
+        "short": "Eriksen 34 yoshida faoliyatini yakunladi",
+        "link": "https://t.me/premliga_uz/504"
       }
     ]
   },
