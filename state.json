@@ -854,16 +854,7 @@
     "🗣 Suness Fergyuson o‘rniga «MYu»ni boshqarishi mumkin edi: ««Reynjers» xo‘jayini 1989-yilda klubni sotib olmoqchi bo‘lgan va mening tayinlovimni muhokama qilgandi. «Liverpul»ga qarshi o‘yinda meni tasavvur qila olasizmi?»",
     "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»",
-      "short": "Entso «Chelsi»ga qarshi o‘yin haqida",
-      "body": "«Manchester Siti» yarimhimoyachisi Entso Fernandes «Chelsi» darvozasiga gol ursa, buni nishonlamasligini bildirdi. Entso 2023 yildan 2026 yilgacha London klubi safida to‘p surgan.\n\n«Shaharliklar» 12-dekabr kuni «Chelsi»ga qarshi maydonga tushadi, bahs Toshkent vaqti bilan 22:30 da boshlanadi.\n\n«Sobiq jamoadoshlarim bilan yana ko‘rishaman. Ishonchim komilki, ajoyib bahs bo‘ladi. Bu APLning markaziy o‘yinlaridan biri, shuning uchun undan zavq olishga va g‘alaba qozonishga intilaman. Gol ursam, hurmat yuzasidan nishonlamayman. Doimo hurmat ko‘rsatish lozim», — dedi Entso.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/315/9/share/25f1a5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463159-enczo-ne-budet-prazdnovat-esli-zabet-chelsi-vsegda-nuzhno-proyavlyat-u.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796815313.9988105,
   "recent_originals": [
     "Мареска о Холанде и «Барсе»: «Он лучший нападающий в мире, любой владелец клуба или болельщик хочет видеть его в своей команде! Эрлинг счастлив остаться в «Ман Сити»",
@@ -1424,6 +1415,10 @@
       {
         "short": "Suness 1989 yilda «MYu»ga kelishi mumkin edi",
         "link": "https://t.me/premliga_uz/484"
+      },
+      {
+        "short": "Entso «Chelsi»ga qarshi o‘yin haqida",
+        "link": "https://t.me/premliga_uz/485"
       }
     ]
   },
