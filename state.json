@@ -851,14 +851,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «MYu»da mavsumning 21 ta o‘yinida 4 ta g‘alaba bor — bu klubning 1973/74 yilgi mavsumdan beri eng yomon natijasi",
-      "short": "«MYu»dan 1973/74 yilgi mavsumdan beri eng yomon natija",
-      "body": "«Manchester Yunayted» joriy mavsumdagi 21 ta o‘yindan bor-yo‘g‘i 4 tasida g‘alaba qozondi.\n\nMaurisio Pochettino shogirdlari YeChL 6-turida «RB Leyptsig» bilan 1:1 hisobida durang o‘ynadi. Bu mankunianliklar uchun barcha musobaqalardagi 7-durang bo‘ldi, shuningdek, ularning hisobida 10 ta mag‘lubiyat ham bor.\n\nMavsumning ilk 21 ta uchrashuvida bor-yo‘g‘i 4 ta g‘alabaga erishish — «Yunayted»ning 1973/74 yilgi mavsumdan buyon qayd etgan eng yomon ko‘rsatkichidir. O‘shanda ham jamoa xuddi shunday oraliqda 4 ta bahsda yutgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/286/0/share/f2a25e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462860-u-myu-4-pobedy-v-21-matche-sezona-eto-xudshij-rezultat-kluba-s-sezona-.html"
-    },
-    {
       "title": "🗣 Mareska «Barselona» bilan 1:2 haqida: «Man Siti» ko‘prog‘iga loyiq edi, qilingan harakatlarga yarasha bu juda og‘ir jazo. 5-6 ta vaziyat yaratib mag‘lub ketish alamli»",
       "short": "Mareska «Barselona»dan uchralgan mag‘lubiyat haqida",
       "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Chempionlar ligasida «Barselona»ga uchralgan 1:2 hisobidagi mag‘lubiyatga izoh berdi.\n\n«Qilingan sa'y-harakatlarimizni hisobga olsak, bu haddan tashqari og‘ir jazo bo‘ldi. Ko‘prog‘iga loyiq edik, ammo bu futbol. Xatolardan xulosa chiqarib, oldinga intilishimiz kerak.\n\nBu yerga kelib, 5-6 ta aniq vaziyat yaratish va mag‘lubiyat bilan qaytish juda alamli. Asosiy farq jamoalarning jarima maydoni ichidagi o‘yinida bo‘ldi. Biz ko‘p vaziyat yaratdik va mezbonlarga deyarli hech narsa bermadik», — dedi Mareska Amazon Prime efirida.",
@@ -1415,6 +1407,10 @@
       {
         "short": "APL klublarining transfer rejalari",
         "link": "https://t.me/premliga_uz/475"
+      },
+      {
+        "short": "«MYu»dan 1973/74 yilgi mavsumdan beri eng yomon natija",
+        "link": "https://t.me/premliga_uz/476"
       }
     ]
   },
