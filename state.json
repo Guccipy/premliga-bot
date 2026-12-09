@@ -851,14 +851,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mareska «Barselona» bilan 1:2 haqida: «Man Siti» ko‘prog‘iga loyiq edi, qilingan harakatlarga yarasha bu juda og‘ir jazo. 5-6 ta vaziyat yaratib mag‘lub ketish alamli»",
-      "short": "Mareska «Barselona»dan uchralgan mag‘lubiyat haqida",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Chempionlar ligasida «Barselona»ga uchralgan 1:2 hisobidagi mag‘lubiyatga izoh berdi.\n\n«Qilingan sa'y-harakatlarimizni hisobga olsak, bu haddan tashqari og‘ir jazo bo‘ldi. Ko‘prog‘iga loyiq edik, ammo bu futbol. Xatolardan xulosa chiqarib, oldinga intilishimiz kerak.\n\nBu yerga kelib, 5-6 ta aniq vaziyat yaratish va mag‘lubiyat bilan qaytish juda alamli. Asosiy farq jamoalarning jarima maydoni ichidagi o‘yinida bo‘ldi. Biz ko‘p vaziyat yaratdik va mezbonlarga deyarli hech narsa bermadik», — dedi Mareska Amazon Prime efirida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/286/2/share/b63996_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462862-mareska-pro-12-s-barselonoj-man-siti-zasluzhival-bolshego-eto-slishkom.html"
-    },
-    {
       "title": "🏅 6 ta seyv ijro etgan Safonov L’Equipe talqini bo‘yicha 8 ball bilan «PSJ» — «Aston Villa» uchrashuvining eng yaxshi futbolchisi bo‘ldi",
       "short": "Safonov «PSJ» — «Aston Villa» o‘yinining eng yaxshisi bo‘ldi",
       "body": "«PSJ» darvozaboni Matvey Safonov L’Equipe nashri tomonidan YeChL doirasidagi «Aston Villa»ga qarshi uchrashuvning (1:1) eng yaxshi futbolchisi deb topildi. Rus posboni 6 ta seyv amalga oshirib, 8 ballga loyiq ko‘rildi.\n\nGol muallifi Vilyan Pacho 7 ball oldi. Parijliklar safida eng past bahoni Magnes Akliush, Senni Mayulyu va Usmon Dembele (3 balldan) qayd etdi. Bosh murabbiy Luis Enrike ham 3 ballga loyiq ko‘rildi, «Aston Villa» o‘yini esa 5 ball bilan baholandi.\n\nSafonov «GOL indeksi» bo‘yicha 7.9 ballga ega bo‘ldi. Har ikki jamoa tarkibida faqat Leon Goretska va Pachoda bu ko‘rsatkich yuqoriroq (8.0 balldan) bo‘ldi.",
@@ -1411,6 +1403,10 @@
       {
         "short": "«MYu»dan 1973/74 yilgi mavsumdan beri eng yomon natija",
         "link": "https://t.me/premliga_uz/476"
+      },
+      {
+        "short": "Mareska «Barselona»dan uchralgan mag‘lubiyat haqida",
+        "link": "https://t.me/premliga_uz/477"
       }
     ]
   },
