@@ -865,14 +865,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Erling Xoland Chempionlar ligasidagi sermahsullik bo‘yicha Krishtianu Ronaldu va Lionel Messidan o‘zib ketmoqda",
-      "short": "Xoland YeChLda Ronaldu va Messidan o'zib ketdi",
-      "body": "«Manchester Siti» inqirozga uchrayotganiga qaramay, Erling Xoland Chempionlar ligasida ajoyib sermahsullik namoyish etishda davom etmoqda. «Barselona» darvozasiga urilgan gol norvegiyalik forvard uchun musobaqadagi 63-o‘yinda 63-gol bo‘ldi.\n\nXolandning har bir o‘yindagi o‘rtacha gollar soni 1,00 ga teng. Bu ko‘rsatkich bo‘yicha u musobaqa tarixidagi eng yaxshi to‘purarlar Lionel Messi (163 ta o‘yinda 129 ta gol, 0,79) va Krishtianu Ronaldudan (183 ta o‘yinda 140 ta gol, 0,77) sezilarli darajada ustunlik qilmoqda.",
-      "image": "https://britball.net/_nw/151/07682108.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehrling_kholand_prevoskhodit_krishtianu_ronaldu_i_lionelja_messi_po_rezultativnosti_v_lige_chempionov/2026-12-09-15175"
-    },
-    {
       "title": "😤 Bruno «Leypsig» bilan o‘yindan so‘ng «MYu» fanatlariga baqirdi — u tiqilinchda yosh ishqiboz turtib yuborilganini ko‘rib qoldi",
       "short": "Bruno tiqilinch sabab fanatlarga baqirdi",
       "body": "«Manchester Yunayted» sardori Bruno Fernandes «Leypsig»ga qarshi o‘yindan so‘ng o‘z jamoasi ishqibozlariga g‘azabini bildirdi. U tiqilinch vaqtida yosh futbol ishqibozi turtib yuborilganiga guvoh bo‘lgan.\n\nPortugaliyalik yarimhimoyachi olomon ichidagi bunday harakatdan norozi bo‘lib, fanatlarni tartibga chaqirgan va bolaga nisbatan e'tiborliroq bo‘lishni talab qilgan.",
@@ -1501,6 +1493,10 @@
       {
         "short": "Sisse Virtzning o'sishini baholadi",
         "link": "https://t.me/premliga_uz/494"
+      },
+      {
+        "short": "Xoland YeChLda Ronaldu va Messidan o'zib ketdi",
+        "link": "https://t.me/premliga_uz/495"
       }
     ]
   },
