@@ -867,16 +867,7 @@
     "⚖️ «Man Siti» homiylari moliyaviy qoidabuzarliklar ishi sabab sudga bersa, APL klublarining ligaga moliyaviy yordam berish qaroriga qarshi chiqdi (The Athletic)",
     "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»",
-      "short": "Rafinya Xoland bilan suhbati haqida gapirdi",
-      "body": "«Barselona» vingeri Rafinya «Manchester Siti»ga qarshi bahsdan so‘ng Erling Xoland bilan o‘rtasidagi suhbat haqida gapirib berdi.\n\nYeChL umumiy bosqichining 6-turida kataloniyaliklar 2:1 hisobida g‘alaba qozondi. Norvegiyalik forvard 73-daqiqada gol urgan bo‘lsa, braziliyalik futbolchi 78-daqiqada g‘alaba to‘pini kiritdi.\n\n«Xoland meni o‘tkazilgan o‘yin va mavsum bilan tabrikladi hamda shu ruhda davom etishni maslahat berdi. U meni ancha vaqtdan beri — Angliyada o‘ynab yurgan paytlarimdan kuzatib kelayotganini aytdi», — dedi 2020–2022 yillarda «Lids» sharafini himoya qilgan Rafinya.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/347/4/share/cc941f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463474-rafinya-posle-21-s-siti-xoland-pozdravil-menya-i-posovetoval-prodolzha.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796835503.8572469,
   "recent_originals": [
     "«Арсенал» повторил антирекорд 1998 года: тогда клуб упустил чемпионство",
@@ -1521,6 +1512,10 @@
       {
         "short": "«Siti» APL klublari qaroriga qarshi chiqdi",
         "link": "https://t.me/premliga_uz/506"
+      },
+      {
+        "short": "Rafinya Xoland bilan suhbati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/507"
       }
     ]
   },
