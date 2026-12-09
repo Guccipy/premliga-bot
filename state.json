@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      14848,
-      14849,
-      14850,
-      14851,
       14852,
       14853,
       14854,
@@ -300,7 +296,11 @@
       15160,
       15161,
       15162,
-      15164
+      15164,
+      15144,
+      15166,
+      15163,
+      15167
     ],
     "sportsru": [
       1117451981,
@@ -551,7 +551,10 @@
       1117462834,
       1117462841,
       1117462846,
-      1117462850
+      1117462850,
+      1117462860,
+      1117462862,
+      1117463093
     ],
     "championat": [
       6718334,
@@ -759,17 +762,12 @@
       6732496,
       6732498,
       6732510,
-      6732514
+      6732514,
+      6732518,
+      6732572
     ]
   },
   "recent_titles": [
-    "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
-    "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»",
-    "🏅 APL 14-turining eng yaxshi futbolchisi unvoniga sakkiz nomzodni e'lon qildi",
-    "⚖️ Yurist Eshkroft: «Siti»ning komissiya xulosalariga e'tiroz bildirishi ehtimoldan juda yiroq»",
-    "🎯 «Arsenal» va «Brayton» «Milan»ning eng yaxshi to‘purari Sissega qiziqish bildirmoqda",
-    "📉 «Manchestr Siti»ga 958 sahifali hukm sabab ochkolar olib tashlanishi xavf solmoqda — Djeykobs",
-    "🗣 «Lekin kim biladi deysiz?» Luis Enrike PSJning YeChL top-8 ligasiga kirishi haqida gapirdi",
     "💶 «MYu» Fernandesni sotib oladigan bo‘lsa, 30 mln yevro to‘lashiga to‘g‘ri keladi. Bu «Espanol» to‘purarining tovon puli",
     "🎯 «Arsenal» Angliya terma jamoasi yarimhimoyachisini 90 mln yevroga sotib olishi mumkin",
     "🕊 «Liverpul» va «Portu» YeChL o‘yini oldidan Diogu Jota xotirasini yod etadi",
@@ -842,18 +840,67 @@
     "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
     "🗣 Safonov «Villa» bilan 1:1 haqida: «Tomoshabinlar uchun qiziqarli o‘yin bo‘ldi. PSJ eng yaxshi o‘yinini ko‘rsatmadi, lekin durang biz uchun yaxshi natija»",
     "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
-    "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi"
+    "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi",
+    "🎯 «Liverpul» Florian Virtzga qiyoslanayotgan 17 yoshli iqtidor transferi bo‘yicha muzokaralarni boshladi",
+    "🔄 Transfer dayjesti: Nusa uchun 100 mln yevro, «MYu»ning Udogi bilan muzokaralari va «Chelsi»ning asosiy maqsadi",
+    "📉 «MYu»da mavsumning 21 ta o‘yinida 4 ta g‘alaba bor — bu klubning 1973/74 yilgi mavsumdan beri eng yomon natijasi",
+    "🗣 Mareska «Barselona» bilan 1:2 haqida: «Man Siti» ko‘prog‘iga loyiq edi, qilingan harakatlarga yarasha bu juda og‘ir jazo. 5-6 ta vaziyat yaratib mag‘lub ketish alamli»",
+    "🏅 6 ta seyv ijro etgan Safonov L’Equipe talqini bo‘yicha 8 ball bilan «PSJ» — «Aston Villa» uchrashuvining eng yaxshi futbolchisi bo‘ldi",
+    "🧤 «Jarohat bor degan shubha bilan». Safonovning rafiqasi YeChL o‘yinidan so‘ng Matveyning yirtilgan qo‘lqoplarini ko‘rsatdi",
+    "🇸🇦 Saudiya konsorsiumi «MYu»ni 8-10 milliard dollarga sotib olish bo‘yicha muzokaralar olib bormoqda — Telegraph Sport"
   ],
-  "queue": [],
-  "gemini_next": 1796809918.952734,
+  "queue": [
+    {
+      "title": "🔄 Transfer dayjesti: Nusa uchun 100 mln yevro, «MYu»ning Udogi bilan muzokaralari va «Chelsi»ning asosiy maqsadi",
+      "short": "APL klublarining transfer rejalari",
+      "body": "Fabritsio Romanoning ma'lum qilishicha, «MYu» vingeri Markus Reshfordning qishda ketishi dargumon, ammo u mavsum tugamasidanoq jamoani tark etishi mumkin. «Arsenal» qiziqayotgan Antonio Nusa uchun esa «RB Leyptsig» yanvarda 100 mln yevrodan ko‘proq talab qilishi kutilmoqda.\n\n«Chelsi» «Komo» markaziy himoyachisi Xakobo Ramonni kelasi yozgi asosiy nishonlaridan biri sifatida belgilab oldi. Unga «Real» ham da'vogarlik qilmoqda.\n\nTEAMtalk xabariga ko‘ra, «MYu» «Tottenxem» chap qanot himoyachisi Destini Udogi bilan muzokaralar o‘tkazgan. U «Arsenal» bilan bahsda qaydnomaga kirmagach, tarmoqlardan klub nomini o‘chirib tashlagan edi.",
+      "image": "https://britball.net/_nw/151/67492374.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/transfernyj_dajdzhest_100_mln_evro_za_nusu_peregovory_manchester_junajted_s_udogi_i_prioritetnaja_cel_chelsi/2026-12-09-15167"
+    },
+    {
+      "title": "📉 «MYu»da mavsumning 21 ta o‘yinida 4 ta g‘alaba bor — bu klubning 1973/74 yilgi mavsumdan beri eng yomon natijasi",
+      "short": "«MYu»dan 1973/74 yilgi mavsumdan beri eng yomon natija",
+      "body": "«Manchester Yunayted» joriy mavsumdagi 21 ta o‘yindan bor-yo‘g‘i 4 tasida g‘alaba qozondi.\n\nMaurisio Pochettino shogirdlari YeChL 6-turida «RB Leyptsig» bilan 1:1 hisobida durang o‘ynadi. Bu mankunianliklar uchun barcha musobaqalardagi 7-durang bo‘ldi, shuningdek, ularning hisobida 10 ta mag‘lubiyat ham bor.\n\nMavsumning ilk 21 ta uchrashuvida bor-yo‘g‘i 4 ta g‘alabaga erishish — «Yunayted»ning 1973/74 yilgi mavsumdan buyon qayd etgan eng yomon ko‘rsatkichidir. O‘shanda ham jamoa xuddi shunday oraliqda 4 ta bahsda yutgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/286/0/share/f2a25e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462860-u-myu-4-pobedy-v-21-matche-sezona-eto-xudshij-rezultat-kluba-s-sezona-.html"
+    },
+    {
+      "title": "🗣 Mareska «Barselona» bilan 1:2 haqida: «Man Siti» ko‘prog‘iga loyiq edi, qilingan harakatlarga yarasha bu juda og‘ir jazo. 5-6 ta vaziyat yaratib mag‘lub ketish alamli»",
+      "short": "Mareska «Barselona»dan uchralgan mag‘lubiyat haqida",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Chempionlar ligasida «Barselona»ga uchralgan 1:2 hisobidagi mag‘lubiyatga izoh berdi.\n\n«Qilingan sa'y-harakatlarimizni hisobga olsak, bu haddan tashqari og‘ir jazo bo‘ldi. Ko‘prog‘iga loyiq edik, ammo bu futbol. Xatolardan xulosa chiqarib, oldinga intilishimiz kerak.\n\nBu yerga kelib, 5-6 ta aniq vaziyat yaratish va mag‘lubiyat bilan qaytish juda alamli. Asosiy farq jamoalarning jarima maydoni ichidagi o‘yinida bo‘ldi. Biz ko‘p vaziyat yaratdik va mezbonlarga deyarli hech narsa bermadik», — dedi Mareska Amazon Prime efirida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/286/2/share/b63996_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462862-mareska-pro-12-s-barselonoj-man-siti-zasluzhival-bolshego-eto-slishkom.html"
+    },
+    {
+      "title": "🏅 6 ta seyv ijro etgan Safonov L’Equipe talqini bo‘yicha 8 ball bilan «PSJ» — «Aston Villa» uchrashuvining eng yaxshi futbolchisi bo‘ldi",
+      "short": "Safonov «PSJ» — «Aston Villa» o‘yinining eng yaxshisi bo‘ldi",
+      "body": "«PSJ» darvozaboni Matvey Safonov L’Equipe nashri tomonidan YeChL doirasidagi «Aston Villa»ga qarshi uchrashuvning (1:1) eng yaxshi futbolchisi deb topildi. Rus posboni 6 ta seyv amalga oshirib, 8 ballga loyiq ko‘rildi.\n\nGol muallifi Vilyan Pacho 7 ball oldi. Parijliklar safida eng past bahoni Magnes Akliush, Senni Mayulyu va Usmon Dembele (3 balldan) qayd etdi. Bosh murabbiy Luis Enrike ham 3 ballga loyiq ko‘rildi, «Aston Villa» o‘yini esa 5 ball bilan baholandi.\n\nSafonov «GOL indeksi» bo‘yicha 7.9 ballga ega bo‘ldi. Har ikki jamoa tarkibida faqat Leon Goretska va Pachoda bu ko‘rsatkich yuqoriroq (8.0 balldan) bo‘ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/309/3/share/95ca1b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463093-safonov-s-6-sejvami-luchshij-igrok-matcha-pszh-i-aston-villy-po-versii.html"
+    },
+    {
+      "title": "🧤 «Jarohat bor degan shubha bilan». Safonovning rafiqasi YeChL o‘yinidan so‘ng Matveyning yirtilgan qo‘lqoplarini ko‘rsatdi",
+      "short": "Safonovning rafiqasi uning holati haqida yozdi",
+      "body": "«Pari Sen-Jermen» darvozaboni Matvey Safonovning rafiqasi Marina Kondratyuk Chempionlar ligasida «Aston Villa» bilan o‘yindan (1:1) keyingi xavotirlari bilan bo‘lishdi.\n\n«Har safar hisobdan xavotir olganimda, bu eng yuqori stressdek tuyuladi, to Matvey maydonda jarohat shubhasi ostida qolmagunicha. O‘sha paytda o‘yin qanday tugashi butunlay ahamiyatsiz bo‘lib qoladi. Faqat sog‘-omon bo‘lsin, deb o‘ylaysan. WHOOP datchigim bugun nima bo‘layotganini tushunmadi, ancha vaqtdan beri bunday ko‘rsatkichni ko‘rmagandi», — deb yozdi Kondratyuk.\n\nSafonov butun bahsni o‘tkazib, bitta gol o‘tkazib yubordi va 6 marta jamoasini goldan qutqardi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/d/h/s-podozreniem-na-travmu-zhena-safonova-pokazala-dyryavye-perchatki-matveya-posle-igry-lch_17967817591073126854.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732518-s-podozreniem-na-travmu-zhena-safonova-pokazala-dyryavye-perchatki-matveya-posle-igry-lch.html"
+    },
+    {
+      "title": "🇸🇦 Saudiya konsorsiumi «MYu»ni 8-10 milliard dollarga sotib olish bo‘yicha muzokaralar olib bormoqda — Telegraph Sport",
+      "short": "Saudiya konsorsiumi «MYu»ni sotib olmoqchi",
+      "body": "Saudiya Arabistonidan bo‘lgan potensial investorlar konsorsiumi «Manchester Yunayted»ni sotib olishga qiziqish bildirmoqda. Bu haqda Telegraph Sport xabar berdi.\n\nBo‘lajak xaridorlar o‘rtasida ingliz klubini to‘liq o‘z tasarrufiga olish bo‘yicha dastlabki muzokaralar o‘tkazildi. Bitim qiymati 8 dan 10 milliard dollargacha (6,16 dan 7,7 milliard funtgacha) baholanmoqda. Manbaga ko‘ra, da'vogarlar klub sotilishi mumkinligiga yetarlicha ishonch hosil qilishgan.\n\nAyni paytda «MYu» xo‘jayinlari Gleyzerlar oilasi hisoblanadi. Agar kelishuv amalga oshsa, ushbu xarid jahon sporti tarixidagi eng qimmatlaridan biriga aylanadi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/u/s/saudovskij-konsorcium-vedyot-peregovory-o-pokupke-myu-za-8-10-mlrd-telegraph-sport_17967905401602092691.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732572-saudovskij-konsorcium-vedet-peregovory-o-pokupke-myu-za-8-10-mlrd-telegraph-sport.html"
+    }
+  ],
+  "gemini_next": 1796812616.3027384,
   "recent_originals": [
-    "Джефф Безос входит в число владельцев «Ливерпуля»: сделка на £2 млрд одобрена",
-    "Ник Вольтемаде вновь обрёл себя после ухода из «Ньюкасла»",
-    "«Ньюкасл» может воспользоваться разногласиями Франсишку Консейсау с «Ювентусом»",
-    "Виктор Осимхен может покинуть «Галатасарай»: в Турции обсуждают интерес «Манчестер Юнайтед»",
-    "Ханси Флик: «Холанд – один из лучших в плане физических данных, но «Барса» способна его остановить. Мы отлично сыграли с «Сельтой» и хотим показать такой же уровень в матче с «Ман Сити»",
-    "Футбольный регулятор Англии начал проверку пригодности руководителей «Ман Сити», упомянутых в решении независимой комиссии",
-    "Гари Невилл: «МЮ» превратился в настоящий цирк. Приходится слышать, что манкунианцы больше не гранд – мол, не надо сравнивать их с «Баварией». Это вызывает гнев»",
     "Артета — о пяти ничьих: есть способ лучше прервать эту серию, чем в матче с «Реалом»?",
     "Родри перед матчем с «Сити»: «Холанд впишется в любую команду, он забивает почти каждым касанием. Рафинья – в лучшей форме, чем кто-либо в мире»",
     "Йоро пропустит несколько недель из-за мышечной травмы. «МЮ» недоволен отказом АПЛ дополнительно задержать начало матча с «Ковентри»",
@@ -996,7 +1043,14 @@
     "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
     "Сафонов об 1:1 с «Виллой»: «Получилась интересная игра для зрителей, думаю. «ПСЖ» провел не лучший матч, но ничья – хороший результат для нас»",
     "«У меня небольшой ушиб». Сафонов ответил на вопрос о возможном фоле в концовке матча ЛЧ",
-    "Сафонов высказался об экспериментальной тактике «ПСЖ» в матче ЛЧ с «Астон Виллой»"
+    "Сафонов высказался об экспериментальной тактике «ПСЖ» в матче ЛЧ с «Астон Виллой»",
+    "«Ливерпуль» начал переговоры по трансферу 17-летнего таланта, которого сравнивают с Флорианом Вирцем",
+    "Трансферный дайджест: 100 млн евро за Нусу, переговоры «Манчестер Юнайтед» с Удоги и приоритетная цель «Челси»",
+    "У «МЮ» 4 победы в 21 матче сезона – это худший результат клуба с сезона-1973/74",
+    "Мареска про 1:2 с «Барселоной»: «Ман Сити» заслуживал большего, это слишком суровое наказание, учитывая усилия. Создать 5 или 6 моментов и уехать с поражением – это грустно»",
+    "Сафонов с 6 сэйвами – лучший игрок матча «ПСЖ» и «Астон Виллы» по версии L’Equipe с оценкой 8. Индекс ГОЛа – 7.9",
+    "«С подозрением на травму». Жена Сафонова показала дырявые перчатки Матвея после игры ЛЧ",
+    "Саудовский консорциум ведёт переговоры о покупке МЮ за $ 8-10 млрд — Telegraph Sport"
   ],
   "daily": {
     "2026-12-08": [
@@ -1361,6 +1415,10 @@
       {
         "short": "Safonov PSJning taktikasi haqida gapirdi",
         "link": "https://t.me/premliga_uz/473"
+      },
+      {
+        "short": "«Liverpul» malilik iqtidor uchun kurashmoqda",
+        "link": "https://t.me/premliga_uz/474"
       }
     ]
   },
