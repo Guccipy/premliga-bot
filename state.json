@@ -570,7 +570,13 @@
       1117463302,
       1117463326,
       1117463450,
-      1117463474
+      1117463474,
+      1117463526,
+      1117463534,
+      1117463550,
+      1117463551,
+      1117463567,
+      1117463571
     ],
     "championat": [
       6718334,
@@ -786,10 +792,6 @@
     ]
   },
   "recent_titles": [
-    "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
-    "⚖️ Sud Robinyoga jazoni o‘tashning yarim ochiq rejimiga o‘tishga ruxsat berdi",
-    "🔄 «Espanol» «Nyukasl»dan Fernandes-Pardoni ijaraga olmoqchi",
-    "🎯 Bruno Fernandesning 67 mln funtlik o‘rinbosari: «MYu» Baturina uchun kurashda «Bavariya»ga yutqazib qo‘yishi mumkin",
     "🗣 Andrey Arshavin: «Mostovoyning taniqliligi menikidan pastroq. APLni butun dunyo tomosha qilardi»",
     "🕵️ «Man Siti» «Kamp Nou»da josuslikdan qo‘rqib, «Barsa»ga qarshi o‘yin oldidan «Espanol» stadionida shug‘ullandi",
     "⚪️ «Real» chekinmoqda, ammo Aleksis Mak Allisterning «Liverpul»dagi kelajagi hali noaniq",
@@ -865,17 +867,40 @@
     "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»",
     "📊 Kamroq yugurib, ko‘proq tezlashish: Andoni Iraola «Liverpul»ining hayratlanarli paradoksi",
     "⚖️ «Man Siti» homiylari moliyaviy qoidabuzarliklar ishi sabab sudga bersa, APL klublarining ligaga moliyaviy yordam berish qaroriga qarshi chiqdi (The Athletic)",
-    "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»"
+    "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»",
+    "🏆 Rafinya gol bilan «Barsa» va «Man Siti» o‘yining eng yaxshi futbolchisi bo‘ldi — GOL Indeksi bo‘yicha 7,8 ball. Xolandda 7,3, eng yomonlari — Entso va O`Rayli (6,1)",
+    "🗣 Pirs Morgan: «Man Siti» apellyatsiyada yutqazadi. Xayriya uchun 10 000 funt tikishga tayyorman»",
+    "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
+    "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»"
   ],
-  "queue": [],
-  "gemini_next": 1796835503.8572469,
+  "queue": [
+    {
+      "title": "🗣 Pirs Morgan: «Man Siti» apellyatsiyada yutqazadi. Xayriya uchun 10 000 funt tikishga tayyorman»",
+      "short": "Pirs Morgan «Siti» apellyatsiyada yutqazishiga 10 000 funt tikdi",
+      "body": "Taniqli teleboshlovchi va «Arsenal» muxlisi Pirs Morgan «Manchester Siti» moliyaviy qoidabuzarliklar bo‘yicha berilgan apellyatsiyada mag‘lub bo‘lishiga ishonch bildirdi.\n\nU «Siti» rahbariyati apellyatsiyadagi muvaffaqiyatga to‘liq ishonishi haqida yozgan jurnalist Devid Yellendning tvitiga javob qaytardi.\n\n«Bu safsatalarni yig‘ishtiring. «Siti» apellyatsiyada yutqazishiga xayriya uchun 10 000 funt tikishga tayyorman. Rozimisiz yoki indamang», — deb yozdi Morgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/355/0/share/3c9dbb_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463550-pirs-morgan-man-siti-proigraet-apellyacziyu-gotov-posporit-na-10-000-f.html"
+    },
+    {
+      "title": "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
+      "short": "ESPN Yevropa top-klublari tarkib chuqurligi reytingini tuzdi",
+      "body": "ESPN nashri Yevropaning eng yirik klublari tarkiblarining chuqurligini o‘rganib chiqdi. Mutaxassislar jamoalarni pozitsiyalar bo‘yicha baholadilar va umumiy reytingni shakllantirishdi.\n\nReytingga ko‘ra, eng chuqur tarkibga Parijning «PSJ» jamoasi ega deb topildi. Ikkinchi o‘rinni «Real Madrid», uchinchi o‘rinni esa «Arsenal» egalladi. «Barselona» 4-pog‘onadan joy olgan bo‘lsa, «Manchester Siti» 6-o‘rinni band etdi.\n\n«Liverpul» 8-o‘rinni, «Chelsi» 9-o‘rinni egalladi, «Manchester Yunayted» esa top-10 jamoalar orasida oxirgi — 10-o‘rinni oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/355/1/share/f336f0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463551-u-pszh-samyj-glubokij-sostav-sredi-10-top-klubov-evropy-real-2-j-barse.html"
+    },
+    {
+      "title": "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
+      "short": "«MYu»ning tushib ketishi stadion qurilishiga ta'sir qilmaydi",
+      "body": "«Manchester Yunayted» hatto Premer-ligadan tushib ketgan taqdirda ham yangi stadion qurish rejasini amalga oshiradi. Bu haqda Old Trafford zonasini qayta tiklash korporatsiyasi raisi Sebastyan Kou ma'lum qildi.\n\nUning ta'kidlashicha, jamoaning hozirgi yomon natijalari 100 ming o‘rinli yangi arena va uning atrofidagi infratuzilmani rivojlantirishga ta'sir o‘tkazmaydi. Stadion qurilishi klub tomonidan moliyalashtiriladi va u butun hududning rivojlanishiga turtki beradi.\n\nLoyiha doirasida 15 000 ta yangi xonadon, universitetlar va savdo obyektlari barpo etilishi rejalashtirilgan. Kou bu loyihani London Olimpiya parki qurilishiga qiyosladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/357/1/share/6c9d56_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463571-vozmozhnyj-vylet-myu-ne-povliyaet-na-plany-po-stroitelstvu-stadiona-ar.html"
+    }
+  ],
+  "gemini_next": 1796840349.6232128,
   "recent_originals": [
-    "«Арсенал» повторил антирекорд 1998 года: тогда клуб упустил чемпионство",
-    "«Челси» против «Манчестер Юнайтед»: состоялась жеребьёвка третьего раунда Кубка Англии",
-    "Юрист Эшкрофт: «Крайне маловероятно, что «Сити» удастся оспорить сокрушительные выводы комиссии»",
-    "«У Шерки больше атакующей магии, чем у Энцо, но Мареска будет оправдываться балансом в команде. Тяжело конкурировать с сыном тренера, купленным за 140 млн». Насри об игроках «Ман Сити»",
-    "«Арсеналу» и «Брайтону» интересен лучший бомбардир «Милана» Сиссе. 20-летний вингер забил 10 голов в 17 матчах сезона",
-    "«Манчестер Сити» грозит снятие очков по итогам 958-страничного вердикта — Джейкобс",
     "«Но кто знает?» Луис Энрике высказался о попадании «ПСЖ» в топ-8 общего этапа ЛЧ",
     "«МЮ» в случае покупки Фернандеса придется отдать 30 млн евро. Таковы отступные лучшего бомбардира «Эспаньола»",
     "«Арсенал» может купить полузащитника сборной Англии за € 90 млн",
@@ -1019,7 +1044,13 @@
     "Дестини Удоджи удалил публикации из соцсетей на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»",
     "Бегать меньше, ускоряться чаще: удивительный парадокс «Ливерпуля» Андони Ираолы",
     "«Ман Сити» выступил против решения клубов АПЛ финансово помочь лиге, если спонсоры «горожан» подадут в суд из-за дела о финансовых нарушениях (The Athletic)",
-    "Рафинья после 2:1 с «Сити»: «Холанд поздравил меня и посоветовал продолжать в том же духе. Он сказал, что следит за мной еще с выступлений в Англии»"
+    "Рафинья после 2:1 с «Сити»: «Холанд поздравил меня и посоветовал продолжать в том же духе. Он сказал, что следит за мной еще с выступлений в Англии»",
+    "Рафинья с голом – лучший игрок матча «Барсы» против «Ман Сити» с 7.8 по Индексу ГОЛа. У Холанда 7.3, худшие – Энцо и О`Райли с 6.1",
+    "Тибо Куртуа: «В Англии тратят безумные суммы на трансферы, в Испании очень строго следят за финансами. Это мешает клубам развиваться, нужно сокращать разрыв»",
+    "Пирс Морган: «Ман Сити» проиграет апелляцию. Готов поспорить на 10 000 фунтов на благотворительность»",
+    "У «ПСЖ» самый глубокий состав среди 10 топ-клубов Европы по версии ESPN. «Реал» – 2-й, «Барселона» – 4-я, «Сити» – 6-й, «МЮ» – 10-й",
+    "Рафинья хотел бы играть с Холандом: «Было бы просто потрясающе. Он один из лучших нападающих и игроков в мире – не только в этом сезоне»",
+    "Возможный вылет «МЮ» не повлияет на планы по строительству стадиона: «Арена – это катализатор регенерации района. Речь идет о 15 000 новых домов, об университетах, о возможностях для торговли»"
   ],
   "daily": {
     "2026-12-08": [
@@ -1516,6 +1547,10 @@
       {
         "short": "Rafinya Xoland bilan suhbati haqida gapirdi",
         "link": "https://t.me/premliga_uz/507"
+      },
+      {
+        "short": "Rafinya «Barsa» — «Siti» uchrashuvida eng yaxshi…",
+        "link": "https://t.me/premliga_uz/508"
       }
     ]
   },
