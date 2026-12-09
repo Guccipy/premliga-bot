@@ -867,14 +867,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Gari Nevill «Arsenal» Chempionlar ligasini yutishi uchun kerak bo‘lgan «Liverpul»ning ikki futbolchisini aytdi",
-      "short": "Nevill «Arsenal»ga YeChL uchun o‘yinchilar aytdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill «Arsenal»ga Chempionlar ligasida g‘olib chiqish uchun hujumda ikki yuqori saviyali futbolchi yetishmayapti deb hisoblaydi. Ekspert misol tariqasida Bredli Barkolya va Aleksander Isak nomlarini tilga oldi. U Mikel Arteta jamoasining himoyasi, darvozaboni va yarimhimoyasini yuqori baholadi, ammo hujumda portlovchi va kutilmagan forvardlar kamligini aytdi.\n\nNevillning fikricha, Barkolya, Isak va Bukayo Saka uchligi «Arsenal» hujumini ancha xavfliroq qilgan bo‘lardi. Shuningdek, u Xulian Alvaresni ideal markaziy hujumchi deb atadi. Kay Xaverts va Viktor Dyoekereshni yaxshi ikkinchi va uchinchi forvardlar deb hisoblasa-da, jamoaga kuchliroq birinchi raqamli hujumchi zarurligini ta'kidladi.",
-      "image": "https://britball.net/_nw/151/01676159.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/gari_nevill_nazval_dvukh_igrokov_liverpulja_s_kotorymi_arsenal_vyigral_by_ligu_chempionov/2026-12-09-15182"
-    },
-    {
       "title": "🔄 «Chelsi» Aleks Skott transferi uchun Valentin Barkoni qurbon qilishga tayyor",
       "short": "«Chelsi» Skott uchun Barkoni berishi mumkin",
       "body": "«Chelsi» «Bornmut» yarimhimoyachisi Aleks Skottni sotib olish bitimida Valentin Barkodan foydalanishi mumkin. Jurnalist Saymon Fillips ma'lumotiga ko‘ra, klublar o‘rtasidagi muzokaralar ilgarilagan, futbolchi bilan shaxsiy shartnoma shartlari esa kelishib bo‘lingan.\n\n22 yoshli argentinalik yarimhimoyachi London jamoasida kuchli raqobatga duch keldi va APLda bor-yo‘g‘i 125 daqiqa o‘ynadi. «Bornmut» Skott uchun bonuslar bilan birga taxminan 100 million funt olmoqchi. Barkoning bitimga qo‘shilishi «Chelsi»ga mablag‘ni tejash imkonini berishi mumkin.",
@@ -1519,6 +1511,10 @@
       {
         "short": "Djerrard «Liverpul» juftligini ajratishni aytdi",
         "link": "https://t.me/premliga_uz/500"
+      },
+      {
+        "short": "Nevill «Arsenal»ga YeChL uchun o‘yinchilar aytdi",
+        "link": "https://t.me/premliga_uz/501"
       }
     ]
   },
