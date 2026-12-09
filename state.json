@@ -861,14 +861,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
-      "short": "«MYu» ketma-ket 17 o‘yinda gol o‘tkazdi",
-      "body": "«Manchester Yunayted» Chempionlar ligasining umumiy bosqich 6-turida Maurisio Pochettino boshchiligida «RB Leypsig» bilan 1:1 hisobida durang o‘ynab, ketma-ket 17-o‘yinda o‘z darvozasidan gol olib chiqdi. Mankunianliklar 10-sentyabrdan beri quruq o‘yin o‘tkaza olmayapti — o‘shanda ular «Sabah»ni 4:0 hisobida mag‘lub etishgandi.\n\nKetma-ket 17 ta o‘yinda gol o‘tkazib yuborish — «Yunayted»ning 1963/64-yilgi mavsumdan berigi eng yomon antirekordidir.\n\nO‘sha mavsumda klub oktyabrdan fevralgacha bo‘lgan davrda ketma-ket 22 ta o‘yinda gol o‘tkazib yuborgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/321/1/share/282a9c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463211-myu-propustil-v-17-matchax-podryad-eto-xudshaya-seriya-kluba-s-sezona-.html"
-    },
-    {
       "title": "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»",
       "short": "Shvartser Mourinyuning sovg‘asi haqida gapirdi",
       "body": "«Chelsi»ning sobiq darvozaboni Mark Shvartser Joze Mourinyu bilan birga ishlagan davrlarini yodga oldi.\n\n«Men 2015-yilda Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Mourinyu menga kubokning nusxasini sovg‘a qilgan edi. Joze shunday inson. O‘rtada o‘zaro hurmat bo‘lsa, u siz uchun har qanday narsaga tayyor. 40 yoshda «Chelsi»ga kelib, shunday jamoaga tushish aqlbovar qilmas edi», — dedi Shvartser.\n\nShvartserning ta'kidlashicha, Mourinyu xatolarni ochiq ko‘rsatgan va tanqidni qabul qilib, uni tuzatadigan va olg‘a intiladigan futbolchilarni juda qadrlagan.",
@@ -1457,6 +1449,10 @@
       {
         "short": "Kurtua «Man Siti» ishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/489"
+      },
+      {
+        "short": "«MYu» ketma-ket 17 o‘yinda gol o‘tkazdi",
+        "link": "https://t.me/premliga_uz/490"
       }
     ]
   },
