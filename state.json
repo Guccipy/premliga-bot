@@ -844,16 +844,7 @@
     "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
     "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi"
   ],
-  "queue": [
-    {
-      "title": "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi",
-      "short": "Safonov PSJning taktikasi haqida gapirdi",
-      "body": "PSJ darvozaboni Matvey Safonov «Aston Villa» bilan durangdan (1:1) so‘ng parijliklarning taktik tajribalari haqida gapirdi.\n\nFutbolchilarning pozitsiya almashgani vaziyatni qiyinlashtirgan-qiyinlashtirmagani so‘ralganda, u shunday dedi: «Biz bu o‘yinga tayyorlangan edik va nima qilish kerakligini bilardik. Bosim o‘tkazishga va to‘pni nazorat qilishga uringanimiz ko‘ringan bo‘lsa kerak, ammo bugun boshqa o‘yinlarga nisbatan biroz qiyinroq bo‘ldi. Raqib juda yaxshi o‘ynab, bizga ma'lum muammolar tug‘dirdi».\n\nDarvozabon joriy mavsumda PSJ safida barcha turnirlarda 22 ta uchrashuv o‘tkazgan.",
-      "image": "https://img.championat.com/s/1200x630/news/big/e/v/safonov-vyskazalsya-ob-eksperimentalnoj-taktike-pszh-v-matche-lch-s-aston-villoj_1796782111949659435.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732514-safonov-vyskazalsya-ob-eksperimentalnoj-taktike-pszh-v-matche-s-lch-aston-villoj.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796809918.952734,
   "recent_originals": [
     "Джефф Безос входит в число владельцев «Ливерпуля»: сделка на £2 млрд одобрена",
@@ -1366,6 +1357,10 @@
       {
         "short": "Safonov bahsli vaziyat va jarohati haqida gapirdi",
         "link": "https://t.me/premliga_uz/472"
+      },
+      {
+        "short": "Safonov PSJning taktikasi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/473"
       }
     ]
   },
