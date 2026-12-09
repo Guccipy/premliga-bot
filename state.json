@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
-      "short": "Bellingem «Arsenal» ustidan g‘alaba haqida",
-      "body": "«Real» yarimhimoyachisi Jud Bellingem Chempionlar ligasida «Arsenal» mag‘lub etilgan (4:2) o‘yindan so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. U aprel oyidagi mag‘lubiyat va Deklan Raysning urgan jarima zarbalari butun hafta davomida ko‘z oldidan ketmaganini tan oldi.\n\nBellingemning so‘zlariga ko‘ra, jamoa boshqalar qatorida o‘sha mag‘lubiyat uchun qasos olishni ham juda xohlagan. U «Real» har doim sovringa da'vogar deb hisoblanishini, ammo so‘nggi yillardagi natijalardan so‘ng jamoada baribir nimandir isbotlash ishtiyoqi kuchli ekanini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/422/6/share/0ceb2d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464226-bellingem-posle-42-s-arsenalom-shtrafnye-rajsa-stoyali-pered-glazami-v.html"
-    },
-    {
       "title": "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
       "short": "Iraola «Portu»dan uchralgan mag‘lubiyat haqida",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola Chempionlar ligasida «Portu»dan uchralgan 1:2 hisobidagi mag‘lubiyatga munosabat bildirdi. U jamoasi 80 daqiqa davomida ajoyib o‘yin ko‘rsatganini va uchrashuvni to‘liq nazorat qilganini aytdi.\n\nIraolaning ta'kidlashicha, hatto durang hisobi ham o‘yin mantig‘iga to‘g‘ri kelmas edi, mag‘lubiyat esa mutlaqo adolatsiz bo‘ldi. Shuningdek, u Florian Virtz va Barkolyaning o‘yinini alohida e'tirof etib, oldinda top-8 likka kirish uchun muhim o‘yinlar kutayotganini va endi diqqatni «Lids»ga qarshi uchrashuvga qaratish lozimligini qo‘shimcha qildi.",
@@ -1413,6 +1405,10 @@
       {
         "short": "Mourinyu «Arsenal» ustidan g‘alaba haqida gapirdi",
         "link": "https://t.me/premliga_uz/540"
+      },
+      {
+        "short": "Bellingem «Arsenal» ustidan g‘alaba haqida",
+        "link": "https://t.me/premliga_uz/541"
       }
     ]
   },
