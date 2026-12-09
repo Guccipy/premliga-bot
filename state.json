@@ -883,14 +883,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Xolandni «Barsa»da ko‘rishni xohlamayman — ular ushbu usiz ham dunyoning eng yaxshilaridan biri. Agar u «Lids»ga o‘tsa, bu futbolga bo‘lgan ishonchimni qaytarardi». Boshlovchi Stelling Erling haqida",
-      "short": "Stelling Xolandning kelajagi haqida gapirdi",
-      "body": "Teleboshlovchi Djeff Stelling «Manchester Siti» moliyaviy qoidabuzarliklar uchun jazolangan taqdirda Erling Xolandning jamoadan ketish ehtimolini muhokama qildi. U norvegiyalik to‘purarning «Barselona»ga o‘tishiga qarshi ekanini bildirdi.\n\n«Barsa» bu mavsumda La Ligada 62 ta, Chempionlar ligasida 18 ta gol urdi, ularga Xoland kerak emas. «Arsenal» va «Tottenxem»ga markaziy hujumchi zarur. Ammo u bolaligida maktabga borgan «Lids»ga o‘tsa, ajoyib voqea bo‘lardi», — dedi Stelling. U shuningdek hazillashib, Xoland hozir Kalvert-Lyuinni tarkibdan siqib chiqara olishiga ishonch bildirmadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/372/3/share/85a7ef_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463723-ne-xochu-videt-xolanda-v-barse-oni-i-tak-odni-iz-luchshix-v-mire-esli-.html"
-    },
-    {
       "title": "🗣 Roten «PSJ» haqida: «Due va Xvichaning jarohatlaridan so‘ng ular YeChL favoritligini yo‘qotdi. Hujumda hech kim mas'uliyatni o‘ziga olmadi. Dembele o‘sishi kerak, barcha munosabatini o‘zgartirishi lozim»",
       "short": "Roten «PSJ»ning YeChLdagi imkoniyatlarini baholadi",
       "body": "«PSJ»ning sobiq yarimhimoyachisi Jerom Roten Chempionlar ligasidagi «Aston Villa» bilan durangdan (1:1) so‘ng parijliklar o‘yinini tanqid qildi. Uning fikricha, Due va Xvicha Kvaratsxeliya jarohat olganidan keyin jamoa turnir favoriti bo‘lmay qoldi.\n\n«Kvara va Due o‘yinlarni ko‘p bor qutqargandi. Kecha maydonga tushgan hujumchilardan hech kim o‘yinni o‘z zimmasiga olmadi, hatto «Oltin to‘p» sohibi Usmon Dembele ham. Ikki yetakchi yo‘qligida aynan u o‘sishi kerak. Futbolchilar o‘z-o‘zini tanqid qilishi va munosabatini o‘zgartirishi shart», — dedi Roten.",
@@ -1319,6 +1311,10 @@
       {
         "short": "Dunyoning eng qimmat U23 futbolchilari reytingi",
         "link": "https://t.me/premliga_uz/519"
+      },
+      {
+        "short": "Stelling Xolandning kelajagi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/520"
       }
     ]
   },
