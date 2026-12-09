@@ -891,16 +891,7 @@
     "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
     "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi"
   ],
-  "queue": [
-    {
-      "title": "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi",
-      "short": "Arsenal oʻz darvozasidan 4 gol oʻtkazdi",
-      "body": "«Arsenal» uch yildan beri ilk marotaba bir uchrashuvda o‘z darvozasidan 4 ta to‘p o‘tkazib yubordi. Mikel Arteta shogirdlari Chempionlar ligasi doirasidagi «Real»ga qarshi kechayotgan uy uchrashuvining birinchi bo‘limidayoq 4 ta gol o‘tkazdi.\n\nSo‘nggi bor «kanonirlar» bir o‘yinda 4 ta golni 2023-yilning aprel oyida o‘tkazib yuborishgandi. O‘shanda «Manchester Siti» APL doirasidagi bahsda «Arsenal»ni 4:1 hisobida mag‘lub etgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/409/8/share/31ac2a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464098-arsenal-propustil-4-gola-za-match-vpervye-s-2023-goda.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796854655.5895586,
   "recent_originals": [
     "Фабрегас об Артете: «Он пришел в «Арсенал» в сложный момент, получил необходимое время и построил молодую команду. Они наконец-то выигрывают трофеи – ради этого все и затевалось»",
@@ -1349,6 +1340,10 @@
       {
         "short": "Dyokeresh YeChLda ketma-ket gol urmoqda",
         "link": "https://t.me/premliga_uz/530"
+      },
+      {
+        "short": "Arsenal oʻz darvozasidan 4 gol oʻtkazdi",
+        "link": "https://t.me/premliga_uz/531"
       }
     ]
   },
