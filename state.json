@@ -867,14 +867,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 «Chelsi» Aleks Skott transferi uchun Valentin Barkoni qurbon qilishga tayyor",
-      "short": "«Chelsi» Skott uchun Barkoni berishi mumkin",
-      "body": "«Chelsi» «Bornmut» yarimhimoyachisi Aleks Skottni sotib olish bitimida Valentin Barkodan foydalanishi mumkin. Jurnalist Saymon Fillips ma'lumotiga ko‘ra, klublar o‘rtasidagi muzokaralar ilgarilagan, futbolchi bilan shaxsiy shartnoma shartlari esa kelishib bo‘lingan.\n\n22 yoshli argentinalik yarimhimoyachi London jamoasida kuchli raqobatga duch keldi va APLda bor-yo‘g‘i 125 daqiqa o‘ynadi. «Bornmut» Skott uchun bonuslar bilan birga taxminan 100 million funt olmoqchi. Barkoning bitimga qo‘shilishi «Chelsi»ga mablag‘ni tejash imkonini berishi mumkin.",
-      "image": "https://britball.net/_nw/151/21226424.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_gotov_pozhertvovat_valentinom_barko_radi_transfera_aleksa_skotta/2026-12-09-15185"
-    },
-    {
       "title": "😡 Bu dabdala va uyatli: Dion Dablin «Manchestr Yunayted»ning tanazzulidan g‘azabda",
       "short": "Dablin «MYu»ning natijalarini tanqid qildi",
       "body": "«Manchestr Yunayted»ning sobiq hujumchisi Dion Dablin jamoa natijalariga bo‘lgan talablar pasayib ketganidan narazi bo‘ldi. Uning fikricha, hozirgi inqirozli vaziyatda ham Maurisio Pochettino futbolchilar oldiga Premyer-liganing kuchli sakkiztaligiga kirish vazifasini qo‘yishi shart.\n\n«Koventri» ustidan qozonilgan g‘alabadan (3:1) so‘ng «MYu» 19-o‘rinda bormoqda. Dablin TEAMtalk’ga bergan intervyusida 17-o‘rinni egallash tamoman qabul qilib bo‘lmas natija ekanini ta'kidladi. U, shuningdek, Bruno Fernandesning maydondagi e'tirozlari jamoadoshlariga salbiy ta'sir ko‘rsatayotganini, ammo uni sotish yangi muammolarni keltirib chiqarishini aytdi.",
@@ -1515,6 +1507,10 @@
       {
         "short": "Nevill «Arsenal»ga YeChL uchun o‘yinchilar aytdi",
         "link": "https://t.me/premliga_uz/501"
+      },
+      {
+        "short": "«Chelsi» Skott uchun Barkoni berishi mumkin",
+        "link": "https://t.me/premliga_uz/502"
       }
     ]
   },
