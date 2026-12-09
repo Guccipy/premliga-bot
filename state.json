@@ -865,14 +865,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Hakam «Brentford» bilan o‘yinda (0:4) «MYu» darvozasiga penalti belgilamay adashgan, KMI qaror chiqardi. Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi",
-      "short": "KMI MYuga qarshi penalti borligini tasdiqladi",
-      "body": "APLning Asosiy vaziyatlar bo‘yicha komissiyasi (KMI) chempionatning 12-turidan o‘rin olgan «Brentford» va «Manchester Yunayted» (4:0) uchrashividagi hakamlik qarorini ko‘rib chiqdi.\n\nUchrashuvning 61-daqiqasida 2:0 hisobi paytida Kevin Shade Leni Yoro bilan to‘qnashuvdan so‘ng yiqilgan edi. KMI a'zolari bir ovozdan bu vaziyatda 11 metrlik jarima zarbasi belgilanishi hamda Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi degan xulosaga kelishdi. Bosh hakam Robert Djons fol ko‘rmagan, VAR esa uni monitor oldiga chaqirmagan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/325/4/share/a1e2d4_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463254-sudya-oshibsya-ne-naznachiv-penalti-v-vorota-myu-v-matche-s-brentfordo.html"
-    },
-    {
       "title": "📜 Tiago Silva Shotlandiya assotsiatsiyasi orqali A kategoriyasidagi murabbiylik litsenziyasini qo‘lga kiritdi: «Katta maqsadlarim va rivojlanishga bo‘lgan kuchli xohishim bor»",
       "short": "Tiago Silva murabbiylik litsenziyasini oldi",
       "body": "«Fluminense» himoyachisi Tiago Silva UYeFAning A kategoriyasidagi murabbiylik litsenziyasiga ega bo‘ldi. Braziliyalik futbolchi ta'limni Shotlandiya futbol assotsiatsiyasida o‘tadi.\n\nSilva ijtimoiy tarmoqlarda ta'limni yakunlaganidan va litsenziya olganidan faxrlanishini yozdi. U oldinda uzoq yo‘l kutayotganini hamda futboldagi rivojlanish istagi va ulkan maqsadlari borligini ta'kidladi.",
@@ -1493,6 +1485,10 @@
       {
         "short": "Bruno tiqilinch sabab fanatlarga baqirdi",
         "link": "https://t.me/premliga_uz/496"
+      },
+      {
+        "short": "KMI MYuga qarshi penalti borligini tasdiqladi",
+        "link": "https://t.me/premliga_uz/497"
       }
     ]
   },
