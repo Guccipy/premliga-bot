@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Real» Vinisius asosiy tarkibda tushmagan barcha 7 ta o‘yinda g‘alaba qozondi",
-      "short": "Real Vinisiussiz 7 ta o‘yinda yutdi",
-      "body": "«Real» Vinisius Junior asosiy tarkibda maydonga tushmagan barcha uchrashuvlarda yuz foizlik natija ko‘rsatmoqda. Jamoa braziliyalik futbolchisiz boshlagan 7 ta o‘yinning barchasida g‘alaba qozondi.\n\nYeChL doirasidagi «Arsenal»ga qarshi bahsda (4:2) vinger zaxirada qoldi.\n\nBungacha u diskvalifikatsiya sabab La Liganing 4 ta o‘yinini («Sevilya» 4:1, «Barselona» 2:1, «Rasing» 3:0, «Valensiya» 3:0) o‘tkazib yuborgan, «Vilyarreal» (1:0) va «Selta» (2:1) bilan bahslarda esa zaxiradan maydonga tushgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/418/5/share/c83a88_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464185-real-vyigral-vse-4-matcha-bez-vinisiusa-v-starte.html"
-    },
-    {
       "title": "📉 «Arsenal» 6 ta o‘yindan beri g‘alaba qozonmayapti. Arteta jamoasida so‘nggi bir oyda mag‘lubiyat va 5 ta durang bor",
       "short": "Arsenal 6 o‘yindan beri yuta olmayapti",
       "body": "«Arsenal»ning g‘alabasiz seriyasi 6 ta uchrashuvga yetdi. Mikel Arteta shogirdlari o‘z maydonida kechgan YeChL bahsida «Real»ga 2:4 hisobida imkoniyatni boy berishdi.\n\nBungacha londonliklar ketma-ket 5 marta durang o‘ynashgandi: «Tottenxem» (1:1), «Brentford» (1:1), «Manchester Siti» (2:2), «Borussiya» (1:1) va «Nyukasl» (2:2). So‘nggi g‘alaba 7-noyabr kuni «Xall»ga qarshi o‘yinda (1:0) qo‘lga kiritilgan.\n\n13-dekabr kuni «Arsenal» «Bornmut» bilan kuch sinishadi.",
@@ -1405,6 +1397,10 @@
       {
         "short": "Morgan Mbappeni Ronalduga o‘xshatdi",
         "link": "https://t.me/premliga_uz/532"
+      },
+      {
+        "short": "Real Vinisiussiz 7 ta o‘yinda yutdi",
+        "link": "https://t.me/premliga_uz/533"
       }
     ]
   },
