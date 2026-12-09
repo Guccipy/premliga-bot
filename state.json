@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Liverpul» YeChLdagi 6 o‘yinda 4 g‘alaba fonida 2-mag‘lubiyatni qabul qilib oldi. Navbatda — «Inter»ga qarshi safar o‘yini",
-      "short": "Liverpul YeChLda 2-bor mag‘lub bo‘ldi",
-      "body": "«Liverpul» Chempionlar ligasi umumiy bosqichining 6-turida 80-daqiqagacha 1:0 hisobida oldinda borayotganiga qaramay, «Portu»ga 1:2 hisobida yutqazib qo‘ydi.\n\nBu Andoni Iraola jamoasi uchun joriy YeChL turniridagi ikkinchi mag‘lubiyat bo‘ldi. Bungacha mersisaydliklar faqat 4-noyabr kuni «Fenerbahche»ga imkoniyatni boy berishgan edi (2:3).\n\n19-yanvar kuni «Liverpul» YeChLning 7-turida mehmonda «Inter» mehmoni bo‘ladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/420/8/share/9906bd_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464208-u-liverpulya-2-e-porazhenie-pri-4-pobedax-v-6-matchax-lch-dalshe-vyezd.html"
-    },
-    {
       "title": "🛑 «Real» o‘z tarixida ilk bor «Arsenal»ni mag‘lub etdi — uchta mag‘lubiyat va bir durangdan so‘ng",
       "short": "Real tarixda ilk bor Arsenalni yutdi",
       "body": "«Real» o‘z tarixida birinchi marotaba «Arsenal» ustidan g‘alaba qozondi. Joze Mourinyu shogirdlari Chempionlar ligasi doirasida «Emireyts»da kechgan bahsda 4:2 hisobida zafar quchib, londonliklarga qarshi omadsiz seriyaga chek qo‘yishdi.\n\nBungacha o‘tkazilgan uchrashuvlarda «kanonirlar» madridliklar ustidan uch bor g‘alaba qozonishgan va bir marta durang qayd etilgandi. «Real» u o‘yinlarda bor-yo‘g‘i bitta gol urgan edi.",
@@ -1397,6 +1389,10 @@
       {
         "short": "Arsenal 6 o‘yindan beri yuta olmayapti",
         "link": "https://t.me/premliga_uz/534"
+      },
+      {
+        "short": "Liverpul YeChLda 2-bor mag‘lub bo‘ldi",
+        "link": "https://t.me/premliga_uz/535"
       }
     ]
   },
