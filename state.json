@@ -841,14 +841,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Joze Mourinyu «Manchester Siti» ishi bo‘yicha qarordan so‘ng APL medali haqida hazillashdi",
-      "short": "Mourinyu APL medali haqida hazillashdi",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu «Manchester Siti» moliyaviy qoidabuzarliklarda aybdor deb topilganidan so‘ng, 2017/18-yilgi mavsum chempionligi haqida fikr bildirdi.\n\n«Bernardu Silva bilan bu borada hatto hazilimiz ham bor. Agar chempionlik «MYu»ga berilsa, u o‘z medalini menga topshirishi mumkin. Kiyinish xonasida marosim o‘tkazamiz, u medalni menga topshiradi va hamma baxtli bo‘ladi», — dedi Mourinyu.\n\nBiroq murabbiy oradan yillar o‘tib beriladigan mukofot o‘sha mavsumda qilingan mehnatning qadr-qimmatini o‘zgartirmasligini qo‘shimcha qildi.",
-      "image": "https://britball.net/_nw/151/97641427.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zhoze_mourinju_poshutil_o_medali_apl_posle_verdikta_po_delu_manchester_siti/2026-12-09-15150"
-    },
-    {
       "title": "🔥 «Barselona» ketma-ket 9 ta o‘yinda g‘alaba qozondi — to‘plar nisbati 31:9",
       "short": "«Barselona»dan ketma-ket 9 ta g‘alaba",
       "body": "«Barselona» o‘zining ajoyib g‘alabali seriyasini davom ettirmoqda. Xansi Flik shogirdlari Chempionlar ligasida «Manchester Siti»ni 2:1 hisobida mag‘lubiyatga uchratdi.\n\nKataloniyaliklar barcha musobaqalarda ketma-ket to‘qqizta o‘yinda zafar quchdi va bu bahslarda umumiy 31:9 to‘plar nisbatini qayd etdi. Jamoa navbatdagi uchrashuvini 12-dekabr kuni La Ligada «Malaga»ga qarshi o‘tkazadi.",
@@ -1349,6 +1341,10 @@
       {
         "short": "Palmer va Rodjers mojarosi",
         "link": "https://t.me/premliga_uz/461"
+      },
+      {
+        "short": "Mourinyu APL medali haqida hazillashdi",
+        "link": "https://t.me/premliga_uz/462"
       }
     ]
   },
