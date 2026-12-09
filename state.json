@@ -856,14 +856,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Suness Fergyuson o‘rniga «MYu»ni boshqarishi mumkin edi: ««Reynjers» xo‘jayini 1989-yilda klubni sotib olmoqchi bo‘lgan va mening tayinlovimni muhokama qilgandi. «Liverpul»ga qarshi o‘yinda meni tasavvur qila olasizmi?»",
-      "short": "Suness 1989 yilda «MYu»ga kelishi mumkin edi",
-      "body": "«Liverpul»ning sobiq yarimhimoyachisi Grem Suness 1989-yilda ser Aleks Fergyuson o‘rniga «Manchester Yunayted» bosh murabbiyiga aylanishi mumkin bo‘lganini so‘zlab berdi.\n\nO‘sha davrda «Reynjers»ni boshqargan Sunessning aytishicha, Shotlandiya klubi egasi Devid Myurrey «MYu»ni sotib olmoqchi bo‘lgan. Ular tungi soat ikkida Myurreyning xonadonida uchrashib, Sunessning bosh murabbiy etib tayinlanishini muhokama qilishgan.\n\nBiroq ertalab Myurrey bir vaqtning o‘zida ikki Britaniya klubiga egalik qilish taqiqlangani bois «Reynjers»ni xavf ostiga qo‘ymaslik uchun bu kelishuvdan voz kechgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/315/0/share/c1c68e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463150-suness-mog-vozglavit-myu-vmesto-fergyusona-vladelecz-rejndzhers-v-1989.html"
-    },
-    {
       "title": "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»",
       "short": "Entso «Chelsi»ga qarshi o‘yin haqida",
       "body": "«Manchester Siti» yarimhimoyachisi Entso Fernandes «Chelsi» darvozasiga gol ursa, buni nishonlamasligini bildirdi. Entso 2023 yildan 2026 yilgacha London klubi safida to‘p surgan.\n\n«Shaharliklar» 12-dekabr kuni «Chelsi»ga qarshi maydonga tushadi, bahs Toshkent vaqti bilan 22:30 da boshlanadi.\n\n«Sobiq jamoadoshlarim bilan yana ko‘rishaman. Ishonchim komilki, ajoyib bahs bo‘ladi. Bu APLning markaziy o‘yinlaridan biri, shuning uchun undan zavq olishga va g‘alaba qozonishga intilaman. Gol ursam, hurmat yuzasidan nishonlamayman. Doimo hurmat ko‘rsatish lozim», — dedi Entso.",
@@ -1428,6 +1420,10 @@
       {
         "short": "Maunt «MYu»dagi eng yaxshi o‘yinini o‘tkazdi",
         "link": "https://t.me/premliga_uz/483"
+      },
+      {
+        "short": "Suness 1989 yilda «MYu»ga kelishi mumkin edi",
+        "link": "https://t.me/premliga_uz/484"
       }
     ]
   },
