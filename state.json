@@ -875,16 +875,7 @@
     "🗣 Ten Xagning sobiq yordamchisi Maklaren: «Keyn va Rays bizni keyingi darajaga olib chiqishi mumkin edi va ular mavjud edi. Xarri bilan barcha turnirlarda g‘olib chiqardik. «Juda qarigan, juda qimmat» — bizga shunday javob berishdi»",
     "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»"
   ],
-  "queue": [
-    {
-      "title": "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»",
-      "short": "De Ligt «MYu»dagi o‘sish haqida gapirdi",
-      "body": "«Manchester Yunayted» himoyachisi Matteys de Ligt jamoaning Maurisio Pochettino qo‘l ostidagi natijalari haqida fikr bildirdi. Argentinalik mutaxassis kelganidan beri mankunianliklar 3 ta mag‘lubiyat, 2 ta durang va 1 ta g‘alabaga erishdi.\n\n«Biz hali ham uning g‘oyalariga moslashyapmiz. U bu yerda atigi ikki yarim haftadan beri ishlamoqda, lekin hozirning o‘zida ba'zi jabhalarda o‘sayotganimizni ko‘rish mumkin. Bu juda ijobiy holat.\n\nAlbatta, u ham, biz ham sehrgar emasmiz. Tajribamdan bilamanki, sabr — har qanday ishda muvaffaqiyat kalitidir. Boshidanoq mo‘jizalar kutish kerak emas, lekin men aniq o‘sishni ko‘rmoqdaman», — dedi de Ligt.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/370/1/share/5642af_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463701-de-ligt-ob-myu-pochettino-i-my-ne-volshebniki-ne-stoit-srazu-zhdat-chu.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796845127.5148585,
   "recent_originals": [
     "«Арсенал» может купить полузащитника сборной Англии за € 90 млн",
@@ -1553,6 +1544,10 @@
       {
         "short": "Maklaren Keyn va Rays transferi haqida gapirdi",
         "link": "https://t.me/premliga_uz/512"
+      },
+      {
+        "short": "De Ligt «MYu»dagi o‘sish haqida gapirdi",
+        "link": "https://t.me/premliga_uz/513"
       }
     ]
   },
