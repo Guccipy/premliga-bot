@@ -893,14 +893,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Arsenal» — YeChL tarixida o‘z uyidagi o‘yinning 4-daqiqasidayoq 0:2 hisobida ortda qolgan ilk jamoa",
-      "short": "Arsenal YeChLda antirekord oʻrnatdi",
-      "body": "«Arsenal» Chempionlar ligasida noxush rekord muallifiga aylandi. Londonliklar o‘z maydonida «Real»ga qarshi kechayotgan uchrashuvning dastlabki 4 daqiqasidayoq o‘z darvozasidan ikkita to‘p olib chiqdi.\n\nUchrashuvning 2-daqiqasida Kilian Mbappe hisobni ochgan bo‘lsa, 4-daqiqada Yan Diomande «Arsenal» darvozasini ishg‘ol qildi. Chempionlar ligasi tarixida hali hech bir jamoa o‘z uyidagi o‘yinda 4-daqiqagayoq 0:2 hisobida yutqazib ko‘rmagan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/405/9/share/966ee5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464059-arsenal-pervaya-komanda-v-istorii-lch-ustupavshaya-02-doma-k-4-j-minut.html"
-    },
-    {
       "title": "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
       "short": "Dyokeresh YeChLda ketma-ket gol urmoqda",
       "body": "«Arsenal» hujumchisi Viktor Dyokeresh Chempionlar ligasi 6-turidan o‘rin olgan «Real»ga qarshi uchrashuvning 38-daqiqasida Deklan Raysning uzatmasidan so‘ng darvozani ishg‘ol qildi. Shvetsiyalik forvard yevrokuboklarning ketma-ket uchinchi o‘yinida gol urmoqda.\n\nU bundan avval «Dortmund» (1:1) va «Slaviya» (2:1) bilan o‘yinlarda ham ajralib turgan edi. Umuman olganda, Dyokeresh joriy mavsumda barcha musobaqalardagi 20 ta o‘yinda 4 ta gol urdi (biri Liga kubogida «Flitvud»ga).\n\nBiroq hujumchi APLning 11 ta o‘yinida biror marotaba ham raqiblar darvozasini ishg‘ol qila olgani yo‘q.",
@@ -1357,6 +1349,10 @@
       {
         "short": "Fabregas Betis bilan durang haqida gapirdi",
         "link": "https://t.me/premliga_uz/528"
+      },
+      {
+        "short": "Arsenal YeChLda antirekord oʻrnatdi",
+        "link": "https://t.me/premliga_uz/529"
       }
     ]
   },
