@@ -883,14 +883,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Roten «PSJ» haqida: «Due va Xvichaning jarohatlaridan so‘ng ular YeChL favoritligini yo‘qotdi. Hujumda hech kim mas'uliyatni o‘ziga olmadi. Dembele o‘sishi kerak, barcha munosabatini o‘zgartirishi lozim»",
-      "short": "Roten «PSJ»ning YeChLdagi imkoniyatlarini baholadi",
-      "body": "«PSJ»ning sobiq yarimhimoyachisi Jerom Roten Chempionlar ligasidagi «Aston Villa» bilan durangdan (1:1) so‘ng parijliklar o‘yinini tanqid qildi. Uning fikricha, Due va Xvicha Kvaratsxeliya jarohat olganidan keyin jamoa turnir favoriti bo‘lmay qoldi.\n\n«Kvara va Due o‘yinlarni ko‘p bor qutqargandi. Kecha maydonga tushgan hujumchilardan hech kim o‘yinni o‘z zimmasiga olmadi, hatto «Oltin to‘p» sohibi Usmon Dembele ham. Ikki yetakchi yo‘qligida aynan u o‘sishi kerak. Futbolchilar o‘z-o‘zini tanqid qilishi va munosabatini o‘zgartirishi shart», — dedi Roten.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/374/5/share/d60fba_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463745-roten-o-pszh-oni-perestali-byt-favoritami-lch-posle-travm-due-i-xvichi.html"
-    },
-    {
       "title": "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
       "short": "Kuinn g‘ayritabiiy hodisalar haqida gapirib berdi",
       "body": "«Nyukasl» va «Derbi Kaunti» sobiq hujumchisi Maykl Kuinn 1970-yillar oxirida ro‘y bergan g‘ayritabiiy voqeani esladi. U «Derbi»da o‘ynab yurganida eski viktorian uyida xona ijaraga olgan va u yerda qo‘rqinchli hodisaga duch kelgan.\n\nKuinnning aytishicha, xonada to‘satdan havo sovib ketgan, o‘zi esa falajlanib qolgandek harakatlana olmagan. So‘ng uning tepasida keksa ayol silueti paydo bo‘lgan. Shundan so‘ng u xonadan qochib chiqib, boshqa qaytib bormagan. Sobiq futbolchi hozir ham ba'zan uyquga ketayotganda yuzlarni ko‘rishini va g‘ayritabiiy olamga qiziqishini ta'kidladi.",
@@ -1315,6 +1307,10 @@
       {
         "short": "Stelling Xolandning kelajagi haqida gapirdi",
         "link": "https://t.me/premliga_uz/520"
+      },
+      {
+        "short": "Roten «PSJ»ning YeChLdagi imkoniyatlarini baholadi",
+        "link": "https://t.me/premliga_uz/521"
       }
     ]
   },
