@@ -846,14 +846,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
-      "short": "Flik YeChLda g‘alabalar bo‘yicha rekord o‘rnatdi",
-      "body": "«Manchester Siti»ga qarshi o‘yin Xansi Flik uchun Chempionlar ligasidagi 50-yubiley uchrashuv bo‘ldi. Germaniyalik mutaxassis boshchiligidagi «Barselona» umumiy bosqichning 6-turida «shaharliklar»ni 2:1 hisobida mag‘lub etdi.\n\nBu Flikning musobaqadagi 50-bahsi bo‘lib, u mazkur oraliqda 37 ta g‘alaba qozondi — bu Chempionlar ligasi tarixidagi eng yaxshi natijadir.\n\nReytingda ikkinchi o‘rinda Tomas Tuxel bormoqda, u dastlabki 50 ta bellashuvda 32 ta g‘alabaga erishgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/284/6/share/93126e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462846-flik-vyigral-37-iz-50-matchej-v-lch-eto-rekord-u-tuxelya-32-pobedy.html"
-    },
-    {
       "title": "🗣 Safonov «Villa» bilan 1:1 haqida: «Tomoshabinlar uchun qiziqarli o‘yin bo‘ldi. PSJ eng yaxshi o‘yinini ko‘rsatmadi, lekin durang biz uchun yaxshi natija»",
       "short": "Safonov «Aston Villa» bilan durang haqida",
       "body": "PSJ darvozaboni Matvey Safonov Chempionlar ligasi 6-turida «Aston Villa» bilan qayd etilgan durang (1:1) borasida fikr bildirdi.\n\n«O‘yin qiyin kechdi, lekin bu yerda o‘ynaganmiz va nima kutayotganini bilardik. Oxirigacha o‘z vaziyatimizni kutdik va unga ishondik. O‘yin ideal darajada chiqmadi: raqib yaxshi o‘ynadi, o‘zimiz ham eng yaxshi uchrashuvimizni o‘tkazmadik. Yakunda bugun uchun durang — bizga yaxshi natija», — dedi Safonov.\n\nU mehmonda olingan bir ochko jamoa uchun yomon natija emasligini ham aytib o‘tdi.",
@@ -1378,6 +1370,10 @@
       {
         "short": "Pochettino «Leypsig» bilan durang haqida",
         "link": "https://t.me/premliga_uz/469"
+      },
+      {
+        "short": "Flik YeChLda g‘alabalar bo‘yicha rekord o‘rnatdi",
+        "link": "https://t.me/premliga_uz/470"
       }
     ]
   },
