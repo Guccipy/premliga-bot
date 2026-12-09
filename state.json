@@ -846,14 +846,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Omadimiz keldi»: Luis Enrike PSJning «Aston Villa»ga qarshi o‘yinini tanqid qildi",
-      "short": "Luis Enrike «Aston Villa» bilan o‘yinni tanqid qildi",
-      "body": "PSJ bosh murabbiyi Luis Enrike Chempionlar ligasi 6-turida «Aston Villa» bilan durangdan (1:1) so‘ng jamoasining o‘yinidan norozi bo‘ldi. Parijliklar mag‘lubiyatdan so‘nggi daqiqalardagi gol evaziga qutulib qolishdi.\n\n«Bu juda qimmatli ochko, ammo bugun biz o‘z o‘yinimizni ko‘rsata olmadik. Raqib yuqori intensivlikda harakat qildi, bizning harakatlarimiz esa odatiy darajadan ancha uzoq bo‘ldi. Har bir hujumda shuncha xatoni ko‘rish juda og‘ir. Bugun omadimiz keldi», — dedi Enrike.\n\nShunga qaramay, u ochko olish muhim bo‘lganini va PSJ hanuz top-8 ligasida qolayotganini ta'kidladi.",
-      "image": "https://britball.net/_nw/151/42186227.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/nam_povezlo_luis_ehnrike_raskritikoval_igru_pszh_protiv_aston_villy/2026-12-09-15164"
-    },
-    {
       "title": "🗣 Pochettino «Leypsig» bilan 1:1 haqida: «Yaxshi o‘yin. «MYu» yuta olmagani achinarli. Barcha holatlarga qaramay, jamoa juda yaxshi kurashdi»",
       "short": "Pochettino «Leypsig» bilan durang haqida",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Chempionlar ligasi umumiy bosqichi 6-turida «RB Leypsig» bilan durang (1:1) haqida fikr bildirdi.\n\n«Bu yaxshi o‘yin bo‘ldi. G‘alaba qozona olmaganimiz achinarli. Barcha sharoitlarni hisobga olsak, yaxshi natija ko‘rsatdik. Vaziyatlarga qaramay jamoa ajoyib kurashdi va maydonda yaxlit kuch bo‘la oldi», — dedi mutaxassis.\n\nPochettino, shuningdek, jamoaga kelganidan beri 3 haftadan kamroq vaqt ichida 6 ta bahsda maydonga tushishganini va taqvim nihoyatda tig‘iz ekanini aytib, asosiy maqsad pley-offga yo‘l olish ekanini ta'kidladi.",
@@ -1386,6 +1378,10 @@
       {
         "short": "Leoni asosiy jamoaga qaytishga yaqin",
         "link": "https://t.me/premliga_uz/467"
+      },
+      {
+        "short": "Luis Enrike «Aston Villa» bilan o‘yinni tanqid qildi",
+        "link": "https://t.me/premliga_uz/468"
       }
     ]
   },
