@@ -893,14 +893,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Fabregas «Betis» bilan 0:0 haqida: «YeChL darajasi yuqori, «Komo» ajoyib o‘yin o‘tkazdi. Futbolchilarim bilan faxrlanaman»",
-      "short": "Fabregas Betis bilan durang haqida gapirdi",
-      "body": "«Komo» bosh murabbiyi Sesk Fabregas Chempionlar ligasining 6-turida «Betis» bilan qayd etilgan durang (0:0) haqida fikr bildirdi. U o‘z jamoasining harakatlaridan va ko‘rsatgan xarakteridan mamnun ekanini ta'kidladi.\n\n«Biz kuchli raqibga qarshi xarakter ko‘rsatib, jamoaviy tarzda himoyalandik va hujum qildik. «Arsenal» va «Chelsi»da o‘ynagan paytlarimda ham Ispaniya jamoalariga qarshi ko‘p o‘ynaganman, u yerda daraja doimo yuqori bo‘lgan. Barcha futbolchilarim bilan faxrlanaman», — dedi Fabregas.\n\n«Komo» ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti va gol urolmayapti.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/400/9/share/4082bb_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464009-fabregas-pro-00-s-betisom-uroven-lch-vysok-komo-provel-otlichnyj-match.html"
-    },
-    {
       "title": "📉 «Arsenal» — YeChL tarixida o‘z uyidagi o‘yinning 4-daqiqasidayoq 0:2 hisobida ortda qolgan ilk jamoa",
       "short": "Arsenal YeChLda antirekord oʻrnatdi",
       "body": "«Arsenal» Chempionlar ligasida noxush rekord muallifiga aylandi. Londonliklar o‘z maydonida «Real»ga qarshi kechayotgan uchrashuvning dastlabki 4 daqiqasidayoq o‘z darvozasidan ikkita to‘p olib chiqdi.\n\nUchrashuvning 2-daqiqasida Kilian Mbappe hisobni ochgan bo‘lsa, 4-daqiqada Yan Diomande «Arsenal» darvozasini ishg‘ol qildi. Chempionlar ligasi tarixida hali hech bir jamoa o‘z uyidagi o‘yinda 4-daqiqagayoq 0:2 hisobida yutqazib ko‘rmagan edi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Mourinyu Realda 200-oʻyinini oʻtkazmoqda",
         "link": "https://t.me/premliga_uz/527"
+      },
+      {
+        "short": "Fabregas Betis bilan durang haqida gapirdi",
+        "link": "https://t.me/premliga_uz/528"
       }
     ]
   },
