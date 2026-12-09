@@ -839,16 +839,7 @@
     "📊 «Man Siti» «Barselona»ga qarshi 7 o‘yindan 6 tasida mag‘lub bo‘ldi",
     "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida",
-      "short": "Le Parisien Safonov haqida",
-      "body": "Le Parisien nashri Chempionlar ligasi 6-turidan o‘rin olgan «Aston Villa»ga qarshi bahsda (1:1) «PSJ» darvozaboni Matvey Safonovning o‘yiniga yuqori baho berdi.\n\n«Safonov: 7,5. U ajoyib o‘yin o‘tkazdi! Goreskaning yaqin burchakka yo‘llagan zarbasidan to‘p o‘tkazib yuborganiga qaramay, bir qator muhim seyvlarni amalga oshirdi. Uning sa'y-harakatlari evaziga «PSJ» g‘alabaga ishonishda davom etdi», — deb yozdi nashr. Darvozabon bahsni to‘liq o‘tkazib, bitta gol o‘tkazdi va oltita qutqaruv namoyish etdi.",
-      "image": "https://img.championat.com/s/1200x630/news/big/q/r/blagodarya-emu-pszh-prodolzhal-verit-v-uspeh-le-parisien-o-safonove-v-igre-lch_1796778931175345845.jpg",
-      "source": "Championat.com",
-      "url": "https://www.championat.com/football/news-6732496-blagodarya-emu-pszh-prodolzhal-verit-v-uspeh-le-parisien-o-safonove-v-igre-lch.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796807239.9645145,
   "recent_originals": [
     "Венсан Компани хочет возродить карьеру Фила Фодена в «Баварии»",
@@ -1333,6 +1324,10 @@
       {
         "short": "«Siti» «Barsa»ga 7 o‘yindan 6 tasida yutqazdi",
         "link": "https://t.me/premliga_uz/465"
+      },
+      {
+        "short": "Le Parisien Safonov haqida",
+        "link": "https://t.me/premliga_uz/466"
       }
     ]
   },
