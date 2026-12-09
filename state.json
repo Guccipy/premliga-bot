@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mourinyu «Arsenal» bilan 4:2 haqida: «Ajoyib o‘yin, shogirdlarim haqida salbiy hech narsa deya olmayman, juda mamnunman. «Real» ilk bor pley-off raundida o‘ynamaydi va 1-o‘rinni egallashi mumkin»",
-      "short": "Mourinyu «Arsenal» ustidan g‘alaba haqida gapirdi",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu Chempionlar ligasining 6-turida «Arsenal» ustidan qozonilgan 4:2 hisobidagi g‘alaba haqida fikr bildirdi. U uchrashuv ajoyib o‘tganini va o‘z futbolchilari haqida hech qanday salbiy gap ayta olmasligini ta'kidladi.\n\nMourinyuning ta'kidlashicha, «Real» «Arsenal» himoyasidagi bo‘sh hududlardan unumli foydalangan va o‘yinni juda aqlli boshqargan. Shuningdek, u o‘zining 200-o‘yinini o‘tkazganini, jamoa 18 ochko to‘plab, o‘z tarixida ilk bor o‘tish pley-off raundida o‘ynamasdan to‘g‘ridan-to‘g‘ri keyingi bosqichga chiqqanini va hatto 1-o‘rinni egallashi mumkinligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/422/5/share/642b3f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464225-mourinyu-o-42-s-arsenalom-neveroyatnyj-match-ne-mogu-skazat-nichego-ne.html"
-    },
-    {
       "title": "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
       "short": "Bellingem «Arsenal» ustidan g‘alaba haqida",
       "body": "«Real» yarimhimoyachisi Jud Bellingem Chempionlar ligasida «Arsenal» mag‘lub etilgan (4:2) o‘yindan so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. U aprel oyidagi mag‘lubiyat va Deklan Raysning urgan jarima zarbalari butun hafta davomida ko‘z oldidan ketmaganini tan oldi.\n\nBellingemning so‘zlariga ko‘ra, jamoa boshqalar qatorida o‘sha mag‘lubiyat uchun qasos olishni ham juda xohlagan. U «Real» har doim sovringa da'vogar deb hisoblanishini, ammo so‘nggi yillardagi natijalardan so‘ng jamoada baribir nimandir isbotlash ishtiyoqi kuchli ekanini ta'kidladi.",
@@ -1417,6 +1409,10 @@
       {
         "short": "Duayt York e'tirozlar «MYu»ga foyda berganini aytdi",
         "link": "https://t.me/premliga_uz/539"
+      },
+      {
+        "short": "Mourinyu «Arsenal» ustidan g‘alaba haqida gapirdi",
+        "link": "https://t.me/premliga_uz/540"
       }
     ]
   },
