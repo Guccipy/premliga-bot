@@ -893,14 +893,6 @@
   ],
   "queue": [
     {
-      "title": "👔 Mourinyu «Real» boshqaruvida 200-rasmiy o‘yinini o‘tkazmoqda",
-      "short": "Mourinyu Realda 200-oʻyinini oʻtkazmoqda",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu uchun Chempionlar ligasining 6-turidan o‘rin olgan «Arsenal»ga qarshi uchrashuv alohida ahamiyat kasb etmoqda. Bu u uchun madridliklar murabbiyi sifatidagi 200-rasmiy o‘yindir.\n\nPortugaliyalik mutaxassis joriy mavsum boshlanishidan oldin ikkinchi bor «qirollik klubi» ruliga o‘tirgandi. U ilgari 2010-yildan 2013-yilgacha ham «Real»ni boshqargan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/394/2/share/1a6826_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117463942-u-mourinyu-200-j-oficzialnyj-match-vo-glave-reala-s-arsenalom-v-lch.html"
-    },
-    {
       "title": "🗣 Fabregas «Betis» bilan 0:0 haqida: «YeChL darajasi yuqori, «Komo» ajoyib o‘yin o‘tkazdi. Futbolchilarim bilan faxrlanaman»",
       "short": "Fabregas Betis bilan durang haqida gapirdi",
       "body": "«Komo» bosh murabbiyi Sesk Fabregas Chempionlar ligasining 6-turida «Betis» bilan qayd etilgan durang (0:0) haqida fikr bildirdi. U o‘z jamoasining harakatlaridan va ko‘rsatgan xarakteridan mamnun ekanini ta'kidladi.\n\n«Biz kuchli raqibga qarshi xarakter ko‘rsatib, jamoaviy tarzda himoyalandik va hujum qildik. «Arsenal» va «Chelsi»da o‘ynagan paytlarimda ham Ispaniya jamoalariga qarshi ko‘p o‘ynaganman, u yerda daraja doimo yuqori bo‘lgan. Barcha futbolchilarim bilan faxrlanaman», — dedi Fabregas.\n\n«Komo» ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti va gol urolmayapti.",
@@ -1365,6 +1357,10 @@
       {
         "short": "Mbappe Messining rekordini yangiladi",
         "link": "https://t.me/premliga_uz/526"
+      },
+      {
+        "short": "Mourinyu Realda 200-oʻyinini oʻtkazmoqda",
+        "link": "https://t.me/premliga_uz/527"
       }
     ]
   },
