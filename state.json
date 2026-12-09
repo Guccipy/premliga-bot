@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🛑 «Real» o‘z tarixida ilk bor «Arsenal»ni mag‘lub etdi — uchta mag‘lubiyat va bir durangdan so‘ng",
-      "short": "Real tarixda ilk bor Arsenalni yutdi",
-      "body": "«Real» o‘z tarixida birinchi marotaba «Arsenal» ustidan g‘alaba qozondi. Joze Mourinyu shogirdlari Chempionlar ligasi doirasida «Emireyts»da kechgan bahsda 4:2 hisobida zafar quchib, londonliklarga qarshi omadsiz seriyaga chek qo‘yishdi.\n\nBungacha o‘tkazilgan uchrashuvlarda «kanonirlar» madridliklar ustidan uch bor g‘alaba qozonishgan va bir marta durang qayd etilgandi. «Real» u o‘yinlarda bor-yo‘g‘i bitta gol urgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/421/0/share/06df67_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464210-real-vpervye-obygral-arsenal-posle-trex-porazhenij-i-nichej.html"
-    },
-    {
       "title": "❌ APL klublarida YeChL 6-turida birorta ham g‘alaba yo‘q. «Arsenal», «Man Siti» va «Liverpul» yutqazdi, «MYu» hamda «Aston Villa» durang o‘ynadi",
       "short": "APL klublari YeChL 6-turida yuta olmadi",
       "body": "Angliya Premyer-ligasi jamoalarining hech biriga Chempionlar ligasi umumiy bosqichining 6-turida g‘alaba qozonish nasib etmadi.\n\n«Arsenal» «Real»ga (2:4), «Liverpul» esa «Portu»ga (1:2) imkoniyatni boy berdi. Seshanba kuni «Manchester Siti» «Barselona»ga yutqazgan edi (1:2), «Manchester Yunayted» «RB Leypsig» bilan (1:1), «Aston Villa» esa «PSJ» bilan durang o‘ynadi (1:1).\n\n6 tur yakunlariga ko‘ra, «Liverpul» musobaqa jadvalining top-8 ligasiga kirgan yagona APL klubi bo‘lib turibdi.",
@@ -1393,6 +1385,10 @@
       {
         "short": "Liverpul YeChLda 2-bor mag‘lub bo‘ldi",
         "link": "https://t.me/premliga_uz/535"
+      },
+      {
+        "short": "Real tarixda ilk bor Arsenalni yutdi",
+        "link": "https://t.me/premliga_uz/536"
       }
     ]
   },
