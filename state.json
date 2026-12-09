@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14874,
-      14875,
-      14876,
       14877,
       14878,
       14879,
@@ -300,7 +297,10 @@
       15183,
       15184,
       15185,
-      15186
+      15186,
+      15187,
+      15188,
+      15189
     ],
     "sportsru": [
       1117451981,
@@ -784,7 +784,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Liverpul» Daniel Svensson transferiga qiziqish bildirmoqda",
     "🗣 «MYu» xavfli hududda, ammo uning hujumi APL peshqadaminikidan qo‘rqinchliroq: Pol Merson sababini tushuntirdi",
     "⚠️ O‘xshamagan penalti, kulgi va muxlislar g‘azabi: Uesli Fofana «Chelsi»da boshqa o‘ynamasligi mumkin",
     "🏆 Runi Avstraliya djunglisida tirik qolish bo‘yicha realiti-shou g‘olibi bo‘ldi",
@@ -863,14 +862,12 @@
     "🗣 Gari Nevill «Arsenal» Chempionlar ligasini yutishi uchun kerak bo‘lgan «Liverpul»ning ikki futbolchisini aytdi",
     "🔄 «Chelsi» Aleks Skott transferi uchun Valentin Barkoni qurbon qilishga tayyor",
     "😡 Bu dabdala va uyatli: Dion Dablin «Manchestr Yunayted»ning tanazzulidan g‘azabda",
-    "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»"
+    "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»",
+    "📊 Kamroq yugurib, ko‘proq tezlashish: Andoni Iraola «Liverpul»ining hayratlanarli paradoksi"
   ],
   "queue": [],
-  "gemini_next": 1796825903.9117732,
+  "gemini_next": 1796830632.7448845,
   "recent_originals": [
-    "Диогу Далот стал лучшим защитником АПЛ по количеству созданных моментов с игры",
-    "Пирс Морган: «Я презираю не «Ман Сити», а жуликов, которые своими постыдными действиями разрушили репутацию клуба»",
-    "Мареска не сможет покинуть «Ман Сити» в случае наложения санкций на клуб — The Telegraph",
     "Эмилиано Мартинес: в «Астон Вилле» предлагали больше денег, но я отказался",
     "АПЛ объявила восемь претендентов на звание лучшего игрока 14-го тура",
     "«Арсенал» повторил антирекорд 1998 года: тогда клуб упустил чемпионство",
@@ -1017,7 +1014,10 @@
     "«Челси» готов пожертвовать Валентином Барко ради трансфера Алекса Скотта",
     "Это ужасно и позорно: Дион Даблин возмущён падением «Манчестер Юнайтед»",
     "Эриксен завершил карьеру в 34 года: «Это исключительно мое решение, я здоров и чувствую себя хорошо. Мне кажется правильным начать новую главу в жизни»",
-    "Артета о Моуринью перед игрой с «Реалом»: «Один из величайших тренеров в истории. Жозе умеет находить с людьми общий язык, он всего добился своим трудом»"
+    "Артета о Моуринью перед игрой с «Реалом»: «Один из величайших тренеров в истории. Жозе умеет находить с людьми общий язык, он всего добился своим трудом»",
+    "«Ноттингем Форест» готов предложить £20 млн за недовольного вратаря «Ливерпуля»",
+    "Дестини Удоджи удалил публикации из соцсетей на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»",
+    "Бегать меньше, ускоряться чаще: удивительный парадокс «Ливерпуля» Андони Ираолы"
   ],
   "daily": {
     "2026-12-08": [
@@ -1502,6 +1502,10 @@
       {
         "short": "Eriksen 34 yoshida faoliyatini yakunladi",
         "link": "https://t.me/premliga_uz/504"
+      },
+      {
+        "short": "«Liverpul»ning APLdagi hayratlanarli paradoksi",
+        "link": "https://t.me/premliga_uz/505"
       }
     ]
   },
