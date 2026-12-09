@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Arsenal» 6 ta o‘yindan beri g‘alaba qozonmayapti. Arteta jamoasida so‘nggi bir oyda mag‘lubiyat va 5 ta durang bor",
-      "short": "Arsenal 6 o‘yindan beri yuta olmayapti",
-      "body": "«Arsenal»ning g‘alabasiz seriyasi 6 ta uchrashuvga yetdi. Mikel Arteta shogirdlari o‘z maydonida kechgan YeChL bahsida «Real»ga 2:4 hisobida imkoniyatni boy berishdi.\n\nBungacha londonliklar ketma-ket 5 marta durang o‘ynashgandi: «Tottenxem» (1:1), «Brentford» (1:1), «Manchester Siti» (2:2), «Borussiya» (1:1) va «Nyukasl» (2:2). So‘nggi g‘alaba 7-noyabr kuni «Xall»ga qarshi o‘yinda (1:0) qo‘lga kiritilgan.\n\n13-dekabr kuni «Arsenal» «Bornmut» bilan kuch sinishadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/420/4/share/f5a486_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464204-arsenal-ne-vyigryvaet-6-matchej-porazhenie-i-5-nichix.html"
-    },
-    {
       "title": "📉 «Liverpul» YeChLdagi 6 o‘yinda 4 g‘alaba fonida 2-mag‘lubiyatni qabul qilib oldi. Navbatda — «Inter»ga qarshi safar o‘yini",
       "short": "Liverpul YeChLda 2-bor mag‘lub bo‘ldi",
       "body": "«Liverpul» Chempionlar ligasi umumiy bosqichining 6-turida 80-daqiqagacha 1:0 hisobida oldinda borayotganiga qaramay, «Portu»ga 1:2 hisobida yutqazib qo‘ydi.\n\nBu Andoni Iraola jamoasi uchun joriy YeChL turniridagi ikkinchi mag‘lubiyat bo‘ldi. Bungacha mersisaydliklar faqat 4-noyabr kuni «Fenerbahche»ga imkoniyatni boy berishgan edi (2:3).\n\n19-yanvar kuni «Liverpul» YeChLning 7-turida mehmonda «Inter» mehmoni bo‘ladi.",
@@ -1401,6 +1393,10 @@
       {
         "short": "Real Vinisiussiz 7 ta o‘yinda yutdi",
         "link": "https://t.me/premliga_uz/533"
+      },
+      {
+        "short": "Arsenal 6 o‘yindan beri yuta olmayapti",
+        "link": "https://t.me/premliga_uz/534"
       }
     ]
   },
