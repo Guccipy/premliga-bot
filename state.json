@@ -841,14 +841,6 @@
   ],
   "queue": [
     {
-      "title": "🔥 «Barselona» ketma-ket 9 ta o‘yinda g‘alaba qozondi — to‘plar nisbati 31:9",
-      "short": "«Barselona»dan ketma-ket 9 ta g‘alaba",
-      "body": "«Barselona» o‘zining ajoyib g‘alabali seriyasini davom ettirmoqda. Xansi Flik shogirdlari Chempionlar ligasida «Manchester Siti»ni 2:1 hisobida mag‘lubiyatga uchratdi.\n\nKataloniyaliklar barcha musobaqalarda ketma-ket to‘qqizta o‘yinda zafar quchdi va bu bahslarda umumiy 31:9 to‘plar nisbatini qayd etdi. Jamoa navbatdagi uchrashuvini 12-dekabr kuni La Ligada «Malaga»ga qarshi o‘tkazadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/283/0/share/37b41b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117462830-barselona-vyigrala-9-matchej-podryad-s-obshhim-schetom-319.html"
-    },
-    {
       "title": "⚡️ Rafinyada so‘nggi 4 o‘yinda 7 ta gol — bugun «Siti» darvozasiga gol urdi. «Barsa» forvardi mavsumdagi 20 o‘yinda 26 ta gol urdi",
       "short": "Rafinya 4 o‘yinda 7 ta gol urdi",
       "body": "«Barselona» vingeri Rafinya ketma-ket to‘rtta o‘yinda gol urishga muvaffaq bo‘ldi. Braziliyalik hujumchi Chempionlar ligasining 6-turida «Manchester Siti»ga qarshi bahsda (2:1) jamoasining g‘alaba to‘pini kiritdi.\n\nBungacha u «Deportivo»ga qarshi xet-trik, «Atletiko» bilan o‘yinda bir gol va «Selta»ga qarshi bahsda dubl qayd etgan edi. Joriy mavsumda Rafinya «Barselona» safida 20 ta o‘yinda maydonga tushib, 26 ta gol urishga erishdi. Shulardan 5 tasi Chempionlar ligasi hisobiga to‘g‘ri keladi.",
@@ -1345,6 +1337,10 @@
       {
         "short": "Mourinyu APL medali haqida hazillashdi",
         "link": "https://t.me/premliga_uz/462"
+      },
+      {
+        "short": "«Barselona»dan ketma-ket 9 ta g‘alaba",
+        "link": "https://t.me/premliga_uz/463"
       }
     ]
   },
