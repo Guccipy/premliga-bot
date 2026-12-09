@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      14860,
-      14861,
-      14862,
-      14863,
       14864,
       14865,
       14866,
@@ -300,7 +296,11 @@
       15170,
       15172,
       15165,
-      15171
+      15171,
+      15154,
+      15173,
+      15174,
+      15175
     ],
     "sportsru": [
       1117451981,
@@ -562,7 +562,11 @@
       1117463164,
       1117463191,
       1117463211,
-      1117463240
+      1117463240,
+      1117463250,
+      1117463254,
+      1117463257,
+      1117463267
     ],
     "championat": [
       6718334,
@@ -778,13 +782,6 @@
     ]
   },
   "recent_titles": [
-    "⛔️ «Bornmut» yanvarda Djunior Krupini sotishni rad etdi",
-    "🗣 Fabregas Arteta haqida: «U «Arsenal»ga murakkab davrda keldi, kerakli vaqtga ega bo‘ldi va yosh jamoa qurdi. Ular nihoyat sovrinlar yutishmoqda — barchasi shuning uchun boshlangan edi»",
-    "🎯 «Milan» murabbiyi Amorim «Manchester Yunayted» sardorini sotib olmoqchi — Konur",
-    "🎯 «Arsenal» hujumni kuchaytirish uchun asosiy transfer niyatini belgilab oldi",
-    "🎯 «Everton» «Chelsi»ning sobiq hujumchisini sotib olishga umid qilmoqda",
-    "🚨 Angliya terma jamoasi darvozaboni Pikford yo‘l harakati qoidalarini buzgani uchun 90 ming funt jarimaga tortildi",
-    "🎯 «Everton» Flako Lopes uchun kurashga qo‘shildi",
     "🗣 Luis Enrike Ibragim Mbayening nima uchun PSJdan «Aston Villa»ga o‘tganini tushuntirdi",
     "🗣 Merino JChdagi shon-shuhrat, og‘ir jarohat va «Arsenal»da zaxirada qolayotgani haqida gapirdi",
     "⚡️ Lionel Messining Djeyms Milnerni tiz cho‘ktirgan va Pep Gvardiolani boshini ushlashga majbur qilgan finti",
@@ -857,19 +854,67 @@
     "🎮 Garnacho GTA VI o‘yinini oxirigacha o‘tib bo‘lganini ko‘rsatdi — buning uchun taxminan 50 soat kerak. «Aston Villa» vingeri 31-oktyabrdan beri maydonga tushgani yo‘q",
     "🗣 Kurtua «Man Siti» ishi haqida: «Ular maydonda halol g‘alaba qozonishgan, ammo direktorlar tomonidan firibgarlik bo‘lgan bo‘lsa, oqibatlari bo‘lishi kerak»",
     "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
-    "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»"
+    "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»",
+    "🗣 Rafinya «Barselona» Erling Xolandni qanday zararsizlantirganini aytib berdi",
+    "🪄 Florian Virtz o‘z sehrini qaytarmoqda: Djibril Sisse nemis futbolchisining o‘sishini baholadi va uni Filippe Koutinyoga qiyosladi",
+    "📊 Erling Xoland Chempionlar ligasidagi sermahsullik bo‘yicha Krishtianu Ronaldu va Lionel Messidan o‘zib ketmoqda",
+    "😤 Bruno «Leypsig» bilan o‘yindan so‘ng «MYu» fanatlariga baqirdi — u tiqilinchda yosh ishqiboz turtib yuborilganini ko‘rib qoldi",
+    "⚖️ Hakam «Brentford» bilan o‘yinda (0:4) «MYu» darvozasiga penalti belgilamay adashgan, KMI qaror chiqardi. Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi",
+    "📜 Tiago Silva Shotlandiya assotsiatsiyasi orqali A kategoriyasidagi murabbiylik litsenziyasini qo‘lga kiritdi: «Katta maqsadlarim va rivojlanishga bo‘lgan kuchli xohishim bor»",
+    "🗣 Mikel Arteta: «YeChL finalidagi mag‘lubiyat menga qattiq ta'sir qildi. Penaltilar seriyasida yutqazish — bitmaydigan jarohat. Uni faqat g‘alaba bilan davolash mumkin»"
   ],
-  "queue": [],
-  "gemini_next": 1796820101.0531955,
+  "queue": [
+    {
+      "title": "🪄 Florian Virtz o‘z sehrini qaytarmoqda: Djibril Sisse nemis futbolchisining o‘sishini baholadi va uni Filippe Koutinyoga qiyosladi",
+      "short": "Sisse Virtzning o'sishini baholadi",
+      "body": "«Liverpul»ning sobiq hujumchisi Djibril Sisse Florian Virtzning Andoni Iraola qo‘l ostida o‘zgarib borayotganiga tan berdi. U nemis futbolchisini Filippe Koutinyoga o‘xshatdi va uning Premyer-ligada mavsumning eng yaxshi o‘yinchisi bo‘lishga qodirligini aytdi.\n\n116 mln funtga sotib olingan Virtz noyabr oyida chempionatning 4 ta o‘yinida 2 ta gol urdi va 3 ta golli uzatmani amalga oshirdi. Sisse Virtzning o‘yin ko‘rish qobiliyati va gol urish mahoratini alohida ta'kidlab, u o‘zining eng yaxshi formasiga qaytayotganini bildirdi.",
+      "image": "https://britball.net/_nw/151/57064104.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/florian_virc_vozvrashhaet_svoju_magiju_dzhibril_sisse_ocenil_progress_nemca_i_sravnil_ego_s_filippe_koutino/2026-12-09-15174"
+    },
+    {
+      "title": "📊 Erling Xoland Chempionlar ligasidagi sermahsullik bo‘yicha Krishtianu Ronaldu va Lionel Messidan o‘zib ketmoqda",
+      "short": "Xoland YeChLda Ronaldu va Messidan o'zib ketdi",
+      "body": "«Manchester Siti» inqirozga uchrayotganiga qaramay, Erling Xoland Chempionlar ligasida ajoyib sermahsullik namoyish etishda davom etmoqda. «Barselona» darvozasiga urilgan gol norvegiyalik forvard uchun musobaqadagi 63-o‘yinda 63-gol bo‘ldi.\n\nXolandning har bir o‘yindagi o‘rtacha gollar soni 1,00 ga teng. Bu ko‘rsatkich bo‘yicha u musobaqa tarixidagi eng yaxshi to‘purarlar Lionel Messi (163 ta o‘yinda 129 ta gol, 0,79) va Krishtianu Ronaldudan (183 ta o‘yinda 140 ta gol, 0,77) sezilarli darajada ustunlik qilmoqda.",
+      "image": "https://britball.net/_nw/151/07682108.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehrling_kholand_prevoskhodit_krishtianu_ronaldu_i_lionelja_messi_po_rezultativnosti_v_lige_chempionov/2026-12-09-15175"
+    },
+    {
+      "title": "😤 Bruno «Leypsig» bilan o‘yindan so‘ng «MYu» fanatlariga baqirdi — u tiqilinchda yosh ishqiboz turtib yuborilganini ko‘rib qoldi",
+      "short": "Bruno tiqilinch sabab fanatlarga baqirdi",
+      "body": "«Manchester Yunayted» sardori Bruno Fernandes «Leypsig»ga qarshi o‘yindan so‘ng o‘z jamoasi ishqibozlariga g‘azabini bildirdi. U tiqilinch vaqtida yosh futbol ishqibozi turtib yuborilganiga guvoh bo‘lgan.\n\nPortugaliyalik yarimhimoyachi olomon ichidagi bunday harakatdan norozi bo‘lib, fanatlarni tartibga chaqirgan va bolaga nisbatan e'tiborliroq bo‘lishni talab qilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/325/0/share/1b86ac_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463250-brunu-nakrichal-na-fanatov-myu-posle-matcha-s-lejpczigom-uvidel-kak-v-.html"
+    },
+    {
+      "title": "⚖️ Hakam «Brentford» bilan o‘yinda (0:4) «MYu» darvozasiga penalti belgilamay adashgan, KMI qaror chiqardi. Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi",
+      "short": "KMI MYuga qarshi penalti borligini tasdiqladi",
+      "body": "APLning Asosiy vaziyatlar bo‘yicha komissiyasi (KMI) chempionatning 12-turidan o‘rin olgan «Brentford» va «Manchester Yunayted» (4:0) uchrashividagi hakamlik qarorini ko‘rib chiqdi.\n\nUchrashuvning 61-daqiqasida 2:0 hisobi paytida Kevin Shade Leni Yoro bilan to‘qnashuvdan so‘ng yiqilgan edi. KMI a'zolari bir ovozdan bu vaziyatda 11 metrlik jarima zarbasi belgilanishi hamda Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi degan xulosaga kelishdi. Bosh hakam Robert Djons fol ko‘rmagan, VAR esa uni monitor oldiga chaqirmagan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/325/4/share/a1e2d4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463254-sudya-oshibsya-ne-naznachiv-penalti-v-vorota-myu-v-matche-s-brentfordo.html"
+    },
+    {
+      "title": "📜 Tiago Silva Shotlandiya assotsiatsiyasi orqali A kategoriyasidagi murabbiylik litsenziyasini qo‘lga kiritdi: «Katta maqsadlarim va rivojlanishga bo‘lgan kuchli xohishim bor»",
+      "short": "Tiago Silva murabbiylik litsenziyasini oldi",
+      "body": "«Fluminense» himoyachisi Tiago Silva UYeFAning A kategoriyasidagi murabbiylik litsenziyasiga ega bo‘ldi. Braziliyalik futbolchi ta'limni Shotlandiya futbol assotsiatsiyasida o‘tadi.\n\nSilva ijtimoiy tarmoqlarda ta'limni yakunlaganidan va litsenziya olganidan faxrlanishini yozdi. U oldinda uzoq yo‘l kutayotganini hamda futboldagi rivojlanish istagi va ulkan maqsadlari borligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/325/7/share/2280f6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463257-tiago-silva-poluchil-trenerskuyu-liczenziyu-kategorii-a-u-menya-bolshi.html"
+    },
+    {
+      "title": "🗣 Mikel Arteta: «YeChL finalidagi mag‘lubiyat menga qattiq ta'sir qildi. Penaltilar seriyasida yutqazish — bitmaydigan jarohat. Uni faqat g‘alaba bilan davolash mumkin»",
+      "short": "Arteta YeChL finalidagi mag'lubiyat haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta o‘tgan mavsumdagi Chempionlar ligasi finalida PSJdan uchralgan mag‘lubiyat (1:1, penaltilar bo‘yicha 3:4) haqida gapirdi.\n\nU ushbu mag‘lubiyat o‘ziga juda og‘ir ta'sir qilganini va jamoa qilgan barcha mehnatlaridan so‘ng penaltilar seriyasida yutqazish bitmaydigan jarohat bo‘lib qolganini ta'kidladi. Artetanining so‘zlariga ko‘ra, bu yarani faqat turnirda g‘alaba qozonish orqali davolash mumkin va jamoa buning uchun bor imkoniyatini ishga soladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/326/7/share/ba7a3b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117463267-mikel-arteta-porazhenie-v-finale-lch-silno-menya-zadelo-proigrat-po-pe.html"
+    }
+  ],
+  "gemini_next": 1796823097.4631906,
   "recent_originals": [
-    "Пети не советует Пасу идти в «МЮ»: «Это будет лотереей, большим риском для карьеры. Это уже не тот клуб, что прежде. «Юнайтед» и «Челси» хотят заполучить любого блеснувшего игрока – а нужно видение»",
-    "Артета — о ничьей с «Тоттенхэмом»: мы не рады этому очку",
-    "Артета объяснил замены Эдегора и Хаверца в матче с «Тоттенхэмом»",
-    "Артета — о голах со стандартов: больше моментов, чем в прошлом сезоне, но забиваем меньше",
-    "«Ливерпуль» - «Порту»: Андони Ираола попытается реабилитироваться после разгрома от «Челси»",
-    "Из победителей Лиги Европы в запасные ПСЖ: Люка Динь не намерен сдаваться",
-    "«Лидсу» придётся побить трансферный рекорд шотландского футбола ради колумбийского нападающего",
-    "Сорвавшийся трансфер в «Манчестер Сити» и конфликт с Килианом Мбаппе: Неймар раскрыл подробности ухода из ПСЖ",
     "«Челси» сыграет с «МЮ» в 3-м раунде Кубке Англии, «Ливерпуль» – с «Ноттингемом», «Арсенал» – с «Брэдфордом», «Ман Сити» – с «Эксетером»",
     "Холанд — о ничьей «Манчестер Сити» с «Брентфордом»: обидная осечка в концовке",
     "Почеттино — о разговоре с фанатом у базы «МЮ»: мы достаточно смелы",
@@ -1011,7 +1056,15 @@
     "Гарначо показал, что прошел GTA VI – для этого нужно около 50 часов. Вингер «Астон Виллы» не выходил на поле с 31 октября",
     "Куртуа о деле «Ман Сити»: «Они честно побеждали на поле, но если было мошенничество со стороны директоров, то должны быть последствия»",
     "«МЮ» пропустил в 17 матчах подряд – это худшая серия клуба с сезона-1963/64",
-    "Экс-вратарь «Челси» Шварцер о Моуринью: «Я не получил медаль за победу в Кубке лиги, но Жозе подарил мне копию трофея. Он готов сделать что угодно, если уважение взаимно»"
+    "Экс-вратарь «Челси» Шварцер о Моуринью: «Я не получил медаль за победу в Кубке лиги, но Жозе подарил мне копию трофея. Он готов сделать что угодно, если уважение взаимно»",
+    "«Бавария» опережает английские клубы в борьбе за Мартина Батурину",
+    "Рафинья рассказал, как «Барселоне» удалось нейтрализовать Эрлинга Холанда",
+    "Флориан Вирц возвращает свою магию: Джибриль Сиссе оценил прогресс немца и сравнил его с Филиппе Коутиньо",
+    "Эрлинг Холанд превосходит Криштиану Роналду и Лионеля Месси по результативности в Лиге чемпионов",
+    "Бруну накричал на фанатов «МЮ» после матча с «Лейпцигом» – увидел, как в давке толкнули юного болельщика 😤",
+    "Судья ошибся, не назначив пенальти в ворота «МЮ» в матче с «Брентфордом» (0:4), решила KMI. Йоро следовало показать вторую желтую",
+    "Тиаго Силва получил тренерскую лицензию категории А через Шотландскую ассоциацию: «У меня большие амбиции и еще большее желание продолжать развиваться»",
+    "Микель Артета: «Поражение в финале ЛЧ сильно меня задело. Проиграть по пенальти после того, что мы сделали – рана, которая не заживает. Залечить ее можно только победой»"
   ],
   "daily": {
     "2026-12-08": [
@@ -1448,6 +1501,10 @@
       {
         "short": "Shvartser Mourinyuning sovg‘asi haqida gapirdi",
         "link": "https://t.me/premliga_uz/491"
+      },
+      {
+        "short": "Rafinya Xolandni zararsizlantirish haqida",
+        "link": "https://t.me/premliga_uz/492"
       }
     ]
   },
