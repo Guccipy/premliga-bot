@@ -1,18 +1,6 @@
 {
   "seen": {
     "britball": [
-      14836,
-      14837,
-      14838,
-      14839,
-      14840,
-      14841,
-      14842,
-      14843,
-      14844,
-      14845,
-      14846,
-      14847,
       14848,
       14849,
       14850,
@@ -300,7 +288,19 @@
       15148,
       15149,
       15150,
-      15151
+      15151,
+      15142,
+      15152,
+      15153,
+      15155,
+      15156,
+      15157,
+      15158,
+      15159,
+      15160,
+      15161,
+      15162,
+      15164
     ],
     "sportsru": [
       1117451981,
@@ -548,7 +548,10 @@
       1117462828,
       1117462830,
       1117462832,
-      1117462834
+      1117462834,
+      1117462841,
+      1117462846,
+      1117462850
     ],
     "championat": [
       6718334,
@@ -754,17 +757,12 @@
       6732486,
       6732492,
       6732496,
-      6732498
+      6732498,
+      6732510,
+      6732514
     ]
   },
   "recent_titles": [
-    "🗣 «Manchestr Siti»ga amalga oshmagan transfer va Mbappe bilan konflikt: Neymar PSJdan ketgani tafsilotlarini oshkor qildi",
-    "🏆 FA Kubogining 3-raundida «Chelsi» «MYu» bilan, «Liverpul» «Nottingem» bilan, «Arsenal» «Bredford» bilan, «Man Siti» «Ekseter» bilan o‘ynaydi",
-    "🗣 Xoland «Manchestr Siti»ning «Brentford» bilan durangi haqida: So‘nggi daqiqalardagi alamli ochko yo‘qotilishi",
-    "🏆 Spercyanning «Al-Ahli»si va «Flamengo» — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi klubi sovriniga nomzodlar qatorida",
-    "🗣 Mark Gexi 115 ta ayblov bo‘yicha qarordan so‘ng «Manchestr Siti»ga o‘tganidan afsuslanmayotganini aytdi",
-    "📊 VAR xatolari bo‘lmaganida «Chelsi» APLda to‘rtta pog‘onaga yuqorilagan bo‘lardi",
-    "📊 Diogu Dalot ochiq o‘yindan vaziyatlar yaratish bo‘yicha APLning eng yaxshi himoyachisiga aylandi",
     "👔 Sanksiyalar qo‘llanilgan taqdirda ham Mareska «Man Siti»ni tark eta olmaydi — The Telegraph",
     "🗣 Emiliano Martines: ««Aston Villa»da ko‘proq pul taklif qilishgan edi, lekin rad etdim»",
     "🏅 APL 14-turining eng yaxshi futbolchisi unvoniga sakkiz nomzodni e'lon qildi",
@@ -837,19 +835,67 @@
     "🔥 «Barselona» ketma-ket 9 ta o‘yinda g‘alaba qozondi — to‘plar nisbati 31:9",
     "⚡️ Rafinyada so‘nggi 4 o‘yinda 7 ta gol — bugun «Siti» darvozasiga gol urdi. «Barsa» forvardi mavsumdagi 20 o‘yinda 26 ta gol urdi",
     "📊 «Man Siti» «Barselona»ga qarshi 7 o‘yindan 6 tasida mag‘lub bo‘ldi",
-    "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida"
+    "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida",
+    "🔙 Jovanni Leoni «Liverpul»ning asosiy jamoasiga qaytishga tobora yaqinlashmoqda",
+    "🗣 «Omadimiz keldi»: Luis Enrike PSJning «Aston Villa»ga qarshi o‘yinini tanqid qildi",
+    "🗣 Pochettino «Leypsig» bilan 1:1 haqida: «Yaxshi o‘yin. «MYu» yuta olmagani achinarli. Barcha holatlarga qaramay, jamoa juda yaxshi kurashdi»",
+    "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
+    "🗣 Safonov «Villa» bilan 1:1 haqida: «Tomoshabinlar uchun qiziqarli o‘yin bo‘ldi. PSJ eng yaxshi o‘yinini ko‘rsatmadi, lekin durang biz uchun yaxshi natija»",
+    "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
+    "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796807239.9645145,
+  "queue": [
+    {
+      "title": "🗣 «Omadimiz keldi»: Luis Enrike PSJning «Aston Villa»ga qarshi o‘yinini tanqid qildi",
+      "short": "Luis Enrike «Aston Villa» bilan o‘yinni tanqid qildi",
+      "body": "PSJ bosh murabbiyi Luis Enrike Chempionlar ligasi 6-turida «Aston Villa» bilan durangdan (1:1) so‘ng jamoasining o‘yinidan norozi bo‘ldi. Parijliklar mag‘lubiyatdan so‘nggi daqiqalardagi gol evaziga qutulib qolishdi.\n\n«Bu juda qimmatli ochko, ammo bugun biz o‘z o‘yinimizni ko‘rsata olmadik. Raqib yuqori intensivlikda harakat qildi, bizning harakatlarimiz esa odatiy darajadan ancha uzoq bo‘ldi. Har bir hujumda shuncha xatoni ko‘rish juda og‘ir. Bugun omadimiz keldi», — dedi Enrike.\n\nShunga qaramay, u ochko olish muhim bo‘lganini va PSJ hanuz top-8 ligasida qolayotganini ta'kidladi.",
+      "image": "https://britball.net/_nw/151/42186227.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nam_povezlo_luis_ehnrike_raskritikoval_igru_pszh_protiv_aston_villy/2026-12-09-15164"
+    },
+    {
+      "title": "🗣 Pochettino «Leypsig» bilan 1:1 haqida: «Yaxshi o‘yin. «MYu» yuta olmagani achinarli. Barcha holatlarga qaramay, jamoa juda yaxshi kurashdi»",
+      "short": "Pochettino «Leypsig» bilan durang haqida",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Chempionlar ligasi umumiy bosqichi 6-turida «RB Leypsig» bilan durang (1:1) haqida fikr bildirdi.\n\n«Bu yaxshi o‘yin bo‘ldi. G‘alaba qozona olmaganimiz achinarli. Barcha sharoitlarni hisobga olsak, yaxshi natija ko‘rsatdik. Vaziyatlarga qaramay jamoa ajoyib kurashdi va maydonda yaxlit kuch bo‘la oldi», — dedi mutaxassis.\n\nPochettino, shuningdek, jamoaga kelganidan beri 3 haftadan kamroq vaqt ichida 6 ta bahsda maydonga tushishganini va taqvim nihoyatda tig‘iz ekanini aytib, asosiy maqsad pley-offga yo‘l olish ekanini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/284/1/share/0a6760_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462841-pochettino-ob-11-s-lejpczigom-xoroshaya-igra-zhal-chto-myu-ne-vyigral-.html"
+    },
+    {
+      "title": "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
+      "short": "Flik YeChLda g‘alabalar bo‘yicha rekord o‘rnatdi",
+      "body": "«Manchester Siti»ga qarshi o‘yin Xansi Flik uchun Chempionlar ligasidagi 50-yubiley uchrashuv bo‘ldi. Germaniyalik mutaxassis boshchiligidagi «Barselona» umumiy bosqichning 6-turida «shaharliklar»ni 2:1 hisobida mag‘lub etdi.\n\nBu Flikning musobaqadagi 50-bahsi bo‘lib, u mazkur oraliqda 37 ta g‘alaba qozondi — bu Chempionlar ligasi tarixidagi eng yaxshi natijadir.\n\nReytingda ikkinchi o‘rinda Tomas Tuxel bormoqda, u dastlabki 50 ta bellashuvda 32 ta g‘alabaga erishgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/284/6/share/93126e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462846-flik-vyigral-37-iz-50-matchej-v-lch-eto-rekord-u-tuxelya-32-pobedy.html"
+    },
+    {
+      "title": "🗣 Safonov «Villa» bilan 1:1 haqida: «Tomoshabinlar uchun qiziqarli o‘yin bo‘ldi. PSJ eng yaxshi o‘yinini ko‘rsatmadi, lekin durang biz uchun yaxshi natija»",
+      "short": "Safonov «Aston Villa» bilan durang haqida",
+      "body": "PSJ darvozaboni Matvey Safonov Chempionlar ligasi 6-turida «Aston Villa» bilan qayd etilgan durang (1:1) borasida fikr bildirdi.\n\n«O‘yin qiyin kechdi, lekin bu yerda o‘ynaganmiz va nima kutayotganini bilardik. Oxirigacha o‘z vaziyatimizni kutdik va unga ishondik. O‘yin ideal darajada chiqmadi: raqib yaxshi o‘ynadi, o‘zimiz ham eng yaxshi uchrashuvimizni o‘tkazmadik. Yakunda bugun uchun durang — bizga yaxshi natija», — dedi Safonov.\n\nU mehmonda olingan bir ochko jamoa uchun yomon natija emasligini ham aytib o‘tdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/285/0/share/cad28c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117462850-safonov-ob-11-s-villoj-dumayu-poluchilas-interesnaya-igra-dlya-zritele.html"
+    },
+    {
+      "title": "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
+      "short": "Safonov bahsli vaziyat va jarohati haqida gapirdi",
+      "body": "PSJ posboni Matvey Safonov Chempionlar ligasi umumiy bosqich 6-turida «Aston Villa» bilan kechgan mehmondagi durang (1:1) yakunida yuz bergan ehtimoliy qoidabuzarlik holatiga to‘xtaldi.\n\nBahs so‘ngida fol ishlatgani haqidagi savolga darvozabon shunday javob berdi: «Ishonchim komil emas, takroriy lavhani ko‘rishim kerak. Kichik jarohatim bor. O‘ylaymanki, keyingi o‘yinda boshqa qo‘lqoplardan foydalanaman».\n\nSafonov joriy mavsumda parijliklar safida barcha musobaqalarda 22 ta uchrashuv o‘tkazib, 21 ta to‘p o‘tkazib yubordi va 6 marta darvozasini daxlsiz saqlab qoldi.",
+      "image": "https://img.championat.com/s/1200x630/news/big/h/j/u-menya-nebolshoj-ushib-safonov-otvetil-na-vopros-o-vozmozhnom-fole-v-koncovke-matcha-lch_1796780958903882215.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732510-u-menya-nebolshoj-ushib-safonov-otvetil-na-vopros-o-vozmozhnom-fole-v-koncovke-matcha-lch.html"
+    },
+    {
+      "title": "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi",
+      "short": "Safonov PSJning taktikasi haqida gapirdi",
+      "body": "PSJ darvozaboni Matvey Safonov «Aston Villa» bilan durangdan (1:1) so‘ng parijliklarning taktik tajribalari haqida gapirdi.\n\nFutbolchilarning pozitsiya almashgani vaziyatni qiyinlashtirgan-qiyinlashtirmagani so‘ralganda, u shunday dedi: «Biz bu o‘yinga tayyorlangan edik va nima qilish kerakligini bilardik. Bosim o‘tkazishga va to‘pni nazorat qilishga uringanimiz ko‘ringan bo‘lsa kerak, ammo bugun boshqa o‘yinlarga nisbatan biroz qiyinroq bo‘ldi. Raqib juda yaxshi o‘ynab, bizga ma'lum muammolar tug‘dirdi».\n\nDarvozabon joriy mavsumda PSJ safida barcha turnirlarda 22 ta uchrashuv o‘tkazgan.",
+      "image": "https://img.championat.com/s/1200x630/news/big/e/v/safonov-vyskazalsya-ob-eksperimentalnoj-taktike-pszh-v-matche-lch-s-aston-villoj_1796782111949659435.jpg",
+      "source": "Championat.com",
+      "url": "https://www.championat.com/football/news-6732514-safonov-vyskazalsya-ob-eksperimentalnoj-taktike-pszh-v-matche-s-lch-aston-villoj.html"
+    }
+  ],
+  "gemini_next": 1796809918.952734,
   "recent_originals": [
-    "Венсан Компани хочет возродить карьеру Фила Фодена в «Баварии»",
-    "«Челси» готовит новый контракт для Эстевао? Фабрицио Романо прояснил ситуацию",
-    "Гари Линекер призвал Микеля Артету перестать сдерживать главный талант «Арсенала»",
-    "Два защитника, изменившие английский футбол: история рекорда Эндрю Робертсона и Трента Александера-Арнольда",
-    "Морган о «Ман Сити»: «Кучка хнычущих лжецов и мошенников, опозоривших британский футбол. Предлагаю прекратить лгать, признать содеянное и понести наказание»",
-    "«Ливерпулю» одобрили сделку с консорциумом Безоса. У FSG остается мажоритарная доля и операционный контроль над клубом",
-    "Инвесторы из Саудовской Аравии провели предварительные переговоры о покупке «МЮ». Глейзеры рассчитывают получить 8 млрд долларов (Бен Джейкобс)",
-    "Роналду – в шорт-листе премии лучшему игроку на Ближнем Востоке от Globe Soccer Awards. Сафонов и Куртуа претендуют на приз лучшему вратарю, Хвича и Кейн – на звание лучшего форварда",
     "Джефф Безос входит в число владельцев «Ливерпуля»: сделка на £2 млрд одобрена",
     "Ник Вольтемаде вновь обрёл себя после ухода из «Ньюкасла»",
     "«Ньюкасл» может воспользоваться разногласиями Франсишку Консейсау с «Ювентусом»",
@@ -991,7 +1037,15 @@
     "У Рафиньи 7 мячей в 4 последних матчах – сегодня гол в ворота с «Сити». Форвард «Барсы» забил 26 голов в 20 играх сезона за клуб",
     "«Ман Сити» проиграл «Барселоне» 6 из 7 матчей",
     "«Благодаря ему «ПСЖ» продолжал верить в успех». Le Parisien — о Сафонове в игре ЛЧ",
-    "«Оставили без поддержки». Footmercato назвал Сафонова лучшим в игре ЛЧ с «Астон Виллой»"
+    "«Оставили без поддержки». Footmercato назвал Сафонова лучшим в игре ЛЧ с «Астон Виллой»",
+    "Джованни Леони всё ближе к возвращению в первую команду «Ливерпуля»",
+    "«Надевайте футболки, шорты и бутсы»: Микель Артета призвал болельщиков «Арсенала» помочь победить «Реал»",
+    "«Нам повезло»: Луис Энрике раскритиковал игру ПСЖ против «Астон Виллы»",
+    "Почеттино об 1:1 с «Лейпцигом»: «Хорошая игра. Жаль, что «МЮ» не выиграл. Несмотря на все обстоятельства, команда сражалась очень хорошо»",
+    "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
+    "Сафонов об 1:1 с «Виллой»: «Получилась интересная игра для зрителей, думаю. «ПСЖ» провел не лучший матч, но ничья – хороший результат для нас»",
+    "«У меня небольшой ушиб». Сафонов ответил на вопрос о возможном фоле в концовке матча ЛЧ",
+    "Сафонов высказался об экспериментальной тактике «ПСЖ» в матче ЛЧ с «Астон Виллой»"
   ],
   "daily": {
     "2026-12-08": [
@@ -1328,6 +1382,10 @@
       {
         "short": "Le Parisien Safonov haqida",
         "link": "https://t.me/premliga_uz/466"
+      },
+      {
+        "short": "Leoni asosiy jamoaga qaytishga yaqin",
+        "link": "https://t.me/premliga_uz/467"
       }
     ]
   },
