@@ -865,14 +865,6 @@
   ],
   "queue": [
     {
-      "title": "🪄 Florian Virtz o‘z sehrini qaytarmoqda: Djibril Sisse nemis futbolchisining o‘sishini baholadi va uni Filippe Koutinyoga qiyosladi",
-      "short": "Sisse Virtzning o'sishini baholadi",
-      "body": "«Liverpul»ning sobiq hujumchisi Djibril Sisse Florian Virtzning Andoni Iraola qo‘l ostida o‘zgarib borayotganiga tan berdi. U nemis futbolchisini Filippe Koutinyoga o‘xshatdi va uning Premyer-ligada mavsumning eng yaxshi o‘yinchisi bo‘lishga qodirligini aytdi.\n\n116 mln funtga sotib olingan Virtz noyabr oyida chempionatning 4 ta o‘yinida 2 ta gol urdi va 3 ta golli uzatmani amalga oshirdi. Sisse Virtzning o‘yin ko‘rish qobiliyati va gol urish mahoratini alohida ta'kidlab, u o‘zining eng yaxshi formasiga qaytayotganini bildirdi.",
-      "image": "https://britball.net/_nw/151/57064104.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/florian_virc_vozvrashhaet_svoju_magiju_dzhibril_sisse_ocenil_progress_nemca_i_sravnil_ego_s_filippe_koutino/2026-12-09-15174"
-    },
-    {
       "title": "📊 Erling Xoland Chempionlar ligasidagi sermahsullik bo‘yicha Krishtianu Ronaldu va Lionel Messidan o‘zib ketmoqda",
       "short": "Xoland YeChLda Ronaldu va Messidan o'zib ketdi",
       "body": "«Manchester Siti» inqirozga uchrayotganiga qaramay, Erling Xoland Chempionlar ligasida ajoyib sermahsullik namoyish etishda davom etmoqda. «Barselona» darvozasiga urilgan gol norvegiyalik forvard uchun musobaqadagi 63-o‘yinda 63-gol bo‘ldi.\n\nXolandning har bir o‘yindagi o‘rtacha gollar soni 1,00 ga teng. Bu ko‘rsatkich bo‘yicha u musobaqa tarixidagi eng yaxshi to‘purarlar Lionel Messi (163 ta o‘yinda 129 ta gol, 0,79) va Krishtianu Ronaldudan (183 ta o‘yinda 140 ta gol, 0,77) sezilarli darajada ustunlik qilmoqda.",
@@ -1505,6 +1497,10 @@
       {
         "short": "Rafinya Xolandni zararsizlantirish haqida",
         "link": "https://t.me/premliga_uz/492"
+      },
+      {
+        "short": "Sisse Virtzning o'sishini baholadi",
+        "link": "https://t.me/premliga_uz/494"
       }
     ]
   },
