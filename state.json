@@ -899,16 +899,7 @@
     "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
     "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»",
-      "short": "Arshavin Bekxem haqida fikr bildirdi",
-      "body": "«Zenit» va «Arsenal»ning sobiq yarimhimoyachisi Andrey Arshavin «Manchester Yunayted» sobiq futbolchisi Devid Bekxem bilan solishtirishlarga munosabat bildirdi.\n\nTROPS kubogidagi intervyusida Arshavindan o‘zini tarixdagi eng yaxshi 1000 futbolchi qatoriga kirita oladimi-yo‘qmi va o‘zini Bekxemdan kuchliroq deb hisoblaydimi, deb so‘rashdi. Arshavin: «Rostini aytsam, men uchun Bekxem futbolchidan ko‘ra ko‘proq media shaxs. Bo‘ldi, tamom», — deya javob berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/473/2/share/bfcc13_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464732-ashavin-o-sravnenii-s-bekxemom-dlya-menya-on-bolshe-mediafigura-chem-f.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796915022.159099,
   "recent_originals": [
     "Даже многочисленные трофеи не изменят этого: Агуэро рассказал о различиях между «Сити» и «Барселоной»",
@@ -1533,6 +1524,10 @@
       {
         "short": "Jeremi Chelsi uchun ideal hujumchini aytdi",
         "link": "https://t.me/premliga_uz/575"
+      },
+      {
+        "short": "Arshavin Bekxem haqida fikr bildirdi",
+        "link": "https://t.me/premliga_uz/576"
       }
     ]
   },
