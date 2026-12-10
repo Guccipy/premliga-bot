@@ -899,16 +899,7 @@
     "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
     "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda"
   ],
-  "queue": [
-    {
-      "title": "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
-      "short": "Yuventus 6-turdan so‘ng YELda peshqadam",
-      "body": "«Yuventus» Yevropa Ligasi umumiy bosqichining 6-turidan so‘ng 16 ochko jamg‘arib, turnir jadvalida 1-o‘ringa ko‘tarilib oldi.\n\nTurinliklardan bir ochko ortda qolayotgan «Bayer», «Benfika» va «Bornmut» 2–4-o‘rinlarni band etgan. 1/8 finalga to‘g‘ridan-to‘g‘ri chiqishni kafolatlovchi kuchli sakkizlikdan «Ferentsvarosh», NEK (13 ochkodan), «Yunion» va «AZ» (12 ochkodan) joy oldi.\n\n«Olimpiakos» 9-o‘rinda (11 ochko), «Milan» 14-o‘rinda (9 ochko), «Lion» esa 18-pog‘onada (9 ochko). Arsen Zaxaryan to‘p suradigan «Real Sosyedad» 8 ochko bilan 20-o‘rinda bormoqda. Birorta ham ochko jamg‘ara olmagan «Ararat-Armeniya» esa so‘nggi pog‘onada qoldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/536/3/share/cdd83b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465363-yuventus-lidiruet-v-le-posle-6-turov-bajer-2-j-benfika-3-ya-bornmut-4-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796945543.4253347,
   "recent_originals": [
     "«Нам повезло»: Луис Энрике раскритиковал игру ПСЖ против «Астон Виллы»",
@@ -1361,6 +1352,10 @@
       {
         "short": "MYu Raum transferidan voz kechdi",
         "link": "https://t.me/premliga_uz/598"
+      },
+      {
+        "short": "Yuventus 6-turdan so‘ng YELda peshqadam",
+        "link": "https://t.me/premliga_uz/599"
       }
     ]
   },
