@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Iturralde Kurtuaning YeChL va La Ligadagi hakamlik haqidagi gaplariga munosabat bildirdi: «Unga 2025-yilda «Leypsig» va «Arsenal» bilan o‘yinlardan so‘ng hakamni tanqid qilganini eslatmoqchiman. Alvaresning ikki marta tegib ketishi haqidagi javobi-chi?»",
-      "short": "Iturralde Kurtuaning hakamlik haqidagi fikriga javobi",
-      "body": "Sobiq hakam Eduardo Iturralde Gonsales «Real» darvozaboni Tibo Kurtuaning Chempionlar ligasi va La Ligadagi hakamlik farqlari haqidagi bayonotiga munosabat bildirdi. Belgiyalik posbon «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng Yevropada qoidalarga qat'iy amal qilinishini aytgandi.\n\nIturralde Kurtuaning o‘zi ham ilgari hakamlarni tanqid qilganini eslatib o‘tdi. Uning so‘zlariga ko‘ra, Tibo «Leypsig» va 2025-yil aprelida «Arsenal»ga qarshi o‘yinlardan so‘ng hakamlar qarorlaridan norozi bo‘lgan.\n\nShuningdek, sobiq hakam «Atletiko» Xulian Alvaresning penaltidagi ikkilamchi tegishi bo‘yicha e'tiroz bildirganda, Kurtua ularni doimiy noliydiganlar deb ataganini ham qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/461/9/share/cf4518_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464619-iturralde-o-slovax-kurtua-pro-sudejstvo-v-la-lige-i-lch-xochu-napomnit.html"
-    },
-    {
       "title": "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
       "short": "Gallas Salibaning «Arsenal»dan ketish vaqtini aytdi",
       "body": "«Arsenal»ning sobiq kapitani Vilyam Gallas himoyachi Vilyam Saliba agar jamoa ushbu mavsumda sovrin yutsa, klubni tark etishi kerak degan fikrda. Uning ta'kidlashicha, APL yoki Chempionlar ligasidagi g‘alaba ketish uchun eng qulay fursat bo‘ladi.\n\nGallas Salibaning «Arsenal» uchun qilgan mehnatini yuqori baholadi. Uning aytishicha, fransiyalik futbolchi Gabriel Magalyaes bilan ajoyib juftlik hosil qildi va jamoaga katta foyda keltirdi. Sovrin bilan ketgan taqdirda muxlislar undan faqat minnatdor bo‘lishadi.\n\nHozirda Saliba jarohatidan so‘ng tiklanmoqda. Gallas unga sabrli bo‘lishni va safga qaytgach, avvalgi yuqori sport formasini namoyish etishga tayyor turishni maslahat berdi.",
@@ -1521,6 +1513,10 @@
       {
         "short": "Palmerning sevgilisi uning bazmiga munosabat bildirdi",
         "link": "https://t.me/premliga_uz/568"
+      },
+      {
+        "short": "Iturralde Kurtuaning hakamlik haqidagi fikriga javobi",
+        "link": "https://t.me/premliga_uz/569"
       }
     ]
   },
