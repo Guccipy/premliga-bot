@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
-      "short": "«Real» YeChL favoritlari reytingida 1-o‘ringa chiqdi",
-      "body": "Umumiy bosqichning 6-turidan so‘ng «Real» Chempionlar ligasi g‘olibligi uchun asosiy favoritlar reytingida birinchi o‘ringa ko‘tarildi. Joze Mourinyu shogirdlari 6 ta o‘yinning barchasida g‘alaba qozondi, «Arsenal» ustidan qozonilgan muvaffaqiyat (4:2) esa ularning imkoniyatlarini yanada oshirdi.\n\nReytingda ikkinchi o‘rinni «Barselona» egallab turgan bo‘lsa, amaldagi chempion PSJ uchinchi pog‘onaga tushdi. «Arsenal» mag‘lubiyatdan so‘ng o‘z o‘rnini boy berdi, biroq barqaror natijalar ko‘rsatishda davom etmoqda.",
-      "image": "https://britball.net/_nw/152/37648646.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/real_vozglavil_rejting_favoritov_ligi_chempionov_arsenal_i_bavarija_terjajut_pozicii/2026-12-10-15217"
-    },
-    {
       "title": "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
       "short": "Mbappe Anrini o‘zi uchun o‘rnak deb atadi",
       "body": "«Real» hujumchisi Kilian Mbappe «Arsenal»ga qarshi kechgan o‘yindan (4:2) so‘ng sobiq futbolchi Tyerri Anri haqida fikr bildirdi. U fransiyalik afsonani o‘zi uchun katta o‘rnak deb bilishini va uning qo‘llab-quvvatlashidan mamnunligini ta'kidladi.\n\nMbappe sobiq futbolchilar o‘yinni chuqur tushunishini va yoshligida aynan Anri ijodidan ilhomlanganini aytdi. Endilikda o‘zi ham yoshlar uchun namuna bo‘lgani sababli maydonda borini berib o‘ynashga harakat qilishini qo‘shimcha qildi.",
@@ -1481,6 +1473,10 @@
       {
         "short": "Muxlislar Konsa va Artetani tanqid qilishdi",
         "link": "https://t.me/premliga_uz/560"
+      },
+      {
+        "short": "«Real» YeChL favoritlari reytingida 1-o‘ringa chiqdi",
+        "link": "https://t.me/premliga_uz/561"
       }
     ]
   },
