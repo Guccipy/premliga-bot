@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🛡 Eng yaxshi himoya uzluksiz peshqadamga qarshi: «Brayton» «Monako»ni qabul qiladi",
-      "short": "«Brayton» Konferensiyalar ligasida «Monako»ga qarshi",
-      "body": "Payshanba kuni Konferensiyalar ligasining 5-tur markaziy uchrashuvida «Brayton» o‘z maydonida «Monako»ni qabul qiladi. Bellashuv ertasi kuni Toshkent vaqti bilan 01:00 da start oladi. Fabian Xyurtceler shogirdlari ushbu g‘alaba evaziga turnir jadvalida raqibni ortda qoldirishi mumkin.\n\nIngliz klubi 4 ta o‘yinda 10 ochko jamg‘argan hamda 9 ta gol urib, birorta ham gol o‘tkazib yubormagan. Biroq APLdagi so‘nggi 4 ta o‘yinda gol ura olmagan «Brayton» hujumdagi muammolarni hal qilishi lozim.\n\nUchrashuvda mezbonlarga Mitoma, Fergyuson, Yalkuye, O‘Rayli va kapitan Lyuis Dank yordam bera olmaydi. «Monako» safida esa Fati va Brunner jarohatlangan, Golovinning maydonga tushishi so‘roq ostida.",
-      "image": "https://britball.net/_nw/152/37998074.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/luchshaja_oborona_protiv_bezuprechnogo_lidera_brajton_primet_monako/2026-12-10-15219"
-    },
-    {
       "title": "❓ Kol Palmerning sevgilisi «Chelsi» futbolchisining janjalli tungi bazmiga qanday munosabat bildirdi?",
       "short": "Palmerning sevgilisi uning bazmiga munosabat bildirdi",
       "body": "«Chelsi» futbolchilari Kol Palmer va Morgan Rojersning Londondagi mehmonxonaga politsiya chaqirilishi bilan yakunlangan tungi bazmi futbolchining shaxsiy hayotidagi muammolar haqidagi mish-mishlarga sabab bo‘ldi. Biroq uning sevgilisi Oliviya Xolderga yaqin manbaning ta'kidlashicha, juftlik ajrashmoqchi emas.\n\nYekshanbadan dushanbaga o‘tar kechasi 18 kishilik kompaniya mehmonxonaga joylashmoqchi bo‘lgan, biroq xodimlar ularni qabul qilmay, politsiya chaqirishgan. Xabarlarga ko‘ra, Palmer va Rojersdan tashqari boshqa bir shaxs tajovuzkorlik ko‘rsatgan. Xodimlar ularni chiqarib yuborgan, hech kim hibsga olinmagan.\n\nMehmonxona xodimi rad etilishga shunchaki bo‘sh xonalarning yo‘qligi sabab bo‘lganini aytdi. Xolderning yaqinlari esa mish-mishlarni rad etib, juftlik barchasini muhokama qilgani va munosabatlari joyida ekanini ma'lum qildi.",
@@ -1529,6 +1521,10 @@
       {
         "short": "Yevropa ligasi: APL klublari o‘yinlari anonsi",
         "link": "https://t.me/premliga_uz/566"
+      },
+      {
+        "short": "«Brayton» Konferensiyalar ligasida «Monako»ga qarshi",
+        "link": "https://t.me/premliga_uz/567"
       }
     ]
   },
