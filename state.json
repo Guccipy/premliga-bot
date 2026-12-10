@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
-      "short": "Mbappe o‘ziga bo‘layotgan tanqidlar haqida gapirdi",
-      "body": "«Arsenal»ga qarshi YeChL bahsida (4:2) dubl qayd etgan «Real» forvardi Kilian Mbappe o‘ziga nisbatan bildirilayotgan tanqidlarga javob berdi.\n\nFransuz yulduzi o‘zgacha futbolchidan ko‘p narsa kutishlarini normal holat deb bilishini va maydondagi har qanday tanqidni qabul qilishga tayyorligini bildirdi:\n\n«Gohida yaxshi o‘ynaganman, gohida esa, uzr-u, axlatdek harakat qilganman. Agar kimdir yomon o‘ynayotganimni aytsa, bu mutlaqo odatiy hol. Muammo odamlar shaxsiyatga tegib, o‘zlari umuman bilmaydigan narsalar haqida gapirib, zarar yetkazmoqchi bo‘lganida boshlanadi», — dedi Mbappe.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/437/7/share/a25244_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464377-kilian-mbappe-byvalo-chto-ya-igral-kak-dermo-no-problema-voznikaet-kog.html"
-    },
-    {
       "title": "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
       "short": "Mourinyu Mbappe va Arsenal ustidan g‘alaba haqida",
       "body": "«Real» bosh murabbiyi Joze Mourinyu «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng dubl muallifi Kilian Mbappe o‘yini haqida to‘xtaldi.\n\n«Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik, tarixni esa baribir futbolchilar yaratadi — bu vaziyatda Mbappe. Bu aqlbovar qilmas gol bo‘ldi. Ezri Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi», — dedi Mourinyu.\n\nMurabbiy Mbappening yakuniy driblingi va uzoq burchakka yo‘llagan zarbasini yuqori baholab, u o‘yinning eng yaxshi futbolchisi nomiga to‘la loyiq bo‘lganini qo‘shimcha qildi.",
@@ -1437,6 +1429,10 @@
       {
         "short": "Van Deyk tizzasidagi muammo sabab o‘ynamadi",
         "link": "https://t.me/premliga_uz/548"
+      },
+      {
+        "short": "Mbappe o‘ziga bo‘layotgan tanqidlar haqida gapirdi",
+        "link": "https://t.me/premliga_uz/549"
       }
     ]
   },
