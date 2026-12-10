@@ -303,8 +303,6 @@
       15217
     ],
     "sportsru": [
-      1117456791,
-      1117456800,
       1117456818,
       1117456291,
       1117456305,
@@ -602,7 +600,9 @@
       1117464387,
       1117464414,
       1117464482,
-      1117464528
+      1117464528,
+      1117464559,
+      1117464569
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «MYu»da mavsumning 21 ta o‘yinida 4 ta g‘alaba bor — bu klubning 1973/74 yilgi mavsumdan beri eng yomon natijasi",
-    "🗣 Mareska «Barselona» bilan 1:2 haqida: «Man Siti» ko‘prog‘iga loyiq edi, qilingan harakatlarga yarasha bu juda og‘ir jazo. 5-6 ta vaziyat yaratib mag‘lub ketish alamli»",
     "🏅 6 ta seyv ijro etgan Safonov L’Equipe talqini bo‘yicha 8 ball bilan «PSJ» — «Aston Villa» uchrashuvining eng yaxshi futbolchisi bo‘ldi",
     "🧤 «Jarohat bor degan shubha bilan». Safonovning rafiqasi YeChL o‘yinidan so‘ng Matveyning yirtilgan qo‘lqoplarini ko‘rsatdi",
     "🇸🇦 Saudiya konsorsiumi «MYu»ni 8-10 milliard dollarga sotib olish bo‘yicha muzokaralar olib bormoqda — Telegraph Sport",
@@ -897,13 +895,22 @@
     "🗣 Kilian Mbappe «Real»ning g‘alabasiga qaramay, «Arsenal» muxlislarini omadli deb atadi",
     "😡 «Arsenal» muxlislari Konsani tarkibdan chiqarishni talab qilmoqda va Artetani ayblamoqda",
     "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
-    "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»"
+    "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
+    "🗣 «Arsenal» bilan 4:2 dan so‘ng Kurtua hakamlik haqida: «YeChLda qoidalarga qat'iy amal qilinadi. Ispaniyada har doim ham bunday emas»",
+    "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796902586.334232,
+  "queue": [
+    {
+      "title": "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi",
+      "short": "Emeri «Aston Villa» bilan shartnomani uzaytirdi",
+      "body": "«Aston Villa» bosh murabbiyi Unai Emeri klub bilan yangi uzoq muddatli shartnoma imzoladi. Yangi kelishuv 2031-yilgacha amal qiladi.\n\nIspaniyalik mutaxassis 2022-yil noyabrida jamoani qabul qilib olganidan beri «Aston Villa»ni yevrokuboklar va Chempionlar ligasiga qaytardi. Shuningdek, jamoa may oyida Yevropa ligasida g‘olib chiqib, klubga 1982-yildan buyon ilk yirik yevrokubok sovrinini taqdim etdi.\n\n««Aston Villa»dagi barcha ushbu qiziqarli yo‘lni bosh murabbiy sifatida aynan Unai bilan davom ettirishni intiqlik bilan kutmoqda», — deyiladi klub bayonotida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/456/9/share/082f05_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464569-emeri-i-aston-villa-prodlili-kontrakt-do-2031-goda.html"
+    }
+  ],
+  "gemini_next": 1796907372.9853008,
   "recent_originals": [
-    "Артета о дубле Райса «Реалу» со штрафных: «На втором ударе было ощущение, что 60 000 зрителей подхватили мяч и отправили в сетку. Хотим повторить это чувство»",
-    "«Ливерпуль» может подписать Шевалье, «ПСЖ» хочет найти дублёра для Сафонова — Конур",
     "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk",
     "Алиссон может остаться, Мамардашвили уйти: «Ливерпуль» присматривается к запасному вратарю ПСЖ",
     "Гендиректор «Ман Сити» о возможных санкциях по делу о финансовых нарушениях: «Я не беспокоюсь, разумеется»",
@@ -1051,7 +1058,9 @@
     "Килиан Мбаппе назвал болельщиков «Арсенала» счастливчиками, несмотря на победу «Реала»",
     "Болельщики «Арсенала» требуют убрать Консу из состава и обвиняют Артету в тактическом поражении от Моуринью",
     "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
-    "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»"
+    "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»",
+    "Куртуа о судействе после 4:2 с «Арсеналом»: «В ЛЧ правила соблюдаются неукоснительно. В Испании так происходит не всегда»",
+    "Эмери и «Астон Вилла» продлили контракт до 2031 года"
   ],
   "daily": {
     "2026-12-09": [
@@ -1472,6 +1481,10 @@
       {
         "short": "Mbappe Anrini o‘zi uchun o‘rnak deb atadi",
         "link": "https://t.me/premliga_uz/562"
+      },
+      {
+        "short": "Kurtua YeChLdagi hakamlik haqida gapirdi",
+        "link": "https://t.me/premliga_uz/563"
       }
     ]
   },
