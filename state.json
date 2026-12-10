@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14902,
-      14903,
-      14905,
       14906,
       14907,
       14908,
@@ -300,10 +297,12 @@
       15211,
       15212,
       15213,
-      15214
+      15214,
+      15215,
+      15216,
+      15217
     ],
     "sportsru": [
-      1117456770,
       1117456791,
       1117456800,
       1117456818,
@@ -602,7 +601,8 @@
       1117464377,
       1117464387,
       1117464414,
-      1117464482
+      1117464482,
+      1117464528
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
-    "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi",
-    "🎯 «Liverpul» Florian Virtzga qiyoslanayotgan 17 yoshli iqtidor transferi bo‘yicha muzokaralarni boshladi",
-    "🔄 Transfer dayjesti: Nusa uchun 100 mln yevro, «MYu»ning Udogi bilan muzokaralari va «Chelsi»ning asosiy maqsadi",
     "📉 «MYu»da mavsumning 21 ta o‘yinida 4 ta g‘alaba bor — bu klubning 1973/74 yilgi mavsumdan beri eng yomon natijasi",
     "🗣 Mareska «Barselona» bilan 1:2 haqida: «Man Siti» ko‘prog‘iga loyiq edi, qilingan harakatlarga yarasha bu juda og‘ir jazo. 5-6 ta vaziyat yaratib mag‘lub ketish alamli»",
     "🏅 6 ta seyv ijro etgan Safonov L’Equipe talqini bo‘yicha 8 ball bilan «PSJ» — «Aston Villa» uchrashuvining eng yaxshi futbolchisi bo‘ldi",
@@ -897,15 +893,40 @@
     "🗣 Jeymi Karrager «Arsenal»ning standartlar bo‘yicha murabbiyini «Real»ga qarshi o‘yindagi himoya omadsizligida aybladi",
     "💬 Oreliyen Tchuameni «Real» bilan yangi shartnomasiga qaramay «Liverpul»ga o‘tishni rad etmadi",
     "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
-    "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda"
+    "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda",
+    "🗣 Kilian Mbappe «Real»ning g‘alabasiga qaramay, «Arsenal» muxlislarini omadli deb atadi",
+    "😡 «Arsenal» muxlislari Konsani tarkibdan chiqarishni talab qilmoqda va Artetani ayblamoqda",
+    "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
+    "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»"
   ],
-  "queue": [],
-  "gemini_next": 1796897832.4052136,
+  "queue": [
+    {
+      "title": "😡 «Arsenal» muxlislari Konsani tarkibdan chiqarishni talab qilmoqda va Artetani ayblamoqda",
+      "short": "Muxlislar Konsa va Artetani tanqid qilishdi",
+      "body": "«Arsenal»ning Chempionlar ligasida «Real»dan uchragan mag‘lubiyati (2:4) londonliklar ishqibozlarining keskin e'tiroziga sabab bo‘ldi. Muxlislar ayniqsa himoyachi Ezri Konsaning harakatlaridan norozi bo‘lib, uni pozitsion xatolarga yo‘l qo‘yayotganlikda ayblashdi va tarkibdan chiqarishni talab qilishdi.\n\nShuningdek, ishqibozlar Mikel Artetani Joze Mourinyuning chuqur himoya va Kilian Mbappening tezligiga asoslangan taktikalariga tayyor turmagani uchun tanqidga olishdi. Muxlislar Bukayo Saka yo‘qligida qanot hujumlari samaradorligi pasayganini ta'kidlab, Ben Uaytni asosiy tarkibga qaytarishga chaqirishdi.",
+      "image": "https://britball.net/_nw/152/94429694.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bolelshhiki_arsenala_trebujut_ubrat_konsu_iz_sostava_i_obvinjajut_artetu_v_takticheskom_porazhenii_ot_mourinju/2026-12-10-15216"
+    },
+    {
+      "title": "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
+      "short": "«Real» YeChL favoritlari reytingida 1-o‘ringa chiqdi",
+      "body": "Umumiy bosqichning 6-turidan so‘ng «Real» Chempionlar ligasi g‘olibligi uchun asosiy favoritlar reytingida birinchi o‘ringa ko‘tarildi. Joze Mourinyu shogirdlari 6 ta o‘yinning barchasida g‘alaba qozondi, «Arsenal» ustidan qozonilgan muvaffaqiyat (4:2) esa ularning imkoniyatlarini yanada oshirdi.\n\nReytingda ikkinchi o‘rinni «Barselona» egallab turgan bo‘lsa, amaldagi chempion PSJ uchinchi pog‘onaga tushdi. «Arsenal» mag‘lubiyatdan so‘ng o‘z o‘rnini boy berdi, biroq barqaror natijalar ko‘rsatishda davom etmoqda.",
+      "image": "https://britball.net/_nw/152/37648646.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/real_vozglavil_rejting_favoritov_ligi_chempionov_arsenal_i_bavarija_terjajut_pozicii/2026-12-10-15217"
+    },
+    {
+      "title": "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
+      "short": "Mbappe Anrini o‘zi uchun o‘rnak deb atadi",
+      "body": "«Real» hujumchisi Kilian Mbappe «Arsenal»ga qarshi kechgan o‘yindan (4:2) so‘ng sobiq futbolchi Tyerri Anri haqida fikr bildirdi. U fransiyalik afsonani o‘zi uchun katta o‘rnak deb bilishini va uning qo‘llab-quvvatlashidan mamnunligini ta'kidladi.\n\nMbappe sobiq futbolchilar o‘yinni chuqur tushunishini va yoshligida aynan Anri ijodidan ilhomlanganini aytdi. Endilikda o‘zi ham yoshlar uchun namuna bo‘lgani sababli maydonda borini berib o‘ynashga harakat qilishini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/452/8/share/e0d70a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464528-mbappe-ob-anri-titi-otlichnyj-primer-dlya-podrazhaniya-eks-futbolisty-.html"
+    }
+  ],
+  "gemini_next": 1796902586.334232,
   "recent_originals": [
-    "Деклан Райс вошёл в клуб миллионеров АПЛ, но до зарплаты Эрлинга Холанда ему ещё далеко",
-    "Килиан Мбаппе готов отправиться в Лондон, несмотря на риск пропустить матч с «Арсеналом»",
-    "Травмы, исторический антирекорд и проблемы в обороне: непростое начало Джона Стоунза в «Интере» после ухода из «Сити»",
-    "Саудовский политик Аль-Шейх близок к покупке «Дерби Каунти» с последнего места в Чемпионшипе (Бен Джейкобс)",
     "Артета о дубле Райса «Реалу» со штрафных: «На втором ударе было ощущение, что 60 000 зрителей подхватили мяч и отправили в сетку. Хотим повторить это чувство»",
     "«Ливерпуль» может подписать Шевалье, «ПСЖ» хочет найти дублёра для Сафонова — Конур",
     "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk",
@@ -1051,7 +1072,11 @@
     "«Переходи в «Арсенал», Вини!»: Винисиус Жуниор оказался в центре новых трансферных слухов",
     "Орельен Тчуамени не исключил трансфер в «Ливерпуль», несмотря на новый контракт с «Реалом»",
     "Тьерри Анри не понял решение Микеля Артеты заменить Мартина Эдегора в матче против «Реала»",
-    "«Арсенал» – фаворит на победу в ЛЧ по версии Opta, «Барса» – 2-я, «Реал» – 4-й, «Ливерпуль» – 6-й, «Бавария» – 7-я"
+    "«Арсенал» – фаворит на победу в ЛЧ по версии Opta, «Барса» – 2-я, «Реал» – 4-й, «Ливерпуль» – 6-й, «Бавария» – 7-я",
+    "Килиан Мбаппе назвал болельщиков «Арсенала» счастливчиками, несмотря на победу «Реала»",
+    "Болельщики «Арсенала» требуют убрать Консу из состава и обвиняют Артету в тактическом поражении от Моуринью",
+    "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
+    "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1456,6 +1481,10 @@
       {
         "short": "Opta «Arsenal»ni YeChL favoriti deb bildi",
         "link": "https://t.me/premliga_uz/558"
+      },
+      {
+        "short": "Mbappe «Arsenal» muxlislarini omadli deb atadi",
+        "link": "https://t.me/premliga_uz/559"
       }
     ]
   },
