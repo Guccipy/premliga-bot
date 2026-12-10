@@ -1,19 +1,6 @@
 {
   "seen": {
     "britball": [
-      14890,
-      14891,
-      14892,
-      14893,
-      14894,
-      14895,
-      14896,
-      14897,
-      14898,
-      14899,
-      14887,
-      14900,
-      14901,
       14902,
       14903,
       14905,
@@ -300,10 +287,22 @@
       15196,
       15197,
       15198,
-      15199
+      15199,
+      15201,
+      15202,
+      15203,
+      15205,
+      15206,
+      15207,
+      15208,
+      15209,
+      15210,
+      15211,
+      15212,
+      15213,
+      15214
     ],
     "sportsru": [
-      1117452140,
       1117456770,
       1117456791,
       1117456800,
@@ -602,7 +601,8 @@
       1117464367,
       1117464377,
       1117464387,
-      1117464414
+      1117464414,
+      1117464482
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Omadimiz keldi»: Luis Enrike PSJning «Aston Villa»ga qarshi o‘yinini tanqid qildi",
-    "🗣 Pochettino «Leypsig» bilan 1:1 haqida: «Yaxshi o‘yin. «MYu» yuta olmagani achinarli. Barcha holatlarga qaramay, jamoa juda yaxshi kurashdi»",
-    "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
-    "🗣 Safonov «Villa» bilan 1:1 haqida: «Tomoshabinlar uchun qiziqarli o‘yin bo‘ldi. PSJ eng yaxshi o‘yinini ko‘rsatmadi, lekin durang biz uchun yaxshi natija»",
     "🗣 «Kichik jarohatim bor». Safonov YeChL o‘yini oxiridagi ehtimoliy fol haqidagi savolga javob berdi",
     "🗣 Safonov «Aston Villa» bilan YeChL o‘yinida PSJning eksperimental taktikasi haqida fikr bildirdi",
     "🎯 «Liverpul» Florian Virtzga qiyoslanayotgan 17 yoshli iqtidor transferi bo‘yicha muzokaralarni boshladi",
@@ -897,19 +893,40 @@
     "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
     "⚖️ «Manchester Siti» Aabar shartnomasidagi xatolik sabab komissiya xulosalariga e'tiroz bildiradi",
     "💣 «Arsenal» Vinisius Juniorni 60 million yevroga sotib olish huquqi bilan ijaraga olishga tayyor",
-    "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi"
+    "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi",
+    "🗣 Jeymi Karrager «Arsenal»ning standartlar bo‘yicha murabbiyini «Real»ga qarshi o‘yindagi himoya omadsizligida aybladi",
+    "💬 Oreliyen Tchuameni «Real» bilan yangi shartnomasiga qaramay «Liverpul»ga o‘tishni rad etmadi",
+    "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
+    "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda"
   ],
-  "queue": [],
-  "gemini_next": 1796895321.0265934,
+  "queue": [
+    {
+      "title": "💬 Oreliyen Tchuameni «Real» bilan yangi shartnomasiga qaramay «Liverpul»ga o‘tishni rad etmadi",
+      "short": "Tchuameni «Liverpul»ga o‘tishni rad etmadi",
+      "body": "«Real» yarimhimoyachisi Oreliyen Tchuameni kelajakda «Liverpul»ga o‘tish imkoniyatini rad etmadi, garchi u Ispaniya klubida baxtli ekanini ta'kidlagan bo‘lsa-da. Mersisaydliklar fransiyalik futbolchiga «Monako»da o‘ynagan davridan beri qiziqib kelishadi.\n\nChempionlar ligasida «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng Tchuameni CBS Sports efirida Jeymi Karragerning savoliga javob berdi. U «Monako»dan keyin «Real»ni tanlagani hayotidagi eng yaxshi qaror bo‘lganini, ammo «Liverpul» ham ajoyib klub ekanini aytdi. Kelajakda nima bo‘lishini bilib bo‘lmaydi, lekin hozir Madridda juda baxtliman, deya qo‘shimcha qildi futbolchi.",
+      "image": "https://britball.net/_nw/152/61286525.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/orelen_tchuameni_ne_iskljuchil_transfer_v_liverpul_nesmotrja_na_novyj_kontrakt_s_realom/2026-12-10-15213"
+    },
+    {
+      "title": "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
+      "short": "Anri Artetaning qarorini tushunmadi",
+      "body": "«Arsenal»ning afsonaviy sobiq hujumchisi Tyerri Anri Chempionlar ligasining «Real»ga qarshi o‘yinida (2:4) Mikel Artetaning ikkinchi bo‘limda Martin Edegorni zaxiraga olganidan hayron qoldi. Londonliklarga yana ikkita gol kerak edi, lekin murabbiy birinchi bo‘limda gol urgan eng kreativ o‘yinchisini maydondan oldi.\n\nAnrining ta'kidlashicha, jamoaga gollar va kreativlik kerak bo‘lgan bir vaqtda Edegorning bir soatlik o‘yindan so‘ng almashtirilishi tushunarsiz. U o‘z vazifasini bajardi va gol urdi. «Tottenxem» bilan o‘yinda ham shunday bo‘lgandi. Martin bu qarordan mamnun ko‘rinmadi va bu to‘g‘ri reaksiya, dedi Anri.",
+      "image": "https://britball.net/_nw/152/23126731.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/terri_anri_ne_ponjal_reshenie_mikelja_artety_zamenit_martina_ehdegora_v_matche_protiv_reala/2026-12-10-15214"
+    },
+    {
+      "title": "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda",
+      "short": "Opta «Arsenal»ni YeChL favoriti deb bildi",
+      "body": "Opta superkompyuteri «Arsenal»ni joriy Chempionlar ligasi mavsumida g‘alaba qozonish uchun bosh da'vogar deb hisoblamoqda. «Topchilar»ning g‘alaba qozonish ehtimoli 18,38 foizga baholanmoqda. Umumiy bosqichning 6 turidan so‘ng Mikel Arteta jamoasi 11 ochko bilan turnir jadvalida 9-o‘rinni egallab turibdi.\n\nAsosiy favoritlar o‘nligidan «Barselona» (17,49%), «PSJ» (13,25%), «Real» (9,78%), «Man Siti» (8,05%), «Liverpul» (7,62%), «Bavariya» (7,57%), «Inter» (3,78%), «Borussiya» D (2,51%) va «Komo» (2,33%) joy olgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/448/2/share/9befc2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464482-arsenal-favorit-na-pobedu-v-lch-po-versii-superkompyutera-opta-barsa-2.html"
+    }
+  ],
+  "gemini_next": 1796897832.4052136,
   "recent_originals": [
-    "«Реал» отступает, но будущее Алексиса Мак Аллистера в «Ливерпуле» ещё не определено",
-    "143 касания за матч: почему 20-летний Джастин Янссен может стать идеальным приобретением «Ливерпуля»",
-    "Виртц – лучший игрок АПЛ в ноябре по версии болельщиков. У хавбека «Ливерпуля» 2+3 за 4 матча",
-    "Группа фанатов «МЮ», блокировавшая команду на базе, не планирует акций перед игрой с «Лейпцигом». В Каррингтоне из-за рисков отменили занятия в школе для детей с особенностями здоровья",
-    "Эмилиано Мартинес: «Бирмингем – уродливый, город-кладбище. Не останусь в Англии из-за погоды: темнеет уже в четыре дня, до марта все серое. Вечером я смотрю фильм или играю в Call of Duty»",
-    "«Барселона» обозначила обязательное условие для трансфера Холанда — TT",
-    "«Челси» ищет защитника вместо Мало Гюсто и присматривается к футболисту «Реала» — Конур",
-    "Кастелло Лукеба отреагировал на слухи о трансфере в «Манчестер Юнайтед»",
     "Деклан Райс вошёл в клуб миллионеров АПЛ, но до зарплаты Эрлинга Холанда ему ещё далеко",
     "Килиан Мбаппе готов отправиться в Лондон, несмотря на риск пропустить матч с «Арсеналом»",
     "Травмы, исторический антирекорд и проблемы в обороне: непростое начало Джона Стоунза в «Интере» после ухода из «Сити»",
@@ -1051,7 +1068,15 @@
     "«Арсенал» готов арендовать Винисиуса Жуниора с опцией выкупа за 60 миллионов евро",
     "Рафинья получил высокую оценку британской прессы после победы «Барселоны» над «Манчестер Сити»",
     "Энцо Кана-Бийик привлёк внимание Маурисио Почеттино в «Манчестер Юнайтед»",
-    "Артета о борьбе Консы и Мбаппе в 3-м голе «Реала»: «В мире найдется лишь один игрок, способный на такое. Нужно отдать должное сопернику и признать его высокое мастерство»"
+    "Артета о борьбе Консы и Мбаппе в 3-м голе «Реала»: «В мире найдется лишь один игрок, способный на такое. Нужно отдать должное сопернику и признать его высокое мастерство»",
+    "Жозе Моуринью оставил Винисиуса Жуниора на скамейке и открыл «Арсеналу» путь к громкому трансферу",
+    "Десять футболистов, ради которых всё ещё стоит смотреть Премьер-лигу",
+    "Эпоха Глейзеров может завершиться в 2027 году: Фабрицио Романо раскрыл детали возможной продажи «Манчестер Юнайтед»",
+    "Джейми Каррагер обвинил тренера «Арсенала» по стандартам в провале обороны против «Реала»",
+    "«Переходи в «Арсенал», Вини!»: Винисиус Жуниор оказался в центре новых трансферных слухов",
+    "Орельен Тчуамени не исключил трансфер в «Ливерпуль», несмотря на новый контракт с «Реалом»",
+    "Тьерри Анри не понял решение Микеля Артеты заменить Мартина Эдегора в матче против «Реала»",
+    "«Арсенал» – фаворит на победу в ЛЧ по версии Opta, «Барса» – 2-я, «Реал» – 4-й, «Ливерпуль» – 6-й, «Бавария» – 7-я"
   ],
   "daily": {
     "2026-12-09": [
@@ -1440,6 +1465,10 @@
       {
         "short": "Pochettino Kana-Biyikga e'tibor qaratdi",
         "link": "https://t.me/premliga_uz/554"
+      },
+      {
+        "short": "Karrager «Arsenal» murabbiyini aybladi",
+        "link": "https://t.me/premliga_uz/555"
       }
     ]
   },
