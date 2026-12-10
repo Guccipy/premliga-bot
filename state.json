@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14924,
-      14926,
-      14927,
-      14928,
-      14929,
       14930,
       14932,
       14933,
@@ -300,7 +295,12 @@
       15231,
       15232,
       15233,
-      15235
+      15235,
+      15236,
+      15237,
+      15238,
+      15239,
+      15240
     ],
     "sportsru": [
       1117456618,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "😤 Bruno «Leypsig» bilan o‘yindan so‘ng «MYu» fanatlariga baqirdi — u tiqilinchda yosh ishqiboz turtib yuborilganini ko‘rib qoldi",
-    "⚖️ Hakam «Brentford» bilan o‘yinda (0:4) «MYu» darvozasiga penalti belgilamay adashgan, KMI qaror chiqardi. Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi",
-    "📜 Tiago Silva Shotlandiya assotsiatsiyasi orqali A kategoriyasidagi murabbiylik litsenziyasini qo‘lga kiritdi: «Katta maqsadlarim va rivojlanishga bo‘lgan kuchli xohishim bor»",
-    "🗣 Mikel Arteta: «YeChL finalidagi mag‘lubiyat menga qattiq ta'sir qildi. Penaltilar seriyasida yutqazish — bitmaydigan jarohat. Uni faqat g‘alaba bilan davolash mumkin»",
-    "🧠 Stiven Djerrard «Liverpul»ning yulduzli yarimhimoya juftligini ajratishni taklif qildi",
     "🗣 Gari Nevill «Arsenal» Chempionlar ligasini yutishi uchun kerak bo‘lgan «Liverpul»ning ikki futbolchisini aytdi",
     "🔄 «Chelsi» Aleks Skott transferi uchun Valentin Barkoni qurbon qilishga tayyor",
     "😡 Bu dabdala va uyatli: Dion Dablin «Manchestr Yunayted»ning tanazzulidan g‘azabda",
@@ -897,16 +892,49 @@
     "🎯 Andoni Iraola «Liverpul»da ispaniyalik iqtidor Alberto Moleyroni ko‘rmoqchi",
     "✈️ 15 minggacha «Sanderlend» fanatlari «Nyukasl» ishqibozlariga alam qildirish uchun Milanga yo‘l oldi",
     "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
-    "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi"
+    "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
+    "🗣 «Erka bola»: Pirs Morgan Londondagi mehmonxona mojarosidan so‘ng Kol Palmerni keskin tanqid qildi",
+    "🎬 «Chelsi» afsonaviy Frenk Lempard haqida hujjatli film anons qildi",
+    "⚖️ Buyuk Britaniya muxolifati Endi Byornemning «Manchester Siti» rahbariyati bilan uchrashuvlari tafsilotlarini oshkor qilishni talab qildi",
+    "🗣 Aleksis Mak Allisterning otasi «Liverpul» bilan muzokaralar barbod bo‘lgani haqidagi xabarlarga munosabat bildirdi",
+    "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?"
   ],
-  "queue": [],
-  "gemini_next": 1796926092.0823371,
+  "queue": [
+    {
+      "title": "🎬 «Chelsi» afsonaviy Frenk Lempard haqida hujjatli film anons qildi",
+      "short": "«Chelsi» Lempard haqida film e'lon qildi",
+      "body": "Londonning «Chelsi» klubi o‘zining afsonaviy sobiq yarimhimoyachisi Frenk Lempard faoliyatiga bag‘ishlangan «Super Frank» nomli yangi hujjatli filmni e'lon qildi. Chelsea Studios tomonidan tayyorlangan ushbu lenta CFC+ platformasida namoyish etiladi.\n\nFilmda futbolchining hayoti va klub ichidagi ilgari ko‘rsatilmagan kadrlar joy oladi. Unda Lempardning 2001-yil iyunida «Vest Xem»dan transferidan to klub to‘purariga aylanishigacha bo‘lgan yo‘li hikoya qilinadi.\n\nFrenk «Chelsi» safida 13 mavsumda 648 ta o‘yinda 211 ta gol urib, 11 ta sovrin yutgan. Filmda Joze Mourinyu, Jon Terri va Didye Drogba ham xotiralari bilan bo‘lishadi.",
+      "image": "https://britball.net/_nw/152/53801950.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_anonsiroval_dokumentalnyj_film_o_legendarnom_frehnke_lehmparde/2026-12-10-15237"
+    },
+    {
+      "title": "⚖️ Buyuk Britaniya muxolifati Endi Byornemning «Manchester Siti» rahbariyati bilan uchrashuvlari tafsilotlarini oshkor qilishni talab qildi",
+      "short": "Byornemning «Siti» bilan uchrashuvlari talabi",
+      "body": "Buyuk Britaniya Konservativ partiyasi yetakchisi Kemi Badenok Endi Byornemdan «Manchester Siti» egalari va vakillari bilan o‘tkazgan uchrashuvlariga oid hujjatlarni e'lon qilishni talab qildi.\n\nBadenokning ta'kidlashicha, hujjatlarda klub vakillari bilan kamida 14 ta avval oshkor etilmagan uchrashuvlar qayd etilgan. Muxolifat vakili ushbu hujjatlarni hafta oxirigacha taqdim etishni hamda amaldorlar «shaharliklar»ga qo‘yilgan moliyaviy ayblovlarni muhokama qilgan-qilmaganiga oydinlik kiritishni talab qilmoqda.\n\nMuxolifat hukumatning Premyer-liga surishtiruviga aralashishi qat'iyan yo‘l qo‘yib bo‘lmas holat ekanini ta'kidlamoqda.",
+      "image": "https://britball.net/_nw/152/71509704.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/oppozicija_velikobritanii_potrebovala_raskryt_podrobnosti_vstrech_ehndi_bjornema_s_rukovodstvom_manchester_siti/2026-12-10-15238"
+    },
+    {
+      "title": "🗣 Aleksis Mak Allisterning otasi «Liverpul» bilan muzokaralar barbod bo‘lgani haqidagi xabarlarga munosabat bildirdi",
+      "short": "Mak Allisterning otasi muzokaralar haqida",
+      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allisterning otasi va agenti Karlos Mak Allister futbolchining shartnomasini uzaytirish muzokaralaridagi qiyinchiliklar haqidagi mish-mishlarga munosabat bildirdi.\n\nAvvalroq ESPN Argentina jurnalisti Martin Arevalo mersisaydliklarning taklifi futbolchi tomonini qanoatlantirmagani va jarayon boshi berk ko‘chaga kirib qolganini ma'lum qilgandi.\n\n«Muzokaralar endigina boshlandi. Barchasiga bosiqlik bilan qarashimiz kerak», — dedi Karlos Mak Allister jurnalist Ismael Mahmudga. 27 yoshli futbolchining «Liverpul» bilan amaldagi kelishuvi 2028-yil yozigacha tuzilgan.",
+      "image": "https://britball.net/_nw/152/51037709.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/otec_aleksisa_mak_allistera_otreagiroval_na_soobshhenija_o_sryve_peregovorov_s_liverpulem/2026-12-10-15239"
+    },
+    {
+      "title": "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?",
+      "short": "Bekxem rekordini yangilagan Forbsh haqida",
+      "body": "Krishtianu Ronaldu Portugaliya terma jamoasidagi faoliyatini yakunlagach, uning 7-raqami «Bryugge»ning 22 yoshli vingeri Karlush Forbshga berildi. U terma safida bu raqam ostida ilk golini ham urdi.\n\nForbsh «Sporting» tarbiyalanuvchisi bo‘lib, 2014-yilda «Manchester Siti» akademiyasiga o‘tgan va u yerda yoshlar safida 79 o‘yinda 55 gol urgan. Keyinchalik «Ayaks» va ijara asosida «Vulverxempton»da to‘p surgan.\n\nBelgiyaga ko‘chib o‘tgan iqtidor YeChLda «Barselona»ga qarshi o‘yinda (3:3) dubl va assist qayd etib, bir uchrashuvda bu natijaga erishgan eng yosh o‘yinchiga aylandi hamda Devid Bekxemning 26 yillik rekordini yangiladi. Unga APL klublari qiziqmoqda.",
+      "image": "https://britball.net/_nw/152/97124904.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pobil_rekord_bekkhehma_i_unasledoval_nomer_ronaldu_kto_takoj_karlush_forbsh/2026-12-10-15240"
+    }
+  ],
+  "gemini_next": 1796931151.4874854,
   "recent_originals": [
-    "Гол «Арсенала» следовало отменить: АПЛ признала две грубые судейские ошибки",
-    "«Почеттино – футбольный человек, он играл на ЧМ. Если кто-то и способен справиться с ситуацией в «МЮ», то это он. Маурисио умеет выстраивать культуру». Харгривз о тренере",
-    "Моуринью перед матчем с «Арсеналом»: «Мы в Англии, здесь говорят о деле «Сити», а не о Негрейре и «Барсе». Не будем поднимать эту тему здесь. Мы не хотим, чтобы они узнали о 8,6 млн евро»",
-    "Вратарь «Челси» Мартинес: не хочу жить в Англии. Терпеть не могу местную погоду",
-    "Коул Палмер и Морган Роджерс покинули отель Mayfair в сопровождении полиции",
     "Жозе Моуринью пошутил о медали АПЛ после вердикта по делу «Манчестер Сити»",
     "Джордан Пикфорд вернулся за руль через день после штрафа в £86 тысяч",
     "«Барселона» выиграла 9 матчей подряд с общим счетом 31:9",
@@ -1051,7 +1079,12 @@
     "До 15 тысяч фанатов «Сандерленда» отправились в Милан назло болельщикам «Ньюкасла»",
     "Эрик Дайер рассказал о тренерских амбициях и мечте вернуться в сборную Англии",
     "Рафинья раскрыл содержание личного разговора с Эрлингом Холандом",
-    "«Ливерпуль» установил исторический антирекорд в еврокубках"
+    "«Ливерпуль» установил исторический антирекорд в еврокубках",
+    "«Избалованный ребёнок»: Пирс Морган обрушился на Коула Палмера после скандала в лондонском отеле",
+    "«Челси» анонсировал документальный фильм о легендарном Фрэнке Лэмпарде",
+    "Оппозиция Великобритании потребовала раскрыть подробности встреч Энди Бёрнема с руководством «Манчестер Сити»",
+    "Отец Алексиса Мак Аллистера отреагировал на сообщения о срыве переговоров с «Ливерпулем»",
+    "Побил рекорд Бекхэма и унаследовал номер Роналду: кто такой Карлуш Форбш"
   ],
   "daily": {
     "2026-12-09": [
@@ -1548,9 +1581,12 @@
       {
         "short": "Liverpul yevrokubokda antirekord o'rnatdi",
         "link": "https://t.me/premliga_uz/581"
+      },
+      {
+        "short": "Pirs Morgan Kol Palmerni tanqid qildi",
+        "link": "https://t.me/premliga_uz/582"
       }
     ]
   },
-  "digest_sent": "2026-12-09",
-  "last_error": "2026-12-10 17:58 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-09"
 }
