@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
-      "short": "Jeremi Chelsi uchun ideal hujumchini aytdi",
-      "body": "«Chelsi»ning sobiq yarimhimoyachisi Jeremi London klubiga Viktor Osimhenni sotib olishni maslahat berdi. Ikki karra Angliya chempionining ta'kidlashicha, Joao Pedroning jarohati Xabi Alonso jamoasi birgina hujumchiga qanchalik bog‘lanib qolganini ko‘rsatdi.\n\n«Chelsi» braziliyalik forvardsiz APLdagi 8 ta o‘yindan 5 tasida mag‘lub bo‘ldi. Jeremining fikricha, Osimhen ingliz futboliga juda mos keladi va u nafaqat gollar uradi, balki himoyada ham katta hajmda mehnat qiladi.",
-      "image": "https://britball.net/_nw/152/83226675.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ja_by_kupil_ego_nemedlenno_byvshij_igrok_nazval_idealnogo_napadajushhego_dlja_chelsi/2026-12-10-15227"
-    },
-    {
       "title": "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»",
       "short": "Arshavin Bekxem haqida fikr bildirdi",
       "body": "«Zenit» va «Arsenal»ning sobiq yarimhimoyachisi Andrey Arshavin «Manchester Yunayted» sobiq futbolchisi Devid Bekxem bilan solishtirishlarga munosabat bildirdi.\n\nTROPS kubogidagi intervyusida Arshavindan o‘zini tarixdagi eng yaxshi 1000 futbolchi qatoriga kirita oladimi-yo‘qmi va o‘zini Bekxemdan kuchliroq deb hisoblaydimi, deb so‘rashdi. Arshavin: «Rostini aytsam, men uchun Bekxem futbolchidan ko‘ra ko‘proq media shaxs. Bo‘ldi, tamom», — deya javob berdi.",
@@ -1537,6 +1529,10 @@
       {
         "short": "Makmanaman Iraolaning qarorlarini tanqid qildi",
         "link": "https://t.me/premliga_uz/574"
+      },
+      {
+        "short": "Jeremi Chelsi uchun ideal hujumchini aytdi",
+        "link": "https://t.me/premliga_uz/575"
       }
     ]
   },
