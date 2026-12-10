@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "😡 «Arsenal» muxlislari Konsani tarkibdan chiqarishni talab qilmoqda va Artetani ayblamoqda",
-      "short": "Muxlislar Konsa va Artetani tanqid qilishdi",
-      "body": "«Arsenal»ning Chempionlar ligasida «Real»dan uchragan mag‘lubiyati (2:4) londonliklar ishqibozlarining keskin e'tiroziga sabab bo‘ldi. Muxlislar ayniqsa himoyachi Ezri Konsaning harakatlaridan norozi bo‘lib, uni pozitsion xatolarga yo‘l qo‘yayotganlikda ayblashdi va tarkibdan chiqarishni talab qilishdi.\n\nShuningdek, ishqibozlar Mikel Artetani Joze Mourinyuning chuqur himoya va Kilian Mbappening tezligiga asoslangan taktikalariga tayyor turmagani uchun tanqidga olishdi. Muxlislar Bukayo Saka yo‘qligida qanot hujumlari samaradorligi pasayganini ta'kidlab, Ben Uaytni asosiy tarkibga qaytarishga chaqirishdi.",
-      "image": "https://britball.net/_nw/152/94429694.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bolelshhiki_arsenala_trebujut_ubrat_konsu_iz_sostava_i_obvinjajut_artetu_v_takticheskom_porazhenii_ot_mourinju/2026-12-10-15216"
-    },
-    {
       "title": "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
       "short": "«Real» YeChL favoritlari reytingida 1-o‘ringa chiqdi",
       "body": "Umumiy bosqichning 6-turidan so‘ng «Real» Chempionlar ligasi g‘olibligi uchun asosiy favoritlar reytingida birinchi o‘ringa ko‘tarildi. Joze Mourinyu shogirdlari 6 ta o‘yinning barchasida g‘alaba qozondi, «Arsenal» ustidan qozonilgan muvaffaqiyat (4:2) esa ularning imkoniyatlarini yanada oshirdi.\n\nReytingda ikkinchi o‘rinni «Barselona» egallab turgan bo‘lsa, amaldagi chempion PSJ uchinchi pog‘onaga tushdi. «Arsenal» mag‘lubiyatdan so‘ng o‘z o‘rnini boy berdi, biroq barqaror natijalar ko‘rsatishda davom etmoqda.",
@@ -1485,6 +1477,10 @@
       {
         "short": "Mbappe «Arsenal» muxlislarini omadli deb atadi",
         "link": "https://t.me/premliga_uz/559"
+      },
+      {
+        "short": "Muxlislar Konsa va Artetani tanqid qilishdi",
+        "link": "https://t.me/premliga_uz/560"
       }
     ]
   },
