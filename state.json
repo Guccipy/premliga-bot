@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎬 «Chelsi» afsonaviy Frenk Lempard haqida hujjatli film anons qildi",
-      "short": "«Chelsi» Lempard haqida film e'lon qildi",
-      "body": "Londonning «Chelsi» klubi o‘zining afsonaviy sobiq yarimhimoyachisi Frenk Lempard faoliyatiga bag‘ishlangan «Super Frank» nomli yangi hujjatli filmni e'lon qildi. Chelsea Studios tomonidan tayyorlangan ushbu lenta CFC+ platformasida namoyish etiladi.\n\nFilmda futbolchining hayoti va klub ichidagi ilgari ko‘rsatilmagan kadrlar joy oladi. Unda Lempardning 2001-yil iyunida «Vest Xem»dan transferidan to klub to‘purariga aylanishigacha bo‘lgan yo‘li hikoya qilinadi.\n\nFrenk «Chelsi» safida 13 mavsumda 648 ta o‘yinda 211 ta gol urib, 11 ta sovrin yutgan. Filmda Joze Mourinyu, Jon Terri va Didye Drogba ham xotiralari bilan bo‘lishadi.",
-      "image": "https://britball.net/_nw/152/53801950.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_anonsiroval_dokumentalnyj_film_o_legendarnom_frehnke_lehmparde/2026-12-10-15237"
-    },
-    {
       "title": "⚖️ Buyuk Britaniya muxolifati Endi Byornemning «Manchester Siti» rahbariyati bilan uchrashuvlari tafsilotlarini oshkor qilishni talab qildi",
       "short": "Byornemning «Siti» bilan uchrashuvlari talabi",
       "body": "Buyuk Britaniya Konservativ partiyasi yetakchisi Kemi Badenok Endi Byornemdan «Manchester Siti» egalari va vakillari bilan o‘tkazgan uchrashuvlariga oid hujjatlarni e'lon qilishni talab qildi.\n\nBadenokning ta'kidlashicha, hujjatlarda klub vakillari bilan kamida 14 ta avval oshkor etilmagan uchrashuvlar qayd etilgan. Muxolifat vakili ushbu hujjatlarni hafta oxirigacha taqdim etishni hamda amaldorlar «shaharliklar»ga qo‘yilgan moliyaviy ayblovlarni muhokama qilgan-qilmaganiga oydinlik kiritishni talab qilmoqda.\n\nMuxolifat hukumatning Premyer-liga surishtiruviga aralashishi qat'iyan yo‘l qo‘yib bo‘lmas holat ekanini ta'kidlamoqda.",
@@ -1585,6 +1577,10 @@
       {
         "short": "Pirs Morgan Kol Palmerni tanqid qildi",
         "link": "https://t.me/premliga_uz/582"
+      },
+      {
+        "short": "«Chelsi» Lempard haqida film e'lon qildi",
+        "link": "https://t.me/premliga_uz/583"
       }
     ]
   },
