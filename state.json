@@ -900,7 +900,7 @@
     "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi"
   ],
   "queue": [],
-  "gemini_next": 1796924230.7281146,
+  "gemini_next": 1796925054.4886515,
   "recent_originals": [
     "Гол «Арсенала» следовало отменить: АПЛ признала две грубые судейские ошибки",
     "«Почеттино – футбольный человек, он играл на ЧМ. Если кто-то и способен справиться с ситуацией в «МЮ», то это он. Маурисио умеет выстраивать культуру». Харгривз о тренере",
@@ -1552,5 +1552,5 @@
     ]
   },
   "digest_sent": "2026-12-09",
-  "last_error": "2026-12-10 17:27 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-10 17:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
