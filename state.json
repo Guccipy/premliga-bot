@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14878,
-      14879,
-      14880,
-      14881,
-      14882,
       14883,
       14884,
       14885,
@@ -300,12 +295,14 @@
       15187,
       15188,
       15189,
-      15176
+      15176,
+      15194,
+      15190,
+      15191,
+      15192,
+      15193
     ],
     "sportsru": [
-      1117451637,
-      1117451581,
-      1117451310,
       1117452004,
       1117452140,
       1117456770,
@@ -602,7 +599,10 @@
       1117464264,
       1117464273,
       1117464200,
-      1117464325
+      1117464325,
+      1117464367,
+      1117464377,
+      1117464387
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Joze Mourinyu «Manchester Siti» ishi bo‘yicha qarordan so‘ng APL medali haqida hazillashdi",
-    "🔥 «Barselona» ketma-ket 9 ta o‘yinda g‘alaba qozondi — to‘plar nisbati 31:9",
-    "⚡️ Rafinyada so‘nggi 4 o‘yinda 7 ta gol — bugun «Siti» darvozasiga gol urdi. «Barsa» forvardi mavsumdagi 20 o‘yinda 26 ta gol urdi",
     "📊 «Man Siti» «Barselona»ga qarshi 7 o‘yindan 6 tasida mag‘lub bo‘ldi",
     "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida",
     "🔙 Jovanni Leoni «Liverpul»ning asosiy jamoasiga qaytishga tobora yaqinlashmoqda",
@@ -897,18 +894,31 @@
     "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»",
     "🗣 Simikas «Portu» bilan 1:2 haqida: ««Liverpul» 80 daqiqa o‘yinni nazorat qildi. Natijadan juda hafsalam pir bo‘ldi. Bitta xatoni takrorlayapmiz: o‘yin 80-daqiqada tugamaydi»",
     "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi",
-    "🗣 Tchuameni «Arsenal» bilan 4:2 dan so‘ng: «Mbappe — dunyoda eng zo‘ri. U bunday saviyada o‘ynasa, aqlbovar qilmas. La Ligada kuchayishimiz kerak — «Barsa» tempida ochko yo‘qota olmaymiz»"
+    "🗣 Tchuameni «Arsenal» bilan 4:2 dan so‘ng: «Mbappe — dunyoda eng zo‘ri. U bunday saviyada o‘ynasa, aqlbovar qilmas. La Ligada kuchayishimiz kerak — «Barsa» tempida ochko yo‘qota olmaymiz»",
+    "🤕 Virjil van Deyk tizzasidagi muammolar tufayli «Portu» bilan o‘yinni o‘tkazib yubordi",
+    "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
+    "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»"
   ],
-  "queue": [],
-  "gemini_next": 1796887912.9345257,
+  "queue": [
+    {
+      "title": "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
+      "short": "Mbappe o‘ziga bo‘layotgan tanqidlar haqida gapirdi",
+      "body": "«Arsenal»ga qarshi YeChL bahsida (4:2) dubl qayd etgan «Real» forvardi Kilian Mbappe o‘ziga nisbatan bildirilayotgan tanqidlarga javob berdi.\n\nFransuz yulduzi o‘zgacha futbolchidan ko‘p narsa kutishlarini normal holat deb bilishini va maydondagi har qanday tanqidni qabul qilishga tayyorligini bildirdi:\n\n«Gohida yaxshi o‘ynaganman, gohida esa, uzr-u, axlatdek harakat qilganman. Agar kimdir yomon o‘ynayotganimni aytsa, bu mutlaqo odatiy hol. Muammo odamlar shaxsiyatga tegib, o‘zlari umuman bilmaydigan narsalar haqida gapirib, zarar yetkazmoqchi bo‘lganida boshlanadi», — dedi Mbappe.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/437/7/share/a25244_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464377-kilian-mbappe-byvalo-chto-ya-igral-kak-dermo-no-problema-voznikaet-kog.html"
+    },
+    {
+      "title": "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
+      "short": "Mourinyu Mbappe va Arsenal ustidan g‘alaba haqida",
+      "body": "«Real» bosh murabbiyi Joze Mourinyu «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng dubl muallifi Kilian Mbappe o‘yini haqida to‘xtaldi.\n\n«Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik, tarixni esa baribir futbolchilar yaratadi — bu vaziyatda Mbappe. Bu aqlbovar qilmas gol bo‘ldi. Ezri Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi», — dedi Mourinyu.\n\nMurabbiy Mbappening yakuniy driblingi va uzoq burchakka yo‘llagan zarbasini yuqori baholab, u o‘yinning eng yaxshi futbolchisi nomiga to‘la loyiq bo‘lganini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/438/7/share/2bbfeb_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464387-mourinyu-o-mbappe-konsa-ne-medlennyj-futbolist-no-kilian-zastavil-ego-.html"
+    }
+  ],
+  "gemini_next": 1796890482.327659,
   "recent_originals": [
-    "«Манчестер Юнайтед» в зоне вылета, но его атака страшнее атаки лидера АПЛ: Пол Мерсон объяснил почему",
-    "Неудачный пенальти, смех и гнев болельщиков: Уэсли Фофана может больше не сыграть за «Челси»",
-    "Безупречный «Реал» против непобедимого «Арсенала»: прогнозируемые составы на матч Лиги чемпионов",
-    "Руни стал победителем реалити-шоу на выживание в австралийских джунглях",
-    "Суд разрешил Робиньо перейти на полуоткрытый режим отбывания наказания. В 2024-м экс-форварда приговорили к 9 годам за групповое изнасилование",
-    "«Эспаньол» хочет арендовать Фернандеса-Пардо у «Ньюкасла»",
-    "Возвращение Маурисио Почеттино на «Стэмфорд Бридж»: «Челси» и «Манчестер Юнайтед» встретятся в Кубке Англии",
     "Преемник Бруну Фернандеша за 67 млн фунтов: «Манчестер Юнайтед» рискует проиграть борьбу «Баварии»",
     "Руни о победе в шоу на выживание: «Удивительный момент. Я совершал ошибки и чувствую, что меня осуждали – хотел, чтобы люди увидели меня настоящего»",
     "Андрей Аршавин: «Узнаваемость Мостового ниже, чем у меня,. АПЛ смотрели все – арабский мир, азиаты, Америка. А его кто? Испания только. Когда он играл, футбол слушали по радио»",
@@ -1051,7 +1061,14 @@
     "Цимикас про 1:2 с «Порту»: «Ливерпуль» контролировали ход игры 80 минут. Очень разочарован результатом. Мы совершаем одну и ту же ошибку: игра не заканчивается на 80-й минуте»",
     "Артета впервые проиграл испанскому клубу в ЛЧ как тренер «Арсенала» – «Реалу». Было 8 побед и 1 ничья",
     "Мбаппе уничтожил защиту «Арсенала», «Реал» забил 4 за тайм: видеообзор лондонского пожара 🔥",
-    "Тчуамени после 4:2 с «Арсеналом»: «Мбаппе – лучший в мире. Он невероятен, когда играет на таком уровне. В Ла Лиге надо прибавить – с темпом «Барсы» не можем терять очки»"
+    "Тчуамени после 4:2 с «Арсеналом»: «Мбаппе – лучший в мире. Он невероятен, когда играет на таком уровне. В Ла Лиге надо прибавить – с темпом «Барсы» не можем терять очки»",
+    "Флориан Вирц забил, но «Ливерпуль» проиграл «Порту», а Килиан Мбаппе оформил дубль против «Арсенала»",
+    "Вирджил ван Дейк пропустил матч с «Порту» из-за проблем с коленом",
+    "Микель Артета назвал старт матча с «Реалом» невозможным для воображения",
+    "«Арсенал» установил шесть неприятных рекордов после поражения от «Реала»",
+    "Артета про 2:4: «Не хочу умалять заслуг «Реала», но «Арсенал» сам внес немалый вклад в такой результат. Забей Тимбер и сделай 3:4, кто знает, что мы бы обсуждали»",
+    "Килиан Мбаппе: «Бывало, я играл как дерьмо. Но проблема возникает, когда переходят на личности. Понятно, что от особенного футболиста ждут большего – и я способен на особенные вещи»",
+    "Моуринью о Мбаппе: «Конса – не медленный футболист, но Килиан заставил его выглядеть именно так. Мы знали, как попытаться воспользоваться особенностями ДНК «Арсенала»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1416,6 +1433,10 @@
       {
         "short": "Tchuameni: «Mbappe — dunyoda eng zo‘ri»",
         "link": "https://t.me/premliga_uz/547"
+      },
+      {
+        "short": "Van Deyk tizzasidagi muammo sabab o‘ynamadi",
+        "link": "https://t.me/premliga_uz/548"
       }
     ]
   },
