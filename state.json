@@ -899,16 +899,7 @@
     "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
     "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
-      "short": "Mbappe Anrini o‘zi uchun o‘rnak deb atadi",
-      "body": "«Real» hujumchisi Kilian Mbappe «Arsenal»ga qarshi kechgan o‘yindan (4:2) so‘ng sobiq futbolchi Tyerri Anri haqida fikr bildirdi. U fransiyalik afsonani o‘zi uchun katta o‘rnak deb bilishini va uning qo‘llab-quvvatlashidan mamnunligini ta'kidladi.\n\nMbappe sobiq futbolchilar o‘yinni chuqur tushunishini va yoshligida aynan Anri ijodidan ilhomlanganini aytdi. Endilikda o‘zi ham yoshlar uchun namuna bo‘lgani sababli maydonda borini berib o‘ynashga harakat qilishini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/452/8/share/e0d70a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464528-mbappe-ob-anri-titi-otlichnyj-primer-dlya-podrazhaniya-eks-futbolisty-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796902586.334232,
   "recent_originals": [
     "Артета о дубле Райса «Реалу» со штрафных: «На втором ударе было ощущение, что 60 000 зрителей подхватили мяч и отправили в сетку. Хотим повторить это чувство»",
@@ -1477,6 +1468,10 @@
       {
         "short": "«Real» YeChL favoritlari reytingida 1-o‘ringa chiqdi",
         "link": "https://t.me/premliga_uz/561"
+      },
+      {
+        "short": "Mbappe Anrini o‘zi uchun o‘rnak deb atadi",
+        "link": "https://t.me/premliga_uz/562"
       }
     ]
   },
