@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      14936,
       14937,
       14938,
       14939,
@@ -300,7 +299,8 @@
       15242,
       15243,
       15244,
-      15245
+      15245,
+      15246
     ],
     "sportsru": [
       1117456752,
@@ -900,7 +900,7 @@
     "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda"
   ],
   "queue": [],
-  "gemini_next": 1796945543.4253347,
+  "gemini_next": 1796949336.8615413,
   "recent_originals": [
     "«Нам повезло»: Луис Энрике раскритиковал игру ПСЖ против «Астон Виллы»",
     "Почеттино об 1:1 с «Лейпцигом»: «Хорошая игра. Жаль, что «МЮ» не выиграл. Несмотря на все обстоятельства, команда сражалась очень хорошо»",
@@ -1359,5 +1359,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-10"
+  "digest_sent": "2026-12-10",
+  "last_error": "2026-12-10 23:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
