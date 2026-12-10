@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14883,
-      14884,
-      14885,
-      14886,
-      14889,
       14890,
       14891,
       14892,
@@ -300,10 +295,14 @@
       15190,
       15191,
       15192,
-      15193
+      15193,
+      15195,
+      15196,
+      15197,
+      15198,
+      15199
     ],
     "sportsru": [
-      1117452004,
       1117452140,
       1117456770,
       1117456791,
@@ -602,7 +601,8 @@
       1117464325,
       1117464367,
       1117464377,
-      1117464387
+      1117464387,
+      1117464414
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 «Man Siti» «Barselona»ga qarshi 7 o‘yindan 6 tasida mag‘lub bo‘ldi",
-    "🗣 «Uning sharofati bilan «PSJ» muvaffaqiyatga ishonishda davom etdi». Le Parisien — YeChL o‘yinidagi Safonov haqida",
-    "🔙 Jovanni Leoni «Liverpul»ning asosiy jamoasiga qaytishga tobora yaqinlashmoqda",
     "🗣 «Omadimiz keldi»: Luis Enrike PSJning «Aston Villa»ga qarshi o‘yinini tanqid qildi",
     "🗣 Pochettino «Leypsig» bilan 1:1 haqida: «Yaxshi o‘yin. «MYu» yuta olmagani achinarli. Barcha holatlarga qaramay, jamoa juda yaxshi kurashdi»",
     "📊 Flik YeChLdagi 50 ta o‘yindan 37 tasida g‘alaba qozondi — bu rekord. Tuxelda 32 ta g‘alaba bor edi",
@@ -897,17 +894,31 @@
     "🗣 Tchuameni «Arsenal» bilan 4:2 dan so‘ng: «Mbappe — dunyoda eng zo‘ri. U bunday saviyada o‘ynasa, aqlbovar qilmas. La Ligada kuchayishimiz kerak — «Barsa» tempida ochko yo‘qota olmaymiz»",
     "🤕 Virjil van Deyk tizzasidagi muammolar tufayli «Portu» bilan o‘yinni o‘tkazib yubordi",
     "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
-    "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»"
+    "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
+    "⚖️ «Manchester Siti» Aabar shartnomasidagi xatolik sabab komissiya xulosalariga e'tiroz bildiradi",
+    "💣 «Arsenal» Vinisius Juniorni 60 million yevroga sotib olish huquqi bilan ijaraga olishga tayyor",
+    "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi"
   ],
-  "queue": [],
-  "gemini_next": 1796890482.327659,
+  "queue": [
+    {
+      "title": "💣 «Arsenal» Vinisius Juniorni 60 million yevroga sotib olish huquqi bilan ijaraga olishga tayyor",
+      "short": "Arsenal Vinisiusni ijaraga olmoqchi",
+      "body": "«Arsenal» yanvardagi transfer oynasida «Real» hujumchisi Vinisius Juniorni o‘z safiga qo‘shib olish variantini ko‘rib chiqmoqda. Biroq London klubu kelishuv amalga oshishi uchun moliyaviy shartlar qo‘ydi.\n\nJurnalist Diyego Torres Romanoning ta'kidlashicha, «kanonirlar» braziliyalik vinger uchun faqat ijarani ko‘rib chiqishga tayyor. Bunda «Real» uning maoshining 50 foizini to‘lashda davom etishi kerak. Shuningdek, «Arsenal» shartnomaga majburiy bo‘lmagan, ko‘pi bilan 60 million yevrolik sotib olish opsiyasini kiritmoqchi.\n\nHozircha bu «Arsenal»ning dastlabki pozitsiyasi xolos. Vinisius joriy mavsumda 17 ta o‘yinda 3 ta gol urdi va 3 ta golli uzatma berdi.",
+      "image": "https://britball.net/_nw/151/24807681.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_gotov_arendovat_vinisiusa_zhuniora_s_opciej_vykupa_za_60_millionov_evro/2026-12-10-15197"
+    },
+    {
+      "title": "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi",
+      "short": "Pochettino Kana-Biyikga e'tibor qaratdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino akademiya hujumchisi Entso Kana-Biyikning o‘yinini diqqat bilan kuzatmoqda va uni asosiy jamoa mashg‘ulotlarida tez-tez sinab ko‘rmoqchi.\n\n«Leypsig» bilan durangdan (1:1) so‘ng «MYu»ning hujumdagi muammolari yana e'tibor markaziga tushdi. Benyamin Sheshko hali ham jarohatidan tiklanmoqda, shu sababli Pochettino yosh forvardga murojaat qilishi mumkin. 19 yoshli fransiyalik futbolchi 2025-yilda «Gavr»dan «MYu»ga o‘tgan va hozirda birinchi jamoa bilan muntazam shug‘ullanmoqda.\n\nKana-Biyik Xalqaro Premyer-liga kubogida «Monako» va «Yuventus»ga qarshi o‘yinlarda 2 ta gol urdi. «MYu» uni yanvarda ijaraga berishni ko‘rib chiqmoqda, biroq futbolchining o‘zi mavsum oxirigacha «Old Trafford»da qolishni afzal ko‘rmoqda.",
+      "image": "https://britball.net/_nw/151/84031936.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_kana_bijik_privljok_vnimanie_maurisio_pochettino_v_manchester_junajted/2026-12-10-15199"
+    }
+  ],
+  "gemini_next": 1796895321.0265934,
   "recent_originals": [
-    "Преемник Бруну Фернандеша за 67 млн фунтов: «Манчестер Юнайтед» рискует проиграть борьбу «Баварии»",
-    "Руни о победе в шоу на выживание: «Удивительный момент. Я совершал ошибки и чувствую, что меня осуждали – хотел, чтобы люди увидели меня настоящего»",
-    "Андрей Аршавин: «Узнаваемость Мостового ниже, чем у меня,. АПЛ смотрели все – арабский мир, азиаты, Америка. А его кто? Испания только. Когда он играл, футбол слушали по радио»",
-    "«Ман Сити», опасаясь слежки на «Камп Ноу», тренировался на стадионе «Эспаньола» перед матчем с «Барсой»",
-    "Тренер «Комо» и экс‑игрок «Арсенала» Фабрегас оценил работу Артеты и успехи «канониров»",
-    "«Хочу оставить след в истории клуба». Деклан Райс высказался о целях в «Арсенале»",
     "«Реал» отступает, но будущее Алексиса Мак Аллистера в «Ливерпуле» ещё не определено",
     "143 касания за матч: почему 20-летний Джастин Янссен может стать идеальным приобретением «Ливерпуля»",
     "Виртц – лучший игрок АПЛ в ноябре по версии болельщиков. У хавбека «Ливерпуля» 2+3 за 4 матча",
@@ -1051,7 +1062,13 @@
     "«Арсенал» установил шесть неприятных рекордов после поражения от «Реала»",
     "Артета про 2:4: «Не хочу умалять заслуг «Реала», но «Арсенал» сам внес немалый вклад в такой результат. Забей Тимбер и сделай 3:4, кто знает, что мы бы обсуждали»",
     "Килиан Мбаппе: «Бывало, я играл как дерьмо. Но проблема возникает, когда переходят на личности. Понятно, что от особенного футболиста ждут большего – и я способен на особенные вещи»",
-    "Моуринью о Мбаппе: «Конса – не медленный футболист, но Килиан заставил его выглядеть именно так. Мы знали, как попытаться воспользоваться особенностями ДНК «Арсенала»"
+    "Моуринью о Мбаппе: «Конса – не медленный футболист, но Килиан заставил его выглядеть именно так. Мы знали, как попытаться воспользоваться особенностями ДНК «Арсенала»",
+    "Андони Ираола похвалил Флориана Вирца и Брэдли Барколя после поражения от «Порту»",
+    "«Манчестер Сити» оспорит выводы комиссии из-за ошибки в договоре Aabar",
+    "«Арсенал» готов арендовать Винисиуса Жуниора с опцией выкупа за 60 миллионов евро",
+    "Рафинья получил высокую оценку британской прессы после победы «Барселоны» над «Манчестер Сити»",
+    "Энцо Кана-Бийик привлёк внимание Маурисио Почеттино в «Манчестер Юнайтед»",
+    "Артета о борьбе Консы и Мбаппе в 3-м голе «Реала»: «В мире найдется лишь один игрок, способный на такое. Нужно отдать должное сопернику и признать его высокое мастерство»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1428,6 +1445,10 @@
       {
         "short": "Mourinyu Mbappe va Arsenal ustidan g‘alaba haqida",
         "link": "https://t.me/premliga_uz/550"
+      },
+      {
+        "short": "Man Siti komissiya qaroriga e'tiroz bildiradi",
+        "link": "https://t.me/premliga_uz/551"
       }
     ]
   },
