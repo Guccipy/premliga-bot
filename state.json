@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      14910,
-      14911,
-      14912,
-      14914,
-      14915,
-      14917,
-      14916,
       14918,
       14919,
       14920,
@@ -300,10 +293,16 @@
       15204,
       15218,
       15219,
-      15220
+      15220,
+      15221,
+      15222,
+      15223,
+      15224,
+      15225,
+      15226,
+      15227
     ],
     "sportsru": [
-      1117456479,
       1117456588,
       1117456598,
       1117456618,
@@ -602,7 +601,8 @@
       1117464619,
       1117464636,
       1117464678,
-      1117464701
+      1117464701,
+      1117464732
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»",
-    "🔴 «Liverpul» «Bavariya»ning qiziqishi fonida Dominik Soboslayga ehtimoliy o‘rinbosar bilan shartnoma imzolab bo‘lgan",
-    "👀 Chempionlik poygasi intrigasi deyarli o‘lgan bo‘lsa ham, nima uchun APLni hamon tomosha qilish kerak?",
-    "🎮 Garnacho GTA VI o‘yinini oxirigacha o‘tib bo‘lganini ko‘rsatdi — buning uchun taxminan 50 soat kerak. «Aston Villa» vingeri 31-oktyabrdan beri maydonga tushgani yo‘q",
-    "🗣 Kurtua «Man Siti» ishi haqida: «Ular maydonda halol g‘alaba qozonishgan, ammo direktorlar tomonidan firibgarlik bo‘lgan bo‘lsa, oqibatlari bo‘lishi kerak»",
     "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
     "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»",
     "🗣 Rafinya «Barselona» Erling Xolandni qanday zararsizlantirganini aytib berdi",
@@ -897,19 +892,49 @@
     "❓ Kol Palmerning sevgilisi «Chelsi» futbolchisining janjalli tungi bazmiga qanday munosabat bildirdi?",
     "🗣 Iturralde Kurtuaning YeChL va La Ligadagi hakamlik haqidagi gaplariga munosabat bildirdi: «Unga 2025-yilda «Leypsig» va «Arsenal» bilan o‘yinlardan so‘ng hakamni tanqid qilganini eslatmoqchiman. Alvaresning ikki marta tegib ketishi haqidagi javobi-chi?»",
     "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
-    "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan"
+    "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan",
+    "❓ «U yerga umuman nimaga bording?»: Rayt-Fillips Maurisio Pochettinoning «Manchester Yunayted»ni boshqarish qaroridan hayratda",
+    "🗣 Emil Xeski «Liverpul»ni «Bavariya»ga rad javobini berishga chaqirdi va Bredli Barkoladan ko‘prog‘ini talab qildi",
+    "📉 Stiv Makmanaman Andoni Iraolaning almashtirishlari «Portu» bilan o‘yinda «Liverpul»ni qanday kuchsizlantirganini tushuntirdi",
+    "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
+    "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»"
   ],
-  "queue": [],
-  "gemini_next": 1796910130.1316483,
+  "queue": [
+    {
+      "title": "🗣 Emil Xeski «Liverpul»ni «Bavariya»ga rad javobini berishga chaqirdi va Bredli Barkoladan ko‘prog‘ini talab qildi",
+      "short": "Xeski Liverpulni Ngumohani sotmaslikka chaqirdi",
+      "body": "«Liverpul»ning sobiq hujumchisi Emil Xeski «Bavariya»ning qiziqishi fonida klub rahbariyatini Rio Ngumohani sotish ehtimolini mutlaqo rad etishga chaqirdi. Uning ta'kidlashicha, «Liverpul» o‘z iqtidoriga narx belgilamasdan, u sotilmasligini aniq ko‘rsatishi kerak.\n\nShuningdek, Xeski o‘tgan yozda 123 million funtga sotib olingan Bredli Barkolaning o‘yini haqida ham fikr bildirdi. Uning so‘zlariga ko‘ra, fransiyalik vinger ajoyib pozitsiyalarga chiqmoqda, ammo vaziyatlarni yakunlashda sovuqqonlik yetishmayapti. Agar u buni to‘g‘rilasa, Mane va Saloh darajasiga chiqa oladi.",
+      "image": "https://britball.net/_nw/152/99621994.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmil_kheski_prizval_liverpul_otkazat_bavarii_i_potreboval_bolshego_ot_brehdli_barkolja/2026-12-10-15224"
+    },
+    {
+      "title": "📉 Stiv Makmanaman Andoni Iraolaning almashtirishlari «Portu» bilan o‘yinda «Liverpul»ni qanday kuchsizlantirganini tushuntirdi",
+      "short": "Makmanaman Iraolaning qarorlarini tanqid qildi",
+      "body": "«Liverpul»ning sobiq yarimhimoyachisi Stiv Makmanaman Chempionlar ligasida «Portu»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mersisaydliklar o‘yinini tanqid qildi. Uning fikricha, Andoni Iraola jamoasi g‘alabani o‘zi qo‘ldan chiqardi, zaxiradan maydonga tushgan futbolchilar esa vaziyatni yanada yomonlashtirdi.\n\nMakmanaman Aleksander Isak, Dominik Soboslay, Viktor Munyos va Milosh Kerkezning o‘yinga qo‘shilishi jamoa tuzilmasini buzganini ta'kidladi. Uning aytishicha, «Liverpul» 1:0 hisobidan so‘ng xotirjamlikka berildi va ushbu mag‘lubiyat APLdagi bo‘lajak o‘yinlar oldidan futbolchilarning o‘ziga bo‘lgan ishonchiga salbiy ta'sir ko‘rsatishi mumkin.",
+      "image": "https://britball.net/_nw/152/73103858.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/stiv_makmanaman_objasnil_kak_zameny_andoni_iraoly_oslabili_liverpul_v_matche_s_portu/2026-12-10-15226"
+    },
+    {
+      "title": "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
+      "short": "Jeremi Chelsi uchun ideal hujumchini aytdi",
+      "body": "«Chelsi»ning sobiq yarimhimoyachisi Jeremi London klubiga Viktor Osimhenni sotib olishni maslahat berdi. Ikki karra Angliya chempionining ta'kidlashicha, Joao Pedroning jarohati Xabi Alonso jamoasi birgina hujumchiga qanchalik bog‘lanib qolganini ko‘rsatdi.\n\n«Chelsi» braziliyalik forvardsiz APLdagi 8 ta o‘yindan 5 tasida mag‘lub bo‘ldi. Jeremining fikricha, Osimhen ingliz futboliga juda mos keladi va u nafaqat gollar uradi, balki himoyada ham katta hajmda mehnat qiladi.",
+      "image": "https://britball.net/_nw/152/83226675.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ja_by_kupil_ego_nemedlenno_byvshij_igrok_nazval_idealnogo_napadajushhego_dlja_chelsi/2026-12-10-15227"
+    },
+    {
+      "title": "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»",
+      "short": "Arshavin Bekxem haqida fikr bildirdi",
+      "body": "«Zenit» va «Arsenal»ning sobiq yarimhimoyachisi Andrey Arshavin «Manchester Yunayted» sobiq futbolchisi Devid Bekxem bilan solishtirishlarga munosabat bildirdi.\n\nTROPS kubogidagi intervyusida Arshavindan o‘zini tarixdagi eng yaxshi 1000 futbolchi qatoriga kirita oladimi-yo‘qmi va o‘zini Bekxemdan kuchliroq deb hisoblaydimi, deb so‘rashdi. Arshavin: «Rostini aytsam, men uchun Bekxem futbolchidan ko‘ra ko‘proq media shaxs. Bo‘ldi, tamom», — deya javob berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/473/2/share/bfcc13_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464732-ashavin-o-sravnenii-s-bekxemom-dlya-menya-on-bolshe-mediafigura-chem-f.html"
+    }
+  ],
+  "gemini_next": 1796915022.159099,
   "recent_originals": [
-    "Габриэл сфолил на Доннарумме перед голом, судья и ВАР ошиблись. Так решила комиссия по ключевым инцидентам",
-    "«Манчестер Юнайтед» нацелился на форварда сборной Испании с отступными в € 30 млн — AS",
-    "Защитник «МЮ» Йоро пропустит не менее шести недель из-за травмы — Хан",
-    "Экспертная комиссия АПЛ назвала ошибки в судействе во время матча «Арсенала» и «Ман Сити»",
-    "«МЮ» может побороться с «Ливерпулем» за покупку защитника сборной Италии — TEAMtalk",
-    "Голкипер Алисон Бекер высказался о желании остаться в «Ливерпуле»",
-    "«Я посвятил свою жизнь Иисусу Христу»: Максанс Лакруа рассказал, как вера помогает ему преодолевать травмы",
-    "«Ливерпуль» сдержал обещание перед футболистом, завершившим карьеру в 27 лет",
     "Даже многочисленные трофеи не изменят этого: Агуэро рассказал о различиях между «Сити» и «Барселоной»",
     "Холанд лидирует в АПЛ по ударам и xG, Гросс – по созданным голевым моментам и пробегу, Виртц – по ключевым пасам, Хавертц – по офсайдам, Кудус – по обводкам, Цолакис – по сэйвам",
     "Игроки «МЮ» по отдельности приедут на «Олд Траффорд» перед матчем с «Лейпцигом» – чтобы избежать повторения ситуации с протестующими фанатами (The Sun)",
@@ -1051,7 +1076,15 @@
     "Итурральде о словах Куртуа про судейство в ЛЧ и Ла Лиге: «Хочу напомнить ему, что он критиковал судью после матча с «Лейпцигом» и после игры с «Арсеналом» в 2025-м. А его ответ на двойное касание Альвареса»",
     "Галлас о Салиба: «Идеальный момент для его ухода – если «Арсенал» выиграет АПЛ или ЛЧ в конце сезона. Он проявил себя с лучшей стороны, фанаты могут быть благодарны»",
     "Каррагер о Консе против Мбаппе: «Играть один в один против самого быстрого футболиста – чистое безумие. «Арсенал» не проявил должного уважения к, возможно, лучшему в мире»",
-    "Олисе стал первым игроком Бундеслиги стоимостью в 200 млн евро на Transfermarkt и пятым в истории. В топ-10 самых дорогих игроков чемпионата – 6 из «Баварии»"
+    "Олисе стал первым игроком Бундеслиги стоимостью в 200 млн евро на Transfermarkt и пятым в истории. В топ-10 самых дорогих игроков чемпионата – 6 из «Баварии»",
+    "Унаи Эмери связал своё будущее с «Астон Виллой» до 2031 года",
+    "«Зачем ты вообще туда пошёл?»: Райт-Филлипс удивлён решением Маурисио Почеттино возглавить «Манчестер Юнайтед»",
+    "Жозе Моуринью не удержался от насмешки над Арсеном Венгером после победы над «Арсеналом»",
+    "Эмиль Хески призвал «Ливерпуль» отказать «Баварии» и потребовал большего от Брэдли Барколя",
+    "Джуд Беллингем вступился за Эзри Консу и раскрыл тактический замысел Жозе Моуринью",
+    "Стив Макманаман объяснил, как замены Андони Ираолы ослабили «Ливерпуль» в матче с «Порту»",
+    "Я бы купил его немедленно: Бывший игрок назвал идеального нападающего для «Челси»",
+    "Ашавин о сравнении с Бекхэмом: «Для меня он больше медиафигура, чем футболист»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1508,6 +1541,10 @@
       {
         "short": "Olisening narxi 200 million yevroga yetdi",
         "link": "https://t.me/premliga_uz/571"
+      },
+      {
+        "short": "Rayt-Fillips Pochettinoning qaroridan hayratda",
+        "link": "https://t.me/premliga_uz/572"
       }
     ]
   },
