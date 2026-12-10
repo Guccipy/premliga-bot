@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 Andoni Iraola «Liverpul»da ispaniyalik iqtidor Alberto Moleyroni ko‘rmoqchi",
-      "short": "Iraola Moleyroni Liverpulda ko'rmoqchi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Vilyarreal» yarimhimoyachisi Alberto Moleyroni sotib olishdan manfaatdor. 23 yoshli ispaniyalik futbolchiga shuningdek «Arsenal», «Atletiko», «Milan» va «PSJ» ham qiziqish bildirmoqda.\n\nMoleyro 2025-yilning yozida «Las-Palmas»dan «Vilyarreal»ga o‘tgan edi. Joriy mavsumda u 22 ta o‘yinda 2 ta gol urdi va 7 ta golli uzatmani amalga oshirdi. Futbolchi hujumning chap qanotida va hujumkor yarimhimoyachi pozitsiyasida o‘ynay oladi.\n\nAngliya klublarining asosiy raqobatchisi «Barselona» hisoblanadi, chunki futbolchi yoshligidan ushbu klubga ishqibozlik qiladi. Biroq «Vilyarreal» mavsum o‘rtasida o‘zining yetakchi futbolchisini sotishni xohlamayapti.",
-      "image": "https://britball.net/_nw/152/25554862.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/andoni_iraola_khochet_videt_v_liverpule_ispanskogo_talanta_alberto_molejro/2026-12-10-15230"
-    },
-    {
       "title": "✈️ 15 minggacha «Sanderlend» fanatlari «Nyukasl» ishqibozlariga alam qildirish uchun Milanga yo‘l oldi",
       "short": "Sanderlend fanatlari Milanga yo'l oldi",
       "body": "Uch yil muqaddam «Nyukasl» muxlislari Milanda «Sanderlend» fanatlari hech qachon bu yerga kela olmasligini kuylashgandi. Bugun esa «qora mushuklar»ning minglab ishqibozlari Yevropa ligasining «Milan»ga qarshi o‘yini uchun Italiyaga yo‘l olmoqda.\n\nThe Guardian xabariga ko‘ra, tashrif buyurgan angliyalik fanatlar soni 15 ming kishiga yetishi mumkin, garchi rasmiy mehmondorchilik kvotasi 4287 ta chiptani tashkil etsa-da. Parvozlarning qimmatligi sababli muxlislar Budapesht va Xelsinki kabi boshqa shaharlar orqali yetib borishmoqda.\n\nUshbu safarga «Nyukasl» bilan azaliy raqobat alohida ma'no bag‘ishlamoqda. 2023-yil sentabrida «qarg‘alar» fanatlari raqiblarini ustidan kulgandi. Endi «Sanderlend» muxlislari bunga yirik yevrosafar bilan javob qaytarish imkoniyatiga ega bo‘ldi.",
@@ -1565,6 +1557,10 @@
       {
         "short": "APL klublari Belyoga qiziqmoqda",
         "link": "https://t.me/premliga_uz/577"
+      },
+      {
+        "short": "Iraola Moleyroni Liverpulda ko'rmoqchi",
+        "link": "https://t.me/premliga_uz/578"
       }
     ]
   },
