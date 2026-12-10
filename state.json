@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      14906,
-      14907,
-      14908,
-      14909,
       14910,
       14911,
       14912,
@@ -300,13 +296,13 @@
       15214,
       15215,
       15216,
-      15217
+      15217,
+      15204,
+      15218,
+      15219,
+      15220
     ],
     "sportsru": [
-      1117456818,
-      1117456291,
-      1117456305,
-      1117456353,
       1117456479,
       1117456588,
       1117456598,
@@ -602,7 +598,11 @@
       1117464482,
       1117464528,
       1117464559,
-      1117464569
+      1117464569,
+      1117464619,
+      1117464636,
+      1117464678,
+      1117464701
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🏅 6 ta seyv ijro etgan Safonov L’Equipe talqini bo‘yicha 8 ball bilan «PSJ» — «Aston Villa» uchrashuvining eng yaxshi futbolchisi bo‘ldi",
-    "🧤 «Jarohat bor degan shubha bilan». Safonovning rafiqasi YeChL o‘yinidan so‘ng Matveyning yirtilgan qo‘lqoplarini ko‘rsatdi",
-    "🇸🇦 Saudiya konsorsiumi «MYu»ni 8-10 milliard dollarga sotib olish bo‘yicha muzokaralar olib bormoqda — Telegraph Sport",
-    "🗣 Mikael Silvestr Leni Yoro nima uchun «Manchester Yunayted»da hali o‘z salohiyatini to‘liq ochib bermaganini tushuntirdi",
-    "🗣 Antonio Nusa «RB Leypsig» «Manchester Yunayted» ustidan g‘alabaga loyiq edi deb hisoblaydi",
-    "🌟 Meyson Maunt «Manchester Yunayted»dagi eng yaxshi o‘yinini o‘tkazdi: Ouen Xargrivz va Maurisio Pochettino hayratda",
-    "🗣 Suness Fergyuson o‘rniga «MYu»ni boshqarishi mumkin edi: ««Reynjers» xo‘jayini 1989-yilda klubni sotib olmoqchi bo‘lgan va mening tayinlovimni muhokama qilgandi. «Liverpul»ga qarshi o‘yinda meni tasavvur qila olasizmi?»",
     "🗣 Entso «Chelsi»ga gol ursa, nishonlamaydi: «Har doim hurmat ko‘rsatish kerak. Bu ajoyib o‘yin bo‘lishiga ishonaman, sobiq jamoadoshlarimni yana ko‘raman»",
     "🔴 «Liverpul» «Bavariya»ning qiziqishi fonida Dominik Soboslayga ehtimoliy o‘rinbosar bilan shartnoma imzolab bo‘lgan",
     "👀 Chempionlik poygasi intrigasi deyarli o‘lgan bo‘lsa ham, nima uchun APLni hamon tomosha qilish kerak?",
@@ -897,19 +890,67 @@
     "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
     "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
     "🗣 «Arsenal» bilan 4:2 dan so‘ng Kurtua hakamlik haqida: «YeChLda qoidalarga qat'iy amal qilinadi. Ispaniyada har doim ham bunday emas»",
-    "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi"
+    "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi",
+    "🎯 Vensan Kompani Enso Mareskaning ishonchini yo‘qotgan Fil Fodenning faoliyatini saqlab qolishga tayyor",
+    "⚔️ «Sanderlend» «Milan»ga chaqiriq tashlaydi: Yevropa ligasidagi APL klublari o‘yinlari anonsi",
+    "🛡 Eng yaxshi himoya uzluksiz peshqadamga qarshi: «Brayton» «Monako»ni qabul qiladi",
+    "❓ Kol Palmerning sevgilisi «Chelsi» futbolchisining janjalli tungi bazmiga qanday munosabat bildirdi?",
+    "🗣 Iturralde Kurtuaning YeChL va La Ligadagi hakamlik haqidagi gaplariga munosabat bildirdi: «Unga 2025-yilda «Leypsig» va «Arsenal» bilan o‘yinlardan so‘ng hakamni tanqid qilganini eslatmoqchiman. Alvaresning ikki marta tegib ketishi haqidagi javobi-chi?»",
+    "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
+    "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan"
   ],
-  "queue": [],
-  "gemini_next": 1796907372.9853008,
+  "queue": [
+    {
+      "title": "⚔️ «Sanderlend» «Milan»ga chaqiriq tashlaydi: Yevropa ligasidagi APL klublari o‘yinlari anonsi",
+      "short": "Yevropa ligasi: APL klublari o‘yinlari anonsi",
+      "body": "Payshanba kuni Yevropa ligasi umumiy bosqichining 6-tur o‘yinlari bo‘lib o‘tadi. Unda APL sharafini «Sanderlend», «Bornmut» va «Kristal Pelas» jamoalari himoya qiladi.\n\n«Kristal Pelas» Polshaning Biyalistok shahrida safar o‘yinini o‘tkazsa, turnir debyutanti «Bornmut» o‘z uyida Chexiyaning «Viktoriya» jamoasini qabul qiladi. Bu uchrashuvlar jamoalarga pley-off yo‘lida muhim ochkolarni taqdim etishi mumkin.\n\nTunning markaziy uchrashuvi esa «San-Siro»da bo‘lib o‘tadi. «Sanderlend» o‘z tarixida ilk bor yevrokuboklarda «Milan» bilan kuch sinishadi. Ruben Amorim shogirdlari ushbu muhim bahsda omadini sinab ko‘radi.",
+      "image": "https://britball.net/_nw/152/83942562.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sanderlend_brosit_vyzov_milanu_prevju_matchej_klubov_apl_v_lige_evropy/2026-12-10-15218"
+    },
+    {
+      "title": "🛡 Eng yaxshi himoya uzluksiz peshqadamga qarshi: «Brayton» «Monako»ni qabul qiladi",
+      "short": "«Brayton» Konferensiyalar ligasida «Monako»ga qarshi",
+      "body": "Payshanba kuni Konferensiyalar ligasining 5-tur markaziy uchrashuvida «Brayton» o‘z maydonida «Monako»ni qabul qiladi. Bellashuv ertasi kuni Toshkent vaqti bilan 01:00 da start oladi. Fabian Xyurtceler shogirdlari ushbu g‘alaba evaziga turnir jadvalida raqibni ortda qoldirishi mumkin.\n\nIngliz klubi 4 ta o‘yinda 10 ochko jamg‘argan hamda 9 ta gol urib, birorta ham gol o‘tkazib yubormagan. Biroq APLdagi so‘nggi 4 ta o‘yinda gol ura olmagan «Brayton» hujumdagi muammolarni hal qilishi lozim.\n\nUchrashuvda mezbonlarga Mitoma, Fergyuson, Yalkuye, O‘Rayli va kapitan Lyuis Dank yordam bera olmaydi. «Monako» safida esa Fati va Brunner jarohatlangan, Golovinning maydonga tushishi so‘roq ostida.",
+      "image": "https://britball.net/_nw/152/37998074.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/luchshaja_oborona_protiv_bezuprechnogo_lidera_brajton_primet_monako/2026-12-10-15219"
+    },
+    {
+      "title": "❓ Kol Palmerning sevgilisi «Chelsi» futbolchisining janjalli tungi bazmiga qanday munosabat bildirdi?",
+      "short": "Palmerning sevgilisi uning bazmiga munosabat bildirdi",
+      "body": "«Chelsi» futbolchilari Kol Palmer va Morgan Rojersning Londondagi mehmonxonaga politsiya chaqirilishi bilan yakunlangan tungi bazmi futbolchining shaxsiy hayotidagi muammolar haqidagi mish-mishlarga sabab bo‘ldi. Biroq uning sevgilisi Oliviya Xolderga yaqin manbaning ta'kidlashicha, juftlik ajrashmoqchi emas.\n\nYekshanbadan dushanbaga o‘tar kechasi 18 kishilik kompaniya mehmonxonaga joylashmoqchi bo‘lgan, biroq xodimlar ularni qabul qilmay, politsiya chaqirishgan. Xabarlarga ko‘ra, Palmer va Rojersdan tashqari boshqa bir shaxs tajovuzkorlik ko‘rsatgan. Xodimlar ularni chiqarib yuborgan, hech kim hibsga olinmagan.\n\nMehmonxona xodimi rad etilishga shunchaki bo‘sh xonalarning yo‘qligi sabab bo‘lganini aytdi. Xolderning yaqinlari esa mish-mishlarni rad etib, juftlik barchasini muhokama qilgani va munosabatlari joyida ekanini ma'lum qildi.",
+      "image": "https://britball.net/_nw/152/57318302.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kak_devushka_koula_palmera_otreagirovala_na_skandalnuju_nochnuju_guljanku_futbolista_chelsi/2026-12-10-15220"
+    },
+    {
+      "title": "🗣 Iturralde Kurtuaning YeChL va La Ligadagi hakamlik haqidagi gaplariga munosabat bildirdi: «Unga 2025-yilda «Leypsig» va «Arsenal» bilan o‘yinlardan so‘ng hakamni tanqid qilganini eslatmoqchiman. Alvaresning ikki marta tegib ketishi haqidagi javobi-chi?»",
+      "short": "Iturralde Kurtuaning hakamlik haqidagi fikriga javobi",
+      "body": "Sobiq hakam Eduardo Iturralde Gonsales «Real» darvozaboni Tibo Kurtuaning Chempionlar ligasi va La Ligadagi hakamlik farqlari haqidagi bayonotiga munosabat bildirdi. Belgiyalik posbon «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng Yevropada qoidalarga qat'iy amal qilinishini aytgandi.\n\nIturralde Kurtuaning o‘zi ham ilgari hakamlarni tanqid qilganini eslatib o‘tdi. Uning so‘zlariga ko‘ra, Tibo «Leypsig» va 2025-yil aprelida «Arsenal»ga qarshi o‘yinlardan so‘ng hakamlar qarorlaridan norozi bo‘lgan.\n\nShuningdek, sobiq hakam «Atletiko» Xulian Alvaresning penaltidagi ikkilamchi tegishi bo‘yicha e'tiroz bildirganda, Kurtua ularni doimiy noliydiganlar deb ataganini ham qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/461/9/share/cf4518_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464619-iturralde-o-slovax-kurtua-pro-sudejstvo-v-la-lige-i-lch-xochu-napomnit.html"
+    },
+    {
+      "title": "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
+      "short": "Gallas Salibaning «Arsenal»dan ketish vaqtini aytdi",
+      "body": "«Arsenal»ning sobiq kapitani Vilyam Gallas himoyachi Vilyam Saliba agar jamoa ushbu mavsumda sovrin yutsa, klubni tark etishi kerak degan fikrda. Uning ta'kidlashicha, APL yoki Chempionlar ligasidagi g‘alaba ketish uchun eng qulay fursat bo‘ladi.\n\nGallas Salibaning «Arsenal» uchun qilgan mehnatini yuqori baholadi. Uning aytishicha, fransiyalik futbolchi Gabriel Magalyaes bilan ajoyib juftlik hosil qildi va jamoaga katta foyda keltirdi. Sovrin bilan ketgan taqdirda muxlislar undan faqat minnatdor bo‘lishadi.\n\nHozirda Saliba jarohatidan so‘ng tiklanmoqda. Gallas unga sabrli bo‘lishni va safga qaytgach, avvalgi yuqori sport formasini namoyish etishga tayyor turishni maslahat berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/463/6/share/1ec66c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464636-gallas-o-saliba-idealnyj-moment-dlya-ego-uxoda-esli-arsenal-vyigraet-a.html"
+    },
+    {
+      "title": "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan",
+      "short": "Olisening narxi 200 million yevroga yetdi",
+      "body": "«Bavariya» vingeri Maykl Olise Transfermarkt portalida qiymati 200 million yevroga yetgan Germaniya Bundesligasining birinchi futbolchisi bo‘ldi. U futbol tarixida ushbu marrani zabt etgan beshinchi o‘yinchi aylandi — bungacha faqat Kilian Mbappe, Vinisius, Erling Xoland va Lamin Yamal 200 mln yevrolik marradan o‘tgan edi.\n\n24 yoshli fransiyalik futbolchining bozordagi narxi 180 milliondan 200 million yevroga ko‘tarildi.\n\nGermaniya chempionatining eng qimmat 10 ta futbolchisi ro‘yxatida 6 nafar «Bavariya» vakili joy olgan. Ular orasida Aleksandar Pavlovich (100 mln) va Dayo Upamekano (75 mln) ham bor.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/470/1/share/b352d0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464701-olise-stal-pervym-igrokom-bundesligi-stoimostyu-v-200-mln-evro-na-tran.html"
+    }
+  ],
+  "gemini_next": 1796910130.1316483,
   "recent_originals": [
-    "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk",
-    "Алиссон может остаться, Мамардашвили уйти: «Ливерпуль» присматривается к запасному вратарю ПСЖ",
-    "Гендиректор «Ман Сити» о возможных санкциях по делу о финансовых нарушениях: «Я не беспокоюсь, разумеется»",
-    "Ираола об удалении Барколя в  игре с «Челси»: «Нужно уметь контролировать эмоции. У Брэдли были большие ожидания после гола «Сандерленду». Стоит сосредоточиться на позитиве»",
-    "Школа у базы «Манчестер Юнайтед» отменила уроки из-за риска новых протестов фанатов клуба",
-    "«Я только что посмотрел все результаты». Уэйн Руни — после возвращения из джунглей",
-    "Артета о Моуринью: «Жозе достоин восхищения, он умеет находить общий язык с людьми и действует умно. Но задача – не победить его, а обыграть «Реал»",
-    "Мерсон считает, что атака «Арсенала» уступает даже «МЮ»: «Нападение и близко не на уровне других 4–5 клубов АПЛ, и Артету надо посвятить в рыцари за феноменальную работу»",
     "Габриэл сфолил на Доннарумме перед голом, судья и ВАР ошиблись. Так решила комиссия по ключевым инцидентам",
     "«Манчестер Юнайтед» нацелился на форварда сборной Испании с отступными в € 30 млн — AS",
     "Защитник «МЮ» Йоро пропустит не менее шести недель из-за травмы — Хан",
@@ -1051,7 +1092,15 @@
     "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
     "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»",
     "Куртуа о судействе после 4:2 с «Арсеналом»: «В ЛЧ правила соблюдаются неукоснительно. В Испании так происходит не всегда»",
-    "Эмери и «Астон Вилла» продлили контракт до 2031 года"
+    "Эмери и «Астон Вилла» продлили контракт до 2031 года",
+    "Венсан Компани готов спасти карьеру Фила Фодена, потерявшего доверие Энцо Марески",
+    "«Сандерленд» бросит вызов «Милану»: превью матчей клубов АПЛ в Лиге Европы",
+    "Лучшая оборона против безупречного лидера: «Брайтон» примет «Монако»",
+    "Как девушка Коула Палмера отреагировала на скандальную ночную гулянку футболиста «Челси»?",
+    "Итурральде о словах Куртуа про судейство в ЛЧ и Ла Лиге: «Хочу напомнить ему, что он критиковал судью после матча с «Лейпцигом» и после игры с «Арсеналом» в 2025-м. А его ответ на двойное касание Альвареса»",
+    "Галлас о Салиба: «Идеальный момент для его ухода – если «Арсенал» выиграет АПЛ или ЛЧ в конце сезона. Он проявил себя с лучшей стороны, фанаты могут быть благодарны»",
+    "Каррагер о Консе против Мбаппе: «Играть один в один против самого быстрого футболиста – чистое безумие. «Арсенал» не проявил должного уважения к, возможно, лучшему в мире»",
+    "Олисе стал первым игроком Бундеслиги стоимостью в 200 млн евро на Transfermarkt и пятым в истории. В топ-10 самых дорогих игроков чемпионата – 6 из «Баварии»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1480,6 +1529,10 @@
       {
         "short": "Emeri «Aston Villa» bilan shartnomani uzaytirdi",
         "link": "https://t.me/premliga_uz/564"
+      },
+      {
+        "short": "Kompani Fodenni «Bavariya»ga olib o‘tmoqchi",
+        "link": "https://t.me/premliga_uz/565"
       }
     ]
   },
