@@ -899,16 +899,7 @@
     "🗣 Nevill «Man Siti»dan 4-5 mavsum davomida 25-30 ochkodan olib tashlash kerak deb hisoblaydi: «Shunda ular yevrokuboklarga chiqa olmaydi. Agar ularning ligasi tushirilib, darhol qaytib kelishsa, bu noto‘g‘ri bo‘ladi»",
     "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda"
   ],
-  "queue": [
-    {
-      "title": "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda",
-      "short": "Goal YeChL favoritlari reytingini yangiladi",
-      "body": "Goal portali Chempionlar ligasida g‘olib chiqishga da'vogar jamoalarning yangilangan reytingini e'lon qildi. Turnir umumiy bosqichining 6-tur o‘yinlaridan so‘ng da'vogarlar ro‘yxatida o‘zgarishlar yuz berdi.\n\nYangi reytingda «Barselona» peshqadamga aylanib oldi. Ikkinchi o‘rinni Madridning «Real» klubi egallab turgan bo‘lsa, kuchli uchlikni «PSJ» yakunladi. Kuchli beshlikdan «Arsenal» va «Manchester Siti» joy oldi.\n\nShuningdek, top-10 talikka «Dortmund» (6), «Liverpul» (7), «Bavariya» (8), «Atletiko» (9) va «Komo» (10) kirdi. «Inter» 12-o‘rinda, «Galatasaroy» 16-o‘rinda, «Manchester Yunayted» esa 19-pog‘onada qayd etilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/530/4/share/73113a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465304-barselona-glavnyj-favorit-lch-po-versii-goal-real-2-j-pszh-3-j-arsenal.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796939836.179773,
   "recent_originals": [
     "У Рафиньи 7 мячей в 4 последних матчах – сегодня гол в ворота с «Сити». Форвард «Барсы» забил 26 голов в 20 играх сезона за клуб",
@@ -1341,6 +1332,10 @@
       {
         "short": "Nevill Siti jazolanishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/593"
+      },
+      {
+        "short": "Goal YeChL favoritlari reytingini yangiladi",
+        "link": "https://t.me/premliga_uz/594"
       }
     ]
   },
