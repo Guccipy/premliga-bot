@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
-      "short": "MYu Raum transferidan voz kechdi",
-      "body": "«Manchester Yunayted» qishki transfer oynasida «RB Leypsig»ning chap qanot himoyachisi David Raumni sotib olish imkoniyatini ko‘rib chiqmayapti.\n\n28 yoshli Germaniya terma jamoasi a'zosining nemis klubi bilan shartnomasi 2027-yil yozida yakuniga yetadi. Himoyachini arzonroq narxda qo‘lga kiritish imkoniyati bir qator Yevropa klublari, jumladan «Milan» e'tiborini tortgandi.\n\n«MYu» chap qanot himoyachisi izlashda davom etmoqda. Avvalroq Raum nomzodini «RB Leypsig»da faoliyat yuritgan Kristofer Vivell taklif qilgan edi, ammo mankuniylar rejasida yanvar oyidagi bu transfer butunlay istisno qilingan.",
-      "image": "https://britball.net/_nw/152/55877374.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_otkazalsja_ot_transfera_davida_rauma_v_janvare/2026-12-10-15245"
-    },
-    {
       "title": "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
       "short": "Yuventus 6-turdan so‘ng YELda peshqadam",
       "body": "«Yuventus» Yevropa Ligasi umumiy bosqichining 6-turidan so‘ng 16 ochko jamg‘arib, turnir jadvalida 1-o‘ringa ko‘tarilib oldi.\n\nTurinliklardan bir ochko ortda qolayotgan «Bayer», «Benfika» va «Bornmut» 2–4-o‘rinlarni band etgan. 1/8 finalga to‘g‘ridan-to‘g‘ri chiqishni kafolatlovchi kuchli sakkizlikdan «Ferentsvarosh», NEK (13 ochkodan), «Yunion» va «AZ» (12 ochkodan) joy oldi.\n\n«Olimpiakos» 9-o‘rinda (11 ochko), «Milan» 14-o‘rinda (9 ochko), «Lion» esa 18-pog‘onada (9 ochko). Arsen Zaxaryan to‘p suradigan «Real Sosyedad» 8 ochko bilan 20-o‘rinda bormoqda. Birorta ham ochko jamg‘ara olmagan «Ararat-Armeniya» esa so‘nggi pog‘onada qoldi.",
@@ -1365,6 +1357,10 @@
       {
         "short": "Entso «Chelsi» bilan kelishuvdan qaytgan",
         "link": "https://t.me/premliga_uz/597"
+      },
+      {
+        "short": "MYu Raum transferidan voz kechdi",
+        "link": "https://t.me/premliga_uz/598"
       }
     ]
   },
