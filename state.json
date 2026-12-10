@@ -303,8 +303,6 @@
       15176
     ],
     "sportsru": [
-      1117451751,
-      1117451748,
       1117451720,
       1117451714,
       1117451637,
@@ -602,7 +600,9 @@
       1117464226,
       1117464232,
       1117464238,
-      1117464245
+      1117464245,
+      1117464264,
+      1117464273
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Pochettino — futbol odami, u JChda o‘ynagan. «MYu»dagi vaziyatni o‘nglay olsa, faqat u eplaydi. Maurisio madaniyat yarata oladi». Xargrivz murabbiy haqida",
-    "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»",
     "🚨 Koul Palmer va Morgan Rodjers politsiya hamrohligida Mayfair mehmonxonasini tark etdi",
     "🗣 Joze Mourinyu «Manchester Siti» ishi bo‘yicha qarordan so‘ng APL medali haqida hazillashdi",
     "🔥 «Barselona» ketma-ket 9 ta o‘yinda g‘alaba qozondi — to‘plar nisbati 31:9",
@@ -897,13 +895,22 @@
     "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
     "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
     "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
-    "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»"
+    "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»",
+    "🗣 Simikas «Portu» bilan 1:2 haqida: ««Liverpul» 80 daqiqa o‘yinni nazorat qildi. Natijadan juda hafsalam pir bo‘ldi. Bitta xatoni takrorlayapmiz: o‘yin 80-daqiqada tugamaydi»",
+    "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi"
   ],
-  "queue": [],
-  "gemini_next": 1796869856.6375377,
+  "queue": [
+    {
+      "title": "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi",
+      "short": "Arteta YeChLda ilk bor Ispaniya klubiga yutqazdi",
+      "body": "Mikel Arteta «Arsenal» bosh murabbiyi sifatida Chempionlar ligasida ilk bor Ispaniya klubiga mag‘lub bo‘ldi.\n\nLondonliklar guruh bosqichi doirasida o‘z maydonida «Real»ga 2:4 hisobida imkoniyatni boy berishdi.\n\nBungacha Artetaning YeChLda Ispaniya jamoalariga qarshi natijalari 8 ta g‘alaba va bitta durangdan iborat edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/427/3/share/8ae406_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117464273-arteta-vpervye-proigral-ispanskomu-klubu-v-lch-kak-trener-arsenala.html"
+    }
+  ],
+  "gemini_next": 1796874418.1015751,
   "recent_originals": [
-    "Райс и «Арсенал» продлили контракт до 2031 года. Деклан будет получать 350 000 фунтов в неделю – больше всех в команде наряду с Сака",
-    "«Зенит» отказался от трансфера Дельгадо за 12-15 млн евро. Опорника «Боки» сине-бело-голубым предлагали агенты, им интересуются «Челси» и «Астон Вилла» (Анар Ибрагимов)",
     "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом",
     "«Ливерпуль» заинтересован в трансфере Даниэля Свенссона",
     "«Манчестер Юнайтед» в зоне вылета, но его атака страшнее атаки лидера АПЛ: Пол Мерсон объяснил почему",
@@ -1051,7 +1058,9 @@
     "Беллингем после 4:2 с «Арсеналом»: «Штрафные Райса стояли перед глазами всю неделю – хотелось победить, чтобы отомстить, в том числе. «Реалу» есть что доказывать»",
     "Ираола о поражении от «Порту»: «Ливерпуль» был очень хорош 80 минут, контролировал игру. Даже 1:1 было бы несправедливо, а уж 1:2 – тем более»",
     "Артера про 2:4 с «Реалом»: «Я разочарован и результатом, и тем, как «Арсенал» отдал игру, и тем, как пропускал. Из-за наших ошибок задача стала слишком сложной»",
-    "Фарьоли о победе над «Ливерпулем»: «При счете 1:1 игроки «Порту» в один голос сказали: «Мы выиграем этот матч». Не думаю, что такой результат – случайность»"
+    "Фарьоли о победе над «Ливерпулем»: «При счете 1:1 игроки «Порту» в один голос сказали: «Мы выиграем этот матч». Не думаю, что такой результат – случайность»",
+    "Цимикас про 1:2 с «Порту»: «Ливерпуль» контролировали ход игры 80 минут. Очень разочарован результатом. Мы совершаем одну и ту же ошибку: игра не заканчивается на 80-й минуте»",
+    "Артета впервые проиграл испанскому клубу в ЛЧ как тренер «Арсенала» – «Реалу». Было 8 побед и 1 ничья"
   ],
   "daily": {
     "2026-12-09": [
@@ -1404,6 +1413,10 @@
       {
         "short": "Faryoli «Portu»ning g‘alabasi haqida gapirdi",
         "link": "https://t.me/premliga_uz/544"
+      },
+      {
+        "short": "Simikas «Portu» bilan mag‘lubiyat haqida",
+        "link": "https://t.me/premliga_uz/545"
       }
     ]
   },
