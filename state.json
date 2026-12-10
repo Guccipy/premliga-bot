@@ -900,7 +900,7 @@
     "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»"
   ],
   "queue": [],
-  "gemini_next": 1796864236.381218,
+  "gemini_next": 1796865112.6282916,
   "recent_originals": [
     "Финт Лионеля Месси, который поставил Джеймса Милнера на колени и заставил Пепа Гвардиолу схватиться за голову",
     "Райс и «Арсенал» продлили контракт до 2031 года. Деклан будет получать 350 000 фунтов в неделю – больше всех в команде наряду с Сака",
@@ -1403,5 +1403,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-09"
+  "digest_sent": "2026-12-09",
+  "last_error": "2026-12-10 01:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
