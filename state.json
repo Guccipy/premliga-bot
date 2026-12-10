@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💬 Oreliyen Tchuameni «Real» bilan yangi shartnomasiga qaramay «Liverpul»ga o‘tishni rad etmadi",
-      "short": "Tchuameni «Liverpul»ga o‘tishni rad etmadi",
-      "body": "«Real» yarimhimoyachisi Oreliyen Tchuameni kelajakda «Liverpul»ga o‘tish imkoniyatini rad etmadi, garchi u Ispaniya klubida baxtli ekanini ta'kidlagan bo‘lsa-da. Mersisaydliklar fransiyalik futbolchiga «Monako»da o‘ynagan davridan beri qiziqib kelishadi.\n\nChempionlar ligasida «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng Tchuameni CBS Sports efirida Jeymi Karragerning savoliga javob berdi. U «Monako»dan keyin «Real»ni tanlagani hayotidagi eng yaxshi qaror bo‘lganini, ammo «Liverpul» ham ajoyib klub ekanini aytdi. Kelajakda nima bo‘lishini bilib bo‘lmaydi, lekin hozir Madridda juda baxtliman, deya qo‘shimcha qildi futbolchi.",
-      "image": "https://britball.net/_nw/152/61286525.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/orelen_tchuameni_ne_iskljuchil_transfer_v_liverpul_nesmotrja_na_novyj_kontrakt_s_realom/2026-12-10-15213"
-    },
-    {
       "title": "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
       "short": "Anri Artetaning qarorini tushunmadi",
       "body": "«Arsenal»ning afsonaviy sobiq hujumchisi Tyerri Anri Chempionlar ligasining «Real»ga qarshi o‘yinida (2:4) Mikel Artetaning ikkinchi bo‘limda Martin Edegorni zaxiraga olganidan hayron qoldi. Londonliklarga yana ikkita gol kerak edi, lekin murabbiy birinchi bo‘limda gol urgan eng kreativ o‘yinchisini maydondan oldi.\n\nAnrining ta'kidlashicha, jamoaga gollar va kreativlik kerak bo‘lgan bir vaqtda Edegorning bir soatlik o‘yindan so‘ng almashtirilishi tushunarsiz. U o‘z vazifasini bajardi va gol urdi. «Tottenxem» bilan o‘yinda ham shunday bo‘lgandi. Martin bu qarordan mamnun ko‘rinmadi va bu to‘g‘ri reaksiya, dedi Anri.",
@@ -1469,6 +1461,10 @@
       {
         "short": "Karrager «Arsenal» murabbiyini aybladi",
         "link": "https://t.me/premliga_uz/555"
+      },
+      {
+        "short": "Tchuameni «Liverpul»ga o‘tishni rad etmadi",
+        "link": "https://t.me/premliga_uz/556"
       }
     ]
   },
