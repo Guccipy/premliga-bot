@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "✍️ Entso Fernandes «Chelsi» bilan yangi shartnomani og‘zaki kelishib olgan, ammo «Man Siti»ga o‘tish uchun fikridan qaytgan",
-      "short": "Entso «Chelsi» bilan kelishuvdan qaytgan",
-      "body": "«Chelsi» rahbariyati Entso Fernandes «Manchester Siti»ga o‘tishni talab qilishidan oldin u bilan yangi shartnoma bo‘yicha og‘zaki kelishuvga erishdik deb hisoblagandi.\n\nBiroq bu og‘zaki kelishuv barbod bo‘ldi: yozgi transfer oynasining so‘nggi haftalarida argentinalik futbolchi «Manchester Siti»ga o‘tish niyatini ochiq bildirdi. Mankuniylar transfer oynasining so‘nggi kunida yarimhimoyachi uchun qat'iy belgilangan 125 million funt sterling to‘lashdi.\n\nManbalarga ko‘ra, ketishidan oldin Fernandesning jamoadoshlari bilan ham munosabatlari yomonlashgan. 12-dekabr, shanba kuni «Chelsi» APL doirasida «Manchester Siti» bilan to‘qnash keladi.",
-      "image": "https://britball.net/_nw/152/31069494.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehnco_fernandes_ustno_soglasoval_novyj_kontrakt_s_chelsi_no_peredumal_radi_perekhoda_v_manchester_siti/2026-12-10-15244"
-    },
-    {
       "title": "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
       "short": "MYu Raum transferidan voz kechdi",
       "body": "«Manchester Yunayted» qishki transfer oynasida «RB Leypsig»ning chap qanot himoyachisi David Raumni sotib olish imkoniyatini ko‘rib chiqmayapti.\n\n28 yoshli Germaniya terma jamoasi a'zosining nemis klubi bilan shartnomasi 2027-yil yozida yakuniga yetadi. Himoyachini arzonroq narxda qo‘lga kiritish imkoniyati bir qator Yevropa klublari, jumladan «Milan» e'tiborini tortgandi.\n\n«MYu» chap qanot himoyachisi izlashda davom etmoqda. Avvalroq Raum nomzodini «RB Leypsig»da faoliyat yuritgan Kristofer Vivell taklif qilgan edi, ammo mankuniylar rejasida yanvar oyidagi bu transfer butunlay istisno qilingan.",
@@ -1369,6 +1361,10 @@
       {
         "short": "Chelsi Nusaga qiziqishni qayta tikladi",
         "link": "https://t.me/premliga_uz/596"
+      },
+      {
+        "short": "Entso «Chelsi» bilan kelishuvdan qaytgan",
+        "link": "https://t.me/premliga_uz/597"
       }
     ]
   },
