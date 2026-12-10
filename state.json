@@ -899,16 +899,7 @@
     "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
     "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan"
   ],
-  "queue": [
-    {
-      "title": "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan",
-      "short": "Olisening narxi 200 million yevroga yetdi",
-      "body": "«Bavariya» vingeri Maykl Olise Transfermarkt portalida qiymati 200 million yevroga yetgan Germaniya Bundesligasining birinchi futbolchisi bo‘ldi. U futbol tarixida ushbu marrani zabt etgan beshinchi o‘yinchi aylandi — bungacha faqat Kilian Mbappe, Vinisius, Erling Xoland va Lamin Yamal 200 mln yevrolik marradan o‘tgan edi.\n\n24 yoshli fransiyalik futbolchining bozordagi narxi 180 milliondan 200 million yevroga ko‘tarildi.\n\nGermaniya chempionatining eng qimmat 10 ta futbolchisi ro‘yxatida 6 nafar «Bavariya» vakili joy olgan. Ular orasida Aleksandar Pavlovich (100 mln) va Dayo Upamekano (75 mln) ham bor.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/470/1/share/b352d0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464701-olise-stal-pervym-igrokom-bundesligi-stoimostyu-v-200-mln-evro-na-tran.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796910130.1316483,
   "recent_originals": [
     "Габриэл сфолил на Доннарумме перед голом, судья и ВАР ошиблись. Так решила комиссия по ключевым инцидентам",
@@ -1513,6 +1504,10 @@
       {
         "short": "Gallas Salibaning «Arsenal»dan ketish vaqtini aytdi",
         "link": "https://t.me/premliga_uz/570"
+      },
+      {
+        "short": "Olisening narxi 200 million yevroga yetdi",
+        "link": "https://t.me/premliga_uz/571"
       }
     ]
   },
