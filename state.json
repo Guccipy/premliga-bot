@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Buyuk Britaniya muxolifati Endi Byornemning «Manchester Siti» rahbariyati bilan uchrashuvlari tafsilotlarini oshkor qilishni talab qildi",
-      "short": "Byornemning «Siti» bilan uchrashuvlari talabi",
-      "body": "Buyuk Britaniya Konservativ partiyasi yetakchisi Kemi Badenok Endi Byornemdan «Manchester Siti» egalari va vakillari bilan o‘tkazgan uchrashuvlariga oid hujjatlarni e'lon qilishni talab qildi.\n\nBadenokning ta'kidlashicha, hujjatlarda klub vakillari bilan kamida 14 ta avval oshkor etilmagan uchrashuvlar qayd etilgan. Muxolifat vakili ushbu hujjatlarni hafta oxirigacha taqdim etishni hamda amaldorlar «shaharliklar»ga qo‘yilgan moliyaviy ayblovlarni muhokama qilgan-qilmaganiga oydinlik kiritishni talab qilmoqda.\n\nMuxolifat hukumatning Premyer-liga surishtiruviga aralashishi qat'iyan yo‘l qo‘yib bo‘lmas holat ekanini ta'kidlamoqda.",
-      "image": "https://britball.net/_nw/152/71509704.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/oppozicija_velikobritanii_potrebovala_raskryt_podrobnosti_vstrech_ehndi_bjornema_s_rukovodstvom_manchester_siti/2026-12-10-15238"
-    },
-    {
       "title": "🗣 Aleksis Mak Allisterning otasi «Liverpul» bilan muzokaralar barbod bo‘lgani haqidagi xabarlarga munosabat bildirdi",
       "short": "Mak Allisterning otasi muzokaralar haqida",
       "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allisterning otasi va agenti Karlos Mak Allister futbolchining shartnomasini uzaytirish muzokaralaridagi qiyinchiliklar haqidagi mish-mishlarga munosabat bildirdi.\n\nAvvalroq ESPN Argentina jurnalisti Martin Arevalo mersisaydliklarning taklifi futbolchi tomonini qanoatlantirmagani va jarayon boshi berk ko‘chaga kirib qolganini ma'lum qilgandi.\n\n«Muzokaralar endigina boshlandi. Barchasiga bosiqlik bilan qarashimiz kerak», — dedi Karlos Mak Allister jurnalist Ismael Mahmudga. 27 yoshli futbolchining «Liverpul» bilan amaldagi kelishuvi 2028-yil yozigacha tuzilgan.",
@@ -1581,6 +1573,10 @@
       {
         "short": "«Chelsi» Lempard haqida film e'lon qildi",
         "link": "https://t.me/premliga_uz/583"
+      },
+      {
+        "short": "Byornemning «Siti» bilan uchrashuvlari talabi",
+        "link": "https://t.me/premliga_uz/584"
       }
     ]
   },
