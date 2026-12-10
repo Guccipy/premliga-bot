@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Stiv Makmanaman Andoni Iraolaning almashtirishlari «Portu» bilan o‘yinda «Liverpul»ni qanday kuchsizlantirganini tushuntirdi",
-      "short": "Makmanaman Iraolaning qarorlarini tanqid qildi",
-      "body": "«Liverpul»ning sobiq yarimhimoyachisi Stiv Makmanaman Chempionlar ligasida «Portu»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mersisaydliklar o‘yinini tanqid qildi. Uning fikricha, Andoni Iraola jamoasi g‘alabani o‘zi qo‘ldan chiqardi, zaxiradan maydonga tushgan futbolchilar esa vaziyatni yanada yomonlashtirdi.\n\nMakmanaman Aleksander Isak, Dominik Soboslay, Viktor Munyos va Milosh Kerkezning o‘yinga qo‘shilishi jamoa tuzilmasini buzganini ta'kidladi. Uning aytishicha, «Liverpul» 1:0 hisobidan so‘ng xotirjamlikka berildi va ushbu mag‘lubiyat APLdagi bo‘lajak o‘yinlar oldidan futbolchilarning o‘ziga bo‘lgan ishonchiga salbiy ta'sir ko‘rsatishi mumkin.",
-      "image": "https://britball.net/_nw/152/73103858.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/stiv_makmanaman_objasnil_kak_zameny_andoni_iraoly_oslabili_liverpul_v_matche_s_portu/2026-12-10-15226"
-    },
-    {
       "title": "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
       "short": "Jeremi Chelsi uchun ideal hujumchini aytdi",
       "body": "«Chelsi»ning sobiq yarimhimoyachisi Jeremi London klubiga Viktor Osimhenni sotib olishni maslahat berdi. Ikki karra Angliya chempionining ta'kidlashicha, Joao Pedroning jarohati Xabi Alonso jamoasi birgina hujumchiga qanchalik bog‘lanib qolganini ko‘rsatdi.\n\n«Chelsi» braziliyalik forvardsiz APLdagi 8 ta o‘yindan 5 tasida mag‘lub bo‘ldi. Jeremining fikricha, Osimhen ingliz futboliga juda mos keladi va u nafaqat gollar uradi, balki himoyada ham katta hajmda mehnat qiladi.",
@@ -1541,6 +1533,10 @@
       {
         "short": "Xeski Liverpulni Ngumohani sotmaslikka chaqirdi",
         "link": "https://t.me/premliga_uz/573"
+      },
+      {
+        "short": "Makmanaman Iraolaning qarorlarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/574"
       }
     ]
   },
