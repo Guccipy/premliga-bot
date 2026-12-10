@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      14918,
-      14919,
-      14920,
-      14922,
-      14913,
-      14921,
-      14925,
-      14923,
       14924,
       14926,
       14927,
@@ -300,7 +292,15 @@
       15224,
       15225,
       15226,
-      15227
+      15227,
+      15234,
+      15228,
+      15229,
+      15230,
+      15231,
+      15232,
+      15233,
+      15235
     ],
     "sportsru": [
       1117456588,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «MYu» ketma-ket 17 ta o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64-yilgi mavsumdan berigi eng yomon seriyasi",
-    "🗣 «Chelsi» sobiq darvozaboni Shvartser Mourinyu haqida: «Liga kubogidagi g‘alaba uchun medal olmaganman, lekin Joze menga kubok nusxasini sovg‘a qilgan»",
-    "🗣 Rafinya «Barselona» Erling Xolandni qanday zararsizlantirganini aytib berdi",
-    "🪄 Florian Virtz o‘z sehrini qaytarmoqda: Djibril Sisse nemis futbolchisining o‘sishini baholadi va uni Filippe Koutinyoga qiyosladi",
-    "📊 Erling Xoland Chempionlar ligasidagi sermahsullik bo‘yicha Krishtianu Ronaldu va Lionel Messidan o‘zib ketmoqda",
     "😤 Bruno «Leypsig» bilan o‘yindan so‘ng «MYu» fanatlariga baqirdi — u tiqilinchda yosh ishqiboz turtib yuborilganini ko‘rib qoldi",
     "⚖️ Hakam «Brentford» bilan o‘yinda (0:4) «MYu» darvozasiga penalti belgilamay adashgan, KMI qaror chiqardi. Yoroga ikkinchi sariq kartochka ko‘rsatilishi kerak edi",
     "📜 Tiago Silva Shotlandiya assotsiatsiyasi orqali A kategoriyasidagi murabbiylik litsenziyasini qo‘lga kiritdi: «Katta maqsadlarim va rivojlanishga bo‘lgan kuchli xohishim bor»",
@@ -897,18 +892,49 @@
     "🗣 Emil Xeski «Liverpul»ni «Bavariya»ga rad javobini berishga chaqirdi va Bredli Barkoladan ko‘prog‘ini talab qildi",
     "📉 Stiv Makmanaman Andoni Iraolaning almashtirishlari «Portu» bilan o‘yinda «Liverpul»ni qanday kuchsizlantirganini tushuntirdi",
     "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
-    "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»"
+    "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»",
+    "⚽️ 25 o‘yinda 22 ta gol: APLning to‘rtta klubi Dion Drena Belyoga qiziqmoqda",
+    "🎯 Andoni Iraola «Liverpul»da ispaniyalik iqtidor Alberto Moleyroni ko‘rmoqchi",
+    "✈️ 15 minggacha «Sanderlend» fanatlari «Nyukasl» ishqibozlariga alam qildirish uchun Milanga yo‘l oldi",
+    "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
+    "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi"
   ],
-  "queue": [],
-  "gemini_next": 1796915022.159099,
+  "queue": [
+    {
+      "title": "🎯 Andoni Iraola «Liverpul»da ispaniyalik iqtidor Alberto Moleyroni ko‘rmoqchi",
+      "short": "Iraola Moleyroni Liverpulda ko'rmoqchi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Vilyarreal» yarimhimoyachisi Alberto Moleyroni sotib olishdan manfaatdor. 23 yoshli ispaniyalik futbolchiga shuningdek «Arsenal», «Atletiko», «Milan» va «PSJ» ham qiziqish bildirmoqda.\n\nMoleyro 2025-yilning yozida «Las-Palmas»dan «Vilyarreal»ga o‘tgan edi. Joriy mavsumda u 22 ta o‘yinda 2 ta gol urdi va 7 ta golli uzatmani amalga oshirdi. Futbolchi hujumning chap qanotida va hujumkor yarimhimoyachi pozitsiyasida o‘ynay oladi.\n\nAngliya klublarining asosiy raqobatchisi «Barselona» hisoblanadi, chunki futbolchi yoshligidan ushbu klubga ishqibozlik qiladi. Biroq «Vilyarreal» mavsum o‘rtasida o‘zining yetakchi futbolchisini sotishni xohlamayapti.",
+      "image": "https://britball.net/_nw/152/25554862.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/andoni_iraola_khochet_videt_v_liverpule_ispanskogo_talanta_alberto_molejro/2026-12-10-15230"
+    },
+    {
+      "title": "✈️ 15 minggacha «Sanderlend» fanatlari «Nyukasl» ishqibozlariga alam qildirish uchun Milanga yo‘l oldi",
+      "short": "Sanderlend fanatlari Milanga yo'l oldi",
+      "body": "Uch yil muqaddam «Nyukasl» muxlislari Milanda «Sanderlend» fanatlari hech qachon bu yerga kela olmasligini kuylashgandi. Bugun esa «qora mushuklar»ning minglab ishqibozlari Yevropa ligasining «Milan»ga qarshi o‘yini uchun Italiyaga yo‘l olmoqda.\n\nThe Guardian xabariga ko‘ra, tashrif buyurgan angliyalik fanatlar soni 15 ming kishiga yetishi mumkin, garchi rasmiy mehmondorchilik kvotasi 4287 ta chiptani tashkil etsa-da. Parvozlarning qimmatligi sababli muxlislar Budapesht va Xelsinki kabi boshqa shaharlar orqali yetib borishmoqda.\n\nUshbu safarga «Nyukasl» bilan azaliy raqobat alohida ma'no bag‘ishlamoqda. 2023-yil sentabrida «qarg‘alar» fanatlari raqiblarini ustidan kulgandi. Endi «Sanderlend» muxlislari bunga yirik yevrosafar bilan javob qaytarish imkoniyatiga ega bo‘ldi.",
+      "image": "https://britball.net/_nw/152/14232136.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/do_15_tysjach_fanatov_sanderlenda_otpravilis_v_milan_nazlo_bolelshhikam_njukasla/2026-12-10-15231"
+    },
+    {
+      "title": "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
+      "short": "Dayyer terma jamoaga qaytmoqchi",
+      "body": "«Tottenxem» sobiq himoyachisi Erik Dayyer hali ham Angliya terma jamoasiga qaytishga umid qilmoqda. The Guardian nashriga bergan intervyusida futbolchi «Monako»dagi ilk mavsumining qiyinchiliklari va murabbiylik ambitsiyalari haqida so‘zlab berdi.\n\nAngliyalik futbolchi 2025-yilning yozida «Bavariya»dan Fransiyaga ko‘chib o‘tgan edi. Biroq uning «Monako»dagi birinchi mavsumiga ko‘plab jarohatlar soy solmoqda. Dayyer 21 ta o‘yinni o‘tkazib yubordi, bu uning so‘nggi besh mavsumdagi umumiy ko‘rsatkichidan ham ko‘proqdir.\n\nQiyinchiliklarga qaramay, Dayyer milliy jamoaga qaytib, Angliya terma jamoasidagi yubiley — 50-o‘yinini o‘tkazish istagini saqlab qolgan. Shu bilan birga, futbolchi «Monako»ning yosh o‘yinchilari bilan ishlab, murabbiylik kasbini egallashni boshlamoqda.",
+      "image": "https://britball.net/_nw/152/16366650.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehrik_dajer_rasskazal_o_trenerskikh_ambicijakh_i_mechte_vernutsja_v_sbornuju_anglii/2026-12-10-15232"
+    },
+    {
+      "title": "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
+      "short": "Liverpul yevrokubokda antirekord o'rnatdi",
+      "body": "«Liverpul»ning Chempionlar ligasida o‘z uyida «Portu»dan uchralgan mag‘lubiyati (1:2) ikkita tarixiy natijaga sabab bo‘ldi. Mersisaydliklar o‘z tarixida ilk bor yirik yevrokubok turniridagi o‘yinda 80-daqiqagacha hisobda oldinda borib, yakunda yutqazib qo‘ydi.\n\nFlorian Virtz 60-daqiqada hisobni ochgan edi, biroq Pepe muvozanatni tikladi, Borxa Sains esa 89-daqiqada mehmonlarga g‘alaba keltirdi. «Portu» yevrokuboklar tarixida Angliyadagi ilk g‘alabasini qo‘lga kiritdi (ilgari 22 mag‘lubiyat va 3 durang bor edi).\n\nShuningdek, «Portu» rasmiy uchrashuvlarda 11-urinishda ilk bor «Liverpul»ni mag‘lub etdi. Ushbu mag‘lubiyat sabab Andoni Iraola jamoasi umumiy jadvalda 3-o‘ringa ko‘tarilish o‘rniga 7-o‘ringa tushib ketdi.",
+      "image": "https://britball.net/_nw/152/78348470.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_ustanovil_istoricheskij_antirekord_v_evrokubkakh/2026-12-10-15235"
+    }
+  ],
+  "gemini_next": 1796919708.159064,
   "recent_originals": [
-    "Даже многочисленные трофеи не изменят этого: Агуэро рассказал о различиях между «Сити» и «Барселоной»",
-    "Холанд лидирует в АПЛ по ударам и xG, Гросс – по созданным голевым моментам и пробегу, Виртц – по ключевым пасам, Хавертц – по офсайдам, Кудус – по обводкам, Цолакис – по сэйвам",
-    "Игроки «МЮ» по отдельности приедут на «Олд Траффорд» перед матчем с «Лейпцигом» – чтобы избежать повторения ситуации с протестующими фанатами (The Sun)",
-    "Пол Мерсон: «Арсенал» – это машина, отлаженный механизм, нужно лишь долить масла. Они не проигрывают, даже когда играют плохо, и статус непобедимой команды придает уверенности»",
-    "Вратарь «Ливерпуля» Бекер: первоочерёдная задача — пройти в следующий этап Лиги чемпионов",
-    "Голкипер «Ливерпуля» Алисон Бекер ответил, до какого возраста планирует играть",
-    "Эммануэль Пети назвал трансфер, который поможет «Арсеналу» выиграть требл",
     "Гол «Арсенала» следовало отменить: АПЛ признала две грубые судейские ошибки",
     "«Почеттино – футбольный человек, он играл на ЧМ. Если кто-то и способен справиться с ситуацией в «МЮ», то это он. Маурисио умеет выстраивать культуру». Харгривз о тренере",
     "Моуринью перед матчем с «Арсеналом»: «Мы в Англии, здесь говорят о деле «Сити», а не о Негрейре и «Барсе». Не будем поднимать эту тему здесь. Мы не хотим, чтобы они узнали о 8,6 млн евро»",
@@ -1051,7 +1077,14 @@
     "Джуд Беллингем вступился за Эзри Консу и раскрыл тактический замысел Жозе Моуринью",
     "Стив Макманаман объяснил, как замены Андони Ираолы ослабили «Ливерпуль» в матче с «Порту»",
     "Я бы купил его немедленно: Бывший игрок назвал идеального нападающего для «Челси»",
-    "Ашавин о сравнении с Бекхэмом: «Для меня он больше медиафигура, чем футболист»"
+    "Ашавин о сравнении с Бекхэмом: «Для меня он больше медиафигура, чем футболист»",
+    "После второго сердечного приступа Кристиан Эриксен завершил карьеру",
+    "22 гола в 25 матчах: четыре клуба АПЛ заинтересовались Дионом Дреной Бельо",
+    "Андони Ираола хочет видеть в «Ливерпуле» испанского таланта Альберто Молейро",
+    "До 15 тысяч фанатов «Сандерленда» отправились в Милан назло болельщикам «Ньюкасла»",
+    "Эрик Дайер рассказал о тренерских амбициях и мечте вернуться в сборную Англии",
+    "Рафинья раскрыл содержание личного разговора с Эрлингом Холандом",
+    "«Ливерпуль» установил исторический антирекорд в еврокубках"
   ],
   "daily": {
     "2026-12-09": [
@@ -1528,6 +1561,10 @@
       {
         "short": "Arshavin Bekxem haqida fikr bildirdi",
         "link": "https://t.me/premliga_uz/576"
+      },
+      {
+        "short": "APL klublari Belyoga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/577"
       }
     ]
   },
