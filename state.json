@@ -899,16 +899,7 @@
     "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
     "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
-      "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Chempionlar ligasida «Real»dan uchralgan mag‘lubiyatdan (2:4) so‘ng o‘z hafsalasi pir bo‘lganini yashirmadi. U jamoasining o‘z xatolari sabab o‘yinni boy bergani va gollarni osonlikcha o‘tkazib yuborganidan afsusda ekanini aytdi.\n\nArtetaning ta'kidlashicha, jamoa yaxshi reaksiyaga kirishib, hisobni qisqartirgan bo‘lsa-da, standart vaziyatlarda va himoyadagi intizomsizlik tufayli o‘z ishini o‘zi qiyinlashtirib qo‘ydi. U raqibning yuqori mahoratga ega ekanini va o‘z xatolari tufayli vaziyatni o‘nglash juda murakkab bo‘lib ketganini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/423/8/share/dceb8d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464238-artera-pro-24-s-realom-ya-razocharovan-i-rezultatom-i-tem-kak-arsenal-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796864236.381218,
   "recent_originals": [
     "Финт Лионеля Месси, который поставил Джеймса Милнера на колени и заставил Пепа Гвардиолу схватиться за голову",
@@ -1405,6 +1396,10 @@
       {
         "short": "Iraola «Portu»dan uchralgan mag‘lubiyat haqida",
         "link": "https://t.me/premliga_uz/542"
+      },
+      {
+        "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida",
+        "link": "https://t.me/premliga_uz/543"
       }
     ]
   },
