@@ -899,16 +899,7 @@
     "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
     "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi"
   ],
-  "queue": [
-    {
-      "title": "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
-      "short": "Liverpul yevrokubokda antirekord o'rnatdi",
-      "body": "«Liverpul»ning Chempionlar ligasida o‘z uyida «Portu»dan uchralgan mag‘lubiyati (1:2) ikkita tarixiy natijaga sabab bo‘ldi. Mersisaydliklar o‘z tarixida ilk bor yirik yevrokubok turniridagi o‘yinda 80-daqiqagacha hisobda oldinda borib, yakunda yutqazib qo‘ydi.\n\nFlorian Virtz 60-daqiqada hisobni ochgan edi, biroq Pepe muvozanatni tikladi, Borxa Sains esa 89-daqiqada mehmonlarga g‘alaba keltirdi. «Portu» yevrokuboklar tarixida Angliyadagi ilk g‘alabasini qo‘lga kiritdi (ilgari 22 mag‘lubiyat va 3 durang bor edi).\n\nShuningdek, «Portu» rasmiy uchrashuvlarda 11-urinishda ilk bor «Liverpul»ni mag‘lub etdi. Ushbu mag‘lubiyat sabab Andoni Iraola jamoasi umumiy jadvalda 3-o‘ringa ko‘tarilish o‘rniga 7-o‘ringa tushib ketdi.",
-      "image": "https://britball.net/_nw/152/78348470.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_ustanovil_istoricheskij_antirekord_v_evrokubkakh/2026-12-10-15235"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796919708.159064,
   "recent_originals": [
     "Гол «Арсенала» следовало отменить: АПЛ признала две грубые судейские ошибки",
@@ -1553,6 +1544,10 @@
       {
         "short": "Dayyer terma jamoaga qaytmoqchi",
         "link": "https://t.me/premliga_uz/580"
+      },
+      {
+        "short": "Liverpul yevrokubokda antirekord o'rnatdi",
+        "link": "https://t.me/premliga_uz/581"
       }
     ]
   },
