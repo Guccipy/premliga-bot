@@ -899,16 +899,7 @@
     "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
     "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda"
   ],
-  "queue": [
-    {
-      "title": "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda",
-      "short": "Opta «Arsenal»ni YeChL favoriti deb bildi",
-      "body": "Opta superkompyuteri «Arsenal»ni joriy Chempionlar ligasi mavsumida g‘alaba qozonish uchun bosh da'vogar deb hisoblamoqda. «Topchilar»ning g‘alaba qozonish ehtimoli 18,38 foizga baholanmoqda. Umumiy bosqichning 6 turidan so‘ng Mikel Arteta jamoasi 11 ochko bilan turnir jadvalida 9-o‘rinni egallab turibdi.\n\nAsosiy favoritlar o‘nligidan «Barselona» (17,49%), «PSJ» (13,25%), «Real» (9,78%), «Man Siti» (8,05%), «Liverpul» (7,62%), «Bavariya» (7,57%), «Inter» (3,78%), «Borussiya» D (2,51%) va «Komo» (2,33%) joy olgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/448/2/share/9befc2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464482-arsenal-favorit-na-pobedu-v-lch-po-versii-superkompyutera-opta-barsa-2.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796897832.4052136,
   "recent_originals": [
     "Деклан Райс вошёл в клуб миллионеров АПЛ, но до зарплаты Эрлинга Холанда ему ещё далеко",
@@ -1461,6 +1452,10 @@
       {
         "short": "Anri Artetaning qarorini tushunmadi",
         "link": "https://t.me/premliga_uz/557"
+      },
+      {
+        "short": "Opta «Arsenal»ni YeChL favoriti deb bildi",
+        "link": "https://t.me/premliga_uz/558"
       }
     ]
   },
