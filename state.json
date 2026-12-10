@@ -900,7 +900,7 @@
     "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?"
   ],
   "queue": [],
-  "gemini_next": 1796931151.4874854,
+  "gemini_next": 1796934946.3931422,
   "recent_originals": [
     "Жозе Моуринью пошутил о медали АПЛ после вердикта по делу «Манчестер Сити»",
     "Джордан Пикфорд вернулся за руль через день после штрафа в £86 тысяч",
@@ -1571,5 +1571,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-10"
+  "digest_sent": "2026-12-10",
+  "last_error": "2026-12-10 19:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
