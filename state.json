@@ -899,16 +899,7 @@
     "🗣 Aleksis Mak Allisterning otasi «Liverpul» bilan muzokaralar barbod bo‘lgani haqidagi xabarlarga munosabat bildirdi",
     "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?"
   ],
-  "queue": [
-    {
-      "title": "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?",
-      "short": "Bekxem rekordini yangilagan Forbsh haqida",
-      "body": "Krishtianu Ronaldu Portugaliya terma jamoasidagi faoliyatini yakunlagach, uning 7-raqami «Bryugge»ning 22 yoshli vingeri Karlush Forbshga berildi. U terma safida bu raqam ostida ilk golini ham urdi.\n\nForbsh «Sporting» tarbiyalanuvchisi bo‘lib, 2014-yilda «Manchester Siti» akademiyasiga o‘tgan va u yerda yoshlar safida 79 o‘yinda 55 gol urgan. Keyinchalik «Ayaks» va ijara asosida «Vulverxempton»da to‘p surgan.\n\nBelgiyaga ko‘chib o‘tgan iqtidor YeChLda «Barselona»ga qarshi o‘yinda (3:3) dubl va assist qayd etib, bir uchrashuvda bu natijaga erishgan eng yosh o‘yinchiga aylandi hamda Devid Bekxemning 26 yillik rekordini yangiladi. Unga APL klublari qiziqmoqda.",
-      "image": "https://britball.net/_nw/152/97124904.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pobil_rekord_bekkhehma_i_unasledoval_nomer_ronaldu_kto_takoj_karlush_forbsh/2026-12-10-15240"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796931151.4874854,
   "recent_originals": [
     "Жозе Моуринью пошутил о медали АПЛ после вердикта по делу «Манчестер Сити»",
@@ -1573,6 +1564,10 @@
       {
         "short": "Mak Allisterning otasi muzokaralar haqida",
         "link": "https://t.me/premliga_uz/585"
+      },
+      {
+        "short": "Bekxem rekordini yangilagan Forbsh haqida",
+        "link": "https://t.me/premliga_uz/586"
       }
     ]
   },
