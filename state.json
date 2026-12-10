@@ -303,7 +303,6 @@
       15176
     ],
     "sportsru": [
-      1117451714,
       1117451637,
       1117451581,
       1117451310,
@@ -602,7 +601,8 @@
       1117464245,
       1117464264,
       1117464273,
-      1117464200
+      1117464200,
+      1117464325
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚨 Koul Palmer va Morgan Rodjers politsiya hamrohligida Mayfair mehmonxonasini tark etdi",
     "🗣 Joze Mourinyu «Manchester Siti» ishi bo‘yicha qarordan so‘ng APL medali haqida hazillashdi",
     "🔥 «Barselona» ketma-ket 9 ta o‘yinda g‘alaba qozondi — to‘plar nisbati 31:9",
     "⚡️ Rafinyada so‘nggi 4 o‘yinda 7 ta gol — bugun «Siti» darvozasiga gol urdi. «Barsa» forvardi mavsumdagi 20 o‘yinda 26 ta gol urdi",
@@ -897,12 +896,12 @@
     "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
     "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»",
     "🗣 Simikas «Portu» bilan 1:2 haqida: ««Liverpul» 80 daqiqa o‘yinni nazorat qildi. Natijadan juda hafsalam pir bo‘ldi. Bitta xatoni takrorlayapmiz: o‘yin 80-daqiqada tugamaydi»",
-    "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi"
+    "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi",
+    "🗣 Tchuameni «Arsenal» bilan 4:2 dan so‘ng: «Mbappe — dunyoda eng zo‘ri. U bunday saviyada o‘ynasa, aqlbovar qilmas. La Ligada kuchayishimiz kerak — «Barsa» tempida ochko yo‘qota olmaymiz»"
   ],
   "queue": [],
-  "gemini_next": 1796883058.1555712,
+  "gemini_next": 1796887912.9345257,
   "recent_originals": [
-    "«Ливерпуль» заинтересован в трансфере Даниэля Свенссона",
     "«Манчестер Юнайтед» в зоне вылета, но его атака страшнее атаки лидера АПЛ: Пол Мерсон объяснил почему",
     "Неудачный пенальти, смех и гнев болельщиков: Уэсли Фофана может больше не сыграть за «Челси»",
     "Безупречный «Реал» против непобедимого «Арсенала»: прогнозируемые составы на матч Лиги чемпионов",
@@ -1051,7 +1050,8 @@
     "Фарьоли о победе над «Ливерпулем»: «При счете 1:1 игроки «Порту» в один голос сказали: «Мы выиграем этот матч». Не думаю, что такой результат – случайность»",
     "Цимикас про 1:2 с «Порту»: «Ливерпуль» контролировали ход игры 80 минут. Очень разочарован результатом. Мы совершаем одну и ту же ошибку: игра не заканчивается на 80-й минуте»",
     "Артета впервые проиграл испанскому клубу в ЛЧ как тренер «Арсенала» – «Реалу». Было 8 побед и 1 ничья",
-    "Мбаппе уничтожил защиту «Арсенала», «Реал» забил 4 за тайм: видеообзор лондонского пожара 🔥"
+    "Мбаппе уничтожил защиту «Арсенала», «Реал» забил 4 за тайм: видеообзор лондонского пожара 🔥",
+    "Тчуамени после 4:2 с «Арсеналом»: «Мбаппе – лучший в мире. Он невероятен, когда играет на таком уровне. В Ла Лиге надо прибавить – с темпом «Барсы» не можем терять очки»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1412,6 +1412,10 @@
       {
         "short": "Arteta YeChLda ilk bor Ispaniya klubiga yutqazdi",
         "link": "https://t.me/premliga_uz/546"
+      },
+      {
+        "short": "Tchuameni: «Mbappe — dunyoda eng zo‘ri»",
+        "link": "https://t.me/premliga_uz/547"
       }
     ]
   },
