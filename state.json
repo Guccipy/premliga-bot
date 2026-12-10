@@ -899,16 +899,7 @@
     "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
     "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
-      "short": "Mourinyu Mbappe va Arsenal ustidan g‘alaba haqida",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng dubl muallifi Kilian Mbappe o‘yini haqida to‘xtaldi.\n\n«Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik, tarixni esa baribir futbolchilar yaratadi — bu vaziyatda Mbappe. Bu aqlbovar qilmas gol bo‘ldi. Ezri Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi», — dedi Mourinyu.\n\nMurabbiy Mbappening yakuniy driblingi va uzoq burchakka yo‘llagan zarbasini yuqori baholab, u o‘yinning eng yaxshi futbolchisi nomiga to‘la loyiq bo‘lganini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/438/7/share/2bbfeb_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464387-mourinyu-o-mbappe-konsa-ne-medlennyj-futbolist-no-kilian-zastavil-ego-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796890482.327659,
   "recent_originals": [
     "Преемник Бруну Фернандеша за 67 млн фунтов: «Манчестер Юнайтед» рискует проиграть борьбу «Баварии»",
@@ -1433,6 +1424,10 @@
       {
         "short": "Mbappe o‘ziga bo‘layotgan tanqidlar haqida gapirdi",
         "link": "https://t.me/premliga_uz/549"
+      },
+      {
+        "short": "Mourinyu Mbappe va Arsenal ustidan g‘alaba haqida",
+        "link": "https://t.me/premliga_uz/550"
       }
     ]
   },
