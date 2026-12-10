@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Sanderlend» «Milan»ga chaqiriq tashlaydi: Yevropa ligasidagi APL klublari o‘yinlari anonsi",
-      "short": "Yevropa ligasi: APL klublari o‘yinlari anonsi",
-      "body": "Payshanba kuni Yevropa ligasi umumiy bosqichining 6-tur o‘yinlari bo‘lib o‘tadi. Unda APL sharafini «Sanderlend», «Bornmut» va «Kristal Pelas» jamoalari himoya qiladi.\n\n«Kristal Pelas» Polshaning Biyalistok shahrida safar o‘yinini o‘tkazsa, turnir debyutanti «Bornmut» o‘z uyida Chexiyaning «Viktoriya» jamoasini qabul qiladi. Bu uchrashuvlar jamoalarga pley-off yo‘lida muhim ochkolarni taqdim etishi mumkin.\n\nTunning markaziy uchrashuvi esa «San-Siro»da bo‘lib o‘tadi. «Sanderlend» o‘z tarixida ilk bor yevrokuboklarda «Milan» bilan kuch sinishadi. Ruben Amorim shogirdlari ushbu muhim bahsda omadini sinab ko‘radi.",
-      "image": "https://britball.net/_nw/152/83942562.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/sanderlend_brosit_vyzov_milanu_prevju_matchej_klubov_apl_v_lige_evropy/2026-12-10-15218"
-    },
-    {
       "title": "🛡 Eng yaxshi himoya uzluksiz peshqadamga qarshi: «Brayton» «Monako»ni qabul qiladi",
       "short": "«Brayton» Konferensiyalar ligasida «Monako»ga qarshi",
       "body": "Payshanba kuni Konferensiyalar ligasining 5-tur markaziy uchrashuvida «Brayton» o‘z maydonida «Monako»ni qabul qiladi. Bellashuv ertasi kuni Toshkent vaqti bilan 01:00 da start oladi. Fabian Xyurtceler shogirdlari ushbu g‘alaba evaziga turnir jadvalida raqibni ortda qoldirishi mumkin.\n\nIngliz klubi 4 ta o‘yinda 10 ochko jamg‘argan hamda 9 ta gol urib, birorta ham gol o‘tkazib yubormagan. Biroq APLdagi so‘nggi 4 ta o‘yinda gol ura olmagan «Brayton» hujumdagi muammolarni hal qilishi lozim.\n\nUchrashuvda mezbonlarga Mitoma, Fergyuson, Yalkuye, O‘Rayli va kapitan Lyuis Dank yordam bera olmaydi. «Monako» safida esa Fati va Brunner jarohatlangan, Golovinning maydonga tushishi so‘roq ostida.",
@@ -1533,6 +1525,10 @@
       {
         "short": "Kompani Fodenni «Bavariya»ga olib o‘tmoqchi",
         "link": "https://t.me/premliga_uz/565"
+      },
+      {
+        "short": "Yevropa ligasi: APL klublari o‘yinlari anonsi",
+        "link": "https://t.me/premliga_uz/566"
       }
     ]
   },
