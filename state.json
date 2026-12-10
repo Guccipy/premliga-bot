@@ -900,7 +900,7 @@
     "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi"
   ],
   "queue": [],
-  "gemini_next": 1796874418.1015751,
+  "gemini_next": 1796878239.2333791,
   "recent_originals": [
     "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом",
     "«Ливерпуль» заинтересован в трансфере Даниэля Свенссона",
@@ -1415,5 +1415,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-09"
+  "digest_sent": "2026-12-09",
+  "last_error": "2026-12-10 03:50 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
