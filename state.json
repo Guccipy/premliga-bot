@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Aleksis Mak Allisterning otasi «Liverpul» bilan muzokaralar barbod bo‘lgani haqidagi xabarlarga munosabat bildirdi",
-      "short": "Mak Allisterning otasi muzokaralar haqida",
-      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allisterning otasi va agenti Karlos Mak Allister futbolchining shartnomasini uzaytirish muzokaralaridagi qiyinchiliklar haqidagi mish-mishlarga munosabat bildirdi.\n\nAvvalroq ESPN Argentina jurnalisti Martin Arevalo mersisaydliklarning taklifi futbolchi tomonini qanoatlantirmagani va jarayon boshi berk ko‘chaga kirib qolganini ma'lum qilgandi.\n\n«Muzokaralar endigina boshlandi. Barchasiga bosiqlik bilan qarashimiz kerak», — dedi Karlos Mak Allister jurnalist Ismael Mahmudga. 27 yoshli futbolchining «Liverpul» bilan amaldagi kelishuvi 2028-yil yozigacha tuzilgan.",
-      "image": "https://britball.net/_nw/152/51037709.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/otec_aleksisa_mak_allistera_otreagiroval_na_soobshhenija_o_sryve_peregovorov_s_liverpulem/2026-12-10-15239"
-    },
-    {
       "title": "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?",
       "short": "Bekxem rekordini yangilagan Forbsh haqida",
       "body": "Krishtianu Ronaldu Portugaliya terma jamoasidagi faoliyatini yakunlagach, uning 7-raqami «Bryugge»ning 22 yoshli vingeri Karlush Forbshga berildi. U terma safida bu raqam ostida ilk golini ham urdi.\n\nForbsh «Sporting» tarbiyalanuvchisi bo‘lib, 2014-yilda «Manchester Siti» akademiyasiga o‘tgan va u yerda yoshlar safida 79 o‘yinda 55 gol urgan. Keyinchalik «Ayaks» va ijara asosida «Vulverxempton»da to‘p surgan.\n\nBelgiyaga ko‘chib o‘tgan iqtidor YeChLda «Barselona»ga qarshi o‘yinda (3:3) dubl va assist qayd etib, bir uchrashuvda bu natijaga erishgan eng yosh o‘yinchiga aylandi hamda Devid Bekxemning 26 yillik rekordini yangiladi. Unga APL klublari qiziqmoqda.",
@@ -1577,6 +1569,10 @@
       {
         "short": "Byornemning «Siti» bilan uchrashuvlari talabi",
         "link": "https://t.me/premliga_uz/584"
+      },
+      {
+        "short": "Mak Allisterning otasi muzokaralar haqida",
+        "link": "https://t.me/premliga_uz/585"
       }
     ]
   },
