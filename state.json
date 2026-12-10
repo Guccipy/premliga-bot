@@ -899,16 +899,7 @@
     "🗣 «Arsenal» bilan 4:2 dan so‘ng Kurtua hakamlik haqida: «YeChLda qoidalarga qat'iy amal qilinadi. Ispaniyada har doim ham bunday emas»",
     "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi"
   ],
-  "queue": [
-    {
-      "title": "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi",
-      "short": "Emeri «Aston Villa» bilan shartnomani uzaytirdi",
-      "body": "«Aston Villa» bosh murabbiyi Unai Emeri klub bilan yangi uzoq muddatli shartnoma imzoladi. Yangi kelishuv 2031-yilgacha amal qiladi.\n\nIspaniyalik mutaxassis 2022-yil noyabrida jamoani qabul qilib olganidan beri «Aston Villa»ni yevrokuboklar va Chempionlar ligasiga qaytardi. Shuningdek, jamoa may oyida Yevropa ligasida g‘olib chiqib, klubga 1982-yildan buyon ilk yirik yevrokubok sovrinini taqdim etdi.\n\n««Aston Villa»dagi barcha ushbu qiziqarli yo‘lni bosh murabbiy sifatida aynan Unai bilan davom ettirishni intiqlik bilan kutmoqda», — deyiladi klub bayonotida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/456/9/share/082f05_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464569-emeri-i-aston-villa-prodlili-kontrakt-do-2031-goda.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796907372.9853008,
   "recent_originals": [
     "«Ливерпуль» принял решение об уходе Мамардашвили, три клуба интересуются — TEAMtalk",
@@ -1485,6 +1476,10 @@
       {
         "short": "Kurtua YeChLdagi hakamlik haqida gapirdi",
         "link": "https://t.me/premliga_uz/563"
+      },
+      {
+        "short": "Emeri «Aston Villa» bilan shartnomani uzaytirdi",
+        "link": "https://t.me/premliga_uz/564"
       }
     ]
   },
