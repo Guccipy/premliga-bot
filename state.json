@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
-      "short": "Anri Artetaning qarorini tushunmadi",
-      "body": "«Arsenal»ning afsonaviy sobiq hujumchisi Tyerri Anri Chempionlar ligasining «Real»ga qarshi o‘yinida (2:4) Mikel Artetaning ikkinchi bo‘limda Martin Edegorni zaxiraga olganidan hayron qoldi. Londonliklarga yana ikkita gol kerak edi, lekin murabbiy birinchi bo‘limda gol urgan eng kreativ o‘yinchisini maydondan oldi.\n\nAnrining ta'kidlashicha, jamoaga gollar va kreativlik kerak bo‘lgan bir vaqtda Edegorning bir soatlik o‘yindan so‘ng almashtirilishi tushunarsiz. U o‘z vazifasini bajardi va gol urdi. «Tottenxem» bilan o‘yinda ham shunday bo‘lgandi. Martin bu qarordan mamnun ko‘rinmadi va bu to‘g‘ri reaksiya, dedi Anri.",
-      "image": "https://britball.net/_nw/152/23126731.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/terri_anri_ne_ponjal_reshenie_mikelja_artety_zamenit_martina_ehdegora_v_matche_protiv_reala/2026-12-10-15214"
-    },
-    {
       "title": "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda",
       "short": "Opta «Arsenal»ni YeChL favoriti deb bildi",
       "body": "Opta superkompyuteri «Arsenal»ni joriy Chempionlar ligasi mavsumida g‘alaba qozonish uchun bosh da'vogar deb hisoblamoqda. «Topchilar»ning g‘alaba qozonish ehtimoli 18,38 foizga baholanmoqda. Umumiy bosqichning 6 turidan so‘ng Mikel Arteta jamoasi 11 ochko bilan turnir jadvalida 9-o‘rinni egallab turibdi.\n\nAsosiy favoritlar o‘nligidan «Barselona» (17,49%), «PSJ» (13,25%), «Real» (9,78%), «Man Siti» (8,05%), «Liverpul» (7,62%), «Bavariya» (7,57%), «Inter» (3,78%), «Borussiya» D (2,51%) va «Komo» (2,33%) joy olgan.",
@@ -1465,6 +1457,10 @@
       {
         "short": "Tchuameni «Liverpul»ga o‘tishni rad etmadi",
         "link": "https://t.me/premliga_uz/556"
+      },
+      {
+        "short": "Anri Artetaning qarorini tushunmadi",
+        "link": "https://t.me/premliga_uz/557"
       }
     ]
   },
