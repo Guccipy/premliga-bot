@@ -900,7 +900,7 @@
     "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda"
   ],
   "queue": [],
-  "gemini_next": 1796939836.179773,
+  "gemini_next": 1796940783.507097,
   "recent_originals": [
     "У Рафиньи 7 мячей в 4 последних матчах – сегодня гол в ворота с «Сити». Форвард «Барсы» забил 26 голов в 20 играх сезона за клуб",
     "«Ман Сити» проиграл «Барселоне» 6 из 7 матчей",
@@ -1339,5 +1339,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-10"
+  "digest_sent": "2026-12-10",
+  "last_error": "2026-12-10 22:03 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
