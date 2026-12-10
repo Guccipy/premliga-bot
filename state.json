@@ -899,16 +899,7 @@
     "💣 «Arsenal» Vinisius Juniorni 60 million yevroga sotib olish huquqi bilan ijaraga olishga tayyor",
     "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi"
   ],
-  "queue": [
-    {
-      "title": "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi",
-      "short": "Pochettino Kana-Biyikga e'tibor qaratdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino akademiya hujumchisi Entso Kana-Biyikning o‘yinini diqqat bilan kuzatmoqda va uni asosiy jamoa mashg‘ulotlarida tez-tez sinab ko‘rmoqchi.\n\n«Leypsig» bilan durangdan (1:1) so‘ng «MYu»ning hujumdagi muammolari yana e'tibor markaziga tushdi. Benyamin Sheshko hali ham jarohatidan tiklanmoqda, shu sababli Pochettino yosh forvardga murojaat qilishi mumkin. 19 yoshli fransiyalik futbolchi 2025-yilda «Gavr»dan «MYu»ga o‘tgan va hozirda birinchi jamoa bilan muntazam shug‘ullanmoqda.\n\nKana-Biyik Xalqaro Premyer-liga kubogida «Monako» va «Yuventus»ga qarshi o‘yinlarda 2 ta gol urdi. «MYu» uni yanvarda ijaraga berishni ko‘rib chiqmoqda, biroq futbolchining o‘zi mavsum oxirigacha «Old Trafford»da qolishni afzal ko‘rmoqda.",
-      "image": "https://britball.net/_nw/151/84031936.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehnco_kana_bijik_privljok_vnimanie_maurisio_pochettino_v_manchester_junajted/2026-12-10-15199"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796895321.0265934,
   "recent_originals": [
     "«Реал» отступает, но будущее Алексиса Мак Аллистера в «Ливерпуле» ещё не определено",
@@ -1445,6 +1436,10 @@
       {
         "short": "Arsenal Vinisiusni ijaraga olmoqchi",
         "link": "https://t.me/premliga_uz/553"
+      },
+      {
+        "short": "Pochettino Kana-Biyikga e'tibor qaratdi",
+        "link": "https://t.me/premliga_uz/554"
       }
     ]
   },
