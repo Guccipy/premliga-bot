@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Emil Xeski «Liverpul»ni «Bavariya»ga rad javobini berishga chaqirdi va Bredli Barkoladan ko‘prog‘ini talab qildi",
-      "short": "Xeski Liverpulni Ngumohani sotmaslikka chaqirdi",
-      "body": "«Liverpul»ning sobiq hujumchisi Emil Xeski «Bavariya»ning qiziqishi fonida klub rahbariyatini Rio Ngumohani sotish ehtimolini mutlaqo rad etishga chaqirdi. Uning ta'kidlashicha, «Liverpul» o‘z iqtidoriga narx belgilamasdan, u sotilmasligini aniq ko‘rsatishi kerak.\n\nShuningdek, Xeski o‘tgan yozda 123 million funtga sotib olingan Bredli Barkolaning o‘yini haqida ham fikr bildirdi. Uning so‘zlariga ko‘ra, fransiyalik vinger ajoyib pozitsiyalarga chiqmoqda, ammo vaziyatlarni yakunlashda sovuqqonlik yetishmayapti. Agar u buni to‘g‘rilasa, Mane va Saloh darajasiga chiqa oladi.",
-      "image": "https://britball.net/_nw/152/99621994.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehmil_kheski_prizval_liverpul_otkazat_bavarii_i_potreboval_bolshego_ot_brehdli_barkolja/2026-12-10-15224"
-    },
-    {
       "title": "📉 Stiv Makmanaman Andoni Iraolaning almashtirishlari «Portu» bilan o‘yinda «Liverpul»ni qanday kuchsizlantirganini tushuntirdi",
       "short": "Makmanaman Iraolaning qarorlarini tanqid qildi",
       "body": "«Liverpul»ning sobiq yarimhimoyachisi Stiv Makmanaman Chempionlar ligasida «Portu»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mersisaydliklar o‘yinini tanqid qildi. Uning fikricha, Andoni Iraola jamoasi g‘alabani o‘zi qo‘ldan chiqardi, zaxiradan maydonga tushgan futbolchilar esa vaziyatni yanada yomonlashtirdi.\n\nMakmanaman Aleksander Isak, Dominik Soboslay, Viktor Munyos va Milosh Kerkezning o‘yinga qo‘shilishi jamoa tuzilmasini buzganini ta'kidladi. Uning aytishicha, «Liverpul» 1:0 hisobidan so‘ng xotirjamlikka berildi va ushbu mag‘lubiyat APLdagi bo‘lajak o‘yinlar oldidan futbolchilarning o‘ziga bo‘lgan ishonchiga salbiy ta'sir ko‘rsatishi mumkin.",
@@ -1545,6 +1537,10 @@
       {
         "short": "Rayt-Fillips Pochettinoning qaroridan hayratda",
         "link": "https://t.me/premliga_uz/572"
+      },
+      {
+        "short": "Xeski Liverpulni Ngumohani sotmaslikka chaqirdi",
+        "link": "https://t.me/premliga_uz/573"
       }
     ]
   },
