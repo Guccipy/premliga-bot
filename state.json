@@ -303,7 +303,6 @@
       15176
     ],
     "sportsru": [
-      1117451758,
       1117451751,
       1117451748,
       1117451720,
@@ -602,7 +601,8 @@
       1117464225,
       1117464226,
       1117464232,
-      1117464238
+      1117464238,
+      1117464245
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Emmanuel Peti «Arsenal»ga trebl yutishga yordam beradigan transferni aytdi",
     "🗣 «Pochettino — futbol odami, u JChda o‘ynagan. «MYu»dagi vaziyatni o‘nglay olsa, faqat u eplaydi. Maurisio madaniyat yarata oladi». Xargrivz murabbiy haqida",
     "🗣 Mourinyu «Arsenal» bilan o‘yin oldidan: «Biz Angliyadalarmiz, bu yerda «Barsa» va Negreyra haqida emas, «Siti» ishi haqida gapirishadi. Bu mavzuni ko‘tarmaymiz. Ularning 8,6 mln yevro haqida bilishini xohlamaymiz»",
     "🚨 Koul Palmer va Morgan Rodjers politsiya hamrohligida Mayfair mehmonxonasini tark etdi",
@@ -897,12 +896,12 @@
     "🗣 Mourinyu «Arsenal» bilan 4:2 haqida: «Ajoyib o‘yin, shogirdlarim haqida salbiy hech narsa deya olmayman, juda mamnunman. «Real» ilk bor pley-off raundida o‘ynamaydi va 1-o‘rinni egallashi mumkin»",
     "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
     "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
-    "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»"
+    "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
+    "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»"
   ],
   "queue": [],
-  "gemini_next": 1796865112.6282916,
+  "gemini_next": 1796869856.6375377,
   "recent_originals": [
-    "Финт Лионеля Месси, который поставил Джеймса Милнера на колени и заставил Пепа Гвардиолу схватиться за голову",
     "Райс и «Арсенал» продлили контракт до 2031 года. Деклан будет получать 350 000 фунтов в неделю – больше всех в команде наряду с Сака",
     "«Зенит» отказался от трансфера Дельгадо за 12-15 млн евро. Опорника «Боки» сине-бело-голубым предлагали агенты, им интересуются «Челси» и «Астон Вилла» (Анар Ибрагимов)",
     "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом",
@@ -1051,7 +1050,8 @@
     "Моуринью о 4:2 с «Арсеналом»: «Невероятный матч, не могу сказать ничего негативного о своих игроках, я очень доволен. «Реал» впервые не будет играть в плей-офф и может стать 1-м»",
     "Беллингем после 4:2 с «Арсеналом»: «Штрафные Райса стояли перед глазами всю неделю – хотелось победить, чтобы отомстить, в том числе. «Реалу» есть что доказывать»",
     "Ираола о поражении от «Порту»: «Ливерпуль» был очень хорош 80 минут, контролировал игру. Даже 1:1 было бы несправедливо, а уж 1:2 – тем более»",
-    "Артера про 2:4 с «Реалом»: «Я разочарован и результатом, и тем, как «Арсенал» отдал игру, и тем, как пропускал. Из-за наших ошибок задача стала слишком сложной»"
+    "Артера про 2:4 с «Реалом»: «Я разочарован и результатом, и тем, как «Арсенал» отдал игру, и тем, как пропускал. Из-за наших ошибок задача стала слишком сложной»",
+    "Фарьоли о победе над «Ливерпулем»: «При счете 1:1 игроки «Порту» в один голос сказали: «Мы выиграем этот матч». Не думаю, что такой результат – случайность»"
   ],
   "daily": {
     "2026-12-09": [
@@ -1400,9 +1400,12 @@
       {
         "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida",
         "link": "https://t.me/premliga_uz/543"
+      },
+      {
+        "short": "Faryoli «Portu»ning g‘alabasi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/544"
       }
     ]
   },
-  "digest_sent": "2026-12-09",
-  "last_error": "2026-12-10 01:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-09"
 }
