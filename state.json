@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14930,
-      14932,
-      14933,
-      14934,
-      14935,
       14936,
       14937,
       14938,
@@ -300,10 +295,14 @@
       15237,
       15238,
       15239,
-      15240
+      15240,
+      15241,
+      15242,
+      15243,
+      15244,
+      15245
     ],
     "sportsru": [
-      1117456732,
       1117456752,
       1117456860,
       1117456862,
@@ -602,7 +601,8 @@
       1117465276,
       1117465195,
       1117465257,
-      1117465304
+      1117465304,
+      1117465363
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💔 Eriksen 34 yoshida faoliyatini yakunladi: «Bu faqat o‘zimning qarorim, sog‘lig‘im joyida va o‘zimni yaxshi his qilyapman. Hayotimda yangi sahifa ochish vaqti keldi deb o‘ylayman»",
-    "📊 Kamroq yugurib, ko‘proq tezlashish: Andoni Iraola «Liverpul»ining hayratlanarli paradoksi",
-    "⚖️ «Man Siti» homiylari moliyaviy qoidabuzarliklar ishi sabab sudga bersa, APL klublarining ligaga moliyaviy yordam berish qaroriga qarshi chiqdi (The Athletic)",
-    "🗣 Rafinya «Siti» bilan 2:1 dan so‘ng: «Xoland meni tabrikladi va shu ruhda davom etishni maslahat berdi. U Angliyadagi o‘yinlarimdan beri meni kuzatib borishini aytdi»",
-    "🏆 Rafinya gol bilan «Barsa» va «Man Siti» o‘yining eng yaxshi futbolchisi bo‘ldi — GOL Indeksi bo‘yicha 7,8 ball. Xolandda 7,3, eng yomonlari — Entso va O`Rayli (6,1)",
     "🗣 Pirs Morgan: «Man Siti» apellyatsiyada yutqazadi. Xayriya uchun 10 000 funt tikishga tayyorman»",
     "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
     "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
@@ -897,17 +892,49 @@
     "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?",
     "🗣 Kantona «MYu» haqida: «Fergyuson 26 yil davomida qurgan narsa bor-yo‘g‘i bir necha yilda vayron qilindi. Muammo murabbiy yoki futbolchilarda emas, yuqoridan kelayotgan konseptsiyada»",
     "🗣 Nevill «Man Siti»dan 4-5 mavsum davomida 25-30 ochkodan olib tashlash kerak deb hisoblaydi: «Shunda ular yevrokuboklarga chiqa olmaydi. Agar ularning ligasi tushirilib, darhol qaytib kelishsa, bu noto‘g‘ri bo‘ladi»",
-    "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda"
+    "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda",
+    "👔 Kristofer Vivell «Manchester Yunayted» sport direktori bo‘lishi dargumon",
+    "🎯 «Chelsi» Antonio Nusaga qiziqishni qayta tikladi, u uchun 85 million funtgacha talab qilinmoqda",
+    "✍️ Entso Fernandes «Chelsi» bilan yangi shartnomani og‘zaki kelishib olgan, ammo «Man Siti»ga o‘tish uchun fikridan qaytgan",
+    "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
+    "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda"
   ],
-  "queue": [],
-  "gemini_next": 1796940783.507097,
+  "queue": [
+    {
+      "title": "🎯 «Chelsi» Antonio Nusaga qiziqishni qayta tikladi, u uchun 85 million funtgacha talab qilinmoqda",
+      "short": "Chelsi Nusaga qiziqishni qayta tikladi",
+      "body": "«Chelsi» qishki transfer oynasi arafasida «RB Leypsig» vingeri Antonio Nusani sotib olish imkoniyatini o‘rganmoqda. Londonliklar norvegiyalik futbolchini bir necha yildan beri kuzatib keladi.\n\nJoriy mavsumda Nusa 21 ta o‘yinda maydonga tushib, 10 ta gol urdi va 9 ta golli uzatmani amalga oshirdi. Uning muvaffaqiyatli o‘yinlari Yevropaning bir qator yetakchi klublari, jumladan APL peshqadami «Arsenal» e'tiborini ham tortgan.\n\n«RB Leypsig» futbolchini yanvarda qo‘yib yubormoqchi emas. Biroq nemis klubi 85 million funt sterling miqdoridagi taklif tushsa, o‘z fikrini o‘zgartirishi mumkin.",
+      "image": "https://britball.net/_nw/152/20850541.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_vozobnovil_interes_k_antonio_nuse_za_kotorogo_trebujut_do_85_millionov_funtov/2026-12-10-15242"
+    },
+    {
+      "title": "✍️ Entso Fernandes «Chelsi» bilan yangi shartnomani og‘zaki kelishib olgan, ammo «Man Siti»ga o‘tish uchun fikridan qaytgan",
+      "short": "Entso «Chelsi» bilan kelishuvdan qaytgan",
+      "body": "«Chelsi» rahbariyati Entso Fernandes «Manchester Siti»ga o‘tishni talab qilishidan oldin u bilan yangi shartnoma bo‘yicha og‘zaki kelishuvga erishdik deb hisoblagandi.\n\nBiroq bu og‘zaki kelishuv barbod bo‘ldi: yozgi transfer oynasining so‘nggi haftalarida argentinalik futbolchi «Manchester Siti»ga o‘tish niyatini ochiq bildirdi. Mankuniylar transfer oynasining so‘nggi kunida yarimhimoyachi uchun qat'iy belgilangan 125 million funt sterling to‘lashdi.\n\nManbalarga ko‘ra, ketishidan oldin Fernandesning jamoadoshlari bilan ham munosabatlari yomonlashgan. 12-dekabr, shanba kuni «Chelsi» APL doirasida «Manchester Siti» bilan to‘qnash keladi.",
+      "image": "https://britball.net/_nw/152/31069494.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_fernandes_ustno_soglasoval_novyj_kontrakt_s_chelsi_no_peredumal_radi_perekhoda_v_manchester_siti/2026-12-10-15244"
+    },
+    {
+      "title": "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
+      "short": "MYu Raum transferidan voz kechdi",
+      "body": "«Manchester Yunayted» qishki transfer oynasida «RB Leypsig»ning chap qanot himoyachisi David Raumni sotib olish imkoniyatini ko‘rib chiqmayapti.\n\n28 yoshli Germaniya terma jamoasi a'zosining nemis klubi bilan shartnomasi 2027-yil yozida yakuniga yetadi. Himoyachini arzonroq narxda qo‘lga kiritish imkoniyati bir qator Yevropa klublari, jumladan «Milan» e'tiborini tortgandi.\n\n«MYu» chap qanot himoyachisi izlashda davom etmoqda. Avvalroq Raum nomzodini «RB Leypsig»da faoliyat yuritgan Kristofer Vivell taklif qilgan edi, ammo mankuniylar rejasida yanvar oyidagi bu transfer butunlay istisno qilingan.",
+      "image": "https://britball.net/_nw/152/55877374.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_otkazalsja_ot_transfera_davida_rauma_v_janvare/2026-12-10-15245"
+    },
+    {
+      "title": "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
+      "short": "Yuventus 6-turdan so‘ng YELda peshqadam",
+      "body": "«Yuventus» Yevropa Ligasi umumiy bosqichining 6-turidan so‘ng 16 ochko jamg‘arib, turnir jadvalida 1-o‘ringa ko‘tarilib oldi.\n\nTurinliklardan bir ochko ortda qolayotgan «Bayer», «Benfika» va «Bornmut» 2–4-o‘rinlarni band etgan. 1/8 finalga to‘g‘ridan-to‘g‘ri chiqishni kafolatlovchi kuchli sakkizlikdan «Ferentsvarosh», NEK (13 ochkodan), «Yunion» va «AZ» (12 ochkodan) joy oldi.\n\n«Olimpiakos» 9-o‘rinda (11 ochko), «Milan» 14-o‘rinda (9 ochko), «Lion» esa 18-pog‘onada (9 ochko). Arsen Zaxaryan to‘p suradigan «Real Sosyedad» 8 ochko bilan 20-o‘rinda bormoqda. Birorta ham ochko jamg‘ara olmagan «Ararat-Armeniya» esa so‘nggi pog‘onada qoldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/536/3/share/cdd83b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465363-yuventus-lidiruet-v-le-posle-6-turov-bajer-2-j-benfika-3-ya-bornmut-4-.html"
+    }
+  ],
+  "gemini_next": 1796945543.4253347,
   "recent_originals": [
-    "У Рафиньи 7 мячей в 4 последних матчах – сегодня гол в ворота с «Сити». Форвард «Барсы» забил 26 голов в 20 играх сезона за клуб",
-    "«Ман Сити» проиграл «Барселоне» 6 из 7 матчей",
-    "«Благодаря ему «ПСЖ» продолжал верить в успех». Le Parisien — о Сафонове в игре ЛЧ",
-    "«Оставили без поддержки». Footmercato назвал Сафонова лучшим в игре ЛЧ с «Астон Виллой»",
-    "Джованни Леони всё ближе к возвращению в первую команду «Ливерпуля»",
-    "«Надевайте футболки, шорты и бутсы»: Микель Артета призвал болельщиков «Арсенала» помочь победить «Реал»",
     "«Нам повезло»: Луис Энрике раскритиковал игру ПСЖ против «Астон Виллы»",
     "Почеттино об 1:1 с «Лейпцигом»: «Хорошая игра. Жаль, что «МЮ» не выиграл. Несмотря на все обстоятельства, команда сражалась очень хорошо»",
     "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
@@ -1051,7 +1078,13 @@
     "Побил рекорд Бекхэма и унаследовал номер Роналду: кто такой Карлуш Форбш",
     "Кантона об «МЮ»: «То, что Фергюсон создавал 26 лет, было разрушено всего за несколько лет. Проблема не в тренере или игроках, а в концепции, которая идет сверху»",
     "Невилл считает, что с «Ман Сити» нужно снимать 25-30 очков в течение 4-5 сезонов: «Тогда они не будут попадать в еврокубки. Если их понизят, но они сразу вернутся, это будет неправильно»",
-    "«Барселона» – главный фаворит ЛЧ по версии Goal. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» – 4-й, «Ман Сити» – 5-й, «Бавария» – 8-я, «Галатасарай» – 16-й, «МЮ» – 19-й"
+    "«Барселона» – главный фаворит ЛЧ по версии Goal. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» – 4-й, «Ман Сити» – 5-й, «Бавария» – 8-я, «Галатасарай» – 16-й, «МЮ» – 19-й",
+    "Кристофер Вивелл вряд ли станет спортивным директором «Манчестер Юнайтед»",
+    "«Челси» возобновил интерес к Антонио Нусе, за которого требуют до 85 миллионов фунтов",
+    "Болельщики «Челси» обрушились на Пирса Моргана за очередную критику Коула Палмера",
+    "Энцо Фернандес устно согласовал новый контракт с «Челси», но передумал ради перехода в «Манчестер Сити»",
+    "«Манчестер Юнайтед» отказался от трансфера Давида Раума в январе",
+    "«Ювентус» лидирует в ЛЕ после 6 туров. «Байер» – 2-й, «Бенфика» – 3-я, «Борнмут» – 4-й, «Милан» – 14-й, «Сосьедад» Захаряна – 20-й"
   ],
   "daily": {
     "2026-12-10": [
@@ -1336,9 +1369,12 @@
       {
         "short": "Goal YeChL favoritlari reytingini yangiladi",
         "link": "https://t.me/premliga_uz/594"
+      },
+      {
+        "short": "Vivell MYu sport direktori bo‘lishi dargumon",
+        "link": "https://t.me/premliga_uz/595"
       }
     ]
   },
-  "digest_sent": "2026-12-10",
-  "last_error": "2026-12-10 22:03 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-10"
 }
