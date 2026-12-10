@@ -899,16 +899,7 @@
     "🗣 Simikas «Portu» bilan 1:2 haqida: ««Liverpul» 80 daqiqa o‘yinni nazorat qildi. Natijadan juda hafsalam pir bo‘ldi. Bitta xatoni takrorlayapmiz: o‘yin 80-daqiqada tugamaydi»",
     "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi"
   ],
-  "queue": [
-    {
-      "title": "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi",
-      "short": "Arteta YeChLda ilk bor Ispaniya klubiga yutqazdi",
-      "body": "Mikel Arteta «Arsenal» bosh murabbiyi sifatida Chempionlar ligasida ilk bor Ispaniya klubiga mag‘lub bo‘ldi.\n\nLondonliklar guruh bosqichi doirasida o‘z maydonida «Real»ga 2:4 hisobida imkoniyatni boy berishdi.\n\nBungacha Artetaning YeChLda Ispaniya jamoalariga qarshi natijalari 8 ta g‘alaba va bitta durangdan iborat edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/427/3/share/8ae406_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117464273-arteta-vpervye-proigral-ispanskomu-klubu-v-lch-kak-trener-arsenala.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796874418.1015751,
   "recent_originals": [
     "«Арсенал» объявил о подписании долгосрочного контракта с Декланом Райсом",
@@ -1417,6 +1408,10 @@
       {
         "short": "Simikas «Portu» bilan mag‘lubiyat haqida",
         "link": "https://t.me/premliga_uz/545"
+      },
+      {
+        "short": "Arteta YeChLda ilk bor Ispaniya klubiga yutqazdi",
+        "link": "https://t.me/premliga_uz/546"
       }
     ]
   },
