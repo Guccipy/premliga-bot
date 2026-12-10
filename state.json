@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💣 «Arsenal» Vinisius Juniorni 60 million yevroga sotib olish huquqi bilan ijaraga olishga tayyor",
-      "short": "Arsenal Vinisiusni ijaraga olmoqchi",
-      "body": "«Arsenal» yanvardagi transfer oynasida «Real» hujumchisi Vinisius Juniorni o‘z safiga qo‘shib olish variantini ko‘rib chiqmoqda. Biroq London klubu kelishuv amalga oshishi uchun moliyaviy shartlar qo‘ydi.\n\nJurnalist Diyego Torres Romanoning ta'kidlashicha, «kanonirlar» braziliyalik vinger uchun faqat ijarani ko‘rib chiqishga tayyor. Bunda «Real» uning maoshining 50 foizini to‘lashda davom etishi kerak. Shuningdek, «Arsenal» shartnomaga majburiy bo‘lmagan, ko‘pi bilan 60 million yevrolik sotib olish opsiyasini kiritmoqchi.\n\nHozircha bu «Arsenal»ning dastlabki pozitsiyasi xolos. Vinisius joriy mavsumda 17 ta o‘yinda 3 ta gol urdi va 3 ta golli uzatma berdi.",
-      "image": "https://britball.net/_nw/151/24807681.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_gotov_arendovat_vinisiusa_zhuniora_s_opciej_vykupa_za_60_millionov_evro/2026-12-10-15197"
-    },
-    {
       "title": "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi",
       "short": "Pochettino Kana-Biyikga e'tibor qaratdi",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino akademiya hujumchisi Entso Kana-Biyikning o‘yinini diqqat bilan kuzatmoqda va uni asosiy jamoa mashg‘ulotlarida tez-tez sinab ko‘rmoqchi.\n\n«Leypsig» bilan durangdan (1:1) so‘ng «MYu»ning hujumdagi muammolari yana e'tibor markaziga tushdi. Benyamin Sheshko hali ham jarohatidan tiklanmoqda, shu sababli Pochettino yosh forvardga murojaat qilishi mumkin. 19 yoshli fransiyalik futbolchi 2025-yilda «Gavr»dan «MYu»ga o‘tgan va hozirda birinchi jamoa bilan muntazam shug‘ullanmoqda.\n\nKana-Biyik Xalqaro Premyer-liga kubogida «Monako» va «Yuventus»ga qarshi o‘yinlarda 2 ta gol urdi. «MYu» uni yanvarda ijaraga berishni ko‘rib chiqmoqda, biroq futbolchining o‘zi mavsum oxirigacha «Old Trafford»da qolishni afzal ko‘rmoqda.",
@@ -1449,6 +1441,10 @@
       {
         "short": "Man Siti komissiya qaroriga e'tiroz bildiradi",
         "link": "https://t.me/premliga_uz/551"
+      },
+      {
+        "short": "Arsenal Vinisiusni ijaraga olmoqchi",
+        "link": "https://t.me/premliga_uz/553"
       }
     ]
   },
