@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❓ Kol Palmerning sevgilisi «Chelsi» futbolchisining janjalli tungi bazmiga qanday munosabat bildirdi?",
-      "short": "Palmerning sevgilisi uning bazmiga munosabat bildirdi",
-      "body": "«Chelsi» futbolchilari Kol Palmer va Morgan Rojersning Londondagi mehmonxonaga politsiya chaqirilishi bilan yakunlangan tungi bazmi futbolchining shaxsiy hayotidagi muammolar haqidagi mish-mishlarga sabab bo‘ldi. Biroq uning sevgilisi Oliviya Xolderga yaqin manbaning ta'kidlashicha, juftlik ajrashmoqchi emas.\n\nYekshanbadan dushanbaga o‘tar kechasi 18 kishilik kompaniya mehmonxonaga joylashmoqchi bo‘lgan, biroq xodimlar ularni qabul qilmay, politsiya chaqirishgan. Xabarlarga ko‘ra, Palmer va Rojersdan tashqari boshqa bir shaxs tajovuzkorlik ko‘rsatgan. Xodimlar ularni chiqarib yuborgan, hech kim hibsga olinmagan.\n\nMehmonxona xodimi rad etilishga shunchaki bo‘sh xonalarning yo‘qligi sabab bo‘lganini aytdi. Xolderning yaqinlari esa mish-mishlarni rad etib, juftlik barchasini muhokama qilgani va munosabatlari joyida ekanini ma'lum qildi.",
-      "image": "https://britball.net/_nw/152/57318302.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/kak_devushka_koula_palmera_otreagirovala_na_skandalnuju_nochnuju_guljanku_futbolista_chelsi/2026-12-10-15220"
-    },
-    {
       "title": "🗣 Iturralde Kurtuaning YeChL va La Ligadagi hakamlik haqidagi gaplariga munosabat bildirdi: «Unga 2025-yilda «Leypsig» va «Arsenal» bilan o‘yinlardan so‘ng hakamni tanqid qilganini eslatmoqchiman. Alvaresning ikki marta tegib ketishi haqidagi javobi-chi?»",
       "short": "Iturralde Kurtuaning hakamlik haqidagi fikriga javobi",
       "body": "Sobiq hakam Eduardo Iturralde Gonsales «Real» darvozaboni Tibo Kurtuaning Chempionlar ligasi va La Ligadagi hakamlik farqlari haqidagi bayonotiga munosabat bildirdi. Belgiyalik posbon «Arsenal» ustidan qozonilgan g‘alabadan (4:2) so‘ng Yevropada qoidalarga qat'iy amal qilinishini aytgandi.\n\nIturralde Kurtuaning o‘zi ham ilgari hakamlarni tanqid qilganini eslatib o‘tdi. Uning so‘zlariga ko‘ra, Tibo «Leypsig» va 2025-yil aprelida «Arsenal»ga qarshi o‘yinlardan so‘ng hakamlar qarorlaridan norozi bo‘lgan.\n\nShuningdek, sobiq hakam «Atletiko» Xulian Alvaresning penaltidagi ikkilamchi tegishi bo‘yicha e'tiroz bildirganda, Kurtua ularni doimiy noliydiganlar deb ataganini ham qo‘shimcha qildi.",
@@ -1525,6 +1517,10 @@
       {
         "short": "«Brayton» Konferensiyalar ligasida «Monako»ga qarshi",
         "link": "https://t.me/premliga_uz/567"
+      },
+      {
+        "short": "Palmerning sevgilisi uning bazmiga munosabat bildirdi",
+        "link": "https://t.me/premliga_uz/568"
       }
     ]
   },
