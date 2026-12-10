@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
-      "short": "Dayyer terma jamoaga qaytmoqchi",
-      "body": "«Tottenxem» sobiq himoyachisi Erik Dayyer hali ham Angliya terma jamoasiga qaytishga umid qilmoqda. The Guardian nashriga bergan intervyusida futbolchi «Monako»dagi ilk mavsumining qiyinchiliklari va murabbiylik ambitsiyalari haqida so‘zlab berdi.\n\nAngliyalik futbolchi 2025-yilning yozida «Bavariya»dan Fransiyaga ko‘chib o‘tgan edi. Biroq uning «Monako»dagi birinchi mavsumiga ko‘plab jarohatlar soy solmoqda. Dayyer 21 ta o‘yinni o‘tkazib yubordi, bu uning so‘nggi besh mavsumdagi umumiy ko‘rsatkichidan ham ko‘proqdir.\n\nQiyinchiliklarga qaramay, Dayyer milliy jamoaga qaytib, Angliya terma jamoasidagi yubiley — 50-o‘yinini o‘tkazish istagini saqlab qolgan. Shu bilan birga, futbolchi «Monako»ning yosh o‘yinchilari bilan ishlab, murabbiylik kasbini egallashni boshlamoqda.",
-      "image": "https://britball.net/_nw/152/16366650.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehrik_dajer_rasskazal_o_trenerskikh_ambicijakh_i_mechte_vernutsja_v_sbornuju_anglii/2026-12-10-15232"
-    },
-    {
       "title": "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
       "short": "Liverpul yevrokubokda antirekord o'rnatdi",
       "body": "«Liverpul»ning Chempionlar ligasida o‘z uyida «Portu»dan uchralgan mag‘lubiyati (1:2) ikkita tarixiy natijaga sabab bo‘ldi. Mersisaydliklar o‘z tarixida ilk bor yirik yevrokubok turniridagi o‘yinda 80-daqiqagacha hisobda oldinda borib, yakunda yutqazib qo‘ydi.\n\nFlorian Virtz 60-daqiqada hisobni ochgan edi, biroq Pepe muvozanatni tikladi, Borxa Sains esa 89-daqiqada mehmonlarga g‘alaba keltirdi. «Portu» yevrokuboklar tarixida Angliyadagi ilk g‘alabasini qo‘lga kiritdi (ilgari 22 mag‘lubiyat va 3 durang bor edi).\n\nShuningdek, «Portu» rasmiy uchrashuvlarda 11-urinishda ilk bor «Liverpul»ni mag‘lub etdi. Ushbu mag‘lubiyat sabab Andoni Iraola jamoasi umumiy jadvalda 3-o‘ringa ko‘tarilish o‘rniga 7-o‘ringa tushib ketdi.",
@@ -1557,6 +1549,10 @@
       {
         "short": "Sanderlend fanatlari Milanga yo'l oldi",
         "link": "https://t.me/premliga_uz/579"
+      },
+      {
+        "short": "Dayyer terma jamoaga qaytmoqchi",
+        "link": "https://t.me/premliga_uz/580"
       }
     ]
   },
