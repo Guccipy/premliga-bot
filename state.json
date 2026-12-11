@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
-      "short": "Kantona zamonaviy futbol va himoyachilar haqida",
-      "body": "«Manchester Yunayted»ning sobiq yulduzi Erik Kantona zamonaviy futbol haqida fikr bildirdi:\n\n«Hozir ko‘p gol uradigan forvardlar bor, lekin himoyachilarga deyarli hech narsa qilishga ruxsat yo‘q — ular hatto qo‘llarini orqasiga yashirishga majbur. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Muvozanatni yo‘qotasiz, hech narsa qila olmaysiz. Shuning uchun ham hujumchilar 40, 50, hatto 60 tadan gol urishyapti».\n\nKantona, shuningdek, hozir Vinni Jons kabi futbolchilar qolmaganini, u bilan «Uimbldon»ga qarshi bahsda Jons oyog‘ini deyarli sindirib yuborishiga sal qolganini esladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/563/8/share/e38671_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465638-erik-kantona-vinni-dzhons-chut-ne-slomal-mne-nogu-i-k-15-j-minute-mog-.html"
-    },
-    {
       "title": "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
       "short": "Kardinale «Napoli» va Allegri haqida gapirdi",
       "body": "«Milan» egasi Jerri Kardinale Yevropa ligasida «Sanderlend» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng jamoa yoshlari va Kamardaning ilk golini e'tirof etdi hamda A Seriyada «Napoli»ga qarshi bo‘ladigan uchrashuvga to‘xtaldi.\n\n«Biz bor e'tiborimizni «Napoli»ga qaratganmiz. Yetakchi futbolchilarimiz safga qaytishiga umid qilamiz. Allegri bilan to‘qnashuvmi? U eng zo‘ri, biz uni yaxshi ko‘ramiz. Shubhasiz, bu juda murakkab o‘yin bo‘ladi», — dedi Kardinale.\n\nAyni paytda «Milan» A Seriya jadvalida 4-o‘rinda, neapolliklar esa 9-pog‘onada bormoqda.",
@@ -1437,6 +1429,10 @@
       {
         "short": "Pochettino MYuga Niko Pasni olib kelishi mumkin",
         "link": "https://t.me/premliga_uz/613"
+      },
+      {
+        "short": "Kantona zamonaviy futbol va himoyachilar haqida",
+        "link": "https://t.me/premliga_uz/614"
       }
     ]
   },
