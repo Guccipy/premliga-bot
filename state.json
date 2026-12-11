@@ -899,16 +899,7 @@
     "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
     "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi"
   ],
-  "queue": [
-    {
-      "title": "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi",
-      "short": "Edegor to‘liq tiklanganini bildirdi",
-      "body": "«Arsenal» sardori Martin Edegor YeChLda «Real»ga qarshi 2:4 hisobidagi mag‘lubiyatdan so‘ng o‘z holati haqida gapirdi. U 66-daqiqada Arteta tomonidan zaxiraga olingan edi.\n\nO‘yinda bitta gol muallifi bo‘lgan norvegiyalik yarimhimoyachi almashtirilgani sababini muhokama qilishdan qochdi: «Ortiqcha aytadigan gapim yo‘q. Hozir butunlay sog‘lomman, barchasi joyida».",
-      "image": "https://britball.net/_nw/152/70463533.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/martin_ehdegor_zajavil_chto_polnostju_vosstanovilsja_posle_problem_so_zdorovem/2026-12-11-15258"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796982663.279583,
   "recent_originals": [
     "Сафонов с 6 сэйвами – лучший игрок матча «ПСЖ» и «Астон Виллы» по версии L’Equipe с оценкой 8. Индекс ГОЛа – 7.9",
@@ -1397,6 +1388,10 @@
       {
         "short": "Nyorxor uzoq muddatga safdan chiqdi",
         "link": "https://t.me/premliga_uz/607"
+      },
+      {
+        "short": "Edegor to‘liq tiklanganini bildirdi",
+        "link": "https://t.me/premliga_uz/608"
       }
     ]
   },
