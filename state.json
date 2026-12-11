@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Emiliano Martines Lionel Messining «Chelsi»ga bo‘lgan o‘zgacha munosabatini oshkor qildi",
-      "short": "Martines Messining «Chelsi»ga mehrini aytdi",
-      "body": "Lionel Messi hech qachon Premer-ligada o‘ynamagan bo‘lsa-da, «Chelsi»ga nisbatan alohida mehrga ega. Bu haqda London klubi darvozaboni Emiliano Martines ma'lum qildi.\n\n«Chelsi»ning klubda hech qachon o‘ynamagan, ammo uni yaxshi ko‘radigan o‘zgacha muxlisi bor. Bu — Messi. U mening «Chelsi»ga o‘tganimdan juda xursand bo‘ldi», — dedi argentinalik posbon.\n\nMartines avvalroq «Aston Villa»ning foydaliroq taklifini rad etib, «Chelsi»ga o‘tganini aytgandi. Messining o‘zi esa ijtimoiy tarmoqlarda bor-yo‘g‘i uchta klubga — «Barselona», «Inter Mayami» va «Chelsi»ga obuna bo‘lgan.",
-      "image": "https://britball.net/_nw/152/28378039.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehmiliano_martines_raskryl_osoboe_otnoshenie_lionelja_messi_k_chelsi/2026-12-11-15264"
-    },
-    {
       "title": "🗣 Ruud Gullit Alan Shirerning rafiqasi nega uni kechirmaganini aytib berdi",
       "short": "Gullit Shirerning rafiqasi haqida gapirdi",
       "body": "Ruud Gullit va Alan Shirer o‘rtasidagi nizo «Nyukasl» tarixidagi eng shov-shuvli ziddiyatlardan biri bo‘lgan edi. 1999-yilda Gullit «Sanderlend»ga qarshi derbida Shirerni zaxirada qoldirgan, mag‘lubiyatdan so‘ng esa iste'foga chiqqandi.\n\nBiroq oradan yillar o‘tib, 2014-yilgi JChda birga ishlagan sobiq murabbiy va hujumchi do‘stlashib ketishgan. «Braziliyadagi bazmda birga ichib, kulishib o‘tirganimizda Alanning xotini kelib: «Bunga ishona olmayman. Uyimizda sendan nafratlanishardi, sizlar esa birga kulyapsizlar», degan edi», — deydi Gullit.",
@@ -1453,6 +1445,10 @@
       {
         "short": "Shirer «Chelsi» va MYu o‘yinlarini bashorat qildi",
         "link": "https://t.me/premliga_uz/609"
+      },
+      {
+        "short": "Martines Messining «Chelsi»ga mehrini aytdi",
+        "link": "https://t.me/premliga_uz/610"
       }
     ]
   },
