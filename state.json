@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Virts noyabr oyida APLning eng yaxshi futbolchisi deb topildi. «Liverpul» yarimhimoyachisida 4 ta o‘yinda 2+3 bor",
-      "short": "Virts APLda oyning eng yaxshi futbolchisi",
-      "body": "«Liverpul» yarimhimoyachisi Florian Virts noyabr oy yakunlariga ko'ra Angliya Premyer-ligasining eng yaxshi futbolchisi sovrinini qo'lga kiritdi.\n\nGermaniyalik futbolchi o'tgan oyda APL doirasidagi 4 ta o'yinda maydonga tushib, o'z hisobiga 2 ta gol va 3 ta golli uzatma yozdirib qo'ydi.\n\nU ovoz berish jarayonida Alisson Edvard, Mikkel Damsgor, Evanilson, Morgan Gibbs-Uayt hamda boshqa nomzodlarni ortda qoldirishga erishdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/582/2/share/e40baa_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465822-virtcz-priznan-luchshim-igrokom-apl-v-noyabre-u-xavbeka-liverpulya-23-.html"
-    },
-    {
       "title": "🗣 Mareska Entso Fernandes haqida: «U mening o‘g‘lim — garchi to‘rtta farzandim bo‘lsa ham, xotinim xursand bo‘lmaydi! U g‘oliblik mentalitetiga ega top-futbolchi — «Siti»ga aynan shu kerak»",
       "short": "Mareska Entso Fernandes haqida gapirdi",
       "body": "«Manchester Siti» bosh murabbiyi Enso Mareska nima uchun klub Entso Fernandesni «Chelsi»dan transfer qilgani va uning atrofidagi gap-so'zlar haqida fikr bildirdi. Avvalroq Samir Nasri argentinalik futbolchini hazillashib murabbiyning «o'g'li» deb atagan edi.\n\n«U mening o'g'lim, shunday emasmi? To'rt nafar farzandim bor, beshinchisi ortiqchalik qiladi — xotinim bundan xursand bo'lmaydi! Hazilni bir chetga sursak, Entso — haqiqiy g'olib va yetakchi», — dedi Mareska.\n\nMutaxassisning ta'kidlashicha, Fernandes so'nggi o'yinlardagi tanqidlarga qaramay, xotirjamlikni saqlamoqda va «Siti» uchun zarur bo'lgan g'oliblik xarakteriga ega.",
@@ -1485,6 +1477,10 @@
       {
         "short": "Ryudiger APLga qaytishi mumkin",
         "link": "https://t.me/premliga_uz/625"
+      },
+      {
+        "short": "Virts APLda oyning eng yaxshi futbolchisi",
+        "link": "https://t.me/premliga_uz/627"
       }
     ]
   },
