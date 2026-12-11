@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 «Komo» Joshua Zirkzee agenti bilan muvaffaqiyatli muzokaralar o‘tkazdi va «Manchester Yunayted»ga murojaat qilishga tayyorlanmoqda",
-      "short": "«Komo» Zirkzee bo‘yicha «MYu»ga murojaat qilmoqchi",
-      "body": "«Komo» rahbariyati «Manchester Yunayted» hujumchisi Joshua Zirkzeening vakillari bilan ijobiy muzokaralar o‘tkazdi. Angliya klubi niderlandiyalik futbolchini yanvarda 25 million yevroga sotishga tayyor.\n\nSesk Fabregas jamoasi taxminan ikki oyga safdan chiqqan Moyze Kinning jarohatidan so‘ng yangi markaziy forvard qidirmoqda. Zirkzee klubning asosiy nishoniga aylandi, uning agenti Kia Jurabchian bilan muloqot esa transferga umidni oshirdi. Endi «Komo» «MYu» bilan muzokaralarga kirishishga tayyor.\n\nZirkzee «qizil iblislar» safida barcha musobaqalarda 91 ta bahsda maydonga tushib, bor-yo‘g‘i 11 ta gol urdi.",
-      "image": "https://britball.net/_nw/152/66184931.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/komo_provjol_uspeshnye_peregovory_s_agentom_dzhoshua_zirkzee_i_gotovitsja_obratitsja_k_manchester_junajted/2026-12-11-15279"
-    },
-    {
       "title": "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
       "short": "APL 15-turi anonsi",
       "body": "APL 15-tur bahslari 12–14-dekabr kunlari bo‘lib o‘tadi. Turning markaziy o‘yinida «Manchester Siti» «Chelsi»ni qabul qiladi (Toshkent vaqti bilan 22:30). Enso Mareska yangi jamoasi boshqaruvida ilk bor sobiq klubiga ro‘baro‘ keladi.\n\nKetma-ket olti o‘yinda g‘alaba qozonolmagan «Arsenal» o‘z maydonida «Bornmut» bilan to‘qnash keladi (Toshkent vaqti bilan 19:00). «Liverpul» bir qator yo‘qotishlar bilan «Lids»ni qabul qiladi (Toshkent vaqti bilan 20:00).\n\nLigada omon qolish uchun kurashayotgan «Kristal Pelas» va «Manchester Yunayted» esa turning muhim o‘yinida kuch sinashadi (ertasi kuni Toshkent vaqti bilan 00:00).",
@@ -1517,6 +1509,10 @@
       {
         "short": "«Liverpul» Endoni sotishga tayyor",
         "link": "https://t.me/premliga_uz/630"
+      },
+      {
+        "short": "«Komo» Zirkzee bo‘yicha «MYu»ga murojaat qilmoqchi",
+        "link": "https://t.me/premliga_uz/631"
       }
     ]
   },
