@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ 207 ochko jarima: «Manchester Siti»ning moliyaviy qoidabuzarliklar uchun mumkin bo‘lgan jazosi hisoblab chiqildi",
-      "short": "«Man Siti» 207 ochkodan mahrum qilinishi mumkin",
-      "body": "Mustaqil komissiya «Manchester Siti»ni 115 ta ayblovning 114 tasida aybdor deb topgach, BBC Sport tahlillariga ko‘ra, klub apellyatsiyasi rad etilsa, nazariy jihatdan 207 ochkodan mahrum etilishi mumkin.\n\nHujjatlarga binoan, soxta homiylik kelishuvlari klub daromadini to‘qqiz yil ichida 920 million funtga oshirib ko‘rsatgan. Uch mavsumdagi umumiy zarar esa 674,2 million funtni tashkil etgan.\n\nMoliyaviy ekspert Kiran Maguayr jazoni belgilashda «Everton» misolidan foydalanish mumkinligini ta'kidladi. Biroq bu raqam tasdiqlangan jazo emas, balki BBC Sport'ning gipotetik hisob-kitobidir.",
-      "image": "https://britball.net/_nw/152/93015726.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/207_ochkov_shtrafa_podschitano_vozmozhnoe_nakazanie_manchester_siti_za_finansovye_narushenija/2026-12-11-15288"
-    },
-    {
       "title": "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
       "short": "«Lids» «Liverpul» bilan bahs oldidan yo‘qotishlarga uchradi",
       "body": "«Lids» yarimhimoyachisi Brenden Aaronson mashg‘ulotda oyog‘ining o‘rta qismini sindirib olgani sababli taxminan uch oyga safdan chiqdi. Bosh murabbiy Daniel Farke unga operatsiya zarurligini ma'lum qildi.\n\nShuningdek, Noa Okafor ham yaqinlashib kelayotgan bahsni o‘tkazib yuboradi. U son mushagidagi muammo sabab uch haftaga safdan chiqqan va ikkita o‘yinda qatnasha olmaydi.\n\nLukas Nmecha (kasallik) va Anton Shtax (son jarohati) ishtiroki so‘roq ostida turibdi. Deniel Jeyms esa ijobiy siljishga erishib, o‘yin oldi mashg‘ulotida ishtirok eta oladi va kelasi haftada to‘liq tayyor bo‘ladi.",
@@ -1549,6 +1541,10 @@
       {
         "short": "Kamara uchun «Liverpul» va «Chelsi» kurashmoqda",
         "link": "https://t.me/premliga_uz/638"
+      },
+      {
+        "short": "«Man Siti» 207 ochkodan mahrum qilinishi mumkin",
+        "link": "https://t.me/premliga_uz/639"
       }
     ]
   },
