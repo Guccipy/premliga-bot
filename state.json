@@ -899,16 +899,7 @@
     "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
     "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»",
-      "short": "Falkao MYuga o‘tgan davrini esladi",
-      "body": "«Manchester Yunayted»ning sobiq hujumchisi Radamel Falkao 2014-yilda mankunianliklar safiga o‘tish faoliyatidagi eng noqulay pallaga to‘g‘ri kelganini aytdi.\n\n«MYu»ga o‘tish uchun bu eng omadsiz vaqt edi. Ser Aleks Fergyuson klubdan ketgandi. Men esa tizzamdagi xochsimon paylar uzilishidan so‘ng endigina tiklanayotgan edim. Klub beqaror holatda edi.\n\nO‘sha yili Di Mariya, van Persi, Runi va men bo‘lgan kuchli tarkib yig‘ildi, ammo barchasi biz kutgandek kechmadi. Ikki yil oldin yoki keyinroq borganimda, ehtimol, hammasi boshqacha bo‘lardi», — dedi Falkao.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/567/9/share/a13fd4_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465679-falkao-o-perexode-v-myu-eto-byl-nepodxodyashhij-moment-ya-vosstanavliv.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796985394.254648,
   "recent_originals": [
     "Энцо не будет праздновать, если забьет «Челси»: «Всегда нужно проявлять уважение. Уверен, это будет отличный матч, я снова увижусь с бывшими одноклубниками»",
@@ -1429,6 +1420,10 @@
       {
         "short": "Kardinale «Napoli» va Allegri haqida gapirdi",
         "link": "https://t.me/premliga_uz/615"
+      },
+      {
+        "short": "Falkao MYuga o‘tgan davrini esladi",
+        "link": "https://t.me/premliga_uz/616"
       }
     ]
   },
