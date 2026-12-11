@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💰 Aleks Skott 100 million funt evaziga «Chelsi»ga o‘tishga yaqin",
-      "short": "Aleks Skott «Chelsi»ga o‘tishi mumkin",
-      "body": "Xabi Alonso boshchiligidagi «Chelsi» «Bornmut» yarimhimoyachisi Aleks Skott transferi bo‘yicha muzokaralarda ancha ilgariladi. Bitim qiymati taxminan 100 million funtni (120 mln yevro) tashkil qilishi mumkin.\n\nJurnalist Saymon Fillipsning xabariga ko‘ra, Alonso ingliz futbolchisini taklif qilishga rozilik bergan. «Chelsi» transfer poygasida Skottni nishonga olgan «Real»dan o‘zib ketmoqda. Yarimhimoyachi joriy mavsumda «Bornmut» safida 12 o‘yinda bitta gol va ikkita assist qayd etgan.",
-      "image": "https://britball.net/_nw/152/18060145.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/aleks_skott_blizok_k_perekhodu_v_chelsi_za_100_millionov_funtov/2026-12-11-15252"
-    },
-    {
       "title": "👀 Tornike Kvaratsxeliya «Tottenxem», «Manchester Siti» va «Chelsi» qiziqishiga sabab bo‘ldi",
       "short": "Tornike Kvaratsxeliya APL grandlari e'tiborida",
       "body": "Tbilisi «Dinamo»sining 16 yoshli vingeri, «PSJ» yulduzi Xvicha Kvaratsxeliyaning ukasi Tornike bir qator Yevropa grandlarining e'tiborini tortdi. Uning ortidan «Tottenxem», «Manchester Siti», «Chelsi» va «Bavariya» kuzatuv olib bormoqda.\n\nKlublar skautlari yosh futbolchining ushbu haftada «Fiorentina»ga qarshi bahsidagi o‘yinini bevosita kuzatishgan. Tornike yosh bo‘lishiga qaramay, «Dinamo» asosiy jamoasida 22 ta uchrashuv o‘tkazishga ulgurdi.",
@@ -1417,6 +1409,10 @@
       {
         "short": "Xyurseler «Monako» bilan o‘yin haqida",
         "link": "https://t.me/premliga_uz/602"
+      },
+      {
+        "short": "Aleks Skott «Chelsi»ga o‘tishi mumkin",
+        "link": "https://t.me/premliga_uz/603"
       }
     ]
   },
