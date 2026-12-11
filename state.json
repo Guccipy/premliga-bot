@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
-      "short": "«Lids» «Liverpul» bilan bahs oldidan yo‘qotishlarga uchradi",
-      "body": "«Lids» yarimhimoyachisi Brenden Aaronson mashg‘ulotda oyog‘ining o‘rta qismini sindirib olgani sababli taxminan uch oyga safdan chiqdi. Bosh murabbiy Daniel Farke unga operatsiya zarurligini ma'lum qildi.\n\nShuningdek, Noa Okafor ham yaqinlashib kelayotgan bahsni o‘tkazib yuboradi. U son mushagidagi muammo sabab uch haftaga safdan chiqqan va ikkita o‘yinda qatnasha olmaydi.\n\nLukas Nmecha (kasallik) va Anton Shtax (son jarohati) ishtiroki so‘roq ostida turibdi. Deniel Jeyms esa ijobiy siljishga erishib, o‘yin oldi mashg‘ulotida ishtirok eta oladi va kelasi haftada to‘liq tayyor bo‘ladi.",
-      "image": "https://britball.net/_nw/152/89462229.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/lids_ponjos_serjoznye_poteri_pered_matchem_s_liverpulem/2026-12-11-15289"
-    },
-    {
       "title": "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
       "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta Chempionlar ligasida «Real»dan uchralgan mag‘lubiyat (2:4) haqida fikr bildirdi. U o‘yindan ko‘plab ijobiy xulosalar chiqarish mumkinligini, uchrashuv boshqacha tus olishi ehtimoli bo‘lganini ta'kidladi.\n\nArtetaning so‘zlariga ko‘ra, uchrashuv borishini o‘zgartirgan aniq vaziyatlar yuz bergan va ularning bir qismiga raqibning yuqori mahorati sabab bo‘lgan.\n\nShuningdek, u Ezri Konsaning Mbappe bilan to‘qnashuvdan keyingi holati haqida to‘xtaldi: «U bilan hammasi joyida, u haqiqiy shaxsiyat. Tanaffusdagi almashtirish mening qarorim edi. U bizga kelganidan beri o‘zini ajoyib ko‘rsatmoqda».",
@@ -1545,6 +1537,10 @@
       {
         "short": "«Man Siti» 207 ochkodan mahrum qilinishi mumkin",
         "link": "https://t.me/premliga_uz/639"
+      },
+      {
+        "short": "«Lids» «Liverpul» bilan bahs oldidan yo‘qotishlarga…",
+        "link": "https://t.me/premliga_uz/640"
       }
     ]
   },
