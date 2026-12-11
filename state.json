@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
-      "short": "Alonso va Mareska to‘qnashuvi oldidan tahlil",
-      "body": "Shanba kuni «Etixad»da APLning eng sermahsul ikki jamoasi to‘qnash keladi. 14 turdan so‘ng «Chelsi» va «Manchester Siti» 27 tadan gol urgan, biroq bu raqamlar ortida turlicha ko‘rsatkichlar yotibdi.\n\n«Manchester Siti» kutilgan gollar (xG) bo‘yicha 26,4 ko‘rsatkich bilan yetakchilik qilmoqda (har o‘yinda 1,89 xG). «Chelsi» esa xG ko‘rsatkichidan eng ko‘p o‘zib ketgan jamoa (+6,6, jami 20,4 xG). Shu bilan birga, londonliklar darvozasiga 14 turda 71 ta aniq zarba yo‘llangan (o‘rtacha 5,1 ta) — bu klub uchun 2003/04 yilgi mavsumdan beri eng yomon ko‘rsatkichdir.",
-      "image": "https://britball.net/_nw/152/76726786.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/khabi_alonso_protiv_ehnco_mareski_dve_luchshie_ataki_apl_s_sovershenno_raznymi_problemami/2026-12-11-15272"
-    },
-    {
       "title": "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
       "short": "Emega «Chelsi» muxlislariga bergan va'dasi haqida",
       "body": "So‘nggi 4 o‘yinda 4 ta gol urgan «Chelsi» hujumchisi Emanuel Emega «football.london»ga bergan intervyusida mavsum boshidagi qiyinchiliklar haqida gapirdi.\n\nJarohatlar sabab debyuti kechikkan 23 yoshli hujumchi «Liverpul»ga qarshi Liga kubogi bahsida maydonga tushib, penaltilar seriyasida zarbani noaniq yo‘llagandi. Emega o‘sha omadsizlikdan so‘ng o‘ziga qat'iy so‘z berganini aytdi: «Chelsi»da o‘ynashga munosib ekanimni isbotlash uchun barcha imkoniyatni ishga solaman, deb o‘zimga va'da berdim». Shuningdek, u «Strasbur»dagi davrini minnatdorchilik bilan esladi.",
@@ -1473,6 +1465,10 @@
       {
         "short": "Jorjinyo mashhur penalti sirini ochdi",
         "link": "https://t.me/premliga_uz/620"
+      },
+      {
+        "short": "Alonso va Mareska to‘qnashuvi oldidan tahlil",
+        "link": "https://t.me/premliga_uz/621"
       }
     ]
   },
