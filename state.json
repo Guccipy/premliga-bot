@@ -303,7 +303,6 @@
       15247
     ],
     "sportsru": [
-      1117456860,
       1117456862,
       1117456890,
       1117456914,
@@ -602,7 +601,8 @@
       1117465257,
       1117465304,
       1117465363,
-      1117465374
+      1117465374,
+      1117465516
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi"
   ],
   "queue": [],
-  "gemini_next": 1796971549.7098286,
+  "gemini_next": 1796972455.5922072,
   "recent_originals": [
     "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
     "Сафонов об 1:1 с «Виллой»: «Получилась интересная игра для зрителей, думаю. «ПСЖ» провел не лучший матч, но ничья – хороший результат для нас»",
@@ -1368,5 +1368,5 @@
     ]
   },
   "digest_sent": "2026-12-10",
-  "last_error": "2026-12-11 06:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "last_error": "2026-12-11 06:50 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
 }
