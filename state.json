@@ -303,7 +303,6 @@
       15267
     ],
     "sportsru": [
-      1117456931,
       1117457035,
       1117457045,
       1117457048,
@@ -602,7 +601,8 @@
       1117465516,
       1117465638,
       1117465671,
-      1117465679
+      1117465679,
+      1117465696
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi",
     "🗣 Morgan Mbanpening «Arsenal»ga urgan dubli haqida: «Kilian — geniy. U menga Ronaldomi juda eslatadi»",
     "📊 «Real» Vinisius asosiy tarkibda tushmagan barcha 7 ta o‘yinda g‘alaba qozondi",
     "📉 «Arsenal» 6 ta o‘yindan beri g‘alaba qozonmayapti. Arteta jamoasida so‘nggi bir oyda mag‘lubiyat va 5 ta durang bor",
@@ -897,12 +896,12 @@
     "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
     "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
     "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
-    "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»"
+    "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»",
+    "😬 «Bornmut» vingeri Adli «Viktoriya Plzen»ga bosh bilan gol urayotib, tishining yarmini yo‘qotdi. Tanaffusda siniqni styuardlar va klub maskoti qidirishdi"
   ],
   "queue": [],
-  "gemini_next": 1796985394.254648,
+  "gemini_next": 1796990227.807054,
   "recent_originals": [
-    "Энцо не будет праздновать, если забьет «Челси»: «Всегда нужно проявлять уважение. Уверен, это будет отличный матч, я снова увижусь с бывшими одноклубниками»",
     "«Ливерпуль» уже подписал потенциальную замену Доминику Собослаи на фоне интереса «Баварии»",
     "Почему АПЛ всё ещё стоит смотреть, даже если чемпионская интрига почти умерла",
     "Гарначо показал, что прошел GTA VI – для этого нужно около 50 часов. Вингер «Астон Виллы» не выходил на поле с 31 октября",
@@ -1051,7 +1050,8 @@
     "Маурисио Почеттино может стать козырем МЮ в борьбе за Нико Паса",
     "Эрик Кантона: «Сейчас нападающие забивают по 40-60 голов за сезон, но защитникам ничего нельзя делать. Вы пробовали бегать с руками за спиной? Сейчас нет таких, как Винни Джонс»",
     "Владелец «Милана» Кардинале об игре с «Наполи»: «Аллегри лучший, мы его любим. Это будет сложный матч»",
-    "Фалькао о переходе в «МЮ»: «Это был неподходящий момент. Я восстанавливался после травмы «крестов», ушел Фергюсон. Клуб был в нестабильном состоянии, несмотря на сильный состав»"
+    "Фалькао о переходе в «МЮ»: «Это был неподходящий момент. Я восстанавливался после травмы «крестов», ушел Фергюсон. Клуб был в нестабильном состоянии, несмотря на сильный состав»",
+    "Вингер «Борнмута» Адли потерял ползуба, забивая «Виктории Пльзень» головой. В перерыве осколок искали стюарды и маскот клуба"
   ],
   "daily": {
     "2026-12-10": [
@@ -1424,6 +1424,10 @@
       {
         "short": "Falkao MYuga o‘tgan davrini esladi",
         "link": "https://t.me/premliga_uz/616"
+      },
+      {
+        "short": "Adli gol urayotib tishining yarmini yo‘qotdi",
+        "link": "https://t.me/premliga_uz/617"
       }
     ]
   },
