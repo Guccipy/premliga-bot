@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💰 «Liverpul» Lyuis Xoll uchun «Manchester Yunayted» bilan kurashga kirishishga va transfer rekordini yangilashga tayyor",
-      "short": "«Liverpul» Xoll uchun kurashga qo‘shildi",
-      "body": "«Liverpul» «Nyukasl»ning 22 yoshli chap qanot himoyachisi Lyuis Xoll uchun «Manchester Yunayted»ga raqobat tug‘dirmoqchi. «MYu» uni chap qanot himoyasi uchun bosh maqsad deb biladi, ammo «qarg‘alar» yanvarda futbolchini sotmoqchi emas.\n\n«Liverpul» esa Xollning transferi bo‘yicha allaqachon ma'lumot surishtirdi. Mersisaydliklarni «Nyukasl» talab qilayotgan kamida 80 million yevro cho‘chitmayapti — bu summa qanot himoyachilari o‘rtasidagi rekordni takrorlashi yoki yangilashi mumkin.\n\nIngliz himoyachisiga «Chelsi» va «Tottenxem» ham qiziqmoqda, shu bois yozda jiddiy transfer jangi kutilmoqda.",
-      "image": "https://britball.net/_nw/152/01320122.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_gotov_vstupit_v_borbu_s_manchester_junajted_za_ljuisa_kholla_i_pobit_transfernyj_rekord/2026-12-11-15286"
-    },
-    {
       "title": "🤝 «Liverpul» va «Chelsi» Lamin Kamaraning yozgi transferini hozirdanoq kelishib olmoqchi",
       "short": "Kamara uchun «Liverpul» va «Chelsi» kurashmoqda",
       "body": "«Liverpul» va «Chelsi» «Monako» yarimhimoyachisi Lamin Kamara transferiga qiziqmoqda. Jurnalist Devid Ornshteynning xabar berishicha, ingliz klublari senegallik futbolchini yozda sotib olish bo‘yicha hozirdanoq kelishuvga erishishga urinib ko‘rishi mumkin.\n\n«Monako» uni keyingi yozgacha saqlab qolmoqchi, biroq Kamara yozda transfer bozorining eng ko‘p muhokama qilinadigan futbolchilaridan biriga aylanadi.\n\nAvvalroq «Liverpul» Kamara bilan shaxsiy shartnoma shartlarini kelishishda siljishga erishgani aytilgandi. «Chelsi» esa yozda Entso Fernandes «Manchester Siti»ga ketganidan so‘ng ushbu pozitsiyaga kuchayish qidirishda davom etmoqda.",
@@ -1557,6 +1549,10 @@
       {
         "short": "«Tottenxem»ning o‘zini oqlamagan 4 transferi",
         "link": "https://t.me/premliga_uz/636"
+      },
+      {
+        "short": "«Liverpul» Xoll uchun kurashga qo‘shildi",
+        "link": "https://t.me/premliga_uz/637"
       }
     ]
   },
