@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Emiliano Martines faoliyatidagi eng og‘ir jarohat haqida gapirdi",
-      "short": "Martines eng og‘ir jarohati haqida gapirdi",
-      "body": "«Chelsi» darvozaboni Emiliano Martines «Everton» himoyachisi Jarrod Brentueyt bilan to‘qnashuv faoliyatidagi eng og‘ir sinovlardan biri bo‘lganini aytdi. Bosh bilan to‘qnashuvdan so‘ng jag‘idan operatsiya qilingan kiper bir oydan ko‘proq maydonga tusha olmadi.\n\nMartines ushbu qiyin davr yangi klubga ko‘chib o‘tish va farzandlarining maktabini almashtirish bilan bir paytga to‘g‘ri kelganini ta'kidladi. U hozir to‘liq tiklanganini va «Chelsi»ni yuqori o‘rinlarga qaytarishga bor kuchini qaratishini bildirdi.",
-      "image": "https://britball.net/_nw/152/47015339.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehmiliano_martines_rasskazal_o_samoj_tjazhjoloj_travme_v_karere/2026-12-11-15254"
-    },
-    {
       "title": "💡 «Manchester Yunayted» mashg‘ulot infratuzilmasini yaxshilashga ruxsat oldi",
       "short": "MYu mashg‘ulot maydonlariga projektor o‘rnatadi",
       "body": "«Manchester Yunayted» Kerringtondagi mashg‘ulot bazasining uchta maydoniga projektorlar o‘rnatish uchun ruxsat oldi. Bu yangilik Maurisio Pochettino va uning shtabiga mashg‘ulotlarni yanada moslashuvchan rejalashtirish imkonini beradi.\n\nAvvalroq mahalliy ekologiya tashkilotlari qo‘shimcha yoritish yaqin atrofdagi ko‘rshapalaklar populyatsiyasiga ta'sir qilishi mumkinligidan xavotir bildirgan edi. Endi klub barcha rasmiy roziliklarni olib, loyihani amalga oshirishga kirishadi.",
@@ -1409,6 +1401,10 @@
       {
         "short": "Tornike Kvaratsxeliya APL grandlari e'tiborida",
         "link": "https://t.me/premliga_uz/604"
+      },
+      {
+        "short": "Martines eng og‘ir jarohati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/605"
       }
     ]
   },
