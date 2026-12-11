@@ -1,16 +1,6 @@
 {
   "seen": {
     "britball": [
-      14948,
-      14949,
-      14950,
-      14951,
-      14952,
-      14953,
-      14954,
-      14955,
-      14956,
-      14957,
       14981,
       14958,
       14959,
@@ -300,12 +290,19 @@
       15255,
       15256,
       15257,
-      15258
+      15258,
+      15248,
+      15259,
+      15260,
+      15261,
+      15262,
+      15263,
+      15264,
+      15265,
+      15266,
+      15267
     ],
     "sportsru": [
-      1117456862,
-      1117456890,
-      1117456914,
       1117456931,
       1117457035,
       1117457045,
@@ -602,7 +599,10 @@
       1117465304,
       1117465363,
       1117465374,
-      1117465516
+      1117465516,
+      1117465638,
+      1117465671,
+      1117465679
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»",
-    "⚡️ Ngumoha «Liverpul» safida 50 ta o‘yin o‘tkazgan eng yosh futbolchiga aylandi. 18 yoshli vingerga «Bavariya» da'vogarlik qilmoqda",
-    "⚽️ «Real» «Emireyts»dagi o‘yinning dastlabki 4 daqiqasida «Arsenal»ga ikkita gol urdi",
-    "🔥 Mbappe YeChLda 78-golini urdi va 28 yoshgacha urilgan gollar bo‘yicha Messining rekordini yangiladi",
-    "👔 Mourinyu «Real» boshqaruvida 200-rasmiy o‘yinini o‘tkazmoqda",
-    "🗣 Fabregas «Betis» bilan 0:0 haqida: «YeChL darajasi yuqori, «Komo» ajoyib o‘yin o‘tkazdi. Futbolchilarim bilan faxrlanaman»",
-    "📉 «Arsenal» — YeChL tarixida o‘z uyidagi o‘yinning 4-daqiqasidayoq 0:2 hisobida ortda qolgan ilk jamoa",
-    "⚽️ Dyokeresh YeChLdagi ketma-ket 3-o‘yinida gol urdi — bu safar «Real»ga. U APLda hali gol urgani yo‘q",
     "📉 «Arsenal» 2023-yildan beri ilk bor bir o‘yinda 4 ta gol o‘tkazib yubordi",
     "🗣 Morgan Mbanpening «Arsenal»ga urgan dubli haqida: «Kilian — geniy. U menga Ronaldomi juda eslatadi»",
     "📊 «Real» Vinisius asosiy tarkibda tushmagan barcha 7 ta o‘yinda g‘alaba qozondi",
@@ -897,19 +889,76 @@
     "🗣 Emiliano Martines faoliyatidagi eng og‘ir jarohat haqida gapirdi",
     "💡 «Manchester Yunayted» mashg‘ulot infratuzilmasini yaxshilashga ruxsat oldi",
     "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
-    "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi"
+    "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi",
+    "🔮 Alan Shirer «Chelsi»ning mag‘lubiyati va «Manchester Yunayted»ning yangi omadsizligini bashorat qildi",
+    "🗣 Emiliano Martines Lionel Messining «Chelsi»ga bo‘lgan o‘zgacha munosabatini oshkor qildi",
+    "🗣 Ruud Gullit Alan Shirerning rafiqasi nega uni kechirmaganini aytib berdi",
+    "📋 APLning o‘z faoliyatini qutqarish vaqti kelgan besh unutilgan yulduzi",
+    "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
+    "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
+    "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
+    "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»"
   ],
-  "queue": [],
-  "gemini_next": 1796982663.279583,
+  "queue": [
+    {
+      "title": "🗣 Emiliano Martines Lionel Messining «Chelsi»ga bo‘lgan o‘zgacha munosabatini oshkor qildi",
+      "short": "Martines Messining «Chelsi»ga mehrini aytdi",
+      "body": "Lionel Messi hech qachon Premer-ligada o‘ynamagan bo‘lsa-da, «Chelsi»ga nisbatan alohida mehrga ega. Bu haqda London klubi darvozaboni Emiliano Martines ma'lum qildi.\n\n«Chelsi»ning klubda hech qachon o‘ynamagan, ammo uni yaxshi ko‘radigan o‘zgacha muxlisi bor. Bu — Messi. U mening «Chelsi»ga o‘tganimdan juda xursand bo‘ldi», — dedi argentinalik posbon.\n\nMartines avvalroq «Aston Villa»ning foydaliroq taklifini rad etib, «Chelsi»ga o‘tganini aytgandi. Messining o‘zi esa ijtimoiy tarmoqlarda bor-yo‘g‘i uchta klubga — «Barselona», «Inter Mayami» va «Chelsi»ga obuna bo‘lgan.",
+      "image": "https://britball.net/_nw/152/28378039.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmiliano_martines_raskryl_osoboe_otnoshenie_lionelja_messi_k_chelsi/2026-12-11-15264"
+    },
+    {
+      "title": "🗣 Ruud Gullit Alan Shirerning rafiqasi nega uni kechirmaganini aytib berdi",
+      "short": "Gullit Shirerning rafiqasi haqida gapirdi",
+      "body": "Ruud Gullit va Alan Shirer o‘rtasidagi nizo «Nyukasl» tarixidagi eng shov-shuvli ziddiyatlardan biri bo‘lgan edi. 1999-yilda Gullit «Sanderlend»ga qarshi derbida Shirerni zaxirada qoldirgan, mag‘lubiyatdan so‘ng esa iste'foga chiqqandi.\n\nBiroq oradan yillar o‘tib, 2014-yilgi JChda birga ishlagan sobiq murabbiy va hujumchi do‘stlashib ketishgan. «Braziliyadagi bazmda birga ichib, kulishib o‘tirganimizda Alanning xotini kelib: «Bunga ishona olmayman. Uyimizda sendan nafratlanishardi, sizlar esa birga kulyapsizlar», degan edi», — deydi Gullit.",
+      "image": "https://britball.net/_nw/152/37875553.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ruud_gullit_rasskazal_pochemu_zhena_alana_shirera_tak_i_ne_prostila_ego/2026-12-11-15265"
+    },
+    {
+      "title": "📋 APLning o‘z faoliyatini qutqarish vaqti kelgan besh unutilgan yulduzi",
+      "short": "Faoliyatini qutqarishi kerak bo‘lgan 5 yulduz",
+      "body": "Yuqori transfer narxi yoki mashhur nom APLda asosiy tarkibni kafolatlamaydi. Murabbiy bilan kelishmovchilik, o‘yin uslubining o‘zgarishi yoki raqobat sababli zaxirada qolib ketayotgan besh futbolchi uchun yanvarda klub almashtirish ayni muddao bo‘lishi mumkin.\n\nUlar qatorida murabbiy bilan ziddiyat tufayli o‘ynamayotgan «Tottenxem» forvardi, «Fulxem»da o‘rnini yo‘qotgan Smit-Rou, «Chelsi»da zaxirada qolib ketgan Ayt-Nuri, «Liverpul»da o‘yin amaliyotiga ega bo‘lmayotgan Keza hamda shartnoma shartlari sabab o‘ynatilmayotgan ijaradagi argentinalik vinger bor.",
+      "image": "https://britball.net/_nw/152/18213427.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pjat_zabytykh_zvjozd_apl_kotorym_pora_spasat_svoju_kareru/2026-12-11-15266"
+    },
+    {
+      "title": "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
+      "short": "Pochettino MYuga Niko Pasni olib kelishi mumkin",
+      "body": "«Manchester Yunayted» Yevropaning eng iqtidorli yarimhimoyachilaridan biri Niko Pas uchun kurashda ustunlikka ega bo‘lishi mumkin. The Standard nashrining yozishicha, bu transferda Maurisio Pochettino asosiy omilga aylanishi kutilmoqda.\n\n«Komo» safida yorqin o‘yin ko‘rsatayotgan 21 yoshli Pas ushbu mavsumda 6 ta gol urdi. «Real» uni 80 mln yevroga qaytarib sotib olish huquqiga ega bo‘lsa-da, futbolchi Madridda zaxirada qolishni istamayapti.\n\n«MYu» argentinalik iqtidorni Brunu Fernandeshning o‘rnini bosuvchi sifatida ko‘rmoqda. Futbolchiga «Arsenal» ham qiziqmoqda.",
+      "image": "https://britball.net/_nw/152/29760368.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/maurisio_pochettino_mozhet_stat_kozyrem_mju_v_borbe_za_niko_pasa/2026-12-11-15267"
+    },
+    {
+      "title": "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
+      "short": "Kantona zamonaviy futbol va himoyachilar haqida",
+      "body": "«Manchester Yunayted»ning sobiq yulduzi Erik Kantona zamonaviy futbol haqida fikr bildirdi:\n\n«Hozir ko‘p gol uradigan forvardlar bor, lekin himoyachilarga deyarli hech narsa qilishga ruxsat yo‘q — ular hatto qo‘llarini orqasiga yashirishga majbur. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Muvozanatni yo‘qotasiz, hech narsa qila olmaysiz. Shuning uchun ham hujumchilar 40, 50, hatto 60 tadan gol urishyapti».\n\nKantona, shuningdek, hozir Vinni Jons kabi futbolchilar qolmaganini, u bilan «Uimbldon»ga qarshi bahsda Jons oyog‘ini deyarli sindirib yuborishiga sal qolganini esladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/563/8/share/e38671_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465638-erik-kantona-vinni-dzhons-chut-ne-slomal-mne-nogu-i-k-15-j-minute-mog-.html"
+    },
+    {
+      "title": "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
+      "short": "Kardinale «Napoli» va Allegri haqida gapirdi",
+      "body": "«Milan» egasi Jerri Kardinale Yevropa ligasida «Sanderlend» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng jamoa yoshlari va Kamardaning ilk golini e'tirof etdi hamda A Seriyada «Napoli»ga qarshi bo‘ladigan uchrashuvga to‘xtaldi.\n\n«Biz bor e'tiborimizni «Napoli»ga qaratganmiz. Yetakchi futbolchilarimiz safga qaytishiga umid qilamiz. Allegri bilan to‘qnashuvmi? U eng zo‘ri, biz uni yaxshi ko‘ramiz. Shubhasiz, bu juda murakkab o‘yin bo‘ladi», — dedi Kardinale.\n\nAyni paytda «Milan» A Seriya jadvalida 4-o‘rinda, neapolliklar esa 9-pog‘onada bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/567/1/share/a58795_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465671-vladelecz-milana-kardinale-ob-igre-s-napoli-allegri-luchshij-my-ego-ly.html"
+    },
+    {
+      "title": "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»",
+      "short": "Falkao MYuga o‘tgan davrini esladi",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Radamel Falkao 2014-yilda mankunianliklar safiga o‘tish faoliyatidagi eng noqulay pallaga to‘g‘ri kelganini aytdi.\n\n«MYu»ga o‘tish uchun bu eng omadsiz vaqt edi. Ser Aleks Fergyuson klubdan ketgandi. Men esa tizzamdagi xochsimon paylar uzilishidan so‘ng endigina tiklanayotgan edim. Klub beqaror holatda edi.\n\nO‘sha yili Di Mariya, van Persi, Runi va men bo‘lgan kuchli tarkib yig‘ildi, ammo barchasi biz kutgandek kechmadi. Ikki yil oldin yoki keyinroq borganimda, ehtimol, hammasi boshqacha bo‘lardi», — dedi Falkao.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/567/9/share/a13fd4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465679-falkao-o-perexode-v-myu-eto-byl-nepodxodyashhij-moment-ya-vosstanavliv.html"
+    }
+  ],
+  "gemini_next": 1796985394.254648,
   "recent_originals": [
-    "Сафонов с 6 сэйвами – лучший игрок матча «ПСЖ» и «Астон Виллы» по версии L’Equipe с оценкой 8. Индекс ГОЛа – 7.9",
-    "«С подозрением на травму». Жена Сафонова показала дырявые перчатки Матвея после игры ЛЧ",
-    "Саудовский консорциум ведёт переговоры о покупке МЮ за $ 8-10 млрд — Telegraph Sport",
-    "Микаэль Сильвестр объяснил, почему Лени Йоро ещё не раскрыл свой потенциал в «Манчестер Юнайтед»",
-    "Антонио Нуса считает, что «РБ Лейпциг» заслуживал победы над «Манчестер Юнайтед»",
-    "Мэйсон Маунт провёл свой лучший матч за «Манчестер Юнайтед»: Оуэн Харгривз и Маурисио Почеттино в восторге",
-    "Палмер и Роджерс с 12 женщинами и еще 4 мужчинами пытались заселиться в отель в 5 утра. Полиция выпроводила их – Коул пригласил компанию к себе (The Sun)",
-    "Сунесс мог возглавить «МЮ» вместо Фергюсона: «Владелец «Рейнджерс» в 1989-м собирался купить клуб и обсуждал мое назначение. Представляете меня в матче против «Ливерпуля»?»",
     "Энцо не будет праздновать, если забьет «Челси»: «Всегда нужно проявлять уважение. Уверен, это будет отличный матч, я снова увижусь с бывшими одноклубниками»",
     "«Ливерпуль» уже подписал потенциальную замену Доминику Собослаи на фоне интереса «Баварии»",
     "Почему АПЛ всё ещё стоит смотреть, даже если чемпионская интрига почти умерла",
@@ -1051,7 +1100,15 @@
     "«Манчестер Юнайтед» получил зелёный свет на улучшение тренировочной инфраструктуры",
     "«Эвертон» потерял Кристиана Нёргора на длительный срок",
     "Энди Бёрнэм пообещал раскрыть подробности своих контактов с «Манчестер Сити»",
-    "Мартин Эдегор заявил, что полностью восстановился после проблем со здоровьем"
+    "Мартин Эдегор заявил, что полностью восстановился после проблем со здоровьем",
+    "Алан Ширер предсказал поражение «Челси» и новую осечку «Манчестер Юнайтед»",
+    "Эмилиано Мартинес раскрыл особое отношение Лионеля Месси к «Челси»",
+    "Рууд Гуллит рассказал, почему жена Алана Ширера так и не простила его",
+    "Пять забытых звёзд АПЛ, которым пора спасать свою карьеру",
+    "Маурисио Почеттино может стать козырем МЮ в борьбе за Нико Паса",
+    "Эрик Кантона: «Сейчас нападающие забивают по 40-60 голов за сезон, но защитникам ничего нельзя делать. Вы пробовали бегать с руками за спиной? Сейчас нет таких, как Винни Джонс»",
+    "Владелец «Милана» Кардинале об игре с «Наполи»: «Аллегри лучший, мы его любим. Это будет сложный матч»",
+    "Фалькао о переходе в «МЮ»: «Это был неподходящий момент. Я восстанавливался после травмы «крестов», ушел Фергюсон. Клуб был в нестабильном состоянии, несмотря на сильный состав»"
   ],
   "daily": {
     "2026-12-10": [
@@ -1392,6 +1449,10 @@
       {
         "short": "Edegor to‘liq tiklanganini bildirdi",
         "link": "https://t.me/premliga_uz/608"
+      },
+      {
+        "short": "Shirer «Chelsi» va MYu o‘yinlarini bashorat qildi",
+        "link": "https://t.me/premliga_uz/609"
       }
     ]
   },
