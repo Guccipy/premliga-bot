@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💡 «Manchester Yunayted» mashg‘ulot infratuzilmasini yaxshilashga ruxsat oldi",
-      "short": "MYu mashg‘ulot maydonlariga projektor o‘rnatadi",
-      "body": "«Manchester Yunayted» Kerringtondagi mashg‘ulot bazasining uchta maydoniga projektorlar o‘rnatish uchun ruxsat oldi. Bu yangilik Maurisio Pochettino va uning shtabiga mashg‘ulotlarni yanada moslashuvchan rejalashtirish imkonini beradi.\n\nAvvalroq mahalliy ekologiya tashkilotlari qo‘shimcha yoritish yaqin atrofdagi ko‘rshapalaklar populyatsiyasiga ta'sir qilishi mumkinligidan xavotir bildirgan edi. Endi klub barcha rasmiy roziliklarni olib, loyihani amalga oshirishga kirishadi.",
-      "image": "https://britball.net/_nw/152/58390358.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_poluchil_zeljonyj_svet_na_uluchshenie_trenirovochnoj_infrastruktury/2026-12-11-15255"
-    },
-    {
       "title": "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
       "short": "Nyorxor uzoq muddatga safdan chiqdi",
       "body": "«Everton» yarimhimoyachisi Kristian Nyorxor axill payidagi operatsiya sabab uzoq muddatga safdan chiqdi. Klub jarrohlik amaliyoti o‘tkazilganini tasdiqladi.\n\n32 yoshli daniyalik futbolchi yozda «Arsenal»dan 7 million funtga sotib olingan va hozircha atigi 3 ta o‘yinda zaxiradan maydonga tushgan edi. Tiklanish jarayoni olti oydan ko‘proq vaqt olishi mumkin, bu esa uning mavsumning qolgan qismini o‘tkazib yuborish xavfini yuzaga keltiradi.",
@@ -1405,6 +1397,10 @@
       {
         "short": "Martines eng og‘ir jarohati haqida gapirdi",
         "link": "https://t.me/premliga_uz/605"
+      },
+      {
+        "short": "MYu mashg‘ulot maydonlariga projektor o‘rnatadi",
+        "link": "https://t.me/premliga_uz/606"
       }
     ]
   },
