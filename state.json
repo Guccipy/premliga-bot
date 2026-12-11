@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14975,
-      14976,
-      14977,
-      14978,
-      14979,
       14980,
       14969,
       14982,
@@ -300,12 +295,14 @@
       15280,
       15282,
       15283,
-      15284
+      15284,
+      15285,
+      15286,
+      15287,
+      15288,
+      15289
     ],
     "sportsru": [
-      1117457070,
-      1117457087,
-      1117457094,
       1117457100,
       1117457135,
       1117457144,
@@ -602,7 +599,10 @@
       1117465822,
       1117465833,
       1117465845,
-      1117465972
+      1117465972,
+      1117465987,
+      1117465997,
+      1117466002
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
-    "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
-    "⚖️ «Manchester Siti» Aabar shartnomasidagi xatolik sabab komissiya xulosalariga e'tiroz bildiradi",
-    "💣 «Arsenal» Vinisius Juniorni 60 million yevroga sotib olish huquqi bilan ijaraga olishga tayyor",
-    "👀 Entso Kana-Biyik «Manchester Yunayted»da Maurisio Pochettino e'tiborini tortdi",
-    "🗣 Jeymi Karrager «Arsenal»ning standartlar bo‘yicha murabbiyini «Real»ga qarshi o‘yindagi himoya omadsizligida aybladi",
-    "💬 Oreliyen Tchuameni «Real» bilan yangi shartnomasiga qaramay «Liverpul»ga o‘tishni rad etmadi",
-    "❓ Tyerri Anri Mikel Artetaning «Real»ga qarshi o‘yinda Martin Edegorni almashtirish qarorini tushunmadi",
     "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda",
     "🗣 Kilian Mbappe «Real»ning g‘alabasiga qaramay, «Arsenal» muxlislarini omadli deb atadi",
     "😡 «Arsenal» muxlislari Konsani tarkibdan chiqarishni talab qilmoqda va Artetani ayblamoqda",
@@ -897,19 +889,76 @@
     "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
     "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
     "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
-    "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»"
+    "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»",
+    "📉 Savinyodan Mudrikkacha: «Tottenxem»ning kutilgan umidlarni oqlamagan to‘rt transferi",
+    "💰 «Liverpul» Lyuis Xoll uchun «Manchester Yunayted» bilan kurashga kirishishga va transfer rekordini yangilashga tayyor",
+    "🤝 «Liverpul» va «Chelsi» Lamin Kamaraning yozgi transferini hozirdanoq kelishib olmoqchi",
+    "⚖️ 207 ochko jarima: «Manchester Siti»ning moliyaviy qoidabuzarliklar uchun mumkin bo‘lgan jazosi hisoblab chiqildi",
+    "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
+    "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
+    "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
+    "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»"
   ],
-  "queue": [],
-  "gemini_next": 1797000724.7731998,
+  "queue": [
+    {
+      "title": "💰 «Liverpul» Lyuis Xoll uchun «Manchester Yunayted» bilan kurashga kirishishga va transfer rekordini yangilashga tayyor",
+      "short": "«Liverpul» Xoll uchun kurashga qo‘shildi",
+      "body": "«Liverpul» «Nyukasl»ning 22 yoshli chap qanot himoyachisi Lyuis Xoll uchun «Manchester Yunayted»ga raqobat tug‘dirmoqchi. «MYu» uni chap qanot himoyasi uchun bosh maqsad deb biladi, ammo «qarg‘alar» yanvarda futbolchini sotmoqchi emas.\n\n«Liverpul» esa Xollning transferi bo‘yicha allaqachon ma'lumot surishtirdi. Mersisaydliklarni «Nyukasl» talab qilayotgan kamida 80 million yevro cho‘chitmayapti — bu summa qanot himoyachilari o‘rtasidagi rekordni takrorlashi yoki yangilashi mumkin.\n\nIngliz himoyachisiga «Chelsi» va «Tottenxem» ham qiziqmoqda, shu bois yozda jiddiy transfer jangi kutilmoqda.",
+      "image": "https://britball.net/_nw/152/01320122.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_gotov_vstupit_v_borbu_s_manchester_junajted_za_ljuisa_kholla_i_pobit_transfernyj_rekord/2026-12-11-15286"
+    },
+    {
+      "title": "🤝 «Liverpul» va «Chelsi» Lamin Kamaraning yozgi transferini hozirdanoq kelishib olmoqchi",
+      "short": "Kamara uchun «Liverpul» va «Chelsi» kurashmoqda",
+      "body": "«Liverpul» va «Chelsi» «Monako» yarimhimoyachisi Lamin Kamara transferiga qiziqmoqda. Jurnalist Devid Ornshteynning xabar berishicha, ingliz klublari senegallik futbolchini yozda sotib olish bo‘yicha hozirdanoq kelishuvga erishishga urinib ko‘rishi mumkin.\n\n«Monako» uni keyingi yozgacha saqlab qolmoqchi, biroq Kamara yozda transfer bozorining eng ko‘p muhokama qilinadigan futbolchilaridan biriga aylanadi.\n\nAvvalroq «Liverpul» Kamara bilan shaxsiy shartnoma shartlarini kelishishda siljishga erishgani aytilgandi. «Chelsi» esa yozda Entso Fernandes «Manchester Siti»ga ketganidan so‘ng ushbu pozitsiyaga kuchayish qidirishda davom etmoqda.",
+      "image": "https://britball.net/_nw/152/62819955.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_i_chelsi_khotjat_dogovoritsja_o_letnem_transfere_lamina_kamara_uzhe_sejchas/2026-12-11-15287"
+    },
+    {
+      "title": "⚖️ 207 ochko jarima: «Manchester Siti»ning moliyaviy qoidabuzarliklar uchun mumkin bo‘lgan jazosi hisoblab chiqildi",
+      "short": "«Man Siti» 207 ochkodan mahrum qilinishi mumkin",
+      "body": "Mustaqil komissiya «Manchester Siti»ni 115 ta ayblovning 114 tasida aybdor deb topgach, BBC Sport tahlillariga ko‘ra, klub apellyatsiyasi rad etilsa, nazariy jihatdan 207 ochkodan mahrum etilishi mumkin.\n\nHujjatlarga binoan, soxta homiylik kelishuvlari klub daromadini to‘qqiz yil ichida 920 million funtga oshirib ko‘rsatgan. Uch mavsumdagi umumiy zarar esa 674,2 million funtni tashkil etgan.\n\nMoliyaviy ekspert Kiran Maguayr jazoni belgilashda «Everton» misolidan foydalanish mumkinligini ta'kidladi. Biroq bu raqam tasdiqlangan jazo emas, balki BBC Sport'ning gipotetik hisob-kitobidir.",
+      "image": "https://britball.net/_nw/152/93015726.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/207_ochkov_shtrafa_podschitano_vozmozhnoe_nakazanie_manchester_siti_za_finansovye_narushenija/2026-12-11-15288"
+    },
+    {
+      "title": "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
+      "short": "«Lids» «Liverpul» bilan bahs oldidan yo‘qotishlarga uchradi",
+      "body": "«Lids» yarimhimoyachisi Brenden Aaronson mashg‘ulotda oyog‘ining o‘rta qismini sindirib olgani sababli taxminan uch oyga safdan chiqdi. Bosh murabbiy Daniel Farke unga operatsiya zarurligini ma'lum qildi.\n\nShuningdek, Noa Okafor ham yaqinlashib kelayotgan bahsni o‘tkazib yuboradi. U son mushagidagi muammo sabab uch haftaga safdan chiqqan va ikkita o‘yinda qatnasha olmaydi.\n\nLukas Nmecha (kasallik) va Anton Shtax (son jarohati) ishtiroki so‘roq ostida turibdi. Deniel Jeyms esa ijobiy siljishga erishib, o‘yin oldi mashg‘ulotida ishtirok eta oladi va kelasi haftada to‘liq tayyor bo‘ladi.",
+      "image": "https://britball.net/_nw/152/89462229.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/lids_ponjos_serjoznye_poteri_pered_matchem_s_liverpulem/2026-12-11-15289"
+    },
+    {
+      "title": "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
+      "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Chempionlar ligasida «Real»dan uchralgan mag‘lubiyat (2:4) haqida fikr bildirdi. U o‘yindan ko‘plab ijobiy xulosalar chiqarish mumkinligini, uchrashuv boshqacha tus olishi ehtimoli bo‘lganini ta'kidladi.\n\nArtetaning so‘zlariga ko‘ra, uchrashuv borishini o‘zgartirgan aniq vaziyatlar yuz bergan va ularning bir qismiga raqibning yuqori mahorati sabab bo‘lgan.\n\nShuningdek, u Ezri Konsaning Mbappe bilan to‘qnashuvdan keyingi holati haqida to‘xtaldi: «U bilan hammasi joyida, u haqiqiy shaxsiyat. Tanaffusdagi almashtirish mening qarorim edi. U bizga kelganidan beri o‘zini ajoyib ko‘rsatmoqda».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/598/7/share/60697c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465987-arteta-o-24-s-realom-igra-mogla-slozhitsya-sovsem-inache-mnogoe-poshlo.html"
+    },
+    {
+      "title": "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
+      "short": "Alonso Palmer va Rojersning bazmi haqida gapirdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso Kol Palmer va Morgan Rojersning «Liverpul» ustidan qozonilgan g‘alabadan (3:0) so‘ng uyushtirgan bazmi haqidagi savolga javob berdi.\n\nAvvalroq ushbu futbolchilar 12 ayol va yana 4 erkak bilan tonggi 5 da mehmonxonaga joylashishga uringani va politsiya ularni haydab chiqargani ma'lum bo‘lgan edi.\n\n«Bu ommaviy mavzu emas. Albatta, biz gaplashib oldik, ammo suhbatimiz mazmuni oramizda qoladi. Hozir butun e'tibor ertangi o‘yinga qaratilgan», — dedi murabbiy.\n\n«Chelsi» ertaga APL doirasida «Manchester Siti»ga qarshi maydonga tushadi. Uchrashuv Toshkent vaqti bilan 22:30 da boshlanadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/599/7/share/1fa921_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465997-alonso-o-vecherinke-palmera-i-rodzhersa-s-12-zhenshhinami-eto-ix-lichn.html"
+    },
+    {
+      "title": "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»",
+      "short": "Iraola «Lids» bilan o‘yin oldidan fikr bildirdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Portu» (1:2) va «Chelsi»ga (0:3) uchralgan mag‘lubiyatlardan so‘ng APL 15-turi doirasida «Lids»ga qarshi bo‘ladigan uchrashuv oldidan jamoa holati haqida gapirdi.\n\nUning ta'kidlashicha, «Lids» ayni damda ajoyib natijalar seriyasini o‘tkazmoqda va o‘z kuchiga to‘liq ishonadi: «Ular nima qilayotganini aniq tushunishadi, kuchli tomonlarini bartaraf etishimiz kerak, o‘yin oson bo‘lmaydi».\n\nIraola bosim haqidagi savolga javob berarkan, «Portu» bilan o‘yinda yomon natijaga qaramay, jamoaning harakati va o‘yinga bo‘lgan munosabati unga ma'qul kelganini hamda tezroq reabilitatsiya bo‘lish lozimligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/600/2/share/9ecd27_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117466002-iraola-o-liverpule-posle-lyubogo-porazheniya-xochetsya-bystro-reabilit.html"
+    }
+  ],
+  "gemini_next": 1797003435.7226052,
   "recent_originals": [
-    "Это ужасно и позорно: Дион Даблин возмущён падением «Манчестер Юнайтед»",
-    "Эриксен завершил карьеру в 34 года: «Это исключительно мое решение, я здоров и чувствую себя хорошо. Мне кажется правильным начать новую главу в жизни»",
-    "Артета о Моуринью перед игрой с «Реалом»: «Один из величайших тренеров в истории. Жозе умеет находить с людьми общий язык, он всего добился своим трудом»",
-    "«Ноттингем Форест» готов предложить £20 млн за недовольного вратаря «Ливерпуля»",
-    "Дестини Удоджи удалил публикации из соцсетей на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»",
-    "Бегать меньше, ускоряться чаще: удивительный парадокс «Ливерпуля» Андони Ираолы",
-    "«Ман Сити» выступил против решения клубов АПЛ финансово помочь лиге, если спонсоры «горожан» подадут в суд из-за дела о финансовых нарушениях (The Athletic)",
-    "Рафинья после 2:1 с «Сити»: «Холанд поздравил меня и посоветовал продолжать в том же духе. Он сказал, что следит за мной еще с выступлений в Англии»",
     "Рафинья с голом – лучший игрок матча «Барсы» против «Ман Сити» с 7.8 по Индексу ГОЛа. У Холанда 7.3, худшие – Энцо и О`Райли с 6.1",
     "Тибо Куртуа: «В Англии тратят безумные суммы на трансферы, в Испании очень строго следят за финансами. Это мешает клубам развиваться, нужно сокращать разрыв»",
     "Пирс Морган: «Ман Сити» проиграет апелляцию. Готов поспорить на 10 000 фунтов на благотворительность»",
@@ -1051,7 +1100,15 @@
     "Мареска против бывшего клуба, испытание для «Арсенала» и битва за выживание: превью 15-го тура АПЛ",
     "«Челси» вступил в борьбу с «Арсеналом» за трансфер Эндрика",
     "Лисандро Мартинес изучает возможность скандального трансфера из «Манчестер Юнайтед» в «Ливерпуль»",
-    "Мартинес о матче с «Сити»: «Очень важный, они одни из лучших команд в мировом футболе. «Челси» должен играть в ЛЧ в следующем сезоне, хотя это непросто»"
+    "Мартинес о матче с «Сити»: «Очень важный, они одни из лучших команд в мировом футболе. «Челси» должен играть в ЛЧ в следующем сезоне, хотя это непросто»",
+    "От Савиньо до Мудрика: четыре трансфера «Тоттенхэма», не оправдавших ожиданий",
+    "«Ливерпуль» готов вступить в борьбу с «Манчестер Юнайтед» за Льюиса Холла и побить трансферный рекорд",
+    "«Ливерпуль» и «Челси» хотят договориться о летнем трансфере Ламина Камара уже сейчас",
+    "207 очков штрафа: подсчитано возможное наказание «Манчестер Сити» за финансовые нарушения",
+    "«Лидс» понёс серьёзные потери перед матчем с «Ливерпулем»",
+    "Артета о 2:4 с «Реалом»: «Игра могла сложиться совсем иначе, многое пошло не так. Замена Консы – мое решение, но он исключительно проявляет себя в «Арсенале»",
+    "Алонсо о реакции на вечеринку Палмера и Роджерса с 12 женщинами: «Это не публичная тема. Мы поговорили, но содержание разговора останется между нами»",
+    "Ираола о «Ливерпуле»: «После любого поражения хочется быстро реабилитироваться. Мне понравился настрой в матче с «Порту». Учитывая форму «Лидса», игра будет тяжелой»"
   ],
   "daily": {
     "2026-12-10": [
@@ -1496,6 +1553,10 @@
       {
         "short": "Martines «Siti»ga qarshi o‘yin haqida",
         "link": "https://t.me/premliga_uz/635"
+      },
+      {
+        "short": "«Tottenxem»ning o‘zini oqlamagan 4 transferi",
+        "link": "https://t.me/premliga_uz/636"
       }
     ]
   },
