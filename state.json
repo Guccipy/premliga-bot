@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      14981,
-      14958,
-      14959,
-      14960,
-      14961,
-      14962,
-      14963,
-      14964,
       14965,
       14966,
       14967,
@@ -300,10 +292,17 @@
       15264,
       15265,
       15266,
-      15267
+      15267,
+      15268,
+      15269,
+      15270,
+      15271,
+      15272,
+      15273,
+      15274,
+      15275
     ],
     "sportsru": [
-      1117457035,
       1117457045,
       1117457048,
       1117457054,
@@ -602,7 +601,8 @@
       1117465638,
       1117465671,
       1117465679,
-      1117465696
+      1117465696,
+      1117465734
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Morgan Mbanpening «Arsenal»ga urgan dubli haqida: «Kilian — geniy. U menga Ronaldomi juda eslatadi»",
-    "📊 «Real» Vinisius asosiy tarkibda tushmagan barcha 7 ta o‘yinda g‘alaba qozondi",
-    "📉 «Arsenal» 6 ta o‘yindan beri g‘alaba qozonmayapti. Arteta jamoasida so‘nggi bir oyda mag‘lubiyat va 5 ta durang bor",
-    "📉 «Liverpul» YeChLdagi 6 o‘yinda 4 g‘alaba fonida 2-mag‘lubiyatni qabul qilib oldi. Navbatda — «Inter»ga qarshi safar o‘yini",
-    "🛑 «Real» o‘z tarixida ilk bor «Arsenal»ni mag‘lub etdi — uchta mag‘lubiyat va bir durangdan so‘ng",
-    "❌ APL klublarida YeChL 6-turida birorta ham g‘alaba yo‘q. «Arsenal», «Man Siti» va «Liverpul» yutqazdi, «MYu» hamda «Aston Villa» durang o‘ynadi",
-    "🗣 Valverde «Arsenal» bilan 4:2 haqida: ««Real» ikkinchi bo‘limda faolroq harakat qilib, yana bir nechta gol urishi mumkin edi. Biz diqqatni jamlagandik va burchak zarbalarida himoyalanish qanchalik qiyinligini bilardik»",
     "🗣 Duayt York nima uchun muxlislarning e'tirozlari «Manchester Yunayted»ga foyda keltirgan bo'lishi mumkinligini tushuntirdi",
     "🗣 Mourinyu «Arsenal» bilan 4:2 haqida: «Ajoyib o‘yin, shogirdlarim haqida salbiy hech narsa deya olmayman, juda mamnunman. «Real» ilk bor pley-off raundida o‘ynamaydi va 1-o‘rinni egallashi mumkin»",
     "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
@@ -897,19 +890,67 @@
     "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
     "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
     "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»",
-    "😬 «Bornmut» vingeri Adli «Viktoriya Plzen»ga bosh bilan gol urayotib, tishining yarmini yo‘qotdi. Tanaffusda siniqni styuardlar va klub maskoti qidirishdi"
+    "😬 «Bornmut» vingeri Adli «Viktoriya Plzen»ga bosh bilan gol urayotib, tishining yarmini yo‘qotdi. Tanaffusda siniqni styuardlar va klub maskoti qidirishdi",
+    "⚔️ APLning ikki eng yomon jamoasi jangi: «Manchester Yunayted» Londonga yo‘l oladi",
+    "🗣 Jon Obi Mikel MYuning quyi ligaga tushib ketishini Gleyzerlardan qutulishning yagona yo‘li deb atadi",
+    "🎙 Hammasi hazildan boshlangan: Jorjinyo o‘zining mashhur penaltilari sirini ochdi",
+    "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
+    "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
+    "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
+    "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi"
   ],
-  "queue": [],
-  "gemini_next": 1796990227.807054,
+  "queue": [
+    {
+      "title": "🗣 Jon Obi Mikel MYuning quyi ligaga tushib ketishini Gleyzerlardan qutulishning yagona yo‘li deb atadi",
+      "short": "Mikel MYuni Gleyzerlardan qutqarish yo‘lini aytdi",
+      "body": "«Chelsi»ning sobiq yarimhimoyachisi Jon Obi Mikelning fikricha, faqat APLdan tushib ketishgina Gleyzerlar oilasini «Manchester Yunayted»ni sotishga majbur qilishi mumkin. Sobiq futbolchi «The Obi One Podcast»da Devid Bekxemga klubni sotib oladigan investorlar guruhini boshqarishni taklif qildi.\n\nMikel Gleyzerlar o‘z ixtiyori bilan klubdan ketmasligini, xaridorlar esa 10 milliard funt to‘lamasligini aytdi. Uning so‘zlariga ko‘ra, Bekxem «Yunayted»ni yaxshi biladi va uning buyuk davrlarini eslaydi. Shu bilan birga, Mikel o‘zi MYu muxlisi emasligini ta'kidladi.",
+      "image": "https://britball.net/_nw/152/23281249.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhon_obi_mikel_nazval_vylet_mju_edinstvennym_sposobom_izbavitsja_ot_glejzerov/2026-12-11-15270"
+    },
+    {
+      "title": "🎙 Hammasi hazildan boshlangan: Jorjinyo o‘zining mashhur penaltilari sirini ochdi",
+      "short": "Jorjinyo mashhur penalti sirini ochdi",
+      "body": "«Chelsi» va «Arsenal»ning sobiq yarimhimoyachisi Jorjinyo o‘zining noodatiy penalti tepish texnikasi qanday paydo bo‘lganini aytib berdi. Bu haqda u Jon Obi Mikelning podkastida so‘zlab berdi.\n\n«Napoli»da to‘p surgan kezlarida u mashg‘ulotdan so‘ng jamoadoshi bilan hazillashib darvozaga zarba bergan. Jorjinyo yugurib kelib sakragan va sherigining harakatini ko‘rib, to‘pni darvozaga kiritgan. Ertasi kuni bu usul darvozabonlarda sinab ko‘rilib, ketma-ket 5-6 ta gol urilgan. Futbolchi mashhur penaltichilar orasida faqat Lionel Messining ustunligini tan oldi.",
+      "image": "https://britball.net/_nw/152/27455670.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vsjo_nachalos_s_shutki_zhorzhino_raskryl_sekret_svoikh_znamenitykh_penalti/2026-12-11-15271"
+    },
+    {
+      "title": "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
+      "short": "Alonso va Mareska to‘qnashuvi oldidan tahlil",
+      "body": "Shanba kuni «Etixad»da APLning eng sermahsul ikki jamoasi to‘qnash keladi. 14 turdan so‘ng «Chelsi» va «Manchester Siti» 27 tadan gol urgan, biroq bu raqamlar ortida turlicha ko‘rsatkichlar yotibdi.\n\n«Manchester Siti» kutilgan gollar (xG) bo‘yicha 26,4 ko‘rsatkich bilan yetakchilik qilmoqda (har o‘yinda 1,89 xG). «Chelsi» esa xG ko‘rsatkichidan eng ko‘p o‘zib ketgan jamoa (+6,6, jami 20,4 xG). Shu bilan birga, londonliklar darvozasiga 14 turda 71 ta aniq zarba yo‘llangan (o‘rtacha 5,1 ta) — bu klub uchun 2003/04 yilgi mavsumdan beri eng yomon ko‘rsatkichdir.",
+      "image": "https://britball.net/_nw/152/76726786.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khabi_alonso_protiv_ehnco_mareski_dve_luchshie_ataki_apl_s_sovershenno_raznymi_problemami/2026-12-11-15272"
+    },
+    {
+      "title": "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
+      "short": "Emega «Chelsi» muxlislariga bergan va'dasi haqida",
+      "body": "So‘nggi 4 o‘yinda 4 ta gol urgan «Chelsi» hujumchisi Emanuel Emega «football.london»ga bergan intervyusida mavsum boshidagi qiyinchiliklar haqida gapirdi.\n\nJarohatlar sabab debyuti kechikkan 23 yoshli hujumchi «Liverpul»ga qarshi Liga kubogi bahsida maydonga tushib, penaltilar seriyasida zarbani noaniq yo‘llagandi. Emega o‘sha omadsizlikdan so‘ng o‘ziga qat'iy so‘z berganini aytdi: «Chelsi»da o‘ynashga munosib ekanimni isbotlash uchun barcha imkoniyatni ishga solaman, deb o‘zimga va'da berdim». Shuningdek, u «Strasbur»dagi davrini minnatdorchilik bilan esladi.",
+      "image": "https://britball.net/_nw/152/63091235.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmanuehl_ehmega_rasskazal_o_zolotom_mjache_i_obeshhanii_kotoroe_dal_sebe_radi_bolelshhikov_chelsi/2026-12-11-15273"
+    },
+    {
+      "title": "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
+      "short": "Mareska «Chelsi»dan ketganidan afsuslanmaydi",
+      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska sobiq klubi «Chelsi»ga qarshi bahs oldidan matbuot anjumanida gapirdi. U deyarli bir yil oldin qabul qilgan qaroridan aslo afsuslanmasligini ma'lum qildi.\n\nMareska shunday dedi: «Bu haqda gapira olmayman. Xohlardim, lekin imkoni yo‘q. «Chelsi»da 18 oy o‘tkazdim va bu tajribadan juda mamnunman. Afsus bormi? Mutlaqo yo‘q. Hayotda baxtli bo‘lishga intilishimiz lozim. Qachondir baxt hissi yo‘qolsa, boshqa qaror qabul qilish to‘g‘ri bo‘ladi». Shuningdek, u londonliklar yangi murabbiy qo‘l ostida butunlay boshqacha o‘ynayotganini qayd etdi.",
+      "image": "https://britball.net/_nw/152/90996464.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_mareska_ne_zhaleet_ob_ukhode_iz_chelsi_no_po_prezhnemu_ne_mozhet_raskryt_prichiny/2026-12-11-15274"
+    },
+    {
+      "title": "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
+      "short": "Mareska «Siti»dagi pasayish sababini aytdi",
+      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska omadsiz seriyaga qaramay o‘z ish uslubiga ishonishini aytdi. «Shaharliklar» so‘nggi 11 o‘yinda asosiy vaqtda bor-yo‘g‘i 2 ta g‘alaba qozondi, biroq peshqadam «Arsenal»dan 4 ochko ortda qolib, 2-o‘rinda bormoqda.\n\nMareska vaziyatni shunday izohladi: «Bu oddiy holat, chunki muammo faqat bizda emas. So‘nggi 10 o‘yinda 3 marta yutdik. «Arsenal» ham xuddi shu davrda 3 ta g‘alabaga erishdi. «Aston Villa» esa 10 o‘yindan faqat bittasida zafar quchdi. Hammamiz deyarli bir xil holatdamiz. Farq minimal bo‘lgani sabab bu mavsum keskin kechmoqda».",
+      "image": "https://britball.net/_nw/152/30633259.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_mareska_objasnil_spad_manchester_siti_ukazav_na_problemy_arsenala/2026-12-11-15275"
+    }
+  ],
+  "gemini_next": 1796992919.7623158,
   "recent_originals": [
-    "«Ливерпуль» уже подписал потенциальную замену Доминику Собослаи на фоне интереса «Баварии»",
-    "Почему АПЛ всё ещё стоит смотреть, даже если чемпионская интрига почти умерла",
-    "Гарначо показал, что прошел GTA VI – для этого нужно около 50 часов. Вингер «Астон Виллы» не выходил на поле с 31 октября",
-    "Куртуа о деле «Ман Сити»: «Они честно побеждали на поле, но если было мошенничество со стороны директоров, то должны быть последствия»",
-    "«МЮ» пропустил в 17 матчах подряд – это худшая серия клуба с сезона-1963/64",
-    "Экс-вратарь «Челси» Шварцер о Моуринью: «Я не получил медаль за победу в Кубке лиги, но Жозе подарил мне копию трофея. Он готов сделать что угодно, если уважение взаимно»",
-    "«Бавария» опережает английские клубы в борьбе за Мартина Батурину",
-    "Рафинья рассказал, как «Барселоне» удалось нейтрализовать Эрлинга Холанда",
     "Флориан Вирц возвращает свою магию: Джибриль Сиссе оценил прогресс немца и сравнил его с Филиппе Коутиньо",
     "Эрлинг Холанд превосходит Криштиану Роналду и Лионеля Месси по результативности в Лиге чемпионов",
     "Бруну накричал на фанатов «МЮ» после матча с «Лейпцигом» – увидел, как в давке толкнули юного болельщика 😤",
@@ -1051,7 +1092,15 @@
     "Эрик Кантона: «Сейчас нападающие забивают по 40-60 голов за сезон, но защитникам ничего нельзя делать. Вы пробовали бегать с руками за спиной? Сейчас нет таких, как Винни Джонс»",
     "Владелец «Милана» Кардинале об игре с «Наполи»: «Аллегри лучший, мы его любим. Это будет сложный матч»",
     "Фалькао о переходе в «МЮ»: «Это был неподходящий момент. Я восстанавливался после травмы «крестов», ушел Фергюсон. Клуб был в нестабильном состоянии, несмотря на сильный состав»",
-    "Вингер «Борнмута» Адли потерял ползуба, забивая «Виктории Пльзень» головой. В перерыве осколок искали стюарды и маскот клуба"
+    "Вингер «Борнмута» Адли потерял ползуба, забивая «Виктории Пльзень» головой. В перерыве осколок искали стюарды и маскот клуба",
+    "Битва двух худших команд АПЛ: «Манчестер Юнайтед» отправится в Лондон",
+    "Джон Оби Микел назвал вылет МЮ единственным способом избавиться от Глейзеров",
+    "Всё началось с шутки: Жоржиньо раскрыл секрет своих знаменитых пенальти",
+    "Хаби Алонсо против Энцо Марески: Две лучшие атаки АПЛ с совершенно разными проблемами",
+    "Эмануэль Эмега рассказал о «Золотом мяче» и обещании, которое дал себе ради болельщиков «Челси»",
+    "Энцо Мареска не жалеет об уходе из «Челси», но по-прежнему не может раскрыть причины",
+    "Энцо Мареска объяснил спад «Манчестер Сити», указав на проблемы «Арсенала»",
+    "Мареска об уходе из «Челси»: «Мы должны быть счастливы во всем, что делаем. Если вы перестаете чувствовать себя так, стоит принять другое решение»"
   ],
   "daily": {
     "2026-12-10": [
@@ -1428,6 +1477,10 @@
       {
         "short": "Adli gol urayotib tishining yarmini yo‘qotdi",
         "link": "https://t.me/premliga_uz/617"
+      },
+      {
+        "short": "MYu Londonda autsayderlar jangida qatnashadi",
+        "link": "https://t.me/premliga_uz/618"
       }
     ]
   },
