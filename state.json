@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
-      "short": "Nyorxor uzoq muddatga safdan chiqdi",
-      "body": "«Everton» yarimhimoyachisi Kristian Nyorxor axill payidagi operatsiya sabab uzoq muddatga safdan chiqdi. Klub jarrohlik amaliyoti o‘tkazilganini tasdiqladi.\n\n32 yoshli daniyalik futbolchi yozda «Arsenal»dan 7 million funtga sotib olingan va hozircha atigi 3 ta o‘yinda zaxiradan maydonga tushgan edi. Tiklanish jarayoni olti oydan ko‘proq vaqt olishi mumkin, bu esa uning mavsumning qolgan qismini o‘tkazib yuborish xavfini yuzaga keltiradi.",
-      "image": "https://britball.net/_nw/152/41838871.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehverton_poterjal_kristiana_njorgora_na_dlitelnyj_srok/2026-12-11-15256"
-    },
-    {
       "title": "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi",
       "short": "Edegor to‘liq tiklanganini bildirdi",
       "body": "«Arsenal» sardori Martin Edegor YeChLda «Real»ga qarshi 2:4 hisobidagi mag‘lubiyatdan so‘ng o‘z holati haqida gapirdi. U 66-daqiqada Arteta tomonidan zaxiraga olingan edi.\n\nO‘yinda bitta gol muallifi bo‘lgan norvegiyalik yarimhimoyachi almashtirilgani sababini muhokama qilishdan qochdi: «Ortiqcha aytadigan gapim yo‘q. Hozir butunlay sog‘lomman, barchasi joyida».",
@@ -1401,6 +1393,10 @@
       {
         "short": "MYu mashg‘ulot maydonlariga projektor o‘rnatadi",
         "link": "https://t.me/premliga_uz/606"
+      },
+      {
+        "short": "Nyorxor uzoq muddatga safdan chiqdi",
+        "link": "https://t.me/premliga_uz/607"
       }
     ]
   },
