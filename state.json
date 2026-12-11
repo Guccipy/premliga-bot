@@ -899,16 +899,7 @@
     "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
     "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»",
-      "short": "Martines «Siti»ga qarshi o‘yin haqida",
-      "body": "«Chelsi» darvozaboni Emiliano Martines APL 15-turidan o‘rin olgan «Manchester Siti»ga qarshi bahs oldidan o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Bu juda muhim uchrashuv, sababi «Siti» — jahon futbolidagi eng kuchli jamoalardan biri. Biz safar bahslaridagi natijalarimizni yaxshilashimiz shart. Shu bois mehmonda eng yaxshi o‘yinimizni namoyish etib, ijobiy natijaga erishishga intilamiz.\n\nKuchli to‘rtlikka kirish o‘tgan mavsumga qaraganda o‘sish bo‘lardi, shuningdek Angliya Kubogi uchun kurashish ham bizga o‘ta muhim. Kelasi yili Chempionlar ligasida o‘ynashimiz shart. Bu ligada har kim har qanday jamoani mag‘lub eta oladi. Oson bo‘lmaydi, lekin buni uddalasa bo‘ladi», — dedi Martines.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/597/2/share/dcc10a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465972-martines-o-matche-s-siti-ochen-vazhnyj-oni-odni-iz-luchshix-komand-v-m.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797000724.7731998,
   "recent_originals": [
     "Это ужасно и позорно: Дион Даблин возмущён падением «Манчестер Юнайтед»",
@@ -1501,6 +1492,10 @@
       {
         "short": "Lisandro Martines «Liverpul»ga o‘tishi mumkin",
         "link": "https://t.me/premliga_uz/634"
+      },
+      {
+        "short": "Martines «Siti»ga qarshi o‘yin haqida",
+        "link": "https://t.me/premliga_uz/635"
       }
     ]
   },
