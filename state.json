@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      14937,
       14938,
       14939,
       14940,
@@ -300,10 +299,10 @@
       15243,
       15244,
       15245,
-      15246
+      15246,
+      15247
     ],
     "sportsru": [
-      1117456752,
       1117456860,
       1117456862,
       1117456890,
@@ -602,7 +601,8 @@
       1117465195,
       1117465257,
       1117465304,
-      1117465363
+      1117465363,
+      1117465374
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Pirs Morgan: «Man Siti» apellyatsiyada yutqazadi. Xayriya uchun 10 000 funt tikishga tayyorman»",
-    "📊 ESPN talqini bo‘yicha Yevropaning 10 ta top-klubi orasida eng chuqur tarkib «PSJ»da. «Real» — 2, «Barselona» — 4, «Siti» — 6, «MYu» — 10-o‘rinda",
     "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
     "🗣 Ten Xagning sobiq yordamchisi Maklaren: «Keyn va Rays bizni keyingi darajaga olib chiqishi mumkin edi va ular mavjud edi. Xarri bilan barcha turnirlarda g‘olib chiqardik. «Juda qarigan, juda qimmat» — bizga shunday javob berishdi»",
     "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»",
@@ -897,13 +895,22 @@
     "🎯 «Chelsi» Antonio Nusaga qiziqishni qayta tikladi, u uchun 85 million funtgacha talab qilinmoqda",
     "✍️ Entso Fernandes «Chelsi» bilan yangi shartnomani og‘zaki kelishib olgan, ammo «Man Siti»ga o‘tish uchun fikridan qaytgan",
     "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
-    "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda"
+    "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
+    "🤝 Dramatik durang: «Brayton» «Monako»ni to‘xtata olmadi",
+    "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi"
   ],
-  "queue": [],
-  "gemini_next": 1796949336.8615413,
+  "queue": [
+    {
+      "title": "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi",
+      "short": "Ingliz klublari yevrokuboklarda g‘alaba qozonmadi",
+      "body": "Angliya klublari ushbu haftada yevrokubok o‘yinlarida birorta ham g‘alabaga erisha olmadi.\n\nChempionlar ligasida «Manchester Yunayted» «RB Leyptsig» bilan (1:1), «Aston Villa» esa «PSJ» bilan (1:1) durang o‘ynadi. «Manchester Siti» «Barselona»ga (1:2), «Liverpul» «Portu»ga (1:2), «Arsenal» esa «Real»ga (2:4) mag‘lub bo‘ldi.\n\nYevropa ligasida «Kristal Pelas» «Yagelloniya» bilan ochko bo‘lishdi (2:2), «Bornmut» «Viktoriya Plzen»ga (2:3), «Sanderlend» esa «Milan»ga (0:3) imkoniyatni boy berdi. Konferensiyalar ligasida esa «Brayton» «Monako» bilan durang (2:2) qayd etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/537/4/share/1613e8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465374-ni-odin-iz-devyati-anglijskix-klubov-ne-pobedil-v-evrokubkax-na-etoj-n.html"
+    }
+  ],
+  "gemini_next": 1796953880.7677872,
   "recent_originals": [
-    "«Нам повезло»: Луис Энрике раскритиковал игру ПСЖ против «Астон Виллы»",
-    "Почеттино об 1:1 с «Лейпцигом»: «Хорошая игра. Жаль, что «МЮ» не выиграл. Несмотря на все обстоятельства, команда сражалась очень хорошо»",
     "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
     "Сафонов об 1:1 с «Виллой»: «Получилась интересная игра для зрителей, думаю. «ПСЖ» провел не лучший матч, но ничья – хороший результат для нас»",
     "«У меня небольшой ушиб». Сафонов ответил на вопрос о возможном фоле в концовке матча ЛЧ",
@@ -1051,7 +1058,9 @@
     "Болельщики «Челси» обрушились на Пирса Моргана за очередную критику Коула Палмера",
     "Энцо Фернандес устно согласовал новый контракт с «Челси», но передумал ради перехода в «Манчестер Сити»",
     "«Манчестер Юнайтед» отказался от трансфера Давида Раума в январе",
-    "«Ювентус» лидирует в ЛЕ после 6 туров. «Байер» – 2-й, «Бенфика» – 3-я, «Борнмут» – 4-й, «Милан» – 14-й, «Сосьедад» Захаряна – 20-й"
+    "«Ювентус» лидирует в ЛЕ после 6 туров. «Байер» – 2-й, «Бенфика» – 3-я, «Борнмут» – 4-й, «Милан» – 14-й, «Сосьедад» Захаряна – 20-й",
+    "Драматичная ничья: «Брайтон» не сумел остановить «Монако»",
+    "Ни один из девяти английских клубов не победил в еврокубках на этой неделе"
   ],
   "daily": {
     "2026-12-10": [
@@ -1356,9 +1365,12 @@
       {
         "short": "Yuventus 6-turdan so‘ng YELda peshqadam",
         "link": "https://t.me/premliga_uz/599"
+      },
+      {
+        "short": "«Brayton» «Monako» bilan durang o‘ynadi",
+        "link": "https://t.me/premliga_uz/600"
       }
     ]
   },
-  "digest_sent": "2026-12-10",
-  "last_error": "2026-12-10 23:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-10"
 }
