@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
-      "short": "Mareska «Chelsi»dan ketganidan afsuslanmaydi",
-      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska sobiq klubi «Chelsi»ga qarshi bahs oldidan matbuot anjumanida gapirdi. U deyarli bir yil oldin qabul qilgan qaroridan aslo afsuslanmasligini ma'lum qildi.\n\nMareska shunday dedi: «Bu haqda gapira olmayman. Xohlardim, lekin imkoni yo‘q. «Chelsi»da 18 oy o‘tkazdim va bu tajribadan juda mamnunman. Afsus bormi? Mutlaqo yo‘q. Hayotda baxtli bo‘lishga intilishimiz lozim. Qachondir baxt hissi yo‘qolsa, boshqa qaror qabul qilish to‘g‘ri bo‘ladi». Shuningdek, u londonliklar yangi murabbiy qo‘l ostida butunlay boshqacha o‘ynayotganini qayd etdi.",
-      "image": "https://britball.net/_nw/152/90996464.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehnco_mareska_ne_zhaleet_ob_ukhode_iz_chelsi_no_po_prezhnemu_ne_mozhet_raskryt_prichiny/2026-12-11-15274"
-    },
-    {
       "title": "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
       "short": "Mareska «Siti»dagi pasayish sababini aytdi",
       "body": "«Manchester Siti» bosh murabbiyi Enso Mareska omadsiz seriyaga qaramay o‘z ish uslubiga ishonishini aytdi. «Shaharliklar» so‘nggi 11 o‘yinda asosiy vaqtda bor-yo‘g‘i 2 ta g‘alaba qozondi, biroq peshqadam «Arsenal»dan 4 ochko ortda qolib, 2-o‘rinda bormoqda.\n\nMareska vaziyatni shunday izohladi: «Bu oddiy holat, chunki muammo faqat bizda emas. So‘nggi 10 o‘yinda 3 marta yutdik. «Arsenal» ham xuddi shu davrda 3 ta g‘alabaga erishdi. «Aston Villa» esa 10 o‘yindan faqat bittasida zafar quchdi. Hammamiz deyarli bir xil holatdamiz. Farq minimal bo‘lgani sabab bu mavsum keskin kechmoqda».",
@@ -1465,6 +1457,10 @@
       {
         "short": "Emega «Chelsi» muxlislariga bergan va'dasi haqida",
         "link": "https://t.me/premliga_uz/622"
+      },
+      {
+        "short": "Mareska «Chelsi»dan ketganidan afsuslanmaydi",
+        "link": "https://t.me/premliga_uz/623"
       }
     ]
   },
