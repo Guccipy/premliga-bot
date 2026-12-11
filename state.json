@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "✍️ Den Bern «Nyukasl» bilan shartnomasini uzaytirdi, yana ikki futbolchi kelishuvga yaqin",
-      "short": "Den Bern «Nyukasl» bilan shartnomani uzaytirdi",
-      "body": "«Nyukasl» sardori Den Bern klub bilan shartnomasini 2028-yil yozigacha uzaytirdi. Himoyachi bolalikdan beri «Nyukasl»da o‘ynashni orzu qilgani va yangi kelishuvdan juda mamnunligini ta'kidladi.\n\nIlgariroq klub Lyuis Xoll, Xarvi Barns va Lyuis Mayli bilan ham shartnomalarni uzaytirgan edi. Shields Gazette xabariga ko‘ra, endi «Nyukasl» kelasi yozda shartnomasi tugaydigan Jeykob Merfi va Jo Uillokni ham jamoada olib qolmoqchi. Shu bilan birga, darvozabon Nik Poup jamoadan ketishga asosiy nomzod bo‘lib turibdi.",
-      "image": "https://britball.net/_nw/152/26657870.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dehn_bern_prodlil_kontrakt_s_njukaslom_eshhjo_dva_futbolista_blizki_k_soglasheniju/2026-12-11-15291"
-    },
-    {
       "title": "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
       "short": "Arteta «Arsenal» himoyasi haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta xalqaro tanaffusdan so‘ng jamoasi har bir o‘yinda gol o‘tkazib yuborayotgani haqidagi savolga javob berdi. Yakshanba kuni «kanonirlar» APL 15-turida «Bornmut»ga qarshi maydonga tushadi.\n\nArtetaning ta'kidlashicha, barqarorlik darajasini jamoaning o‘zi standartga aylantirgan. O‘zlari yaratgan ushbu talablarga moslashish lozim, aks holda ochkolar bo‘yicha ustunlikni saqlab qolish imkonsiz bo‘ladi. Murabbiy bu qiyin davr jamoani yanada kuchliroq qilishiga ishonmoqda.",
@@ -1557,6 +1549,10 @@
       {
         "short": "«Arsenal» Vinisius transferi shartlarini qo‘ydi",
         "link": "https://t.me/premliga_uz/644"
+      },
+      {
+        "short": "Den Bern «Nyukasl» bilan shartnomani uzaytirdi",
+        "link": "https://t.me/premliga_uz/645"
       }
     ]
   },
