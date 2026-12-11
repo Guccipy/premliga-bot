@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 Tornike Kvaratsxeliya «Tottenxem», «Manchester Siti» va «Chelsi» qiziqishiga sabab bo‘ldi",
-      "short": "Tornike Kvaratsxeliya APL grandlari e'tiborida",
-      "body": "Tbilisi «Dinamo»sining 16 yoshli vingeri, «PSJ» yulduzi Xvicha Kvaratsxeliyaning ukasi Tornike bir qator Yevropa grandlarining e'tiborini tortdi. Uning ortidan «Tottenxem», «Manchester Siti», «Chelsi» va «Bavariya» kuzatuv olib bormoqda.\n\nKlublar skautlari yosh futbolchining ushbu haftada «Fiorentina»ga qarshi bahsidagi o‘yinini bevosita kuzatishgan. Tornike yosh bo‘lishiga qaramay, «Dinamo» asosiy jamoasida 22 ta uchrashuv o‘tkazishga ulgurdi.",
-      "image": "https://britball.net/_nw/152/20650830.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/tornike_kvarackhelija_zainteresoval_tottenkhehm_manchester_siti_i_chelsi/2026-12-11-15253"
-    },
-    {
       "title": "🗣 Emiliano Martines faoliyatidagi eng og‘ir jarohat haqida gapirdi",
       "short": "Martines eng og‘ir jarohati haqida gapirdi",
       "body": "«Chelsi» darvozaboni Emiliano Martines «Everton» himoyachisi Jarrod Brentueyt bilan to‘qnashuv faoliyatidagi eng og‘ir sinovlardan biri bo‘lganini aytdi. Bosh bilan to‘qnashuvdan so‘ng jag‘idan operatsiya qilingan kiper bir oydan ko‘proq maydonga tusha olmadi.\n\nMartines ushbu qiyin davr yangi klubga ko‘chib o‘tish va farzandlarining maktabini almashtirish bilan bir paytga to‘g‘ri kelganini ta'kidladi. U hozir to‘liq tiklanganini va «Chelsi»ni yuqori o‘rinlarga qaytarishga bor kuchini qaratishini bildirdi.",
@@ -1413,6 +1405,10 @@
       {
         "short": "Aleks Skott «Chelsi»ga o‘tishi mumkin",
         "link": "https://t.me/premliga_uz/603"
+      },
+      {
+        "short": "Tornike Kvaratsxeliya APL grandlari e'tiborida",
+        "link": "https://t.me/premliga_uz/604"
       }
     ]
   },
