@@ -303,7 +303,6 @@
       15291
     ],
     "sportsru": [
-      1117457162,
       1117457166,
       1117457175,
       1117457212,
@@ -602,7 +601,8 @@
       1117466035,
       1117466045,
       1117466190,
-      1117466321
+      1117466321,
+      1117466357
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi",
     "🎯 Vensan Kompani Enso Mareskaning ishonchini yo‘qotgan Fil Fodenning faoliyatini saqlab qolishga tayyor",
     "⚔️ «Sanderlend» «Milan»ga chaqiriq tashlaydi: Yevropa ligasidagi APL klublari o‘yinlari anonsi",
     "🛡 Eng yaxshi himoya uzluksiz peshqadamga qarshi: «Brayton» «Monako»ni qabul qiladi",
@@ -897,12 +896,12 @@
     "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
     "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
     "🗣 Pochettino Brunu haqida: «Bunday futbolchiga ega bo‘lish — bebaho. U doim o‘ynashni, mashg‘ulot o‘tashni xohlaydi va hech qachon dam olmaydi. Yaxshi sardor va haqiqiy professional»",
-    "🧤 Lyoris 39 yoshida faoliyatini yakunlaganini e'lon qildi. «Tottenxem», «Lion», «Nitssa» va «Los-Anjeles» sobiq darvozaboni klublar miqyosida 3 ta sovrin va Fransiya bilan JCHni yutgan"
+    "🧤 Lyoris 39 yoshida faoliyatini yakunlaganini e'lon qildi. «Tottenxem», «Lion», «Nitssa» va «Los-Anjeles» sobiq darvozaboni klublar miqyosida 3 ta sovrin va Fransiya bilan JCHni yutgan",
+    "📄 Buyuk Britaniya bosh vaziri Byornem Manchester meri bo‘lganida «Siti» xo‘jayinlari bilan 54 ta uchrashuv o‘tkazgani haqidagi ma'lumotlarni e'lon qildi. Endi avval bittasi haqida aytgandi"
   ],
   "queue": [],
-  "gemini_next": 1797018979.4377162,
+  "gemini_next": 1797023800.4637299,
   "recent_originals": [
-    "Экс-помощник тен Хага Макларен: «Кейн и Райс могли вывести нас на следующий уровень и были доступны. С Харри мы выиграли бы все. «Слишком старый, слишком дорогой» – так нам ответили»",
     "Де Лигт об «МЮ»: «Почеттино и мы не волшебники, не стоит сразу ждать чудес. Но я вижу прогресс, мы прибавляем»",
     "CIES оценивает Батракова в 53,6 млн евро – он 31-й в списке самых дорогих молодых игроков, не принадлежащих 10 богатейшим клубам мира. В топ-3 – Райан, Эспозито и Вушкович",
     "«Не хочу видеть Холанда в «Барсе» – они и так одни из лучших в мире. Если бы он перешел в «Лидс», это вернуло бы мне веру в футбол». Телеведущий Стеллинг об Эрлинге",
@@ -1051,279 +1050,10 @@
     "Артета об обороне «Арсенала»: «Этого «монстра» мы создали сами, теперь это стандарт. Хочется выигрывать каждый матч, если начнем оправдываться, не удержим преимущество»",
     "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»",
     "Почеттино о Бруну: «Это бесценно – иметь такого игрока. Он всегда хочет играть, тренироваться и никогда не отдыхает. Хороший капитан и настоящий профессионал»",
-    "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией"
+    "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией",
+    "Премьер Великобритании Бернем опубликовал данные о 54 встречах с владельцами «Сити», когда был мэром Манчестера. Энди ранее заявлял об одной"
   ],
   "daily": {
-    "2026-12-10": [
-      {
-        "short": "Dunyoning eng qimmat U23 futbolchilari reytingi",
-        "link": "https://t.me/premliga_uz/519"
-      },
-      {
-        "short": "Stelling Xolandning kelajagi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/520"
-      },
-      {
-        "short": "Roten «PSJ»ning YeChLdagi imkoniyatlarini baholadi",
-        "link": "https://t.me/premliga_uz/521"
-      },
-      {
-        "short": "Kuinn g‘ayritabiiy hodisalar haqida gapirib berdi",
-        "link": "https://t.me/premliga_uz/522"
-      },
-      {
-        "short": "Edegor «Real»ga qarshi o‘yin oldidan fikr bildirdi",
-        "link": "https://t.me/premliga_uz/523"
-      },
-      {
-        "short": "Ngumoha Liverpulda rekord oʻrnatdi",
-        "link": "https://t.me/premliga_uz/524"
-      },
-      {
-        "short": "Real Arsenalga 4 daqiqada 2 gol urdi",
-        "link": "https://t.me/premliga_uz/525"
-      },
-      {
-        "short": "Mbappe Messining rekordini yangiladi",
-        "link": "https://t.me/premliga_uz/526"
-      },
-      {
-        "short": "Mourinyu Realda 200-oʻyinini oʻtkazmoqda",
-        "link": "https://t.me/premliga_uz/527"
-      },
-      {
-        "short": "Fabregas Betis bilan durang haqida gapirdi",
-        "link": "https://t.me/premliga_uz/528"
-      },
-      {
-        "short": "Arsenal YeChLda antirekord oʻrnatdi",
-        "link": "https://t.me/premliga_uz/529"
-      },
-      {
-        "short": "Dyokeresh YeChLda ketma-ket gol urmoqda",
-        "link": "https://t.me/premliga_uz/530"
-      },
-      {
-        "short": "Arsenal oʻz darvozasidan 4 gol oʻtkazdi",
-        "link": "https://t.me/premliga_uz/531"
-      },
-      {
-        "short": "Morgan Mbappeni Ronalduga o‘xshatdi",
-        "link": "https://t.me/premliga_uz/532"
-      },
-      {
-        "short": "Real Vinisiussiz 7 ta o‘yinda yutdi",
-        "link": "https://t.me/premliga_uz/533"
-      },
-      {
-        "short": "Arsenal 6 o‘yindan beri yuta olmayapti",
-        "link": "https://t.me/premliga_uz/534"
-      },
-      {
-        "short": "Liverpul YeChLda 2-bor mag‘lub bo‘ldi",
-        "link": "https://t.me/premliga_uz/535"
-      },
-      {
-        "short": "Real tarixda ilk bor Arsenalni yutdi",
-        "link": "https://t.me/premliga_uz/536"
-      },
-      {
-        "short": "APL klublari YeChL 6-turida yuta olmadi",
-        "link": "https://t.me/premliga_uz/537"
-      },
-      {
-        "short": "Valverde Arsenal bilan o o‘yin haqida",
-        "link": "https://t.me/premliga_uz/538"
-      },
-      {
-        "short": "Duayt York e'tirozlar «MYu»ga foyda berganini aytdi",
-        "link": "https://t.me/premliga_uz/539"
-      },
-      {
-        "short": "Mourinyu «Arsenal» ustidan g‘alaba haqida gapirdi",
-        "link": "https://t.me/premliga_uz/540"
-      },
-      {
-        "short": "Bellingem «Arsenal» ustidan g‘alaba haqida",
-        "link": "https://t.me/premliga_uz/541"
-      },
-      {
-        "short": "Iraola «Portu»dan uchralgan mag‘lubiyat haqida",
-        "link": "https://t.me/premliga_uz/542"
-      },
-      {
-        "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida",
-        "link": "https://t.me/premliga_uz/543"
-      },
-      {
-        "short": "Faryoli «Portu»ning g‘alabasi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/544"
-      },
-      {
-        "short": "Simikas «Portu» bilan mag‘lubiyat haqida",
-        "link": "https://t.me/premliga_uz/545"
-      },
-      {
-        "short": "Arteta YeChLda ilk bor Ispaniya klubiga yutqazdi",
-        "link": "https://t.me/premliga_uz/546"
-      },
-      {
-        "short": "Tchuameni: «Mbappe — dunyoda eng zo‘ri»",
-        "link": "https://t.me/premliga_uz/547"
-      },
-      {
-        "short": "Van Deyk tizzasidagi muammo sabab o‘ynamadi",
-        "link": "https://t.me/premliga_uz/548"
-      },
-      {
-        "short": "Mbappe o‘ziga bo‘layotgan tanqidlar haqida gapirdi",
-        "link": "https://t.me/premliga_uz/549"
-      },
-      {
-        "short": "Mourinyu Mbappe va Arsenal ustidan g‘alaba haqida",
-        "link": "https://t.me/premliga_uz/550"
-      },
-      {
-        "short": "Man Siti komissiya qaroriga e'tiroz bildiradi",
-        "link": "https://t.me/premliga_uz/551"
-      },
-      {
-        "short": "Arsenal Vinisiusni ijaraga olmoqchi",
-        "link": "https://t.me/premliga_uz/553"
-      },
-      {
-        "short": "Pochettino Kana-Biyikga e'tibor qaratdi",
-        "link": "https://t.me/premliga_uz/554"
-      },
-      {
-        "short": "Karrager «Arsenal» murabbiyini aybladi",
-        "link": "https://t.me/premliga_uz/555"
-      },
-      {
-        "short": "Tchuameni «Liverpul»ga o‘tishni rad etmadi",
-        "link": "https://t.me/premliga_uz/556"
-      },
-      {
-        "short": "Anri Artetaning qarorini tushunmadi",
-        "link": "https://t.me/premliga_uz/557"
-      },
-      {
-        "short": "Opta «Arsenal»ni YeChL favoriti deb bildi",
-        "link": "https://t.me/premliga_uz/558"
-      },
-      {
-        "short": "Mbappe «Arsenal» muxlislarini omadli deb atadi",
-        "link": "https://t.me/premliga_uz/559"
-      },
-      {
-        "short": "Muxlislar Konsa va Artetani tanqid qilishdi",
-        "link": "https://t.me/premliga_uz/560"
-      },
-      {
-        "short": "«Real» YeChL favoritlari reytingida 1-o‘ringa chiqdi",
-        "link": "https://t.me/premliga_uz/561"
-      },
-      {
-        "short": "Mbappe Anrini o‘zi uchun o‘rnak deb atadi",
-        "link": "https://t.me/premliga_uz/562"
-      },
-      {
-        "short": "Kurtua YeChLdagi hakamlik haqida gapirdi",
-        "link": "https://t.me/premliga_uz/563"
-      },
-      {
-        "short": "Emeri «Aston Villa» bilan shartnomani uzaytirdi",
-        "link": "https://t.me/premliga_uz/564"
-      },
-      {
-        "short": "Kompani Fodenni «Bavariya»ga olib o‘tmoqchi",
-        "link": "https://t.me/premliga_uz/565"
-      },
-      {
-        "short": "Yevropa ligasi: APL klublari o‘yinlari anonsi",
-        "link": "https://t.me/premliga_uz/566"
-      },
-      {
-        "short": "«Brayton» Konferensiyalar ligasida «Monako»ga qarshi",
-        "link": "https://t.me/premliga_uz/567"
-      },
-      {
-        "short": "Palmerning sevgilisi uning bazmiga munosabat bildirdi",
-        "link": "https://t.me/premliga_uz/568"
-      },
-      {
-        "short": "Iturralde Kurtuaning hakamlik haqidagi fikriga javobi",
-        "link": "https://t.me/premliga_uz/569"
-      },
-      {
-        "short": "Gallas Salibaning «Arsenal»dan ketish vaqtini aytdi",
-        "link": "https://t.me/premliga_uz/570"
-      },
-      {
-        "short": "Olisening narxi 200 million yevroga yetdi",
-        "link": "https://t.me/premliga_uz/571"
-      },
-      {
-        "short": "Rayt-Fillips Pochettinoning qaroridan hayratda",
-        "link": "https://t.me/premliga_uz/572"
-      },
-      {
-        "short": "Xeski Liverpulni Ngumohani sotmaslikka chaqirdi",
-        "link": "https://t.me/premliga_uz/573"
-      },
-      {
-        "short": "Makmanaman Iraolaning qarorlarini tanqid qildi",
-        "link": "https://t.me/premliga_uz/574"
-      },
-      {
-        "short": "Jeremi Chelsi uchun ideal hujumchini aytdi",
-        "link": "https://t.me/premliga_uz/575"
-      },
-      {
-        "short": "Arshavin Bekxem haqida fikr bildirdi",
-        "link": "https://t.me/premliga_uz/576"
-      },
-      {
-        "short": "APL klublari Belyoga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/577"
-      },
-      {
-        "short": "Iraola Moleyroni Liverpulda ko'rmoqchi",
-        "link": "https://t.me/premliga_uz/578"
-      },
-      {
-        "short": "Sanderlend fanatlari Milanga yo'l oldi",
-        "link": "https://t.me/premliga_uz/579"
-      },
-      {
-        "short": "Dayyer terma jamoaga qaytmoqchi",
-        "link": "https://t.me/premliga_uz/580"
-      },
-      {
-        "short": "Liverpul yevrokubokda antirekord o'rnatdi",
-        "link": "https://t.me/premliga_uz/581"
-      },
-      {
-        "short": "Pirs Morgan Kol Palmerni tanqid qildi",
-        "link": "https://t.me/premliga_uz/582"
-      },
-      {
-        "short": "«Chelsi» Lempard haqida film e'lon qildi",
-        "link": "https://t.me/premliga_uz/583"
-      },
-      {
-        "short": "Byornemning «Siti» bilan uchrashuvlari talabi",
-        "link": "https://t.me/premliga_uz/584"
-      },
-      {
-        "short": "Mak Allisterning otasi muzokaralar haqida",
-        "link": "https://t.me/premliga_uz/585"
-      },
-      {
-        "short": "Bekxem rekordini yangilagan Forbsh haqida",
-        "link": "https://t.me/premliga_uz/586"
-      }
-    ],
     "2026-12-11": [
       {
         "short": "Kantona MYu muammosi haqida gapirdi",
@@ -1552,6 +1282,12 @@
       {
         "short": "Ugo Lyoris butsalarini mixga ildi",
         "link": "https://t.me/premliga_uz/649"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "short": "Byornem «Siti» egalari bilan 54 uchrashuvni ochiqladi",
+        "link": "https://t.me/premliga_uz/654"
       }
     ]
   },
