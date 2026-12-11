@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
-      "short": "«Chelsi» Endrik uchun poygaga qo‘shildi",
-      "body": "«Chelsi» Madridning «Real» klubi hujumchisi Endrikka da'vogarlar safiga qo‘shildi. London klubi «Arsenal» ancha vaqtdan beri qiziqib kelayotgan braziliyalik futbolchining transferi ustida ishlarni jadallashtirishni ko‘rib chiqmoqda.\n\nEndrik Madridda yetarli o‘yin amaliyotiga ega bo‘lmayapti va jamoasini o‘zgartirish niyatida. «Kanonirlar» uni yanvardayoq sotib olishni ko‘zlagandi, ammo endi Xabi Alonso jamoasi bilan raqobatga kirishishiga to‘g‘ri keladi.\n\nFutbolchi uchun asosiy tarkibda muntazam o‘ynash imkoniyati hal qiluvchi omil bo‘ladi. Mikel Arteta hujumchini faoliyatini rivojlantirish uchun aynan «Arsenal» eng ma'qul manzil ekaniga ishontirishi kerak.",
-      "image": "https://britball.net/_nw/152/08467573.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_vstupil_v_borbu_s_arsenalom_za_transfer_ehndrika/2026-12-11-15283"
-    },
-    {
       "title": "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
       "short": "Lisandro Martines «Liverpul»ga o‘tishi mumkin",
       "body": "«Manchester Yunayted» himoyachisi Lisandro Martines yanvar oyida jamoasini o‘zgartirish niyatida. Vositachilar bir qator Yevropa klublari, jumladan «Liverpul» va «Chelsi»ning ham qiziqish darajasini o‘rganmoqda.\n\n28 yoshli himoyachining o‘zi faoliyatini La Ligada davom ettirishni afzal bilmoqda, «Barselona» qiziqishi so‘ngani sabab Madridning «Atletiko» klubi asosiy variant bo‘lib turibdi. Unga A Seriyadan ham jiddiy qiziqish bor.\n\n«MYu»dan to‘g‘ridan-to‘g‘ri «Liverpul»ga o‘tish amalda dargumon — oxirgi marta bunday transfer 1964-yilda Fil Chiznoll bilan sodir bo‘lgan. Mankunianliklar esa munosib taklif tushsa, futbolchini ushlab qolmoqchi emas.",
@@ -1509,6 +1501,10 @@
       {
         "short": "APL 15-turi anonsi",
         "link": "https://t.me/premliga_uz/632"
+      },
+      {
+        "short": "«Chelsi» Endrik uchun poygaga qo‘shildi",
+        "link": "https://t.me/premliga_uz/633"
       }
     ]
   },
