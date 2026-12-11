@@ -899,16 +899,7 @@
     "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
     "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi"
   ],
-  "queue": [
-    {
-      "title": "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
-      "short": "Mareska «Siti»dagi pasayish sababini aytdi",
-      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska omadsiz seriyaga qaramay o‘z ish uslubiga ishonishini aytdi. «Shaharliklar» so‘nggi 11 o‘yinda asosiy vaqtda bor-yo‘g‘i 2 ta g‘alaba qozondi, biroq peshqadam «Arsenal»dan 4 ochko ortda qolib, 2-o‘rinda bormoqda.\n\nMareska vaziyatni shunday izohladi: «Bu oddiy holat, chunki muammo faqat bizda emas. So‘nggi 10 o‘yinda 3 marta yutdik. «Arsenal» ham xuddi shu davrda 3 ta g‘alabaga erishdi. «Aston Villa» esa 10 o‘yindan faqat bittasida zafar quchdi. Hammamiz deyarli bir xil holatdamiz. Farq minimal bo‘lgani sabab bu mavsum keskin kechmoqda».",
-      "image": "https://britball.net/_nw/152/30633259.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehnco_mareska_objasnil_spad_manchester_siti_ukazav_na_problemy_arsenala/2026-12-11-15275"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796992919.7623158,
   "recent_originals": [
     "Флориан Вирц возвращает свою магию: Джибриль Сиссе оценил прогресс немца и сравнил его с Филиппе Коутиньо",
@@ -1461,6 +1452,10 @@
       {
         "short": "Mareska «Chelsi»dan ketganidan afsuslanmaydi",
         "link": "https://t.me/premliga_uz/623"
+      },
+      {
+        "short": "Mareska «Siti»dagi pasayish sababini aytdi",
+        "link": "https://t.me/premliga_uz/624"
       }
     ]
   },
