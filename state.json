@@ -899,16 +899,7 @@
     "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
     "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»",
-      "short": "Iraola «Lids» bilan o‘yin oldidan fikr bildirdi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Portu» (1:2) va «Chelsi»ga (0:3) uchralgan mag‘lubiyatlardan so‘ng APL 15-turi doirasida «Lids»ga qarshi bo‘ladigan uchrashuv oldidan jamoa holati haqida gapirdi.\n\nUning ta'kidlashicha, «Lids» ayni damda ajoyib natijalar seriyasini o‘tkazmoqda va o‘z kuchiga to‘liq ishonadi: «Ular nima qilayotganini aniq tushunishadi, kuchli tomonlarini bartaraf etishimiz kerak, o‘yin oson bo‘lmaydi».\n\nIraola bosim haqidagi savolga javob berarkan, «Portu» bilan o‘yinda yomon natijaga qaramay, jamoaning harakati va o‘yinga bo‘lgan munosabati unga ma'qul kelganini hamda tezroq reabilitatsiya bo‘lish lozimligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/600/2/share/9ecd27_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117466002-iraola-o-liverpule-posle-lyubogo-porazheniya-xochetsya-bystro-reabilit.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797003435.7226052,
   "recent_originals": [
     "Рафинья с голом – лучший игрок матча «Барсы» против «Ман Сити» с 7.8 по Индексу ГОЛа. У Холанда 7.3, худшие – Энцо и О`Райли с 6.1",
@@ -1533,6 +1524,10 @@
       {
         "short": "Alonso Palmer va Rojersning bazmi haqida gapirdi",
         "link": "https://t.me/premliga_uz/642"
+      },
+      {
+        "short": "Iraola «Lids» bilan o‘yin oldidan fikr bildirdi",
+        "link": "https://t.me/premliga_uz/643"
       }
     ]
   },
