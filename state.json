@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎙 Hammasi hazildan boshlangan: Jorjinyo o‘zining mashhur penaltilari sirini ochdi",
-      "short": "Jorjinyo mashhur penalti sirini ochdi",
-      "body": "«Chelsi» va «Arsenal»ning sobiq yarimhimoyachisi Jorjinyo o‘zining noodatiy penalti tepish texnikasi qanday paydo bo‘lganini aytib berdi. Bu haqda u Jon Obi Mikelning podkastida so‘zlab berdi.\n\n«Napoli»da to‘p surgan kezlarida u mashg‘ulotdan so‘ng jamoadoshi bilan hazillashib darvozaga zarba bergan. Jorjinyo yugurib kelib sakragan va sherigining harakatini ko‘rib, to‘pni darvozaga kiritgan. Ertasi kuni bu usul darvozabonlarda sinab ko‘rilib, ketma-ket 5-6 ta gol urilgan. Futbolchi mashhur penaltichilar orasida faqat Lionel Messining ustunligini tan oldi.",
-      "image": "https://britball.net/_nw/152/27455670.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/vsjo_nachalos_s_shutki_zhorzhino_raskryl_sekret_svoikh_znamenitykh_penalti/2026-12-11-15271"
-    },
-    {
       "title": "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
       "short": "Alonso va Mareska to‘qnashuvi oldidan tahlil",
       "body": "Shanba kuni «Etixad»da APLning eng sermahsul ikki jamoasi to‘qnash keladi. 14 turdan so‘ng «Chelsi» va «Manchester Siti» 27 tadan gol urgan, biroq bu raqamlar ortida turlicha ko‘rsatkichlar yotibdi.\n\n«Manchester Siti» kutilgan gollar (xG) bo‘yicha 26,4 ko‘rsatkich bilan yetakchilik qilmoqda (har o‘yinda 1,89 xG). «Chelsi» esa xG ko‘rsatkichidan eng ko‘p o‘zib ketgan jamoa (+6,6, jami 20,4 xG). Shu bilan birga, londonliklar darvozasiga 14 turda 71 ta aniq zarba yo‘llangan (o‘rtacha 5,1 ta) — bu klub uchun 2003/04 yilgi mavsumdan beri eng yomon ko‘rsatkichdir.",
@@ -1477,6 +1469,10 @@
       {
         "short": "Mikel MYuni Gleyzerlardan qutqarish yo‘lini aytdi",
         "link": "https://t.me/premliga_uz/619"
+      },
+      {
+        "short": "Jorjinyo mashhur penalti sirini ochdi",
+        "link": "https://t.me/premliga_uz/620"
       }
     ]
   },
