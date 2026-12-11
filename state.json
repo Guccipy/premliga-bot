@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      14966,
-      14967,
-      14968,
-      14970,
-      14971,
-      14972,
-      14973,
-      14974,
       14975,
       14976,
       14977,
@@ -300,10 +292,17 @@
       15273,
       15274,
       15275,
-      15276
+      15276,
+      15277,
+      15281,
+      15278,
+      15279,
+      15280,
+      15282,
+      15283,
+      15284
     ],
     "sportsru": [
-      1117457055,
       1117457070,
       1117457087,
       1117457094,
@@ -602,7 +601,8 @@
       1117465734,
       1117465822,
       1117465833,
-      1117465845
+      1117465845,
+      1117465972
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
-    "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»",
-    "🗣 Simikas «Portu» bilan 1:2 haqida: ««Liverpul» 80 daqiqa o‘yinni nazorat qildi. Natijadan juda hafsalam pir bo‘ldi. Bitta xatoni takrorlayapmiz: o‘yin 80-daqiqada tugamaydi»",
-    "📊 Arteta «Arsenal» murabbiyi sifatida YeChLda ilk bor Ispaniya klubiga yutqazdi — «Real»ga. Bungacha 8 g‘alaba va 1 durang bor edi",
-    "🗣 Tchuameni «Arsenal» bilan 4:2 dan so‘ng: «Mbappe — dunyoda eng zo‘ri. U bunday saviyada o‘ynasa, aqlbovar qilmas. La Ligada kuchayishimiz kerak — «Barsa» tempida ochko yo‘qota olmaymiz»",
-    "🤕 Virjil van Deyk tizzasidagi muammolar tufayli «Portu» bilan o‘yinni o‘tkazib yubordi",
     "🗣 Kilian Mbappe: «Gohida axlatdek o‘ynaganman. Ammo shaxsiyatga tegishganda muammo boshlanadi. O‘zgacha futbolchidan ko‘prog‘ini kutishlari tabiiy — men o‘zgacha ishlarga qodirman»",
     "🗣 Mourinyu Mbappe haqida: «Konsa sekin futbolchi emas, lekin Kilian uni aynan shunday ko‘rsatib qo‘ydi. Biz «Arsenal» DNKsining o‘ziga xos jihatlaridan qanday foydalanishni bilardik»",
     "⚖️ «Manchester Siti» Aabar shartnomasidagi xatolik sabab komissiya xulosalariga e'tiroz bildiradi",
@@ -897,18 +891,58 @@
     "🔄 Antonio Ryudiger APLga qaytishi mumkin: «Chelsi» va «Manchester Yunayted»ga himoyachini sotib olish taklif etildi",
     "🏆 Virts noyabr oyida APLning eng yaxshi futbolchisi deb topildi. «Liverpul» yarimhimoyachisida 4 ta o‘yinda 2+3 bor",
     "🗣 Mareska Entso Fernandes haqida: «U mening o‘g‘lim — garchi to‘rtta farzandim bo‘lsa ham, xotinim xursand bo‘lmaydi! U g‘oliblik mentalitetiga ega top-futbolchi — «Siti»ga aynan shu kerak»",
-    "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi"
+    "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi",
+    "⏱ Joriy mavsumda bir daqiqa ham maydonga tushmadi: «Liverpul» yanvarda Vataru Endoni qo‘yib yuborishga tayyor",
+    "🤝 «Komo» Joshua Zirkzee agenti bilan muvaffaqiyatli muzokaralar o‘tkazdi va «Manchester Yunayted»ga murojaat qilishga tayyorlanmoqda",
+    "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
+    "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
+    "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
+    "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»"
   ],
-  "queue": [],
-  "gemini_next": 1796998004.2511535,
+  "queue": [
+    {
+      "title": "🤝 «Komo» Joshua Zirkzee agenti bilan muvaffaqiyatli muzokaralar o‘tkazdi va «Manchester Yunayted»ga murojaat qilishga tayyorlanmoqda",
+      "short": "«Komo» Zirkzee bo‘yicha «MYu»ga murojaat qilmoqchi",
+      "body": "«Komo» rahbariyati «Manchester Yunayted» hujumchisi Joshua Zirkzeening vakillari bilan ijobiy muzokaralar o‘tkazdi. Angliya klubi niderlandiyalik futbolchini yanvarda 25 million yevroga sotishga tayyor.\n\nSesk Fabregas jamoasi taxminan ikki oyga safdan chiqqan Moyze Kinning jarohatidan so‘ng yangi markaziy forvard qidirmoqda. Zirkzee klubning asosiy nishoniga aylandi, uning agenti Kia Jurabchian bilan muloqot esa transferga umidni oshirdi. Endi «Komo» «MYu» bilan muzokaralarga kirishishga tayyor.\n\nZirkzee «qizil iblislar» safida barcha musobaqalarda 91 ta bahsda maydonga tushib, bor-yo‘g‘i 11 ta gol urdi.",
+      "image": "https://britball.net/_nw/152/66184931.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/komo_provjol_uspeshnye_peregovory_s_agentom_dzhoshua_zirkzee_i_gotovitsja_obratitsja_k_manchester_junajted/2026-12-11-15279"
+    },
+    {
+      "title": "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
+      "short": "APL 15-turi anonsi",
+      "body": "APL 15-tur bahslari 12–14-dekabr kunlari bo‘lib o‘tadi. Turning markaziy o‘yinida «Manchester Siti» «Chelsi»ni qabul qiladi (Toshkent vaqti bilan 22:30). Enso Mareska yangi jamoasi boshqaruvida ilk bor sobiq klubiga ro‘baro‘ keladi.\n\nKetma-ket olti o‘yinda g‘alaba qozonolmagan «Arsenal» o‘z maydonida «Bornmut» bilan to‘qnash keladi (Toshkent vaqti bilan 19:00). «Liverpul» bir qator yo‘qotishlar bilan «Lids»ni qabul qiladi (Toshkent vaqti bilan 20:00).\n\nLigada omon qolish uchun kurashayotgan «Kristal Pelas» va «Manchester Yunayted» esa turning muhim o‘yinida kuch sinashadi (ertasi kuni Toshkent vaqti bilan 00:00).",
+      "image": "https://britball.net/_nw/152/67545905.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/mareska_protiv_byvshego_kluba_ispytanie_dlja_arsenala_i_bitva_za_vyzhivanie_prevju_15_go_tura_apl/2026-12-11-15282"
+    },
+    {
+      "title": "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
+      "short": "«Chelsi» Endrik uchun poygaga qo‘shildi",
+      "body": "«Chelsi» Madridning «Real» klubi hujumchisi Endrikka da'vogarlar safiga qo‘shildi. London klubi «Arsenal» ancha vaqtdan beri qiziqib kelayotgan braziliyalik futbolchining transferi ustida ishlarni jadallashtirishni ko‘rib chiqmoqda.\n\nEndrik Madridda yetarli o‘yin amaliyotiga ega bo‘lmayapti va jamoasini o‘zgartirish niyatida. «Kanonirlar» uni yanvardayoq sotib olishni ko‘zlagandi, ammo endi Xabi Alonso jamoasi bilan raqobatga kirishishiga to‘g‘ri keladi.\n\nFutbolchi uchun asosiy tarkibda muntazam o‘ynash imkoniyati hal qiluvchi omil bo‘ladi. Mikel Arteta hujumchini faoliyatini rivojlantirish uchun aynan «Arsenal» eng ma'qul manzil ekaniga ishontirishi kerak.",
+      "image": "https://britball.net/_nw/152/08467573.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_vstupil_v_borbu_s_arsenalom_za_transfer_ehndrika/2026-12-11-15283"
+    },
+    {
+      "title": "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
+      "short": "Lisandro Martines «Liverpul»ga o‘tishi mumkin",
+      "body": "«Manchester Yunayted» himoyachisi Lisandro Martines yanvar oyida jamoasini o‘zgartirish niyatida. Vositachilar bir qator Yevropa klublari, jumladan «Liverpul» va «Chelsi»ning ham qiziqish darajasini o‘rganmoqda.\n\n28 yoshli himoyachining o‘zi faoliyatini La Ligada davom ettirishni afzal bilmoqda, «Barselona» qiziqishi so‘ngani sabab Madridning «Atletiko» klubi asosiy variant bo‘lib turibdi. Unga A Seriyadan ham jiddiy qiziqish bor.\n\n«MYu»dan to‘g‘ridan-to‘g‘ri «Liverpul»ga o‘tish amalda dargumon — oxirgi marta bunday transfer 1964-yilda Fil Chiznoll bilan sodir bo‘lgan. Mankunianliklar esa munosib taklif tushsa, futbolchini ushlab qolmoqchi emas.",
+      "image": "https://britball.net/_nw/152/32179529.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/lisandro_martines_izuchaet_vozmozhnost_skandalnogo_transfera_iz_manchester_junajted_v_liverpul/2026-12-11-15284"
+    },
+    {
+      "title": "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»",
+      "short": "Martines «Siti»ga qarshi o‘yin haqida",
+      "body": "«Chelsi» darvozaboni Emiliano Martines APL 15-turidan o‘rin olgan «Manchester Siti»ga qarshi bahs oldidan o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Bu juda muhim uchrashuv, sababi «Siti» — jahon futbolidagi eng kuchli jamoalardan biri. Biz safar bahslaridagi natijalarimizni yaxshilashimiz shart. Shu bois mehmonda eng yaxshi o‘yinimizni namoyish etib, ijobiy natijaga erishishga intilamiz.\n\nKuchli to‘rtlikka kirish o‘tgan mavsumga qaraganda o‘sish bo‘lardi, shuningdek Angliya Kubogi uchun kurashish ham bizga o‘ta muhim. Kelasi yili Chempionlar ligasida o‘ynashimiz shart. Bu ligada har kim har qanday jamoani mag‘lub eta oladi. Oson bo‘lmaydi, lekin buni uddalasa bo‘ladi», — dedi Martines.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/597/2/share/dcc10a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465972-martines-o-matche-s-siti-ochen-vazhnyj-oni-odni-iz-luchshix-komand-v-m.html"
+    }
+  ],
+  "gemini_next": 1797000724.7731998,
   "recent_originals": [
-    "Тиаго Силва получил тренерскую лицензию категории А через Шотландскую ассоциацию: «У меня большие амбиции и еще большее желание продолжать развиваться»",
-    "Микель Артета: «Поражение в финале ЛЧ сильно меня задело. Проиграть по пенальти после того, что мы сделали – рана, которая не заживает. Залечить ее можно только победой»",
-    "Стивен Джеррард предложил разбить звёздную связку полузащитников «Ливерпуля»",
-    "Гари Невилл назвал двух игроков «Ливерпуля», с которыми «Арсенал» выиграл бы Лигу чемпионов",
-    "Эмилиано Мартинес сравнил Бирмингем с кладбищем и рассказал, как отпраздновал переход в «Челси»",
-    "€60 млн и ни одного гола: Матиас Фернандес-Пардо может покинуть «Ньюкасл»",
-    "«Челси» готов пожертвовать Валентином Барко ради трансфера Алекса Скотта",
     "Это ужасно и позорно: Дион Даблин возмущён падением «Манчестер Юнайтед»",
     "Эриксен завершил карьеру в 34 года: «Это исключительно мое решение, я здоров и чувствую себя хорошо. Мне кажется правильным начать новую главу в жизни»",
     "Артета о Моуринью перед игрой с «Реалом»: «Один из величайших тренеров в истории. Жозе умеет находить с людьми общий язык, он всего добился своим трудом»",
@@ -1051,7 +1085,14 @@
     "Антонио Рюдигер может вернуться в АПЛ: «Челси» и «Манчестер Юнайтед» предложили подписать защитника",
     "Виртц признан лучшим игроком АПЛ в ноябре. У хавбека «Ливерпуля» 2+3 в 4 матчах",
     "Мареска об Энцо Фернандесе: «Это же мой сын – хотя у меня уже четверо, жена не обрадуется! Он топ-игрок с менталитетом победителя – именно это нужно «Сити»",
-    "Фарке стал лучшим тренером месяца в АПЛ. «Лидс» в ноябре выиграл все 3 матча с разницей мячей 8:1"
+    "Фарке стал лучшим тренером месяца в АПЛ. «Лидс» в ноябре выиграл все 3 матча с разницей мячей 8:1",
+    "Ни минуты на поле в нынешнем сезоне: «Ливерпуль» готов отпустить Ватару Эндо в январе",
+    "«Комо» провёл успешные переговоры с агентом Джошуа Зиркзее и готовится обратиться к «Манчестер Юнайтед»",
+    "Премьер-лига назвала лучших игрока и тренера ноября 2026 года",
+    "Мареска против бывшего клуба, испытание для «Арсенала» и битва за выживание: превью 15-го тура АПЛ",
+    "«Челси» вступил в борьбу с «Арсеналом» за трансфер Эндрика",
+    "Лисандро Мартинес изучает возможность скандального трансфера из «Манчестер Юнайтед» в «Ливерпуль»",
+    "Мартинес о матче с «Сити»: «Очень важный, они одни из лучших команд в мировом футболе. «Челси» должен играть в ЛЧ в следующем сезоне, хотя это непросто»"
   ],
   "daily": {
     "2026-12-10": [
@@ -1472,6 +1513,10 @@
       {
         "short": "Farke APLda oyning eng yaxshi murabbiyi",
         "link": "https://t.me/premliga_uz/629"
+      },
+      {
+        "short": "«Liverpul» Endoni sotishga tayyor",
+        "link": "https://t.me/premliga_uz/630"
       }
     ]
   },
