@@ -899,16 +899,7 @@
     "🗣 Mareska Entso Fernandes haqida: «U mening o‘g‘lim — garchi to‘rtta farzandim bo‘lsa ham, xotinim xursand bo‘lmaydi! U g‘oliblik mentalitetiga ega top-futbolchi — «Siti»ga aynan shu kerak»",
     "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi"
   ],
-  "queue": [
-    {
-      "title": "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi",
-      "short": "Farke APLda oyning eng yaxshi murabbiyi",
-      "body": "«Lids Yunayted» bosh murabbiyi Daniel Farke Angliya Premyer-ligasida noyabr oyining eng yaxshi murabbiyi deb topildi.\n\nO'tgan oyda nemis mutaxassisi qo'l ostidagi jamoa APLdagi barcha 3 ta uchrashuvda zafar quchdi. «Lids» ketma-ket «Tottenxem» (1:0), «Chelsi» (4:1) va «Koventri» (3:0) klublarini mag'lub etib, 8:1 to'plar nisbatini qayd etdi.\n\n14 tur yakunlariga ko'ra, Farkening jamoasi 23 ochko jamg'argan holda musobaqa jadvalida 5-o'rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/584/5/share/ac9df9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465845-farke-stal-luchshim-trenerom-mesyacza-v-apl-lids-vyigral-v-noyabre-vse.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796998004.2511535,
   "recent_originals": [
     "Тиаго Силва получил тренерскую лицензию категории А через Шотландскую ассоциацию: «У меня большие амбиции и еще большее желание продолжать развиваться»",
@@ -1477,6 +1468,10 @@
       {
         "short": "Mareska Entso Fernandes haqida gapirdi",
         "link": "https://t.me/premliga_uz/628"
+      },
+      {
+        "short": "Farke APLda oyning eng yaxshi murabbiyi",
+        "link": "https://t.me/premliga_uz/629"
       }
     ]
   },
