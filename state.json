@@ -303,7 +303,6 @@
       15291
     ],
     "sportsru": [
-      1117457144,
       1117457159,
       1117457162,
       1117457166,
@@ -602,7 +601,8 @@
       1117465997,
       1117466002,
       1117466035,
-      1117466045
+      1117466045,
+      1117466190
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
     "🗣 «Arsenal» bilan 4:2 dan so‘ng Kurtua hakamlik haqida: «YeChLda qoidalarga qat'iy amal qilinadi. Ispaniyada har doim ham bunday emas»",
     "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi",
     "🎯 Vensan Kompani Enso Mareskaning ishonchini yo‘qotgan Fil Fodenning faoliyatini saqlab qolishga tayyor",
@@ -897,12 +896,12 @@
     "📝 Ijara, maoshning yarmi va 60 mln yevro: «Arsenal»ning Vinisius Junior transferi uchun uchta sharti",
     "✍️ Den Bern «Nyukasl» bilan shartnomasini uzaytirdi, yana ikki futbolchi kelishuvga yaqin",
     "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
-    "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»"
+    "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
+    "🗣 Pochettino Brunu haqida: «Bunday futbolchiga ega bo‘lish — bebaho. U doim o‘ynashni, mashg‘ulot o‘tashni xohlaydi va hech qachon dam olmaydi. Yaxshi sardor va haqiqiy professional»"
   ],
   "queue": [],
-  "gemini_next": 1797008270.6648755,
+  "gemini_next": 1797013017.8947134,
   "recent_originals": [
-    "Рафинья хотел бы играть с Холандом: «Было бы просто потрясающе. Он один из лучших нападающих и игроков в мире – не только в этом сезоне»",
     "Возможный вылет «МЮ» не повлияет на планы по строительству стадиона: «Арена – это катализатор регенерации района. Речь идет о 15 000 новых домов, об университетах, о возможностях для торговли»",
     "Экс-помощник тен Хага Макларен: «Кейн и Райс могли вывести нас на следующий уровень и были доступны. С Харри мы выиграли бы все. «Слишком старый, слишком дорогой» – так нам ответили»",
     "Де Лигт об «МЮ»: «Почеттино и мы не волшебники, не стоит сразу ждать чудес. Но я вижу прогресс, мы прибавляем»",
@@ -1051,7 +1050,8 @@
     "Аренда, половина зарплаты и 60 млн евро: три условия «Арсенала» для трансфера Винисиуса Жуниора",
     "Дэн Берн продлил контракт с «Ньюкаслом», ещё два футболиста близки к соглашению",
     "Артета об обороне «Арсенала»: «Этого «монстра» мы создали сами, теперь это стандарт. Хочется выигрывать каждый матч, если начнем оправдываться, не удержим преимущество»",
-    "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»"
+    "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»",
+    "Почеттино о Бруну: «Это бесценно – иметь такого игрока. Он всегда хочет играть, тренироваться и никогда не отдыхает. Хороший капитан и настоящий профессионал»"
   ],
   "daily": {
     "2026-12-10": [
@@ -1544,6 +1544,10 @@
       {
         "short": "Pochettino «MYu»dagi o‘sish haqida gapirdi",
         "link": "https://t.me/premliga_uz/647"
+      },
+      {
+        "short": "Pochettino Brununi yuqori baholadi",
+        "link": "https://t.me/premliga_uz/648"
       }
     ]
   },
