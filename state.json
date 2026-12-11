@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Ruud Gullit Alan Shirerning rafiqasi nega uni kechirmaganini aytib berdi",
-      "short": "Gullit Shirerning rafiqasi haqida gapirdi",
-      "body": "Ruud Gullit va Alan Shirer o‘rtasidagi nizo «Nyukasl» tarixidagi eng shov-shuvli ziddiyatlardan biri bo‘lgan edi. 1999-yilda Gullit «Sanderlend»ga qarshi derbida Shirerni zaxirada qoldirgan, mag‘lubiyatdan so‘ng esa iste'foga chiqqandi.\n\nBiroq oradan yillar o‘tib, 2014-yilgi JChda birga ishlagan sobiq murabbiy va hujumchi do‘stlashib ketishgan. «Braziliyadagi bazmda birga ichib, kulishib o‘tirganimizda Alanning xotini kelib: «Bunga ishona olmayman. Uyimizda sendan nafratlanishardi, sizlar esa birga kulyapsizlar», degan edi», — deydi Gullit.",
-      "image": "https://britball.net/_nw/152/37875553.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ruud_gullit_rasskazal_pochemu_zhena_alana_shirera_tak_i_ne_prostila_ego/2026-12-11-15265"
-    },
-    {
       "title": "📋 APLning o‘z faoliyatini qutqarish vaqti kelgan besh unutilgan yulduzi",
       "short": "Faoliyatini qutqarishi kerak bo‘lgan 5 yulduz",
       "body": "Yuqori transfer narxi yoki mashhur nom APLda asosiy tarkibni kafolatlamaydi. Murabbiy bilan kelishmovchilik, o‘yin uslubining o‘zgarishi yoki raqobat sababli zaxirada qolib ketayotgan besh futbolchi uchun yanvarda klub almashtirish ayni muddao bo‘lishi mumkin.\n\nUlar qatorida murabbiy bilan ziddiyat tufayli o‘ynamayotgan «Tottenxem» forvardi, «Fulxem»da o‘rnini yo‘qotgan Smit-Rou, «Chelsi»da zaxirada qolib ketgan Ayt-Nuri, «Liverpul»da o‘yin amaliyotiga ega bo‘lmayotgan Keza hamda shartnoma shartlari sabab o‘ynatilmayotgan ijaradagi argentinalik vinger bor.",
@@ -1449,6 +1441,10 @@
       {
         "short": "Martines Messining «Chelsi»ga mehrini aytdi",
         "link": "https://t.me/premliga_uz/610"
+      },
+      {
+        "short": "Gullit Shirerning rafiqasi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/611"
       }
     ]
   },
