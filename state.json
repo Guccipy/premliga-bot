@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
-      "short": "Arteta «Arsenal» himoyasi haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta xalqaro tanaffusdan so‘ng jamoasi har bir o‘yinda gol o‘tkazib yuborayotgani haqidagi savolga javob berdi. Yakshanba kuni «kanonirlar» APL 15-turida «Bornmut»ga qarshi maydonga tushadi.\n\nArtetaning ta'kidlashicha, barqarorlik darajasini jamoaning o‘zi standartga aylantirgan. O‘zlari yaratgan ushbu talablarga moslashish lozim, aks holda ochkolar bo‘yicha ustunlikni saqlab qolish imkonsiz bo‘ladi. Murabbiy bu qiyin davr jamoani yanada kuchliroq qilishiga ishonmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/603/5/share/a4e28e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117466035-arteta-ob-oborone-arsenala-etogo-monstra-my-sozdali-sami-teper-eto-sta.html"
-    },
-    {
       "title": "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
       "short": "Pochettino «MYu»dagi o‘sish haqida gapirdi",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoasidagi o‘sishdan mamnunligini bildirdi. Mankunianliklar APL doirasida «Kristal Pelas»ga qarshi ertasi kuni Toshkent vaqti bilan 00:00 da maydonga tushadi.\n\nPochettinoning ta'kidlashicha, uch hafta ichida futbolchilarning o‘z ishiga bo‘lgan munosabati va bir jamoa bo‘lib harakat qilishi sezilarli darajada yaxshilangan. Murabbiy o‘zidan oldingi davrga baho berishni nohaqlik deb hisoblaydi va «Koventri» ustidan g‘alaba (3:1) hamda «Leypsig» bilan durangdan (1:1) so‘ng jamoa to‘g‘ri yo‘nalishda ketayotganini ta'kidladi.",
@@ -1553,6 +1545,10 @@
       {
         "short": "Den Bern «Nyukasl» bilan shartnomani uzaytirdi",
         "link": "https://t.me/premliga_uz/645"
+      },
+      {
+        "short": "Arteta «Arsenal» himoyasi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/646"
       }
     ]
   },
