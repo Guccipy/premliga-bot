@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
-      "short": "Alonso Palmer va Rojersning bazmi haqida gapirdi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso Kol Palmer va Morgan Rojersning «Liverpul» ustidan qozonilgan g‘alabadan (3:0) so‘ng uyushtirgan bazmi haqidagi savolga javob berdi.\n\nAvvalroq ushbu futbolchilar 12 ayol va yana 4 erkak bilan tonggi 5 da mehmonxonaga joylashishga uringani va politsiya ularni haydab chiqargani ma'lum bo‘lgan edi.\n\n«Bu ommaviy mavzu emas. Albatta, biz gaplashib oldik, ammo suhbatimiz mazmuni oramizda qoladi. Hozir butun e'tibor ertangi o‘yinga qaratilgan», — dedi murabbiy.\n\n«Chelsi» ertaga APL doirasida «Manchester Siti»ga qarshi maydonga tushadi. Uchrashuv Toshkent vaqti bilan 22:30 da boshlanadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/599/7/share/1fa921_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465997-alonso-o-vecherinke-palmera-i-rodzhersa-s-12-zhenshhinami-eto-ix-lichn.html"
-    },
-    {
       "title": "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»",
       "short": "Iraola «Lids» bilan o‘yin oldidan fikr bildirdi",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Portu» (1:2) va «Chelsi»ga (0:3) uchralgan mag‘lubiyatlardan so‘ng APL 15-turi doirasida «Lids»ga qarshi bo‘ladigan uchrashuv oldidan jamoa holati haqida gapirdi.\n\nUning ta'kidlashicha, «Lids» ayni damda ajoyib natijalar seriyasini o‘tkazmoqda va o‘z kuchiga to‘liq ishonadi: «Ular nima qilayotganini aniq tushunishadi, kuchli tomonlarini bartaraf etishimiz kerak, o‘yin oson bo‘lmaydi».\n\nIraola bosim haqidagi savolga javob berarkan, «Portu» bilan o‘yinda yomon natijaga qaramay, jamoaning harakati va o‘yinga bo‘lgan munosabati unga ma'qul kelganini hamda tezroq reabilitatsiya bo‘lish lozimligini qo‘shimcha qildi.",
@@ -1537,6 +1529,10 @@
       {
         "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida gapirdi",
         "link": "https://t.me/premliga_uz/641"
+      },
+      {
+        "short": "Alonso Palmer va Rojersning bazmi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/642"
       }
     ]
   },
