@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
-      "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Chempionlar ligasida «Real»dan uchralgan mag‘lubiyat (2:4) haqida fikr bildirdi. U o‘yindan ko‘plab ijobiy xulosalar chiqarish mumkinligini, uchrashuv boshqacha tus olishi ehtimoli bo‘lganini ta'kidladi.\n\nArtetaning so‘zlariga ko‘ra, uchrashuv borishini o‘zgartirgan aniq vaziyatlar yuz bergan va ularning bir qismiga raqibning yuqori mahorati sabab bo‘lgan.\n\nShuningdek, u Ezri Konsaning Mbappe bilan to‘qnashuvdan keyingi holati haqida to‘xtaldi: «U bilan hammasi joyida, u haqiqiy shaxsiyat. Tanaffusdagi almashtirish mening qarorim edi. U bizga kelganidan beri o‘zini ajoyib ko‘rsatmoqda».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/598/7/share/60697c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465987-arteta-o-24-s-realom-igra-mogla-slozhitsya-sovsem-inache-mnogoe-poshlo.html"
-    },
-    {
       "title": "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
       "short": "Alonso Palmer va Rojersning bazmi haqida gapirdi",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso Kol Palmer va Morgan Rojersning «Liverpul» ustidan qozonilgan g‘alabadan (3:0) so‘ng uyushtirgan bazmi haqidagi savolga javob berdi.\n\nAvvalroq ushbu futbolchilar 12 ayol va yana 4 erkak bilan tonggi 5 da mehmonxonaga joylashishga uringani va politsiya ularni haydab chiqargani ma'lum bo‘lgan edi.\n\n«Bu ommaviy mavzu emas. Albatta, biz gaplashib oldik, ammo suhbatimiz mazmuni oramizda qoladi. Hozir butun e'tibor ertangi o‘yinga qaratilgan», — dedi murabbiy.\n\n«Chelsi» ertaga APL doirasida «Manchester Siti»ga qarshi maydonga tushadi. Uchrashuv Toshkent vaqti bilan 22:30 da boshlanadi.",
@@ -1541,6 +1533,10 @@
       {
         "short": "«Lids» «Liverpul» bilan bahs oldidan yo‘qotishlarga…",
         "link": "https://t.me/premliga_uz/640"
+      },
+      {
+        "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida gapirdi",
+        "link": "https://t.me/premliga_uz/641"
       }
     ]
   },
