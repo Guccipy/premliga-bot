@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
-      "short": "Pochettino MYuga Niko Pasni olib kelishi mumkin",
-      "body": "«Manchester Yunayted» Yevropaning eng iqtidorli yarimhimoyachilaridan biri Niko Pas uchun kurashda ustunlikka ega bo‘lishi mumkin. The Standard nashrining yozishicha, bu transferda Maurisio Pochettino asosiy omilga aylanishi kutilmoqda.\n\n«Komo» safida yorqin o‘yin ko‘rsatayotgan 21 yoshli Pas ushbu mavsumda 6 ta gol urdi. «Real» uni 80 mln yevroga qaytarib sotib olish huquqiga ega bo‘lsa-da, futbolchi Madridda zaxirada qolishni istamayapti.\n\n«MYu» argentinalik iqtidorni Brunu Fernandeshning o‘rnini bosuvchi sifatida ko‘rmoqda. Futbolchiga «Arsenal» ham qiziqmoqda.",
-      "image": "https://britball.net/_nw/152/29760368.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/maurisio_pochettino_mozhet_stat_kozyrem_mju_v_borbe_za_niko_pasa/2026-12-11-15267"
-    },
-    {
       "title": "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
       "short": "Kantona zamonaviy futbol va himoyachilar haqida",
       "body": "«Manchester Yunayted»ning sobiq yulduzi Erik Kantona zamonaviy futbol haqida fikr bildirdi:\n\n«Hozir ko‘p gol uradigan forvardlar bor, lekin himoyachilarga deyarli hech narsa qilishga ruxsat yo‘q — ular hatto qo‘llarini orqasiga yashirishga majbur. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Muvozanatni yo‘qotasiz, hech narsa qila olmaysiz. Shuning uchun ham hujumchilar 40, 50, hatto 60 tadan gol urishyapti».\n\nKantona, shuningdek, hozir Vinni Jons kabi futbolchilar qolmaganini, u bilan «Uimbldon»ga qarshi bahsda Jons oyog‘ini deyarli sindirib yuborishiga sal qolganini esladi.",
@@ -1441,6 +1433,10 @@
       {
         "short": "Faoliyatini qutqarishi kerak bo‘lgan 5 yulduz",
         "link": "https://t.me/premliga_uz/612"
+      },
+      {
+        "short": "Pochettino MYuga Niko Pasni olib kelishi mumkin",
+        "link": "https://t.me/premliga_uz/613"
       }
     ]
   },
