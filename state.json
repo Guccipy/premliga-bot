@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      14965,
       14966,
       14967,
       14968,
@@ -300,12 +299,10 @@
       15272,
       15273,
       15274,
-      15275
+      15275,
+      15276
     ],
     "sportsru": [
-      1117457045,
-      1117457048,
-      1117457054,
       1117457055,
       1117457070,
       1117457087,
@@ -602,7 +599,10 @@
       1117465671,
       1117465679,
       1117465696,
-      1117465734
+      1117465734,
+      1117465822,
+      1117465833,
+      1117465845
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Duayt York nima uchun muxlislarning e'tirozlari «Manchester Yunayted»ga foyda keltirgan bo'lishi mumkinligini tushuntirdi",
-    "🗣 Mourinyu «Arsenal» bilan 4:2 haqida: «Ajoyib o‘yin, shogirdlarim haqida salbiy hech narsa deya olmayman, juda mamnunman. «Real» ilk bor pley-off raundida o‘ynamaydi va 1-o‘rinni egallashi mumkin»",
-    "🗣 Bellingem «Arsenal» bilan 4:2 dan so‘ng: «Raysning jarima zarbalari butun hafta ko‘z oldimda turdi — qasos olish uchun ham g‘alaba qozonishni xohlagandik. «Real»ning isbotlaydigan narsasi bor»",
-    "🗣 Iraola «Portu»dan uchralgan mag‘lubiyat haqida: ««Liverpul» 80 daqiqa juda yaxshi o‘ynadi, o‘yinni nazorat qildi. Hatto 1:1 ham adolatsiz bo‘lardi, 1:2 haqida-ku gapirmasa ham bo‘ladi»",
     "🗣 Arteta «Real» bilan 2:4 haqida: «Natijadan ham, «Arsenal»ning o‘yinni boy berganidan ham, gol o‘tkazganidan ham afsusdaman. Xatolarimiz sabab vazifa juda murakkablashdi»",
     "🗣 Faryoli «Liverpul» ustidan qozonilgan g‘alaba haqida: «1:1 hisobida «Portu» futbolchilari bir ovozdan: «Biz bu o‘yinda g‘alaba qozonamiz», deyishdi. Bunday natija tasodif deb o‘ylamayman»",
     "🗣 Simikas «Portu» bilan 1:2 haqida: ««Liverpul» 80 daqiqa o‘yinni nazorat qildi. Natijadan juda hafsalam pir bo‘ldi. Bitta xatoni takrorlayapmiz: o‘yin 80-daqiqada tugamaydi»",
@@ -897,15 +893,40 @@
     "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
     "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
     "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
-    "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi"
+    "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
+    "🔄 Antonio Ryudiger APLga qaytishi mumkin: «Chelsi» va «Manchester Yunayted»ga himoyachini sotib olish taklif etildi",
+    "🏆 Virts noyabr oyida APLning eng yaxshi futbolchisi deb topildi. «Liverpul» yarimhimoyachisida 4 ta o‘yinda 2+3 bor",
+    "🗣 Mareska Entso Fernandes haqida: «U mening o‘g‘lim — garchi to‘rtta farzandim bo‘lsa ham, xotinim xursand bo‘lmaydi! U g‘oliblik mentalitetiga ega top-futbolchi — «Siti»ga aynan shu kerak»",
+    "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi"
   ],
-  "queue": [],
-  "gemini_next": 1796992919.7623158,
+  "queue": [
+    {
+      "title": "🏆 Virts noyabr oyida APLning eng yaxshi futbolchisi deb topildi. «Liverpul» yarimhimoyachisida 4 ta o‘yinda 2+3 bor",
+      "short": "Virts APLda oyning eng yaxshi futbolchisi",
+      "body": "«Liverpul» yarimhimoyachisi Florian Virts noyabr oy yakunlariga ko'ra Angliya Premyer-ligasining eng yaxshi futbolchisi sovrinini qo'lga kiritdi.\n\nGermaniyalik futbolchi o'tgan oyda APL doirasidagi 4 ta o'yinda maydonga tushib, o'z hisobiga 2 ta gol va 3 ta golli uzatma yozdirib qo'ydi.\n\nU ovoz berish jarayonida Alisson Edvard, Mikkel Damsgor, Evanilson, Morgan Gibbs-Uayt hamda boshqa nomzodlarni ortda qoldirishga erishdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/582/2/share/e40baa_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465822-virtcz-priznan-luchshim-igrokom-apl-v-noyabre-u-xavbeka-liverpulya-23-.html"
+    },
+    {
+      "title": "🗣 Mareska Entso Fernandes haqida: «U mening o‘g‘lim — garchi to‘rtta farzandim bo‘lsa ham, xotinim xursand bo‘lmaydi! U g‘oliblik mentalitetiga ega top-futbolchi — «Siti»ga aynan shu kerak»",
+      "short": "Mareska Entso Fernandes haqida gapirdi",
+      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska nima uchun klub Entso Fernandesni «Chelsi»dan transfer qilgani va uning atrofidagi gap-so'zlar haqida fikr bildirdi. Avvalroq Samir Nasri argentinalik futbolchini hazillashib murabbiyning «o'g'li» deb atagan edi.\n\n«U mening o'g'lim, shunday emasmi? To'rt nafar farzandim bor, beshinchisi ortiqchalik qiladi — xotinim bundan xursand bo'lmaydi! Hazilni bir chetga sursak, Entso — haqiqiy g'olib va yetakchi», — dedi Mareska.\n\nMutaxassisning ta'kidlashicha, Fernandes so'nggi o'yinlardagi tanqidlarga qaramay, xotirjamlikni saqlamoqda va «Siti» uchun zarur bo'lgan g'oliblik xarakteriga ega.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/583/3/share/9ae102_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465833-mareska-ob-enczo-fernandese-eto-zhe-moj-syn-xotya-u-menya-uzhe-chetver.html"
+    },
+    {
+      "title": "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi",
+      "short": "Farke APLda oyning eng yaxshi murabbiyi",
+      "body": "«Lids Yunayted» bosh murabbiyi Daniel Farke Angliya Premyer-ligasida noyabr oyining eng yaxshi murabbiyi deb topildi.\n\nO'tgan oyda nemis mutaxassisi qo'l ostidagi jamoa APLdagi barcha 3 ta uchrashuvda zafar quchdi. «Lids» ketma-ket «Tottenxem» (1:0), «Chelsi» (4:1) va «Koventri» (3:0) klublarini mag'lub etib, 8:1 to'plar nisbatini qayd etdi.\n\n14 tur yakunlariga ko'ra, Farkening jamoasi 23 ochko jamg'argan holda musobaqa jadvalida 5-o'rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/584/5/share/ac9df9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117465845-farke-stal-luchshim-trenerom-mesyacza-v-apl-lids-vyigral-v-noyabre-vse.html"
+    }
+  ],
+  "gemini_next": 1796998004.2511535,
   "recent_originals": [
-    "Флориан Вирц возвращает свою магию: Джибриль Сиссе оценил прогресс немца и сравнил его с Филиппе Коутиньо",
-    "Эрлинг Холанд превосходит Криштиану Роналду и Лионеля Месси по результативности в Лиге чемпионов",
-    "Бруну накричал на фанатов «МЮ» после матча с «Лейпцигом» – увидел, как в давке толкнули юного болельщика 😤",
-    "Судья ошибся, не назначив пенальти в ворота «МЮ» в матче с «Брентфордом» (0:4), решила KMI. Йоро следовало показать вторую желтую",
     "Тиаго Силва получил тренерскую лицензию категории А через Шотландскую ассоциацию: «У меня большие амбиции и еще большее желание продолжать развиваться»",
     "Микель Артета: «Поражение в финале ЛЧ сильно меня задело. Проиграть по пенальти после того, что мы сделали – рана, которая не заживает. Залечить ее можно только победой»",
     "Стивен Джеррард предложил разбить звёздную связку полузащитников «Ливерпуля»",
@@ -1051,7 +1072,11 @@
     "Эмануэль Эмега рассказал о «Золотом мяче» и обещании, которое дал себе ради болельщиков «Челси»",
     "Энцо Мареска не жалеет об уходе из «Челси», но по-прежнему не может раскрыть причины",
     "Энцо Мареска объяснил спад «Манчестер Сити», указав на проблемы «Арсенала»",
-    "Мареска об уходе из «Челси»: «Мы должны быть счастливы во всем, что делаем. Если вы перестаете чувствовать себя так, стоит принять другое решение»"
+    "Мареска об уходе из «Челси»: «Мы должны быть счастливы во всем, что делаем. Если вы перестаете чувствовать себя так, стоит принять другое решение»",
+    "Антонио Рюдигер может вернуться в АПЛ: «Челси» и «Манчестер Юнайтед» предложили подписать защитника",
+    "Виртц признан лучшим игроком АПЛ в ноябре. У хавбека «Ливерпуля» 2+3 в 4 матчах",
+    "Мареска об Энцо Фернандесе: «Это же мой сын – хотя у меня уже четверо, жена не обрадуется! Он топ-игрок с менталитетом победителя – именно это нужно «Сити»",
+    "Фарке стал лучшим тренером месяца в АПЛ. «Лидс» в ноябре выиграл все 3 матча с разницей мячей 8:1"
   ],
   "daily": {
     "2026-12-10": [
@@ -1456,6 +1481,10 @@
       {
         "short": "Mareska «Siti»dagi pasayish sababini aytdi",
         "link": "https://t.me/premliga_uz/624"
+      },
+      {
+        "short": "Ryudiger APLga qaytishi mumkin",
+        "link": "https://t.me/premliga_uz/625"
       }
     ]
   },
