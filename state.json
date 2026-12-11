@@ -899,16 +899,7 @@
     "🤝 Dramatik durang: «Brayton» «Monako»ni to‘xtata olmadi",
     "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi"
   ],
-  "queue": [
-    {
-      "title": "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi",
-      "short": "Ingliz klublari yevrokuboklarda g‘alaba qozonmadi",
-      "body": "Angliya klublari ushbu haftada yevrokubok o‘yinlarida birorta ham g‘alabaga erisha olmadi.\n\nChempionlar ligasida «Manchester Yunayted» «RB Leyptsig» bilan (1:1), «Aston Villa» esa «PSJ» bilan (1:1) durang o‘ynadi. «Manchester Siti» «Barselona»ga (1:2), «Liverpul» «Portu»ga (1:2), «Arsenal» esa «Real»ga (2:4) mag‘lub bo‘ldi.\n\nYevropa ligasida «Kristal Pelas» «Yagelloniya» bilan ochko bo‘lishdi (2:2), «Bornmut» «Viktoriya Plzen»ga (2:3), «Sanderlend» esa «Milan»ga (0:3) imkoniyatni boy berdi. Konferensiyalar ligasida esa «Brayton» «Monako» bilan durang (2:2) qayd etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/537/4/share/1613e8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465374-ni-odin-iz-devyati-anglijskix-klubov-ne-pobedil-v-evrokubkax-na-etoj-n.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1796953880.7677872,
   "recent_originals": [
     "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
@@ -1369,6 +1360,10 @@
       {
         "short": "«Brayton» «Monako» bilan durang o‘ynadi",
         "link": "https://t.me/premliga_uz/600"
+      },
+      {
+        "short": "Ingliz klublari yevrokuboklarda g‘alaba qozonmadi",
+        "link": "https://t.me/premliga_uz/601"
       }
     ]
   },
