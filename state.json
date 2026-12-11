@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mareska Entso Fernandes haqida: «U mening o‘g‘lim — garchi to‘rtta farzandim bo‘lsa ham, xotinim xursand bo‘lmaydi! U g‘oliblik mentalitetiga ega top-futbolchi — «Siti»ga aynan shu kerak»",
-      "short": "Mareska Entso Fernandes haqida gapirdi",
-      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska nima uchun klub Entso Fernandesni «Chelsi»dan transfer qilgani va uning atrofidagi gap-so'zlar haqida fikr bildirdi. Avvalroq Samir Nasri argentinalik futbolchini hazillashib murabbiyning «o'g'li» deb atagan edi.\n\n«U mening o'g'lim, shunday emasmi? To'rt nafar farzandim bor, beshinchisi ortiqchalik qiladi — xotinim bundan xursand bo'lmaydi! Hazilni bir chetga sursak, Entso — haqiqiy g'olib va yetakchi», — dedi Mareska.\n\nMutaxassisning ta'kidlashicha, Fernandes so'nggi o'yinlardagi tanqidlarga qaramay, xotirjamlikni saqlamoqda va «Siti» uchun zarur bo'lgan g'oliblik xarakteriga ega.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/583/3/share/9ae102_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465833-mareska-ob-enczo-fernandese-eto-zhe-moj-syn-xotya-u-menya-uzhe-chetver.html"
-    },
-    {
       "title": "🏆 Farke APLda oyning eng yaxshi murabbiyi bo‘ldi. «Lids» noyabrda barcha 3 ta o‘yinda 8:1 to‘plar nisbati bilan g‘alaba qozondi",
       "short": "Farke APLda oyning eng yaxshi murabbiyi",
       "body": "«Lids Yunayted» bosh murabbiyi Daniel Farke Angliya Premyer-ligasida noyabr oyining eng yaxshi murabbiyi deb topildi.\n\nO'tgan oyda nemis mutaxassisi qo'l ostidagi jamoa APLdagi barcha 3 ta uchrashuvda zafar quchdi. «Lids» ketma-ket «Tottenxem» (1:0), «Chelsi» (4:1) va «Koventri» (3:0) klublarini mag'lub etib, 8:1 to'plar nisbatini qayd etdi.\n\n14 tur yakunlariga ko'ra, Farkening jamoasi 23 ochko jamg'argan holda musobaqa jadvalida 5-o'rinda bormoqda.",
@@ -1481,6 +1473,10 @@
       {
         "short": "Virts APLda oyning eng yaxshi futbolchisi",
         "link": "https://t.me/premliga_uz/627"
+      },
+      {
+        "short": "Mareska Entso Fernandes haqida gapirdi",
+        "link": "https://t.me/premliga_uz/628"
       }
     ]
   },
