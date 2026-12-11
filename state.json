@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Jon Obi Mikel MYuning quyi ligaga tushib ketishini Gleyzerlardan qutulishning yagona yo‘li deb atadi",
-      "short": "Mikel MYuni Gleyzerlardan qutqarish yo‘lini aytdi",
-      "body": "«Chelsi»ning sobiq yarimhimoyachisi Jon Obi Mikelning fikricha, faqat APLdan tushib ketishgina Gleyzerlar oilasini «Manchester Yunayted»ni sotishga majbur qilishi mumkin. Sobiq futbolchi «The Obi One Podcast»da Devid Bekxemga klubni sotib oladigan investorlar guruhini boshqarishni taklif qildi.\n\nMikel Gleyzerlar o‘z ixtiyori bilan klubdan ketmasligini, xaridorlar esa 10 milliard funt to‘lamasligini aytdi. Uning so‘zlariga ko‘ra, Bekxem «Yunayted»ni yaxshi biladi va uning buyuk davrlarini eslaydi. Shu bilan birga, Mikel o‘zi MYu muxlisi emasligini ta'kidladi.",
-      "image": "https://britball.net/_nw/152/23281249.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dzhon_obi_mikel_nazval_vylet_mju_edinstvennym_sposobom_izbavitsja_ot_glejzerov/2026-12-11-15270"
-    },
-    {
       "title": "🎙 Hammasi hazildan boshlangan: Jorjinyo o‘zining mashhur penaltilari sirini ochdi",
       "short": "Jorjinyo mashhur penalti sirini ochdi",
       "body": "«Chelsi» va «Arsenal»ning sobiq yarimhimoyachisi Jorjinyo o‘zining noodatiy penalti tepish texnikasi qanday paydo bo‘lganini aytib berdi. Bu haqda u Jon Obi Mikelning podkastida so‘zlab berdi.\n\n«Napoli»da to‘p surgan kezlarida u mashg‘ulotdan so‘ng jamoadoshi bilan hazillashib darvozaga zarba bergan. Jorjinyo yugurib kelib sakragan va sherigining harakatini ko‘rib, to‘pni darvozaga kiritgan. Ertasi kuni bu usul darvozabonlarda sinab ko‘rilib, ketma-ket 5-6 ta gol urilgan. Futbolchi mashhur penaltichilar orasida faqat Lionel Messining ustunligini tan oldi.",
@@ -1481,6 +1473,10 @@
       {
         "short": "MYu Londonda autsayderlar jangida qatnashadi",
         "link": "https://t.me/premliga_uz/618"
+      },
+      {
+        "short": "Mikel MYuni Gleyzerlardan qutqarish yo‘lini aytdi",
+        "link": "https://t.me/premliga_uz/619"
       }
     ]
   },
