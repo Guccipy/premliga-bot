@@ -899,16 +899,7 @@
     "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
     "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
-      "short": "Pochettino «MYu»dagi o‘sish haqida gapirdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoasidagi o‘sishdan mamnunligini bildirdi. Mankunianliklar APL doirasida «Kristal Pelas»ga qarshi ertasi kuni Toshkent vaqti bilan 00:00 da maydonga tushadi.\n\nPochettinoning ta'kidlashicha, uch hafta ichida futbolchilarning o‘z ishiga bo‘lgan munosabati va bir jamoa bo‘lib harakat qilishi sezilarli darajada yaxshilangan. Murabbiy o‘zidan oldingi davrga baho berishni nohaqlik deb hisoblaydi va «Koventri» ustidan g‘alaba (3:1) hamda «Leypsig» bilan durangdan (1:1) so‘ng jamoa to‘g‘ri yo‘nalishda ketayotganini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/604/5/share/84afb5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117466045-pochettino-ob-myu-s-pervogo-dnya-vizhu-progress-igroki-predany-svoemu-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797008270.6648755,
   "recent_originals": [
     "Рафинья хотел бы играть с Холандом: «Было бы просто потрясающе. Он один из лучших нападающих и игроков в мире – не только в этом сезоне»",
@@ -1549,6 +1540,10 @@
       {
         "short": "Arteta «Arsenal» himoyasi haqida gapirdi",
         "link": "https://t.me/premliga_uz/646"
+      },
+      {
+        "short": "Pochettino «MYu»dagi o‘sish haqida gapirdi",
+        "link": "https://t.me/premliga_uz/647"
       }
     ]
   },
