@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
-      "short": "Kardinale «Napoli» va Allegri haqida gapirdi",
-      "body": "«Milan» egasi Jerri Kardinale Yevropa ligasida «Sanderlend» ustidan qozonilgan 3:0 hisobidagi g‘alabadan so‘ng jamoa yoshlari va Kamardaning ilk golini e'tirof etdi hamda A Seriyada «Napoli»ga qarshi bo‘ladigan uchrashuvga to‘xtaldi.\n\n«Biz bor e'tiborimizni «Napoli»ga qaratganmiz. Yetakchi futbolchilarimiz safga qaytishiga umid qilamiz. Allegri bilan to‘qnashuvmi? U eng zo‘ri, biz uni yaxshi ko‘ramiz. Shubhasiz, bu juda murakkab o‘yin bo‘ladi», — dedi Kardinale.\n\nAyni paytda «Milan» A Seriya jadvalida 4-o‘rinda, neapolliklar esa 9-pog‘onada bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/567/1/share/a58795_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117465671-vladelecz-milana-kardinale-ob-igre-s-napoli-allegri-luchshij-my-ego-ly.html"
-    },
-    {
       "title": "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»",
       "short": "Falkao MYuga o‘tgan davrini esladi",
       "body": "«Manchester Yunayted»ning sobiq hujumchisi Radamel Falkao 2014-yilda mankunianliklar safiga o‘tish faoliyatidagi eng noqulay pallaga to‘g‘ri kelganini aytdi.\n\n«MYu»ga o‘tish uchun bu eng omadsiz vaqt edi. Ser Aleks Fergyuson klubdan ketgandi. Men esa tizzamdagi xochsimon paylar uzilishidan so‘ng endigina tiklanayotgan edim. Klub beqaror holatda edi.\n\nO‘sha yili Di Mariya, van Persi, Runi va men bo‘lgan kuchli tarkib yig‘ildi, ammo barchasi biz kutgandek kechmadi. Ikki yil oldin yoki keyinroq borganimda, ehtimol, hammasi boshqacha bo‘lardi», — dedi Falkao.",
@@ -1433,6 +1425,10 @@
       {
         "short": "Kantona zamonaviy futbol va himoyachilar haqida",
         "link": "https://t.me/premliga_uz/614"
+      },
+      {
+        "short": "Kardinale «Napoli» va Allegri haqida gapirdi",
+        "link": "https://t.me/premliga_uz/615"
       }
     ]
   },
