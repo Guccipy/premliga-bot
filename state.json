@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      14980,
-      14969,
       14982,
       14983,
       14984,
@@ -300,11 +298,11 @@
       15286,
       15287,
       15288,
-      15289
+      15289,
+      15290,
+      15291
     ],
     "sportsru": [
-      1117457100,
-      1117457135,
       1117457144,
       1117457159,
       1117457162,
@@ -602,7 +600,9 @@
       1117465972,
       1117465987,
       1117465997,
-      1117466002
+      1117466002,
+      1117466035,
+      1117466045
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 Opta talqini bo‘yicha «Arsenal» YeChLda g‘alaba qozonish uchun asosiy favorit, «Barsa» — 2, «Real» — 4, «Liverpul» — 6, «Bavariya» — 7-o‘rinda",
-    "🗣 Kilian Mbappe «Real»ning g‘alabasiga qaramay, «Arsenal» muxlislarini omadli deb atadi",
-    "😡 «Arsenal» muxlislari Konsani tarkibdan chiqarishni talab qilmoqda va Artetani ayblamoqda",
-    "🔝 «Real» Chempionlar ligasi favoritlari reytingida peshqadamga aylandi, «Arsenal» va «Bavariya» o‘rin yo‘qotdi",
     "🗣 Kilian Mbappe Anri haqida: «Titi — ajoyib o‘rnak. Sobiq futbolchilar o‘yinni tushunishadi»",
     "🗣 «Arsenal» bilan 4:2 dan so‘ng Kurtua hakamlik haqida: «YeChLda qoidalarga qat'iy amal qilinadi. Ispaniyada har doim ham bunday emas»",
     "📝 Emeri va «Aston Villa» shartnomani 2031-yilgacha uzaytirdi",
@@ -897,15 +893,40 @@
     "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
     "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
     "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
-    "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»"
+    "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»",
+    "📝 Ijara, maoshning yarmi va 60 mln yevro: «Arsenal»ning Vinisius Junior transferi uchun uchta sharti",
+    "✍️ Den Bern «Nyukasl» bilan shartnomasini uzaytirdi, yana ikki futbolchi kelishuvga yaqin",
+    "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
+    "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»"
   ],
-  "queue": [],
-  "gemini_next": 1797003435.7226052,
+  "queue": [
+    {
+      "title": "✍️ Den Bern «Nyukasl» bilan shartnomasini uzaytirdi, yana ikki futbolchi kelishuvga yaqin",
+      "short": "Den Bern «Nyukasl» bilan shartnomani uzaytirdi",
+      "body": "«Nyukasl» sardori Den Bern klub bilan shartnomasini 2028-yil yozigacha uzaytirdi. Himoyachi bolalikdan beri «Nyukasl»da o‘ynashni orzu qilgani va yangi kelishuvdan juda mamnunligini ta'kidladi.\n\nIlgariroq klub Lyuis Xoll, Xarvi Barns va Lyuis Mayli bilan ham shartnomalarni uzaytirgan edi. Shields Gazette xabariga ko‘ra, endi «Nyukasl» kelasi yozda shartnomasi tugaydigan Jeykob Merfi va Jo Uillokni ham jamoada olib qolmoqchi. Shu bilan birga, darvozabon Nik Poup jamoadan ketishga asosiy nomzod bo‘lib turibdi.",
+      "image": "https://britball.net/_nw/152/26657870.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dehn_bern_prodlil_kontrakt_s_njukaslom_eshhjo_dva_futbolista_blizki_k_soglasheniju/2026-12-11-15291"
+    },
+    {
+      "title": "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
+      "short": "Arteta «Arsenal» himoyasi haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta xalqaro tanaffusdan so‘ng jamoasi har bir o‘yinda gol o‘tkazib yuborayotgani haqidagi savolga javob berdi. Yakshanba kuni «kanonirlar» APL 15-turida «Bornmut»ga qarshi maydonga tushadi.\n\nArtetaning ta'kidlashicha, barqarorlik darajasini jamoaning o‘zi standartga aylantirgan. O‘zlari yaratgan ushbu talablarga moslashish lozim, aks holda ochkolar bo‘yicha ustunlikni saqlab qolish imkonsiz bo‘ladi. Murabbiy bu qiyin davr jamoani yanada kuchliroq qilishiga ishonmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/603/5/share/a4e28e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117466035-arteta-ob-oborone-arsenala-etogo-monstra-my-sozdali-sami-teper-eto-sta.html"
+    },
+    {
+      "title": "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
+      "short": "Pochettino «MYu»dagi o‘sish haqida gapirdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoasidagi o‘sishdan mamnunligini bildirdi. Mankunianliklar APL doirasida «Kristal Pelas»ga qarshi ertasi kuni Toshkent vaqti bilan 00:00 da maydonga tushadi.\n\nPochettinoning ta'kidlashicha, uch hafta ichida futbolchilarning o‘z ishiga bo‘lgan munosabati va bir jamoa bo‘lib harakat qilishi sezilarli darajada yaxshilangan. Murabbiy o‘zidan oldingi davrga baho berishni nohaqlik deb hisoblaydi va «Koventri» ustidan g‘alaba (3:1) hamda «Leypsig» bilan durangdan (1:1) so‘ng jamoa to‘g‘ri yo‘nalishda ketayotganini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/604/5/share/84afb5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117466045-pochettino-ob-myu-s-pervogo-dnya-vizhu-progress-igroki-predany-svoemu-.html"
+    }
+  ],
+  "gemini_next": 1797008270.6648755,
   "recent_originals": [
-    "Рафинья с голом – лучший игрок матча «Барсы» против «Ман Сити» с 7.8 по Индексу ГОЛа. У Холанда 7.3, худшие – Энцо и О`Райли с 6.1",
-    "Тибо Куртуа: «В Англии тратят безумные суммы на трансферы, в Испании очень строго следят за финансами. Это мешает клубам развиваться, нужно сокращать разрыв»",
-    "Пирс Морган: «Ман Сити» проиграет апелляцию. Готов поспорить на 10 000 фунтов на благотворительность»",
-    "У «ПСЖ» самый глубокий состав среди 10 топ-клубов Европы по версии ESPN. «Реал» – 2-й, «Барселона» – 4-я, «Сити» – 6-й, «МЮ» – 10-й",
     "Рафинья хотел бы играть с Холандом: «Было бы просто потрясающе. Он один из лучших нападающих и игроков в мире – не только в этом сезоне»",
     "Возможный вылет «МЮ» не повлияет на планы по строительству стадиона: «Арена – это катализатор регенерации района. Речь идет о 15 000 новых домов, об университетах, о возможностях для торговли»",
     "Экс-помощник тен Хага Макларен: «Кейн и Райс могли вывести нас на следующий уровень и были доступны. С Харри мы выиграли бы все. «Слишком старый, слишком дорогой» – так нам ответили»",
@@ -1051,7 +1072,11 @@
     "«Лидс» понёс серьёзные потери перед матчем с «Ливерпулем»",
     "Артета о 2:4 с «Реалом»: «Игра могла сложиться совсем иначе, многое пошло не так. Замена Консы – мое решение, но он исключительно проявляет себя в «Арсенале»",
     "Алонсо о реакции на вечеринку Палмера и Роджерса с 12 женщинами: «Это не публичная тема. Мы поговорили, но содержание разговора останется между нами»",
-    "Ираола о «Ливерпуле»: «После любого поражения хочется быстро реабилитироваться. Мне понравился настрой в матче с «Порту». Учитывая форму «Лидса», игра будет тяжелой»"
+    "Ираола о «Ливерпуле»: «После любого поражения хочется быстро реабилитироваться. Мне понравился настрой в матче с «Порту». Учитывая форму «Лидса», игра будет тяжелой»",
+    "Аренда, половина зарплаты и 60 млн евро: три условия «Арсенала» для трансфера Винисиуса Жуниора",
+    "Дэн Берн продлил контракт с «Ньюкаслом», ещё два футболиста близки к соглашению",
+    "Артета об обороне «Арсенала»: «Этого «монстра» мы создали сами, теперь это стандарт. Хочется выигрывать каждый матч, если начнем оправдываться, не удержим преимущество»",
+    "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»"
   ],
   "daily": {
     "2026-12-10": [
@@ -1528,6 +1553,10 @@
       {
         "short": "Iraola «Lids» bilan o‘yin oldidan fikr bildirdi",
         "link": "https://t.me/premliga_uz/643"
+      },
+      {
+        "short": "«Arsenal» Vinisius transferi shartlarini qo‘ydi",
+        "link": "https://t.me/premliga_uz/644"
       }
     ]
   },
