@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📋 APLning o‘z faoliyatini qutqarish vaqti kelgan besh unutilgan yulduzi",
-      "short": "Faoliyatini qutqarishi kerak bo‘lgan 5 yulduz",
-      "body": "Yuqori transfer narxi yoki mashhur nom APLda asosiy tarkibni kafolatlamaydi. Murabbiy bilan kelishmovchilik, o‘yin uslubining o‘zgarishi yoki raqobat sababli zaxirada qolib ketayotgan besh futbolchi uchun yanvarda klub almashtirish ayni muddao bo‘lishi mumkin.\n\nUlar qatorida murabbiy bilan ziddiyat tufayli o‘ynamayotgan «Tottenxem» forvardi, «Fulxem»da o‘rnini yo‘qotgan Smit-Rou, «Chelsi»da zaxirada qolib ketgan Ayt-Nuri, «Liverpul»da o‘yin amaliyotiga ega bo‘lmayotgan Keza hamda shartnoma shartlari sabab o‘ynatilmayotgan ijaradagi argentinalik vinger bor.",
-      "image": "https://britball.net/_nw/152/18213427.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pjat_zabytykh_zvjozd_apl_kotorym_pora_spasat_svoju_kareru/2026-12-11-15266"
-    },
-    {
       "title": "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
       "short": "Pochettino MYuga Niko Pasni olib kelishi mumkin",
       "body": "«Manchester Yunayted» Yevropaning eng iqtidorli yarimhimoyachilaridan biri Niko Pas uchun kurashda ustunlikka ega bo‘lishi mumkin. The Standard nashrining yozishicha, bu transferda Maurisio Pochettino asosiy omilga aylanishi kutilmoqda.\n\n«Komo» safida yorqin o‘yin ko‘rsatayotgan 21 yoshli Pas ushbu mavsumda 6 ta gol urdi. «Real» uni 80 mln yevroga qaytarib sotib olish huquqiga ega bo‘lsa-da, futbolchi Madridda zaxirada qolishni istamayapti.\n\n«MYu» argentinalik iqtidorni Brunu Fernandeshning o‘rnini bosuvchi sifatida ko‘rmoqda. Futbolchiga «Arsenal» ham qiziqmoqda.",
@@ -1445,6 +1437,10 @@
       {
         "short": "Gullit Shirerning rafiqasi haqida gapirdi",
         "link": "https://t.me/premliga_uz/611"
+      },
+      {
+        "short": "Faoliyatini qutqarishi kerak bo‘lgan 5 yulduz",
+        "link": "https://t.me/premliga_uz/612"
       }
     ]
   },
