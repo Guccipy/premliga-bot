@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
-      "short": "Emega «Chelsi» muxlislariga bergan va'dasi haqida",
-      "body": "So‘nggi 4 o‘yinda 4 ta gol urgan «Chelsi» hujumchisi Emanuel Emega «football.london»ga bergan intervyusida mavsum boshidagi qiyinchiliklar haqida gapirdi.\n\nJarohatlar sabab debyuti kechikkan 23 yoshli hujumchi «Liverpul»ga qarshi Liga kubogi bahsida maydonga tushib, penaltilar seriyasida zarbani noaniq yo‘llagandi. Emega o‘sha omadsizlikdan so‘ng o‘ziga qat'iy so‘z berganini aytdi: «Chelsi»da o‘ynashga munosib ekanimni isbotlash uchun barcha imkoniyatni ishga solaman, deb o‘zimga va'da berdim». Shuningdek, u «Strasbur»dagi davrini minnatdorchilik bilan esladi.",
-      "image": "https://britball.net/_nw/152/63091235.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehmanuehl_ehmega_rasskazal_o_zolotom_mjache_i_obeshhanii_kotoroe_dal_sebe_radi_bolelshhikov_chelsi/2026-12-11-15273"
-    },
-    {
       "title": "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
       "short": "Mareska «Chelsi»dan ketganidan afsuslanmaydi",
       "body": "«Manchester Siti» bosh murabbiyi Enso Mareska sobiq klubi «Chelsi»ga qarshi bahs oldidan matbuot anjumanida gapirdi. U deyarli bir yil oldin qabul qilgan qaroridan aslo afsuslanmasligini ma'lum qildi.\n\nMareska shunday dedi: «Bu haqda gapira olmayman. Xohlardim, lekin imkoni yo‘q. «Chelsi»da 18 oy o‘tkazdim va bu tajribadan juda mamnunman. Afsus bormi? Mutlaqo yo‘q. Hayotda baxtli bo‘lishga intilishimiz lozim. Qachondir baxt hissi yo‘qolsa, boshqa qaror qabul qilish to‘g‘ri bo‘ladi». Shuningdek, u londonliklar yangi murabbiy qo‘l ostida butunlay boshqacha o‘ynayotganini qayd etdi.",
@@ -1469,6 +1461,10 @@
       {
         "short": "Alonso va Mareska to‘qnashuvi oldidan tahlil",
         "link": "https://t.me/premliga_uz/621"
+      },
+      {
+        "short": "Emega «Chelsi» muxlislariga bergan va'dasi haqida",
+        "link": "https://t.me/premliga_uz/622"
       }
     ]
   },
