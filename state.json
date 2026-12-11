@@ -1,16 +1,6 @@
 {
   "seen": {
     "britball": [
-      14938,
-      14939,
-      14940,
-      14941,
-      14942,
-      14943,
-      14944,
-      14945,
-      14946,
-      14947,
       14948,
       14949,
       14950,
@@ -300,7 +290,17 @@
       15244,
       15245,
       15246,
-      15247
+      15247,
+      15249,
+      15250,
+      15251,
+      15252,
+      15253,
+      15254,
+      15255,
+      15256,
+      15257,
+      15258
     ],
     "sportsru": [
       1117456862,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🏟 «MYu»ning ehtimoliy tushib ketishi stadion qurilishi rejalariga ta'sir qilmaydi: «Arena — hududni qayta tiklash katalizatori»",
-    "🗣 Ten Xagning sobiq yordamchisi Maklaren: «Keyn va Rays bizni keyingi darajaga olib chiqishi mumkin edi va ular mavjud edi. Xarri bilan barcha turnirlarda g‘olib chiqardik. «Juda qarigan, juda qimmat» — bizga shunday javob berishdi»",
-    "🗣 De Ligt «MYu» haqida: «Pochettino va biz sehrgar emasmiz, darhol mo‘jizalar kutmaslik kerak. Lekin men o‘sishni ko‘ryapman, rivojlanyapmiz»",
-    "📊 CIES Batrakovni 53,6 mln yevroga baholamoqda — u dunyoning eng boy 10 klubiga tegishli bo‘lmagan eng qimmat yosh futbolchilar ro‘yxatida 31-o‘rinda. Kuchli uchlikda — Rayan, Esposito va Vushkovich",
-    "🗣 «Xolandni «Barsa»da ko‘rishni xohlamayman — ular ushbu usiz ham dunyoning eng yaxshilaridan biri. Agar u «Lids»ga o‘tsa, bu futbolga bo‘lgan ishonchimni qaytarardi». Boshlovchi Stelling Erling haqida",
-    "🗣 Roten «PSJ» haqida: «Due va Xvichaning jarohatlaridan so‘ng ular YeChL favoritligini yo‘qotdi. Hujumda hech kim mas'uliyatni o‘ziga olmadi. Dembele o‘sishi kerak, barcha munosabatini o‘zgartirishi lozim»",
-    "👻 «Xonada havo sovib ketdi va tepamda kampir soyasi egildi. Men yugurib chiqib ketdim — boshqa u yerga qadam bosmadim. Hozir ham ba'zan yuzlarni ko‘raman». «Nyukasl» sobiq forvardi Kuinn g‘ayritabiiy hodisalar haqida",
     "🗣 Edegor «Real» haqida: «Ularga qarshi o‘yinlar — alohida. Yoshligimda u yerda bo‘lish juda qadrli edi, ko‘p narsa o‘rgandim. Asosiysi — «Tottenxem» bilan durangdan so‘ng g‘alaba qozonish»",
     "⚡️ Ngumoha «Liverpul» safida 50 ta o‘yin o‘tkazgan eng yosh futbolchiga aylandi. 18 yoshli vingerga «Bavariya» da'vogarlik qilmoqda",
     "⚽️ «Real» «Emireyts»dagi o‘yinning dastlabki 4 daqiqasida «Arsenal»ga ikkita gol urdi",
@@ -897,19 +890,67 @@
     "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
     "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
     "🤝 Dramatik durang: «Brayton» «Monako»ni to‘xtata olmadi",
-    "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi"
+    "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi",
+    "🗣 Fabian Xyurseler «Brayton» nima sababdan «Monako» bilan o‘yinda nazoratni boy berganini tushuntirdi",
+    "💰 Aleks Skott 100 million funt evaziga «Chelsi»ga o‘tishga yaqin",
+    "👀 Tornike Kvaratsxeliya «Tottenxem», «Manchester Siti» va «Chelsi» qiziqishiga sabab bo‘ldi",
+    "🗣 Emiliano Martines faoliyatidagi eng og‘ir jarohat haqida gapirdi",
+    "💡 «Manchester Yunayted» mashg‘ulot infratuzilmasini yaxshilashga ruxsat oldi",
+    "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
+    "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi"
   ],
-  "queue": [],
-  "gemini_next": 1796977851.8765063,
+  "queue": [
+    {
+      "title": "💰 Aleks Skott 100 million funt evaziga «Chelsi»ga o‘tishga yaqin",
+      "short": "Aleks Skott «Chelsi»ga o‘tishi mumkin",
+      "body": "Xabi Alonso boshchiligidagi «Chelsi» «Bornmut» yarimhimoyachisi Aleks Skott transferi bo‘yicha muzokaralarda ancha ilgariladi. Bitim qiymati taxminan 100 million funtni (120 mln yevro) tashkil qilishi mumkin.\n\nJurnalist Saymon Fillipsning xabariga ko‘ra, Alonso ingliz futbolchisini taklif qilishga rozilik bergan. «Chelsi» transfer poygasida Skottni nishonga olgan «Real»dan o‘zib ketmoqda. Yarimhimoyachi joriy mavsumda «Bornmut» safida 12 o‘yinda bitta gol va ikkita assist qayd etgan.",
+      "image": "https://britball.net/_nw/152/18060145.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/aleks_skott_blizok_k_perekhodu_v_chelsi_za_100_millionov_funtov/2026-12-11-15252"
+    },
+    {
+      "title": "👀 Tornike Kvaratsxeliya «Tottenxem», «Manchester Siti» va «Chelsi» qiziqishiga sabab bo‘ldi",
+      "short": "Tornike Kvaratsxeliya APL grandlari e'tiborida",
+      "body": "Tbilisi «Dinamo»sining 16 yoshli vingeri, «PSJ» yulduzi Xvicha Kvaratsxeliyaning ukasi Tornike bir qator Yevropa grandlarining e'tiborini tortdi. Uning ortidan «Tottenxem», «Manchester Siti», «Chelsi» va «Bavariya» kuzatuv olib bormoqda.\n\nKlublar skautlari yosh futbolchining ushbu haftada «Fiorentina»ga qarshi bahsidagi o‘yinini bevosita kuzatishgan. Tornike yosh bo‘lishiga qaramay, «Dinamo» asosiy jamoasida 22 ta uchrashuv o‘tkazishga ulgurdi.",
+      "image": "https://britball.net/_nw/152/20650830.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tornike_kvarackhelija_zainteresoval_tottenkhehm_manchester_siti_i_chelsi/2026-12-11-15253"
+    },
+    {
+      "title": "🗣 Emiliano Martines faoliyatidagi eng og‘ir jarohat haqida gapirdi",
+      "short": "Martines eng og‘ir jarohati haqida gapirdi",
+      "body": "«Chelsi» darvozaboni Emiliano Martines «Everton» himoyachisi Jarrod Brentueyt bilan to‘qnashuv faoliyatidagi eng og‘ir sinovlardan biri bo‘lganini aytdi. Bosh bilan to‘qnashuvdan so‘ng jag‘idan operatsiya qilingan kiper bir oydan ko‘proq maydonga tusha olmadi.\n\nMartines ushbu qiyin davr yangi klubga ko‘chib o‘tish va farzandlarining maktabini almashtirish bilan bir paytga to‘g‘ri kelganini ta'kidladi. U hozir to‘liq tiklanganini va «Chelsi»ni yuqori o‘rinlarga qaytarishga bor kuchini qaratishini bildirdi.",
+      "image": "https://britball.net/_nw/152/47015339.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmiliano_martines_rasskazal_o_samoj_tjazhjoloj_travme_v_karere/2026-12-11-15254"
+    },
+    {
+      "title": "💡 «Manchester Yunayted» mashg‘ulot infratuzilmasini yaxshilashga ruxsat oldi",
+      "short": "MYu mashg‘ulot maydonlariga projektor o‘rnatadi",
+      "body": "«Manchester Yunayted» Kerringtondagi mashg‘ulot bazasining uchta maydoniga projektorlar o‘rnatish uchun ruxsat oldi. Bu yangilik Maurisio Pochettino va uning shtabiga mashg‘ulotlarni yanada moslashuvchan rejalashtirish imkonini beradi.\n\nAvvalroq mahalliy ekologiya tashkilotlari qo‘shimcha yoritish yaqin atrofdagi ko‘rshapalaklar populyatsiyasiga ta'sir qilishi mumkinligidan xavotir bildirgan edi. Endi klub barcha rasmiy roziliklarni olib, loyihani amalga oshirishga kirishadi.",
+      "image": "https://britball.net/_nw/152/58390358.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_poluchil_zeljonyj_svet_na_uluchshenie_trenirovochnoj_infrastruktury/2026-12-11-15255"
+    },
+    {
+      "title": "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
+      "short": "Nyorxor uzoq muddatga safdan chiqdi",
+      "body": "«Everton» yarimhimoyachisi Kristian Nyorxor axill payidagi operatsiya sabab uzoq muddatga safdan chiqdi. Klub jarrohlik amaliyoti o‘tkazilganini tasdiqladi.\n\n32 yoshli daniyalik futbolchi yozda «Arsenal»dan 7 million funtga sotib olingan va hozircha atigi 3 ta o‘yinda zaxiradan maydonga tushgan edi. Tiklanish jarayoni olti oydan ko‘proq vaqt olishi mumkin, bu esa uning mavsumning qolgan qismini o‘tkazib yuborish xavfini yuzaga keltiradi.",
+      "image": "https://britball.net/_nw/152/41838871.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehverton_poterjal_kristiana_njorgora_na_dlitelnyj_srok/2026-12-11-15256"
+    },
+    {
+      "title": "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi",
+      "short": "Edegor to‘liq tiklanganini bildirdi",
+      "body": "«Arsenal» sardori Martin Edegor YeChLda «Real»ga qarshi 2:4 hisobidagi mag‘lubiyatdan so‘ng o‘z holati haqida gapirdi. U 66-daqiqada Arteta tomonidan zaxiraga olingan edi.\n\nO‘yinda bitta gol muallifi bo‘lgan norvegiyalik yarimhimoyachi almashtirilgani sababini muhokama qilishdan qochdi: «Ortiqcha aytadigan gapim yo‘q. Hozir butunlay sog‘lomman, barchasi joyida».",
+      "image": "https://britball.net/_nw/152/70463533.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/martin_ehdegor_zajavil_chto_polnostju_vosstanovilsja_posle_problem_so_zdorovem/2026-12-11-15258"
+    }
+  ],
+  "gemini_next": 1796982663.279583,
   "recent_originals": [
-    "Флик выиграл 37 из 50 матчей в ЛЧ – это рекорд. У Тухеля было 32 победы",
-    "Сафонов об 1:1 с «Виллой»: «Получилась интересная игра для зрителей, думаю. «ПСЖ» провел не лучший матч, но ничья – хороший результат для нас»",
-    "«У меня небольшой ушиб». Сафонов ответил на вопрос о возможном фоле в концовке матча ЛЧ",
-    "Сафонов высказался об экспериментальной тактике «ПСЖ» в матче ЛЧ с «Астон Виллой»",
-    "«Ливерпуль» начал переговоры по трансферу 17-летнего таланта, которого сравнивают с Флорианом Вирцем",
-    "Трансферный дайджест: 100 млн евро за Нусу, переговоры «Манчестер Юнайтед» с Удоги и приоритетная цель «Челси»",
-    "У «МЮ» 4 победы в 21 матче сезона – это худший результат клуба с сезона-1973/74",
-    "Мареска про 1:2 с «Барселоной»: «Ман Сити» заслуживал большего, это слишком суровое наказание, учитывая усилия. Создать 5 или 6 моментов и уехать с поражением – это грустно»",
     "Сафонов с 6 сэйвами – лучший игрок матча «ПСЖ» и «Астон Виллы» по версии L’Equipe с оценкой 8. Индекс ГОЛа – 7.9",
     "«С подозрением на травму». Жена Сафонова показала дырявые перчатки Матвея после игры ЛЧ",
     "Саудовский консорциум ведёт переговоры о покупке МЮ за $ 8-10 млрд — Telegraph Sport",
@@ -1051,7 +1092,15 @@
     "«Манчестер Юнайтед» отказался от трансфера Давида Раума в январе",
     "«Ювентус» лидирует в ЛЕ после 6 туров. «Байер» – 2-й, «Бенфика» – 3-я, «Борнмут» – 4-й, «Милан» – 14-й, «Сосьедад» Захаряна – 20-й",
     "Драматичная ничья: «Брайтон» не сумел остановить «Монако»",
-    "Ни один из девяти английских клубов не победил в еврокубках на этой неделе"
+    "Ни один из девяти английских клубов не победил в еврокубках на этой неделе",
+    "Фабиан Хюрцелер объяснил, почему «Брайтон» упустил контроль над матчем с «Монако»",
+    "Алекс Скотт близок к переходу в «Челси» за 100 миллионов фунтов",
+    "Торнике Кварацхелия заинтересовал «Тоттенхэм», «Манчестер Сити» и «Челси»",
+    "Эмилиано Мартинес рассказал о самой тяжёлой травме в карьере",
+    "«Манчестер Юнайтед» получил зелёный свет на улучшение тренировочной инфраструктуры",
+    "«Эвертон» потерял Кристиана Нёргора на длительный срок",
+    "Энди Бёрнэм пообещал раскрыть подробности своих контактов с «Манчестер Сити»",
+    "Мартин Эдегор заявил, что полностью восстановился после проблем со здоровьем"
   ],
   "daily": {
     "2026-12-10": [
@@ -1364,9 +1413,12 @@
       {
         "short": "Ingliz klublari yevrokuboklarda g‘alaba qozonmadi",
         "link": "https://t.me/premliga_uz/601"
+      },
+      {
+        "short": "Xyurseler «Monako» bilan o‘yin haqida",
+        "link": "https://t.me/premliga_uz/602"
       }
     ]
   },
-  "digest_sent": "2026-12-10",
-  "last_error": "2026-12-11 07:30 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev"
+  "digest_sent": "2026-12-10"
 }
