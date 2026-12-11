@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
-      "short": "APL 15-turi anonsi",
-      "body": "APL 15-tur bahslari 12–14-dekabr kunlari bo‘lib o‘tadi. Turning markaziy o‘yinida «Manchester Siti» «Chelsi»ni qabul qiladi (Toshkent vaqti bilan 22:30). Enso Mareska yangi jamoasi boshqaruvida ilk bor sobiq klubiga ro‘baro‘ keladi.\n\nKetma-ket olti o‘yinda g‘alaba qozonolmagan «Arsenal» o‘z maydonida «Bornmut» bilan to‘qnash keladi (Toshkent vaqti bilan 19:00). «Liverpul» bir qator yo‘qotishlar bilan «Lids»ni qabul qiladi (Toshkent vaqti bilan 20:00).\n\nLigada omon qolish uchun kurashayotgan «Kristal Pelas» va «Manchester Yunayted» esa turning muhim o‘yinida kuch sinashadi (ertasi kuni Toshkent vaqti bilan 00:00).",
-      "image": "https://britball.net/_nw/152/67545905.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mareska_protiv_byvshego_kluba_ispytanie_dlja_arsenala_i_bitva_za_vyzhivanie_prevju_15_go_tura_apl/2026-12-11-15282"
-    },
-    {
       "title": "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
       "short": "«Chelsi» Endrik uchun poygaga qo‘shildi",
       "body": "«Chelsi» Madridning «Real» klubi hujumchisi Endrikka da'vogarlar safiga qo‘shildi. London klubi «Arsenal» ancha vaqtdan beri qiziqib kelayotgan braziliyalik futbolchining transferi ustida ishlarni jadallashtirishni ko‘rib chiqmoqda.\n\nEndrik Madridda yetarli o‘yin amaliyotiga ega bo‘lmayapti va jamoasini o‘zgartirish niyatida. «Kanonirlar» uni yanvardayoq sotib olishni ko‘zlagandi, ammo endi Xabi Alonso jamoasi bilan raqobatga kirishishiga to‘g‘ri keladi.\n\nFutbolchi uchun asosiy tarkibda muntazam o‘ynash imkoniyati hal qiluvchi omil bo‘ladi. Mikel Arteta hujumchini faoliyatini rivojlantirish uchun aynan «Arsenal» eng ma'qul manzil ekaniga ishontirishi kerak.",
@@ -1513,6 +1505,10 @@
       {
         "short": "«Komo» Zirkzee bo‘yicha «MYu»ga murojaat qilmoqchi",
         "link": "https://t.me/premliga_uz/631"
+      },
+      {
+        "short": "APL 15-turi anonsi",
+        "link": "https://t.me/premliga_uz/632"
       }
     ]
   },
