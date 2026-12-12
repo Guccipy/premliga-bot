@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
-      "short": "«Man Siti» — «Chelsi» bahsi tarkiblari ma'lum",
-      "body": "«Manchester Siti» va «Chelsi» APLning markaziy bellashuvi oldidan boshlang‘ich tarkiblarni e'lon qildi. «Etixad»dagi uchrashuv Toshkent vaqti bilan 22:30 da start oladi.\n\n«Chelsi» tarkibi: Martines, Palestra, Achimpong, Kolvill, Chavarriya, Laviya, Kaysedo (sardor), Palmer, Rojers, Netu, Emega.\n\n«Manchester Siti» tarkibi: Donnarumma, Xusanov, Diash, Gexi, Gvardiol, Buaddi, Anderson, Fernandes, Semenyo, Doku, Xoland.\n\nKoul Palmer va Morgan Rojers sobiq klublariga qarshi asosiy tarkibda maydonga tushadi.",
-      "image": "https://britball.net/_nw/153/17322307.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/stali_izvestny_sostavy_chelsi_i_manchester_siti_na_centralnyj_match_tura/2026-12-12-15307"
-    },
-    {
       "title": "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda",
       "short": "«Liverpul» va «Tottenxem» de Vinterga qiziqmoqda",
       "body": "«Milan» himoyachisi Koni de Vinter APL klublari e'tiboriga tushdi.\n\nNieuwsblad nashri xabariga ko‘ra, «Liverpul» va «Tottenxem» belgiyalik futbolchining vakillari bilan aloqaga chiqqan. Ingliz jamoalari 23 yoshli futbolchini yanvardoq o‘z safiga qo‘shib olish niyatida, biroq muzokaralar hozircha dastlabki bosqichda. Shuningdek, de Vinterga boshqa klublar ham qiziqish bildirmoqda.\n\n«Rossoneri» himoyachining transferi uchun taxminan 40 million yevro talab qilishi kutilmoqda. De Vinter joriy A Seriya mavsumida 14 ta o‘yinda maydonga tushdi.",
@@ -1401,6 +1393,10 @@
       {
         "short": "«Liverpul» — «Lids» o‘yini tarkiblari ma'lum",
         "link": "https://t.me/premliga_uz/678"
+      },
+      {
+        "short": "«Man Siti» — «Chelsi» bahsi tarkiblari ma'lum",
+        "link": "https://t.me/premliga_uz/679"
       }
     ]
   },
