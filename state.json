@@ -303,13 +303,6 @@
       15315
     ],
     "sportsru": [
-      1117458066,
-      1117458104,
-      1117458159,
-      1117458195,
-      1117458265,
-      1117458272,
-      1117458306,
       1117458353,
       1117458378,
       1117458389,
@@ -602,7 +595,14 @@
       1117467754,
       1117467765,
       1117467752,
-      1117467764
+      1117467764,
+      1117467768,
+      1117467790,
+      1117467799,
+      1117467804,
+      1117467810,
+      1117467814,
+      1117467827
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📋 APLning o‘z faoliyatini qutqarish vaqti kelgan besh unutilgan yulduzi",
-    "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
-    "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
-    "🗣 «Milan» xo‘jayini Kardinale «Napoli» bilan o‘yin haqida: «Allegri eng zo‘ri, biz uni yaxshi ko‘ramiz. Bu murakkab bahs bo‘ladi»",
-    "🗣 Falkao «MYu»ga o‘tishi haqida: «Bu noto‘g‘ri payt edi. Men xochsimon paylar jarohatidan tiklanayotgandim, Fergyuson ketgan, tarkib kuchli bo‘lsa-da, klub beqaror holatda edi»",
-    "😬 «Bornmut» vingeri Adli «Viktoriya Plzen»ga bosh bilan gol urayotib, tishining yarmini yo‘qotdi. Tanaffusda siniqni styuardlar va klub maskoti qidirishdi",
-    "⚔️ APLning ikki eng yomon jamoasi jangi: «Manchester Yunayted» Londonga yo‘l oladi",
     "🗣 Jon Obi Mikel MYuning quyi ligaga tushib ketishini Gleyzerlardan qutulishning yagona yo‘li deb atadi",
     "🎙 Hammasi hazildan boshlangan: Jorjinyo o‘zining mashhur penaltilari sirini ochdi",
     "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
@@ -897,18 +890,67 @@
     "🗣 Deniel Starrij «Chelsi» nega «Siti» bilan durangdan mamnun bo‘lishi mumkinligini tushuntirdi",
     "🗣 Mayka Richards «Manchester Siti» va «Chelsi» durangini adolatli natija deb atadi",
     "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
-    "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi"
+    "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
+    "❌ «Chelsi» 2021 yilgi YeChL finalidan beri «Man Siti»ni mag‘lub eta olmayapti — ketma-ket 15 ta o‘yin",
+    "📊 «Barsa»da La Ligada ketma-ket 52 ta o‘yindan beri durang yo‘q — kuchli 5 liga tarixidagi mutlaq rekord. Kataloniyaliklar «Villa»ning XIX asrdagi natijasini ortda qoldirdi",
+    "🗣 Alonso «Man Siti» bilan 3:3 haqida: «Chelsi» taslim bo‘lmadi, xarakter ko‘rsatdi, hisobni tenglashtirdi va uch ochko olmoqchi bo‘ldi, ammo ustunlikni saqlab qola olmadi. Durang — adolatli natija»",
+    "👮‍♂️ Palmer va Rojers «Siti» darvozasiga urilgan golni nishonlashda hibsga olinganlarni tasvirlashdi. Avvalroq politsiya «Chelsi» futbolchilarini 12 nafar ayol bilan birga mehmonxonadan chiqarib yuborgandi",
+    "🗣 Mareska «Chelsi» bilan 3:3 haqida: «Barcha mayda tafsilotlar «Siti»ga qarshi ishlamoqda. G‘alaba uchun yetarlicha ish qildik, biroq oldini olishimiz shart bo‘lgan gollarni o‘tkazib yubordik»",
+    "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
+    "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1797108402.4620721,
+  "queue": [
+    {
+      "title": "📊 «Barsa»da La Ligada ketma-ket 52 ta o‘yindan beri durang yo‘q — kuchli 5 liga tarixidagi mutlaq rekord. Kataloniyaliklar «Villa»ning XIX asrdagi natijasini ortda qoldirdi",
+      "short": "«Barsa» kuchli beshlik rekordini yangiladi",
+      "body": "«Barselona» La Ligada ketma-ket 52 ta o‘yindan beri durang o‘ynamayapti va top-5 ligalar tarixida bunday eng uzun seriyaning yagona egasiga aylandi.\n\nKataloniyaliklar bugun «Malaga»ni 6:0 hisobida tor-mor etishdi. «Barselona»ning ichki chempionatdagi so‘nggi durangi 2025 yilning avgustida «Rayo Valekano» bilan bahsda (1:1) kuzatilgan edi.\n\nShu tariqa «Barsa» «Aston Villa»ning 1890-1892 yillarda qayd etgan 51 o‘yindan iborat tarixiy rekordini yangiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/779/0/share/a319c6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467790-u-barsy-52-matcha-la-ligi-bez-nichix-rekord-sredi-top-5-lig-za-vsyu-is.html"
+    },
+    {
+      "title": "🗣 Alonso «Man Siti» bilan 3:3 haqida: «Chelsi» taslim bo‘lmadi, xarakter ko‘rsatdi, hisobni tenglashtirdi va uch ochko olmoqchi bo‘ldi, ammo ustunlikni saqlab qola olmadi. Durang — adolatli natija»",
+      "short": "Alonso «Siti» bilan 3:3 haqida gapirdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 15-turida «Manchester Siti» bilan durangdan (3:3) so‘ng o‘z fikrlari bilan o‘rtoqlashdi:\n\n«Taqassurotlar, albatta, turlicha. Ikkinchi to‘pni o‘tkazib yuborgach, hisobda ustunlikni qaytardik, taslim bo‘lmadik va xarakter ko‘rsatdik. Hisob tenglashgach, har narsa yuz berishi mumkin edi. Menimcha, bir ochko — yetarlicha adolatli natija.\n\n1:2 hisobida ortda qolayotib yana xarakter ko‘rsatdik va 2 ta gol urdik, ammo ustunlikni ushlab qololmadik», — dedi Alonso.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/779/9/share/6f5783_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467799-alonso-o-33-s-man-siti-chelsi-ne-sdalsya-i-proyavil-xarakter-otygralsy.html"
+    },
+    {
+      "title": "👮‍♂️ Palmer va Rojers «Siti» darvozasiga urilgan golni nishonlashda hibsga olinganlarni tasvirlashdi. Avvalroq politsiya «Chelsi» futbolchilarini 12 nafar ayol bilan birga mehmonxonadan chiqarib yuborgandi",
+      "short": "Palmer va Rojers hibsni tasvirlashdi",
+      "body": "Koul Palmer va Morgan Rojers OAVda ularning tungi sarguzashtlari haqida tarqalgan xabarlarga javoban o‘zgacha gol nishonlashni amalga oshirishdi.\n\nAPLning 15-turida «Chelsi» «Man Siti» bilan 3:3 hisobida durang o‘ynadi. Unda har ikki futbolchi bittadan to‘p kiritdi. Rojers o‘z golini nishonlayotganda, futbolchilar qo‘llarini orqaga qilib, go‘yo hibsga olingandek harakat qilishdi.\n\nBir necha kun oldin Palmer va Rojers yana 4 erkak hamda 12 ayol bilan tonggi 5 da mehmonxonaga kirmoqchi bo‘lgani, ammo politsiya ularni haydab chiqargani aytilgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/780/4/share/031319_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467804-palmer-i-rodzhers-izobrazili-arestantov-prazduya-gol-v-vorota-siti-pol.html"
+    },
+    {
+      "title": "🗣 Mareska «Chelsi» bilan 3:3 haqida: «Barcha mayda tafsilotlar «Siti»ga qarshi ishlamoqda. G‘alaba uchun yetarlicha ish qildik, biroq oldini olishimiz shart bo‘lgan gollarni o‘tkazib yubordik»",
+      "short": "Mareska «Chelsi» bilan 3:3 haqida gapirdi",
+      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska APL 15-turida «Chelsi» bilan 3:3 hisobidagi durangdan so‘ng intervyu berdi:\n\n«Bu o‘yin haqida gapirish juda qiyin. G‘alaba qozonish uchun yetarlicha ish qildik deb hisoblayman. Ko‘plab vaziyatlar yaratdik, 3 ta gol urganda odatda bahsda yutasiz. Har bir mayda jihat bizga qarshi ishlamoqda. Yo‘l qo‘ymasligimiz kerak bo‘lgan gollarni o‘tkazib yubordik.\n\nVaziyat albatta o‘zgarishiga ishonaman. Shunday ruhda davom etishimiz kerak», — dedi murabbiy.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/781/0/share/43f9d9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467810-mareska-o-33-s-chelsi-vse-melochi-skladyvayutsya-protiv-siti-my-sdelal.html"
+    },
+    {
+      "title": "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
+      "short": "Kantona kimni tepishini aytdi",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Erik Kantona Isroilning sobiq bosh vaziri Binyamin Netanyaxuni tepishni istashini tan oldi.\n\n1995 yilda fransiyalik forvard reklama shitlari ustidan sakrab o‘tib, «Kristal Pelas» fanatiga zarba bergani uchun 9 oyga diskvalifikatsiya qilingan edi.\n\nO‘sha voqea haqidagi savolga u: «Hozir ham buni yana qilgan bo‘lardim. Yagona afsusim — unga qattiqroq zarba bermaganim», — dedi. Hozir xuddi shunday kimni tepgan bo‘lardingiz degan savolga esa: «Ro‘yxat qisqa emas! Netanyaxuni, ehtimol», — deya javob berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/781/4/share/d00009_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467814-kantona-o-tom-kogo-by-on-pnul-kak-fanata-kristal-palas-netanyaxu-pozha.html"
+    },
+    {
+      "title": "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
+      "short": "Anderson «Chelsi» bilan durang haqida gapirdi",
+      "body": "«Manchester Siti» yarimhimoyachisi Elliot Anderson APL 15-turida «Chelsi» bilan o‘yindagi durang (3:3) haqida fikr bildirdi:\n\n«Biz xafamiz. Jamoa ikkinchi bo‘limni qanday o‘tkazganidan mamnunman, biroq yana birinchi bo‘lib gol o‘tkazib yuborganimiz yomon. Hozir barchasi bizga qarshi ishlamoqda. Lekin vaziyat o‘zgarishi shart.\n\nVAR qarorlari? Bilmadim. Hozir barcha bahsli qarorlar bizning foydamizga chiqarilmayotgandek tuyulmoqda. Ammo bu yerda o‘tirib nolimoqchi emasman», — dedi Anderson.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/782/7/share/da15ea_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467827-anderson-o-33-s-chelsi-oshhushhenie-budto-vse-spornye-resheniya-ne-v-p.html"
+    }
+  ],
+  "gemini_next": 1797113244.6360579,
   "recent_originals": [
-    "«Арсенал» готов арендовать Винисиуса Жуниора с опцией выкупа за 60 миллионов евро",
-    "Рафинья получил высокую оценку британской прессы после победы «Барселоны» над «Манчестер Сити»",
-    "Энцо Кана-Бийик привлёк внимание Маурисио Почеттино в «Манчестер Юнайтед»",
-    "Артета о борьбе Консы и Мбаппе в 3-м голе «Реала»: «В мире найдется лишь один игрок, способный на такое. Нужно отдать должное сопернику и признать его высокое мастерство»",
-    "Жозе Моуринью оставил Винисиуса Жуниора на скамейке и открыл «Арсеналу» путь к громкому трансферу",
-    "Десять футболистов, ради которых всё ещё стоит смотреть Премьер-лигу",
-    "Эпоха Глейзеров может завершиться в 2027 году: Фабрицио Романо раскрыл детали возможной продажи «Манчестер Юнайтед»",
     "Джейми Каррагер обвинил тренера «Арсенала» по стандартам в провале обороны против «Реала»",
     "«Переходи в «Арсенал», Вини!»: Винисиус Жуниор оказался в центре новых трансферных слухов",
     "Орельен Тчуамени не исключил трансфер в «Ливерпуль», несмотря на новый контракт с «Реалом»",
@@ -1051,7 +1093,14 @@
     "Дэниел Старридж объяснил, почему «Челси» может быть доволен ничьей с «Сити»",
     "Майка Ричардс назвал ничью «Манчестер Сити» и «Челси» справедливым результатом",
     "Гол Палмера «Сити» засчитали после долгой проверки ВАР на офсайд",
-    "Колуилл врезался в Мартинеса, вратарь выронил мяч из рук, и тот от головы Ливая закатился в ворота. Гол «Сити» на 84-й проверяли с ВАР на предмет фола и офсайда"
+    "Колуилл врезался в Мартинеса, вратарь выронил мяч из рук, и тот от головы Ливая закатился в ворота. Гол «Сити» на 84-й проверяли с ВАР на предмет фола и офсайда",
+    "«Челси» не побеждает «Ман Сити» с финала ЛЧ 2021-го – 15 матчей подряд",
+    "У «Барсы» 52 матча Ла Лиги без ничьих – рекорд среди топ-5 лиг за всю историю. Каталонцы превзошли результат «Виллы» XIX века",
+    "Алонсо о 3:3 с «Ман Сити»: «Челси» не сдался, проявил характер, отыгрался и хотел взять три очка, но не смог уержать преимущество. Ничья – справедливый результат»",
+    "Палмер и Роджерс изобразили арестованных, праздуя гол в ворота «Сити». Полиция выпроводила игроков «Челси» из отеля вместе с 12 женщинами днями ранее",
+    "Мареска о 3:3 с «Челси»: «Все мелочи складываются против «Сити». Мы сделали достаточно для победы, но пропустили голы, которых должны были избежать»",
+    "Кантона о том, кого бы он пнул, как фаната «Кристал Палас»: «Нетаньяху, пожалуй. Список не короткий»",
+    "Андерсон о 3:3 с «Челси»: «Ощущение, будто все спорные решения не в пользу «Сити», но я не собираюсь ныть. Мы расстроены, ситуация должна измениться»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1228,6 +1277,10 @@
       {
         "short": "«Siti»ning 84-daqiqadagi goli hisoblandi",
         "link": "https://t.me/premliga_uz/698"
+      },
+      {
+        "short": "«Chelsi» «Siti»ni 15 o‘yindan beri yuta olmayapti",
+        "link": "https://t.me/premliga_uz/699"
       }
     ]
   },
