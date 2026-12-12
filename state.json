@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
-      "short": "Kantona kimni tepishini aytdi",
-      "body": "«Manchester Yunayted»ning sobiq hujumchisi Erik Kantona Isroilning sobiq bosh vaziri Binyamin Netanyaxuni tepishni istashini tan oldi.\n\n1995 yilda fransiyalik forvard reklama shitlari ustidan sakrab o‘tib, «Kristal Pelas» fanatiga zarba bergani uchun 9 oyga diskvalifikatsiya qilingan edi.\n\nO‘sha voqea haqidagi savolga u: «Hozir ham buni yana qilgan bo‘lardim. Yagona afsusim — unga qattiqroq zarba bermaganim», — dedi. Hozir xuddi shunday kimni tepgan bo‘lardingiz degan savolga esa: «Ro‘yxat qisqa emas! Netanyaxuni, ehtimol», — deya javob berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/781/4/share/d00009_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467814-kantona-o-tom-kogo-by-on-pnul-kak-fanata-kristal-palas-netanyaxu-pozha.html"
-    },
-    {
       "title": "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
       "short": "Anderson «Chelsi» bilan durang haqida gapirdi",
       "body": "«Manchester Siti» yarimhimoyachisi Elliot Anderson APL 15-turida «Chelsi» bilan o‘yindagi durang (3:3) haqida fikr bildirdi:\n\n«Biz xafamiz. Jamoa ikkinchi bo‘limni qanday o‘tkazganidan mamnunman, biroq yana birinchi bo‘lib gol o‘tkazib yuborganimiz yomon. Hozir barchasi bizga qarshi ishlamoqda. Lekin vaziyat o‘zgarishi shart.\n\nVAR qarorlari? Bilmadim. Hozir barcha bahsli qarorlar bizning foydamizga chiqarilmayotgandek tuyulmoqda. Ammo bu yerda o‘tirib nolimoqchi emasman», — dedi Anderson.",
@@ -1265,6 +1257,10 @@
       {
         "short": "Mareska «Chelsi» bilan 3:3 haqida gapirdi",
         "link": "https://t.me/premliga_uz/703"
+      },
+      {
+        "short": "Kantona kimni tepishini aytdi",
+        "link": "https://t.me/premliga_uz/704"
       }
     ]
   },
