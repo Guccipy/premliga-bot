@@ -303,7 +303,6 @@
       15291
     ],
     "sportsru": [
-      1117457390,
       1117457454,
       1117457464,
       1117457491,
@@ -602,7 +601,8 @@
       1117466471,
       1117466742,
       1117466775,
-      1117466870
+      1117466870,
+      1117467019
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
     "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan",
     "❓ «U yerga umuman nimaga bording?»: Rayt-Fillips Maurisio Pochettinoning «Manchester Yunayted»ni boshqarish qaroridan hayratda",
     "🗣 Emil Xeski «Liverpul»ni «Bavariya»ga rad javobini berishga chaqirdi va Bredli Barkoladan ko‘prog‘ini talab qildi",
@@ -897,12 +896,12 @@
     "🗣 Kantona JCH-2010ni Ispaniya emas, Kataloniya yutgan deb hisoblaydi: «O‘sha jamoa Kroyff falsafasi singdirilgan «Barselona» edi»",
     "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00",
     "⚽️ «Manchester Siti» APL 15-turida «Chelsi» bilan o‘ynaydi. O‘yin boshlanishi — Toshkent vaqti bilan 22:30",
-    "❌ «Valensiya» Elliottning ijarasini bekor qilmoqchi. Xarvida La Liganing 6 o‘yinida samarali harakat yo‘q"
+    "❌ «Valensiya» Elliottning ijarasini bekor qilmoqchi. Xarvida La Liganing 6 o‘yinida samarali harakat yo‘q",
+    "👀 «Yuventus» Delap va Sheshkoni kuzatmoqda, ammo Exatorning o‘sishi sabab yanvarda hujumchi sotib olmasligi mumkin"
   ],
   "queue": [],
-  "gemini_next": 1797072765.9832923,
+  "gemini_next": 1797079046.9755,
   "recent_originals": [
-    "Эдегор о «Реале»: «Матчи против них – особенные. Находиться там в юном возрасте было невероятно ценно, я много научился. Главное – добиться победы после ничьей с «Тоттенхэмом»",
     "«Прекратите лгать 🤥». Мартинес выложил пост BBC c его цитатой, где он называет Бирмингем городом-кладбищем",
     "Нгумоа стал самым молодым игроком «Ливерпуля» с 50 матчами за клуб. 18-летнего вингера хочет подписать «Бавария",
     "«Реал» забил «Арсеналу» два гола за 4 минуты матча на «Эмирейтс»",
@@ -1051,7 +1050,8 @@
     "Кантона считает, что ЧМ-2010 выиграла Каталония, а не Испания: «Та команда была «Барселоной», пропитанной философией Кройффа»",
     "«Ливерпуль» примет «Лидс» в 15-м туре АПЛ. Начало матча – в 18:00",
     "«Манчестер Сити» сыграет с «Челси» в 15-м туре АПЛ. Начало матча – в 20:30",
-    "«Валенсия» хочет расторгнуть аренду Эллиотта. У Харви нет голевых действий в 6 матчах Ла Лиги (Маттео Моретто)"
+    "«Валенсия» хочет расторгнуть аренду Эллиотта. У Харви нет голевых действий в 6 матчах Ла Лиги (Маттео Моретто)",
+    "«Ювентус» следит за Делапом и Шешко, но может не подписать форварда в январе из-за прогресса Эхатора (GdS)"
   ],
   "daily": {
     "2026-12-11": [
@@ -1308,6 +1308,10 @@
       {
         "short": "«Valensiya» Elliott ijarasini bekor qilmoqchi",
         "link": "https://t.me/premliga_uz/659"
+      },
+      {
+        "short": "«Yuventus» Delap va Sheshkoni kuzatmoqda",
+        "link": "https://t.me/premliga_uz/660"
       }
     ]
   },
