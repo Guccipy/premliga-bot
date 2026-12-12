@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mayka Richards «Manchester Siti» va «Chelsi» durangini adolatli natija deb atadi",
-      "short": "Richards «Siti» — «Chelsi» durangi haqida",
-      "body": "«Manchester Siti» sobiq himoyachisi Mayka Richards «shaharliklar» va «Chelsi» o‘rtasidagi sermahsul durang (3:3) borasida fikr bildirdi. Ekspert ikkinchi bo‘lim voqealarga juda boy o‘tganini aytib, durangni maydondagi holatga ko‘ra adolatli natija deb baholadi.\n\nRichardsning so‘zlariga ko‘ra, «Siti» 2:1 hisobida oldinga chiqib olib, ustunlikni boy berganidan qattiq afsuslanadi. Shu bilan birga, u ajoyib bahs o‘tkazgan Elliot Andersonni hamda tanaffusdan keyin maydonga tushib ikki bor to‘p kiritgan Illiman Ndiayening o‘yinini alohida ta'kidladi.",
-      "image": "https://britball.net/_nw/153/99210523.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/majka_richards_nazval_nichju_manchester_siti_i_chelsi_spravedlivym_rezultatom/2026-12-12-15315"
-    },
-    {
       "title": "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
       "short": "Palmerning «Siti»ga goli VARdan o‘tdi",
       "body": "APL 15-turi doirasidagi bahsda Kol Palmerning «Manchester Siti» darvozasiga urgan goli ofsayd bo‘yicha uzoq tekshiruvdan so‘ng inobatga olindi.\n\nPalmer 78-daqiqada londonliklarni hisobda oldinga olib chiqqandi. «Shaharliklar» jarima maydonchasi oldida Estevao yiqilganidan so‘ng to‘p rikoshetlar orqali angliyalik futbolchiga kelib tushdi. Sem Barrott boshchiligidagi hakamlar brigadasi ehtimoliy ofsayd holatini sinchiklab tekshirib, yakunda golni hisobga oldi.",
@@ -1241,6 +1233,10 @@
       {
         "short": "Starrij «Siti» — «Chelsi» bahsi haqida",
         "link": "https://t.me/premliga_uz/695"
+      },
+      {
+        "short": "Richards «Siti» — «Chelsi» durangi haqida",
+        "link": "https://t.me/premliga_uz/696"
       }
     ]
   },
