@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Levi Kolvill: «Biz ushbu o‘yin darajasiga munosib bo‘lishimiz kerak»",
-      "short": "Kolvill Xoland va «Siti»ga qarshi bahs haqida",
-      "body": "«Chelsi» himoyachisi Levi Kolvill «Manchester Siti» forvardi Erling Xolandga qarshi to'qnashuv oldidan fikr bildirdi. U norvegiyalikni to'xtatish uchun butun bahs davomida maksimal konsentratsiyani saqlash lozimligini ta'kidladi: «U bitta imkoniyat olsa ham gol uradi. Biz o'yin darajasiga munosib bo'lishimiz shart».\n\nShuningdek, Kolvill jamoada oilaviy muhit hukm surishini va «Siti» safiga o'tgan sobiq jamoadoshlariga qarshi alohida ishtiyoq bilan to'p surishlarini qayd etdi.\n\nMa'lumot uchun, Xoland APLda «Chelsi»ga qarshi 8 ta o'yinda 4 ta gol va 2 ta assist muallifi bo'lgan hamda londonliklarga biror marta yutqazmagan (5 g'alaba).",
-      "image": "https://britball.net/_nw/153/24966938.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/levi_kolvill_my_dolzhny_sootvetstvovat_urovnju_ehtogo_matcha/2026-12-12-15310"
-    },
-    {
       "title": "🗣 Dominik Soboslai: «Lids» bilan o‘yinda bundan ko‘prog‘iga loyiq edik»",
       "short": "Soboslai «Lids» bilan durang haqida",
       "body": "«Liverpul» yarimhimoyachisi Dominik Soboslai «Lids» bilan o'yindagi nursiz durangdan (0:0) so'ng o'z fikrlari bilan bo'lishdi. Vengriyalik futbolchi jamoa ko'prog'iga loyiq bo'lganini ta'kidladi.\n\n«Vaziyatlar yaratdik, ammo hujumning yakuniy pallasida yaxshiroq harakat qilishimiz lozim edi. O'yin tennisni eslatganda uning ritmiga kirish qiyin, biroq yechim topishimiz kerak edi», — dedi Soboslai Sky Sports nashriga.\n\nShuningdek, yarimhimoyachi har uch kunda o'yin o'tkazish qiyinligini, ammo barcha jamoalar bir xil sharoitda ekanini eslatib, keyingi bahslarga e'tibor qaratish kerakligini qo'shimcha qildi.",
@@ -1233,6 +1225,10 @@
       {
         "short": "APL 15-turidan o'rin olgan 3 uchrashuv natijasi",
         "link": "https://t.me/premliga_uz/687"
+      },
+      {
+        "short": "Kolvill Xoland va «Siti»ga qarshi bahs haqida",
+        "link": "https://t.me/premliga_uz/688"
       }
     ]
   },
