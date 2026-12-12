@@ -303,7 +303,6 @@
       15320
     ],
     "sportsru": [
-      1117458378,
       1117458389,
       1117458421,
       1117458428,
@@ -602,7 +601,8 @@
       1117467810,
       1117467814,
       1117467827,
-      1117467869
+      1117467869,
+      1117467896
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
     "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
     "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
     "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
@@ -897,12 +896,12 @@
     "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
     "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
     "🗣 Eden Azar «Manchester Siti» — «Chelsi» o‘yinidan so‘ng VARni keskin tanqid qildi",
-    "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»"
+    "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»",
+    "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»"
   ],
   "queue": [],
-  "gemini_next": 1797118250.0576682,
+  "gemini_next": 1797123360.1520185,
   "recent_originals": [
-    "Килиан Мбаппе назвал болельщиков «Арсенала» счастливчиками, несмотря на победу «Реала»",
     "Болельщики «Арсенала» требуют убрать Консу из состава и обвиняют Артету в тактическом поражении от Моуринью",
     "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
     "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»",
@@ -1051,7 +1050,8 @@
     "Эден Азар резко раскритиковал VAR после матча «Манчестер Сити» — «Челси»",
     "Энцо Мареска: «Что ещё мы можем сделать, чтобы выигрывать матчи?»",
     "Морган Роджерс: «Это была просто шутка между мной и Коулом»",
-    "Ромео Лавия: «Мы чувствуем себя очень комфортно»"
+    "Ромео Лавия: «Мы чувствуем себя очень комфортно»",
+    "Кантона гордится протестами во Франции: «Трогательно видеть, как молодые люди борются за свое будущее. Это моя Франция, страна Великой французской революции»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1264,6 +1264,10 @@
       {
         "short": "Laviya «Siti» bilan durang haqida gapirdi",
         "link": "https://t.me/premliga_uz/707"
+      },
+      {
+        "short": "Kantona Fransiyadagi noroziliklardan faxrlanadi",
+        "link": "https://t.me/premliga_uz/708"
       }
     ]
   },
