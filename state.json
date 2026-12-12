@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      14994,
-      14995,
-      14996,
-      14997,
       14998,
       15000,
       15001,
@@ -300,13 +296,13 @@
       15308,
       15309,
       15310,
-      15311
+      15311,
+      15313,
+      15312,
+      15314,
+      15315
     ],
     "sportsru": [
-      1117457799,
-      1117457912,
-      1117457941,
-      1117457948,
       1117458066,
       1117458104,
       1117458159,
@@ -602,7 +598,11 @@
       1117467675,
       1117467711,
       1117467722,
-      1117467742
+      1117467742,
+      1117467754,
+      1117467765,
+      1117467752,
+      1117467764
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
-    "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi",
-    "🔮 Alan Shirer «Chelsi»ning mag‘lubiyati va «Manchester Yunayted»ning yangi omadsizligini bashorat qildi",
-    "🗣 Emiliano Martines Lionel Messining «Chelsi»ga bo‘lgan o‘zgacha munosabatini oshkor qildi",
-    "🗣 Ruud Gullit Alan Shirerning rafiqasi nega uni kechirmaganini aytib berdi",
     "📋 APLning o‘z faoliyatini qutqarish vaqti kelgan besh unutilgan yulduzi",
     "🃏 Maurisio Pochettino «MYu»ning Niko Pas uchun kurashdagi ko‘ziri bo‘lishi mumkin",
     "🗣 Erik Kantona: «Hozir hujumchilar mavsumda 40-60 tadan gol urmoqda, ammo himoyachilarga hech narsa qilish mumkin emas. Qo‘llarni orqaga qilib yugurib ko‘rganmisiz? Hozir Vinni Jonsdek futbolchilar yo‘q»",
@@ -897,16 +892,49 @@
     "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
     "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
     "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
-    "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi"
+    "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi",
+    "🗣 Gabriel Gudmundsson: «Enfild»da bir ochko olganimizdan mamnunmiz»",
+    "🗣 Deniel Starrij «Chelsi» nega «Siti» bilan durangdan mamnun bo‘lishi mumkinligini tushuntirdi",
+    "🗣 Mayka Richards «Manchester Siti» va «Chelsi» durangini adolatli natija deb atadi",
+    "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
+    "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi"
   ],
-  "queue": [],
-  "gemini_next": 1797105706.042596,
+  "queue": [
+    {
+      "title": "🗣 Deniel Starrij «Chelsi» nega «Siti» bilan durangdan mamnun bo‘lishi mumkinligini tushuntirdi",
+      "short": "Starrij «Siti» — «Chelsi» bahsi haqida",
+      "body": "«Liverpul» va Angliya terma jamoasi sobiq forvardi Deniel Starrij APL 15-turida «Manchester Siti» va «Chelsi» o‘rtasidagi durang (3:3) haqida fikr bildirdi. Ekspertning fikricha, «Siti» ochko yo‘qotganidan xafa bo‘ladi, «Chelsi» esa so‘nggi daqiqalardagi xatoga qaramay, o‘z o‘yinidan qoniqish hosil qilishi mumkin.\n\nStarrij «Chelsi» bir necha bor o‘yinga qaytib, xarakter ko‘rsatganini qayd etdi. Shuningdek, u maydon tashqarisidagi shov-shuvlarga qaramay yaxshi o‘yin ko‘rsatgan Kol Palmer va Morgan Rojersni alohida maqtab, jamoa o‘yin sifatidan mamnun bo‘lishi kerakligini aytdi.",
+      "image": "https://britball.net/_nw/153/95864169.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dehniel_starridzh_objasnil_pochemu_chelsi_mozhet_byt_dovolen_nichej_s_siti/2026-12-12-15314"
+    },
+    {
+      "title": "🗣 Mayka Richards «Manchester Siti» va «Chelsi» durangini adolatli natija deb atadi",
+      "short": "Richards «Siti» — «Chelsi» durangi haqida",
+      "body": "«Manchester Siti» sobiq himoyachisi Mayka Richards «shaharliklar» va «Chelsi» o‘rtasidagi sermahsul durang (3:3) borasida fikr bildirdi. Ekspert ikkinchi bo‘lim voqealarga juda boy o‘tganini aytib, durangni maydondagi holatga ko‘ra adolatli natija deb baholadi.\n\nRichardsning so‘zlariga ko‘ra, «Siti» 2:1 hisobida oldinga chiqib olib, ustunlikni boy berganidan qattiq afsuslanadi. Shu bilan birga, u ajoyib bahs o‘tkazgan Elliot Andersonni hamda tanaffusdan keyin maydonga tushib ikki bor to‘p kiritgan Illiman Ndiayening o‘yinini alohida ta'kidladi.",
+      "image": "https://britball.net/_nw/153/99210523.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/majka_richards_nazval_nichju_manchester_siti_i_chelsi_spravedlivym_rezultatom/2026-12-12-15315"
+    },
+    {
+      "title": "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
+      "short": "Palmerning «Siti»ga goli VARdan o‘tdi",
+      "body": "APL 15-turi doirasidagi bahsda Kol Palmerning «Manchester Siti» darvozasiga urgan goli ofsayd bo‘yicha uzoq tekshiruvdan so‘ng inobatga olindi.\n\nPalmer 78-daqiqada londonliklarni hisobda oldinga olib chiqqandi. «Shaharliklar» jarima maydonchasi oldida Estevao yiqilganidan so‘ng to‘p rikoshetlar orqali angliyalik futbolchiga kelib tushdi. Sem Barrott boshchiligidagi hakamlar brigadasi ehtimoliy ofsayd holatini sinchiklab tekshirib, yakunda golni hisobga oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/775/2/share/64e789_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467752-gol-palmera-siti-zaschitali-posle-proverki-var-na-ofsajd.html"
+    },
+    {
+      "title": "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
+      "short": "«Siti»ning 84-daqiqadagi goli hisoblandi",
+      "body": "«Manchester Siti» va «Chelsi» o‘rtasidagi APL 15-tur uchrashuvining 84-daqiqasida mezbonlar hisobni tenglashtirdi (3:3). Bu vaziyat londonliklar darvozaboni Emiliano Martines va himoyachi Livay Kolvillning o‘zaro to‘qnashuvi oqibatida ro‘y berdi.\n\nArgentinalik darvozabon qanotdan uzatilgan to‘pni ushlab olganida, unga Kolvill kelib urildi. To‘qnashuv tufayli Emiliano to‘pni qo‘lidan chiqarib yubordi va u Livayning boshiga tegib to‘rga kirdi. VAR hakamlari fol hamda ofsayd ehtimolini uzoq o‘rganib chiqqach, bosh hakam Sem Barrott golni inobatga oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/776/4/share/a8a892_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467764-martines-vyronil-myach-iz-ruk-vrezavshis-v-koluilla-i-propustil-ot-sit.html"
+    }
+  ],
+  "gemini_next": 1797108402.4620721,
   "recent_originals": [
-    "Артета про 2:4: «Не хочу умалять заслуг «Реала», но «Арсенал» сам внес немалый вклад в такой результат. Забей Тимбер и сделай 3:4, кто знает, что мы бы обсуждали»",
-    "Килиан Мбаппе: «Бывало, я играл как дерьмо. Но проблема возникает, когда переходят на личности. Понятно, что от особенного футболиста ждут большего – и я способен на особенные вещи»",
-    "Моуринью о Мбаппе: «Конса – не медленный футболист, но Килиан заставил его выглядеть именно так. Мы знали, как попытаться воспользоваться особенностями ДНК «Арсенала»",
-    "Андони Ираола похвалил Флориана Вирца и Брэдли Барколя после поражения от «Порту»",
-    "«Манчестер Сити» оспорит выводы комиссии из-за ошибки в договоре Aabar",
     "«Арсенал» готов арендовать Винисиуса Жуниора с опцией выкупа за 60 миллионов евро",
     "Рафинья получил высокую оценку британской прессы после победы «Барселоны» над «Манчестер Сити»",
     "Энцо Кана-Бийик привлёк внимание Маурисио Почеттино в «Манчестер Юнайтед»",
@@ -1051,7 +1079,12 @@
     "Ираола о 0:0 с «Лидсом»: «Ливерпуль» должен был выигрывать и сегодня, и у «Порту», но все решает реализация. Когда у тебя есть такие моменты, нужно забивать»",
     "У Холанда 25 голов в 27 матчах сезона за клуб и сборную. Форвард «Ман Сити» забил «Челси»",
     "Холанд – первый игрок, забивший 125 голов в АПЛ меньше чем за 150 игр. Форварду «Ман Сити» понадобилось 147 матчей",
-    "Ндиай забил первый гол за «Сити» – «Челси» в пустые ворота. Вингера купили за 60+5 млн фунтов"
+    "Ндиай забил первый гол за «Сити» – «Челси» в пустые ворота. Вингера купили за 60+5 млн фунтов",
+    "Габриэль Гудмундссон: «На «Энфилде» мы довольны одним очком»",
+    "Дэниел Старридж объяснил, почему «Челси» может быть доволен ничьей с «Сити»",
+    "Майка Ричардс назвал ничью «Манчестер Сити» и «Челси» справедливым результатом",
+    "Гол Палмера «Сити» засчитали после долгой проверки ВАР на офсайд",
+    "Колуилл врезался в Мартинеса, вратарь выронил мяч из рук, и тот от головы Ливая закатился в ворота. Гол «Сити» на 84-й проверяли с ВАР на предмет фола и офсайда"
   ],
   "daily": {
     "2026-12-12": [
@@ -1208,6 +1241,10 @@
       {
         "short": "Ndiay «Manchester Siti» safida ilk golini urdi",
         "link": "https://t.me/premliga_uz/693"
+      },
+      {
+        "short": "Gudmundsson «Liverpul» bilan durang haqida",
+        "link": "https://t.me/premliga_uz/694"
       }
     ]
   },
