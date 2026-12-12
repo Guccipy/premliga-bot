@@ -899,16 +899,7 @@
     "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
     "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
-      "short": "Anderson «Chelsi» bilan durang haqida gapirdi",
-      "body": "«Manchester Siti» yarimhimoyachisi Elliot Anderson APL 15-turida «Chelsi» bilan o‘yindagi durang (3:3) haqida fikr bildirdi:\n\n«Biz xafamiz. Jamoa ikkinchi bo‘limni qanday o‘tkazganidan mamnunman, biroq yana birinchi bo‘lib gol o‘tkazib yuborganimiz yomon. Hozir barchasi bizga qarshi ishlamoqda. Lekin vaziyat o‘zgarishi shart.\n\nVAR qarorlari? Bilmadim. Hozir barcha bahsli qarorlar bizning foydamizga chiqarilmayotgandek tuyulmoqda. Ammo bu yerda o‘tirib nolimoqchi emasman», — dedi Anderson.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/782/7/share/da15ea_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467827-anderson-o-33-s-chelsi-oshhushhenie-budto-vse-spornye-resheniya-ne-v-p.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797113244.6360579,
   "recent_originals": [
     "Джейми Каррагер обвинил тренера «Арсенала» по стандартам в провале обороны против «Реала»",
@@ -1261,6 +1252,10 @@
       {
         "short": "Kantona kimni tepishini aytdi",
         "link": "https://t.me/premliga_uz/704"
+      },
+      {
+        "short": "Anderson «Chelsi» bilan durang haqida gapirdi",
+        "link": "https://t.me/premliga_uz/705"
       }
     ]
   },
