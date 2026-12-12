@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
-      "short": "Iraola «Lids» bilan durang sabablarini aytdi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 15-turida «Lids» bilan kechgan bahsni (0:0) sarhisob qildi. Murabbiy jamoa yana imkoniyatlardan foydalana olmaganini ta'kidladi:\n\n«Raqib darvozaboni bir nechta ajoyib seyvlar qildi. Birga-bir vaziyatlardan foydalana olmadik. «Portu» bilan ham, bugun ham yutishimiz shart edi. Ammo futbolda hammasini realizatsiya hal qiladi».\n\nIraola diskvalifikatsiya sabab Barkolya va Mak Allisterning yo'qligi sezilganini aytib, Virjil van Deykning qachon safga qaytishi hozircha noma'lum ekanligini qo'shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/767/5/share/1e2bf3_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467675-iraola-o-00-s-lidsom-liverpul-dolzhen-byl-vyigryvat-i-segodnya-i-u-por.html"
-    },
-    {
       "title": "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
       "short": "Xoland mavsumdagi 25-golini urdi",
       "body": "«Manchester Siti» hujumchisi Erling Xoland joriy mavsumdagi o'zining 25-golini kiritdi.\n\nNorvegiyalik futbolchi APL 15-turidan o'rin olgan «Chelsi»ga qarshi bahsning 52-daqiqasida hisobni tenglashtirdi (1:1). Bu Xolandning ketma-ket gol urgan 5-o'yini bo'ldi — u bundan oldin «Arsenal», «Lids», «Brentford» va «Barselona» darvozalarini ham ishg'ol qilgan edi.\n\nErling joriy mavsumda klub miqyosida 21 o'yinda 19 ta, Norvegiya terma jamoasida esa 6 ta o'yinda 6 ta to'p kiritishga muvaffaq bo'ldi.",
@@ -1225,6 +1217,10 @@
       {
         "short": "Soboslai «Lids» bilan durang haqida",
         "link": "https://t.me/premliga_uz/689"
+      },
+      {
+        "short": "Iraola «Lids» bilan durang sabablarini aytdi",
+        "link": "https://t.me/premliga_uz/690"
       }
     ]
   },
