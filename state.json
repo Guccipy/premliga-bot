@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Dominik Soboslai: «Lids» bilan o‘yinda bundan ko‘prog‘iga loyiq edik»",
-      "short": "Soboslai «Lids» bilan durang haqida",
-      "body": "«Liverpul» yarimhimoyachisi Dominik Soboslai «Lids» bilan o'yindagi nursiz durangdan (0:0) so'ng o'z fikrlari bilan bo'lishdi. Vengriyalik futbolchi jamoa ko'prog'iga loyiq bo'lganini ta'kidladi.\n\n«Vaziyatlar yaratdik, ammo hujumning yakuniy pallasida yaxshiroq harakat qilishimiz lozim edi. O'yin tennisni eslatganda uning ritmiga kirish qiyin, biroq yechim topishimiz kerak edi», — dedi Soboslai Sky Sports nashriga.\n\nShuningdek, yarimhimoyachi har uch kunda o'yin o'tkazish qiyinligini, ammo barcha jamoalar bir xil sharoitda ekanini eslatib, keyingi bahslarga e'tibor qaratish kerakligini qo'shimcha qildi.",
-      "image": "https://britball.net/_nw/153/86976589.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dominik_soboslai_my_zasluzhivali_bolshego_v_matche_s_lidsom/2026-12-12-15311"
-    },
-    {
       "title": "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
       "short": "Iraola «Lids» bilan durang sabablarini aytdi",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 15-turida «Lids» bilan kechgan bahsni (0:0) sarhisob qildi. Murabbiy jamoa yana imkoniyatlardan foydalana olmaganini ta'kidladi:\n\n«Raqib darvozaboni bir nechta ajoyib seyvlar qildi. Birga-bir vaziyatlardan foydalana olmadik. «Portu» bilan ham, bugun ham yutishimiz shart edi. Ammo futbolda hammasini realizatsiya hal qiladi».\n\nIraola diskvalifikatsiya sabab Barkolya va Mak Allisterning yo'qligi sezilganini aytib, Virjil van Deykning qachon safga qaytishi hozircha noma'lum ekanligini qo'shimcha qildi.",
@@ -1229,6 +1221,10 @@
       {
         "short": "Kolvill Xoland va «Siti»ga qarshi bahs haqida",
         "link": "https://t.me/premliga_uz/688"
+      },
+      {
+        "short": "Soboslai «Lids» bilan durang haqida",
+        "link": "https://t.me/premliga_uz/689"
       }
     ]
   },
