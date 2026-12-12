@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      14992,
-      15009,
-      15010,
       15011,
       15012,
       15014,
@@ -300,10 +297,12 @@
       15301,
       15302,
       15303,
-      15304
+      15304,
+      15305,
+      15306,
+      15307
     ],
     "sportsru": [
-      1117457547,
       1117457561,
       1117457611,
       1117457655,
@@ -602,7 +601,8 @@
       1117467175,
       1117467225,
       1117467307,
-      1117467356
+      1117467356,
+      1117467419
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kantona «MYu» haqida: «Fergyuson 26 yil davomida qurgan narsa bor-yo‘g‘i bir necha yilda vayron qilindi. Muammo murabbiy yoki futbolchilarda emas, yuqoridan kelayotgan konseptsiyada»",
-    "🗣 Nevill «Man Siti»dan 4-5 mavsum davomida 25-30 ochkodan olib tashlash kerak deb hisoblaydi: «Shunda ular yevrokuboklarga chiqa olmaydi. Agar ularning ligasi tushirilib, darhol qaytib kelishsa, bu noto‘g‘ri bo‘ladi»",
-    "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda",
-    "👔 Kristofer Vivell «Manchester Yunayted» sport direktori bo‘lishi dargumon",
     "🎯 «Chelsi» Antonio Nusaga qiziqishni qayta tikladi, u uchun 85 million funtgacha talab qilinmoqda",
     "✍️ Entso Fernandes «Chelsi» bilan yangi shartnomani og‘zaki kelishib olgan, ammo «Man Siti»ga o‘tish uchun fikridan qaytgan",
     "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
@@ -897,15 +893,40 @@
     "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
     "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
     "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda",
-    "👔 Pochettino «MYu»ga sport direktori tanlashda yordam berishga tayyor. Murabbiy Mitchell nomzodini yoqlamoqda"
+    "👔 Pochettino «MYu»ga sport direktori tanlashda yordam berishga tayyor. Murabbiy Mitchell nomzodini yoqlamoqda",
+    "👀 Dayo Upamekano Ispaniya va Angliya klublari e'tiborini tortdi",
+    "📋 «Liverpul» — «Lids» va APLning yana ikki uchrashuvi uchun boshlang‘ich tarkiblar",
+    "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
+    "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797093458.5938466,
+  "queue": [
+    {
+      "title": "📋 «Liverpul» — «Lids» va APLning yana ikki uchrashuvi uchun boshlang‘ich tarkiblar",
+      "short": "«Liverpul» — «Lids» o‘yini tarkiblari ma'lum",
+      "body": "APLning 15-turidan o‘rin olgan «Ipsvich» — «Nyukasl», «Liverpul» — «Lids» va «Fulxem» — «Brentford» bahslari Toshkent vaqti bilan 20:00 da boshlanadi.\n\n«Liverpul» tarkibi: Alisson, Jake, Munyos, Nyoni, Arauxo, Virts, Gakpo, Gomes, Isak, Kerkez, Soboslai.\n\n«Lids» tarkibi: Trafford, Muxaremovich, Ampadu, Gudmundsson, Bogl, Jastin, Kalvert-Lyuin, Longstaff, Tanaka, Uilson, Elvedi.\n\n«Nyukasl» safida Gornichek, Xoll, Byorn, Joelinton, Merfi kabi futbolchilar ilk daqiqalardan tushadi. Jamoalar o‘yinga to‘liq tayyor.",
+      "image": "https://britball.net/_nw/153/25781567.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/startovye_sostavy_na_matchi_liverpul_lids_i_eshhjo_dve_vstrechi_apl/2026-12-12-15306"
+    },
+    {
+      "title": "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
+      "short": "«Man Siti» — «Chelsi» bahsi tarkiblari ma'lum",
+      "body": "«Manchester Siti» va «Chelsi» APLning markaziy bellashuvi oldidan boshlang‘ich tarkiblarni e'lon qildi. «Etixad»dagi uchrashuv Toshkent vaqti bilan 22:30 da start oladi.\n\n«Chelsi» tarkibi: Martines, Palestra, Achimpong, Kolvill, Chavarriya, Laviya, Kaysedo (sardor), Palmer, Rojers, Netu, Emega.\n\n«Manchester Siti» tarkibi: Donnarumma, Xusanov, Diash, Gexi, Gvardiol, Buaddi, Anderson, Fernandes, Semenyo, Doku, Xoland.\n\nKoul Palmer va Morgan Rojers sobiq klublariga qarshi asosiy tarkibda maydonga tushadi.",
+      "image": "https://britball.net/_nw/153/17322307.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/stali_izvestny_sostavy_chelsi_i_manchester_siti_na_centralnyj_match_tura/2026-12-12-15307"
+    },
+    {
+      "title": "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda",
+      "short": "«Liverpul» va «Tottenxem» de Vinterga qiziqmoqda",
+      "body": "«Milan» himoyachisi Koni de Vinter APL klublari e'tiboriga tushdi.\n\nNieuwsblad nashri xabariga ko‘ra, «Liverpul» va «Tottenxem» belgiyalik futbolchining vakillari bilan aloqaga chiqqan. Ingliz jamoalari 23 yoshli futbolchini yanvardoq o‘z safiga qo‘shib olish niyatida, biroq muzokaralar hozircha dastlabki bosqichda. Shuningdek, de Vinterga boshqa klublar ham qiziqish bildirmoqda.\n\n«Rossoneri» himoyachining transferi uchun taxminan 40 million yevro talab qilishi kutilmoqda. De Vinter joriy A Seriya mavsumida 14 ta o‘yinda maydonga tushdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/741/9/share/e1ed5d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467419-liverpulyu-i-tottenxemu-interesen-de-vinter-milan-xochet-40-mln-evro-z.html"
+    }
+  ],
+  "gemini_next": 1797098218.6939752,
   "recent_originals": [
-    "6 матчей без побед – худшая серия «Арсенала» с 2019-го. При Артете такое впервые",
-    "Дуайт Йорк объяснил почему протесты болельщиков могли пойти на пользу «Манчестер Юнайтед»",
-    "Моуринью о 4:2 с «Арсеналом»: «Невероятный матч, не могу сказать ничего негативного о своих игроках, я очень доволен. «Реал» впервые не будет играть в плей-офф и может стать 1-м»",
-    "Беллингем после 4:2 с «Арсеналом»: «Штрафные Райса стояли перед глазами всю неделю – хотелось победить, чтобы отомстить, в том числе. «Реалу» есть что доказывать»",
     "Ираола о поражении от «Порту»: «Ливерпуль» был очень хорош 80 минут, контролировал игру. Даже 1:1 было бы несправедливо, а уж 1:2 – тем более»",
     "Артера про 2:4 с «Реалом»: «Я разочарован и результатом, и тем, как «Арсенал» отдал игру, и тем, как пропускал. Из-за наших ошибок задача стала слишком сложной»",
     "Фарьоли о победе над «Ливерпулем»: «При счете 1:1 игроки «Порту» в один голос сказали: «Мы выиграем этот матч». Не думаю, что такой результат – случайность»",
@@ -1051,7 +1072,11 @@
     "«Манчестер Юнайтед», «Тоттенхэм» и «Ньюкасл» следят за форвардом «Хоффенхайма»",
     "«Челси» досрочно вернет Гарначо из аренды в «Астон Вилле». Алехандро не входит в планы Эмери и Алонсо, ему будут искать новый клуб зимой (Фабрицио Романо)",
     "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)",
-    "Почеттино готов помочь «МЮ» с выбором спортивного директора. Тренер выступает за назначение Митчелла"
+    "Почеттино готов помочь «МЮ» с выбором спортивного директора. Тренер выступает за назначение Митчелла",
+    "Дайо Упамекано заинтересовал клубы из Испании и Англии",
+    "Стартовые составы на матчи «Ливерпуль» — «Лидс» и ещё две встречи АПЛ",
+    "Стали известны составы «Челси» и «Манчестер Сити» на центральный матч тура",
+    "«Ливерпулю» и «Тоттенхэму» интересен де Винтер. «Милан» хочет 40 млн евро за защитника (Nieuwsblad)"
   ],
   "daily": {
     "2026-12-11": [
@@ -1376,6 +1401,10 @@
       {
         "short": "Pochettino yangi sport direktori tanlashda yordam…",
         "link": "https://t.me/premliga_uz/676"
+      },
+      {
+        "short": "Upamekanoga Ispaniya va Angliyadan qiziqish bor",
+        "link": "https://t.me/premliga_uz/677"
       }
     ]
   },
