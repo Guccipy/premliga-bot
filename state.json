@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Jeymi Karrager Enso Mareskani hatto klub quyi ligaga tushirilsa ham «Manchester Siti»da qolishga chaqirdi",
-      "short": "Karrager Mareskani «Siti»da qolishga chaqirdi",
-      "body": "«Liverpul»ning sobiq himoyachisi Jeymi Karrager Enso Mareska moliyaviy qoidabuzarliklar sabab «Manchester Siti» quyi ligaga tushirib yuborilgan taqdirda ham klubda qolishi kerak, deb hisoblaydi. \n\nThe Telegraph nashridagi ruknida Karrager italiyalik mutaxassis ketmasdan, jamoani qayta qurishda bosh qahramonga aylanishi va sadoqat ko‘rsatishi mumkinligini ta'kidladi.\n\nMustaqil komissiya «Manchester Siti»ni moliyaviy qoidalarni buzishda aybdor deb topgan, biroq klub apellyatsiya bergan va yakuniy jazo hali noma'lum. Mareskaning o‘zi esa rahbariyat bilan munosabatlarida hech narsa o‘zgarmaganini bildirgan.",
-      "image": "https://britball.net/_nw/153/31722851.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dzhejmi_karrager_prizval_ehnco_maresku_ostatsja_v_manchester_siti_dazhe_pri_vylete_kluba/2026-12-12-15301"
-    },
-    {
       "title": "⚠️ Emmanuel Emega «Chelsi»da Romelu Lukakuning murakkab yo‘lini takrorlashi mumkin",
       "short": "Lebof Emeganing «Chelsi»dagi holatidan xavotirda",
       "body": "«Chelsi»ning sobiq himoyachisi Frank Lebof Emmanuel Emega London klubiga o‘tishga shoshilgan bo‘lishi mumkinligini aytib, unga «Strasbur»da uzoqroq qolish foydaliroq bo‘lardi deb hisoblaydi.\n\nEmega «Chelsi» safida 4 ta gol urgan bo‘lsa-da, jarohatdan forig‘ bo‘layotgan Joan Pedroning qaytishi niderlandiyalik forvardning o‘yin vaqtini qisqartirishi mumkin. Lebof forvardga yanvarda ijaraga ketish variantini ham inkor etmadi.\n\nMutaxassis yuqori raqobat fonida Romelu Lukakuning London klubidagi murakkab tajribasini eslatib, hujumchi kelajagi Pedroning qaytishidan so‘ng oydinlashishini bildirdi.",
@@ -1397,6 +1389,10 @@
       {
         "short": "MYu fitnes-trenerlari ketishi mumkin",
         "link": "https://t.me/premliga_uz/669"
+      },
+      {
+        "short": "Karrager Mareskani «Siti»da qolishga chaqirdi",
+        "link": "https://t.me/premliga_uz/670"
       }
     ]
   },
