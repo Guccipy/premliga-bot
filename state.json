@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      14982,
-      14983,
-      14984,
-      14985,
-      14986,
-      14987,
-      14988,
       14999,
       15003,
       15006,
@@ -300,10 +293,16 @@
       15288,
       15289,
       15290,
-      15291
+      15291,
+      15292,
+      15293,
+      15294,
+      15295,
+      15296,
+      15297,
+      15298
     ],
     "sportsru": [
-      1117457454,
       1117457464,
       1117457491,
       1117457519,
@@ -602,7 +601,8 @@
       1117466742,
       1117466775,
       1117466870,
-      1117467019
+      1117467019,
+      1117467073
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan",
-    "❓ «U yerga umuman nimaga bording?»: Rayt-Fillips Maurisio Pochettinoning «Manchester Yunayted»ni boshqarish qaroridan hayratda",
-    "🗣 Emil Xeski «Liverpul»ni «Bavariya»ga rad javobini berishga chaqirdi va Bredli Barkoladan ko‘prog‘ini talab qildi",
-    "📉 Stiv Makmanaman Andoni Iraolaning almashtirishlari «Portu» bilan o‘yinda «Liverpul»ni qanday kuchsizlantirganini tushuntirdi",
-    "🎯 «Men uni darhol sotib olgan bo‘lardim»: Sobiq futbolchi «Chelsi» uchun ideal hujumchini aytdi",
-    "🗣 Arshavin Bekxem bilan solishtirish haqida: «Men uchun u futbolchidan ko‘ra ko‘proq media shaxs»",
-    "⚽️ 25 o‘yinda 22 ta gol: APLning to‘rtta klubi Dion Drena Belyoga qiziqmoqda",
-    "🎯 Andoni Iraola «Liverpul»da ispaniyalik iqtidor Alberto Moleyroni ko‘rmoqchi",
     "✈️ 15 minggacha «Sanderlend» fanatlari «Nyukasl» ishqibozlariga alam qildirish uchun Milanga yo‘l oldi",
     "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
     "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
@@ -897,19 +889,76 @@
     "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00",
     "⚽️ «Manchester Siti» APL 15-turida «Chelsi» bilan o‘ynaydi. O‘yin boshlanishi — Toshkent vaqti bilan 22:30",
     "❌ «Valensiya» Elliottning ijarasini bekor qilmoqchi. Xarvida La Liganing 6 o‘yinida samarali harakat yo‘q",
-    "👀 «Yuventus» Delap va Sheshkoni kuzatmoqda, ammo Exatorning o‘sishi sabab yanvarda hujumchi sotib olmasligi mumkin"
+    "👀 «Yuventus» Delap va Sheshkoni kuzatmoqda, ammo Exatorning o‘sishi sabab yanvarda hujumchi sotib olmasligi mumkin",
+    "🗣 Jeremi Jake: «Liverpul» APL chempionligi uchun kurashga ishonishda davom etmoqda»",
+    "💰 Jarell Kuansa «Liverpul»ga 60 million yevroga tushishi mumkin",
+    "🗣 Entso Fernandes Enso Mareska «Chelsi»da uning o'yinini qanday o'zgartirganini aytib berdi",
+    "👀 Jeyson Uilkoks Maykl Kerrik Andrey Santosning salohiyatini ochib bera olmagan deb hisoblaydi",
+    "🗣 Emiliano Martines: «Men «Chelsi»ga sovrinlar yutish uchun kelganman»",
+    "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
+    "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
+    "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»"
   ],
-  "queue": [],
-  "gemini_next": 1797079046.9755,
+  "queue": [
+    {
+      "title": "💰 Jarell Kuansa «Liverpul»ga 60 million yevroga tushishi mumkin",
+      "short": "Kuansa «Liverpul»ga 60 mln yevroga tushishi mumkin",
+      "body": "«Liverpul» ayni paytda Leverkuzenning «Bayer» klubida to'p surayotgan markaziy himoyachi Jarell Kuansani ortga qaytarish variantini ko'rib chiqishi mumkin. Angliyalik futbolchining Germaniyadagi muvaffaqiyatli o'yinlari sobiq klubi e'tiborini tortdi.\n\nKicker ma'lumotiga ko'ra, mersisaydliklar 2025 yil yozida futbolchini 35 mln yevroga sotishda qayta sotib olish bandini kiritgan. OAVda turli summalar keltirilmoqda: 80 mln yevrolik band ertaroq muddatga tegishli, 2027 yilga mo'ljallangan opsiya esa taxminan 60 mln yevroni tashkil etadi.\n\nVan Deyk va Gomesning shartnomasi yakunlanayotgani bois, Kuansa himoyani kuchaytirish nomzodlaridan biridir.",
+      "image": "https://britball.net/_nw/152/00831785.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzharell_kuansa_mozhet_obojtis_liverpulju_v_60_millionov/2026-12-12-15293"
+    },
+    {
+      "title": "🗣 Entso Fernandes Enso Mareska «Chelsi»da uning o'yinini qanday o'zgartirganini aytib berdi",
+      "short": "Fernandes Mareska o'yinini qanday o'zgartirganini aytdi",
+      "body": "«Manchester Siti» yarimhimoyachisi Entso Fernandes «Chelsi»da birga ishlagan paytlarida Enso Mareskaning unga ko'rsatgan ta'sirini e'tirof etdi. Argentinalikning so'zlariga ko'ra, italiyalik mutaxassis uning maydondagi pozitsiyasini o'zgartirib, hujumlarda ko'proq ishtirok etishiga turtki bergan.\n\nFernandes bu haqda sobiq jamoasiga qarshi uchrashuv arafasida Sky Sports'ga bergan intervyusida so'zlab berdi. Mareska qo'l ostida u ko'proq hujumkor rol oldi va yangi vazifalarga moslashib, gollar hamda uzatmalarda faolroq qatnasha boshladi.\n\nEndilikda «Manchester Siti» sharafini himoya qilayotgan futbolchi tez orada o'zining sobiq jamoasiga qarshi maydonga tushadi.",
+      "image": "https://britball.net/_nw/152/65188779.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_fernandes_rasskazal_kak_ehnco_mareska_izmenil_ego_igru_v_chelsi/2026-12-12-15294"
+    },
+    {
+      "title": "👀 Jeyson Uilkoks Maykl Kerrik Andrey Santosning salohiyatini ochib bera olmagan deb hisoblaydi",
+      "short": "Uilkoks Kerrik Santosni ochib bera olmagan deb hisoblaydi",
+      "body": "«Manchester Yunayted» sport direktori Jeyson Uilkoks The Sun xabariga ko'ra, sobiq bosh murabbiy Maykl Kerrikning yarimhimoyachi Andrey Santosdan foydalanish usulidan norozi bo'lgan.\n\nNashr ma'lumotlariga ko'ra, Uilkoks braziliyalik futbolchiga mos rol berilmaganidan xafa bo'lgan. Kerrik qo'l ostida 22 yoshli futbolchi 15 o'yindan faqat 7 tasida asosiy tarkibda tushgan va ko'pincha Tilemans bilan maydon chuqurligida to'p surgan. Bu esa uning ustun jihatlarini to'liq ochishga to'sqinlik qilgan.\n\n«Koventri Siti» va «RB Leyptsig»ga qarshi bahslarda esa Santos to'liq 90 daqiqadan o'ynab, asosiy tarkibdagi o'rnini mustahkamlash imkoniga ega bo'ldi.",
+      "image": "https://britball.net/_nw/152/80418756.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhejson_uilkoks_schitaet_chto_majkl_karrik_ne_raskryl_potencial_andreja_santosa/2026-12-12-15295"
+    },
+    {
+      "title": "🗣 Emiliano Martines: «Men «Chelsi»ga sovrinlar yutish uchun kelganman»",
+      "short": "Martines «Chelsi»ga sovrin yutish uchun kelganini aytdi",
+      "body": "«Chelsi» darvozaboni Emiliano Martines jamoani APLning kuchli beshligidan mustahkam joy olishga chaqirdi va Londonga sovrinlar yutish maqsadida kelganini ta'kidladi.\n\nESPN bilan intervyuda argentinalik posbon shunday dedi: «Chelsi» har doim eng kuchli turnirlarda ishtirok etishi shart. Kuchli beshlikka kirish — majburiyatimiz. Ammo men bu yerga sovrinlar yutish uchun kelganman va maqsadimga yetmaguncha to'xtamayman».\n\nMartines jamoaning potensialini yuqori baholab, «Liverpul» ustidan qozonilgan 3:0 hisobidagi g'alabani misol qildi, shuningdek, safar o'yinlaridagi natijalarni yaxshilash zarurligini bildirdi.",
+      "image": "https://britball.net/_nw/152/27210216.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmiliano_martines_ja_prishjol_v_chelsi_chtoby_vyigryvat_tituly/2026-12-12-15296"
+    },
+    {
+      "title": "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
+      "short": "Edegor farzandi tug'ilgach o'zgargani haqida gapirdi",
+      "body": "«Arsenal» sardori Martin Edegor o'g'li Matteoning tug'ilishi uning hayotiy qarashlariga qanday ta'sir qilgani va futbolga boshqacha munosabatda bo'lishiga qanday yordam bergani haqida so'zlab berdi.\n\nSPORTbible'ga bergan intervyusida norvegiyalik futbolchi ota bo'lish vaqtning naqadar tez o'tishini his qildirganini aytdi. Endilikda u uyga qaytganda futbol haqidagi o'ylarni chetga surib, bor e'tiborini oilasiga qaratish ancha yengillashganini ta'kidladi.\n\nEdegor faoliyati davomida ko'p marta ko'chib yurganini, endi esa bir joyda muqim yashash imkoniyatini qadrlashini, London uning uchun haqiqiy uyga aylanganini ham qo'shimcha qildi.",
+      "image": "https://britball.net/_nw/152/16218994.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/martin_ehdegor_posle_rozhdenija_rebjonka_ja_izmenilsja_kak_chelovek/2026-12-12-15297"
+    },
+    {
+      "title": "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
+      "short": "«Benfika» Echeverri uchun 21 mln yevro tayyorlamoqda",
+      "body": "«Benfika» «Manchester Siti»dan ijaraga olingan Klaudio Echeverrini to'liq sotib olmoqchi. Lissabon klubi argentinalik 20 yoshli yarimhimoyachini 21 million yevroga sotib olish bandini faollashtirishni va u bilan 2032 yilgacha besh yillik shartnoma imzolashni rejalashtirmoqda.\n\nBu haqda jurnalist Pedru Sousa Liga Now efirida ma'lum qildi. Shu bilan birga, kelishuvda «Manchester Siti» uchun 50 million yevro evaziga qayta sotib olish bandi ko'zda tutilgan bo'lib, ingliz klubi keyinchalik uni qaytarishi mumkin bo'ladi.\n\nEcheverri so'nggi paytlarda «Famalikan» va OFIga qarshi ketma-ket ikki g'alabali o'yinda gol urib, jamoada o'zini ko'rsatmoqda.",
+      "image": "https://britball.net/_nw/152/85744101.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/benfika_gotovit_21_mln_za_klaudio_ehcheverri_iz_manchester_siti/2026-12-12-15298"
+    },
+    {
+      "title": "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»",
+      "short": "Slot «Liverpul»dagi faoliyati haqida gapirdi",
+      "body": "«Liverpul»ning sobiq ustozi Arne Slot ingliz klubidagi faoliyati haqida fikr bildirdi. Mutaxassis mersisaydliklarni 2024–2026 yillarda boshqargan va 2024/25 yilgi mavsumda APL chempioni bo'lgan edi.\n\nSlot De VoetbalTrainer nashriga bergan intervyusida Premyer-ligada vaqt kerakligini, dastlabki mavsumdagi chempionlik esa kutilmalarni noreal darajada oshirib yuborganini ta'kidladi: «Bu birinchi va ikkinchi mavsumlar o'rtasidagi farqni kuchaytirdi. Aslida o'tish davri davom etayotgan edi».\n\nUning aytishicha, agar birinchi mavsumdayoq chempion bo'lmaganida, ehtimol hozirgacha «Liverpul»da ishlayotgan bo'lardi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/707/3/share/569b12_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467073-arne-slot-ne-isklyuchayu-chto-do-six-por-rabotal-by-v-liverpule-esli-b.html"
+    }
+  ],
+  "gemini_next": 1797083794.2996137,
   "recent_originals": [
-    "«Прекратите лгать 🤥». Мартинес выложил пост BBC c его цитатой, где он называет Бирмингем городом-кладбищем",
-    "Нгумоа стал самым молодым игроком «Ливерпуля» с 50 матчами за клуб. 18-летнего вингера хочет подписать «Бавария",
-    "«Реал» забил «Арсеналу» два гола за 4 минуты матча на «Эмирейтс»",
-    "Мбаппе забил 77-й и 78-й мячи в ЛЧ и побил рекорд Месси по голам до 28-летия. Килиан идет 5-м в списке лучших бомбардиров в истории турнира",
-    "У Моуринью 200-й официальный матч во главе «Реала» – с «Арсеналом» в ЛЧ",
-    "Фабрегас про 0:0 с «Бетисом»: «Уровень ЛЧ высок, «Комо» провел отличный матч. Я горжусь игроками, мы проявили характер»",
-    "«Арсенал» – первая команда в истории ЛЧ, уступавшая 0:2 дома к 4-й минуте",
-    "Дьокереш забил в ЛЧ в 3-м матче подряд – «Реалу». Голов в сезоне АПЛ по-прежнему нет",
     "«Арсенал» пропустил 4 гола за матч впервые с 2023 года",
     "Морган о дубле Мбаппе «Арсеналу»: «Килиан – гений. Очень напоминает Роналдо»",
     "«Реал» выиграл все 7 матчей без Винисиуса в старте",
@@ -1051,7 +1100,15 @@
     "«Ливерпуль» примет «Лидс» в 15-м туре АПЛ. Начало матча – в 18:00",
     "«Манчестер Сити» сыграет с «Челси» в 15-м туре АПЛ. Начало матча – в 20:30",
     "«Валенсия» хочет расторгнуть аренду Эллиотта. У Харви нет голевых действий в 6 матчах Ла Лиги (Маттео Моретто)",
-    "«Ювентус» следит за Делапом и Шешко, но может не подписать форварда в январе из-за прогресса Эхатора (GdS)"
+    "«Ювентус» следит за Делапом и Шешко, но может не подписать форварда в январе из-за прогресса Эхатора (GdS)",
+    "Жереми Жаке: «Ливерпуль» продолжает верить в борьбу за титул АПЛ»",
+    "Джарелл Куанса может обойтись «Ливерпулю» в €60 миллионов",
+    "Энцо Фернандес рассказал, как Энцо Мареска изменил его игру в «Челси»",
+    "Джейсон Уилкокс считает, что Майкл Каррик не раскрыл потенциал Андрея Сантоса",
+    "Эмилиано Мартинес: «Я пришёл в «Челси», чтобы выигрывать титулы»",
+    "Мартин Эдегор: «После рождения ребёнка я изменился как человек»",
+    "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
+    "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»"
   ],
   "daily": {
     "2026-12-11": [
@@ -1312,6 +1369,10 @@
       {
         "short": "«Yuventus» Delap va Sheshkoni kuzatmoqda",
         "link": "https://t.me/premliga_uz/660"
+      },
+      {
+        "short": "Jake: «Liverpul» chempionlikka ishonmoqda",
+        "link": "https://t.me/premliga_uz/661"
       }
     ]
   },
