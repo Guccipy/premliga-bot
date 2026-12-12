@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      14998,
-      15000,
-      15001,
-      15002,
-      15004,
       15005,
       15007,
       15013,
@@ -300,7 +295,12 @@
       15313,
       15312,
       15314,
-      15315
+      15315,
+      15316,
+      15317,
+      15318,
+      15319,
+      15320
     ],
     "sportsru": [
       1117458378,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Jon Obi Mikel MYuning quyi ligaga tushib ketishini Gleyzerlardan qutulishning yagona yo‘li deb atadi",
-    "🎙 Hammasi hazildan boshlangan: Jorjinyo o‘zining mashhur penaltilari sirini ochdi",
     "⚔️ Xabi Alonso Enso Mareskaga qarshi: Mutlaqo turli muammolarga ega APLning eng yaxshi ikki hujumi",
     "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
     "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
@@ -897,16 +895,22 @@
     "👮‍♂️ Palmer va Rojers «Siti» darvozasiga urilgan golni nishonlashda hibsga olinganlarni tasvirlashdi. Avvalroq politsiya «Chelsi» futbolchilarini 12 nafar ayol bilan birga mehmonxonadan chiqarib yuborgandi",
     "🗣 Mareska «Chelsi» bilan 3:3 haqida: «Barcha mayda tafsilotlar «Siti»ga qarshi ishlamoqda. G‘alaba uchun yetarlicha ish qildik, biroq oldini olishimiz shart bo‘lgan gollarni o‘tkazib yubordik»",
     "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
-    "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»"
+    "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
+    "🗣 Eden Azar «Manchester Siti» — «Chelsi» o‘yinidan so‘ng VARni keskin tanqid qildi",
+    "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»"
   ],
-  "queue": [],
-  "gemini_next": 1797113244.6360579,
+  "queue": [
+    {
+      "title": "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»",
+      "short": "Laviya «Siti» bilan durang haqida gapirdi",
+      "body": "«Chelsi» yarimhimoyachisi Romeo Laviya APL 15-turida «Manchester Siti» bilan qayd etilgan 3:3 hisobidagi durangdan so‘ng o‘z fikrlari bilan o‘rtoqlashdi. Belgiyalik futbolchi jamoaning «Etixad»dagi xarakteri va fidoyiligini yuqori baholadi.\n\n«Bir necha hafta oldingi holatimiz bilan solishtirganda, ajoyib o‘yin ko‘rsatdik. Albatta, o‘yinga qaytganimizdan so‘ng ko‘prog‘ini xohlagandik, ammo bu ochkoni qabul qilib, oldinga intilishimiz kerak», — dedi Laviya.\n\nShuningdek, futbolchi jamoaning o‘sishini uzoq muddatli jarayon deb atab, so‘nggi ikki o‘yindagi ijobiy natijalarga qaramay, xotirjamlikni saqlab qolish zarurligini ta'kidladi.",
+      "image": "https://britball.net/_nw/153/61099002.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/romeo_lavija_my_chuvstvuem_sebja_ochen_komfortno/2026-12-13-15320"
+    }
+  ],
+  "gemini_next": 1797118250.0576682,
   "recent_originals": [
-    "Джейми Каррагер обвинил тренера «Арсенала» по стандартам в провале обороны против «Реала»",
-    "«Переходи в «Арсенал», Вини!»: Винисиус Жуниор оказался в центре новых трансферных слухов",
-    "Орельен Тчуамени не исключил трансфер в «Ливерпуль», несмотря на новый контракт с «Реалом»",
-    "Тьерри Анри не понял решение Микеля Артеты заменить Мартина Эдегора в матче против «Реала»",
-    "«Арсенал» – фаворит на победу в ЛЧ по версии Opta, «Барса» – 2-я, «Реал» – 4-й, «Ливерпуль» – 6-й, «Бавария» – 7-я",
     "Килиан Мбаппе назвал болельщиков «Арсенала» счастливчиками, несмотря на победу «Реала»",
     "Болельщики «Арсенала» требуют убрать Консу из состава и обвиняют Артету в тактическом поражении от Моуринью",
     "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
@@ -1051,7 +1055,12 @@
     "Палмер и Роджерс изобразили арестованных, праздуя гол в ворота «Сити». Полиция выпроводила игроков «Челси» из отеля вместе с 12 женщинами днями ранее",
     "Мареска о 3:3 с «Челси»: «Все мелочи складываются против «Сити». Мы сделали достаточно для победы, но пропустили голы, которых должны были избежать»",
     "Кантона о том, кого бы он пнул, как фаната «Кристал Палас»: «Нетаньяху, пожалуй. Список не короткий»",
-    "Андерсон о 3:3 с «Челси»: «Ощущение, будто все спорные решения не в пользу «Сити», но я не собираюсь ныть. Мы расстроены, ситуация должна измениться»"
+    "Андерсон о 3:3 с «Челси»: «Ощущение, будто все спорные решения не в пользу «Сити», но я не собираюсь ныть. Мы расстроены, ситуация должна измениться»",
+    "Хаби Алонсо: «Одно очко в матче с «Сити» — справедливый результат»",
+    "Эден Азар резко раскритиковал VAR после матча «Манчестер Сити» — «Челси»",
+    "Энцо Мареска: «Что ещё мы можем сделать, чтобы выигрывать матчи?»",
+    "Морган Роджерс: «Это была просто шутка между мной и Коулом»",
+    "Ромео Лавия: «Мы чувствуем себя очень комфортно»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1256,6 +1265,10 @@
       {
         "short": "Anderson «Chelsi» bilan durang haqida gapirdi",
         "link": "https://t.me/premliga_uz/705"
+      },
+      {
+        "short": "Azar «Siti» — «Chelsi» o‘yinidagi VARni tanqid qildi",
+        "link": "https://t.me/premliga_uz/706"
       }
     ]
   },
