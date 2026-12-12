@@ -899,16 +899,7 @@
     "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
     "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda"
   ],
-  "queue": [
-    {
-      "title": "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda",
-      "short": "«MYu» Bart Verbryuggenga qiziqmoqda",
-      "body": "«Manchester Yunayted» «Brayton» posboni Bart Verbryuggenga qiziqish bildirmoqda, deb xabar beradi Teamtalk.\n\nMankunianliklar joriy mavsumda Senne Lamensning ishonchsiz o‘yinlari fonida 2027 yilda yangi darvozabon bilan shartnoma imzolashni maqsad qilgan va transfer bo‘yicha dastlabki ishlarni boshlab yuborgan.\n\nVerbryuggen bilan «Tottenxem» ham qiziqmoqda. Uning «Brayton» bilan shartnomasi 2028 yilgacha amal qiladi. Bart joriy APL mavsumida 14 ta o‘yin o‘tkazib, ularning 9 tasida o‘z darvozasi daxlsizligini saqlab qolgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/722/5/share/c357d1_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467225-myu-interesuetsya-vratarem-brajtona-verbryuggenom-teamtalk.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797088616.686544,
   "recent_originals": [
     "Вальверде о 4:2 с «Арсеналом»: «Реал» мог забить еще несколько голов во 2-й тайме, действуя активнее. Мы были сосредоточены, знали, как сложно защищаться на угловых»",
@@ -1377,6 +1368,10 @@
       {
         "short": "«Chelsi» Garnachoning ijarasini bekor qilmoqda",
         "link": "https://t.me/premliga_uz/674"
+      },
+      {
+        "short": "«MYu» Bart Verbryuggenga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/675"
       }
     ]
   },
