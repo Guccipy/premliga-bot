@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
-      "short": "Xoland mavsumdagi 25-golini urdi",
-      "body": "«Manchester Siti» hujumchisi Erling Xoland joriy mavsumdagi o'zining 25-golini kiritdi.\n\nNorvegiyalik futbolchi APL 15-turidan o'rin olgan «Chelsi»ga qarshi bahsning 52-daqiqasida hisobni tenglashtirdi (1:1). Bu Xolandning ketma-ket gol urgan 5-o'yini bo'ldi — u bundan oldin «Arsenal», «Lids», «Brentford» va «Barselona» darvozalarini ham ishg'ol qilgan edi.\n\nErling joriy mavsumda klub miqyosida 21 o'yinda 19 ta, Norvegiya terma jamoasida esa 6 ta o'yinda 6 ta to'p kiritishga muvaffaq bo'ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/771/1/share/19a7c2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467711-u-xolanda-25-golov-v-27-matchax-sezona-za-klub-i-sbornuyu-forvard-man-.html"
-    },
-    {
       "title": "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
       "short": "Xoland APL tarixidagi rekordni o'rnatdi",
       "body": "Erling Xoland APLdagi gollari sonini 125 taga yetkazib oldi va tarixiy natija qayd etdi.\n\n«Manchester Siti» hujumchisi Angliya chempionati 15-turida «Chelsi» darvozasini aniq nishonga oldi.\n\nNorvegiyalik to'purar ushbu 125 talik dovonga 147 ta o'yinda erishdi. Natijada Xoland APL tarixida 150 tadan kam o'yinda 125 ta gol urishga muvaffaq bo'lgan ilk futbolchiga aylandi.",
@@ -1221,6 +1213,10 @@
       {
         "short": "Iraola «Lids» bilan durang sabablarini aytdi",
         "link": "https://t.me/premliga_uz/690"
+      },
+      {
+        "short": "Xoland mavsumdagi 25-golini urdi",
+        "link": "https://t.me/premliga_uz/691"
       }
     ]
   },
