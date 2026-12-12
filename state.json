@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Barsa»da La Ligada ketma-ket 52 ta o‘yindan beri durang yo‘q — kuchli 5 liga tarixidagi mutlaq rekord. Kataloniyaliklar «Villa»ning XIX asrdagi natijasini ortda qoldirdi",
-      "short": "«Barsa» kuchli beshlik rekordini yangiladi",
-      "body": "«Barselona» La Ligada ketma-ket 52 ta o‘yindan beri durang o‘ynamayapti va top-5 ligalar tarixida bunday eng uzun seriyaning yagona egasiga aylandi.\n\nKataloniyaliklar bugun «Malaga»ni 6:0 hisobida tor-mor etishdi. «Barselona»ning ichki chempionatdagi so‘nggi durangi 2025 yilning avgustida «Rayo Valekano» bilan bahsda (1:1) kuzatilgan edi.\n\nShu tariqa «Barsa» «Aston Villa»ning 1890-1892 yillarda qayd etgan 51 o‘yindan iborat tarixiy rekordini yangiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/779/0/share/a319c6_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467790-u-barsy-52-matcha-la-ligi-bez-nichix-rekord-sredi-top-5-lig-za-vsyu-is.html"
-    },
-    {
       "title": "🗣 Alonso «Man Siti» bilan 3:3 haqida: «Chelsi» taslim bo‘lmadi, xarakter ko‘rsatdi, hisobni tenglashtirdi va uch ochko olmoqchi bo‘ldi, ammo ustunlikni saqlab qola olmadi. Durang — adolatli natija»",
       "short": "Alonso «Siti» bilan 3:3 haqida gapirdi",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 15-turida «Manchester Siti» bilan durangdan (3:3) so‘ng o‘z fikrlari bilan o‘rtoqlashdi:\n\n«Taqassurotlar, albatta, turlicha. Ikkinchi to‘pni o‘tkazib yuborgach, hisobda ustunlikni qaytardik, taslim bo‘lmadik va xarakter ko‘rsatdik. Hisob tenglashgach, har narsa yuz berishi mumkin edi. Menimcha, bir ochko — yetarlicha adolatli natija.\n\n1:2 hisobida ortda qolayotib yana xarakter ko‘rsatdik va 2 ta gol urdik, ammo ustunlikni ushlab qololmadik», — dedi Alonso.",
@@ -1281,6 +1273,10 @@
       {
         "short": "«Chelsi» «Siti»ni 15 o‘yindan beri yuta olmayapti",
         "link": "https://t.me/premliga_uz/699"
+      },
+      {
+        "short": "«Barsa» kuchli beshlik rekordini yangiladi",
+        "link": "https://t.me/premliga_uz/700"
       }
     ]
   },
