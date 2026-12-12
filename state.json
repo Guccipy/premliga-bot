@@ -899,16 +899,7 @@
     "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
     "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»",
-      "short": "Slot «Liverpul»dagi faoliyati haqida gapirdi",
-      "body": "«Liverpul»ning sobiq ustozi Arne Slot ingliz klubidagi faoliyati haqida fikr bildirdi. Mutaxassis mersisaydliklarni 2024–2026 yillarda boshqargan va 2024/25 yilgi mavsumda APL chempioni bo'lgan edi.\n\nSlot De VoetbalTrainer nashriga bergan intervyusida Premyer-ligada vaqt kerakligini, dastlabki mavsumdagi chempionlik esa kutilmalarni noreal darajada oshirib yuborganini ta'kidladi: «Bu birinchi va ikkinchi mavsumlar o'rtasidagi farqni kuchaytirdi. Aslida o'tish davri davom etayotgan edi».\n\nUning aytishicha, agar birinchi mavsumdayoq chempion bo'lmaganida, ehtimol hozirgacha «Liverpul»da ishlayotgan bo'lardi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/707/3/share/569b12_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467073-arne-slot-ne-isklyuchayu-chto-do-six-por-rabotal-by-v-liverpule-esli-b.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797083794.2996137,
   "recent_originals": [
     "«Арсенал» пропустил 4 гола за матч впервые с 2023 года",
@@ -1349,6 +1340,10 @@
       {
         "short": "«Benfika» Echeverri uchun 21 mln yevro tayyorlamoqda",
         "link": "https://t.me/premliga_uz/667"
+      },
+      {
+        "short": "Slot «Liverpul»dagi faoliyati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/668"
       }
     ]
   },
