@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mareska «Chelsi» bilan 3:3 haqida: «Barcha mayda tafsilotlar «Siti»ga qarshi ishlamoqda. G‘alaba uchun yetarlicha ish qildik, biroq oldini olishimiz shart bo‘lgan gollarni o‘tkazib yubordik»",
-      "short": "Mareska «Chelsi» bilan 3:3 haqida gapirdi",
-      "body": "«Manchester Siti» bosh murabbiyi Enso Mareska APL 15-turida «Chelsi» bilan 3:3 hisobidagi durangdan so‘ng intervyu berdi:\n\n«Bu o‘yin haqida gapirish juda qiyin. G‘alaba qozonish uchun yetarlicha ish qildik deb hisoblayman. Ko‘plab vaziyatlar yaratdik, 3 ta gol urganda odatda bahsda yutasiz. Har bir mayda jihat bizga qarshi ishlamoqda. Yo‘l qo‘ymasligimiz kerak bo‘lgan gollarni o‘tkazib yubordik.\n\nVaziyat albatta o‘zgarishiga ishonaman. Shunday ruhda davom etishimiz kerak», — dedi murabbiy.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/781/0/share/43f9d9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467810-mareska-o-33-s-chelsi-vse-melochi-skladyvayutsya-protiv-siti-my-sdelal.html"
-    },
-    {
       "title": "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
       "short": "Kantona kimni tepishini aytdi",
       "body": "«Manchester Yunayted»ning sobiq hujumchisi Erik Kantona Isroilning sobiq bosh vaziri Binyamin Netanyaxuni tepishni istashini tan oldi.\n\n1995 yilda fransiyalik forvard reklama shitlari ustidan sakrab o‘tib, «Kristal Pelas» fanatiga zarba bergani uchun 9 oyga diskvalifikatsiya qilingan edi.\n\nO‘sha voqea haqidagi savolga u: «Hozir ham buni yana qilgan bo‘lardim. Yagona afsusim — unga qattiqroq zarba bermaganim», — dedi. Hozir xuddi shunday kimni tepgan bo‘lardingiz degan savolga esa: «Ro‘yxat qisqa emas! Netanyaxuni, ehtimol», — deya javob berdi.",
@@ -1269,6 +1261,10 @@
       {
         "short": "Palmer va Rojers hibsni tasvirlashdi",
         "link": "https://t.me/premliga_uz/702"
+      },
+      {
+        "short": "Mareska «Chelsi» bilan 3:3 haqida gapirdi",
+        "link": "https://t.me/premliga_uz/703"
       }
     ]
   },
