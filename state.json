@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Emiliano Martines: «Men «Chelsi»ga sovrinlar yutish uchun kelganman»",
-      "short": "Martines «Chelsi»ga sovrin yutish uchun kelganini aytdi",
-      "body": "«Chelsi» darvozaboni Emiliano Martines jamoani APLning kuchli beshligidan mustahkam joy olishga chaqirdi va Londonga sovrinlar yutish maqsadida kelganini ta'kidladi.\n\nESPN bilan intervyuda argentinalik posbon shunday dedi: «Chelsi» har doim eng kuchli turnirlarda ishtirok etishi shart. Kuchli beshlikka kirish — majburiyatimiz. Ammo men bu yerga sovrinlar yutish uchun kelganman va maqsadimga yetmaguncha to'xtamayman».\n\nMartines jamoaning potensialini yuqori baholab, «Liverpul» ustidan qozonilgan 3:0 hisobidagi g'alabani misol qildi, shuningdek, safar o'yinlaridagi natijalarni yaxshilash zarurligini bildirdi.",
-      "image": "https://britball.net/_nw/152/27210216.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehmiliano_martines_ja_prishjol_v_chelsi_chtoby_vyigryvat_tituly/2026-12-12-15296"
-    },
-    {
       "title": "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
       "short": "Edegor farzandi tug'ilgach o'zgargani haqida gapirdi",
       "body": "«Arsenal» sardori Martin Edegor o'g'li Matteoning tug'ilishi uning hayotiy qarashlariga qanday ta'sir qilgani va futbolga boshqacha munosabatda bo'lishiga qanday yordam bergani haqida so'zlab berdi.\n\nSPORTbible'ga bergan intervyusida norvegiyalik futbolchi ota bo'lish vaqtning naqadar tez o'tishini his qildirganini aytdi. Endilikda u uyga qaytganda futbol haqidagi o'ylarni chetga surib, bor e'tiborini oilasiga qaratish ancha yengillashganini ta'kidladi.\n\nEdegor faoliyati davomida ko'p marta ko'chib yurganini, endi esa bir joyda muqim yashash imkoniyatini qadrlashini, London uning uchun haqiqiy uyga aylanganini ham qo'shimcha qildi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Uilkoks Kerrik Santosni ochib bera olmagan deb…",
         "link": "https://t.me/premliga_uz/664"
+      },
+      {
+        "short": "Martines «Chelsi»ga sovrin yutish uchun kelganini aytdi",
+        "link": "https://t.me/premliga_uz/665"
       }
     ]
   },
