@@ -899,16 +899,7 @@
     "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
     "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi"
   ],
-  "queue": [
-    {
-      "title": "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
-      "short": "«Siti»ning 84-daqiqadagi goli hisoblandi",
-      "body": "«Manchester Siti» va «Chelsi» o‘rtasidagi APL 15-tur uchrashuvining 84-daqiqasida mezbonlar hisobni tenglashtirdi (3:3). Bu vaziyat londonliklar darvozaboni Emiliano Martines va himoyachi Livay Kolvillning o‘zaro to‘qnashuvi oqibatida ro‘y berdi.\n\nArgentinalik darvozabon qanotdan uzatilgan to‘pni ushlab olganida, unga Kolvill kelib urildi. To‘qnashuv tufayli Emiliano to‘pni qo‘lidan chiqarib yubordi va u Livayning boshiga tegib to‘rga kirdi. VAR hakamlari fol hamda ofsayd ehtimolini uzoq o‘rganib chiqqach, bosh hakam Sem Barrott golni inobatga oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/776/4/share/a8a892_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467764-martines-vyronil-myach-iz-ruk-vrezavshis-v-koluilla-i-propustil-ot-sit.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797108402.4620721,
   "recent_originals": [
     "«Арсенал» готов арендовать Винисиуса Жуниора с опцией выкупа за 60 миллионов евро",
@@ -1233,6 +1224,10 @@
       {
         "short": "Palmerning «Siti»ga goli VARdan o‘tdi",
         "link": "https://t.me/premliga_uz/697"
+      },
+      {
+        "short": "«Siti»ning 84-daqiqadagi goli hisoblandi",
+        "link": "https://t.me/premliga_uz/698"
       }
     ]
   },
