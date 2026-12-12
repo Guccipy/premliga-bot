@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15011,
-      15012,
-      15014,
-      14993,
       14994,
       14995,
       14996,
@@ -300,13 +296,13 @@
       15304,
       15305,
       15306,
-      15307
+      15307,
+      15308,
+      15309,
+      15310,
+      15311
     ],
     "sportsru": [
-      1117457707,
-      1117457751,
-      1117457757,
-      1117457794,
       1117457799,
       1117457912,
       1117457941,
@@ -602,7 +598,11 @@
       1117467419,
       1117467497,
       1117467549,
-      1117467574
+      1117467574,
+      1117467675,
+      1117467711,
+      1117467722,
+      1117467742
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
-    "🤝 Dramatik durang: «Brayton» «Monako»ni to‘xtata olmadi",
-    "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi",
-    "🗣 Fabian Xyurseler «Brayton» nima sababdan «Monako» bilan o‘yinda nazoratni boy berganini tushuntirdi",
-    "💰 Aleks Skott 100 million funt evaziga «Chelsi»ga o‘tishga yaqin",
-    "👀 Tornike Kvaratsxeliya «Tottenxem», «Manchester Siti» va «Chelsi» qiziqishiga sabab bo‘ldi",
-    "🗣 Emiliano Martines faoliyatidagi eng og‘ir jarohat haqida gapirdi",
-    "💡 «Manchester Yunayted» mashg‘ulot infratuzilmasini yaxshilashga ruxsat oldi",
     "🤕 «Everton» Kristian Nyorxorni uzoq muddatga yo‘qotdi",
     "🗣 Martin Edegor sog‘lig‘idagi muammolardan so‘ng to‘liq tiklanganini ma'lum qildi",
     "🔮 Alan Shirer «Chelsi»ning mag‘lubiyati va «Manchester Yunayted»ning yangi omadsizligini bashorat qildi",
@@ -897,19 +889,76 @@
     "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda",
     "📉 «Liverpul» so‘nggi 5 ta o‘yinda 1 g‘alaba, 2 durang va 2 mag‘lubiyat qayd etdi",
     "🗣 Pochettino «MYu» haqida: «Men bosh murabbiy emas, menejerman, chunki barchasini boshqarishim kerak. Futbolchilar qidirish, transferlar va ularning sport formasini nazorat qilaman»",
-    "🗣 Erik Kantona: «Tomoshabop futbolni yoqtiraman. Bunday futbolni kim o‘ynaydi? «Barselona». Kroyff meni u yerga chaqirmagan, men «MYu»da o‘ynaganman, bunday klubda yo faoliyating oxirigacha qolasan, yo ahmoq bo‘lib ketasan»"
+    "🗣 Erik Kantona: «Tomoshabop futbolni yoqtiraman. Bunday futbolni kim o‘ynaydi? «Barselona». Kroyff meni u yerga chaqirmagan, men «MYu»da o‘ynaganman, bunday klubda yo faoliyating oxirigacha qolasan, yo ahmoq bo‘lib ketasan»",
+    "🔄 «Chelsi» Joau Feliksning qaytishi imkoniyatini saqlab qolmoqda",
+    "⚽️ «Nyukasl» «Ipsvich»ni tor-mor etdi, «Brentford» «Fulxem»ni yengdi, «Liverpul» ochko yo‘qotdi",
+    "🗣 Levi Kolvill: «Biz ushbu o‘yin darajasiga munosib bo‘lishimiz kerak»",
+    "🗣 Dominik Soboslai: «Lids» bilan o‘yinda bundan ko‘prog‘iga loyiq edik»",
+    "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
+    "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
+    "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
+    "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi"
   ],
-  "queue": [],
-  "gemini_next": 1797103051.945249,
+  "queue": [
+    {
+      "title": "⚽️ «Nyukasl» «Ipsvich»ni tor-mor etdi, «Brentford» «Fulxem»ni yengdi, «Liverpul» ochko yo‘qotdi",
+      "short": "APL 15-turidan o'rin olgan 3 uchrashuv natijasi",
+      "body": "APLning 15-turida uchta o'yin bo'lib o'tdi. «Nyukasl» safarda «Ipsvich»ni 3:0 hisobida tor-mor etdi. Fernandes-Pardo 1 va 7-daqiqalarda dubl qayd etgan bo'lsa, 9-daqiqada O’Shi o'z darvozasini ishg'ol qildi.\n\n«Liverpul» o'z maydonida «Lids» bilan 0:0 hisobida durang o'ynab, kutilmaganda ochko yo'qotdi va turnir jadvalining yuqori qismidagi kurashda imkoniyatni boy berdi.\n\n«Brentford» esa «Fulxem» mehmoni bo'lib, Entoni (5-daqiqa) hamda Lyuis-Potterning (12-daqiqa) gollari evaziga 2:0 hisobida ishonchli g'alabaga erishdi.",
+      "image": "https://britball.net/_nw/153/96579993.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/njukasl_razgromil_ipsvich_brentford_pobedil_fulkhehm_liverpul_poterjal_ochki/2026-12-12-15309"
+    },
+    {
+      "title": "🗣 Levi Kolvill: «Biz ushbu o‘yin darajasiga munosib bo‘lishimiz kerak»",
+      "short": "Kolvill Xoland va «Siti»ga qarshi bahs haqida",
+      "body": "«Chelsi» himoyachisi Levi Kolvill «Manchester Siti» forvardi Erling Xolandga qarshi to'qnashuv oldidan fikr bildirdi. U norvegiyalikni to'xtatish uchun butun bahs davomida maksimal konsentratsiyani saqlash lozimligini ta'kidladi: «U bitta imkoniyat olsa ham gol uradi. Biz o'yin darajasiga munosib bo'lishimiz shart».\n\nShuningdek, Kolvill jamoada oilaviy muhit hukm surishini va «Siti» safiga o'tgan sobiq jamoadoshlariga qarshi alohida ishtiyoq bilan to'p surishlarini qayd etdi.\n\nMa'lumot uchun, Xoland APLda «Chelsi»ga qarshi 8 ta o'yinda 4 ta gol va 2 ta assist muallifi bo'lgan hamda londonliklarga biror marta yutqazmagan (5 g'alaba).",
+      "image": "https://britball.net/_nw/153/24966938.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/levi_kolvill_my_dolzhny_sootvetstvovat_urovnju_ehtogo_matcha/2026-12-12-15310"
+    },
+    {
+      "title": "🗣 Dominik Soboslai: «Lids» bilan o‘yinda bundan ko‘prog‘iga loyiq edik»",
+      "short": "Soboslai «Lids» bilan durang haqida",
+      "body": "«Liverpul» yarimhimoyachisi Dominik Soboslai «Lids» bilan o'yindagi nursiz durangdan (0:0) so'ng o'z fikrlari bilan bo'lishdi. Vengriyalik futbolchi jamoa ko'prog'iga loyiq bo'lganini ta'kidladi.\n\n«Vaziyatlar yaratdik, ammo hujumning yakuniy pallasida yaxshiroq harakat qilishimiz lozim edi. O'yin tennisni eslatganda uning ritmiga kirish qiyin, biroq yechim topishimiz kerak edi», — dedi Soboslai Sky Sports nashriga.\n\nShuningdek, yarimhimoyachi har uch kunda o'yin o'tkazish qiyinligini, ammo barcha jamoalar bir xil sharoitda ekanini eslatib, keyingi bahslarga e'tibor qaratish kerakligini qo'shimcha qildi.",
+      "image": "https://britball.net/_nw/153/86976589.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dominik_soboslai_my_zasluzhivali_bolshego_v_matche_s_lidsom/2026-12-12-15311"
+    },
+    {
+      "title": "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
+      "short": "Iraola «Lids» bilan durang sabablarini aytdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 15-turida «Lids» bilan kechgan bahsni (0:0) sarhisob qildi. Murabbiy jamoa yana imkoniyatlardan foydalana olmaganini ta'kidladi:\n\n«Raqib darvozaboni bir nechta ajoyib seyvlar qildi. Birga-bir vaziyatlardan foydalana olmadik. «Portu» bilan ham, bugun ham yutishimiz shart edi. Ammo futbolda hammasini realizatsiya hal qiladi».\n\nIraola diskvalifikatsiya sabab Barkolya va Mak Allisterning yo'qligi sezilganini aytib, Virjil van Deykning qachon safga qaytishi hozircha noma'lum ekanligini qo'shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/767/5/share/1e2bf3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467675-iraola-o-00-s-lidsom-liverpul-dolzhen-byl-vyigryvat-i-segodnya-i-u-por.html"
+    },
+    {
+      "title": "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
+      "short": "Xoland mavsumdagi 25-golini urdi",
+      "body": "«Manchester Siti» hujumchisi Erling Xoland joriy mavsumdagi o'zining 25-golini kiritdi.\n\nNorvegiyalik futbolchi APL 15-turidan o'rin olgan «Chelsi»ga qarshi bahsning 52-daqiqasida hisobni tenglashtirdi (1:1). Bu Xolandning ketma-ket gol urgan 5-o'yini bo'ldi — u bundan oldin «Arsenal», «Lids», «Brentford» va «Barselona» darvozalarini ham ishg'ol qilgan edi.\n\nErling joriy mavsumda klub miqyosida 21 o'yinda 19 ta, Norvegiya terma jamoasida esa 6 ta o'yinda 6 ta to'p kiritishga muvaffaq bo'ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/771/1/share/19a7c2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467711-u-xolanda-25-golov-v-27-matchax-sezona-za-klub-i-sbornuyu-forvard-man-.html"
+    },
+    {
+      "title": "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
+      "short": "Xoland APL tarixidagi rekordni o'rnatdi",
+      "body": "Erling Xoland APLdagi gollari sonini 125 taga yetkazib oldi va tarixiy natija qayd etdi.\n\n«Manchester Siti» hujumchisi Angliya chempionati 15-turida «Chelsi» darvozasini aniq nishonga oldi.\n\nNorvegiyalik to'purar ushbu 125 talik dovonga 147 ta o'yinda erishdi. Natijada Xoland APL tarixida 150 tadan kam o'yinda 125 ta gol urishga muvaffaq bo'lgan ilk futbolchiga aylandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/772/2/share/20f57a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467722-xoland-pervyj-igrok-zabivshij-125-golov-v-apl-menshe-chem-za-150-igr-f.html"
+    },
+    {
+      "title": "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi",
+      "short": "Ndiay «Manchester Siti» safida ilk golini urdi",
+      "body": "Iliman Ndiay «Manchester Siti» libosidagi debyut golini kiritdi.\n\n26 yoshli senegallik vinger APLning 15-turida «Chelsi»ga qarshi bahsda Elliot Andersonning pasidan so'ng bo'sh qolgan darvozani aniq nishonga oldi va hisobni 2:1 ko'rinishiga keltirdi.\n\n«Shaharliklar» Ndiayni yozgi transfer oynasida «Everton»dan 60+5 million funt evaziga xarid qilishgan edi. Bu bahs u uchun klub safidagi 18-uchrashuv bo'ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/774/2/share/18fdde_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467742-ndiaj-zabil-pervyj-gol-za-siti-chelsi-v-pustye-vorota-vingera-kupili-z.html"
+    }
+  ],
+  "gemini_next": 1797105706.042596,
   "recent_originals": [
-    "Цимикас про 1:2 с «Порту»: «Ливерпуль» контролировали ход игры 80 минут. Очень разочарован результатом. Мы совершаем одну и ту же ошибку: игра не заканчивается на 80-й минуте»",
-    "Артета впервые проиграл испанскому клубу в ЛЧ как тренер «Арсенала» – «Реалу». Было 8 побед и 1 ничья",
-    "Мбаппе уничтожил защиту «Арсенала», «Реал» забил 4 за тайм: видеообзор лондонского пожара 🔥",
-    "Тчуамени после 4:2 с «Арсеналом»: «Мбаппе – лучший в мире. Он невероятен, когда играет на таком уровне. В Ла Лиге надо прибавить – с темпом «Барсы» не можем терять очки»",
-    "Флориан Вирц забил, но «Ливерпуль» проиграл «Порту», а Килиан Мбаппе оформил дубль против «Арсенала»",
-    "Вирджил ван Дейк пропустил матч с «Порту» из-за проблем с коленом",
-    "Микель Артета назвал старт матча с «Реалом» невозможным для воображения",
-    "«Арсенал» установил шесть неприятных рекордов после поражения от «Реала»",
     "Артета про 2:4: «Не хочу умалять заслуг «Реала», но «Арсенал» сам внес немалый вклад в такой результат. Забей Тимбер и сделай 3:4, кто знает, что мы бы обсуждали»",
     "Килиан Мбаппе: «Бывало, я играл как дерьмо. Но проблема возникает, когда переходят на личности. Понятно, что от особенного футболиста ждут большего – и я способен на особенные вещи»",
     "Моуринью о Мбаппе: «Конса – не медленный футболист, но Килиан заставил его выглядеть именно так. Мы знали, как попытаться воспользоваться особенностями ДНК «Арсенала»",
@@ -1051,239 +1100,17 @@
     "«Ливерпулю» и «Тоттенхэму» интересен де Винтер. «Милан» хочет 40 млн евро за защитника (Nieuwsblad)",
     "У «Ливерпуля» 1 победа, 2 ничьих и 2 поражения в 5 последних матчах",
     "Почеттино об «МЮ»: «Я не главный тренер, а менеджер, потому что должен всем управлять. Я занимаюсь поиском игроков и трансферами, слежу, чтобы игроки были в форме»",
-    "Эрик Кантона: «Обожаю зрелищный футбол. А кто в него играет? «Барселона». Кройфф не звал меня туда, я играл за «МЮ», в таком клубе либо играешь до конца карьеры, либо ты глуп и уходишь»"
+    "Эрик Кантона: «Обожаю зрелищный футбол. А кто в него играет? «Барселона». Кройфф не звал меня туда, я играл за «МЮ», в таком клубе либо играешь до конца карьеры, либо ты глуп и уходишь»",
+    "«Челси» сохраняет возможность возвращения Жоау Феликса",
+    "«Ньюкасл» разгромил «Ипсвич», «Брентфорд» победил «Фулхэм», «Ливерпуль» потерял очки",
+    "Леви Колвилл: «Мы должны соответствовать уровню этого матча»",
+    "Доминик Собослаи: «Мы заслуживали большего в матче с «Лидсом»",
+    "Ираола о 0:0 с «Лидсом»: «Ливерпуль» должен был выигрывать и сегодня, и у «Порту», но все решает реализация. Когда у тебя есть такие моменты, нужно забивать»",
+    "У Холанда 25 голов в 27 матчах сезона за клуб и сборную. Форвард «Ман Сити» забил «Челси»",
+    "Холанд – первый игрок, забивший 125 голов в АПЛ меньше чем за 150 игр. Форварду «Ман Сити» понадобилось 147 матчей",
+    "Ндиай забил первый гол за «Сити» – «Челси» в пустые ворота. Вингера купили за 60+5 млн фунтов"
   ],
   "daily": {
-    "2026-12-11": [
-      {
-        "short": "Kantona MYu muammosi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/592"
-      },
-      {
-        "short": "Nevill Siti jazolanishi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/593"
-      },
-      {
-        "short": "Goal YeChL favoritlari reytingini yangiladi",
-        "link": "https://t.me/premliga_uz/594"
-      },
-      {
-        "short": "Vivell MYu sport direktori bo‘lishi dargumon",
-        "link": "https://t.me/premliga_uz/595"
-      },
-      {
-        "short": "Chelsi Nusaga qiziqishni qayta tikladi",
-        "link": "https://t.me/premliga_uz/596"
-      },
-      {
-        "short": "Entso «Chelsi» bilan kelishuvdan qaytgan",
-        "link": "https://t.me/premliga_uz/597"
-      },
-      {
-        "short": "MYu Raum transferidan voz kechdi",
-        "link": "https://t.me/premliga_uz/598"
-      },
-      {
-        "short": "Yuventus 6-turdan so‘ng YELda peshqadam",
-        "link": "https://t.me/premliga_uz/599"
-      },
-      {
-        "short": "«Brayton» «Monako» bilan durang o‘ynadi",
-        "link": "https://t.me/premliga_uz/600"
-      },
-      {
-        "short": "Ingliz klublari yevrokuboklarda g‘alaba qozonmadi",
-        "link": "https://t.me/premliga_uz/601"
-      },
-      {
-        "short": "Xyurseler «Monako» bilan o‘yin haqida",
-        "link": "https://t.me/premliga_uz/602"
-      },
-      {
-        "short": "Aleks Skott «Chelsi»ga o‘tishi mumkin",
-        "link": "https://t.me/premliga_uz/603"
-      },
-      {
-        "short": "Tornike Kvaratsxeliya APL grandlari e'tiborida",
-        "link": "https://t.me/premliga_uz/604"
-      },
-      {
-        "short": "Martines eng og‘ir jarohati haqida gapirdi",
-        "link": "https://t.me/premliga_uz/605"
-      },
-      {
-        "short": "MYu mashg‘ulot maydonlariga projektor o‘rnatadi",
-        "link": "https://t.me/premliga_uz/606"
-      },
-      {
-        "short": "Nyorxor uzoq muddatga safdan chiqdi",
-        "link": "https://t.me/premliga_uz/607"
-      },
-      {
-        "short": "Edegor to‘liq tiklanganini bildirdi",
-        "link": "https://t.me/premliga_uz/608"
-      },
-      {
-        "short": "Shirer «Chelsi» va MYu o‘yinlarini bashorat qildi",
-        "link": "https://t.me/premliga_uz/609"
-      },
-      {
-        "short": "Martines Messining «Chelsi»ga mehrini aytdi",
-        "link": "https://t.me/premliga_uz/610"
-      },
-      {
-        "short": "Gullit Shirerning rafiqasi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/611"
-      },
-      {
-        "short": "Faoliyatini qutqarishi kerak bo‘lgan 5 yulduz",
-        "link": "https://t.me/premliga_uz/612"
-      },
-      {
-        "short": "Pochettino MYuga Niko Pasni olib kelishi mumkin",
-        "link": "https://t.me/premliga_uz/613"
-      },
-      {
-        "short": "Kantona zamonaviy futbol va himoyachilar haqida",
-        "link": "https://t.me/premliga_uz/614"
-      },
-      {
-        "short": "Kardinale «Napoli» va Allegri haqida gapirdi",
-        "link": "https://t.me/premliga_uz/615"
-      },
-      {
-        "short": "Falkao MYuga o‘tgan davrini esladi",
-        "link": "https://t.me/premliga_uz/616"
-      },
-      {
-        "short": "Adli gol urayotib tishining yarmini yo‘qotdi",
-        "link": "https://t.me/premliga_uz/617"
-      },
-      {
-        "short": "MYu Londonda autsayderlar jangida qatnashadi",
-        "link": "https://t.me/premliga_uz/618"
-      },
-      {
-        "short": "Mikel MYuni Gleyzerlardan qutqarish yo‘lini aytdi",
-        "link": "https://t.me/premliga_uz/619"
-      },
-      {
-        "short": "Jorjinyo mashhur penalti sirini ochdi",
-        "link": "https://t.me/premliga_uz/620"
-      },
-      {
-        "short": "Alonso va Mareska to‘qnashuvi oldidan tahlil",
-        "link": "https://t.me/premliga_uz/621"
-      },
-      {
-        "short": "Emega «Chelsi» muxlislariga bergan va'dasi haqida",
-        "link": "https://t.me/premliga_uz/622"
-      },
-      {
-        "short": "Mareska «Chelsi»dan ketganidan afsuslanmaydi",
-        "link": "https://t.me/premliga_uz/623"
-      },
-      {
-        "short": "Mareska «Siti»dagi pasayish sababini aytdi",
-        "link": "https://t.me/premliga_uz/624"
-      },
-      {
-        "short": "Ryudiger APLga qaytishi mumkin",
-        "link": "https://t.me/premliga_uz/625"
-      },
-      {
-        "short": "Virts APLda oyning eng yaxshi futbolchisi",
-        "link": "https://t.me/premliga_uz/627"
-      },
-      {
-        "short": "Mareska Entso Fernandes haqida gapirdi",
-        "link": "https://t.me/premliga_uz/628"
-      },
-      {
-        "short": "Farke APLda oyning eng yaxshi murabbiyi",
-        "link": "https://t.me/premliga_uz/629"
-      },
-      {
-        "short": "«Liverpul» Endoni sotishga tayyor",
-        "link": "https://t.me/premliga_uz/630"
-      },
-      {
-        "short": "«Komo» Zirkzee bo‘yicha «MYu»ga murojaat qilmoqchi",
-        "link": "https://t.me/premliga_uz/631"
-      },
-      {
-        "short": "APL 15-turi anonsi",
-        "link": "https://t.me/premliga_uz/632"
-      },
-      {
-        "short": "«Chelsi» Endrik uchun poygaga qo‘shildi",
-        "link": "https://t.me/premliga_uz/633"
-      },
-      {
-        "short": "Lisandro Martines «Liverpul»ga o‘tishi mumkin",
-        "link": "https://t.me/premliga_uz/634"
-      },
-      {
-        "short": "Martines «Siti»ga qarshi o‘yin haqida",
-        "link": "https://t.me/premliga_uz/635"
-      },
-      {
-        "short": "«Tottenxem»ning o‘zini oqlamagan 4 transferi",
-        "link": "https://t.me/premliga_uz/636"
-      },
-      {
-        "short": "«Liverpul» Xoll uchun kurashga qo‘shildi",
-        "link": "https://t.me/premliga_uz/637"
-      },
-      {
-        "short": "Kamara uchun «Liverpul» va «Chelsi» kurashmoqda",
-        "link": "https://t.me/premliga_uz/638"
-      },
-      {
-        "short": "«Man Siti» 207 ochkodan mahrum qilinishi mumkin",
-        "link": "https://t.me/premliga_uz/639"
-      },
-      {
-        "short": "«Lids» «Liverpul» bilan bahs oldidan yo‘qotishlarga…",
-        "link": "https://t.me/premliga_uz/640"
-      },
-      {
-        "short": "Arteta «Real»dan uchralgan mag‘lubiyat haqida gapirdi",
-        "link": "https://t.me/premliga_uz/641"
-      },
-      {
-        "short": "Alonso Palmer va Rojersning bazmi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/642"
-      },
-      {
-        "short": "Iraola «Lids» bilan o‘yin oldidan fikr bildirdi",
-        "link": "https://t.me/premliga_uz/643"
-      },
-      {
-        "short": "«Arsenal» Vinisius transferi shartlarini qo‘ydi",
-        "link": "https://t.me/premliga_uz/644"
-      },
-      {
-        "short": "Den Bern «Nyukasl» bilan shartnomani uzaytirdi",
-        "link": "https://t.me/premliga_uz/645"
-      },
-      {
-        "short": "Arteta «Arsenal» himoyasi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/646"
-      },
-      {
-        "short": "Pochettino «MYu»dagi o‘sish haqida gapirdi",
-        "link": "https://t.me/premliga_uz/647"
-      },
-      {
-        "short": "Pochettino Brununi yuqori baholadi",
-        "link": "https://t.me/premliga_uz/648"
-      },
-      {
-        "short": "Ugo Lyoris butsalarini mixga ildi",
-        "link": "https://t.me/premliga_uz/649"
-      }
-    ],
     "2026-12-12": [
       {
         "short": "Byornem «Siti» egalari bilan 54 uchrashuvni ochiqladi",
@@ -1404,6 +1231,12 @@
       {
         "short": "Kantona «Barselona» va «MYu» haqida fikr bildirdi",
         "link": "https://t.me/premliga_uz/683"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "short": "Joau Feliks «Chelsi»ga qaytishi mumkin",
+        "link": "https://t.me/premliga_uz/686"
       }
     ]
   },
