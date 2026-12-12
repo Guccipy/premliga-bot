@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «MYu» haqida: «Men bosh murabbiy emas, menejerman, chunki barchasini boshqarishim kerak. Futbolchilar qidirish, transferlar va ularning sport formasini nazorat qilaman»",
-      "short": "Pochettino MYudagi vazifalari haqida gapirdi",
-      "body": "«Manchester Yunayted» ustozi Maurisio Pochettino klubdagi vazifalari va jamoa jismoniy holatini yaxshilash borasidagi ishlari haqida to‘xtaldi.\n\n«Men shunchaki bosh murabbiy emas, menejerman, chunki barcha jarayonlarni boshqarishim shart. Futbolchilarni skauting qilish va transferlar bilan ham shug‘ullanaman, sababi oxir-oqibat aynan siz ular bilan bevosita ishlaysiz va til topishishingiz kerak», — dedi Pochettino.\n\nUning ta'kidlashicha, shtabning vazifasi klubdagi barcha bo‘limlarni yagona strategiya ostida birlashtirish va futbolchilarning doimo jismoniy jihatdan baquvvat hamda sog‘lom bo‘lishini ta'minlashdan iborat.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/754/9/share/9eee7a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467549-pochettino-ob-myu-ya-ne-glavnyj-trener-a-menedzher-potomu-chto-dolzhen.html"
-    },
-    {
       "title": "🗣 Erik Kantona: «Tomoshabop futbolni yoqtiraman. Bunday futbolni kim o‘ynaydi? «Barselona». Kroyff meni u yerga chaqirmagan, men «MYu»da o‘ynaganman, bunday klubda yo faoliyating oxirigacha qolasan, yo ahmoq bo‘lib ketasan»",
       "short": "Kantona «Barselona» va «MYu» haqida fikr bildirdi",
       "body": "«Manchester Yunayted»ning sobiq hujumchisi Erik Kantona ayni damda faqat o‘ziga yoqadigan jamoalar, xususan, «Barselona» uchrashuvlarini tomosha qilishini ma'lum qildi.\n\n«Men tomoshabop futbolni yaxshi ko‘raman, bunday futbolni esa «Barselona» o‘ynamoqda. Lamin Yamal kabi o‘yinchilarni kuzataman», — dedi Kantona.\n\nShuningdek, u o‘tmishga qaytish imkoni bo‘lsa ham faoliyatidan afsuslanmasligini aytdi: «Men «MYu»da o‘ynaganman va bu aqlbovar qilmas davr edi. Agar «MYu» yoki «Barselona»da o‘ynasang, faoliyating so‘nggi kunigacha shu yerda qolishing kerak. Yo bo‘lmasa, ozgina ahmoq bo‘lib klubdan ketasan. Kroyff esa meni hech qachon jamoasiga chaqirmagan, faqat xayrlashuv o‘yiniga taklif qilgan».",
@@ -1413,6 +1405,10 @@
       {
         "short": "«Liverpul» so‘nggi 5 o‘yinda faqat bir bor yutdi",
         "link": "https://t.me/premliga_uz/681"
+      },
+      {
+        "short": "Pochettino MYudagi vazifalari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/682"
       }
     ]
   },
