@@ -303,8 +303,6 @@
       15304
     ],
     "sportsru": [
-      1117457519,
-      1117457537,
       1117457547,
       1117457561,
       1117457611,
@@ -602,7 +600,9 @@
       1117467019,
       1117467073,
       1117467175,
-      1117467225
+      1117467225,
+      1117467307,
+      1117467356
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?",
     "🗣 Kantona «MYu» haqida: «Fergyuson 26 yil davomida qurgan narsa bor-yo‘g‘i bir necha yilda vayron qilindi. Muammo murabbiy yoki futbolchilarda emas, yuqoridan kelayotgan konseptsiyada»",
     "🗣 Nevill «Man Siti»dan 4-5 mavsum davomida 25-30 ochkodan olib tashlash kerak deb hisoblaydi: «Shunda ular yevrokuboklarga chiqa olmaydi. Agar ularning ligasi tushirilib, darhol qaytib kelishsa, bu noto‘g‘ri bo‘ladi»",
     "🏆 «Barselona» – Goal talqini bo‘yicha YeChLning bosh favoriti. «Real» – 2, «PSJ» – 3, «Arsenal» – 4, «Man Siti» – 5, «Bavariya» – 8, «Galatasaroy» – 16, «MYu» – 19-o‘rinda",
@@ -897,12 +896,12 @@
     "🎯 «Borussiya Dortmund» «Sanderlend» yarimhimoyachisini nishonga oldi",
     "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
     "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
-    "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda"
+    "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda",
+    "👔 Pochettino «MYu»ga sport direktori tanlashda yordam berishga tayyor. Murabbiy Mitchell nomzodini yoqlamoqda"
   ],
   "queue": [],
-  "gemini_next": 1797088616.686544,
+  "gemini_next": 1797093458.5938466,
   "recent_originals": [
-    "Вальверде о 4:2 с «Арсеналом»: «Реал» мог забить еще несколько голов во 2-й тайме, действуя активнее. Мы были сосредоточены, знали, как сложно защищаться на угловых»",
     "6 матчей без побед – худшая серия «Арсенала» с 2019-го. При Артете такое впервые",
     "Дуайт Йорк объяснил почему протесты болельщиков могли пойти на пользу «Манчестер Юнайтед»",
     "Моуринью о 4:2 с «Арсеналом»: «Невероятный матч, не могу сказать ничего негативного о своих игроках, я очень доволен. «Реал» впервые не будет играть в плей-офф и может стать 1-м»",
@@ -1051,7 +1050,8 @@
     "«Боруссия» Дортмунд нацелилась на полузащитника «Сандерленда»",
     "«Манчестер Юнайтед», «Тоттенхэм» и «Ньюкасл» следят за форвардом «Хоффенхайма»",
     "«Челси» досрочно вернет Гарначо из аренды в «Астон Вилле». Алехандро не входит в планы Эмери и Алонсо, ему будут искать новый клуб зимой (Фабрицио Романо)",
-    "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)"
+    "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)",
+    "Почеттино готов помочь «МЮ» с выбором спортивного директора. Тренер выступает за назначение Митчелла"
   ],
   "daily": {
     "2026-12-11": [
@@ -1372,6 +1372,10 @@
       {
         "short": "«MYu» Bart Verbryuggenga qiziqmoqda",
         "link": "https://t.me/premliga_uz/675"
+      },
+      {
+        "short": "Pochettino yangi sport direktori tanlashda yordam…",
+        "link": "https://t.me/premliga_uz/676"
       }
     ]
   },
