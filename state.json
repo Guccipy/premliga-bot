@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Alonso «Man Siti» bilan 3:3 haqida: «Chelsi» taslim bo‘lmadi, xarakter ko‘rsatdi, hisobni tenglashtirdi va uch ochko olmoqchi bo‘ldi, ammo ustunlikni saqlab qola olmadi. Durang — adolatli natija»",
-      "short": "Alonso «Siti» bilan 3:3 haqida gapirdi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 15-turida «Manchester Siti» bilan durangdan (3:3) so‘ng o‘z fikrlari bilan o‘rtoqlashdi:\n\n«Taqassurotlar, albatta, turlicha. Ikkinchi to‘pni o‘tkazib yuborgach, hisobda ustunlikni qaytardik, taslim bo‘lmadik va xarakter ko‘rsatdik. Hisob tenglashgach, har narsa yuz berishi mumkin edi. Menimcha, bir ochko — yetarlicha adolatli natija.\n\n1:2 hisobida ortda qolayotib yana xarakter ko‘rsatdik va 2 ta gol urdik, ammo ustunlikni ushlab qololmadik», — dedi Alonso.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/779/9/share/6f5783_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467799-alonso-o-33-s-man-siti-chelsi-ne-sdalsya-i-proyavil-xarakter-otygralsy.html"
-    },
-    {
       "title": "👮‍♂️ Palmer va Rojers «Siti» darvozasiga urilgan golni nishonlashda hibsga olinganlarni tasvirlashdi. Avvalroq politsiya «Chelsi» futbolchilarini 12 nafar ayol bilan birga mehmonxonadan chiqarib yuborgandi",
       "short": "Palmer va Rojers hibsni tasvirlashdi",
       "body": "Koul Palmer va Morgan Rojers OAVda ularning tungi sarguzashtlari haqida tarqalgan xabarlarga javoban o‘zgacha gol nishonlashni amalga oshirishdi.\n\nAPLning 15-turida «Chelsi» «Man Siti» bilan 3:3 hisobida durang o‘ynadi. Unda har ikki futbolchi bittadan to‘p kiritdi. Rojers o‘z golini nishonlayotganda, futbolchilar qo‘llarini orqaga qilib, go‘yo hibsga olingandek harakat qilishdi.\n\nBir necha kun oldin Palmer va Rojers yana 4 erkak hamda 12 ayol bilan tonggi 5 da mehmonxonaga kirmoqchi bo‘lgani, ammo politsiya ularni haydab chiqargani aytilgandi.",
@@ -1277,6 +1269,10 @@
       {
         "short": "«Barsa» kuchli beshlik rekordini yangiladi",
         "link": "https://t.me/premliga_uz/700"
+      },
+      {
+        "short": "Alonso «Siti» bilan 3:3 haqida gapirdi",
+        "link": "https://t.me/premliga_uz/701"
       }
     ]
   },
