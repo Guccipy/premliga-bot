@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
-      "short": "Xoland APL tarixidagi rekordni o'rnatdi",
-      "body": "Erling Xoland APLdagi gollari sonini 125 taga yetkazib oldi va tarixiy natija qayd etdi.\n\n«Manchester Siti» hujumchisi Angliya chempionati 15-turida «Chelsi» darvozasini aniq nishonga oldi.\n\nNorvegiyalik to'purar ushbu 125 talik dovonga 147 ta o'yinda erishdi. Natijada Xoland APL tarixida 150 tadan kam o'yinda 125 ta gol urishga muvaffaq bo'lgan ilk futbolchiga aylandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/772/2/share/20f57a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467722-xoland-pervyj-igrok-zabivshij-125-golov-v-apl-menshe-chem-za-150-igr-f.html"
-    },
-    {
       "title": "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi",
       "short": "Ndiay «Manchester Siti» safida ilk golini urdi",
       "body": "Iliman Ndiay «Manchester Siti» libosidagi debyut golini kiritdi.\n\n26 yoshli senegallik vinger APLning 15-turida «Chelsi»ga qarshi bahsda Elliot Andersonning pasidan so'ng bo'sh qolgan darvozani aniq nishonga oldi va hisobni 2:1 ko'rinishiga keltirdi.\n\n«Shaharliklar» Ndiayni yozgi transfer oynasida «Everton»dan 60+5 million funt evaziga xarid qilishgan edi. Bu bahs u uchun klub safidagi 18-uchrashuv bo'ldi.",
@@ -1217,6 +1209,10 @@
       {
         "short": "Xoland mavsumdagi 25-golini urdi",
         "link": "https://t.me/premliga_uz/691"
+      },
+      {
+        "short": "Xoland APL tarixidagi rekordni o'rnatdi",
+        "link": "https://t.me/premliga_uz/692"
       }
     ]
   },
