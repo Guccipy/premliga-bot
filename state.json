@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ «Nyukasl» «Ipsvich»ni tor-mor etdi, «Brentford» «Fulxem»ni yengdi, «Liverpul» ochko yo‘qotdi",
-      "short": "APL 15-turidan o'rin olgan 3 uchrashuv natijasi",
-      "body": "APLning 15-turida uchta o'yin bo'lib o'tdi. «Nyukasl» safarda «Ipsvich»ni 3:0 hisobida tor-mor etdi. Fernandes-Pardo 1 va 7-daqiqalarda dubl qayd etgan bo'lsa, 9-daqiqada O’Shi o'z darvozasini ishg'ol qildi.\n\n«Liverpul» o'z maydonida «Lids» bilan 0:0 hisobida durang o'ynab, kutilmaganda ochko yo'qotdi va turnir jadvalining yuqori qismidagi kurashda imkoniyatni boy berdi.\n\n«Brentford» esa «Fulxem» mehmoni bo'lib, Entoni (5-daqiqa) hamda Lyuis-Potterning (12-daqiqa) gollari evaziga 2:0 hisobida ishonchli g'alabaga erishdi.",
-      "image": "https://britball.net/_nw/153/96579993.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/njukasl_razgromil_ipsvich_brentford_pobedil_fulkhehm_liverpul_poterjal_ochki/2026-12-12-15309"
-    },
-    {
       "title": "🗣 Levi Kolvill: «Biz ushbu o‘yin darajasiga munosib bo‘lishimiz kerak»",
       "short": "Kolvill Xoland va «Siti»ga qarshi bahs haqida",
       "body": "«Chelsi» himoyachisi Levi Kolvill «Manchester Siti» forvardi Erling Xolandga qarshi to'qnashuv oldidan fikr bildirdi. U norvegiyalikni to'xtatish uchun butun bahs davomida maksimal konsentratsiyani saqlash lozimligini ta'kidladi: «U bitta imkoniyat olsa ham gol uradi. Biz o'yin darajasiga munosib bo'lishimiz shart».\n\nShuningdek, Kolvill jamoada oilaviy muhit hukm surishini va «Siti» safiga o'tgan sobiq jamoadoshlariga qarshi alohida ishtiyoq bilan to'p surishlarini qayd etdi.\n\nMa'lumot uchun, Xoland APLda «Chelsi»ga qarshi 8 ta o'yinda 4 ta gol va 2 ta assist muallifi bo'lgan hamda londonliklarga biror marta yutqazmagan (5 g'alaba).",
@@ -1237,6 +1229,10 @@
       {
         "short": "Joau Feliks «Chelsi»ga qaytishi mumkin",
         "link": "https://t.me/premliga_uz/686"
+      },
+      {
+        "short": "APL 15-turidan o'rin olgan 3 uchrashuv natijasi",
+        "link": "https://t.me/premliga_uz/687"
       }
     ]
   },
