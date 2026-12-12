@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
-      "short": "Edegor farzandi tug'ilgach o'zgargani haqida gapirdi",
-      "body": "«Arsenal» sardori Martin Edegor o'g'li Matteoning tug'ilishi uning hayotiy qarashlariga qanday ta'sir qilgani va futbolga boshqacha munosabatda bo'lishiga qanday yordam bergani haqida so'zlab berdi.\n\nSPORTbible'ga bergan intervyusida norvegiyalik futbolchi ota bo'lish vaqtning naqadar tez o'tishini his qildirganini aytdi. Endilikda u uyga qaytganda futbol haqidagi o'ylarni chetga surib, bor e'tiborini oilasiga qaratish ancha yengillashganini ta'kidladi.\n\nEdegor faoliyati davomida ko'p marta ko'chib yurganini, endi esa bir joyda muqim yashash imkoniyatini qadrlashini, London uning uchun haqiqiy uyga aylanganini ham qo'shimcha qildi.",
-      "image": "https://britball.net/_nw/152/16218994.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/martin_ehdegor_posle_rozhdenija_rebjonka_ja_izmenilsja_kak_chelovek/2026-12-12-15297"
-    },
-    {
       "title": "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
       "short": "«Benfika» Echeverri uchun 21 mln yevro tayyorlamoqda",
       "body": "«Benfika» «Manchester Siti»dan ijaraga olingan Klaudio Echeverrini to'liq sotib olmoqchi. Lissabon klubi argentinalik 20 yoshli yarimhimoyachini 21 million yevroga sotib olish bandini faollashtirishni va u bilan 2032 yilgacha besh yillik shartnoma imzolashni rejalashtirmoqda.\n\nBu haqda jurnalist Pedru Sousa Liga Now efirida ma'lum qildi. Shu bilan birga, kelishuvda «Manchester Siti» uchun 50 million yevro evaziga qayta sotib olish bandi ko'zda tutilgan bo'lib, ingliz klubi keyinchalik uni qaytarishi mumkin bo'ladi.\n\nEcheverri so'nggi paytlarda «Famalikan» va OFIga qarshi ketma-ket ikki g'alabali o'yinda gol urib, jamoada o'zini ko'rsatmoqda.",
@@ -1357,6 +1349,10 @@
       {
         "short": "Martines «Chelsi»ga sovrin yutish uchun kelganini aytdi",
         "link": "https://t.me/premliga_uz/665"
+      },
+      {
+        "short": "Edegor farzandi tug'ilgach o'zgargani haqida gapirdi",
+        "link": "https://t.me/premliga_uz/666"
       }
     ]
   },
