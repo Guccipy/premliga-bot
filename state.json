@@ -899,16 +899,7 @@
     "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
     "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi"
   ],
-  "queue": [
-    {
-      "title": "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi",
-      "short": "Ndiay «Manchester Siti» safida ilk golini urdi",
-      "body": "Iliman Ndiay «Manchester Siti» libosidagi debyut golini kiritdi.\n\n26 yoshli senegallik vinger APLning 15-turida «Chelsi»ga qarshi bahsda Elliot Andersonning pasidan so'ng bo'sh qolgan darvozani aniq nishonga oldi va hisobni 2:1 ko'rinishiga keltirdi.\n\n«Shaharliklar» Ndiayni yozgi transfer oynasida «Everton»dan 60+5 million funt evaziga xarid qilishgan edi. Bu bahs u uchun klub safidagi 18-uchrashuv bo'ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/774/2/share/18fdde_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467742-ndiaj-zabil-pervyj-gol-za-siti-chelsi-v-pustye-vorota-vingera-kupili-z.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797105706.042596,
   "recent_originals": [
     "Артета про 2:4: «Не хочу умалять заслуг «Реала», но «Арсенал» сам внес немалый вклад в такой результат. Забей Тимбер и сделай 3:4, кто знает, что мы бы обсуждали»",
@@ -1213,6 +1204,10 @@
       {
         "short": "Xoland APL tarixidagi rekordni o'rnatdi",
         "link": "https://t.me/premliga_uz/692"
+      },
+      {
+        "short": "Ndiay «Manchester Siti» safida ilk golini urdi",
+        "link": "https://t.me/premliga_uz/693"
       }
     ]
   },
