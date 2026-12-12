@@ -303,7 +303,6 @@
       15291
     ],
     "sportsru": [
-      1117457303,
       1117457334,
       1117457390,
       1117457454,
@@ -602,7 +601,8 @@
       1117466357,
       1117466433,
       1117466471,
-      1117466742
+      1117466742,
+      1117466775
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "❓ Kol Palmerning sevgilisi «Chelsi» futbolchisining janjalli tungi bazmiga qanday munosabat bildirdi?",
     "🗣 Iturralde Kurtuaning YeChL va La Ligadagi hakamlik haqidagi gaplariga munosabat bildirdi: «Unga 2025-yilda «Leypsig» va «Arsenal» bilan o‘yinlardan so‘ng hakamni tanqid qilganini eslatmoqchiman. Alvaresning ikki marta tegib ketishi haqidagi javobi-chi?»",
     "🗣 Gallas Saliba haqida: «Uning ketishi uchun eng ideal vaqt — agar «Arsenal» mavsum oxirida APL yoki YeChLda g‘olib chiqsa. U o‘zini eng yaxshi tomondan ko‘rsatdi, muxlislar minnatdor bo‘lishi mumkin»",
     "📊 Olise Transfermarkt’da narxi 200 mln yevroga yetgan Bundesliga tarixidagi ilk futbolchiga aylandi va tarixda beshinchi bo‘ldi. Chempionatning eng qimmat 10 futbolchisidan 6 nafari — «Bavariya»dan",
@@ -897,12 +896,12 @@
     "📄 Buyuk Britaniya bosh vaziri Byornem Manchester meri bo‘lganida «Siti» xo‘jayinlari bilan 54 ta uchrashuv o‘tkazgani haqidagi ma'lumotlarni e'lon qildi. Endi avval bittasi haqida aytgandi",
     "🗣 Buyuk Britaniya bosh vaziri «Siti» egalari bilan 54 ta uchrashuv haqida nafaqat sarlavhani o‘qishni so‘radi. Morgan Byornemga javob qaytardi: «Haqiqatni gapiring – xulosa chiqaramiz, siz barchani chalg‘itdingiz»",
     "🗣 Kantona JCH-2010ni Ispaniya emas, Kataloniya yutgan deb hisoblaydi: «O‘sha jamoa Kroyff falsafasi singdirilgan «Barselona» edi»",
-    "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00"
+    "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00",
+    "⚽️ «Manchester Siti» APL 15-turida «Chelsi» bilan o‘ynaydi. O‘yin boshlanishi — Toshkent vaqti bilan 22:30"
   ],
   "queue": [],
-  "gemini_next": 1797063099.8010721,
+  "gemini_next": 1797067866.3623428,
   "recent_originals": [
-    "Ротен о «ПСЖ»: «Они перестали быть фаворитами ЛЧ после травм Дуэ и Хвичи. Никто в атаке не взял игру на себя. Дембеле должен прибавить, всем надо изменить отношение»",
     "«В комнате стало холодно, и надо мной склонилась тень старухи. Я выбежал – и больше ни ногой. И сейчас иногда вижу лица – пишут, это связано с «третьим глазом». Экс-форвард «Ньюкасла» Куинн о паранормальном",
     "Эдегор о «Реале»: «Матчи против них – особенные. Находиться там в юном возрасте было невероятно ценно, я много научился. Главное – добиться победы после ничьей с «Тоттенхэмом»",
     "«Прекратите лгать 🤥». Мартинес выложил пост BBC c его цитатой, где он называет Бирмингем городом-кладбищем",
@@ -1051,7 +1050,8 @@
     "Премьер Великобритании Бернем опубликовал данные о 54 встречах с владельцами «Сити», когда был мэром Манчестера. Энди ранее заявлял об одной",
     "Премьер Великобритании попросил людей читать не только заголовок про 54 встречи с владельцами «Сити». Морган ответил Бернему: «Говорите правду – сделаем выводы, вы вводили всех в заблуждение»",
     "Кантона считает, что ЧМ-2010 выиграла Каталония, а не Испания: «Та команда была «Барселоной», пропитанной философией Кройффа»",
-    "«Ливерпуль» примет «Лидс» в 15-м туре АПЛ. Начало матча – в 18:00"
+    "«Ливерпуль» примет «Лидс» в 15-м туре АПЛ. Начало матча – в 18:00",
+    "«Манчестер Сити» сыграет с «Челси» в 15-м туре АПЛ. Начало матча – в 20:30"
   ],
   "daily": {
     "2026-12-11": [
@@ -1300,6 +1300,10 @@
       {
         "short": "«Liverpul» «Lids»ni qabul qiladi",
         "link": "https://t.me/premliga_uz/657"
+      },
+      {
+        "short": "«Man Siti» va «Chelsi» to‘qnashuvi",
+        "link": "https://t.me/premliga_uz/658"
       }
     ]
   },
