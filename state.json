@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
-      "short": "«Chelsi» Garnachoning ijarasini bekor qilmoqda",
-      "body": "Insayder Fabritsio Romanoning xabar berishicha, «Chelsi» ayni paytda «Aston Villa»da to‘p surayotgan vinger Alexandro Garnachoning ijarasini muddatidan oldin bekor qiladi.\n\nBirmingemliklar shartnomani bekor qilish bo‘yicha muzokaralarni boshlab yuborgan. Aslida kelishuv ma'lum shartlar bajarilsa futbolchini 42 million funtga sotib olish majburiyatini o‘z ichiga olgan edi, biroq argentinalik vinger Unai Emerining rejalariga kirmayapti.\n\n«Chelsi» ustozi Xabi Alonso ham Garnachoni o‘z jamoasida ko‘rmayapti. Shu sababli qishda unga yangi klub qidiriladi. U APLning ushbu mavsumida 4 ta bahsda maydonga tushgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/717/5/share/a7c788_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467175-chelsi-dosrochno-prervet-arendu-garnacho-v-aston-ville-alexandro-ne-vx.html"
-    },
-    {
       "title": "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda",
       "short": "«MYu» Bart Verbryuggenga qiziqmoqda",
       "body": "«Manchester Yunayted» «Brayton» posboni Bart Verbryuggenga qiziqish bildirmoqda, deb xabar beradi Teamtalk.\n\nMankunianliklar joriy mavsumda Senne Lamensning ishonchsiz o‘yinlari fonida 2027 yilda yangi darvozabon bilan shartnoma imzolashni maqsad qilgan va transfer bo‘yicha dastlabki ishlarni boshlab yuborgan.\n\nVerbryuggen bilan «Tottenxem» ham qiziqmoqda. Uning «Brayton» bilan shartnomasi 2028 yilgacha amal qiladi. Bart joriy APL mavsumida 14 ta o‘yin o‘tkazib, ularning 9 tasida o‘z darvozasi daxlsizligini saqlab qolgan.",
@@ -1381,6 +1373,10 @@
       {
         "short": "APL grandlari Fisnik Asslanini kuzatmoqda",
         "link": "https://t.me/premliga_uz/673"
+      },
+      {
+        "short": "«Chelsi» Garnachoning ijarasini bekor qilmoqda",
+        "link": "https://t.me/premliga_uz/674"
       }
     ]
   },
