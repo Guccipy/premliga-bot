@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
-      "short": "Palmerning «Siti»ga goli VARdan o‘tdi",
-      "body": "APL 15-turi doirasidagi bahsda Kol Palmerning «Manchester Siti» darvozasiga urgan goli ofsayd bo‘yicha uzoq tekshiruvdan so‘ng inobatga olindi.\n\nPalmer 78-daqiqada londonliklarni hisobda oldinga olib chiqqandi. «Shaharliklar» jarima maydonchasi oldida Estevao yiqilganidan so‘ng to‘p rikoshetlar orqali angliyalik futbolchiga kelib tushdi. Sem Barrott boshchiligidagi hakamlar brigadasi ehtimoliy ofsayd holatini sinchiklab tekshirib, yakunda golni hisobga oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/775/2/share/64e789_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467752-gol-palmera-siti-zaschitali-posle-proverki-var-na-ofsajd.html"
-    },
-    {
       "title": "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
       "short": "«Siti»ning 84-daqiqadagi goli hisoblandi",
       "body": "«Manchester Siti» va «Chelsi» o‘rtasidagi APL 15-tur uchrashuvining 84-daqiqasida mezbonlar hisobni tenglashtirdi (3:3). Bu vaziyat londonliklar darvozaboni Emiliano Martines va himoyachi Livay Kolvillning o‘zaro to‘qnashuvi oqibatida ro‘y berdi.\n\nArgentinalik darvozabon qanotdan uzatilgan to‘pni ushlab olganida, unga Kolvill kelib urildi. To‘qnashuv tufayli Emiliano to‘pni qo‘lidan chiqarib yubordi va u Livayning boshiga tegib to‘rga kirdi. VAR hakamlari fol hamda ofsayd ehtimolini uzoq o‘rganib chiqqach, bosh hakam Sem Barrott golni inobatga oldi.",
@@ -1237,6 +1229,10 @@
       {
         "short": "Richards «Siti» — «Chelsi» durangi haqida",
         "link": "https://t.me/premliga_uz/696"
+      },
+      {
+        "short": "Palmerning «Siti»ga goli VARdan o‘tdi",
+        "link": "https://t.me/premliga_uz/697"
       }
     ]
   },
