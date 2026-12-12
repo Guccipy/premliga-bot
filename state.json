@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      14999,
-      15003,
-      15006,
-      15008,
-      14990,
-      14991,
       14992,
       15009,
       15010,
@@ -300,11 +294,15 @@
       15295,
       15296,
       15297,
-      15298
+      15298,
+      15300,
+      15299,
+      15301,
+      15302,
+      15303,
+      15304
     ],
     "sportsru": [
-      1117457464,
-      1117457491,
       1117457519,
       1117457537,
       1117457547,
@@ -602,7 +600,9 @@
       1117466775,
       1117466870,
       1117467019,
-      1117467073
+      1117467073,
+      1117467175,
+      1117467225
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "✈️ 15 minggacha «Sanderlend» fanatlari «Nyukasl» ishqibozlariga alam qildirish uchun Milanga yo‘l oldi",
-    "🦁 Erik Dayyer murabbiylik ambitsiyalari va Angliya terma jamoasiga qaytish orzusi haqida gapirdi",
-    "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
-    "🗣 «Erka bola»: Pirs Morgan Londondagi mehmonxona mojarosidan so‘ng Kol Palmerni keskin tanqid qildi",
-    "🎬 «Chelsi» afsonaviy Frenk Lempard haqida hujjatli film anons qildi",
-    "⚖️ Buyuk Britaniya muxolifati Endi Byornemning «Manchester Siti» rahbariyati bilan uchrashuvlari tafsilotlarini oshkor qilishni talab qildi",
-    "🗣 Aleksis Mak Allisterning otasi «Liverpul» bilan muzokaralar barbod bo‘lgani haqidagi xabarlarga munosabat bildirdi",
     "🌟 Bekxem rekordini yangiladi va Ronalduning raqamini meros qilib oldi: Karlush Forbsh kim o‘zi?",
     "🗣 Kantona «MYu» haqida: «Fergyuson 26 yil davomida qurgan narsa bor-yo‘g‘i bir necha yilda vayron qilindi. Muammo murabbiy yoki futbolchilarda emas, yuqoridan kelayotgan konseptsiyada»",
     "🗣 Nevill «Man Siti»dan 4-5 mavsum davomida 25-30 ochkodan olib tashlash kerak deb hisoblaydi: «Shunda ular yevrokuboklarga chiqa olmaydi. Agar ularning ligasi tushirilib, darhol qaytib kelishsa, bu noto‘g‘ri bo‘ladi»",
@@ -897,18 +890,67 @@
     "🗣 Emiliano Martines: «Men «Chelsi»ga sovrinlar yutish uchun kelganman»",
     "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
     "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
-    "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»"
+    "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»",
+    "👔 Charli Ouen va Ed Leng shtab qayta tuzilishi fonida «Manchester Yunayted»dan ketishi mumkin",
+    "🗣 Jeymi Karrager Enso Mareskani hatto klub quyi ligaga tushirilsa ham «Manchester Siti»da qolishga chaqirdi",
+    "⚠️ Emmanuel Emega «Chelsi»da Romelu Lukakuning murakkab yo‘lini takrorlashi mumkin",
+    "🎯 «Borussiya Dortmund» «Sanderlend» yarimhimoyachisini nishonga oldi",
+    "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
+    "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
+    "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797083794.2996137,
+  "queue": [
+    {
+      "title": "🗣 Jeymi Karrager Enso Mareskani hatto klub quyi ligaga tushirilsa ham «Manchester Siti»da qolishga chaqirdi",
+      "short": "Karrager Mareskani «Siti»da qolishga chaqirdi",
+      "body": "«Liverpul»ning sobiq himoyachisi Jeymi Karrager Enso Mareska moliyaviy qoidabuzarliklar sabab «Manchester Siti» quyi ligaga tushirib yuborilgan taqdirda ham klubda qolishi kerak, deb hisoblaydi. \n\nThe Telegraph nashridagi ruknida Karrager italiyalik mutaxassis ketmasdan, jamoani qayta qurishda bosh qahramonga aylanishi va sadoqat ko‘rsatishi mumkinligini ta'kidladi.\n\nMustaqil komissiya «Manchester Siti»ni moliyaviy qoidalarni buzishda aybdor deb topgan, biroq klub apellyatsiya bergan va yakuniy jazo hali noma'lum. Mareskaning o‘zi esa rahbariyat bilan munosabatlarida hech narsa o‘zgarmaganini bildirgan.",
+      "image": "https://britball.net/_nw/153/31722851.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhejmi_karrager_prizval_ehnco_maresku_ostatsja_v_manchester_siti_dazhe_pri_vylete_kluba/2026-12-12-15301"
+    },
+    {
+      "title": "⚠️ Emmanuel Emega «Chelsi»da Romelu Lukakuning murakkab yo‘lini takrorlashi mumkin",
+      "short": "Lebof Emeganing «Chelsi»dagi holatidan xavotirda",
+      "body": "«Chelsi»ning sobiq himoyachisi Frank Lebof Emmanuel Emega London klubiga o‘tishga shoshilgan bo‘lishi mumkinligini aytib, unga «Strasbur»da uzoqroq qolish foydaliroq bo‘lardi deb hisoblaydi.\n\nEmega «Chelsi» safida 4 ta gol urgan bo‘lsa-da, jarohatdan forig‘ bo‘layotgan Joan Pedroning qaytishi niderlandiyalik forvardning o‘yin vaqtini qisqartirishi mumkin. Lebof forvardga yanvarda ijaraga ketish variantini ham inkor etmadi.\n\nMutaxassis yuqori raqobat fonida Romelu Lukakuning London klubidagi murakkab tajribasini eslatib, hujumchi kelajagi Pedroning qaytishidan so‘ng oydinlashishini bildirdi.",
+      "image": "https://britball.net/_nw/153/78460238.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmmanuehl_ehmega_mozhet_povtorit_neprostoj_put_romelu_lukaku_v_chelsi/2026-12-12-15302"
+    },
+    {
+      "title": "🎯 «Borussiya Dortmund» «Sanderlend» yarimhimoyachisini nishonga oldi",
+      "short": "«Borussiya D» Kris Riggni nishonga oldi",
+      "body": "«Borussiya Dortmund» «Sanderlend»ning 19 yoshli yarimhimoyachisi Kris Riggni diqqat bilan kuzatmoqda va 2027 yilning yozida uning transferi bo‘yicha aniq taklif bilan chiqishga tayyorlanmoqda. Bu haqda TEAMtalk xabar bermoqda.\n\nNemis klubi skautlari ingliz futbolchisining texnikasi, to‘p bilan sovuqqonligi va taktik yetukligini yuqori baholamoqda. O‘tgan yozda bir nechta takliflarni rad etgan «Sanderlend» Riggni to‘g‘ridan-to‘g‘ri raqibi «Nyukasl»ga sotishni istamayapti.\n\nJoriy mavsumda Rigg 17 ta uchrashuv o‘tkazgan. Uning transferiga boshqa Yevropa grandlari ham qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/153/46728846.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/borussija_dortmund_nacelilas_na_poluzashhitnika_sanderlenda/2026-12-12-15303"
+    },
+    {
+      "title": "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
+      "short": "APL grandlari Fisnik Asslanini kuzatmoqda",
+      "body": "«Xoffenxaym» hujumchisi Fisnik Asslani APL klublari e'tiboriga tushdi. TEAMtalk xabariga ko‘ra, «Manchester Yunayted», «Tottenxem» va «Nyukasl» vakillari Yevropa Ligasida «Anderlext»ga qarshi o‘yinda (4:1) 24 yoshli forvardni kuzatishgan.\n\nAsslani ushbu uchrashuvda xet-trik qayd etib, bitta assist muallifi bo‘ldi. Har uchala klub yanvar transfer oynasida hujum chizig‘ini kuchaytirishni rejalashtirmoqda. Xususan, Benyamin Sheshkoning jarohatidan so‘ng Pochettino uchun hujumchi olish ustuvor vazifalardan biri hisoblanadi.\n\nShuningdek, so‘nggi oylarda uni «Chelsi» va «Man Siti» ham kuzatgan.",
+      "image": "https://britball.net/_nw/153/34304357.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_tottenkhehm_i_njukasl_sledjat_za_forvardom_khoffenkhajma/2026-12-12-15304"
+    },
+    {
+      "title": "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
+      "short": "«Chelsi» Garnachoning ijarasini bekor qilmoqda",
+      "body": "Insayder Fabritsio Romanoning xabar berishicha, «Chelsi» ayni paytda «Aston Villa»da to‘p surayotgan vinger Alexandro Garnachoning ijarasini muddatidan oldin bekor qiladi.\n\nBirmingemliklar shartnomani bekor qilish bo‘yicha muzokaralarni boshlab yuborgan. Aslida kelishuv ma'lum shartlar bajarilsa futbolchini 42 million funtga sotib olish majburiyatini o‘z ichiga olgan edi, biroq argentinalik vinger Unai Emerining rejalariga kirmayapti.\n\n«Chelsi» ustozi Xabi Alonso ham Garnachoni o‘z jamoasida ko‘rmayapti. Shu sababli qishda unga yangi klub qidiriladi. U APLning ushbu mavsumida 4 ta bahsda maydonga tushgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/717/5/share/a7c788_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467175-chelsi-dosrochno-prervet-arendu-garnacho-v-aston-ville-alexandro-ne-vx.html"
+    },
+    {
+      "title": "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda",
+      "short": "«MYu» Bart Verbryuggenga qiziqmoqda",
+      "body": "«Manchester Yunayted» «Brayton» posboni Bart Verbryuggenga qiziqish bildirmoqda, deb xabar beradi Teamtalk.\n\nMankunianliklar joriy mavsumda Senne Lamensning ishonchsiz o‘yinlari fonida 2027 yilda yangi darvozabon bilan shartnoma imzolashni maqsad qilgan va transfer bo‘yicha dastlabki ishlarni boshlab yuborgan.\n\nVerbryuggen bilan «Tottenxem» ham qiziqmoqda. Uning «Brayton» bilan shartnomasi 2028 yilgacha amal qiladi. Bart joriy APL mavsumida 14 ta o‘yin o‘tkazib, ularning 9 tasida o‘z darvozasi daxlsizligini saqlab qolgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/722/5/share/c357d1_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467225-myu-interesuetsya-vratarem-brajtona-verbryuggenom-teamtalk.html"
+    }
+  ],
+  "gemini_next": 1797088616.686544,
   "recent_originals": [
-    "«Арсенал» пропустил 4 гола за матч впервые с 2023 года",
-    "Морган о дубле Мбаппе «Арсеналу»: «Килиан – гений. Очень напоминает Роналдо»",
-    "«Реал» выиграл все 7 матчей без Винисиуса в старте",
-    "«Арсенал» не выигрывает 6 матчей. У команды Артеты поражение и 5 ничьих за последний месяц",
-    "У «Ливерпуля» 2-е поражение при 4 победах в 6 матчах ЛЧ. Дальше – выезд к «Интеру»",
-    "«Реал» впервые обыграл «Арсенал» – после трех поражений и ничьей",
-    "У клубов АПЛ нет побед в 6-м туре ЛЧ. «Арсенал», «Ман Сити» и «Ливерпуль» проиграли, «МЮ» и «Астон Вилла» сыграли вничью",
     "Вальверде о 4:2 с «Арсеналом»: «Реал» мог забить еще несколько голов во 2-й тайме, действуя активнее. Мы были сосредоточены, знали, как сложно защищаться на угловых»",
     "6 матчей без побед – худшая серия «Арсенала» с 2019-го. При Артете такое впервые",
     "Дуайт Йорк объяснил почему протесты болельщиков могли пойти на пользу «Манчестер Юнайтед»",
@@ -1051,7 +1093,14 @@
     "Эмилиано Мартинес: «Я пришёл в «Челси», чтобы выигрывать титулы»",
     "Мартин Эдегор: «После рождения ребёнка я изменился как человек»",
     "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
-    "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»"
+    "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»",
+    "Чарли Оуэн и Эд Ленг могут уйти из «Манчестер Юнайтед» на фоне перестройки штаба",
+    "Джейми Каррагер призвал Энцо Мареску остаться в «Манчестер Сити» даже при вылете клуба",
+    "Эммануэль Эмега может повторить непростой путь Ромелу Лукаку в «Челси»",
+    "«Боруссия» Дортмунд нацелилась на полузащитника «Сандерленда»",
+    "«Манчестер Юнайтед», «Тоттенхэм» и «Ньюкасл» следят за форвардом «Хоффенхайма»",
+    "«Челси» досрочно вернет Гарначо из аренды в «Астон Вилле». Алехандро не входит в планы Эмери и Алонсо, ему будут искать новый клуб зимой (Фабрицио Романо)",
+    "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)"
   ],
   "daily": {
     "2026-12-11": [
@@ -1344,6 +1393,10 @@
       {
         "short": "Slot «Liverpul»dagi faoliyati haqida gapirdi",
         "link": "https://t.me/premliga_uz/668"
+      },
+      {
+        "short": "MYu fitnes-trenerlari ketishi mumkin",
+        "link": "https://t.me/premliga_uz/669"
       }
     ]
   },
