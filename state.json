@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📋 «Liverpul» — «Lids» va APLning yana ikki uchrashuvi uchun boshlang‘ich tarkiblar",
-      "short": "«Liverpul» — «Lids» o‘yini tarkiblari ma'lum",
-      "body": "APLning 15-turidan o‘rin olgan «Ipsvich» — «Nyukasl», «Liverpul» — «Lids» va «Fulxem» — «Brentford» bahslari Toshkent vaqti bilan 20:00 da boshlanadi.\n\n«Liverpul» tarkibi: Alisson, Jake, Munyos, Nyoni, Arauxo, Virts, Gakpo, Gomes, Isak, Kerkez, Soboslai.\n\n«Lids» tarkibi: Trafford, Muxaremovich, Ampadu, Gudmundsson, Bogl, Jastin, Kalvert-Lyuin, Longstaff, Tanaka, Uilson, Elvedi.\n\n«Nyukasl» safida Gornichek, Xoll, Byorn, Joelinton, Merfi kabi futbolchilar ilk daqiqalardan tushadi. Jamoalar o‘yinga to‘liq tayyor.",
-      "image": "https://britball.net/_nw/153/25781567.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/startovye_sostavy_na_matchi_liverpul_lids_i_eshhjo_dve_vstrechi_apl/2026-12-12-15306"
-    },
-    {
       "title": "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
       "short": "«Man Siti» — «Chelsi» bahsi tarkiblari ma'lum",
       "body": "«Manchester Siti» va «Chelsi» APLning markaziy bellashuvi oldidan boshlang‘ich tarkiblarni e'lon qildi. «Etixad»dagi uchrashuv Toshkent vaqti bilan 22:30 da start oladi.\n\n«Chelsi» tarkibi: Martines, Palestra, Achimpong, Kolvill, Chavarriya, Laviya, Kaysedo (sardor), Palmer, Rojers, Netu, Emega.\n\n«Manchester Siti» tarkibi: Donnarumma, Xusanov, Diash, Gexi, Gvardiol, Buaddi, Anderson, Fernandes, Semenyo, Doku, Xoland.\n\nKoul Palmer va Morgan Rojers sobiq klublariga qarshi asosiy tarkibda maydonga tushadi.",
@@ -1405,6 +1397,10 @@
       {
         "short": "Upamekanoga Ispaniya va Angliyadan qiziqish bor",
         "link": "https://t.me/premliga_uz/677"
+      },
+      {
+        "short": "«Liverpul» — «Lids» o‘yini tarkiblari ma'lum",
+        "link": "https://t.me/premliga_uz/678"
       }
     ]
   },
