@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Deniel Starrij «Chelsi» nega «Siti» bilan durangdan mamnun bo‘lishi mumkinligini tushuntirdi",
-      "short": "Starrij «Siti» — «Chelsi» bahsi haqida",
-      "body": "«Liverpul» va Angliya terma jamoasi sobiq forvardi Deniel Starrij APL 15-turida «Manchester Siti» va «Chelsi» o‘rtasidagi durang (3:3) haqida fikr bildirdi. Ekspertning fikricha, «Siti» ochko yo‘qotganidan xafa bo‘ladi, «Chelsi» esa so‘nggi daqiqalardagi xatoga qaramay, o‘z o‘yinidan qoniqish hosil qilishi mumkin.\n\nStarrij «Chelsi» bir necha bor o‘yinga qaytib, xarakter ko‘rsatganini qayd etdi. Shuningdek, u maydon tashqarisidagi shov-shuvlarga qaramay yaxshi o‘yin ko‘rsatgan Kol Palmer va Morgan Rojersni alohida maqtab, jamoa o‘yin sifatidan mamnun bo‘lishi kerakligini aytdi.",
-      "image": "https://britball.net/_nw/153/95864169.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dehniel_starridzh_objasnil_pochemu_chelsi_mozhet_byt_dovolen_nichej_s_siti/2026-12-12-15314"
-    },
-    {
       "title": "🗣 Mayka Richards «Manchester Siti» va «Chelsi» durangini adolatli natija deb atadi",
       "short": "Richards «Siti» — «Chelsi» durangi haqida",
       "body": "«Manchester Siti» sobiq himoyachisi Mayka Richards «shaharliklar» va «Chelsi» o‘rtasidagi sermahsul durang (3:3) borasida fikr bildirdi. Ekspert ikkinchi bo‘lim voqealarga juda boy o‘tganini aytib, durangni maydondagi holatga ko‘ra adolatli natija deb baholadi.\n\nRichardsning so‘zlariga ko‘ra, «Siti» 2:1 hisobida oldinga chiqib olib, ustunlikni boy berganidan qattiq afsuslanadi. Shu bilan birga, u ajoyib bahs o‘tkazgan Elliot Andersonni hamda tanaffusdan keyin maydonga tushib ikki bor to‘p kiritgan Illiman Ndiayening o‘yinini alohida ta'kidladi.",
@@ -1245,6 +1237,10 @@
       {
         "short": "Gudmundsson «Liverpul» bilan durang haqida",
         "link": "https://t.me/premliga_uz/694"
+      },
+      {
+        "short": "Starrij «Siti» — «Chelsi» bahsi haqida",
+        "link": "https://t.me/premliga_uz/695"
       }
     ]
   },
