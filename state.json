@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Borussiya Dortmund» «Sanderlend» yarimhimoyachisini nishonga oldi",
-      "short": "«Borussiya D» Kris Riggni nishonga oldi",
-      "body": "«Borussiya Dortmund» «Sanderlend»ning 19 yoshli yarimhimoyachisi Kris Riggni diqqat bilan kuzatmoqda va 2027 yilning yozida uning transferi bo‘yicha aniq taklif bilan chiqishga tayyorlanmoqda. Bu haqda TEAMtalk xabar bermoqda.\n\nNemis klubi skautlari ingliz futbolchisining texnikasi, to‘p bilan sovuqqonligi va taktik yetukligini yuqori baholamoqda. O‘tgan yozda bir nechta takliflarni rad etgan «Sanderlend» Riggni to‘g‘ridan-to‘g‘ri raqibi «Nyukasl»ga sotishni istamayapti.\n\nJoriy mavsumda Rigg 17 ta uchrashuv o‘tkazgan. Uning transferiga boshqa Yevropa grandlari ham qiziqish bildirmoqda.",
-      "image": "https://britball.net/_nw/153/46728846.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/borussija_dortmund_nacelilas_na_poluzashhitnika_sanderlenda/2026-12-12-15303"
-    },
-    {
       "title": "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
       "short": "APL grandlari Fisnik Asslanini kuzatmoqda",
       "body": "«Xoffenxaym» hujumchisi Fisnik Asslani APL klublari e'tiboriga tushdi. TEAMtalk xabariga ko‘ra, «Manchester Yunayted», «Tottenxem» va «Nyukasl» vakillari Yevropa Ligasida «Anderlext»ga qarshi o‘yinda (4:1) 24 yoshli forvardni kuzatishgan.\n\nAsslani ushbu uchrashuvda xet-trik qayd etib, bitta assist muallifi bo‘ldi. Har uchala klub yanvar transfer oynasida hujum chizig‘ini kuchaytirishni rejalashtirmoqda. Xususan, Benyamin Sheshkoning jarohatidan so‘ng Pochettino uchun hujumchi olish ustuvor vazifalardan biri hisoblanadi.\n\nShuningdek, so‘nggi oylarda uni «Chelsi» va «Man Siti» ham kuzatgan.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Lebof Emeganing «Chelsi»dagi holatidan xavotirda",
         "link": "https://t.me/premliga_uz/671"
+      },
+      {
+        "short": "«Borussiya D» Kris Riggni nishonga oldi",
+        "link": "https://t.me/premliga_uz/672"
       }
     ]
   },
