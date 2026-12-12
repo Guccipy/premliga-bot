@@ -303,9 +303,6 @@
       15307
     ],
     "sportsru": [
-      1117457561,
-      1117457611,
-      1117457655,
       1117457707,
       1117457751,
       1117457757,
@@ -602,7 +599,10 @@
       1117467225,
       1117467307,
       1117467356,
-      1117467419
+      1117467419,
+      1117467497,
+      1117467549,
+      1117467574
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Chelsi» Antonio Nusaga qiziqishni qayta tikladi, u uchun 85 million funtgacha talab qilinmoqda",
-    "✍️ Entso Fernandes «Chelsi» bilan yangi shartnomani og‘zaki kelishib olgan, ammo «Man Siti»ga o‘tish uchun fikridan qaytgan",
-    "❌ «Manchester Yunayted» yanvarda David Raum transferidan voz kechdi",
     "📊 «Yuventus» 6-turdan so‘ng YELda peshqadamlik qilmoqda. «Bayer» — 2, «Benfika» — 3, «Bornmut» — 4, «Milan» — 14, Zaxaryanning «Sosyedad»i — 20-o‘rinda",
     "🤝 Dramatik durang: «Brayton» «Monako»ni to‘xtata olmadi",
     "❌ Ushbu haftada to‘qqizta ingliz klubining birortasi ham yevrokuboklarda g‘alaba qozonmadi",
@@ -897,14 +894,31 @@
     "👀 Dayo Upamekano Ispaniya va Angliya klublari e'tiborini tortdi",
     "📋 «Liverpul» — «Lids» va APLning yana ikki uchrashuvi uchun boshlang‘ich tarkiblar",
     "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
-    "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda"
+    "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda",
+    "📉 «Liverpul» so‘nggi 5 ta o‘yinda 1 g‘alaba, 2 durang va 2 mag‘lubiyat qayd etdi",
+    "🗣 Pochettino «MYu» haqida: «Men bosh murabbiy emas, menejerman, chunki barchasini boshqarishim kerak. Futbolchilar qidirish, transferlar va ularning sport formasini nazorat qilaman»",
+    "🗣 Erik Kantona: «Tomoshabop futbolni yoqtiraman. Bunday futbolni kim o‘ynaydi? «Barselona». Kroyff meni u yerga chaqirmagan, men «MYu»da o‘ynaganman, bunday klubda yo faoliyating oxirigacha qolasan, yo ahmoq bo‘lib ketasan»"
   ],
-  "queue": [],
-  "gemini_next": 1797098218.6939752,
+  "queue": [
+    {
+      "title": "🗣 Pochettino «MYu» haqida: «Men bosh murabbiy emas, menejerman, chunki barchasini boshqarishim kerak. Futbolchilar qidirish, transferlar va ularning sport formasini nazorat qilaman»",
+      "short": "Pochettino MYudagi vazifalari haqida gapirdi",
+      "body": "«Manchester Yunayted» ustozi Maurisio Pochettino klubdagi vazifalari va jamoa jismoniy holatini yaxshilash borasidagi ishlari haqida to‘xtaldi.\n\n«Men shunchaki bosh murabbiy emas, menejerman, chunki barcha jarayonlarni boshqarishim shart. Futbolchilarni skauting qilish va transferlar bilan ham shug‘ullanaman, sababi oxir-oqibat aynan siz ular bilan bevosita ishlaysiz va til topishishingiz kerak», — dedi Pochettino.\n\nUning ta'kidlashicha, shtabning vazifasi klubdagi barcha bo‘limlarni yagona strategiya ostida birlashtirish va futbolchilarning doimo jismoniy jihatdan baquvvat hamda sog‘lom bo‘lishini ta'minlashdan iborat.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/754/9/share/9eee7a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467549-pochettino-ob-myu-ya-ne-glavnyj-trener-a-menedzher-potomu-chto-dolzhen.html"
+    },
+    {
+      "title": "🗣 Erik Kantona: «Tomoshabop futbolni yoqtiraman. Bunday futbolni kim o‘ynaydi? «Barselona». Kroyff meni u yerga chaqirmagan, men «MYu»da o‘ynaganman, bunday klubda yo faoliyating oxirigacha qolasan, yo ahmoq bo‘lib ketasan»",
+      "short": "Kantona «Barselona» va «MYu» haqida fikr bildirdi",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Erik Kantona ayni damda faqat o‘ziga yoqadigan jamoalar, xususan, «Barselona» uchrashuvlarini tomosha qilishini ma'lum qildi.\n\n«Men tomoshabop futbolni yaxshi ko‘raman, bunday futbolni esa «Barselona» o‘ynamoqda. Lamin Yamal kabi o‘yinchilarni kuzataman», — dedi Kantona.\n\nShuningdek, u o‘tmishga qaytish imkoni bo‘lsa ham faoliyatidan afsuslanmasligini aytdi: «Men «MYu»da o‘ynaganman va bu aqlbovar qilmas davr edi. Agar «MYu» yoki «Barselona»da o‘ynasang, faoliyating so‘nggi kunigacha shu yerda qolishing kerak. Yo bo‘lmasa, ozgina ahmoq bo‘lib klubdan ketasan. Kroyff esa meni hech qachon jamoasiga chaqirmagan, faqat xayrlashuv o‘yiniga taklif qilgan».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/757/4/share/459ea7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117467574-erik-kantona-obozhayu-zrelishhnyj-futbol-a-kto-v-nego-igraet-barselona.html"
+    }
+  ],
+  "gemini_next": 1797103051.945249,
   "recent_originals": [
-    "Ираола о поражении от «Порту»: «Ливерпуль» был очень хорош 80 минут, контролировал игру. Даже 1:1 было бы несправедливо, а уж 1:2 – тем более»",
-    "Артера про 2:4 с «Реалом»: «Я разочарован и результатом, и тем, как «Арсенал» отдал игру, и тем, как пропускал. Из-за наших ошибок задача стала слишком сложной»",
-    "Фарьоли о победе над «Ливерпулем»: «При счете 1:1 игроки «Порту» в один голос сказали: «Мы выиграем этот матч». Не думаю, что такой результат – случайность»",
     "Цимикас про 1:2 с «Порту»: «Ливерпуль» контролировали ход игры 80 минут. Очень разочарован результатом. Мы совершаем одну и ту же ошибку: игра не заканчивается на 80-й минуте»",
     "Артета впервые проиграл испанскому клубу в ЛЧ как тренер «Арсенала» – «Реалу». Было 8 побед и 1 ничья",
     "Мбаппе уничтожил защиту «Арсенала», «Реал» забил 4 за тайм: видеообзор лондонского пожара 🔥",
@@ -1051,7 +1065,10 @@
     "Дайо Упамекано заинтересовал клубы из Испании и Англии",
     "Стартовые составы на матчи «Ливерпуль» — «Лидс» и ещё две встречи АПЛ",
     "Стали известны составы «Челси» и «Манчестер Сити» на центральный матч тура",
-    "«Ливерпулю» и «Тоттенхэму» интересен де Винтер. «Милан» хочет 40 млн евро за защитника (Nieuwsblad)"
+    "«Ливерпулю» и «Тоттенхэму» интересен де Винтер. «Милан» хочет 40 млн евро за защитника (Nieuwsblad)",
+    "У «Ливерпуля» 1 победа, 2 ничьих и 2 поражения в 5 последних матчах",
+    "Почеттино об «МЮ»: «Я не главный тренер, а менеджер, потому что должен всем управлять. Я занимаюсь поиском игроков и трансферами, слежу, чтобы игроки были в форме»",
+    "Эрик Кантона: «Обожаю зрелищный футбол. А кто в него играет? «Барселона». Кройфф не звал меня туда, я играл за «МЮ», в таком клубе либо играешь до конца карьеры, либо ты глуп и уходишь»"
   ],
   "daily": {
     "2026-12-11": [
@@ -1392,6 +1409,10 @@
       {
         "short": "«Liverpul» va «Tottenxem» de Vinterga qiziqmoqda",
         "link": "https://t.me/premliga_uz/680"
+      },
+      {
+        "short": "«Liverpul» so‘nggi 5 o‘yinda faqat bir bor yutdi",
+        "link": "https://t.me/premliga_uz/681"
       }
     ]
   },
