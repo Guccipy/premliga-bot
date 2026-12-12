@@ -899,16 +899,7 @@
     "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
     "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda"
   ],
-  "queue": [
-    {
-      "title": "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda",
-      "short": "«Liverpul» va «Tottenxem» de Vinterga qiziqmoqda",
-      "body": "«Milan» himoyachisi Koni de Vinter APL klublari e'tiboriga tushdi.\n\nNieuwsblad nashri xabariga ko‘ra, «Liverpul» va «Tottenxem» belgiyalik futbolchining vakillari bilan aloqaga chiqqan. Ingliz jamoalari 23 yoshli futbolchini yanvardoq o‘z safiga qo‘shib olish niyatida, biroq muzokaralar hozircha dastlabki bosqichda. Shuningdek, de Vinterga boshqa klublar ham qiziqish bildirmoqda.\n\n«Rossoneri» himoyachining transferi uchun taxminan 40 million yevro talab qilishi kutilmoqda. De Vinter joriy A Seriya mavsumida 14 ta o‘yinda maydonga tushdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/741/9/share/e1ed5d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117467419-liverpulyu-i-tottenxemu-interesen-de-vinter-milan-xochet-40-mln-evro-z.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797098218.6939752,
   "recent_originals": [
     "Ираола о поражении от «Порту»: «Ливерпуль» был очень хорош 80 минут, контролировал игру. Даже 1:1 было бы несправедливо, а уж 1:2 – тем более»",
@@ -1397,6 +1388,10 @@
       {
         "short": "«Man Siti» — «Chelsi» bahsi tarkiblari ma'lum",
         "link": "https://t.me/premliga_uz/679"
+      },
+      {
+        "short": "«Liverpul» va «Tottenxem» de Vinterga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/680"
       }
     ]
   },
