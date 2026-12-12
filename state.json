@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
-      "short": "«Benfika» Echeverri uchun 21 mln yevro tayyorlamoqda",
-      "body": "«Benfika» «Manchester Siti»dan ijaraga olingan Klaudio Echeverrini to'liq sotib olmoqchi. Lissabon klubi argentinalik 20 yoshli yarimhimoyachini 21 million yevroga sotib olish bandini faollashtirishni va u bilan 2032 yilgacha besh yillik shartnoma imzolashni rejalashtirmoqda.\n\nBu haqda jurnalist Pedru Sousa Liga Now efirida ma'lum qildi. Shu bilan birga, kelishuvda «Manchester Siti» uchun 50 million yevro evaziga qayta sotib olish bandi ko'zda tutilgan bo'lib, ingliz klubi keyinchalik uni qaytarishi mumkin bo'ladi.\n\nEcheverri so'nggi paytlarda «Famalikan» va OFIga qarshi ketma-ket ikki g'alabali o'yinda gol urib, jamoada o'zini ko'rsatmoqda.",
-      "image": "https://britball.net/_nw/152/85744101.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/benfika_gotovit_21_mln_za_klaudio_ehcheverri_iz_manchester_siti/2026-12-12-15298"
-    },
-    {
       "title": "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»",
       "short": "Slot «Liverpul»dagi faoliyati haqida gapirdi",
       "body": "«Liverpul»ning sobiq ustozi Arne Slot ingliz klubidagi faoliyati haqida fikr bildirdi. Mutaxassis mersisaydliklarni 2024–2026 yillarda boshqargan va 2024/25 yilgi mavsumda APL chempioni bo'lgan edi.\n\nSlot De VoetbalTrainer nashriga bergan intervyusida Premyer-ligada vaqt kerakligini, dastlabki mavsumdagi chempionlik esa kutilmalarni noreal darajada oshirib yuborganini ta'kidladi: «Bu birinchi va ikkinchi mavsumlar o'rtasidagi farqni kuchaytirdi. Aslida o'tish davri davom etayotgan edi».\n\nUning aytishicha, agar birinchi mavsumdayoq chempion bo'lmaganida, ehtimol hozirgacha «Liverpul»da ishlayotgan bo'lardi.",
@@ -1353,6 +1345,10 @@
       {
         "short": "Edegor farzandi tug'ilgach o'zgargani haqida gapirdi",
         "link": "https://t.me/premliga_uz/666"
+      },
+      {
+        "short": "«Benfika» Echeverri uchun 21 mln yevro tayyorlamoqda",
+        "link": "https://t.me/premliga_uz/667"
       }
     ]
   },
