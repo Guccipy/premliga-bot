@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ «Man Siti»ning apellyatsiyasi bo‘yicha eshituvlar ertaga boshlanadi va 24 dekabrgacha davom etadi",
-      "short": "«Man Siti» apellyatsiyasi eshituvlari boshlanmoqda",
-      "body": "APL Mustaqil komissiyasining qarori ustidan «Manchester Siti» bergan apellyatsiya bo‘yicha eshituvlar ertaga boshlanadi, deya xabar berdi Sky Sports News.\n\nO‘tgan haftada Premer-liga «shaharliklar»ning moliyaviy qoidabuzarliklari ishi bo‘yicha 958 sahifali to‘liq qaror matnini e'lon qilgan edi. Sentyabr oyida klub deyarli barcha ayblovlar bo‘yicha aybdor deb topilgandi.\n\n«Manchester Siti» apellyatsiyasi bo‘yicha eshituvlar Londonda o‘tkaziladi va 24-dekabrgacha yakunlanadi. Klub hamon hech qanday qonunbuzarlikka yo‘l qo‘ymaganini ta'kidlamoqda. Qaror yangi yilda, ehtimoliy jazolar esa keyinroq kutilmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/890/7/share/829bca_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468907-slushaniya-po-apellyaczii-man-siti-nachnutsya-zavtra-i-prodlyatsya-do-.html"
-    },
-    {
       "title": "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
       "short": "«Arsenal» g‘alabasiz seriyasiga barham berdi",
       "body": "«Arsenal» Angliya Premer-ligasining 15-turida «Bornmut»ni 4:1 hisobida mag‘lub etdi.\n\nBungacha «to‘pchilar» barcha musobaqalarda ketma-ket oltita bahsda g‘alaba qozona olmay, besh bor durang o‘ynagan va bir marta yutqazgan edi.\n\nBu seriya Mikel Arteta bosh murabbiyligi davridagi eng yomon natija bo‘ldi. Londonliklar oxirgi marta 2019 yil oxirida qatorasiga olti o‘yinda g‘alaba qozona olmagan, o‘shanda bu seriya jami to‘qqiz uchrashuvga cho‘zilgan edi.",
@@ -1429,6 +1421,10 @@
       {
         "short": "Gleyzerlar «MYu»ni sotishga tayyor",
         "link": "https://t.me/premliga_uz/742"
+      },
+      {
+        "short": "«Man Siti» apellyatsiyasi eshituvlari boshlanmoqda",
+        "link": "https://t.me/premliga_uz/743"
       }
     ]
   },
