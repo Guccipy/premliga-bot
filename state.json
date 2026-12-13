@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15027,
-      15028,
       15029,
       15030,
       15031,
@@ -300,10 +298,11 @@
       15331,
       15332,
       15333,
-      15334
+      15334,
+      15335,
+      15336
     ],
     "sportsru": [
-      1117458482,
       1117458523,
       1117458630,
       1117458646,
@@ -602,7 +601,8 @@
       1117467995,
       1117468090,
       1117468056,
-      1117468151
+      1117468151,
+      1117468236
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
-    "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
-    "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
     "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»",
     "📉 Savinyodan Mudrikkacha: «Tottenxem»ning kutilgan umidlarni oqlamagan to‘rt transferi",
     "💰 «Liverpul» Lyuis Xoll uchun «Manchester Yunayted» bilan kurashga kirishishga va transfer rekordini yangilashga tayyor",
@@ -897,14 +894,31 @@
     "🗣 Mikel Arteta Bukayo Saka haqida kutilgan yangilikni ma'lum qildi",
     "🗣 «Nyukasl» «Sanderlend»dan uchralgan mag‘lubiyat uchun reabilitatsiya bo‘ldi: Mattias Yayssle g‘alabani baholadi",
     "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi",
-    "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda"
+    "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda",
+    "🎯 APLning yetti klubi iqtidorli marokashlik vinger uchun kurashga qo‘shildi",
+    "🔍 Barchasi bir kishi uchun: nima sababdan «Liverpul» xavfli tarzda Florian Virtsga qaram bo‘lib bormoqda",
+    "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»"
   ],
-  "queue": [],
-  "gemini_next": 1797149453.3343997,
+  "queue": [
+    {
+      "title": "🔍 Barchasi bir kishi uchun: nima sababdan «Liverpul» xavfli tarzda Florian Virtsga qaram bo‘lib bormoqda",
+      "short": "«Liverpul» Virtsga qaram bo‘lib bormoqda",
+      "body": "«Liverpul» murakkab haftani «Enfild»da «Lids» bilan 0:0 hisobidagi durang bilan yakunladi. «Chelsi» va «Portu»dan uchralgan mag‘lubiyatlardan so‘ng Andoni Iraola jamoasi yana g‘alaba qozona olmadi. Hujumdagi o‘yinda Florian Virtsning individual qarorlariga qaramlik yaqqol ko‘zga tashlandi.\n\n«Liverpul» zarbalar (18 ga 12) va xG (2,35 ga 1,10) bo‘yicha ustunlik qildi, ammo raqib darvozaboni Trafford ajoyib harakat qildi. «Lids»ning zich himoyasi Aleksander Isakni to‘psiz qoldirdi, nemis yarimhimoyachisi esa jamoaning asosiy ijodkoriga aylanib, markaz va himoya o‘rtasidagi bo‘sh zonalarni topishga urindi.",
+      "image": "https://britball.net/_nw/153/74256383.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/odin_za_vsekh_pochemu_liverpul_stanovitsja_opasno_zavisimym_ot_floriana_virca/2026-12-13-15336"
+    },
+    {
+      "title": "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»",
+      "short": "Kantona o‘ng kuchlarning hokimiyatiga qarshi chiqdi",
+      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq forvardi Erik Kantona Fransiyada o‘ng kuchlarning hokimiyatga kelishi ehtimoliga qarshi chiqdi.\n\nUning fikricha, o‘ng qanot siyosatchilari jamiyatni parchalaydi, futbol esa buning aksi bo‘lib, birga kurashish va g‘alaba qozonish mumkinligini ko‘rsatadi. U oddiy va boy tuman yoshlariga birdek baho berilishini ta'kidladi.\n\n«Kopa, Platini, Zidan va Mbappegacha bo‘lgan Fransiya tarixidagi barcha buyuk o‘yinchilar yoki mening o‘zim — muhojirlarning farzandlarimiz. Maydonda boshqalardan ustun bo‘lsang, demak ustunsan. Bo‘ldi», — dedi Kantona.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/823/6/share/766f84_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468236-kantona-protiv-pravyx-u-vlasti-oni-razdelyayut-obshhestvo-v-futbole-in.html"
+    }
+  ],
+  "gemini_next": 1797155218.2798054,
   "recent_originals": [
-    "Каррагер о Консе против Мбаппе: «Играть один в один против самого быстрого футболиста – чистое безумие. «Арсенал» не проявил должного уважения к, возможно, лучшему в мире»",
-    "Олисе стал первым игроком Бундеслиги стоимостью в 200 млн евро на Transfermarkt и пятым в истории. В топ-10 самых дорогих игроков чемпионата – 6 из «Баварии»",
-    "Унаи Эмери связал своё будущее с «Астон Виллой» до 2031 года",
     "«Зачем ты вообще туда пошёл?»: Райт-Филлипс удивлён решением Маурисио Почеттино возглавить «Манчестер Юнайтед»",
     "Жозе Моуринью не удержался от насмешки над Арсеном Венгером после победы над «Арсеналом»",
     "Эмиль Хески призвал «Ливерпуль» отказать «Баварии» и потребовал большего от Брэдли Барколя",
@@ -1051,7 +1065,10 @@
     "«Ньюкасл» реабилитировался за поражение от «Сандерленда»: Маттиас Яйссле оценил победу",
     "«МЮ» проведет часть предсезонки-2027 во Вьетнаме и сыграет с «ПСЖ»",
     "«Ковентри» готовит официальное обращение в АПЛ после поражения от МЮ",
-    "Нам точно будет не хватать этих очков: Андони Ираола объяснил очередную осечку «Ливерпуля»"
+    "Нам точно будет не хватать этих очков: Андони Ираола объяснил очередную осечку «Ливерпуля»",
+    "Семь клубов АПЛ включились в борьбу за талантливого марокканского вингера",
+    "Один за всех: почему «Ливерпуль» становится опасно зависимым от Флориана Вирца",
+    "Кантона против правых у власти: «Они разделяют общество, в футболе иногда кажется, что оно равноправно. Все великие игроки в истории Франции, от Копа до Платини, Зидана и Мбаппе – дети иммигрантов»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1304,6 +1321,10 @@
       {
         "short": "«Koventri» APLga murojaat qilmoqchi",
         "link": "https://t.me/premliga_uz/717"
+      },
+      {
+        "short": "APL klublari marokashlik vinger uchun kurashmoqda",
+        "link": "https://t.me/premliga_uz/718"
       }
     ]
   },
