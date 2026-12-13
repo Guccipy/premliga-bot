@@ -899,16 +899,7 @@
     "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
     "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»",
-      "short": "Kanchelskis Fergyuson va qora ikra haqida",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis ser Aleks Fergyusonning qora ikraga bo‘lgan muhabbati haqida so‘zlab berdi.\n\n«Inglizlar odatda «bu baliq tuxumi, qanday yeyish mumkin» deb jirkanishadi, unga esa yoqdi. Fergyuson: «Andrey, ularni eshitma. Terma jamoadan qaytganingda menga bankacha olib kel», derdi. Men olib kelardim va u juda xursand bo‘lardi. Endi qora ikra u uchun muqaddas narsa.\n\nMen hatto Fergyusonga uni qanday to‘g‘ri saqlashni ham o‘rgatganman: kichik bankachalarga bo‘lib qo‘yish kerak», — deb yozdi Kanchelskis.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/846/4/share/5ead43_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468464-kanchelskis-o-fergyusone-i-chernoj-ikre-u-anglichan-obychno-fu-yajcza-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797162720.7332282,
   "recent_originals": [
     "«Ливерпуль» установил исторический антирекорд в еврокубках",
@@ -1361,6 +1352,10 @@
       {
         "short": "Barsa Abde transferidan 12 mln olishi mumkin",
         "link": "https://t.me/premliga_uz/729"
+      },
+      {
+        "short": "Kanchelskis Fergyuson va qora ikra haqida",
+        "link": "https://t.me/premliga_uz/730"
       }
     ]
   },
