@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "😡 «Ipsvich» muxlislari o‘yinning 7-daqiqasidayoq Gari O’Nilning iste'fosini talab qilishdi",
-      "short": "Muxlislar O'Nilning iste'fosini talab qildi",
-      "body": "«Ipsvich» bosh murabbiyi Gari O’Nil «Nyukasl»dan uchralgan yirik mag‘lubiyatdan (0:3) so‘ng qattiq bosim ostida qoldi. Mezbon muxlislar o‘yinning 7-daqiqasidayoq murabbiyning iste'fosini talab qilib hayqira boshladi.\n\n9-daqiqaga kelib jamoa 0:3 hisobida ortda borayotgan edi, darvoza tomon ilk aniq zarba esa faqat 80-daqiqada berildi. «Ipsvich»ning g‘alabasiz seriyasi 9 ta o‘yinga yetdi.\n\n«Ipsvich» APLda ketma-ket 34 ta o‘yindan beri gol o‘tkazib yuborib, «Vest Bromvich»ning antirekordini takrorladi. Joriy mavsumda jamoa dastlabki 15 daqiqalikda 11 ta gol o‘tkazib yuborgan.",
-      "image": "https://britball.net/_nw/153/45343416.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bolelshhiki_ipsvicha_potrebovali_uvolnenija_gari_o_nila_uzhe_na_7_j_minute_matcha/2026-12-13-15346"
-    },
-    {
       "title": "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
       "short": "Pochettino transferlar uchun qoida qo'ydi",
       "body": "Maurisio Pochettino qishki transfer bozorida tavakkal qilmoqchi emas. «Manchester Yunayted» bosh murabbiyi tarkibni APLni yaxshi biladigan va moslashuv uchun ko‘p vaqt talab qilmaydigan o‘yinchilar bilan kuchaytirishni xohlamoqda.\n\nTurnir jadvalida 19-o‘rinda borayotgan «MYu» uzoq muddatli istiqbolga ega yoshlarni olib kelishga shoshilmayapti. Pochettino: «Bizga APLni chindan biladigan o‘yinchilar zarur. Ular hoziroq foyda keltirishiga 90-99 foiz ishonchimiz komil bo‘lishi kerak», — dedi.\n\nKatta xaridlar kutilmayapti, murabbiy nuqtaviy kuchayishni va Markus Reshford hamda Benyamin Sheshkoni optimal formaga qaytarishni maqsad qilgan.",
@@ -1397,6 +1389,10 @@
       {
         "short": "«Santos» «Nottingem»ning taklifini rad etdi",
         "link": "https://t.me/premliga_uz/732"
+      },
+      {
+        "short": "Muxlislar O'Nilning iste'fosini talab qildi",
+        "link": "https://t.me/premliga_uz/733"
       }
     ]
   },
