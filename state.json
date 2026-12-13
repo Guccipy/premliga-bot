@@ -303,9 +303,6 @@
       15361
     ],
     "sportsru": [
-      1117459035,
-      1117459072,
-      1117459096,
       1117459097,
       1117459117,
       1117459141,
@@ -602,7 +599,10 @@
       1117468971,
       1117469008,
       1117469017,
-      1117469049
+      1117469049,
+      1117469079,
+      1117469102,
+      1117469161
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Borussiya Dortmund» «Sanderlend» yarimhimoyachisini nishonga oldi",
-    "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
-    "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
     "👀 «MYu» «Brayton» darvozaboni Verbryuggen bilan qiziqmoqda",
     "👔 Pochettino «MYu»ga sport direktori tanlashda yordam berishga tayyor. Murabbiy Mitchell nomzodini yoqlamoqda",
     "👀 Dayo Upamekano Ispaniya va Angliya klublari e'tiborini tortdi",
@@ -897,14 +894,31 @@
     "🎄 «Arsenal» so‘nggi 5 yilda 4-marta Rojdestvoni 1-o‘rinda kutib oladi — bu APL dastlabki 30 mavsumidagidan ikki baravar ko‘p",
     "🗣 «Palmer — ajoyib futbolchi, ammo ahmoq». Pirs Morgan «Chelsi» yarimhimoyachisining gol nishonlashini keskin tanqid qildi",
     "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
-    "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»"
+    "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»",
+    "🗣 Andrey Kanchelskis: «Men kiyinish xonasidagi tasvirga olishlarga qarshiman — bu futbol emas, «Dom-2». Bu jamoaning ichki maydoni. Oilangizga ko‘chadan birovni kiritmaysiz-ku?»",
+    "🗣 Eberl «Bavariya»ning qishki transferlari haqida: «Keyn o‘rniga uchta forvard sotib olishim kerakmi? Tarkibimizga biroz xolisroq baho berishlarini xohlardim»",
+    "🗣 Keyn Mourinyu haqida: «U menga Messi va Ronaldu darajasiga yetishishga yordam berdi. «Tottenxem»dan ketganidan keyin ham har yili o‘sishda davom etganimni his qilaman»"
   ],
-  "queue": [],
-  "gemini_next": 1797187753.0303202,
+  "queue": [
+    {
+      "title": "🗣 Eberl «Bavariya»ning qishki transferlari haqida: «Keyn o‘rniga uchta forvard sotib olishim kerakmi? Tarkibimizga biroz xolisroq baho berishlarini xohlardim»",
+      "short": "Eberl «Bavariya»ning qishki transferlari haqida gapirdi",
+      "body": "«Bavariya» sport direktori Maks Eberl yanvar oyida yangi hujumchilar sotib olinishi mumkinligi haqidagi savollarga javob berdi.\n\nEberlning so‘zlariga ko‘ra, Keynning yo‘qligi uchun birdaniga uchta markaziy forvard olish shart emas, chunki jarohatidan tiklanayotgan Serj Gnabri ham bor. U tarkibga nisbatan adolatliroq baho berilishini istashini bildirdi.\n\nLiverpulga Rio Ngumoa transferi bo‘yicha uchgani haqidagi mish-mishlarga esa direktor dastlab Xarri Keyn va Ismael Saybarining safga qaytishini kutish kerakligini, transferlar haqida shundan so‘ng o‘ylab ko‘rishlarini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/910/2/share/176182_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469102-eberl-o-zimnix-transferax-bavarii-mne-nuzhno-podpisat-trex-forvardov-n.html"
+    },
+    {
+      "title": "🗣 Keyn Mourinyu haqida: «U menga Messi va Ronaldu darajasiga yetishishga yordam berdi. «Tottenxem»dan ketganidan keyin ham har yili o‘sishda davom etganimni his qilaman»",
+      "short": "Keyn Mourinyuning yordami haqida gapirdi",
+      "body": "«Bavariya» hujumchisi Xarri Keyn «Tottenxem»da birga ishlagan Joze Mourinyu uning rivojlanishiga qanday katta hissa qo‘shganini aytib berdi.\n\nKeynning ta'kidlashicha, u doim Lionel Messi yoki Krishtianu Ronaldu darajasiga chiqishni orzu qilgan, portugaliyalik mutaxassis esa bunga yordam berishini bildirgan va so‘zining ustidan chiqqan.\n\n«U menga harakat erkinligi berib, barcha kuchli tomonlarimdan unumli foydalanishimga imkoniyat yaratdi. O‘sha tajriba va suhbatlar hozirgi darajamga yetishimda muhim rol o‘ynadi», — dedi ingliz forvardi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/916/1/share/e12f94_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469161-kejn-o-mourinyu-on-pomog-mne-dostich-urovnya-messi-i-ronaldu-chuvstvuy.html"
+    }
+  ],
+  "gemini_next": 1797192464.8898458,
   "recent_originals": [
-    "Рууд Гуллит рассказал, почему жена Алана Ширера так и не простила его",
-    "Пять забытых звёзд АПЛ, которым пора спасать свою карьеру",
-    "Маурисио Почеттино может стать козырем МЮ в борьбе за Нико Паса",
     "Эрик Кантона: «Сейчас нападающие забивают по 40-60 голов за сезон, но защитникам ничего нельзя делать. Вы пробовали бегать с руками за спиной? Сейчас нет таких, как Винни Джонс»",
     "Владелец «Милана» Кардинале об игре с «Наполи»: «Аллегри лучший, мы его любим. Это будет сложный матч»",
     "Фалькао о переходе в «МЮ»: «Это был неподходящий момент. Я восстанавливался после травмы «крестов», ушел Фергюсон. Клуб был в нестабильном состоянии, несмотря на сильный состав»",
@@ -1051,7 +1065,10 @@
     "«Арсенал» встретит Рождество на 1-м месте в 4-й раз за последние 5 лет – вдвое больше, чем за первые 30 сезонов существования АПЛ",
     "«Палмер – блестящий футболист, но безмозглый #######. Он никогда не раскроет талант полностью, пока не повзрослеет». Морган о праздновании хавбека «Челси» в игре с «Сити»",
     "Артета вошел в топ-10 тренеров по числу побед в АПЛ – 159. Лидирует Фергюсон – 528, Венгер – второй, Мойес – третий, Гвардиола – 4-й, Моуринью – 6-й, Клопп – 7-й",
-    "Артета о 4:1 с «Борнмутом»: «Результат – следствие того, что происходило с «Арсеналом» в последние дни, особенно после поражения от «Реала». Игроки хотели что-то изменить»"
+    "Артета о 4:1 с «Борнмутом»: «Результат – следствие того, что происходило с «Арсеналом» в последние дни, особенно после поражения от «Реала». Игроки хотели что-то изменить»",
+    "Андрей Канчельскис: «Я против съемок в раздевалке – это уже «Дом-2», а не футбол. Это внутреннее пространство команды. Вы же в семью никого с улицы не пускаете?»",
+    "Эберль о зимних трансферах «Баварии»: «Я должен подписать трех форвардов на замену Кейну? Хочется, чтобы наш состав оценивали чуть объективнее»",
+    "Кейн о Моуринью: «Он помог мне достичь уровня Месси и Роналду. Чувствую, что с каждым годом продолжал прогрессировать, даже после его ухода из «Тоттенхэма»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1444,6 +1461,10 @@
       {
         "short": "Arteta «Bornmut» bilan o‘yin haqida",
         "link": "https://t.me/premliga_uz/753"
+      },
+      {
+        "short": "Kanchelskis kiyinish xonasida syomka qilinishiga qarshi",
+        "link": "https://t.me/premliga_uz/754"
       }
     ]
   },
