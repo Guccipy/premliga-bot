@@ -303,7 +303,6 @@
       15347
     ],
     "sportsru": [
-      1117458817,
       1117458830,
       1117458837,
       1117458879,
@@ -602,7 +601,8 @@
       1117468498,
       1117468542,
       1117468556,
-      1117468638
+      1117468638,
+      1117468747
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Buyuk Britaniya bosh vaziri «Siti» egalari bilan 54 ta uchrashuv haqida nafaqat sarlavhani o‘qishni so‘radi. Morgan Byornemga javob qaytardi: «Haqiqatni gapiring – xulosa chiqaramiz, siz barchani chalg‘itdingiz»",
     "🗣 Kantona JCH-2010ni Ispaniya emas, Kataloniya yutgan deb hisoblaydi: «O‘sha jamoa Kroyff falsafasi singdirilgan «Barselona» edi»",
     "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00",
     "⚽️ «Manchester Siti» APL 15-turida «Chelsi» bilan o‘ynaydi. O‘yin boshlanishi — Toshkent vaqti bilan 22:30",
@@ -897,12 +896,12 @@
     "😡 «Ipsvich» muxlislari o‘yinning 7-daqiqasidayoq Gari O’Nilning iste'fosini talab qilishdi",
     "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
     "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
-    "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»"
+    "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
+    "🗣 Nevill Palmer va Rojers haqida: «O‘zimiz ham tonggacha ichardik, bu meni xijolat qilmaydi, biroq hozir ayni vaqti emasdi. Ularning o‘yin darajasi tushib ketdi, 6-8 haftadan beri norozi edim»"
   ],
   "queue": [],
-  "gemini_next": 1797172266.254738,
+  "gemini_next": 1797177143.0305943,
   "recent_originals": [
-    "«Барселона» – главный фаворит ЛЧ по версии Goal. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» – 4-й, «Ман Сити» – 5-й, «Бавария» – 8-я, «Галатасарай» – 16-й, «МЮ» – 19-й",
     "Кристофер Вивелл вряд ли станет спортивным директором «Манчестер Юнайтед»",
     "«Челси» возобновил интерес к Антонио Нусе, за которого требуют до 85 миллионов фунтов",
     "Болельщики «Челси» обрушились на Пирса Моргана за очередную критику Коула Палмера",
@@ -1051,7 +1050,8 @@
     "Болельщики «Ипсвича» потребовали увольнения Гари О’Нила уже на 7-й минуте матча",
     "Никаких экспериментов: Маурисио Почеттино установил жёсткое правило для январских трансферов МЮ",
     "Эрик Кантона: «В 1929-м был экономический кризис, потом пришел Гитлер. История повторяется из-за невежества – у нас кризис и новый фашизм. Я не хочу отправлять своих детей на войну»",
-    "Канчельскис о Бекхэме: «Он заиграл, когда я ушел из «МЮ» – он даже в книге об этом писал. Я думал: у него будет очень мало шансов, если останусь»"
+    "Канчельскис о Бекхэме: «Он заиграл, когда я ушел из «МЮ» – он даже в книге об этом писал. Я думал: у него будет очень мало шансов, если останусь»",
+    "Невилл о Палмере и Роджерсе: «Мы сами выпивали до утра, это меня ничуть не смущает, но сейчас было некстати. Уровень их игры упал, я был недоволен уже 6-8 недель»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1380,6 +1380,10 @@
       {
         "short": "Kanchelskis Bekxem haqida gapirdi",
         "link": "https://t.me/premliga_uz/736"
+      },
+      {
+        "short": "Nevill Palmer va Rojersni tanqid qildi",
+        "link": "https://t.me/premliga_uz/737"
       }
     ]
   },
