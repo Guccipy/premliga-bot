@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Buyuk Britaniyaning firibgarlikka qarshi kurash boshqarmasi «Siti» ishi bilan shug‘ullanmoqchi",
-      "short": "Britaniya hukumati «Siti» ishini tekshirishi mumkin",
-      "body": "Buyuk Britaniyaning jiddiy moliyaviy jinoyatlarga qarshi kurash boshqarmasi (SFO) moliyaviy qoidabuzarliklar mojarosi fonida «Manchester Siti» faoliyatini tekshirish masalasini ko‘rib chiqmoqda. Tashkilot Football Leaks asoschisi Ruy Pintu taqdim etgan ma'lumotlarni olish uchun Fransiya rasmiylari bilan bog‘langan.\n\nPintuning advokati uning Britaniya hukumati bilan hamkorlik qilishga rozi bo‘lganini tasdiqladi. Xaker «Siti» ishiga doir hujjatlar va shaxslar haqida ma'lumotlarga ega.\n\nSFO klubning 2009/10 yildan 2017/18 yilgacha bo‘lgan davrda daromadlarni sun'iy oshirib, xarajatlarni kamaytirib ko‘rsatgani bilan bog‘liq soxtaliklarni tekshirishi mumkin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/831/0/share/e2a6fa_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468310-britanskoe-upravlenie-po-borbe-s-krupnym-moshennichestvom-xochet-zanya.html"
-    },
-    {
       "title": "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
       "short": "Kanchelskis «MYu»ning hozirgi holatini tanqid qildi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis klubning bugungi holatini falokat deb atadi. U jamoa bazasidagi sharoitlarni o‘z davri bilan taqqosladi.\n\n«Bazada 14 ta maydon, basseyn va hatto sartaroshxona bor. Biz ancha kamtar sharoitda, bor-yo‘g‘i bir yarimta maydonda chempion bo‘lardik. Klub televideniyesiga «Bizda bir yarimta maydon bor edi va yutardik, sizda hamma narsa bor, ammo hech narsa qilolmayapsiz», dedim. Avval buni qirqib tashlashdi, keyin intervyuni butunlay o‘chirishdi», — dedi Kanchelskis.\n\n«Yunayted» hozirda 14 o‘yinda 11 ochko jamg‘argan holda APL turnir jadvalida 19-o‘rinda bormoqda.",
@@ -1345,6 +1337,10 @@
       {
         "short": "Rojers «Siti» – «Chelsi» bahsida eng yaxshi bo‘ldi",
         "link": "https://t.me/premliga_uz/721"
+      },
+      {
+        "short": "Britaniya hukumati «Siti» ishini tekshirishi mumkin",
+        "link": "https://t.me/premliga_uz/722"
       }
     ]
   },
