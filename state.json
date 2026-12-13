@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚑 Emanuel Emeganing jarohati «Chelsi»ning qishki transfer rejalarini o‘zgartirmadi",
-      "short": "«Chelsi» qishda hujumchi olmoqchi emas",
-      "body": "Hujum chizig‘idagi muammolarga qaramay, «Chelsi» yanvar oyida yangi hujumchi sotib olishni rejalashtirmayapti. Emanuel Emega bir necha haftaga safdan chiqqan, Joau Pedro esa faqat kelasi hafta maydonga qaytadi.\n\nLondonliklar uchun asosiy transfer maqsadi baribir yarimhimoyachi sotib olish bo‘lib qolmoqda. «Chelsi»ning diqqat markazida «Bornmut» futbolchisi Aleks Skott turibdi, uning transferi 100 million funt sterlingga baholanmoqda.",
-      "image": "https://britball.net/_nw/153/23952841.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/travma_ehmanuehlja_ehmegi_ne_izmenila_zimnie_transfernye_plany_chelsi/2026-12-13-15361"
-    },
-    {
       "title": "🎄 «Arsenal» so‘nggi 5 yilda 4-marta Rojdestvoni 1-o‘rinda kutib oladi — bu APL dastlabki 30 mavsumidagidan ikki baravar ko‘p",
       "short": "«Arsenal» Rojdestvoni peshqadam bo'lib kutadi",
       "body": "«Arsenal» so‘nggi besh yilda to‘rtinchi marotaba APLda Rojdestvo bayramini (25-dekabr) birinchi o‘rinda kutib oladi. Bu ko‘rsatkich Premyer-liga tarixidagi dastlabki 30 mavsumdagidan ikki baravar ko‘pdir.\n\nO‘shanda «kanonirlar» faqat 2003 va 2008 yillardagina bayramni peshqadam sifatida qarshi olishgan edi. 15 turdan so‘ng Mikel Arteta jamoasi 34 ochko jamg‘argan holda ikkinchi o‘rindagi «Manchester Siti»dan 6 ochkoga o‘zib ketmoqda.",
@@ -1465,6 +1457,10 @@
       {
         "short": "«Chelsi» Xakobo Ramonni kuzatmoqda",
         "link": "https://t.me/premliga_uz/748"
+      },
+      {
+        "short": "«Chelsi» qishda hujumchi olmoqchi emas",
+        "link": "https://t.me/premliga_uz/749"
       }
     ]
   },
