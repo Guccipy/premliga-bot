@@ -899,16 +899,7 @@
     "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
     "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»",
-      "short": "Kantona Ispaniyadagi saylov natijalarini tanqid qildi",
-      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona Ispaniyadagi parlament saylovlari natijalariga o‘z munosabatini bildirdi. Saylovda o‘ng qanot Xalq partiyasi yetakchilik qilmoqda.\n\n«Bu meni g‘azablantirdi. Pedro Sanches hukumati tarixiy xotira masalalarida va xalqaro maydonda, xususan, Falastin masalasida o‘zini namunali ko‘rsatgan edi. Kelgusida nima bo‘lishini kim biladi, biroq kimdir madaniyat va tarixiy xotiraga hujum qilsa, bu yomon belgidir», — deya ta'kidladi Kantona.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/837/6/share/3333bc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468376-kantona-o-pobede-pravyx-v-ispanii-menya-eto-razozlilo-pravitelstvo-san.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797160009.369264,
   "recent_originals": [
     "Я бы купил его немедленно: Бывший игрок назвал идеального нападающего для «Челси»",
@@ -1337,6 +1328,10 @@
       {
         "short": "Kanchelskis «MYu»ning hozirgi holatini tanqid qildi",
         "link": "https://t.me/premliga_uz/723"
+      },
+      {
+        "short": "Kantona Ispaniyadagi saylov natijalarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/724"
       }
     ]
   },
