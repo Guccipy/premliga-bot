@@ -303,11 +303,6 @@
       15336
     ],
     "sportsru": [
-      1117458523,
-      1117458630,
-      1117458646,
-      1117458648,
-      1117458661,
       1117458666,
       1117458693,
       1117458735,
@@ -602,7 +597,12 @@
       1117468090,
       1117468056,
       1117468151,
-      1117468236
+      1117468236,
+      1117468269,
+      1117468284,
+      1117468310,
+      1117468336,
+      1117468376
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Martines «Siti» bilan o‘yin haqida: «Juda muhim, ular jahon futbolidagi eng yaxshi jamoalardan biri. «Chelsi» keyingi mavsumda YeChLda o‘ynashi kerak, garchi bu oson bo‘lmasa-da»",
-    "📉 Savinyodan Mudrikkacha: «Tottenxem»ning kutilgan umidlarni oqlamagan to‘rt transferi",
-    "💰 «Liverpul» Lyuis Xoll uchun «Manchester Yunayted» bilan kurashga kirishishga va transfer rekordini yangilashga tayyor",
-    "🤝 «Liverpul» va «Chelsi» Lamin Kamaraning yozgi transferini hozirdanoq kelishib olmoqchi",
     "⚖️ 207 ochko jarima: «Manchester Siti»ning moliyaviy qoidabuzarliklar uchun mumkin bo‘lgan jazosi hisoblab chiqildi",
     "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
     "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
@@ -897,16 +893,40 @@
     "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda",
     "🎯 APLning yetti klubi iqtidorli marokashlik vinger uchun kurashga qo‘shildi",
     "🔍 Barchasi bir kishi uchun: nima sababdan «Liverpul» xavfli tarzda Florian Virtsga qaram bo‘lib bormoqda",
-    "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»"
+    "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»",
+    "⭐️ Rojers gol urib, «Man Siti» va «Chelsi» bahsining eng yaxshi futbolchisi bo‘ldi",
+    "⚖️ Buyuk Britaniyaning firibgarlikka qarshi kurash boshqarmasi «Siti» ishi bilan shug‘ullanmoqchi",
+    "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
+    "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»"
   ],
-  "queue": [],
-  "gemini_next": 1797155218.2798054,
+  "queue": [
+    {
+      "title": "⚖️ Buyuk Britaniyaning firibgarlikka qarshi kurash boshqarmasi «Siti» ishi bilan shug‘ullanmoqchi",
+      "short": "Britaniya hukumati «Siti» ishini tekshirishi mumkin",
+      "body": "Buyuk Britaniyaning jiddiy moliyaviy jinoyatlarga qarshi kurash boshqarmasi (SFO) moliyaviy qoidabuzarliklar mojarosi fonida «Manchester Siti» faoliyatini tekshirish masalasini ko‘rib chiqmoqda. Tashkilot Football Leaks asoschisi Ruy Pintu taqdim etgan ma'lumotlarni olish uchun Fransiya rasmiylari bilan bog‘langan.\n\nPintuning advokati uning Britaniya hukumati bilan hamkorlik qilishga rozi bo‘lganini tasdiqladi. Xaker «Siti» ishiga doir hujjatlar va shaxslar haqida ma'lumotlarga ega.\n\nSFO klubning 2009/10 yildan 2017/18 yilgacha bo‘lgan davrda daromadlarni sun'iy oshirib, xarajatlarni kamaytirib ko‘rsatgani bilan bog‘liq soxtaliklarni tekshirishi mumkin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/831/0/share/e2a6fa_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468310-britanskoe-upravlenie-po-borbe-s-krupnym-moshennichestvom-xochet-zanya.html"
+    },
+    {
+      "title": "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
+      "short": "Kanchelskis «MYu»ning hozirgi holatini tanqid qildi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis klubning bugungi holatini falokat deb atadi. U jamoa bazasidagi sharoitlarni o‘z davri bilan taqqosladi.\n\n«Bazada 14 ta maydon, basseyn va hatto sartaroshxona bor. Biz ancha kamtar sharoitda, bor-yo‘g‘i bir yarimta maydonda chempion bo‘lardik. Klub televideniyesiga «Bizda bir yarimta maydon bor edi va yutardik, sizda hamma narsa bor, ammo hech narsa qilolmayapsiz», dedim. Avval buni qirqib tashlashdi, keyin intervyuni butunlay o‘chirishdi», — dedi Kanchelskis.\n\n«Yunayted» hozirda 14 o‘yinda 11 ochko jamg‘argan holda APL turnir jadvalida 19-o‘rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/833/6/share/b17a74_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468336-kanchelskis-ob-myu-nepriyatno-videt-nyneshnee-polozhenie-skazal-u-nas-.html"
+    },
+    {
+      "title": "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»",
+      "short": "Kantona Ispaniyadagi saylov natijalarini tanqid qildi",
+      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona Ispaniyadagi parlament saylovlari natijalariga o‘z munosabatini bildirdi. Saylovda o‘ng qanot Xalq partiyasi yetakchilik qilmoqda.\n\n«Bu meni g‘azablantirdi. Pedro Sanches hukumati tarixiy xotira masalalarida va xalqaro maydonda, xususan, Falastin masalasida o‘zini namunali ko‘rsatgan edi. Kelgusida nima bo‘lishini kim biladi, biroq kimdir madaniyat va tarixiy xotiraga hujum qilsa, bu yomon belgidir», — deya ta'kidladi Kantona.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/837/6/share/3333bc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468376-kantona-o-pobede-pravyx-v-ispanii-menya-eto-razozlilo-pravitelstvo-san.html"
+    }
+  ],
+  "gemini_next": 1797160009.369264,
   "recent_originals": [
-    "«Зачем ты вообще туда пошёл?»: Райт-Филлипс удивлён решением Маурисио Почеттино возглавить «Манчестер Юнайтед»",
-    "Жозе Моуринью не удержался от насмешки над Арсеном Венгером после победы над «Арсеналом»",
-    "Эмиль Хески призвал «Ливерпуль» отказать «Баварии» и потребовал большего от Брэдли Барколя",
-    "Джуд Беллингем вступился за Эзри Консу и раскрыл тактический замысел Жозе Моуринью",
-    "Стив Макманаман объяснил, как замены Андони Ираолы ослабили «Ливерпуль» в матче с «Порту»",
     "Я бы купил его немедленно: Бывший игрок назвал идеального нападающего для «Челси»",
     "Ашавин о сравнении с Бекхэмом: «Для меня он больше медиафигура, чем футболист»",
     "После второго сердечного приступа Кристиан Эриксен завершил карьеру",
@@ -1051,7 +1071,12 @@
     "Нам точно будет не хватать этих очков: Андони Ираола объяснил очередную осечку «Ливерпуля»",
     "Семь клубов АПЛ включились в борьбу за талантливого марокканского вингера",
     "Один за всех: почему «Ливерпуль» становится опасно зависимым от Флориана Вирца",
-    "Кантона против правых у власти: «Они разделяют общество, в футболе иногда кажется, что оно равноправно. Все великие игроки в истории Франции, от Копа до Платини, Зидана и Мбаппе – дети иммигрантов»"
+    "Кантона против правых у власти: «Они разделяют общество, в футболе иногда кажется, что оно равноправно. Все великие игроки в истории Франции, от Копа до Платини, Зидана и Мбаппе – дети иммигрантов»",
+    "Роджерс с голом – лучший игрок матча «Ман Сити» и «Челси» с 7.8 по Индексу ГОЛа. У Палмера 7.6, у Холанда 7.5, у Доннаруммы 6.1, худший – Гвардиол с 6.0",
+    "Роджерс об изображении арестованных с Палмером: «Это была шутка – для болельщиков и остальных. Не думаю, что мы перегнули палку, вопрос исчерпан. Мы вернулись к делу и помогли «Челси»",
+    "Британское Управление по борьбе с крупным мошенничеством хочет заняться делом «Сити». Основатель Football Leaks Пинту согласился предоставить информацию",
+    "Канчельскис об «МЮ»: «Неприятно видеть нынешнее положение. Сказал: «У нас было полтора поля, и мы побеждали. У вас все есть – и вы нихрена не можете» – интервью удалили с клубного ТВ»",
+    "Кантона о победе правых в Испании: «Меня это разозлило. Правительство Санчеса образцово показало себя в вопросах исторической памяти и в палестинском вопросе»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1316,6 +1341,10 @@
       {
         "short": "Kantona o‘ng kuchlarning hokimiyatiga qarshi chiqdi",
         "link": "https://t.me/premliga_uz/720"
+      },
+      {
+        "short": "Rojers «Siti» – «Chelsi» bahsida eng yaxshi bo‘ldi",
+        "link": "https://t.me/premliga_uz/721"
       }
     ]
   },
