@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Palmer — ajoyib futbolchi, ammo ahmoq». Pirs Morgan «Chelsi» yarimhimoyachisining gol nishonlashini keskin tanqid qildi",
-      "short": "Pirs Morgan Kol Palmerni tanqid qildi",
-      "body": "Taniqli britaniyalik teleboshlovchi Pirs Morgan «Chelsi» yarimhimoyachisi Kol Palmer haqida keskin fikr bildirdi. «Manchester Siti» bilan o‘yinda (3:3) Palmer va Morgan Rojers hibsga olinganlarni tasvirlab golni nishonlashgan edi.\n\n«Doim aytganimdek: Palmer — ajoyib futbolchi, ammo miyasiz ahmoq. U ulg‘aymaguncha o‘z talentini to‘liq namoyon eta olmaydi», — deb yozdi Morgan. Avvalroq politsiya ularni mehmonxonadan chiqarib yuborgani haqida xabarlar tarqalgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/900/8/share/b0603f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469008-palmer-blestyashhij-futbolist-no-bezmozglyj-on-nikogda-ne-raskroet-svo.html"
-    },
-    {
       "title": "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
       "short": "Arteta APL top-10 murabbiylari safida",
       "body": "Mikel Arteta APL tarixidagi eng ko‘p g‘alaba qozongan murabbiylar top-10 ligiga kirdi. «Arsenal»ning «Bornmut» ustidan qozongan g‘alabasi (4:1) ispaniyalik mutaxassis uchun turnirdagi 159-muvaffaqiyat bo‘ldi.\n\nArteta bu ko‘rsatkich bo‘yicha Mark Xyuzdan (158) o‘zib ketdi. Reytingda Aleks Fergyuson 528 ta g‘alaba bilan yetakchilik qilmoqda, Arsen Venger ikkinchi (476), Devid Moyes esa uchinchi (294) pog‘onani egallab turibdi.",
@@ -1457,6 +1449,10 @@
       {
         "short": "«Arsenal» Rojdestvoni peshqadam bo'lib kutadi",
         "link": "https://t.me/premliga_uz/750"
+      },
+      {
+        "short": "Pirs Morgan Kol Palmerni tanqid qildi",
+        "link": "https://t.me/premliga_uz/751"
       }
     ]
   },
