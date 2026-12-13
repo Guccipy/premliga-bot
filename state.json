@@ -303,7 +303,6 @@
       15320
     ],
     "sportsru": [
-      1117458389,
       1117458421,
       1117458428,
       1117458470,
@@ -602,7 +601,8 @@
       1117467814,
       1117467827,
       1117467869,
-      1117467896
+      1117467896,
+      1117467995
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Emanuel Emega «Oltin to‘p» va «Chelsi» muxlislari uchun o‘ziga bergan va'dasi haqida gapirdi",
     "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
     "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
     "🔄 Antonio Ryudiger APLga qaytishi mumkin: «Chelsi» va «Manchester Yunayted»ga himoyachini sotib olish taklif etildi",
@@ -897,12 +896,12 @@
     "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
     "🗣 Eden Azar «Manchester Siti» — «Chelsi» o‘yinidan so‘ng VARni keskin tanqid qildi",
     "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»",
-    "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»"
+    "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»",
+    "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da"
   ],
   "queue": [],
-  "gemini_next": 1797123360.1520185,
+  "gemini_next": 1797136572.8773956,
   "recent_originals": [
-    "Болельщики «Арсенала» требуют убрать Консу из состава и обвиняют Артету в тактическом поражении от Моуринью",
     "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
     "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»",
     "Куртуа о судействе после 4:2 с «Арсеналом»: «В ЛЧ правила соблюдаются неукоснительно. В Испании так происходит не всегда»",
@@ -1051,7 +1050,8 @@
     "Энцо Мареска: «Что ещё мы можем сделать, чтобы выигрывать матчи?»",
     "Морган Роджерс: «Это была просто шутка между мной и Коулом»",
     "Ромео Лавия: «Мы чувствуем себя очень комфортно»",
-    "Кантона гордится протестами во Франции: «Трогательно видеть, как молодые люди борются за свое будущее. Это моя Франция, страна Великой французской революции»"
+    "Кантона гордится протестами во Франции: «Трогательно видеть, как молодые люди борются за свое будущее. Это моя Франция, страна Великой французской революции»",
+    "«Челси» потерял 10 очков в сезоне АПЛ в матчах, ведя в счете. Больше лишь у «Фулхэма» и «Брентфорда»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1268,6 +1268,10 @@
       {
         "short": "Kantona Fransiyadagi noroziliklardan faxrlanadi",
         "link": "https://t.me/premliga_uz/708"
+      },
+      {
+        "short": "Chelsi hisobda oldinda borib 10 ochko yo'qotdi",
+        "link": "https://t.me/premliga_uz/709"
       }
     ]
   },
