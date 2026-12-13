@@ -899,16 +899,7 @@
     "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
     "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
-      "short": "Kanchelskis Bekxem haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis Devid Bekxem haqidagi xotiralari bilan o‘rtoqlashdi.\n\n«Devid Bekxemni juda yoshligida ko‘rganman. U paytlarda hech kim uni boshqalardan alohida ajratib ko‘rsatmasdi. Faqat mehnatkashligi va ishga to‘g‘ri yondashuvi bilan ajralib turardi», — dedi Kanchelskis.\n\n«Menda 5 yillik shartnoma bor edi va agar qolsam, uning imkoniyatlari juda oz bo‘ladi, deb o‘ylagandim. U men «Manchester Yunayted»dan ketganimdan keyin o‘ynab ketdi. Bu rost — hatto o‘z kitobida ham bu haqda yozgan», — deya qo‘shimcha qildi u.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/863/8/share/9e6952_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468638-kanchelskis-o-bekxeme-on-zaigral-kogda-ya-ushel-iz-myu-on-dazhe-v-knig.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797172266.254738,
   "recent_originals": [
     "«Барселона» – главный фаворит ЛЧ по версии Goal. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» – 4-й, «Ман Сити» – 5-й, «Бавария» – 8-я, «Галатасарай» – 16-й, «МЮ» – 19-й",
@@ -1385,6 +1376,10 @@
       {
         "short": "Kantona dunyodagi vaziyat haqida gapirdi",
         "link": "https://t.me/premliga_uz/735"
+      },
+      {
+        "short": "Kanchelskis Bekxem haqida gapirdi",
+        "link": "https://t.me/premliga_uz/736"
       }
     ]
   },
