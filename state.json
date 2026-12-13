@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «MYu» ketma-ket 18-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi",
-      "short": "«MYu» ketma-ket 18 ta o‘yinda gol o‘tkazdi",
-      "body": "«Manchester Yunayted» ketma-ket 18-uchrashuvda o‘z darvozasidan to‘p olib chiqdi.\n\nAPLning 15-turida Maurisio Pochettino shogirdlari «Kristal Pelas» bilan o‘ynamoqda (birinchi bo‘limdan so‘ng 0:1). 35-daqiqada hisobni Jan-Filipp Mateta ochdi. Mankunianliklar 10-sentyabrdan beri — Chempionlar ligasida «Sabah» ustidan qozonilgan 4:0 hisobidagi g‘alabadan buyon biror marta o‘z darvozasi daxlsizligini saqlab qola olishmayapti.\n\nQatorasiga 18 ta o‘yinda gol o‘tkazish — «MYu»ning 1963/64 yilgi mavsumdan buyon eng yomon seriyasidir. O‘shanda jamoa 22 ta bahsda ketma-ket gol o‘tkazgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/924/5/share/8d6e02_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469245-myu-propustil-v-18-m-matche-podryad-eto-xudshaya-seriya-kluba-s-sezona.html"
-    },
-    {
       "title": "⚡️ Jekson — «Aston Villa»ning 2006 yildan beri safarda het-trik qayd etgan ilk futbolchisi. Forvardda mavsumda 9 ta gol bor — faqat Xolandda ko‘proq",
       "short": "Jekson «Aston Villa»da 20 yillik natijani qayd etdi",
       "body": "«Aston Villa» hujumchisi Nikolas Jekson APL to‘purarlari poygasida ikkinchi o‘ringa ko‘tarilib oldi.\n\nSenegallik forvard 15-turda «Koventri»ga qarshi bahsda (6:0) het-trikka erishdi. U «Aston Villa» safida mehmonda 3 ta gol urgan so‘nggi 20 yildagi birinchi futbolchiga aylandi — birmingemliklar safida buni oxirgi marta 2006 yil fevralida «Midlsbro» bilan bahsda Lyuk Mur amalga oshirgan edi.\n\nJoriy mavsum APLning 14 o‘yinida Jekson 9 ta gol urdi — bu borada undan faqat «Man Siti» hujumchisi Erling Xoland (13) oldinda. O‘tgan mavsum «Bavariya»da Nikolas 23 o‘yinda 8 ta gol urgandi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Gross APLda «gol+pas» bo‘yicha rekord o‘rnatdi",
         "link": "https://t.me/premliga_uz/763"
+      },
+      {
+        "short": "«MYu» ketma-ket 18 ta o‘yinda gol o‘tkazdi",
+        "link": "https://t.me/premliga_uz/764"
       }
     ]
   },
