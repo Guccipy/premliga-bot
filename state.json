@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 O‘yinni dastlabki 15 daqiqada boy berdik: Alvaro Arbeloa «Fulxem» futbolchilarini tanqid qildi",
-      "short": "Arbeloa «Fulxem» futbolchilarini tanqid qildi",
-      "body": "«Fulxem» bosh murabbiyi Alvaro Arbeloa «Brentford»ga uchralgan mag‘lubiyatdan (0:2) so‘ng o‘z futbolchilarining o‘yinga bo‘lgan munosabati va xarakteridan norozi bo‘ldi. Uning fikricha, jamoa derbini dastlabki 15 daqiqadayoq boy bergan.\n\n«Raqib ikkita juda oson gol urdi. Shundan so‘ng o‘yin amalda yakunlandi», — dedi murabbiy BBC Match of the Day efirida. Arbeloaning qo‘shimcha qilishicha, to‘p nazorati va pressingning o‘zi APLda g‘alaba qozonish uchun kamlik qiladi; jamoa yakkakurashlar, standartlar va autlarda konsentratsiyani oshirishi shart.",
-      "image": "https://britball.net/_nw/153/82711277.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/my_proigrali_match_za_pervye_15_minut_alvaro_arbeloa_raskritikoval_futbolistov_fulkhehma/2026-12-13-15330"
-    },
-    {
       "title": "🗣 Mikel Arteta Bukayo Saka haqida kutilgan yangilikni ma'lum qildi",
       "short": "Arteta Saka haqida yangilikni ma'lum qildi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta sonidan jarohat olib tiklanayotgan Bukayo Sakaning holati yaxshilanayotganini bildirdi. Murabbiy ingliz vingeri yaqin 10 kun ichida mashg‘ulotlarga qaytishiga umid qilmoqda.\n\n«To‘pchilar» barcha musobaqalarda ketma-ket 6 ta o‘yindan beri g‘alaba qozona olmayotgan bir pallada yetakchi futbolchining qaytishi juda muhim. Biroq mashg‘ulotlarga qo‘shilish uning rasmiy o‘yinlarga darhol tayyor bo‘lishini anglatmaydi; yakuniy muddat tiklanish jarayoniga bog‘liq bo‘ladi.",
@@ -1317,6 +1309,10 @@
       {
         "short": "Nevill Xolandning xatosidan hayratda qoldi",
         "link": "https://t.me/premliga_uz/712"
+      },
+      {
+        "short": "Arbeloa «Fulxem» futbolchilarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/713"
       }
     ]
   },
