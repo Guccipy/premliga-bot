@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
-      "short": "«MYu»da Pochettino davrida 7 o‘yinda 1 g‘alaba",
-      "body": "«Manchester Yunayted» Maurisio Pochettino boshqaruvida 7 ta o‘yinda bor-yo‘g‘i bitta g‘alabaga erishdi.\n\nMankunianliklar APLning 15-turida «Kristal Pelas»ga imkoniyatni boy berishdi (1:2).\n\n«MYu» Pochettino davridagi yagona g‘alabasini 5 dekabr kuni «Koventri» ustidan qozongan edi. Shuningdek, argentinalik murabbiy qo‘l ostida «Yunayted» to‘rtta mag‘lubiyat va ikkita durang qayd etdi.\n\nKelasi yakshanba, 20 dekabr kuni «MYu» safarda «Arsenal» bilan kuch sinashadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/935/7/share/821d30_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469357-u-myu-1-pobeda-v-7-matchax-pri-pochettino-dalshe-vyezd-k-arsenalu.html"
-    },
-    {
       "title": "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda",
       "short": "«MYu» 15 turdan so‘ng APLda 19-o‘rinda",
       "body": "«Manchester Yunayted» APLning 15-turida «Kristal Pelas»ga 1:2 hisobida imkoniyatni boy berdi.\n\nTur yakunlariga ko‘ra mankunianliklar 11 ochko bilan jadvalda 19-o‘rinda qoldi. Londonliklar «MYu» bilan tenglashib oldi, ammo to‘plar nisbati yomonroqligi (-16 ga qarshi -13) sababli 20-pog‘onada bormoqda.\n\nShuningdek, quyi ligaga tushib ketish zonasida 12 ochko to‘plagan «Ipsvich» ham joy olgan (18-o‘rin). 17-pog‘onani egallab turgan «Sanderlend» hisobida esa 13 ochko mavjud.",
@@ -1393,6 +1385,10 @@
       {
         "short": "«MYu» Xevenning xatosi sabab gol o‘tkazdi",
         "link": "https://t.me/premliga_uz/771"
+      },
+      {
+        "short": "«MYu»da Pochettino davrida 7 o‘yinda 1 g‘alaba",
+        "link": "https://t.me/premliga_uz/772"
       }
     ]
   },
