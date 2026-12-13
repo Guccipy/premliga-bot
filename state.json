@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔒 «Bornmut» APLning uch klubi qiziqishi fonida Jeyms Xillni saqlab qolmoqchi",
-      "short": "«Bornmut» Jeyms Xillni saqlab qolmoqchi",
-      "body": "«Bornmut» markaziy himoyachi Jeyms Xillga maoshi oshirilgan yangi shartnoma taklif qilishga tayyorgarlik ko‘rmoqda.\n\nIngliz himoyachisiga «Aston Villa», «Nyukasl» va «Everton» klublari qiziqish bildirmoqda. Biroq «Bornmut» rahbariyati yanvar oyidagi transfer oynasida uni qo‘yib yuborish niyatida emas.\n\nXill jamoaning asosiy yetakchilaridan biri hisoblanadi. U APLning joriy mavsumidagi dastlabki 14 ta o‘yinning barchasida almashtirilmasdan to‘liq maydonda harakat qildi.",
-      "image": "https://britball.net/_nw/153/09393363.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bornmut_nameren_uderzhat_dzhejmsa_khilla_na_fone_interesa_trjokh_klubov_apl/2026-12-13-15374"
-    },
-    {
       "title": "🎯 «Liverpul» va «Arsenal» «Palmeyras»ning yosh yulduziga da'vogarlik qilmoqda",
       "short": "«Liverpul» va «Arsenal» Arturga qiziqmoqda",
       "body": "«Liverpul»ga chap qanot himoyachisi Artur transferi uchun «Palmeyras» 25-30 million yevro talab qilishi mumkinligi ma'lum qilindi.\n\n21 yoshli braziliyalik futbolchi joriy mavsumdagi o‘yinlari bilan mersisaydliklar skautlarida katta taassurot qoldirdi. Yosh himoyachining o‘sishini «Arsenal» ham diqqat bilan kuzatib bormoqda.\n\nAvgust oyida «Palmeyras» «Fiorentina»ning 13 million yevrolik taklifini rad etgan edi. Yevropa klublari qiziqishi ortayotganiga qaramay, Braziliya klubi uni jamoada saqlab qolishni rejalashtirmoqda.",
@@ -1437,6 +1429,10 @@
       {
         "short": "«Barselona» Dokereshni Xolandga muqobil qilmoqchi",
         "link": "https://t.me/premliga_uz/774"
+      },
+      {
+        "short": "«Bornmut» Jeyms Xillni saqlab qolmoqchi",
+        "link": "https://t.me/premliga_uz/775"
       }
     ]
   },
