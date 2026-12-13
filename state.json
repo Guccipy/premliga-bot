@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🛑 O‘tkazib yuborilmagan o‘yinlarsiz bir yarim yil: Virjil van Deykning aqlbovar qilmas seriyasi uzildi",
-      "short": "Van Deykning 1,5 yillik seriyasi uzildi",
-      "body": "Tizzasidagi muammolar Virjil van Deykning ajoyib seriyasiga nuqta qo‘ydi. «Liverpul» sardori so‘nggi bir yarim yil ichida Premyer-ligadagi ilk o‘yinini o‘tkazib yubordi va uning qachon safga qaytishi noma'lum bo‘lib qolmoqda.\n\nNiderlandiyalik 35 yoshli himoyachi Chempionlar ligasida «Portu»ga, so‘ngra APLda «Lids»ga qarshi bahsni o‘tkazib yubordi. U bungacha Premyer-ligadagi so‘nggi 123 uchrashuvning 122 tasida to‘liq 90 daqiqa harakat qilgan edi.\n\nMurabbiy Andoni Iraola Van Deykning holati har kuni baholanayotgani va uning qachon qaytishi hozircha noma'lumligini ma'lum qildi.",
-      "image": "https://britball.net/_nw/153/66762872.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/poltora_goda_bez_propushhennykh_matchej_neverojatnaja_serija_virdzhila_van_dejka_prervalas/2026-12-13-15340"
-    },
-    {
       "title": "💰 «Arsenal» Kristian Moskerani 40 mln yevroga baholadi: himoyachi uchun kurash avj olmoqda",
       "short": "Arsenal Moskerani 40 mln yevroga baholadi",
       "body": "«Inter» yanvar oyidagi transfer oynasida himoyani kuchaytirish niyatida va «Arsenal» markaziy himoyachisi Kristian Moskeraning nomzodini ko‘rib chiqmoqda. 22 yoshli ispaniyalik futbolchi uchun kurashda «Fenerbaxche» ham jiddiy raqobat taklif qilmoqda.\n\nMoskera 2025 yilning iyulida «Valensiya»dan «Arsenal»ga o‘tgan edi, ammo joriy mavsumda Mikel Arteta unga kam imkoniyat bermoqda. Himoyachi barcha musobaqalarda bor-yo‘g‘i 5 ta o‘yinda 377 daqiqa harakat qilgan xolos.\n\n«Arsenal» futbolchini 40 mln yevroga baholamoqda. «Inter» esa uni sotib olish majburiyati bilan ijaraga olish variantini ko‘rib chiqmoqda.",
@@ -1373,6 +1365,10 @@
       {
         "short": "Fernandes-Pardo 7 daqiqada dubl qildi",
         "link": "https://t.me/premliga_uz/726"
+      },
+      {
+        "short": "Van Deykning 1,5 yillik seriyasi uzildi",
+        "link": "https://t.me/premliga_uz/727"
       }
     ]
   },
