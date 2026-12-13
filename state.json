@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "😲 Gari Nevill «Chelsi» bilan o‘yinda Erling Xolandning xatosidan so‘ng o‘z ko‘zlariga ishona olmadi",
-      "short": "Nevill Xolandning xatosidan hayratda qoldi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill APL doirasida «Manchester Siti» va «Chelsi» (3:3) o‘rtasidagi bahsda Erling Xolandning qulay vaziyatdan foydalana olmaganidan hayratga tushdi.\n\nSky Sports efirida Nevill norvegiyalik forvard zarba berishda ortiqcha aniqlikka intilib, xatoga yo‘l qo‘ygan bo‘lishi mumkinligini aytdi: «U shunchaki gol urishi shart edi! Men unga hujumni yakunlashni o‘rgatmoqchi emasman, lekin balki u juda aniq zarba berishga uringandir? Uning o‘zi ham vaziyatni boy berganiga ishona olmayapti. Men ham hayratdaman».",
-      "image": "https://britball.net/_nw/153/23383649.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/gari_nevill_ne_poveril_svoim_glazam_posle_promakha_ehrlinga_kholanda_v_matche_s_chelsi/2026-12-13-15327"
-    },
-    {
       "title": "🗣 O‘yinni dastlabki 15 daqiqada boy berdik: Alvaro Arbeloa «Fulxem» futbolchilarini tanqid qildi",
       "short": "Arbeloa «Fulxem» futbolchilarini tanqid qildi",
       "body": "«Fulxem» bosh murabbiyi Alvaro Arbeloa «Brentford»ga uchralgan mag‘lubiyatdan (0:2) so‘ng o‘z futbolchilarining o‘yinga bo‘lgan munosabati va xarakteridan norozi bo‘ldi. Uning fikricha, jamoa derbini dastlabki 15 daqiqadayoq boy bergan.\n\n«Raqib ikkita juda oson gol urdi. Shundan so‘ng o‘yin amalda yakunlandi», — dedi murabbiy BBC Match of the Day efirida. Arbeloaning qo‘shimcha qilishicha, to‘p nazorati va pressingning o‘zi APLda g‘alaba qozonish uchun kamlik qiladi; jamoa yakkakurashlar, standartlar va autlarda konsentratsiyani oshirishi shart.",
@@ -1321,6 +1313,10 @@
       {
         "short": "Nevin «Siti» — «Chelsi» durangini tushuntirdi",
         "link": "https://t.me/premliga_uz/711"
+      },
+      {
+        "short": "Nevill Xolandning xatosidan hayratda qoldi",
+        "link": "https://t.me/premliga_uz/712"
       }
     ]
   },
