@@ -303,8 +303,6 @@
       15343
     ],
     "sportsru": [
-      1117458735,
-      1117458743,
       1117458763,
       1117458802,
       1117458817,
@@ -602,7 +600,9 @@
       1117468336,
       1117468376,
       1117468419,
-      1117468464
+      1117468464,
+      1117468498,
+      1117468542
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "✍️ Den Bern «Nyukasl» bilan shartnomasini uzaytirdi, yana ikki futbolchi kelishuvga yaqin",
     "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
     "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
     "🗣 Pochettino Brunu haqida: «Bunday futbolchiga ega bo‘lish — bebaho. U doim o‘ynashni, mashg‘ulot o‘tashni xohlaydi va hech qachon dam olmaydi. Yaxshi sardor va haqiqiy professional»",
@@ -897,13 +896,12 @@
     "🛑 O‘tkazib yuborilmagan o‘yinlarsiz bir yarim yil: Virjil van Deykning aqlbovar qilmas seriyasi uzildi",
     "💰 «Arsenal» Kristian Moskerani 40 mln yevroga baholadi: himoyachi uchun kurash avj olmoqda",
     "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
-    "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»"
+    "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»",
+    "🗣 Laporta «Barsa» 2022 yilda Xolandni, yozda esa Lautaroni olmoqchi bo‘lganini aytdi: «Rayola ikkimiz Erling o‘tishini xohlagandik, biroq «Siti»ning moliyasi ustun keldi. Marotta esa Lautaro sotilmasligini bildirdi»"
   ],
   "queue": [],
-  "gemini_next": 1797162720.7332282,
+  "gemini_next": 1797167511.1974924,
   "recent_originals": [
-    "«Ливерпуль» установил исторический антирекорд в еврокубках",
-    "«Избалованный ребёнок»: Пирс Морган обрушился на Коула Палмера после скандала в лондонском отеле",
     "«Челси» анонсировал документальный фильм о легендарном Фрэнке Лэмпарде",
     "Оппозиция Великобритании потребовала раскрыть подробности встреч Энди Бёрнема с руководством «Манчестер Сити»",
     "Отец Алексиса Мак Аллистера отреагировал на сообщения о срыве переговоров с «Ливерпулем»",
@@ -1051,7 +1049,9 @@
     "«Барселона» может заработать €12 млн благодаря трансферным планам «Арсенала»",
     "Теперь проблема не в нём: Как партнёры подводят Флориана Вирца в «Ливерпуле»",
     "Почеттино об «МЮ»: «Работаем, чтобы создать философию, основанную на наших сильных сторонах. Мы пришли, чтобы настроить оптимальную стратегию для игроков и помочь клубу»",
-    "Канчельскис о Фергюсоне и черной икре: «У англичан обычно: «Фу, яйца рыбы, как это можно есть?», а ему понравилась. Я привозил ему баночки, теперь это святое для него»"
+    "Канчельскис о Фергюсоне и черной икре: «У англичан обычно: «Фу, яйца рыбы, как это можно есть?», а ему понравилась. Я привозил ему баночки, теперь это святое для него»",
+    "Лапорта заявил, что «Барса» хотела подписать Холанда в 2022-м, а Лаутаро летом: «Мы с Райолой хотели, чтобы Эрлинг перешел, но финансы «Сити» взяли верх. Маротта сказал, что Лаутаро не продается»",
+    "Мареска после 3:3: «Игроки «Челси» были очень хороши в реализации, особенно на стандартах. В остальном они ничего не создали»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1356,6 +1356,10 @@
       {
         "short": "Kanchelskis Fergyuson va qora ikra haqida",
         "link": "https://t.me/premliga_uz/730"
+      },
+      {
+        "short": "Laporta Xoland va Lautaro haqida gapirdi",
+        "link": "https://t.me/premliga_uz/731"
       }
     ]
   },
