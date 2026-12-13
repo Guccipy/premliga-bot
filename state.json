@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
-      "short": "«Arsenal» g‘alabasiz seriyasiga barham berdi",
-      "body": "«Arsenal» Angliya Premer-ligasining 15-turida «Bornmut»ni 4:1 hisobida mag‘lub etdi.\n\nBungacha «to‘pchilar» barcha musobaqalarda ketma-ket oltita bahsda g‘alaba qozona olmay, besh bor durang o‘ynagan va bir marta yutqazgan edi.\n\nBu seriya Mikel Arteta bosh murabbiyligi davridagi eng yomon natija bo‘ldi. Londonliklar oxirgi marta 2019 yil oxirida qatorasiga olti o‘yinda g‘alaba qozona olmagan, o‘shanda bu seriya jami to‘qqiz uchrashuvga cho‘zilgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/891/2/share/f51f06_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468912-arsenal-vyigral-vpervye-za-7-matchej-i-prerval-samuyu-dlitelnuyu-seriy.html"
-    },
-    {
       "title": "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda",
       "short": "«Arsenal» 15-turdan so‘ng APLda peshqadam",
       "body": "«Arsenal» APLning 15-turidan so‘ng turnir jadvalida yakka peshqadam bo‘lib turibdi. Londonliklar hisobida 34 ochko bor.\n\nIkkinchi pog‘onani 28 ochko bilan «Manchester Siti» egallagan bo‘lsa, «Brayton» 27 ochko to‘plab uchinchi o‘rinda bormoqda.\n\n«Liverpul» 26 ochko bilan 4-o‘rinni egallab turibdi, kuchli beshlikni esa 25 ochkoga ega «Brentford» yakunlab bergan. «Chelsi» 23 ochko bilan 7-o‘rindan joy olgan.",
@@ -1425,6 +1417,10 @@
       {
         "short": "«Man Siti» apellyatsiyasi eshituvlari boshlanmoqda",
         "link": "https://t.me/premliga_uz/743"
+      },
+      {
+        "short": "«Arsenal» g‘alabasiz seriyasiga barham berdi",
+        "link": "https://t.me/premliga_uz/744"
       }
     ]
   },
