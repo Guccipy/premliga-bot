@@ -899,16 +899,7 @@
     "🗣 Eberl «Bavariya»ning qishki transferlari haqida: «Keyn o‘rniga uchta forvard sotib olishim kerakmi? Tarkibimizga biroz xolisroq baho berishlarini xohlardim»",
     "🗣 Keyn Mourinyu haqida: «U menga Messi va Ronaldu darajasiga yetishishga yordam berdi. «Tottenxem»dan ketganidan keyin ham har yili o‘sishda davom etganimni his qilaman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Keyn Mourinyu haqida: «U menga Messi va Ronaldu darajasiga yetishishga yordam berdi. «Tottenxem»dan ketganidan keyin ham har yili o‘sishda davom etganimni his qilaman»",
-      "short": "Keyn Mourinyuning yordami haqida gapirdi",
-      "body": "«Bavariya» hujumchisi Xarri Keyn «Tottenxem»da birga ishlagan Joze Mourinyu uning rivojlanishiga qanday katta hissa qo‘shganini aytib berdi.\n\nKeynning ta'kidlashicha, u doim Lionel Messi yoki Krishtianu Ronaldu darajasiga chiqishni orzu qilgan, portugaliyalik mutaxassis esa bunga yordam berishini bildirgan va so‘zining ustidan chiqqan.\n\n«U menga harakat erkinligi berib, barcha kuchli tomonlarimdan unumli foydalanishimga imkoniyat yaratdi. O‘sha tajriba va suhbatlar hozirgi darajamga yetishimda muhim rol o‘ynadi», — dedi ingliz forvardi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/916/1/share/e12f94_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469161-kejn-o-mourinyu-on-pomog-mne-dostich-urovnya-messi-i-ronaldu-chuvstvuy.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797192464.8898458,
   "recent_originals": [
     "Эрик Кантона: «Сейчас нападающие забивают по 40-60 голов за сезон, но защитникам ничего нельзя делать. Вы пробовали бегать с руками за спиной? Сейчас нет таких, как Винни Джонс»",
@@ -1341,6 +1332,10 @@
       {
         "short": "Eberl «Bavariya»ning qishki transferlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/760"
+      },
+      {
+        "short": "Keyn Mourinyuning yordami haqida gapirdi",
+        "link": "https://t.me/premliga_uz/761"
       }
     ]
   },
