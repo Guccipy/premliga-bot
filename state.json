@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mikel Arteta Bukayo Saka haqida kutilgan yangilikni ma'lum qildi",
-      "short": "Arteta Saka haqida yangilikni ma'lum qildi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta sonidan jarohat olib tiklanayotgan Bukayo Sakaning holati yaxshilanayotganini bildirdi. Murabbiy ingliz vingeri yaqin 10 kun ichida mashg‘ulotlarga qaytishiga umid qilmoqda.\n\n«To‘pchilar» barcha musobaqalarda ketma-ket 6 ta o‘yindan beri g‘alaba qozona olmayotgan bir pallada yetakchi futbolchining qaytishi juda muhim. Biroq mashg‘ulotlarga qo‘shilish uning rasmiy o‘yinlarga darhol tayyor bo‘lishini anglatmaydi; yakuniy muddat tiklanish jarayoniga bog‘liq bo‘ladi.",
-      "image": "https://britball.net/_nw/153/03490625.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mikel_arteta_soobshhil_dolgozhdannye_novosti_o_bukajo_saka/2026-12-13-15331"
-    },
-    {
       "title": "🗣 «Nyukasl» «Sanderlend»dan uchralgan mag‘lubiyat uchun reabilitatsiya bo‘ldi: Mattias Yayssle g‘alabani baholadi",
       "short": "Yayssle «Ipsvich» ustidan qozonilgan g‘alabani baholadi",
       "body": "«Nyukasl» bosh murabbiyi Mattias Yayssle derbida «Sanderlend»dan uchralgan alamli mag‘lubiyatdan so‘ng jamoasining munosabatidan mamnun bo‘ldi. «Qarg‘alar» dastlabki 10 daqiqada urilgan gollar evaziga «Ipsvich»ni 3:0 hisobida tor-mor etdi.\n\nPremier League Productions nashriga bergan intervyusida mutaxassis futbolchilarining maydondagi yetukligini va 90 daqiqa davomida diqqatni jamlay olganini e'tirof etdi. U tanaffusda yirik ustunlikka qaramay, darvozani daxlsiz saqlashni talab qilganini va jamoa intizom ko‘rsatganini qo‘shimcha qildi.",
@@ -1313,6 +1305,10 @@
       {
         "short": "Arbeloa «Fulxem» futbolchilarini tanqid qildi",
         "link": "https://t.me/premliga_uz/713"
+      },
+      {
+        "short": "Arteta Saka haqida yangilikni ma'lum qildi",
+        "link": "https://t.me/premliga_uz/714"
       }
     ]
   },
