@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
-      "short": "Kantona dunyodagi vaziyat haqida gapirdi",
-      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona dunyodagi vaziyatdan xavotirda ekanini bildirdi. U Barselonada 1939 yildagi qochqinlar haqidagi hujjatli film taqdimotida qatnashdi.\n\n«Hammasi qaytmoqda. 1929 yilda buyuk iqtisodiy inqiroz boshlangan, bir necha yil o‘tib esa Gitler hokimiyatga kelgan. Keyin Ikkinchi jahon urushi boshlangan», — dedi Kantona.\n\nUning ta'kidlashicha, bugun tizim inqirozda va yangi fashizm yuzaga kelmoqda: «Jaholat tufayli tarix takrorlanayotganga o‘xshaydi. Men farzandlarimni hech qanday urushga yuborishni va Uchinchi jahon urushini xohlamayman».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/855/6/share/c36ada_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468556-erik-kantona-v-1929-m-byl-ekonomicheskij-krizis-potom-prishel-gitler-i.html"
-    },
-    {
       "title": "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
       "short": "Kanchelskis Bekxem haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis Devid Bekxem haqidagi xotiralari bilan o‘rtoqlashdi.\n\n«Devid Bekxemni juda yoshligida ko‘rganman. U paytlarda hech kim uni boshqalardan alohida ajratib ko‘rsatmasdi. Faqat mehnatkashligi va ishga to‘g‘ri yondashuvi bilan ajralib turardi», — dedi Kanchelskis.\n\n«Menda 5 yillik shartnoma bor edi va agar qolsam, uning imkoniyatlari juda oz bo‘ladi, deb o‘ylagandim. U men «Manchester Yunayted»dan ketganimdan keyin o‘ynab ketdi. Bu rost — hatto o‘z kitobida ham bu haqda yozgan», — deya qo‘shimcha qildi u.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Pochettino transferlar uchun qoida qo'ydi",
         "link": "https://t.me/premliga_uz/734"
+      },
+      {
+        "short": "Kantona dunyodagi vaziyat haqida gapirdi",
+        "link": "https://t.me/premliga_uz/735"
       }
     ]
   },
