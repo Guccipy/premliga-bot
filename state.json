@@ -1,15 +1,6 @@
 {
   "seen": {
     "britball": [
-      15043,
-      15044,
-      15045,
-      15046,
-      15047,
-      15048,
-      15049,
-      15051,
-      15052,
       15053,
       15054,
       15055,
@@ -300,13 +291,18 @@
       15344,
       15345,
       15346,
-      15347
+      15347,
+      15348,
+      15349,
+      15351,
+      15352,
+      15353,
+      15354,
+      15355,
+      15356,
+      15357
     ],
     "sportsru": [
-      1117458879,
-      1117458903,
-      1117458927,
-      1117458940,
       1117458950,
       1117458984,
       1117458985,
@@ -602,7 +598,11 @@
       1117468638,
       1117468747,
       1117468885,
-      1117468894
+      1117468894,
+      1117468907,
+      1117468912,
+      1117468924,
+      1117468964
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚽️ «Manchester Siti» APL 15-turida «Chelsi» bilan o‘ynaydi. O‘yin boshlanishi — Toshkent vaqti bilan 22:30",
-    "❌ «Valensiya» Elliottning ijarasini bekor qilmoqchi. Xarvida La Liganing 6 o‘yinida samarali harakat yo‘q",
-    "👀 «Yuventus» Delap va Sheshkoni kuzatmoqda, ammo Exatorning o‘sishi sabab yanvarda hujumchi sotib olmasligi mumkin",
-    "🗣 Jeremi Jake: «Liverpul» APL chempionligi uchun kurashga ishonishda davom etmoqda»",
-    "💰 Jarell Kuansa «Liverpul»ga 60 million yevroga tushishi mumkin",
-    "🗣 Entso Fernandes Enso Mareska «Chelsi»da uning o'yinini qanday o'zgartirganini aytib berdi",
-    "👀 Jeyson Uilkoks Maykl Kerrik Andrey Santosning salohiyatini ochib bera olmagan deb hisoblaydi",
     "🗣 Emiliano Martines: «Men «Chelsi»ga sovrinlar yutish uchun kelganman»",
     "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
     "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
@@ -897,19 +890,67 @@
     "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
     "🗣 Nevill Palmer va Rojers haqida: «O‘zimiz ham tonggacha ichardik, bu meni xijolat qilmaydi, biroq hozir ayni vaqti emasdi. Ularning o‘yin darajasi tushib ketdi, 6-8 haftadan beri norozi edim»",
     "⚽️ «Arsenal» Adamsning qoidabuzarliklaridan so'ng «Bornmut»ga penaltidan ikki bor gol urdi",
-    "🗣 Andrey Kanchelskis: «Futbolda ma'lum darajada kattalarga bo'ysunish bo'lishi kerak — katta jamoaga kelganda avval talablarni tushunib olish lozim. Hozir bu borada muammo bordek»"
+    "🗣 Andrey Kanchelskis: «Futbolda ma'lum darajada kattalarga bo'ysunish bo'lishi kerak — katta jamoaga kelganda avval talablarni tushunib olish lozim. Hozir bu borada muammo bordek»",
+    "🧤 Edvin van der Sar Karlos Tevesning xayrlashuv o‘yini uchun 56 yoshida mashg‘ulotlarni qayta boshladi",
+    "🗣 Arne Slot Luis Diasning sotilishini «Liverpul»ning xatolaridan biri deb tan oldi",
+    "💰 Gleyzerlar oilasi agar Pochettino vaziyatni to‘g‘rilay olmasa, «Manchester Yunayted»ni sotishga tayyor",
+    "👀 «Tottenxem» va «Manchester Yunayted» «Bryugge»ning ikki himoyachisini nishonga oldi",
+    "⚖️ «Man Siti»ning apellyatsiyasi bo‘yicha eshituvlar ertaga boshlanadi va 24 dekabrgacha davom etadi",
+    "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
+    "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797181861.6439216,
+  "queue": [
+    {
+      "title": "🗣 Arne Slot Luis Diasning sotilishini «Liverpul»ning xatolaridan biri deb tan oldi",
+      "short": "Slot Diasning sotilishini xato deb atadi",
+      "body": "«Liverpul»ning sobiq bosh murabbiyi Arne Slot Luis Diasning «Bavariya»ga 65,5 million funtga sotilishi klub xatosi bo‘lganini aytdi. Mutaxassis kolumbiyalikning ketishi mudofaaga yotib oladigan jamoalarga qarshi o‘yinda salbiy ta'sir ko‘rsatganini tushuntirdi.\n\n«U «Bavariya»ga ketishiga yo‘l qo‘yib, xato qildik. Bir tomondan, klubni tushunardim: u 28 yoshda edi, yaxshi pul ishlab olishimiz mumkin edi va u mavsumoldi o‘yinlarida qatnashishni rad etdi. Biroq u tor maydonda butun jamoa bo‘lib himoyalanadigan raqiblarga qarshi zarba berish imkoniyatlarini yarata olardi», — dedi Slot.\n\nShuningdek, murabbiy qishda transferlarga pul bo‘lmagani tufayli kuchayish yozgacha kechiktirilganini ta'kidladi.",
+      "image": "https://britball.net/_nw/153/79753306.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arne_slot_priznal_prodazhu_luisa_diasa_odnoj_iz_oshibok_liverpulja/2026-12-13-15355"
+    },
+    {
+      "title": "💰 Gleyzerlar oilasi agar Pochettino vaziyatni to‘g‘rilay olmasa, «Manchester Yunayted»ni sotishga tayyor",
+      "short": "Gleyzerlar «MYu»ni sotishga tayyor",
+      "body": "Agar Maurisio Pochettino «Manchester Yunayted»ni inqirozdan olib chiqa olmasa, Gleyzerlar oilasi klubni sotib yuborishi mumkin. Bu haqda The Times jurnalisti Jonatan Nortkroft ma'lum qildi.\n\nInsayderlarga ko‘ra, Gleyzerlar uzoq vaqt qiziqqan argentinalik murabbiy ularning so‘nggi imkoniyati hisoblanadi. Agar u ham vaziyatni o‘zgartira olmasa, keyingi qadam klub savdosi bo‘ladi.\n\nShuningdek, muxlislarning noroziliklari amerikalik egalarni jiddiy xavotirga solgan. O‘tgan dam olish kunlarida jamoa avtobusining to‘sib qo‘yilishi va «Koventri»ga qarshi o‘yinning 90 daqiqaga kechikishi vaziyat keskinlashganini ko‘rsatmoqda.",
+      "image": "https://britball.net/_nw/153/29044754.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/semja_glejzerov_gotova_prodat_manchester_junajted_esli_pochettino_ne_ispravit_situaciju/2026-12-13-15356"
+    },
+    {
+      "title": "👀 «Tottenxem» va «Manchester Yunayted» «Bryugge»ning ikki himoyachisini nishonga oldi",
+      "short": "«MYu» va «shporlar» «Bryugge» futbolchilariga qiziqmoqda",
+      "body": "«Tottenxem» «Bryugge»ning o‘ng qanot himoyachisi Kiriani Sabbe hamda chap qanot himoyachisi Xoakin Seys transferiga qiziqish bildirmoqda. TEAMtalk xabariga ko‘ra, ushbu ikki futbolchini «Manchester Yunayted» ham kuzatmoqda.\n\nHar ikki himoyachi Belgiya klubi tarbiyalanuvchisi bo‘lib, Chempionlar ligasida o‘ynash tajribasiga ega. Seys hatto Belgiya milliy jamoasiga chaqirilib, yetakchi klublardan birida to‘p tepishga tayyorligini aytgan.\n\n«MYu» Seysni so‘nggi bir yil davomida diqqat bilan kuzatgan va Sabbening o‘yinlariga ham e'tibor qaratgan. Hozircha rasmiy taklif tushmagan, biroq 2027 yilda ular uchun kurash avj olishi kutilmoqda.",
+      "image": "https://britball.net/_nw/153/68663791.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tottenkhehm_i_manchester_junajted_nacelilis_na_dvukh_zashhitnikov_brjugge/2026-12-13-15357"
+    },
+    {
+      "title": "⚖️ «Man Siti»ning apellyatsiyasi bo‘yicha eshituvlar ertaga boshlanadi va 24 dekabrgacha davom etadi",
+      "short": "«Man Siti» apellyatsiyasi eshituvlari boshlanmoqda",
+      "body": "APL Mustaqil komissiyasining qarori ustidan «Manchester Siti» bergan apellyatsiya bo‘yicha eshituvlar ertaga boshlanadi, deya xabar berdi Sky Sports News.\n\nO‘tgan haftada Premer-liga «shaharliklar»ning moliyaviy qoidabuzarliklari ishi bo‘yicha 958 sahifali to‘liq qaror matnini e'lon qilgan edi. Sentyabr oyida klub deyarli barcha ayblovlar bo‘yicha aybdor deb topilgandi.\n\n«Manchester Siti» apellyatsiyasi bo‘yicha eshituvlar Londonda o‘tkaziladi va 24-dekabrgacha yakunlanadi. Klub hamon hech qanday qonunbuzarlikka yo‘l qo‘ymaganini ta'kidlamoqda. Qaror yangi yilda, ehtimoliy jazolar esa keyinroq kutilmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/890/7/share/829bca_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468907-slushaniya-po-apellyaczii-man-siti-nachnutsya-zavtra-i-prodlyatsya-do-.html"
+    },
+    {
+      "title": "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
+      "short": "«Arsenal» g‘alabasiz seriyasiga barham berdi",
+      "body": "«Arsenal» Angliya Premer-ligasining 15-turida «Bornmut»ni 4:1 hisobida mag‘lub etdi.\n\nBungacha «to‘pchilar» barcha musobaqalarda ketma-ket oltita bahsda g‘alaba qozona olmay, besh bor durang o‘ynagan va bir marta yutqazgan edi.\n\nBu seriya Mikel Arteta bosh murabbiyligi davridagi eng yomon natija bo‘ldi. Londonliklar oxirgi marta 2019 yil oxirida qatorasiga olti o‘yinda g‘alaba qozona olmagan, o‘shanda bu seriya jami to‘qqiz uchrashuvga cho‘zilgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/891/2/share/f51f06_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468912-arsenal-vyigral-vpervye-za-7-matchej-i-prerval-samuyu-dlitelnuyu-seriy.html"
+    },
+    {
+      "title": "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda",
+      "short": "«Arsenal» 15-turdan so‘ng APLda peshqadam",
+      "body": "«Arsenal» APLning 15-turidan so‘ng turnir jadvalida yakka peshqadam bo‘lib turibdi. Londonliklar hisobida 34 ochko bor.\n\nIkkinchi pog‘onani 28 ochko bilan «Manchester Siti» egallagan bo‘lsa, «Brayton» 27 ochko to‘plab uchinchi o‘rinda bormoqda.\n\n«Liverpul» 26 ochko bilan 4-o‘rinni egallab turibdi, kuchli beshlikni esa 25 ochkoga ega «Brentford» yakunlab bergan. «Chelsi» 23 ochko bilan 7-o‘rindan joy olgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/892/4/share/545caf_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468924-arsenal-lidiruet-v-apl-posle-15-turov-siti-otstaet-na-6-ochkov-brajton.html"
+    }
+  ],
+  "gemini_next": 1797184620.3357115,
   "recent_originals": [
-    "Болельщики «Челси» обрушились на Пирса Моргана за очередную критику Коула Палмера",
-    "Энцо Фернандес устно согласовал новый контракт с «Челси», но передумал ради перехода в «Манчестер Сити»",
-    "«Манчестер Юнайтед» отказался от трансфера Давида Раума в январе",
-    "«Ювентус» лидирует в ЛЕ после 6 туров. «Байер» – 2-й, «Бенфика» – 3-я, «Борнмут» – 4-й, «Милан» – 14-й, «Сосьедад» Захаряна – 20-й",
-    "Драматичная ничья: «Брайтон» не сумел остановить «Монако»",
-    "Ни один из девяти английских клубов не победил в еврокубках на этой неделе",
-    "Фабиан Хюрцелер объяснил, почему «Брайтон» упустил контроль над матчем с «Монако»",
-    "Алекс Скотт близок к переходу в «Челси» за 100 миллионов фунтов",
     "Торнике Кварацхелия заинтересовал «Тоттенхэм», «Манчестер Сити» и «Челси»",
     "Эмилиано Мартинес рассказал о самой тяжёлой травме в карьере",
     "«Манчестер Юнайтед» получил зелёный свет на улучшение тренировочной инфраструктуры",
@@ -1051,7 +1092,15 @@
     "Канчельскис о Бекхэме: «Он заиграл, когда я ушел из «МЮ» – он даже в книге об этом писал. Я думал: у него будет очень мало шансов, если останусь»",
     "Невилл о Палмере и Роджерсе: «Мы сами выпивали до утра, это меня ничуть не смущает, но сейчас было некстати. Уровень их игры упал, я был недоволен уже 6-8 недель»",
     "«Арсенал» дважды забил «Борнмуту» с пенальти после фолов Адамса",
-    "Андрей Канчельскис: «Определенная дедовщина в футболе должна быть – приходя в большую команду, ты должен сначала понять требования. Сейчас с этим есть проблема, кажется»"
+    "Андрей Канчельскис: «Определенная дедовщина в футболе должна быть – приходя в большую команду, ты должен сначала понять требования. Сейчас с этим есть проблема, кажется»",
+    "Эдвин ван дер Сар возобновил тренировки в 56 лет ради прощального матча Карлоса Тевеса",
+    "Арне Слот признал продажу Луиса Диаса одной из ошибок «Ливерпуля»",
+    "Семья Глейзеров готова продать «Манчестер Юнайтед», если Почеттино не исправит ситуацию",
+    "«Тоттенхэм» и «Манчестер Юнайтед» нацелились на двух защитников «Брюгге»",
+    "Слушания по апелляции «Ман Сити» начнутся завтра и продлятся до 24 декабря (Sky Sports News)",
+    "«Арсенал» выиграл впервые за 7 матчей и прервал самую длинную серию без побед при Артете",
+    "«Арсенал» лидирует в АПЛ после 15 туров. «Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8",
+    "Невилл о Палмере и Роджерсе против «Ман Сити»: «Достаточно сбавить обороты лишь на 1-2 процента, и это будет разрушительно. У них был удачный день, но теперь нужно прибавлять»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1392,6 +1441,10 @@
       {
         "short": "Kanchelskis futboldagi ierarxiya haqida",
         "link": "https://t.me/premliga_uz/739"
+      },
+      {
+        "short": "Van der Sar 56 yoshida mashg‘ulotlarga qaytdi",
+        "link": "https://t.me/premliga_uz/740"
       }
     ]
   },
