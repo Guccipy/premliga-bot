@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
-      "short": "Barsa Abde transferidan 12 mln olishi mumkin",
-      "body": "«Arsenal» yanvar oyida «Betis» vingeri Abde Ezzalzulini sotib olish imkoniyatini ko‘rib chiqmoqda. Ushbu bitim marokashlik futbolchining keyingi sotuvidan 20% ulushga ega bo‘lgan «Barselona» uchun ham foydali bo‘lishi mumkin.\n\nLondonliklarning asosiy nishoni «RB Leypsig» vingeri Antonio Nusa bo‘lib qolmoqda, biroq uning narxi kamida 80 mln yevro. Shu sababli «Arsenal» muqobil variant sifatida Abdeni o‘rganmoqda. 24 yoshli futbolchi joriy mavsumda 17 o‘yinda 6 ta gol urdi.\n\nUning shartnomasida 60 mln yevrolik tovon puli ko‘rsatilgan. Agar «Arsenal» uni to‘lasa, «Barselona» 12 mln yevro ishlab oladi.",
-      "image": "https://britball.net/_nw/153/33016799.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/barselona_mozhet_zarabotat_12_mln_blagodarja_transfernym_planam_arsenala/2026-12-13-15342"
-    },
-    {
       "title": "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»",
       "short": "Kanchelskis Fergyuson va qora ikra haqida",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis ser Aleks Fergyusonning qora ikraga bo‘lgan muhabbati haqida so‘zlab berdi.\n\n«Inglizlar odatda «bu baliq tuxumi, qanday yeyish mumkin» deb jirkanishadi, unga esa yoqdi. Fergyuson: «Andrey, ularni eshitma. Terma jamoadan qaytganingda menga bankacha olib kel», derdi. Men olib kelardim va u juda xursand bo‘lardi. Endi qora ikra u uchun muqaddas narsa.\n\nMen hatto Fergyusonga uni qanday to‘g‘ri saqlashni ham o‘rgatganman: kichik bankachalarga bo‘lib qo‘yish kerak», — deb yozdi Kanchelskis.",
@@ -1365,6 +1357,10 @@
       {
         "short": "Arsenal Moskerani 40 mln yevroga baholadi",
         "link": "https://t.me/premliga_uz/728"
+      },
+      {
+        "short": "Barsa Abde transferidan 12 mln olishi mumkin",
+        "link": "https://t.me/premliga_uz/729"
       }
     ]
   },
