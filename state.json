@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15025,
-      15026,
       15027,
       15028,
       15029,
@@ -300,10 +298,11 @@
       15329,
       15330,
       15331,
-      15332
+      15332,
+      15333,
+      15334
     ],
     "sportsru": [
-      1117458470,
       1117458482,
       1117458523,
       1117458630,
@@ -602,7 +601,8 @@
       1117467896,
       1117467995,
       1117468090,
-      1117468056
+      1117468056,
+      1117468151
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤝 «Komo» Joshua Zirkzee agenti bilan muvaffaqiyatli muzokaralar o‘tkazdi va «Manchester Yunayted»ga murojaat qilishga tayyorlanmoqda",
     "⚔️ Mareska sobiq klubiga qarshi, «Arsenal» uchun sinov va ligada jon saqlash jangi: APL 15-turi anonsi",
     "⚔️ «Chelsi» Endrik transferi uchun «Arsenal» bilan kurashga qo‘shildi",
     "💣 Lisandro Martines «Manchester Yunayted»dan «Liverpul»ga shov-shuvli transfer imkoniyatini ko‘rib chiqmoqda",
@@ -897,13 +896,12 @@
     "🗣 O‘yinni dastlabki 15 daqiqada boy berdik: Alvaro Arbeloa «Fulxem» futbolchilarini tanqid qildi",
     "🗣 Mikel Arteta Bukayo Saka haqida kutilgan yangilikni ma'lum qildi",
     "🗣 «Nyukasl» «Sanderlend»dan uchralgan mag‘lubiyat uchun reabilitatsiya bo‘ldi: Mattias Yayssle g‘alabani baholadi",
-    "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi"
+    "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi",
+    "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda"
   ],
   "queue": [],
-  "gemini_next": 1797144714.5028992,
+  "gemini_next": 1797149453.3343997,
   "recent_originals": [
-    "Итурральде о словах Куртуа про судейство в ЛЧ и Ла Лиге: «Хочу напомнить ему, что он критиковал судью после матча с «Лейпцигом» и после игры с «Арсеналом» в 2025-м. А его ответ на двойное касание Альвареса»",
-    "Галлас о Салиба: «Идеальный момент для его ухода – если «Арсенал» выиграет АПЛ или ЛЧ в конце сезона. Он проявил себя с лучшей стороны, фанаты могут быть благодарны»",
     "Каррагер о Консе против Мбаппе: «Играть один в один против самого быстрого футболиста – чистое безумие. «Арсенал» не проявил должного уважения к, возможно, лучшему в мире»",
     "Олисе стал первым игроком Бундеслиги стоимостью в 200 млн евро на Transfermarkt и пятым в истории. В топ-10 самых дорогих игроков чемпионата – 6 из «Баварии»",
     "Унаи Эмери связал своё будущее с «Астон Виллой» до 2031 года",
@@ -1051,7 +1049,9 @@
     "Мы проиграли матч за первые 15 минут: Альваро Арбелоа раскритиковал футболистов «Фулхэма»",
     "Микель Артета сообщил долгожданные новости о Букайо Сака",
     "«Ньюкасл» реабилитировался за поражение от «Сандерленда»: Маттиас Яйссле оценил победу",
-    "«МЮ» проведет часть предсезонки-2027 во Вьетнаме и сыграет с «ПСЖ»"
+    "«МЮ» проведет часть предсезонки-2027 во Вьетнаме и сыграет с «ПСЖ»",
+    "«Ковентри» готовит официальное обращение в АПЛ после поражения от МЮ",
+    "Нам точно будет не хватать этих очков: Андони Ираола объяснил очередную осечку «Ливерпуля»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1300,6 +1300,10 @@
       {
         "short": "MYu Vyetnamda PSJ bilan o‘ynaydi",
         "link": "https://t.me/premliga_uz/716"
+      },
+      {
+        "short": "«Koventri» APLga murojaat qilmoqchi",
+        "link": "https://t.me/premliga_uz/717"
       }
     ]
   },
