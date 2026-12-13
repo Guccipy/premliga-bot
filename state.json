@@ -899,16 +899,7 @@
     "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
     "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda"
   ],
-  "queue": [
-    {
-      "title": "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda",
-      "short": "«Arsenal» 15-turdan so‘ng APLda peshqadam",
-      "body": "«Arsenal» APLning 15-turidan so‘ng turnir jadvalida yakka peshqadam bo‘lib turibdi. Londonliklar hisobida 34 ochko bor.\n\nIkkinchi pog‘onani 28 ochko bilan «Manchester Siti» egallagan bo‘lsa, «Brayton» 27 ochko to‘plab uchinchi o‘rinda bormoqda.\n\n«Liverpul» 26 ochko bilan 4-o‘rinni egallab turibdi, kuchli beshlikni esa 25 ochkoga ega «Brentford» yakunlab bergan. «Chelsi» 23 ochko bilan 7-o‘rindan joy olgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/892/4/share/545caf_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468924-arsenal-lidiruet-v-apl-posle-15-turov-siti-otstaet-na-6-ochkov-brajton.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797184620.3357115,
   "recent_originals": [
     "Торнике Кварацхелия заинтересовал «Тоттенхэм», «Манчестер Сити» и «Челси»",
@@ -1421,6 +1412,10 @@
       {
         "short": "«Arsenal» g‘alabasiz seriyasiga barham berdi",
         "link": "https://t.me/premliga_uz/744"
+      },
+      {
+        "short": "«Arsenal» 15-turdan so‘ng APLda peshqadam",
+        "link": "https://t.me/premliga_uz/745"
       }
     ]
   },
