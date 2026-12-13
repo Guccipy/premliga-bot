@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arne Slot Luis Diasning sotilishini «Liverpul»ning xatolaridan biri deb tan oldi",
-      "short": "Slot Diasning sotilishini xato deb atadi",
-      "body": "«Liverpul»ning sobiq bosh murabbiyi Arne Slot Luis Diasning «Bavariya»ga 65,5 million funtga sotilishi klub xatosi bo‘lganini aytdi. Mutaxassis kolumbiyalikning ketishi mudofaaga yotib oladigan jamoalarga qarshi o‘yinda salbiy ta'sir ko‘rsatganini tushuntirdi.\n\n«U «Bavariya»ga ketishiga yo‘l qo‘yib, xato qildik. Bir tomondan, klubni tushunardim: u 28 yoshda edi, yaxshi pul ishlab olishimiz mumkin edi va u mavsumoldi o‘yinlarida qatnashishni rad etdi. Biroq u tor maydonda butun jamoa bo‘lib himoyalanadigan raqiblarga qarshi zarba berish imkoniyatlarini yarata olardi», — dedi Slot.\n\nShuningdek, murabbiy qishda transferlarga pul bo‘lmagani tufayli kuchayish yozgacha kechiktirilganini ta'kidladi.",
-      "image": "https://britball.net/_nw/153/79753306.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arne_slot_priznal_prodazhu_luisa_diasa_odnoj_iz_oshibok_liverpulja/2026-12-13-15355"
-    },
-    {
       "title": "💰 Gleyzerlar oilasi agar Pochettino vaziyatni to‘g‘rilay olmasa, «Manchester Yunayted»ni sotishga tayyor",
       "short": "Gleyzerlar «MYu»ni sotishga tayyor",
       "body": "Agar Maurisio Pochettino «Manchester Yunayted»ni inqirozdan olib chiqa olmasa, Gleyzerlar oilasi klubni sotib yuborishi mumkin. Bu haqda The Times jurnalisti Jonatan Nortkroft ma'lum qildi.\n\nInsayderlarga ko‘ra, Gleyzerlar uzoq vaqt qiziqqan argentinalik murabbiy ularning so‘nggi imkoniyati hisoblanadi. Agar u ham vaziyatni o‘zgartira olmasa, keyingi qadam klub savdosi bo‘ladi.\n\nShuningdek, muxlislarning noroziliklari amerikalik egalarni jiddiy xavotirga solgan. O‘tgan dam olish kunlarida jamoa avtobusining to‘sib qo‘yilishi va «Koventri»ga qarshi o‘yinning 90 daqiqaga kechikishi vaziyat keskinlashganini ko‘rsatmoqda.",
@@ -1445,6 +1437,10 @@
       {
         "short": "Van der Sar 56 yoshida mashg‘ulotlarga qaytdi",
         "link": "https://t.me/premliga_uz/740"
+      },
+      {
+        "short": "Slot Diasning sotilishini xato deb atadi",
+        "link": "https://t.me/premliga_uz/741"
       }
     ]
   },
