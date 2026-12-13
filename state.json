@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🦅 «MYu» ustidan qozonilgan 2:1 hisobidagi g‘alaba — «Kristal Pelas»ning Frank boshqaruvida APLdagi 5 o‘yinda ilk bor yutug‘i",
-      "short": "Frank davrida «Pelas» APLda ilk bor yutdi",
-      "body": "«Kristal Pelas» Angliya Premyer-ligasi bahsida «Manchester Yunayted» ustidan 2:1 hisobida g‘alaba qozondi.\n\nBu daniyalik mutaxassis Tomas Frank uchun London klubi boshqaruvida APLdagi dastlabki g‘alaba bo‘ldi. Bungacha jamoa uning qo‘l ostida uchta mag‘lubiyat va bitta durang qayd etgandi.\n\nUmuman olganda, «Kristal Pelas»ning APLdagi g‘alabasiz seriyasi 8 ta o‘yinga yetgan edi. 15-turdan so‘ng londonliklar 11 ochko bilan turnir jadvalining so‘nggi pog‘onasini band etib turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/938/8/share/364035_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469388-21-s-myu-pervaya-pobeda-kristal-pelas-v-apl-za-5-matchej-pri-franke.html"
-    },
-    {
       "title": "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
       "short": "Mbemo «MYu»dagi muammolar sababini aytdi",
       "body": "«Manchester Yunayted» hujumchisi Brayan Mbemo «Kristal Pelas»ga qarshi bahsdagi (1:2) mag‘lubiyatdan keyin fikrlarini bildirdi. Maurisio Pochettino qo‘l ostida mankunianliklar 7 ta bahsda atigi 1 marta g‘alaba qozondi.\n\n«Biz juda xafamiz. Gap faqat o‘tkazib yuborilgan gollarda emas, umuman o‘yinda. Juda ko‘p xatolarga yo‘l qo‘ymoqdamiz va gol urib g‘alaba qozonish uchun doim raqibni quvib yetishga to‘g‘ri kelyapti. Shunchaki mehnat qilishda davom etishimiz zarur.\n\nO‘ylashimcha, gap kayfiyat va tajovuzkorlikda. Biz kurashlarda raqiblardan ko‘ra ko‘proq ustun kelishni xohlaymiz», — dedi Mbemo.",
@@ -1429,6 +1421,10 @@
       {
         "short": "«Liverpul» va «Arsenal» Arturga qiziqmoqda",
         "link": "https://t.me/premliga_uz/776"
+      },
+      {
+        "short": "Frank davrida «Pelas» APLda ilk bor yutdi",
+        "link": "https://t.me/premliga_uz/777"
       }
     ]
   },
