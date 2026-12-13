@@ -899,16 +899,7 @@
     "📉 «MYu» ketma-ket 18-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi",
     "⚡️ Jekson — «Aston Villa»ning 2006 yildan beri safarda het-trik qayd etgan ilk futbolchisi. Forvardda mavsumda 9 ta gol bor — faqat Xolandda ko‘proq"
   ],
-  "queue": [
-    {
-      "title": "⚡️ Jekson — «Aston Villa»ning 2006 yildan beri safarda het-trik qayd etgan ilk futbolchisi. Forvardda mavsumda 9 ta gol bor — faqat Xolandda ko‘proq",
-      "short": "Jekson «Aston Villa»da 20 yillik natijani qayd etdi",
-      "body": "«Aston Villa» hujumchisi Nikolas Jekson APL to‘purarlari poygasida ikkinchi o‘ringa ko‘tarilib oldi.\n\nSenegallik forvard 15-turda «Koventri»ga qarshi bahsda (6:0) het-trikka erishdi. U «Aston Villa» safida mehmonda 3 ta gol urgan so‘nggi 20 yildagi birinchi futbolchiga aylandi — birmingemliklar safida buni oxirgi marta 2006 yil fevralida «Midlsbro» bilan bahsda Lyuk Mur amalga oshirgan edi.\n\nJoriy mavsum APLning 14 o‘yinida Jekson 9 ta gol urdi — bu borada undan faqat «Man Siti» hujumchisi Erling Xoland (13) oldinda. O‘tgan mavsum «Bavariya»da Nikolas 23 o‘yinda 8 ta gol urgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/925/7/share/335477_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469257-dzhekson-pervyj-s-2006-go-igrok-aston-villy-s-xet-trikom-na-vyezde-for.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797197251.747,
   "recent_originals": [
     "Битва двух худших команд АПЛ: «Манчестер Юнайтед» отправится в Лондон",
@@ -1357,6 +1348,10 @@
       {
         "short": "«MYu» ketma-ket 18 ta o‘yinda gol o‘tkazdi",
         "link": "https://t.me/premliga_uz/764"
+      },
+      {
+        "short": "Jekson «Aston Villa»da 20 yillik natijani qayd etdi",
+        "link": "https://t.me/premliga_uz/765"
       }
     ]
   },
