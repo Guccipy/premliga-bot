@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15053,
-      15054,
-      15055,
-      15056,
       15057,
       15058,
       15059,
@@ -300,13 +296,13 @@
       15354,
       15355,
       15356,
-      15357
+      15357,
+      15358,
+      15359,
+      15360,
+      15361
     ],
     "sportsru": [
-      1117458950,
-      1117458984,
-      1117458985,
-      1117459017,
       1117459035,
       1117459072,
       1117459096,
@@ -602,7 +598,11 @@
       1117468907,
       1117468912,
       1117468924,
-      1117468964
+      1117468964,
+      1117468971,
+      1117469008,
+      1117469017,
+      1117469049
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Emiliano Martines: «Men «Chelsi»ga sovrinlar yutish uchun kelganman»",
-    "🗣 Martin Edegor: «Farzandim tug'ilgach, inson sifatida o'zgardim»",
-    "💰 «Benfika» «Manchester Siti»dan Klaudio Echeverri uchun 21 mln yevro tayyorlamoqda",
-    "🗣 Arne Slot: «Agar APLni yutmaganimda, hamon «Liverpul»da ishlayotgan bo'lardim deb hisoblayman. Tituldan so'ng o'tish davri davom etdi, biroq talablar noreal bo'lib ketdi»",
-    "👔 Charli Ouen va Ed Leng shtab qayta tuzilishi fonida «Manchester Yunayted»dan ketishi mumkin",
-    "🗣 Jeymi Karrager Enso Mareskani hatto klub quyi ligaga tushirilsa ham «Manchester Siti»da qolishga chaqirdi",
-    "⚠️ Emmanuel Emega «Chelsi»da Romelu Lukakuning murakkab yo‘lini takrorlashi mumkin",
     "🎯 «Borussiya Dortmund» «Sanderlend» yarimhimoyachisini nishonga oldi",
     "👀 «Manchester Yunayted», «Tottenxem» va «Nyukasl» «Xoffenxaym» forvardini kuzatmoqda",
     "🔄 «Chelsi» Garnachoni «Aston Villa»dagi ijarasidan muddatidan oldin qaytaradi. Alexandro Emeri va Alonso rejalariga kirmaydi, unga qishda yangi klub qidiriladi",
@@ -897,19 +890,67 @@
     "👀 «Tottenxem» va «Manchester Yunayted» «Bryugge»ning ikki himoyachisini nishonga oldi",
     "⚖️ «Man Siti»ning apellyatsiyasi bo‘yicha eshituvlar ertaga boshlanadi va 24 dekabrgacha davom etadi",
     "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
-    "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda"
+    "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda",
+    "⚽️ Dubl va uzoq kutilgan g‘alaba: Martin Edegor «Arsenal»ning inqirozdan chiqishi haqida",
+    "👁 «Chelsi» «Komo» o‘yiniga skaut yubordi, ammo Xakobo Ramon transferiga «Real» xalaqit berishi mumkin",
+    "🚑 Emanuel Emeganing jarohati «Chelsi»ning qishki transfer rejalarini o‘zgartirmadi",
+    "🎄 «Arsenal» so‘nggi 5 yilda 4-marta Rojdestvoni 1-o‘rinda kutib oladi — bu APL dastlabki 30 mavsumidagidan ikki baravar ko‘p",
+    "🗣 «Palmer — ajoyib futbolchi, ammo ahmoq». Pirs Morgan «Chelsi» yarimhimoyachisining gol nishonlashini keskin tanqid qildi",
+    "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
+    "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»"
   ],
-  "queue": [],
-  "gemini_next": 1797184620.3357115,
+  "queue": [
+    {
+      "title": "👁 «Chelsi» «Komo» o‘yiniga skaut yubordi, ammo Xakobo Ramon transferiga «Real» xalaqit berishi mumkin",
+      "short": "«Chelsi» Xakobo Ramonni kuzatmoqda",
+      "body": "«Chelsi» «Komo» va «Bolonya» (2:1) o‘rtasidagi A Seriya uchrashuviga markaziy himoyachi Xakobo Ramonni kuzatish uchun skaut yubordi. 21 yoshli ispaniyalik futbolchi ushbu o‘yinda hisobni tenglashtiruvchi gol muallifiga aylandi.\n\nBiroq Ramonning transferi Madridning «Real» klubi sababli murakkablashishi mumkin. «Qirollik klubi» himoyachini sotganda, uni 9 million yevroga qayta sotib olish huquqini saqlab qolgan. Hozircha «Chelsi» rasmiy taklif bermagan.",
+      "image": "https://britball.net/_nw/153/32610435.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_otpravil_skauta_na_match_komo_no_transfer_khakobo_ramona_mozhet_oslozhnit_real/2026-12-13-15359"
+    },
+    {
+      "title": "🚑 Emanuel Emeganing jarohati «Chelsi»ning qishki transfer rejalarini o‘zgartirmadi",
+      "short": "«Chelsi» qishda hujumchi olmoqchi emas",
+      "body": "Hujum chizig‘idagi muammolarga qaramay, «Chelsi» yanvar oyida yangi hujumchi sotib olishni rejalashtirmayapti. Emanuel Emega bir necha haftaga safdan chiqqan, Joau Pedro esa faqat kelasi hafta maydonga qaytadi.\n\nLondonliklar uchun asosiy transfer maqsadi baribir yarimhimoyachi sotib olish bo‘lib qolmoqda. «Chelsi»ning diqqat markazida «Bornmut» futbolchisi Aleks Skott turibdi, uning transferi 100 million funt sterlingga baholanmoqda.",
+      "image": "https://britball.net/_nw/153/23952841.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/travma_ehmanuehlja_ehmegi_ne_izmenila_zimnie_transfernye_plany_chelsi/2026-12-13-15361"
+    },
+    {
+      "title": "🎄 «Arsenal» so‘nggi 5 yilda 4-marta Rojdestvoni 1-o‘rinda kutib oladi — bu APL dastlabki 30 mavsumidagidan ikki baravar ko‘p",
+      "short": "«Arsenal» Rojdestvoni peshqadam bo'lib kutadi",
+      "body": "«Arsenal» so‘nggi besh yilda to‘rtinchi marotaba APLda Rojdestvo bayramini (25-dekabr) birinchi o‘rinda kutib oladi. Bu ko‘rsatkich Premyer-liga tarixidagi dastlabki 30 mavsumdagidan ikki baravar ko‘pdir.\n\nO‘shanda «kanonirlar» faqat 2003 va 2008 yillardagina bayramni peshqadam sifatida qarshi olishgan edi. 15 turdan so‘ng Mikel Arteta jamoasi 34 ochko jamg‘argan holda ikkinchi o‘rindagi «Manchester Siti»dan 6 ochkoga o‘zib ketmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/897/1/share/890876_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468971-arsenal-vstretit-rozhdestvo-na-1-m-meste-v-4-j-raz-za-5-let-vdvoe-bols.html"
+    },
+    {
+      "title": "🗣 «Palmer — ajoyib futbolchi, ammo ahmoq». Pirs Morgan «Chelsi» yarimhimoyachisining gol nishonlashini keskin tanqid qildi",
+      "short": "Pirs Morgan Kol Palmerni tanqid qildi",
+      "body": "Taniqli britaniyalik teleboshlovchi Pirs Morgan «Chelsi» yarimhimoyachisi Kol Palmer haqida keskin fikr bildirdi. «Manchester Siti» bilan o‘yinda (3:3) Palmer va Morgan Rojers hibsga olinganlarni tasvirlab golni nishonlashgan edi.\n\n«Doim aytganimdek: Palmer — ajoyib futbolchi, ammo miyasiz ahmoq. U ulg‘aymaguncha o‘z talentini to‘liq namoyon eta olmaydi», — deb yozdi Morgan. Avvalroq politsiya ularni mehmonxonadan chiqarib yuborgani haqida xabarlar tarqalgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/900/8/share/b0603f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469008-palmer-blestyashhij-futbolist-no-bezmozglyj-on-nikogda-ne-raskroet-svo.html"
+    },
+    {
+      "title": "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
+      "short": "Arteta APL top-10 murabbiylari safida",
+      "body": "Mikel Arteta APL tarixidagi eng ko‘p g‘alaba qozongan murabbiylar top-10 ligiga kirdi. «Arsenal»ning «Bornmut» ustidan qozongan g‘alabasi (4:1) ispaniyalik mutaxassis uchun turnirdagi 159-muvaffaqiyat bo‘ldi.\n\nArteta bu ko‘rsatkich bo‘yicha Mark Xyuzdan (158) o‘zib ketdi. Reytingda Aleks Fergyuson 528 ta g‘alaba bilan yetakchilik qilmoqda, Arsen Venger ikkinchi (476), Devid Moyes esa uchinchi (294) pog‘onani egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/901/7/share/a82444_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469017-arteta-voshel-v-top-10-trenerov-po-chislu-pobed-v-apl-pri-nem-arsenal-.html"
+    },
+    {
+      "title": "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»",
+      "short": "Arteta «Bornmut» bilan o‘yin haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Bornmut» ustidan qozonilgan yirik g‘alabadan (4:1) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. Uning ta'kidlashicha, bu natija «Real»dan uchralgan mag‘lubiyatdan so‘ng jamoa ichida ro‘y bergan o‘zgarishlar mahsulidir.\n\nArteta futbolchilar mas'uliyatni o‘z zimmalariga olishgani va vaziyatni o‘zgartirishga intilishganini yuqori baholadi. Murabbiy jamoadagi xotirjamlik hamda yetuklik bu kabi natijalarga erishishda muhim rol o‘ynaganini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/904/9/share/ec0d0f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469049-arteta-o-41-s-bornmutom-rezultat-sledstvie-togo-chto-proisxodilo-s-ars.html"
+    }
+  ],
+  "gemini_next": 1797187753.0303202,
   "recent_originals": [
-    "Торнике Кварацхелия заинтересовал «Тоттенхэм», «Манчестер Сити» и «Челси»",
-    "Эмилиано Мартинес рассказал о самой тяжёлой травме в карьере",
-    "«Манчестер Юнайтед» получил зелёный свет на улучшение тренировочной инфраструктуры",
-    "«Эвертон» потерял Кристиана Нёргора на длительный срок",
-    "Энди Бёрнэм пообещал раскрыть подробности своих контактов с «Манчестер Сити»",
-    "Мартин Эдегор заявил, что полностью восстановился после проблем со здоровьем",
-    "Алан Ширер предсказал поражение «Челси» и новую осечку «Манчестер Юнайтед»",
-    "Эмилиано Мартинес раскрыл особое отношение Лионеля Месси к «Челси»",
     "Рууд Гуллит рассказал, почему жена Алана Ширера так и не простила его",
     "Пять забытых звёзд АПЛ, которым пора спасать свою карьеру",
     "Маурисио Почеттино может стать козырем МЮ в борьбе за Нико Паса",
@@ -1051,7 +1092,15 @@
     "Слушания по апелляции «Ман Сити» начнутся завтра и продлятся до 24 декабря (Sky Sports News)",
     "«Арсенал» выиграл впервые за 7 матчей и прервал самую длинную серию без побед при Артете",
     "«Арсенал» лидирует в АПЛ после 15 туров. «Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8",
-    "Невилл о Палмере и Роджерсе против «Ман Сити»: «Достаточно сбавить обороты лишь на 1-2 процента, и это будет разрушительно. У них был удачный день, но теперь нужно прибавлять»"
+    "Невилл о Палмере и Роджерсе против «Ман Сити»: «Достаточно сбавить обороты лишь на 1-2 процента, и это будет разрушительно. У них был удачный день, но теперь нужно прибавлять»",
+    "Дубль и долгожданная победа: Мартин Эдегор о выходе «Арсенала» из кризиса",
+    "«Челси» отправил скаута на матч «Комо», но трансфер Хакобо Рамона может осложнить «Реал»",
+    "Маурисио Почеттино обозначил главное требование к январским трансферам «Манчестер Юнайтед»",
+    "Травма Эмануэля Эмеги не изменила зимние трансферные планы «Челси»",
+    "«Арсенал» встретит Рождество на 1-м месте в 4-й раз за последние 5 лет – вдвое больше, чем за первые 30 сезонов существования АПЛ",
+    "«Палмер – блестящий футболист, но безмозглый #######. Он никогда не раскроет талант полностью, пока не повзрослеет». Морган о праздновании хавбека «Челси» в игре с «Сити»",
+    "Артета вошел в топ-10 тренеров по числу побед в АПЛ – 159. Лидирует Фергюсон – 528, Венгер – второй, Мойес – третий, Гвардиола – 4-й, Моуринью – 6-й, Клопп – 7-й",
+    "Артета о 4:1 с «Борнмутом»: «Результат – следствие того, что происходило с «Арсеналом» в последние дни, особенно после поражения от «Реала». Игроки хотели что-то изменить»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1416,6 +1465,10 @@
       {
         "short": "«Arsenal» 15-turdan so‘ng APLda peshqadam",
         "link": "https://t.me/premliga_uz/745"
+      },
+      {
+        "short": "Edegor «Arsenal» g‘alabasi haqida",
+        "link": "https://t.me/premliga_uz/746"
       }
     ]
   },
