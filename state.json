@@ -303,8 +303,6 @@
       15347
     ],
     "sportsru": [
-      1117458830,
-      1117458837,
       1117458879,
       1117458903,
       1117458927,
@@ -602,7 +600,9 @@
       1117468542,
       1117468556,
       1117468638,
-      1117468747
+      1117468747,
+      1117468885,
+      1117468894
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kantona JCH-2010ni Ispaniya emas, Kataloniya yutgan deb hisoblaydi: «O‘sha jamoa Kroyff falsafasi singdirilgan «Barselona» edi»",
-    "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00",
     "⚽️ «Manchester Siti» APL 15-turida «Chelsi» bilan o‘ynaydi. O‘yin boshlanishi — Toshkent vaqti bilan 22:30",
     "❌ «Valensiya» Elliottning ijarasini bekor qilmoqchi. Xarvida La Liganing 6 o‘yinida samarali harakat yo‘q",
     "👀 «Yuventus» Delap va Sheshkoni kuzatmoqda, ammo Exatorning o‘sishi sabab yanvarda hujumchi sotib olmasligi mumkin",
@@ -897,13 +895,22 @@
     "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
     "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
     "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
-    "🗣 Nevill Palmer va Rojers haqida: «O‘zimiz ham tonggacha ichardik, bu meni xijolat qilmaydi, biroq hozir ayni vaqti emasdi. Ularning o‘yin darajasi tushib ketdi, 6-8 haftadan beri norozi edim»"
+    "🗣 Nevill Palmer va Rojers haqida: «O‘zimiz ham tonggacha ichardik, bu meni xijolat qilmaydi, biroq hozir ayni vaqti emasdi. Ularning o‘yin darajasi tushib ketdi, 6-8 haftadan beri norozi edim»",
+    "⚽️ «Arsenal» Adamsning qoidabuzarliklaridan so'ng «Bornmut»ga penaltidan ikki bor gol urdi",
+    "🗣 Andrey Kanchelskis: «Futbolda ma'lum darajada kattalarga bo'ysunish bo'lishi kerak — katta jamoaga kelganda avval talablarni tushunib olish lozim. Hozir bu borada muammo bordek»"
   ],
-  "queue": [],
-  "gemini_next": 1797177143.0305943,
+  "queue": [
+    {
+      "title": "🗣 Andrey Kanchelskis: «Futbolda ma'lum darajada kattalarga bo'ysunish bo'lishi kerak — katta jamoaga kelganda avval talablarni tushunib olish lozim. Hozir bu borada muammo bordek»",
+      "short": "Kanchelskis futboldagi ierarxiya haqida",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis jamoalardagi ierarxiya va yoshlar tarbiyasi haqida fikr bildirdi. Uning ta'kidlashicha, futbolda ma'lum ma'noda tartib va kattalarga hurmat saqlanishi shart.\n\n«Bu kamsitish yoki haqorat ma'nosida emas, yoshlarning kattalarga, jamoaga va kasbga bo'lgan to'g'ri munosabati ma'nosidadir. Hozir yosh futbolchilar ba'zan ishga va jamoadoshlariga noto'g'ri munosabatda bo'lishmoqda», — dedi Kanchelskis.\n\nUning so'zlariga ko'ra, katta klubga kelgan o'yinchi avval talablarni anglab, har bir epizodda kurashishga tayyor turishi zarur.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/889/4/share/bacaa4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468894-andrej-kanchelskis-opredelennaya-dedovshhina-v-futbole-dolzhna-byt-pri.html"
+    }
+  ],
+  "gemini_next": 1797181861.6439216,
   "recent_originals": [
-    "Кристофер Вивелл вряд ли станет спортивным директором «Манчестер Юнайтед»",
-    "«Челси» возобновил интерес к Антонио Нусе, за которого требуют до 85 миллионов фунтов",
     "Болельщики «Челси» обрушились на Пирса Моргана за очередную критику Коула Палмера",
     "Энцо Фернандес устно согласовал новый контракт с «Челси», но передумал ради перехода в «Манчестер Сити»",
     "«Манчестер Юнайтед» отказался от трансфера Давида Раума в январе",
@@ -1051,7 +1058,9 @@
     "Никаких экспериментов: Маурисио Почеттино установил жёсткое правило для январских трансферов МЮ",
     "Эрик Кантона: «В 1929-м был экономический кризис, потом пришел Гитлер. История повторяется из-за невежества – у нас кризис и новый фашизм. Я не хочу отправлять своих детей на войну»",
     "Канчельскис о Бекхэме: «Он заиграл, когда я ушел из «МЮ» – он даже в книге об этом писал. Я думал: у него будет очень мало шансов, если останусь»",
-    "Невилл о Палмере и Роджерсе: «Мы сами выпивали до утра, это меня ничуть не смущает, но сейчас было некстати. Уровень их игры упал, я был недоволен уже 6-8 недель»"
+    "Невилл о Палмере и Роджерсе: «Мы сами выпивали до утра, это меня ничуть не смущает, но сейчас было некстати. Уровень их игры упал, я был недоволен уже 6-8 недель»",
+    "«Арсенал» дважды забил «Борнмуту» с пенальти после фолов Адамса",
+    "Андрей Канчельскис: «Определенная дедовщина в футболе должна быть – приходя в большую команду, ты должен сначала понять требования. Сейчас с этим есть проблема, кажется»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1384,6 +1393,10 @@
       {
         "short": "Nevill Palmer va Rojersni tanqid qildi",
         "link": "https://t.me/premliga_uz/737"
+      },
+      {
+        "short": "«Arsenal» «Bornmut»ga 2 ta penalti urdi",
+        "link": "https://t.me/premliga_uz/738"
       }
     ]
   },
