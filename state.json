@@ -899,16 +899,7 @@
     "🗣 «Nyukasl» «Sanderlend»dan uchralgan mag‘lubiyat uchun reabilitatsiya bo‘ldi: Mattias Yayssle g‘alabani baholadi",
     "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi"
   ],
-  "queue": [
-    {
-      "title": "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi",
-      "short": "MYu Vyetnamda PSJ bilan o‘ynaydi",
-      "body": "«Manchester Yunayted» mavsumoldi tayyorgarlik doirasidagi uchrashuvlarni o‘tkazish uchun kelasi yozda Vyetnamga safar qiladi.\n\nMankunianliklar ushbu safarda «PSJ» bilan o‘rtoqlik o‘yini o‘tkazadi. Mazkur bahs Xanoydagi 135 000 muxlisga mo‘ljallangan yangi stadionning ochilish marosimiga bag‘ishlanadi. Vyetnamdagi o‘yindan keyin har ikki klub mavsumoldi yig‘inini Osiyoning boshqa mamlakatlarida davom ettiradi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/805/6/share/88c42c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468056-myu-provedet-chast-predsezonki-2027-vo-vetname-i-sygraet-s-pszh.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797144714.5028992,
   "recent_originals": [
     "Итурральде о словах Куртуа про судейство в ЛЧ и Ла Лиге: «Хочу напомнить ему, что он критиковал судью после матча с «Лейпцигом» и после игры с «Арсеналом» в 2025-м. А его ответ на двойное касание Альвареса»",
@@ -1305,6 +1296,10 @@
       {
         "short": "Yayssle «Ipsvich» ustidan qozonilgan g‘alabani baholadi",
         "link": "https://t.me/premliga_uz/715"
+      },
+      {
+        "short": "MYu Vyetnamda PSJ bilan o‘ynaydi",
+        "link": "https://t.me/premliga_uz/716"
       }
     ]
   },
