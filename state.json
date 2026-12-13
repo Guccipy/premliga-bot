@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
-      "short": "Pochettino transferlar uchun qoida qo'ydi",
-      "body": "Maurisio Pochettino qishki transfer bozorida tavakkal qilmoqchi emas. «Manchester Yunayted» bosh murabbiyi tarkibni APLni yaxshi biladigan va moslashuv uchun ko‘p vaqt talab qilmaydigan o‘yinchilar bilan kuchaytirishni xohlamoqda.\n\nTurnir jadvalida 19-o‘rinda borayotgan «MYu» uzoq muddatli istiqbolga ega yoshlarni olib kelishga shoshilmayapti. Pochettino: «Bizga APLni chindan biladigan o‘yinchilar zarur. Ular hoziroq foyda keltirishiga 90-99 foiz ishonchimiz komil bo‘lishi kerak», — dedi.\n\nKatta xaridlar kutilmayapti, murabbiy nuqtaviy kuchayishni va Markus Reshford hamda Benyamin Sheshkoni optimal formaga qaytarishni maqsad qilgan.",
-      "image": "https://britball.net/_nw/153/61936382.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/nikakikh_ehksperimentov_maurisio_pochettino_ustanovil_zhjostkoe_pravilo_dlja_janvarskikh_transferov_mju/2026-12-13-15347"
-    },
-    {
       "title": "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
       "short": "Kantona dunyodagi vaziyat haqida gapirdi",
       "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona dunyodagi vaziyatdan xavotirda ekanini bildirdi. U Barselonada 1939 yildagi qochqinlar haqidagi hujjatli film taqdimotida qatnashdi.\n\n«Hammasi qaytmoqda. 1929 yilda buyuk iqtisodiy inqiroz boshlangan, bir necha yil o‘tib esa Gitler hokimiyatga kelgan. Keyin Ikkinchi jahon urushi boshlangan», — dedi Kantona.\n\nUning ta'kidlashicha, bugun tizim inqirozda va yangi fashizm yuzaga kelmoqda: «Jaholat tufayli tarix takrorlanayotganga o‘xshaydi. Men farzandlarimni hech qanday urushga yuborishni va Uchinchi jahon urushini xohlamayman».",
@@ -1393,6 +1385,10 @@
       {
         "short": "Muxlislar O'Nilning iste'fosini talab qildi",
         "link": "https://t.me/premliga_uz/733"
+      },
+      {
+        "short": "Pochettino transferlar uchun qoida qo'ydi",
+        "link": "https://t.me/premliga_uz/734"
       }
     ]
   },
