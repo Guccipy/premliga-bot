@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      15029,
-      15030,
-      15031,
-      15032,
-      15033,
-      15020,
-      15036,
-      15037,
       15039,
       15040,
       15041,
@@ -300,11 +292,17 @@
       15333,
       15334,
       15335,
-      15336
+      15336,
+      15328,
+      15337,
+      15338,
+      15339,
+      15340,
+      15341,
+      15342,
+      15343
     ],
     "sportsru": [
-      1117458666,
-      1117458693,
       1117458735,
       1117458743,
       1117458763,
@@ -602,7 +600,9 @@
       1117468284,
       1117468310,
       1117468336,
-      1117468376
+      1117468376,
+      1117468419,
+      1117468464
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚖️ 207 ochko jarima: «Manchester Siti»ning moliyaviy qoidabuzarliklar uchun mumkin bo‘lgan jazosi hisoblab chiqildi",
-    "🤕 «Lids» «Liverpul» bilan o‘yin oldidan jiddiy yo‘qotishlarga uchradi",
-    "🗣 Arteta «Real» bilan 2:4 haqida: «O‘yin butunlay boshqacha bo‘lishi mumkin edi, ko‘p narsa o‘xshamadi. Konsaning almashtirilishi — mening qarorim, ammo u «Arsenal»da o‘zini ajoyib ko‘rsatmoqda»",
-    "🗣 Alonso Palmer va Rojersning 12 nafar ayol bilan bazmiga munosabat haqida: «Bu ommaviy mavzu emas. Biz gaplashib oldik, ammo suhbat mazmuni oramizda qoladi»",
-    "🗣 Iraola «Liverpul» haqida: «Har qanday mag‘lubiyatdan so‘ng tezda reabilitatsiya bo‘lishni xohlaysan. «Portu» bilan o‘yindagi kayfiyat menga yoqdi. «Lids»ning formasini hisobga olsak, o‘yin qiyin bo‘ladi»",
-    "📝 Ijara, maoshning yarmi va 60 mln yevro: «Arsenal»ning Vinisius Junior transferi uchun uchta sharti",
     "✍️ Den Bern «Nyukasl» bilan shartnomasini uzaytirdi, yana ikki futbolchi kelishuvga yaqin",
     "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
     "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
@@ -897,19 +891,58 @@
     "⭐️ Rojers gol urib, «Man Siti» va «Chelsi» bahsining eng yaxshi futbolchisi bo‘ldi",
     "⚖️ Buyuk Britaniyaning firibgarlikka qarshi kurash boshqarmasi «Siti» ishi bilan shug‘ullanmoqchi",
     "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
-    "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»"
+    "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»",
+    "👀 «Manchester Yunayted» va «Milan» Germaniya terma jamoasi himoyachisiga da'vogarlik qilmoqda",
+    "⚡️ Transfer omadsizligidan qahramonlikka: Matias Fernandes-Pardoning taqdirini o‘zgartirishi mumkin bo‘lgan yetti daqiqa",
+    "🛑 O‘tkazib yuborilmagan o‘yinlarsiz bir yarim yil: Virjil van Deykning aqlbovar qilmas seriyasi uzildi",
+    "💰 «Arsenal» Kristian Moskerani 40 mln yevroga baholadi: himoyachi uchun kurash avj olmoqda",
+    "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
+    "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»"
   ],
-  "queue": [],
-  "gemini_next": 1797160009.369264,
+  "queue": [
+    {
+      "title": "⚡️ Transfer omadsizligidan qahramonlikka: Matias Fernandes-Pardoning taqdirini o‘zgartirishi mumkin bo‘lgan yetti daqiqa",
+      "short": "Fernandes-Pardo 7 daqiqada dubl qildi",
+      "body": "Bir necha kun oldin Matias Fernandes-Pardo APLda yozning eng omadsiz transferlaridan biri sifatida tilga olinayotgandi. Biroq «Ipsvich»ga qarshi bahsda (3:0) belgiyalik hujumchiga dubl qayd etish uchun atigi 6 daqiqadan ko‘proq vaqt kifoya qildi.\n\n«Nyukasl» yozda forvard uchun qariyb 60 mln yevro to‘lagan, ammo uning Angliyadagi dastlabki oylari og‘ir kechgandi. «Ipsvich» bilan o‘yingacha u 7 ta bahsda bor-yo‘g‘i 3 marta zarba bergandi.\n\nFernandes-Pardo 6 daqiqa-yu 3 soniya ichida ikki gol urdi. «Nyukasl» tarixida APLda faqat Dunkan Fergyuson 2000 yilda bundan tezroq dublga erishgan.",
+      "image": "https://britball.net/_nw/153/92308248.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/iz_transfernogo_razocharovanija_v_geroja_sem_minut_kotorye_mogut_izmenit_sudbu_matiasa_fernandesa_pardo/2026-12-13-15339"
+    },
+    {
+      "title": "🛑 O‘tkazib yuborilmagan o‘yinlarsiz bir yarim yil: Virjil van Deykning aqlbovar qilmas seriyasi uzildi",
+      "short": "Van Deykning 1,5 yillik seriyasi uzildi",
+      "body": "Tizzasidagi muammolar Virjil van Deykning ajoyib seriyasiga nuqta qo‘ydi. «Liverpul» sardori so‘nggi bir yarim yil ichida Premyer-ligadagi ilk o‘yinini o‘tkazib yubordi va uning qachon safga qaytishi noma'lum bo‘lib qolmoqda.\n\nNiderlandiyalik 35 yoshli himoyachi Chempionlar ligasida «Portu»ga, so‘ngra APLda «Lids»ga qarshi bahsni o‘tkazib yubordi. U bungacha Premyer-ligadagi so‘nggi 123 uchrashuvning 122 tasida to‘liq 90 daqiqa harakat qilgan edi.\n\nMurabbiy Andoni Iraola Van Deykning holati har kuni baholanayotgani va uning qachon qaytishi hozircha noma'lumligini ma'lum qildi.",
+      "image": "https://britball.net/_nw/153/66762872.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/poltora_goda_bez_propushhennykh_matchej_neverojatnaja_serija_virdzhila_van_dejka_prervalas/2026-12-13-15340"
+    },
+    {
+      "title": "💰 «Arsenal» Kristian Moskerani 40 mln yevroga baholadi: himoyachi uchun kurash avj olmoqda",
+      "short": "Arsenal Moskerani 40 mln yevroga baholadi",
+      "body": "«Inter» yanvar oyidagi transfer oynasida himoyani kuchaytirish niyatida va «Arsenal» markaziy himoyachisi Kristian Moskeraning nomzodini ko‘rib chiqmoqda. 22 yoshli ispaniyalik futbolchi uchun kurashda «Fenerbaxche» ham jiddiy raqobat taklif qilmoqda.\n\nMoskera 2025 yilning iyulida «Valensiya»dan «Arsenal»ga o‘tgan edi, ammo joriy mavsumda Mikel Arteta unga kam imkoniyat bermoqda. Himoyachi barcha musobaqalarda bor-yo‘g‘i 5 ta o‘yinda 377 daqiqa harakat qilgan xolos.\n\n«Arsenal» futbolchini 40 mln yevroga baholamoqda. «Inter» esa uni sotib olish majburiyati bilan ijaraga olish variantini ko‘rib chiqmoqda.",
+      "image": "https://britball.net/_nw/153/07238862.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_ocenil_kristiana_moskeru_v_40_mln_za_zashhitnika_razvernulas_borba/2026-12-13-15341"
+    },
+    {
+      "title": "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
+      "short": "Barsa Abde transferidan 12 mln olishi mumkin",
+      "body": "«Arsenal» yanvar oyida «Betis» vingeri Abde Ezzalzulini sotib olish imkoniyatini ko‘rib chiqmoqda. Ushbu bitim marokashlik futbolchining keyingi sotuvidan 20% ulushga ega bo‘lgan «Barselona» uchun ham foydali bo‘lishi mumkin.\n\nLondonliklarning asosiy nishoni «RB Leypsig» vingeri Antonio Nusa bo‘lib qolmoqda, biroq uning narxi kamida 80 mln yevro. Shu sababli «Arsenal» muqobil variant sifatida Abdeni o‘rganmoqda. 24 yoshli futbolchi joriy mavsumda 17 o‘yinda 6 ta gol urdi.\n\nUning shartnomasida 60 mln yevrolik tovon puli ko‘rsatilgan. Agar «Arsenal» uni to‘lasa, «Barselona» 12 mln yevro ishlab oladi.",
+      "image": "https://britball.net/_nw/153/33016799.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/barselona_mozhet_zarabotat_12_mln_blagodarja_transfernym_planam_arsenala/2026-12-13-15342"
+    },
+    {
+      "title": "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»",
+      "short": "Kanchelskis Fergyuson va qora ikra haqida",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis ser Aleks Fergyusonning qora ikraga bo‘lgan muhabbati haqida so‘zlab berdi.\n\n«Inglizlar odatda «bu baliq tuxumi, qanday yeyish mumkin» deb jirkanishadi, unga esa yoqdi. Fergyuson: «Andrey, ularni eshitma. Terma jamoadan qaytganingda menga bankacha olib kel», derdi. Men olib kelardim va u juda xursand bo‘lardi. Endi qora ikra u uchun muqaddas narsa.\n\nMen hatto Fergyusonga uni qanday to‘g‘ri saqlashni ham o‘rgatganman: kichik bankachalarga bo‘lib qo‘yish kerak», — deb yozdi Kanchelskis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/846/4/share/5ead43_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468464-kanchelskis-o-fergyusone-i-chernoj-ikre-u-anglichan-obychno-fu-yajcza-.html"
+    }
+  ],
+  "gemini_next": 1797162720.7332282,
   "recent_originals": [
-    "Я бы купил его немедленно: Бывший игрок назвал идеального нападающего для «Челси»",
-    "Ашавин о сравнении с Бекхэмом: «Для меня он больше медиафигура, чем футболист»",
-    "После второго сердечного приступа Кристиан Эриксен завершил карьеру",
-    "22 гола в 25 матчах: четыре клуба АПЛ заинтересовались Дионом Дреной Бельо",
-    "Андони Ираола хочет видеть в «Ливерпуле» испанского таланта Альберто Молейро",
-    "До 15 тысяч фанатов «Сандерленда» отправились в Милан назло болельщикам «Ньюкасла»",
-    "Эрик Дайер рассказал о тренерских амбициях и мечте вернуться в сборную Англии",
-    "Рафинья раскрыл содержание личного разговора с Эрлингом Холандом",
     "«Ливерпуль» установил исторический антирекорд в еврокубках",
     "«Избалованный ребёнок»: Пирс Морган обрушился на Коула Палмера после скандала в лондонском отеле",
     "«Челси» анонсировал документальный фильм о легендарном Фрэнке Лэмпарде",
@@ -1051,7 +1084,15 @@
     "Роджерс об изображении арестованных с Палмером: «Это была шутка – для болельщиков и остальных. Не думаю, что мы перегнули палку, вопрос исчерпан. Мы вернулись к делу и помогли «Челси»",
     "Британское Управление по борьбе с крупным мошенничеством хочет заняться делом «Сити». Основатель Football Leaks Пинту согласился предоставить информацию",
     "Канчельскис об «МЮ»: «Неприятно видеть нынешнее положение. Сказал: «У нас было полтора поля, и мы побеждали. У вас все есть – и вы нихрена не можете» – интервью удалили с клубного ТВ»",
-    "Кантона о победе правых в Испании: «Меня это разозлило. Правительство Санчеса образцово показало себя в вопросах исторической памяти и в палестинском вопросе»"
+    "Кантона о победе правых в Испании: «Меня это разозлило. Правительство Санчеса образцово показало себя в вопросах исторической памяти и в палестинском вопросе»",
+    "«Манчестер Юнайтед» и «Милан» претендуют на защитника сборной Германии",
+    "Из трансферного разочарования в героя: семь минут, которые могут изменить судьбу Матиаса Фернандеса-Пардо",
+    "Полтора года без пропущенных матчей: невероятная серия Вирджила ван Дейка прервалась",
+    "«Арсенал» оценил Кристиана Москеру в €40 млн: за защитника развернулась борьба",
+    "«Барселона» может заработать €12 млн благодаря трансферным планам «Арсенала»",
+    "Теперь проблема не в нём: Как партнёры подводят Флориана Вирца в «Ливерпуле»",
+    "Почеттино об «МЮ»: «Работаем, чтобы создать философию, основанную на наших сильных сторонах. Мы пришли, чтобы настроить оптимальную стратегию для игроков и помочь клубу»",
+    "Канчельскис о Фергюсоне и черной икре: «У англичан обычно: «Фу, яйца рыбы, как это можно есть?», а ему понравилась. Я привозил ему баночки, теперь это святое для него»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1332,6 +1373,10 @@
       {
         "short": "Kantona Ispaniyadagi saylov natijalarini tanqid qildi",
         "link": "https://t.me/premliga_uz/724"
+      },
+      {
+        "short": "MYu va Milan Raumga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/725"
       }
     ]
   },
