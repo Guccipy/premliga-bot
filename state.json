@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎄 «Arsenal» so‘nggi 5 yilda 4-marta Rojdestvoni 1-o‘rinda kutib oladi — bu APL dastlabki 30 mavsumidagidan ikki baravar ko‘p",
-      "short": "«Arsenal» Rojdestvoni peshqadam bo'lib kutadi",
-      "body": "«Arsenal» so‘nggi besh yilda to‘rtinchi marotaba APLda Rojdestvo bayramini (25-dekabr) birinchi o‘rinda kutib oladi. Bu ko‘rsatkich Premyer-liga tarixidagi dastlabki 30 mavsumdagidan ikki baravar ko‘pdir.\n\nO‘shanda «kanonirlar» faqat 2003 va 2008 yillardagina bayramni peshqadam sifatida qarshi olishgan edi. 15 turdan so‘ng Mikel Arteta jamoasi 34 ochko jamg‘argan holda ikkinchi o‘rindagi «Manchester Siti»dan 6 ochkoga o‘zib ketmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/897/1/share/890876_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468971-arsenal-vstretit-rozhdestvo-na-1-m-meste-v-4-j-raz-za-5-let-vdvoe-bols.html"
-    },
-    {
       "title": "🗣 «Palmer — ajoyib futbolchi, ammo ahmoq». Pirs Morgan «Chelsi» yarimhimoyachisining gol nishonlashini keskin tanqid qildi",
       "short": "Pirs Morgan Kol Palmerni tanqid qildi",
       "body": "Taniqli britaniyalik teleboshlovchi Pirs Morgan «Chelsi» yarimhimoyachisi Kol Palmer haqida keskin fikr bildirdi. «Manchester Siti» bilan o‘yinda (3:3) Palmer va Morgan Rojers hibsga olinganlarni tasvirlab golni nishonlashgan edi.\n\n«Doim aytganimdek: Palmer — ajoyib futbolchi, ammo miyasiz ahmoq. U ulg‘aymaguncha o‘z talentini to‘liq namoyon eta olmaydi», — deb yozdi Morgan. Avvalroq politsiya ularni mehmonxonadan chiqarib yuborgani haqida xabarlar tarqalgandi.",
@@ -1461,6 +1453,10 @@
       {
         "short": "«Chelsi» qishda hujumchi olmoqchi emas",
         "link": "https://t.me/premliga_uz/749"
+      },
+      {
+        "short": "«Arsenal» Rojdestvoni peshqadam bo'lib kutadi",
+        "link": "https://t.me/premliga_uz/750"
       }
     ]
   },
