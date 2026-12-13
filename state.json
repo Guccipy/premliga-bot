@@ -899,16 +899,7 @@
     "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
     "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»",
-      "short": "Pochettino «Pelas»dan uchralgan mag‘lubiyat haqida",
-      "body": "«Manchester Yunayted» ustozi Maurisio Pochettino «Kristal Pelas»ga mag‘lubiyatdan (1:2) so‘ng fikr bildirdi. U jamoaga realizatsiya yetishmaganini aytdi.\n\n«Vaziyatlar ko‘proq yaratdik va ustunlik qildik, biroq aniqlik yetishmadi. Raqib xatolarimizdan keyin ikkita gol urdi. Xeven vaziyatida shifokor davom ettirishi mumkinligini aytgandi. Bunday xatoni har kim qilishi mumkin, u aybdor emas. Raqib posboni uchrashuvning eng yaxshi o‘yinchisi bo‘ldi.\n\n«MYu» kabi klub 19-o‘rinda borayotgan ekan, demak nimadir noto‘g‘ri ketyapti. Vaziyatni yaxshilash vaqti keldi, buni o‘zgartirish uchun xotirjamlik bilan qattiq ishlaymiz», — dedi u.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/943/4/share/8f19a2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469434-pochettino-posle-12-s-pelas-myu-dominiroval-no-ne-xvatilo-tochnosti-xe.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797202579.623581,
   "recent_originals": [
     "«Челси» вступил в борьбу с «Арсеналом» за трансфер Эндрика",
@@ -1417,6 +1408,10 @@
       {
         "short": "Maguayr «Pelas»ga qarshi o‘yinda 7 bor zarba berdi",
         "link": "https://t.me/premliga_uz/779"
+      },
+      {
+        "short": "Pochettino «Pelas»dan uchralgan mag‘lubiyat haqida",
+        "link": "https://t.me/premliga_uz/780"
       }
     ]
   },
