@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
-      "short": "Kanchelskis «MYu»ning hozirgi holatini tanqid qildi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis klubning bugungi holatini falokat deb atadi. U jamoa bazasidagi sharoitlarni o‘z davri bilan taqqosladi.\n\n«Bazada 14 ta maydon, basseyn va hatto sartaroshxona bor. Biz ancha kamtar sharoitda, bor-yo‘g‘i bir yarimta maydonda chempion bo‘lardik. Klub televideniyesiga «Bizda bir yarimta maydon bor edi va yutardik, sizda hamma narsa bor, ammo hech narsa qilolmayapsiz», dedim. Avval buni qirqib tashlashdi, keyin intervyuni butunlay o‘chirishdi», — dedi Kanchelskis.\n\n«Yunayted» hozirda 14 o‘yinda 11 ochko jamg‘argan holda APL turnir jadvalida 19-o‘rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/833/6/share/b17a74_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468336-kanchelskis-ob-myu-nepriyatno-videt-nyneshnee-polozhenie-skazal-u-nas-.html"
-    },
-    {
       "title": "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»",
       "short": "Kantona Ispaniyadagi saylov natijalarini tanqid qildi",
       "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona Ispaniyadagi parlament saylovlari natijalariga o‘z munosabatini bildirdi. Saylovda o‘ng qanot Xalq partiyasi yetakchilik qilmoqda.\n\n«Bu meni g‘azablantirdi. Pedro Sanches hukumati tarixiy xotira masalalarida va xalqaro maydonda, xususan, Falastin masalasida o‘zini namunali ko‘rsatgan edi. Kelgusida nima bo‘lishini kim biladi, biroq kimdir madaniyat va tarixiy xotiraga hujum qilsa, bu yomon belgidir», — deya ta'kidladi Kantona.",
@@ -1341,6 +1333,10 @@
       {
         "short": "Britaniya hukumati «Siti» ishini tekshirishi mumkin",
         "link": "https://t.me/premliga_uz/722"
+      },
+      {
+        "short": "Kanchelskis «MYu»ning hozirgi holatini tanqid qildi",
+        "link": "https://t.me/premliga_uz/723"
       }
     ]
   },
