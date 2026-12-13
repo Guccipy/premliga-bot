@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15039,
-      15040,
-      15041,
-      15042,
       15043,
       15044,
       15045,
@@ -300,11 +296,13 @@
       15340,
       15341,
       15342,
-      15343
+      15343,
+      15344,
+      15345,
+      15346,
+      15347
     ],
     "sportsru": [
-      1117458763,
-      1117458802,
       1117458817,
       1117458830,
       1117458837,
@@ -602,7 +600,9 @@
       1117468419,
       1117468464,
       1117468498,
-      1117468542
+      1117468542,
+      1117468556,
+      1117468638
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Arteta «Arsenal» himoyasi haqida: «Bu «maxluq»ni o‘zimiz yaratdik, endi bu daraja standartga aylandi. Har bir o‘yinda g‘alaba qozonishni xohlaymiz, agar bahona qidirishni boshlasak, ustunlikni saqlab qololmaymiz»",
-    "🗣 Pochettino «MYu» haqida: «Birinchi kundan beri o‘sishni ko‘rmoqdaman. Futbolchilar o‘z ishiga sodiq va jamoa uchun qayg‘uradi. Men kelgunimcha bo‘lgan voqealarga baho berish nohaqlik bo‘lardi»",
-    "🗣 Pochettino Brunu haqida: «Bunday futbolchiga ega bo‘lish — bebaho. U doim o‘ynashni, mashg‘ulot o‘tashni xohlaydi va hech qachon dam olmaydi. Yaxshi sardor va haqiqiy professional»",
-    "🧤 Lyoris 39 yoshida faoliyatini yakunlaganini e'lon qildi. «Tottenxem», «Lion», «Nitssa» va «Los-Anjeles» sobiq darvozaboni klublar miqyosida 3 ta sovrin va Fransiya bilan JCHni yutgan",
-    "📄 Buyuk Britaniya bosh vaziri Byornem Manchester meri bo‘lganida «Siti» xo‘jayinlari bilan 54 ta uchrashuv o‘tkazgani haqidagi ma'lumotlarni e'lon qildi. Endi avval bittasi haqida aytgandi",
     "🗣 Buyuk Britaniya bosh vaziri «Siti» egalari bilan 54 ta uchrashuv haqida nafaqat sarlavhani o‘qishni so‘radi. Morgan Byornemga javob qaytardi: «Haqiqatni gapiring – xulosa chiqaramiz, siz barchani chalg‘itdingiz»",
     "🗣 Kantona JCH-2010ni Ispaniya emas, Kataloniya yutgan deb hisoblaydi: «O‘sha jamoa Kroyff falsafasi singdirilgan «Barselona» edi»",
     "⚽️ «Liverpul» APL 15-turida «Lids»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00",
@@ -897,17 +892,49 @@
     "💰 «Arsenal» Kristian Moskerani 40 mln yevroga baholadi: himoyachi uchun kurash avj olmoqda",
     "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
     "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»",
-    "🗣 Laporta «Barsa» 2022 yilda Xolandni, yozda esa Lautaroni olmoqchi bo‘lganini aytdi: «Rayola ikkimiz Erling o‘tishini xohlagandik, biroq «Siti»ning moliyasi ustun keldi. Marotta esa Lautaro sotilmasligini bildirdi»"
+    "🗣 Laporta «Barsa» 2022 yilda Xolandni, yozda esa Lautaroni olmoqchi bo‘lganini aytdi: «Rayola ikkimiz Erling o‘tishini xohlagandik, biroq «Siti»ning moliyasi ustun keldi. Marotta esa Lautaro sotilmasligini bildirdi»",
+    "🗣 «Santos» prezidenti nima uchun «Nottingem Forest»ning katta taklifini rad etganini tushuntirdi",
+    "😡 «Ipsvich» muxlislari o‘yinning 7-daqiqasidayoq Gari O’Nilning iste'fosini talab qilishdi",
+    "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
+    "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
+    "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»"
   ],
-  "queue": [],
-  "gemini_next": 1797167511.1974924,
+  "queue": [
+    {
+      "title": "😡 «Ipsvich» muxlislari o‘yinning 7-daqiqasidayoq Gari O’Nilning iste'fosini talab qilishdi",
+      "short": "Muxlislar O'Nilning iste'fosini talab qildi",
+      "body": "«Ipsvich» bosh murabbiyi Gari O’Nil «Nyukasl»dan uchralgan yirik mag‘lubiyatdan (0:3) so‘ng qattiq bosim ostida qoldi. Mezbon muxlislar o‘yinning 7-daqiqasidayoq murabbiyning iste'fosini talab qilib hayqira boshladi.\n\n9-daqiqaga kelib jamoa 0:3 hisobida ortda borayotgan edi, darvoza tomon ilk aniq zarba esa faqat 80-daqiqada berildi. «Ipsvich»ning g‘alabasiz seriyasi 9 ta o‘yinga yetdi.\n\n«Ipsvich» APLda ketma-ket 34 ta o‘yindan beri gol o‘tkazib yuborib, «Vest Bromvich»ning antirekordini takrorladi. Joriy mavsumda jamoa dastlabki 15 daqiqalikda 11 ta gol o‘tkazib yuborgan.",
+      "image": "https://britball.net/_nw/153/45343416.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bolelshhiki_ipsvicha_potrebovali_uvolnenija_gari_o_nila_uzhe_na_7_j_minute_matcha/2026-12-13-15346"
+    },
+    {
+      "title": "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
+      "short": "Pochettino transferlar uchun qoida qo'ydi",
+      "body": "Maurisio Pochettino qishki transfer bozorida tavakkal qilmoqchi emas. «Manchester Yunayted» bosh murabbiyi tarkibni APLni yaxshi biladigan va moslashuv uchun ko‘p vaqt talab qilmaydigan o‘yinchilar bilan kuchaytirishni xohlamoqda.\n\nTurnir jadvalida 19-o‘rinda borayotgan «MYu» uzoq muddatli istiqbolga ega yoshlarni olib kelishga shoshilmayapti. Pochettino: «Bizga APLni chindan biladigan o‘yinchilar zarur. Ular hoziroq foyda keltirishiga 90-99 foiz ishonchimiz komil bo‘lishi kerak», — dedi.\n\nKatta xaridlar kutilmayapti, murabbiy nuqtaviy kuchayishni va Markus Reshford hamda Benyamin Sheshkoni optimal formaga qaytarishni maqsad qilgan.",
+      "image": "https://britball.net/_nw/153/61936382.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nikakikh_ehksperimentov_maurisio_pochettino_ustanovil_zhjostkoe_pravilo_dlja_janvarskikh_transferov_mju/2026-12-13-15347"
+    },
+    {
+      "title": "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
+      "short": "Kantona dunyodagi vaziyat haqida gapirdi",
+      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona dunyodagi vaziyatdan xavotirda ekanini bildirdi. U Barselonada 1939 yildagi qochqinlar haqidagi hujjatli film taqdimotida qatnashdi.\n\n«Hammasi qaytmoqda. 1929 yilda buyuk iqtisodiy inqiroz boshlangan, bir necha yil o‘tib esa Gitler hokimiyatga kelgan. Keyin Ikkinchi jahon urushi boshlangan», — dedi Kantona.\n\nUning ta'kidlashicha, bugun tizim inqirozda va yangi fashizm yuzaga kelmoqda: «Jaholat tufayli tarix takrorlanayotganga o‘xshaydi. Men farzandlarimni hech qanday urushga yuborishni va Uchinchi jahon urushini xohlamayman».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/855/6/share/c36ada_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468556-erik-kantona-v-1929-m-byl-ekonomicheskij-krizis-potom-prishel-gitler-i.html"
+    },
+    {
+      "title": "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
+      "short": "Kanchelskis Bekxem haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis Devid Bekxem haqidagi xotiralari bilan o‘rtoqlashdi.\n\n«Devid Bekxemni juda yoshligida ko‘rganman. U paytlarda hech kim uni boshqalardan alohida ajratib ko‘rsatmasdi. Faqat mehnatkashligi va ishga to‘g‘ri yondashuvi bilan ajralib turardi», — dedi Kanchelskis.\n\n«Menda 5 yillik shartnoma bor edi va agar qolsam, uning imkoniyatlari juda oz bo‘ladi, deb o‘ylagandim. U men «Manchester Yunayted»dan ketganimdan keyin o‘ynab ketdi. Bu rost — hatto o‘z kitobida ham bu haqda yozgan», — deya qo‘shimcha qildi u.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/863/8/share/9e6952_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117468638-kanchelskis-o-bekxeme-on-zaigral-kogda-ya-ushel-iz-myu-on-dazhe-v-knig.html"
+    }
+  ],
+  "gemini_next": 1797172266.254738,
   "recent_originals": [
-    "«Челси» анонсировал документальный фильм о легендарном Фрэнке Лэмпарде",
-    "Оппозиция Великобритании потребовала раскрыть подробности встреч Энди Бёрнема с руководством «Манчестер Сити»",
-    "Отец Алексиса Мак Аллистера отреагировал на сообщения о срыве переговоров с «Ливерпулем»",
-    "Побил рекорд Бекхэма и унаследовал номер Роналду: кто такой Карлуш Форбш",
-    "Кантона об «МЮ»: «То, что Фергюсон создавал 26 лет, было разрушено всего за несколько лет. Проблема не в тренере или игроках, а в концепции, которая идет сверху»",
-    "Невилл считает, что с «Ман Сити» нужно снимать 25-30 очков в течение 4-5 сезонов: «Тогда они не будут попадать в еврокубки. Если их понизят, но они сразу вернутся, это будет неправильно»",
     "«Барселона» – главный фаворит ЛЧ по версии Goal. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» – 4-й, «Ман Сити» – 5-й, «Бавария» – 8-я, «Галатасарай» – 16-й, «МЮ» – 19-й",
     "Кристофер Вивелл вряд ли станет спортивным директором «Манчестер Юнайтед»",
     "«Челси» возобновил интерес к Антонио Нусе, за которого требуют до 85 миллионов фунтов",
@@ -1051,7 +1078,13 @@
     "Почеттино об «МЮ»: «Работаем, чтобы создать философию, основанную на наших сильных сторонах. Мы пришли, чтобы настроить оптимальную стратегию для игроков и помочь клубу»",
     "Канчельскис о Фергюсоне и черной икре: «У англичан обычно: «Фу, яйца рыбы, как это можно есть?», а ему понравилась. Я привозил ему баночки, теперь это святое для него»",
     "Лапорта заявил, что «Барса» хотела подписать Холанда в 2022-м, а Лаутаро летом: «Мы с Райолой хотели, чтобы Эрлинг перешел, но финансы «Сити» взяли верх. Маротта сказал, что Лаутаро не продается»",
-    "Мареска после 3:3: «Игроки «Челси» были очень хороши в реализации, особенно на стандартах. В остальном они ничего не создали»"
+    "Мареска после 3:3: «Игроки «Челси» были очень хороши в реализации, особенно на стандартах. В остальном они ничего не создали»",
+    "Президент «Сантоса» объяснил, почему отказался от крупного предложения «Ноттингем Форест»",
+    "Арне Слот считает, что чемпионство с «Ливерпулем» могло стоить ему работы",
+    "Болельщики «Ипсвича» потребовали увольнения Гари О’Нила уже на 7-й минуте матча",
+    "Никаких экспериментов: Маурисио Почеттино установил жёсткое правило для январских трансферов МЮ",
+    "Эрик Кантона: «В 1929-м был экономический кризис, потом пришел Гитлер. История повторяется из-за невежества – у нас кризис и новый фашизм. Я не хочу отправлять своих детей на войну»",
+    "Канчельскис о Бекхэме: «Он заиграл, когда я ушел из «МЮ» – он даже в книге об этом писал. Я думал: у него будет очень мало шансов, если останусь»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1360,6 +1393,10 @@
       {
         "short": "Laporta Xoland va Lautaro haqida gapirdi",
         "link": "https://t.me/premliga_uz/731"
+      },
+      {
+        "short": "«Santos» «Nottingem»ning taklifini rad etdi",
+        "link": "https://t.me/premliga_uz/732"
       }
     ]
   },
