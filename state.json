@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15005,
       15007,
       15013,
       15015,
@@ -300,7 +299,8 @@
       15317,
       15318,
       15319,
-      15320
+      15320,
+      15321
     ],
     "sportsru": [
       1117458421,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Enso Mareska «Chelsi»dan ketganidan afsuslanmaydi, biroq hamon sabablarni oshkor qila olmaydi",
     "🗣 Enso Mareska «Arsenal»ning muammolarini ko‘rsatib, «Manchester Siti»dagi pasayishni tushuntirdi",
     "🔄 Antonio Ryudiger APLga qaytishi mumkin: «Chelsi» va «Manchester Yunayted»ga himoyachini sotib olish taklif etildi",
     "🏆 Virts noyabr oyida APLning eng yaxshi futbolchisi deb topildi. «Liverpul» yarimhimoyachisida 4 ta o‘yinda 2+3 bor",
@@ -897,12 +896,12 @@
     "🗣 Eden Azar «Manchester Siti» — «Chelsi» o‘yinidan so‘ng VARni keskin tanqid qildi",
     "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»",
     "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»",
-    "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da"
+    "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da",
+    "🧐 Ofsayd va ehtimoliy fol: APL sobiq hakami «Manchester Siti» — «Chelsi» bahsidagi 2 ta bahsli golni tahlil qildi"
   ],
   "queue": [],
-  "gemini_next": 1797136572.8773956,
+  "gemini_next": 1797141961.9405549,
   "recent_originals": [
-    "«Реал» возглавил рейтинг фаворитов Лиги чемпионов, «Арсенал» и «Бавария» теряют позиции",
     "Мбаппе об Анри: «Тити –отличный пример для подражания. Экс-футболисты понимают игру, я благодарен за поддержку таких людей. Я сам стал примером и должен выкладываться на полную»",
     "Куртуа о судействе после 4:2 с «Арсеналом»: «В ЛЧ правила соблюдаются неукоснительно. В Испании так происходит не всегда»",
     "Эмери и «Астон Вилла» продлили контракт до 2031 года",
@@ -1051,7 +1050,8 @@
     "Морган Роджерс: «Это была просто шутка между мной и Коулом»",
     "Ромео Лавия: «Мы чувствуем себя очень комфортно»",
     "Кантона гордится протестами во Франции: «Трогательно видеть, как молодые люди борются за свое будущее. Это моя Франция, страна Великой французской революции»",
-    "«Челси» потерял 10 очков в сезоне АПЛ в матчах, ведя в счете. Больше лишь у «Фулхэма» и «Брентфорда»"
+    "«Челси» потерял 10 очков в сезоне АПЛ в матчах, ведя в счете. Больше лишь у «Фулхэма» и «Брентфорда»",
+    "Офсайд и возможный фол: бывший арбитр АПЛ разобрал 2 спорных гола в матче «Манчестер Сити» - «Челси»"
   ],
   "daily": {
     "2026-12-12": [
@@ -1272,6 +1272,10 @@
       {
         "short": "Chelsi hisobda oldinda borib 10 ochko yo'qotdi",
         "link": "https://t.me/premliga_uz/709"
+      },
+      {
+        "short": "Sobiq hakam «Siti» — «Chelsi» gollarini tahlil qildi",
+        "link": "https://t.me/premliga_uz/710"
       }
     ]
   },
