@@ -899,16 +899,7 @@
     "🔍 Barchasi bir kishi uchun: nima sababdan «Liverpul» xavfli tarzda Florian Virtsga qaram bo‘lib bormoqda",
     "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»",
-      "short": "Kantona o‘ng kuchlarning hokimiyatiga qarshi chiqdi",
-      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq forvardi Erik Kantona Fransiyada o‘ng kuchlarning hokimiyatga kelishi ehtimoliga qarshi chiqdi.\n\nUning fikricha, o‘ng qanot siyosatchilari jamiyatni parchalaydi, futbol esa buning aksi bo‘lib, birga kurashish va g‘alaba qozonish mumkinligini ko‘rsatadi. U oddiy va boy tuman yoshlariga birdek baho berilishini ta'kidladi.\n\n«Kopa, Platini, Zidan va Mbappegacha bo‘lgan Fransiya tarixidagi barcha buyuk o‘yinchilar yoki mening o‘zim — muhojirlarning farzandlarimiz. Maydonda boshqalardan ustun bo‘lsang, demak ustunsan. Bo‘ldi», — dedi Kantona.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/823/6/share/766f84_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117468236-kantona-protiv-pravyx-u-vlasti-oni-razdelyayut-obshhestvo-v-futbole-in.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797155218.2798054,
   "recent_originals": [
     "«Зачем ты вообще туда пошёл?»: Райт-Филлипс удивлён решением Маурисио Почеттино возглавить «Манчестер Юнайтед»",
@@ -1321,6 +1312,10 @@
       {
         "short": "«Liverpul» Virtsga qaram bo‘lib bormoqda",
         "link": "https://t.me/premliga_uz/719"
+      },
+      {
+        "short": "Kantona o‘ng kuchlarning hokimiyatiga qarshi chiqdi",
+        "link": "https://t.me/premliga_uz/720"
       }
     ]
   },
