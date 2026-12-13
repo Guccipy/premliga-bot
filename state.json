@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
-      "short": "Mbemo «MYu»dagi muammolar sababini aytdi",
-      "body": "«Manchester Yunayted» hujumchisi Brayan Mbemo «Kristal Pelas»ga qarshi bahsdagi (1:2) mag‘lubiyatdan keyin fikrlarini bildirdi. Maurisio Pochettino qo‘l ostida mankunianliklar 7 ta bahsda atigi 1 marta g‘alaba qozondi.\n\n«Biz juda xafamiz. Gap faqat o‘tkazib yuborilgan gollarda emas, umuman o‘yinda. Juda ko‘p xatolarga yo‘l qo‘ymoqdamiz va gol urib g‘alaba qozonish uchun doim raqibni quvib yetishga to‘g‘ri kelyapti. Shunchaki mehnat qilishda davom etishimiz zarur.\n\nO‘ylashimcha, gap kayfiyat va tajovuzkorlikda. Biz kurashlarda raqiblardan ko‘ra ko‘proq ustun kelishni xohlaymiz», — dedi Mbemo.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/939/4/share/1fd47f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469394-mbemo-posle-12-s-pelas-my-ochen-razocharovany-slishkom-mnogo-oshibok-m.html"
-    },
-    {
       "title": "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
       "short": "Maguayr «Pelas»ga qarshi o‘yinda 7 bor zarba berdi",
       "body": "«Manchester Yunayted» APLning 15-turida safarda «Kristal Pelas»ga 1:2 hisobida imkoniyatni boy berdi.\n\nMankunianliklar himoyachisi Harri Maguayr uchrashuvda 7 marta zarba yo‘lladi. Opta xabariga ko‘ra, bu bahsdagi eng yuqori ko‘rsatkich bo‘ldi, biroq uning birorta zarbasi golga aylanmadi.\n\nUshbu mavsumda «MYu» futbolchilari orasida faqat Brunu Fernandesh bitta o‘yinda bundan ko‘p zarba bergan — u «Ipsvich» bilan o‘yinda (5:2) 8 bor darvozaga zarba yo‘llagan edi.",
@@ -1425,6 +1417,10 @@
       {
         "short": "Frank davrida «Pelas» APLda ilk bor yutdi",
         "link": "https://t.me/premliga_uz/777"
+      },
+      {
+        "short": "Mbemo «MYu»dagi muammolar sababini aytdi",
+        "link": "https://t.me/premliga_uz/778"
       }
     ]
   },
