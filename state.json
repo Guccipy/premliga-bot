@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 Adryen Tryuffer «Tottenxem»ning transfer maqsadlari safiga kirdi",
-      "short": "Tryuffer «Tottenxem» nishoniga aylandi",
-      "body": "«Tottenxem» «Bornmut»ning chap qanot himoyachisi Adryen Tryufferni xarid qilish variantini ko‘rib chiqmoqda. Unga avvalroq «Manchester Yunayted» ham qiziqqan edi.\n\nLondon klubi mudofaaning chap qanotini yanvarda yoki kelasi yozda kuchaytirishi mumkin. Biroq jamoada Endi Robertsonning borligi «shporlar»ga yangi himoyachi transferiga shoshilmaslik imkonini bermoqda.\n\nTryuffer «Renn»dan ko‘chib o‘tganidan so‘ng o‘z o‘yini bilan taassurot qoldirmoqda. Fransiyalik futbolchi joriy mavsum APLdagi barcha 14 ta bellashuvda «Bornmut»ning asosiy tarkibida maydonga tushgan.",
-      "image": "https://britball.net/_nw/153/16918437.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/adrien_trjuffer_voshjol_v_chislo_transfernykh_celej_tottenkhehma/2026-12-13-15372"
-    },
-    {
       "title": "🗣 Keyn Buyuk Britaniyada yil sportchisi sovrini haqida: «Bu men uchun katta sharaf. So‘nggi bir yilda «Bavariya» va Angliya terma jamoasida ko‘plab unutilmas lahzalar bo‘ldi»",
       "short": "Keyn Buyuk Britaniyada yil sportchisi bo‘ldi",
       "body": "«Bavariya» hujumchisi Harri Keyn BBC talqiniga ko‘ra Buyuk Britaniyaning yil sportchisi sovrinini qo‘lga kiritganiga munosabat bildirdi.\n\n«Yilning eng yaxshi sportchisi» va «Yilning eng yaxshi futbolchisi» mukofotlarini olish men uchun katta sharaf!\n\nSo‘nggi 12 oy davomida klub va terma jamoa safida ko‘plab unutilmas lahzalar bo‘ldi. Meni qo‘llagan barchaga: oilam, do‘stlarim, jamoadoshlarim hamda Angliya va «Bavariya»ning ajoyib muxlislariga minnatdorchilik bildiraman», — deb yozdi Keyn.",
@@ -1405,6 +1397,10 @@
       {
         "short": "«Arsenal» Alfadjo Sissega qiziqib qoldi",
         "link": "https://t.me/premliga_uz/768"
+      },
+      {
+        "short": "Tryuffer «Tottenxem» nishoniga aylandi",
+        "link": "https://t.me/premliga_uz/769"
       }
     ]
   },
