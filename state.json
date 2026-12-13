@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👁 «Chelsi» «Komo» o‘yiniga skaut yubordi, ammo Xakobo Ramon transferiga «Real» xalaqit berishi mumkin",
-      "short": "«Chelsi» Xakobo Ramonni kuzatmoqda",
-      "body": "«Chelsi» «Komo» va «Bolonya» (2:1) o‘rtasidagi A Seriya uchrashuviga markaziy himoyachi Xakobo Ramonni kuzatish uchun skaut yubordi. 21 yoshli ispaniyalik futbolchi ushbu o‘yinda hisobni tenglashtiruvchi gol muallifiga aylandi.\n\nBiroq Ramonning transferi Madridning «Real» klubi sababli murakkablashishi mumkin. «Qirollik klubi» himoyachini sotganda, uni 9 million yevroga qayta sotib olish huquqini saqlab qolgan. Hozircha «Chelsi» rasmiy taklif bermagan.",
-      "image": "https://britball.net/_nw/153/32610435.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_otpravil_skauta_na_match_komo_no_transfer_khakobo_ramona_mozhet_oslozhnit_real/2026-12-13-15359"
-    },
-    {
       "title": "🚑 Emanuel Emeganing jarohati «Chelsi»ning qishki transfer rejalarini o‘zgartirmadi",
       "short": "«Chelsi» qishda hujumchi olmoqchi emas",
       "body": "Hujum chizig‘idagi muammolarga qaramay, «Chelsi» yanvar oyida yangi hujumchi sotib olishni rejalashtirmayapti. Emanuel Emega bir necha haftaga safdan chiqqan, Joau Pedro esa faqat kelasi hafta maydonga qaytadi.\n\nLondonliklar uchun asosiy transfer maqsadi baribir yarimhimoyachi sotib olish bo‘lib qolmoqda. «Chelsi»ning diqqat markazida «Bornmut» futbolchisi Aleks Skott turibdi, uning transferi 100 million funt sterlingga baholanmoqda.",
@@ -1469,6 +1461,10 @@
       {
         "short": "Edegor «Arsenal» g‘alabasi haqida",
         "link": "https://t.me/premliga_uz/746"
+      },
+      {
+        "short": "«Chelsi» Xakobo Ramonni kuzatmoqda",
+        "link": "https://t.me/premliga_uz/748"
       }
     ]
   },
