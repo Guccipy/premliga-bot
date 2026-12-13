@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15066,
-      15067,
-      15068,
-      15070,
       15071,
       15072,
       15078,
@@ -300,13 +296,13 @@
       15369,
       15370,
       15371,
-      15372
+      15372,
+      15373,
+      15374,
+      15376,
+      15377
     ],
     "sportsru": [
-      1117459333,
-      1117459336,
-      1117459360,
-      1117459387,
       1117459406,
       1117459422,
       1117459429,
@@ -602,7 +598,11 @@
       1117469298,
       1117469350,
       1117469357,
-      1117469374
+      1117469374,
+      1117469388,
+      1117469394,
+      1117469400,
+      1117469434
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Dominik Soboslai: «Lids» bilan o‘yinda bundan ko‘prog‘iga loyiq edik»",
-    "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
-    "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
-    "⚡️ Xoland — APLda 150 tadan kam o‘yinda 125 ta gol urgan ilk futbolchi. «Man Siti» forvardiga 147 ta bahs kerak bo‘ldi",
-    "⚽️ Ndiay «Siti»dagi debyut golini urdi — «Chelsi» darvozasiga bo‘sh qolgan to‘rga. Vinger 60+5 mln funtga sotib olingandi",
-    "🗣 Gabriel Gudmundsson: «Enfild»da bir ochko olganimizdan mamnunmiz»",
-    "🗣 Deniel Starrij «Chelsi» nega «Siti» bilan durangdan mamnun bo‘lishi mumkinligini tushuntirdi",
     "🗣 Mayka Richards «Manchester Siti» va «Chelsi» durangini adolatli natija deb atadi",
     "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
     "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
@@ -897,19 +890,67 @@
     "🗣 Keyn Buyuk Britaniyada yil sportchisi sovrini haqida: «Bu men uchun katta sharaf. So‘nggi bir yilda «Bavariya» va Angliya terma jamoasida ko‘plab unutilmas lahzalar bo‘ldi»",
     "❌ «MYu» «Pelas»dan 2-golni Xevenning xatosidan so‘ng o‘tkazdi — uni Osorio ortda qoldirdi. 4 daqiqa o‘tib himoyachi almashtirildi",
     "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
-    "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda"
+    "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda",
+    "👀 «Barselona» Viktor Dokereshni Erling Xolandga muqobil sifatida ko‘rib chiqmoqda",
+    "🔒 «Bornmut» APLning uch klubi qiziqishi fonida Jeyms Xillni saqlab qolmoqchi",
+    "🎯 «Liverpul» va «Arsenal» «Palmeyras»ning yosh yulduziga da'vogarlik qilmoqda",
+    "🦅 «MYu» ustidan qozonilgan 2:1 hisobidagi g‘alaba — «Kristal Pelas»ning Frank boshqaruvida APLdagi 5 o‘yinda ilk bor yutug‘i",
+    "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
+    "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
+    "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»"
   ],
-  "queue": [],
-  "gemini_next": 1797199907.2677946,
+  "queue": [
+    {
+      "title": "🔒 «Bornmut» APLning uch klubi qiziqishi fonida Jeyms Xillni saqlab qolmoqchi",
+      "short": "«Bornmut» Jeyms Xillni saqlab qolmoqchi",
+      "body": "«Bornmut» markaziy himoyachi Jeyms Xillga maoshi oshirilgan yangi shartnoma taklif qilishga tayyorgarlik ko‘rmoqda.\n\nIngliz himoyachisiga «Aston Villa», «Nyukasl» va «Everton» klublari qiziqish bildirmoqda. Biroq «Bornmut» rahbariyati yanvar oyidagi transfer oynasida uni qo‘yib yuborish niyatida emas.\n\nXill jamoaning asosiy yetakchilaridan biri hisoblanadi. U APLning joriy mavsumidagi dastlabki 14 ta o‘yinning barchasida almashtirilmasdan to‘liq maydonda harakat qildi.",
+      "image": "https://britball.net/_nw/153/09393363.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bornmut_nameren_uderzhat_dzhejmsa_khilla_na_fone_interesa_trjokh_klubov_apl/2026-12-13-15374"
+    },
+    {
+      "title": "🎯 «Liverpul» va «Arsenal» «Palmeyras»ning yosh yulduziga da'vogarlik qilmoqda",
+      "short": "«Liverpul» va «Arsenal» Arturga qiziqmoqda",
+      "body": "«Liverpul»ga chap qanot himoyachisi Artur transferi uchun «Palmeyras» 25-30 million yevro talab qilishi mumkinligi ma'lum qilindi.\n\n21 yoshli braziliyalik futbolchi joriy mavsumdagi o‘yinlari bilan mersisaydliklar skautlarida katta taassurot qoldirdi. Yosh himoyachining o‘sishini «Arsenal» ham diqqat bilan kuzatib bormoqda.\n\nAvgust oyida «Palmeyras» «Fiorentina»ning 13 million yevrolik taklifini rad etgan edi. Yevropa klublari qiziqishi ortayotganiga qaramay, Braziliya klubi uni jamoada saqlab qolishni rejalashtirmoqda.",
+      "image": "https://britball.net/_nw/153/55676741.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_i_arsenal_pretendujut_na_voskhodjashhuju_zvezdu_palmejrasa/2026-12-13-15376"
+    },
+    {
+      "title": "🦅 «MYu» ustidan qozonilgan 2:1 hisobidagi g‘alaba — «Kristal Pelas»ning Frank boshqaruvida APLdagi 5 o‘yinda ilk bor yutug‘i",
+      "short": "Frank davrida «Pelas» APLda ilk bor yutdi",
+      "body": "«Kristal Pelas» Angliya Premyer-ligasi bahsida «Manchester Yunayted» ustidan 2:1 hisobida g‘alaba qozondi.\n\nBu daniyalik mutaxassis Tomas Frank uchun London klubi boshqaruvida APLdagi dastlabki g‘alaba bo‘ldi. Bungacha jamoa uning qo‘l ostida uchta mag‘lubiyat va bitta durang qayd etgandi.\n\nUmuman olganda, «Kristal Pelas»ning APLdagi g‘alabasiz seriyasi 8 ta o‘yinga yetgan edi. 15-turdan so‘ng londonliklar 11 ochko bilan turnir jadvalining so‘nggi pog‘onasini band etib turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/938/8/share/364035_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469388-21-s-myu-pervaya-pobeda-kristal-pelas-v-apl-za-5-matchej-pri-franke.html"
+    },
+    {
+      "title": "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
+      "short": "Mbemo «MYu»dagi muammolar sababini aytdi",
+      "body": "«Manchester Yunayted» hujumchisi Brayan Mbemo «Kristal Pelas»ga qarshi bahsdagi (1:2) mag‘lubiyatdan keyin fikrlarini bildirdi. Maurisio Pochettino qo‘l ostida mankunianliklar 7 ta bahsda atigi 1 marta g‘alaba qozondi.\n\n«Biz juda xafamiz. Gap faqat o‘tkazib yuborilgan gollarda emas, umuman o‘yinda. Juda ko‘p xatolarga yo‘l qo‘ymoqdamiz va gol urib g‘alaba qozonish uchun doim raqibni quvib yetishga to‘g‘ri kelyapti. Shunchaki mehnat qilishda davom etishimiz zarur.\n\nO‘ylashimcha, gap kayfiyat va tajovuzkorlikda. Biz kurashlarda raqiblardan ko‘ra ko‘proq ustun kelishni xohlaymiz», — dedi Mbemo.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/939/4/share/1fd47f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469394-mbemo-posle-12-s-pelas-my-ochen-razocharovany-slishkom-mnogo-oshibok-m.html"
+    },
+    {
+      "title": "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
+      "short": "Maguayr «Pelas»ga qarshi o‘yinda 7 bor zarba berdi",
+      "body": "«Manchester Yunayted» APLning 15-turida safarda «Kristal Pelas»ga 1:2 hisobida imkoniyatni boy berdi.\n\nMankunianliklar himoyachisi Harri Maguayr uchrashuvda 7 marta zarba yo‘lladi. Opta xabariga ko‘ra, bu bahsdagi eng yuqori ko‘rsatkich bo‘ldi, biroq uning birorta zarbasi golga aylanmadi.\n\nUshbu mavsumda «MYu» futbolchilari orasida faqat Brunu Fernandesh bitta o‘yinda bundan ko‘p zarba bergan — u «Ipsvich» bilan o‘yinda (5:2) 8 bor darvozaga zarba yo‘llagan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/940/0/share/fbd229_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469400-maguajr-nanes-7-udarov-v-matche-myu-i-kristal-pelas-bolshe-vsex.html"
+    },
+    {
+      "title": "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»",
+      "short": "Pochettino «Pelas»dan uchralgan mag‘lubiyat haqida",
+      "body": "«Manchester Yunayted» ustozi Maurisio Pochettino «Kristal Pelas»ga mag‘lubiyatdan (1:2) so‘ng fikr bildirdi. U jamoaga realizatsiya yetishmaganini aytdi.\n\n«Vaziyatlar ko‘proq yaratdik va ustunlik qildik, biroq aniqlik yetishmadi. Raqib xatolarimizdan keyin ikkita gol urdi. Xeven vaziyatida shifokor davom ettirishi mumkinligini aytgandi. Bunday xatoni har kim qilishi mumkin, u aybdor emas. Raqib posboni uchrashuvning eng yaxshi o‘yinchisi bo‘ldi.\n\n«MYu» kabi klub 19-o‘rinda borayotgan ekan, demak nimadir noto‘g‘ri ketyapti. Vaziyatni yaxshilash vaqti keldi, buni o‘zgartirish uchun xotirjamlik bilan qattiq ishlaymiz», — dedi u.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/943/4/share/8f19a2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469434-pochettino-posle-12-s-pelas-myu-dominiroval-no-ne-xvatilo-tochnosti-xe.html"
+    }
+  ],
+  "gemini_next": 1797202579.623581,
   "recent_originals": [
-    "Антонио Рюдигер может вернуться в АПЛ: «Челси» и «Манчестер Юнайтед» предложили подписать защитника",
-    "Виртц признан лучшим игроком АПЛ в ноябре. У хавбека «Ливерпуля» 2+3 в 4 матчах",
-    "Мареска об Энцо Фернандесе: «Это же мой сын – хотя у меня уже четверо, жена не обрадуется! Он топ-игрок с менталитетом победителя – именно это нужно «Сити»",
-    "Фарке стал лучшим тренером месяца в АПЛ. «Лидс» в ноябре выиграл все 3 матча с разницей мячей 8:1",
-    "Ни минуты на поле в нынешнем сезоне: «Ливерпуль» готов отпустить Ватару Эндо в январе",
-    "«Комо» провёл успешные переговоры с агентом Джошуа Зиркзее и готовится обратиться к «Манчестер Юнайтед»",
-    "Премьер-лига назвала лучших игрока и тренера ноября 2026 года",
-    "Мареска против бывшего клуба, испытание для «Арсенала» и битва за выживание: превью 15-го тура АПЛ",
     "«Челси» вступил в борьбу с «Арсеналом» за трансфер Эндрика",
     "Лисандро Мартинес изучает возможность скандального трансфера из «Манчестер Юнайтед» в «Ливерпуль»",
     "Мартинес о матче с «Сити»: «Очень важный, они одни из лучших команд в мировом футболе. «Челси» должен играть в ЛЧ в следующем сезоне, хотя это непросто»",
@@ -1051,7 +1092,15 @@
     "Кейн о награде лучшему спортсмену года в Великобритании: «Это большая честь для меня. За последний год было множество незабываемых моментов в «Баварии» и сборной Англии»",
     "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
     "У «МЮ» 1 победа в 7 матчах при Почеттино. Дальше – выезд к «Арсеналу»",
-    "«МЮ» идет 19-м в АПЛ, набрав 11 очков за 15 туров. Манкунианцы обгоняют «Кристал Пэлас» из-за разницы мячей после поражения в очном матче"
+    "«МЮ» идет 19-м в АПЛ, набрав 11 очков за 15 туров. Манкунианцы обгоняют «Кристал Пэлас» из-за разницы мячей после поражения в очном матче",
+    "«Барселона» рассматривает Виктора Дьёкереша в качестве альтернативы Эрлингу Холанду",
+    "«Борнмут» намерен удержать Джеймса Хилла на фоне интереса трёх клубов АПЛ",
+    "«Ливерпуль» и «Арсенал» претендуют на восходящую звезду «Палмейраса»",
+    "Хет-трик экс-игрока «Челси» помог «Астон Вилле» уничтожить «Ковентри» со счётом 6:0",
+    "2:1 с «МЮ» – первая победа «Кристал Пэлас» в АПЛ за 5 матчей при Франке",
+    "Мбемо после 1:2 с «Пэлас»: «Мы очень разочарованы – слишком много ошибок, «МЮ» постоянно приходится догонять. Думаю, дело в настрое»",
+    "Магуайр 7 раз пробил по воротам в матче «МЮ» и «Кристал Пэлас» – больше всех. У Бруну в игре с «Ипсвичем» было 8 ударов",
+    "Почеттино после 1:2 с «Пэлас»: «МЮ» доминировал, но не хватило точности. Хевен не виноват – если мы создаем вдвое больше, но не забиваем, проблема в другом»"
   ],
   "daily": {
     "2026-12-13": [
@@ -1384,6 +1433,10 @@
       {
         "short": "«MYu» 15 turdan so‘ng APLda 19-o‘rinda",
         "link": "https://t.me/premliga_uz/773"
+      },
+      {
+        "short": "«Barselona» Dokereshni Xolandga muqobil qilmoqchi",
+        "link": "https://t.me/premliga_uz/774"
       }
     ]
   },
