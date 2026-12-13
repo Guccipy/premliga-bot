@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
-      "short": "Arteta APL top-10 murabbiylari safida",
-      "body": "Mikel Arteta APL tarixidagi eng ko‘p g‘alaba qozongan murabbiylar top-10 ligiga kirdi. «Arsenal»ning «Bornmut» ustidan qozongan g‘alabasi (4:1) ispaniyalik mutaxassis uchun turnirdagi 159-muvaffaqiyat bo‘ldi.\n\nArteta bu ko‘rsatkich bo‘yicha Mark Xyuzdan (158) o‘zib ketdi. Reytingda Aleks Fergyuson 528 ta g‘alaba bilan yetakchilik qilmoqda, Arsen Venger ikkinchi (476), Devid Moyes esa uchinchi (294) pog‘onani egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/901/7/share/a82444_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469017-arteta-voshel-v-top-10-trenerov-po-chislu-pobed-v-apl-pri-nem-arsenal-.html"
-    },
-    {
       "title": "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»",
       "short": "Arteta «Bornmut» bilan o‘yin haqida",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Bornmut» ustidan qozonilgan yirik g‘alabadan (4:1) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. Uning ta'kidlashicha, bu natija «Real»dan uchralgan mag‘lubiyatdan so‘ng jamoa ichida ro‘y bergan o‘zgarishlar mahsulidir.\n\nArteta futbolchilar mas'uliyatni o‘z zimmalariga olishgani va vaziyatni o‘zgartirishga intilishganini yuqori baholadi. Murabbiy jamoadagi xotirjamlik hamda yetuklik bu kabi natijalarga erishishda muhim rol o‘ynaganini qo‘shimcha qildi.",
@@ -1453,6 +1445,10 @@
       {
         "short": "Pirs Morgan Kol Palmerni tanqid qildi",
         "link": "https://t.me/premliga_uz/751"
+      },
+      {
+        "short": "Arteta APL top-10 murabbiylari safida",
+        "link": "https://t.me/premliga_uz/752"
       }
     ]
   },
