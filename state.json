@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Nyukasl» «Sanderlend»dan uchralgan mag‘lubiyat uchun reabilitatsiya bo‘ldi: Mattias Yayssle g‘alabani baholadi",
-      "short": "Yayssle «Ipsvich» ustidan qozonilgan g‘alabani baholadi",
-      "body": "«Nyukasl» bosh murabbiyi Mattias Yayssle derbida «Sanderlend»dan uchralgan alamli mag‘lubiyatdan so‘ng jamoasining munosabatidan mamnun bo‘ldi. «Qarg‘alar» dastlabki 10 daqiqada urilgan gollar evaziga «Ipsvich»ni 3:0 hisobida tor-mor etdi.\n\nPremier League Productions nashriga bergan intervyusida mutaxassis futbolchilarining maydondagi yetukligini va 90 daqiqa davomida diqqatni jamlay olganini e'tirof etdi. U tanaffusda yirik ustunlikka qaramay, darvozani daxlsiz saqlashni talab qilganini va jamoa intizom ko‘rsatganini qo‘shimcha qildi.",
-      "image": "https://britball.net/_nw/153/61312874.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/njukasl_reabilitirovalsja_za_porazhenie_ot_sanderlenda_mattias_jajssle_ocenil_pobedu/2026-12-13-15332"
-    },
-    {
       "title": "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi",
       "short": "MYu Vyetnamda PSJ bilan o‘ynaydi",
       "body": "«Manchester Yunayted» mavsumoldi tayyorgarlik doirasidagi uchrashuvlarni o‘tkazish uchun kelasi yozda Vyetnamga safar qiladi.\n\nMankunianliklar ushbu safarda «PSJ» bilan o‘rtoqlik o‘yini o‘tkazadi. Mazkur bahs Xanoydagi 135 000 muxlisga mo‘ljallangan yangi stadionning ochilish marosimiga bag‘ishlanadi. Vyetnamdagi o‘yindan keyin har ikki klub mavsumoldi yig‘inini Osiyoning boshqa mamlakatlarida davom ettiradi.",
@@ -1309,6 +1301,10 @@
       {
         "short": "Arteta Saka haqida yangilikni ma'lum qildi",
         "link": "https://t.me/premliga_uz/714"
+      },
+      {
+        "short": "Yayssle «Ipsvich» ustidan qozonilgan g‘alabani baholadi",
+        "link": "https://t.me/premliga_uz/715"
       }
     ]
   },
