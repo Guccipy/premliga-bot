@@ -1,16 +1,6 @@
 {
   "seen": {
     "britball": [
-      15057,
-      15058,
-      15059,
-      15060,
-      15061,
-      15050,
-      15062,
-      15063,
-      15064,
-      15065,
       15066,
       15067,
       15068,
@@ -300,13 +290,19 @@
       15358,
       15359,
       15360,
-      15361
+      15361,
+      15350,
+      15362,
+      15363,
+      15364,
+      15367,
+      15368,
+      15369,
+      15370,
+      15371,
+      15372
     ],
     "sportsru": [
-      1117459199,
-      1117459228,
-      1117459229,
-      1117459302,
       1117459333,
       1117459336,
       1117459360,
@@ -602,7 +598,11 @@
       1117469189,
       1117469200,
       1117469245,
-      1117469257
+      1117469257,
+      1117469298,
+      1117469350,
+      1117469357,
+      1117469374
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📋 «Chelsi» va «Manchester Siti»ning turning markaziy bahsi uchun tarkiblari ma'lum bo‘ldi",
-    "👀 «Liverpul» va «Tottenxem» de Vinterga qiziqmoqda. «Milan» himoyachi uchun 40 mln yevro xohlamoqda",
-    "📉 «Liverpul» so‘nggi 5 ta o‘yinda 1 g‘alaba, 2 durang va 2 mag‘lubiyat qayd etdi",
-    "🗣 Pochettino «MYu» haqida: «Men bosh murabbiy emas, menejerman, chunki barchasini boshqarishim kerak. Futbolchilar qidirish, transferlar va ularning sport formasini nazorat qilaman»",
-    "🗣 Erik Kantona: «Tomoshabop futbolni yoqtiraman. Bunday futbolni kim o‘ynaydi? «Barselona». Kroyff meni u yerga chaqirmagan, men «MYu»da o‘ynaganman, bunday klubda yo faoliyating oxirigacha qolasan, yo ahmoq bo‘lib ketasan»",
-    "🔄 «Chelsi» Joau Feliksning qaytishi imkoniyatini saqlab qolmoqda",
-    "⚽️ «Nyukasl» «Ipsvich»ni tor-mor etdi, «Brentford» «Fulxem»ni yengdi, «Liverpul» ochko yo‘qotdi",
-    "🗣 Levi Kolvill: «Biz ushbu o‘yin darajasiga munosib bo‘lishimiz kerak»",
     "🗣 Dominik Soboslai: «Lids» bilan o‘yinda bundan ko‘prog‘iga loyiq edik»",
     "🗣 Iraola «Lids» bilan 0:0 haqida: «Liverpul» bugun ham, «Portu» bilan ham yutishi kerak edi, ammo hammasini realizatsiya hal qiladi. Bunday vaziyatlar bo‘lganda gol urish kerak»",
     "⚽️ Xolandda mavsumda klub va terma jamoa safida 27 o‘yinda 25 ta gol bor. «Man Siti» forvardi «Chelsi»ga gol urdi",
@@ -897,19 +889,76 @@
     "💥 «Aston Villa» «Koventri»ni tor-mor etdi — 6:0: Jeksonda het-trik, Edvardda dubl, Manzambida 1+1. Birmingemliklar APLdagi eng yirik g‘alabasini takrorladi",
     "🇩🇪 Gross APLdagi 262 bahsda «gol+pas» bo‘yicha 88 ochko jamg‘ardi — bu nemislar orasida rekord. Ozilda 184 o‘yinda 87 ochko bor",
     "📉 «MYu» ketma-ket 18-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi",
-    "⚡️ Jekson — «Aston Villa»ning 2006 yildan beri safarda het-trik qayd etgan ilk futbolchisi. Forvardda mavsumda 9 ta gol bor — faqat Xolandda ko‘proq"
+    "⚡️ Jekson — «Aston Villa»ning 2006 yildan beri safarda het-trik qayd etgan ilk futbolchisi. Forvardda mavsumda 9 ta gol bor — faqat Xolandda ko‘proq",
+    "⏳ Aleks Skott «Chelsi» va «Liverpul» qiziqishi fonida «Bornmut» bilan shartnomani uzaytirishga shoshilmayapti",
+    "🔄 «Arsenal» 15 mln yevrolik taklif rad etilganidan so‘ng Breno Sales bo‘yicha muzokaralarni qayta boshladi",
+    "🎯 17 ta bahsda 10 ta gol: «Arsenal» «Milan»ning yosh yulduzi Alfadjo Sissega qiziqib qoldi",
+    "👀 Adryen Tryuffer «Tottenxem»ning transfer maqsadlari safiga kirdi",
+    "🗣 Keyn Buyuk Britaniyada yil sportchisi sovrini haqida: «Bu men uchun katta sharaf. So‘nggi bir yilda «Bavariya» va Angliya terma jamoasida ko‘plab unutilmas lahzalar bo‘ldi»",
+    "❌ «MYu» «Pelas»dan 2-golni Xevenning xatosidan so‘ng o‘tkazdi — uni Osorio ortda qoldirdi. 4 daqiqa o‘tib himoyachi almashtirildi",
+    "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
+    "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda"
   ],
-  "queue": [],
-  "gemini_next": 1797197251.747,
+  "queue": [
+    {
+      "title": "🔄 «Arsenal» 15 mln yevrolik taklif rad etilganidan so‘ng Breno Sales bo‘yicha muzokaralarni qayta boshladi",
+      "short": "«Arsenal» Sales bo‘yicha muzokaralarni qayta boshladi",
+      "body": "«Arsenal» «Vasko da Gama» bilan yangi muzokaralar raundini o‘tkazdi va 17 yoshli markaziy himoyachi Breno Salesning transfer narxini surishtirdi.\n\nOldinroq Braziliya klubi londonliklarning 12 million yevro hamda bonus sifatida 3 million yevro taklifini rad etgandi. Shunga qaramay, «to‘pchilar» iqtidorli himoyachiga qiziqish saqlab qolmoqda.\n\nTomonlar yanvardoq kelishuvga erishish imkoniyatini muhokama qilmoqda. Shu bilan birga, «Arsenal» futbolchini 18 yoshga to‘lganidan so‘ng Londonga olib kelishni rejalashtirgan.",
+      "image": "https://britball.net/_nw/153/44373433.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_vozobnovil_peregovory_po_brenu_salesu_posle_otklonenija_predlozhenija_na_15_mln_evro/2026-12-13-15370"
+    },
+    {
+      "title": "🎯 17 ta bahsda 10 ta gol: «Arsenal» «Milan»ning yosh yulduzi Alfadjo Sissega qiziqib qoldi",
+      "short": "«Arsenal» Alfadjo Sissega qiziqib qoldi",
+      "body": "«Arsenal» «Milan» hujumchisi Alfadjo Sissening harakatlarini diqqat bilan kuzatmoqda. 20 yoshli forvard joriy mavsumdagi sermahsulligi bilan hayratda qoldirmoqda.\n\nU 17 ta bahsda 10 ta gol kiritdi va o‘z milliy terma jamoasidan ilk chaqiruvni oldi.\n\nBiroq Sisse «Milan»dagi hozirgi holatidan mamnun va mavsum yakuniga qadar Italiya klubida qolishga tayyor. Bu holat «Arsenal»ning yanvar transfer rejasini qiyinlashtirib, taklifni yozgacha qoldirishga majbur qilishi mumkin.",
+      "image": "https://britball.net/_nw/153/34923524.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/desjat_golov_v_17_matchakh_arsenal_nacelilsja_na_moloduju_zvezdu_milana_alfadzho_sisse/2026-12-13-15371"
+    },
+    {
+      "title": "👀 Adryen Tryuffer «Tottenxem»ning transfer maqsadlari safiga kirdi",
+      "short": "Tryuffer «Tottenxem» nishoniga aylandi",
+      "body": "«Tottenxem» «Bornmut»ning chap qanot himoyachisi Adryen Tryufferni xarid qilish variantini ko‘rib chiqmoqda. Unga avvalroq «Manchester Yunayted» ham qiziqqan edi.\n\nLondon klubi mudofaaning chap qanotini yanvarda yoki kelasi yozda kuchaytirishi mumkin. Biroq jamoada Endi Robertsonning borligi «shporlar»ga yangi himoyachi transferiga shoshilmaslik imkonini bermoqda.\n\nTryuffer «Renn»dan ko‘chib o‘tganidan so‘ng o‘z o‘yini bilan taassurot qoldirmoqda. Fransiyalik futbolchi joriy mavsum APLdagi barcha 14 ta bellashuvda «Bornmut»ning asosiy tarkibida maydonga tushgan.",
+      "image": "https://britball.net/_nw/153/16918437.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/adrien_trjuffer_voshjol_v_chislo_transfernykh_celej_tottenkhehma/2026-12-13-15372"
+    },
+    {
+      "title": "🗣 Keyn Buyuk Britaniyada yil sportchisi sovrini haqida: «Bu men uchun katta sharaf. So‘nggi bir yilda «Bavariya» va Angliya terma jamoasida ko‘plab unutilmas lahzalar bo‘ldi»",
+      "short": "Keyn Buyuk Britaniyada yil sportchisi bo‘ldi",
+      "body": "«Bavariya» hujumchisi Harri Keyn BBC talqiniga ko‘ra Buyuk Britaniyaning yil sportchisi sovrinini qo‘lga kiritganiga munosabat bildirdi.\n\n«Yilning eng yaxshi sportchisi» va «Yilning eng yaxshi futbolchisi» mukofotlarini olish men uchun katta sharaf!\n\nSo‘nggi 12 oy davomida klub va terma jamoa safida ko‘plab unutilmas lahzalar bo‘ldi. Meni qo‘llagan barchaga: oilam, do‘stlarim, jamoadoshlarim hamda Angliya va «Bavariya»ning ajoyib muxlislariga minnatdorchilik bildiraman», — deb yozdi Keyn.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/929/8/share/2119c4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469298-kejn-o-nagrade-luchshemu-sportsmenu-goda-v-velikobritanii-eto-bolshaya.html"
+    },
+    {
+      "title": "❌ «MYu» «Pelas»dan 2-golni Xevenning xatosidan so‘ng o‘tkazdi — uni Osorio ortda qoldirdi. 4 daqiqa o‘tib himoyachi almashtirildi",
+      "short": "«MYu» Xevenning xatosi sabab gol o‘tkazdi",
+      "body": "«Manchester Yunayted» APL doirasida «Kristal Pelas»ga imkoniyatni boy bermoqda (ikkinchi bo‘limda 0:2).\n\n58-daqiqada Dario Osorio maydon markazida to‘pni tepdi va u Yuri Tilemansga tegdi. To‘p «MYu» darvozasi tomon uchdi. Himoyachi Eyden Xeven to‘p ketidan yugurdi, biroq ortidan yugurib chiqqan Osorioni payqamadi. Osorio to‘pni ilib ketib, yakkakurashda Xevenni ortda qoldirdi va dubl qayd etgan Jan-Filipp Matetaga golli uzatma berdi.\n\nUshbu vaziyatdan 4 daqiqa o‘tgach, Patrik Dorgu Eyden Xevenning o‘rniga maydonga tushdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/935/0/share/3d3276_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469350-myu-propustil-2-j-gol-ot-kristal-pelas-posle-oshibki-xevena-kotoryj-po.html"
+    },
+    {
+      "title": "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
+      "short": "«MYu»da Pochettino davrida 7 o‘yinda 1 g‘alaba",
+      "body": "«Manchester Yunayted» Maurisio Pochettino boshqaruvida 7 ta o‘yinda bor-yo‘g‘i bitta g‘alabaga erishdi.\n\nMankunianliklar APLning 15-turida «Kristal Pelas»ga imkoniyatni boy berishdi (1:2).\n\n«MYu» Pochettino davridagi yagona g‘alabasini 5 dekabr kuni «Koventri» ustidan qozongan edi. Shuningdek, argentinalik murabbiy qo‘l ostida «Yunayted» to‘rtta mag‘lubiyat va ikkita durang qayd etdi.\n\nKelasi yakshanba, 20 dekabr kuni «MYu» safarda «Arsenal» bilan kuch sinashadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/935/7/share/821d30_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469357-u-myu-1-pobeda-v-7-matchax-pri-pochettino-dalshe-vyezd-k-arsenalu.html"
+    },
+    {
+      "title": "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda",
+      "short": "«MYu» 15 turdan so‘ng APLda 19-o‘rinda",
+      "body": "«Manchester Yunayted» APLning 15-turida «Kristal Pelas»ga 1:2 hisobida imkoniyatni boy berdi.\n\nTur yakunlariga ko‘ra mankunianliklar 11 ochko bilan jadvalda 19-o‘rinda qoldi. Londonliklar «MYu» bilan tenglashib oldi, ammo to‘plar nisbati yomonroqligi (-16 ga qarshi -13) sababli 20-pog‘onada bormoqda.\n\nShuningdek, quyi ligaga tushib ketish zonasida 12 ochko to‘plagan «Ipsvich» ham joy olgan (18-o‘rin). 17-pog‘onani egallab turgan «Sanderlend» hisobida esa 13 ochko mavjud.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/746/937/4/share/eb27f6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117469374-myu-idet-19-m-posle-15-turov-apl-obgonyaya-kristal-pelas-po-raznicze-m.html"
+    }
+  ],
+  "gemini_next": 1797199907.2677946,
   "recent_originals": [
-    "Битва двух худших команд АПЛ: «Манчестер Юнайтед» отправится в Лондон",
-    "Джон Оби Микел назвал вылет МЮ единственным способом избавиться от Глейзеров",
-    "Всё началось с шутки: Жоржиньо раскрыл секрет своих знаменитых пенальти",
-    "Хаби Алонсо против Энцо Марески: Две лучшие атаки АПЛ с совершенно разными проблемами",
-    "Эмануэль Эмега рассказал о «Золотом мяче» и обещании, которое дал себе ради болельщиков «Челси»",
-    "Энцо Мареска не жалеет об уходе из «Челси», но по-прежнему не может раскрыть причины",
-    "Энцо Мареска объяснил спад «Манчестер Сити», указав на проблемы «Арсенала»",
-    "Мареска об уходе из «Челси»: «Мы должны быть счастливы во всем, что делаем. Если вы перестаете чувствовать себя так, стоит принять другое решение»",
     "Антонио Рюдигер может вернуться в АПЛ: «Челси» и «Манчестер Юнайтед» предложили подписать защитника",
     "Виртц признан лучшим игроком АПЛ в ноябре. У хавбека «Ливерпуля» 2+3 в 4 матчах",
     "Мареска об Энцо Фернандесе: «Это же мой сын – хотя у меня уже четверо, жена не обрадуется! Он топ-игрок с менталитетом победителя – именно это нужно «Сити»",
@@ -1051,7 +1100,15 @@
     "«Астон Вилла» разгромила «Ковентри» – 6:0, у Джексона хет-трик, у Эдварда дубль, у Манзамби 1+1. Бирмингемцы повторили свою крупнейшую победу в АПЛ",
     "Гросс набрал 88 очков по системе «гол+пас» в АПЛ за 262 матча – больше всех среди немцев. У Озила – 87 за 184 игры",
     "«МЮ» пропустил в 18-м матче подряд – это худшая серия клуба с сезона-1963/64",
-    "Джексон – первый с 2006-го игрок «Астон Виллы» с хет-триком на выезде. У форварда 9 голов в сезоне АПЛ – больше только у Холанда"
+    "Джексон – первый с 2006-го игрок «Астон Виллы» с хет-триком на выезде. У форварда 9 голов в сезоне АПЛ – больше только у Холанда",
+    "Алекс Скотт не спешит продлевать контракт с «Борнмутом» на фоне интереса «Челси» и «Ливерпуля»",
+    "«Арсенал» возобновил переговоры по Брену Салесу после отклонения предложения на 15 млн евро",
+    "Десять голов в 17 матчах: «Арсенал» нацелился на молодую звезду «Милана» Альфаджо Сиссе",
+    "Адриен Трюффер вошёл в число трансферных целей «Тоттенхэма»",
+    "Кейн о награде лучшему спортсмену года в Великобритании: «Это большая честь для меня. За последний год было множество незабываемых моментов в «Баварии» и сборной Англии»",
+    "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
+    "У «МЮ» 1 победа в 7 матчах при Почеттино. Дальше – выезд к «Арсеналу»",
+    "«МЮ» идет 19-м в АПЛ, набрав 11 очков за 15 туров. Манкунианцы обгоняют «Кристал Пэлас» из-за разницы мячей после поражения в очном матче"
   ],
   "daily": {
     "2026-12-13": [
@@ -1352,6 +1409,10 @@
       {
         "short": "Jekson «Aston Villa»da 20 yillik natijani qayd etdi",
         "link": "https://t.me/premliga_uz/765"
+      },
+      {
+        "short": "Skott «Bornmut» bilan shartnomani uzaytirmayapti",
+        "link": "https://t.me/premliga_uz/766"
       }
     ]
   },
