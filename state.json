@@ -899,16 +899,7 @@
     "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
     "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»",
-      "short": "Arteta «Bornmut» bilan o‘yin haqida",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Bornmut» ustidan qozonilgan yirik g‘alabadan (4:1) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. Uning ta'kidlashicha, bu natija «Real»dan uchralgan mag‘lubiyatdan so‘ng jamoa ichida ro‘y bergan o‘zgarishlar mahsulidir.\n\nArteta futbolchilar mas'uliyatni o‘z zimmalariga olishgani va vaziyatni o‘zgartirishga intilishganini yuqori baholadi. Murabbiy jamoadagi xotirjamlik hamda yetuklik bu kabi natijalarga erishishda muhim rol o‘ynaganini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/904/9/share/ec0d0f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469049-arteta-o-41-s-bornmutom-rezultat-sledstvie-togo-chto-proisxodilo-s-ars.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797187753.0303202,
   "recent_originals": [
     "Рууд Гуллит рассказал, почему жена Алана Ширера так и не простила его",
@@ -1449,6 +1440,10 @@
       {
         "short": "Arteta APL top-10 murabbiylari safida",
         "link": "https://t.me/premliga_uz/752"
+      },
+      {
+        "short": "Arteta «Bornmut» bilan o‘yin haqida",
+        "link": "https://t.me/premliga_uz/753"
       }
     ]
   },
