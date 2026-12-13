@@ -899,16 +899,7 @@
     "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
     "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda"
   ],
-  "queue": [
-    {
-      "title": "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda",
-      "short": "«MYu» 15 turdan so‘ng APLda 19-o‘rinda",
-      "body": "«Manchester Yunayted» APLning 15-turida «Kristal Pelas»ga 1:2 hisobida imkoniyatni boy berdi.\n\nTur yakunlariga ko‘ra mankunianliklar 11 ochko bilan jadvalda 19-o‘rinda qoldi. Londonliklar «MYu» bilan tenglashib oldi, ammo to‘plar nisbati yomonroqligi (-16 ga qarshi -13) sababli 20-pog‘onada bormoqda.\n\nShuningdek, quyi ligaga tushib ketish zonasida 12 ochko to‘plagan «Ipsvich» ham joy olgan (18-o‘rin). 17-pog‘onani egallab turgan «Sanderlend» hisobida esa 13 ochko mavjud.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/746/937/4/share/eb27f6_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117469374-myu-idet-19-m-posle-15-turov-apl-obgonyaya-kristal-pelas-po-raznicze-m.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797199907.2677946,
   "recent_originals": [
     "Антонио Рюдигер может вернуться в АПЛ: «Челси» и «Манчестер Юнайтед» предложили подписать защитника",
@@ -1389,6 +1380,10 @@
       {
         "short": "«MYu»da Pochettino davrida 7 o‘yinda 1 g‘alaba",
         "link": "https://t.me/premliga_uz/772"
+      },
+      {
+        "short": "«MYu» 15 turdan so‘ng APLda 19-o‘rinda",
+        "link": "https://t.me/premliga_uz/773"
       }
     ]
   },
