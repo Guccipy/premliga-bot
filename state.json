@@ -899,16 +899,7 @@
     "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
     "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»",
-      "short": "Pochettino MYu mashg'ulotlari haqida gapirdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoada kuniga ikki mahal mashg‘ulot o‘tkazish variantini ko‘rib chiqmoqda.\n\n«Vazifamiz — futbolchilarga o‘sishga yordam berish. Agar to‘liq hafta bo‘lsa, yuklamalarni ehtiyotkorlik bilan taqsimlash lozim. Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo tarkibdagi jarohatlar va vaziyat sabab ehtiyotkor bo‘lishimiz kerak», — dedi Pochettino.\n\nUning fikricha, Yevrokubok o‘yinlarisiz o‘tadigan ikki to‘liq mashg‘ulot haftasi jamoaning o‘sishiga yaxshi ta'sir qiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/040/8/share/72d450_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117470408-maurisio-pochettino-inogda-my-planiruem-po-dve-trenirovki-v-den-no-ne-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797286305.217771,
   "recent_originals": [
     "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)",
@@ -1261,6 +1252,10 @@
       {
         "short": "Inter Stounzni sotmoqchi",
         "link": "https://t.me/premliga_uz/812"
+      },
+      {
+        "short": "Pochettino MYu mashg'ulotlari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/813"
       }
     ]
   },
