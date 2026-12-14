@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15104,
-      15105,
-      15106,
-      15095,
       15107,
       15108,
       15109,
@@ -300,7 +296,11 @@
       15404,
       15405,
       15406,
-      15381
+      15381,
+      15407,
+      15408,
+      15409,
+      15410
     ],
     "sportsru": [
       1117459447,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda",
-    "🎯 APLning yetti klubi iqtidorli marokashlik vinger uchun kurashga qo‘shildi",
-    "🔍 Barchasi bir kishi uchun: nima sababdan «Liverpul» xavfli tarzda Florian Virtsga qaram bo‘lib bormoqda",
     "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»",
     "⭐️ Rojers gol urib, «Man Siti» va «Chelsi» bahsining eng yaxshi futbolchisi bo‘ldi",
     "⚖️ Buyuk Britaniyaning firibgarlikka qarshi kurash boshqarmasi «Siti» ishi bilan shug‘ullanmoqchi",
@@ -897,15 +894,31 @@
     "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
     "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
     "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi",
-    "🗣 Erik Kantona: «Hozirgi futbolchilarning o‘rnida bo‘lganimda, o‘yinga Rolls Royce'da kelmagan bo‘lardim. Hamma millionlar olayotganingizni biladi, nimani isbotlamoqchisiz? Bizning davrimizda barchani hurmat qilishardi»"
+    "🗣 Erik Kantona: «Hozirgi futbolchilarning o‘rnida bo‘lganimda, o‘yinga Rolls Royce'da kelmagan bo‘lardim. Hamma millionlar olayotganingizni biladi, nimani isbotlamoqchisiz? Bizning davrimizda barchani hurmat qilishardi»",
+    "👀 «Manchester Yunayted» Alexandro Baldeni yanvar uchun nishon sifatida ko‘rib chiqmoqda",
+    "🗣 Entso Mareska ikki yosh o‘yinchini «Manchester Siti»ning bo‘lajak yetakchilari deb atadi",
+    "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi"
   ],
-  "queue": [],
-  "gemini_next": 1797254806.7563336,
+  "queue": [
+    {
+      "title": "🗣 Entso Mareska ikki yosh o‘yinchini «Manchester Siti»ning bo‘lajak yetakchilari deb atadi",
+      "short": "Mareska «Siti»ning bo‘lajak yetakchilarini aytdi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska bo‘lajak yetakchilar sifatida Ayyub Buaddi va Elliot Andersonni ko‘rsatdi. Uning so‘zlariga ko‘ra, Buaddi yetakchilik salohiyatiga ega va jamoada yana ikki-uch nafar futbolchi oldinga qadam tashlashi zarur.\n\nShuningdek, murabbiy «Bredford»ga qarshi bo‘ladigan uchrashuv kam o‘yin amaliyotiga ega bo‘layotgan futbolchilar uchun imkoniyat bo‘lishini aytdi. Bu bahsda Rayan Sherki, Fil Foden, Niko O’Rayli va Riko Lyuis o‘zlarini ko‘rsatishlari mumkin.",
+      "image": "https://britball.net/_nw/154/08050410.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_mareska_nazval_dvukh_molodykh_igrokov_budushhimi_liderami_manchester_siti/2026-12-14-15409"
+    },
+    {
+      "title": "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi",
+      "short": "MYu Yashari transferi bo‘yicha so‘rov yubordi",
+      "body": "«Manchester Yunayted» «Milan» yarimhimoyachisi Ardon Yashariga jiddiy qiziqish bildirmoqda. Ingliz klubi yanvar oyidagi transfer oynasi oldidan 24 yoshli shveysariyalik futbolchi bo‘yicha dastlabki so‘rovlarni amalga oshirdi.\n\nJurnalist Sasha Tavolyeri xabariga ko‘ra, mankunianliklar uni maydon markazini kuchaytirish varianti sifatida ko‘rmoqda, ammo rasmiy taklif berilmagan. Futbolchining agenti Agron Krasnichi ham hozirgi vaziyatdan kelib chiqib, barcha variantlarni ko‘rib chiqayotganini tasdiqladi.",
+      "image": "https://britball.net/_nw/154/98769685.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_sdelal_pervye_zaprosy_po_transferu_ardona_jashari/2026-12-14-15410"
+    }
+  ],
+  "gemini_next": 1797259656.3460588,
   "recent_originals": [
-    "Энцо Фернандес рассказал, как Энцо Мареска изменил его игру в «Челси»",
-    "Джейсон Уилкокс считает, что Майкл Каррик не раскрыл потенциал Андрея Сантоса",
-    "Эмилиано Мартинес: «Я пришёл в «Челси», чтобы выигрывать титулы»",
-    "Мартин Эдегор: «После рождения ребёнка я изменился как человек»",
     "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
     "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»",
     "Чарли Оуэн и Эд Ленг могут уйти из «Манчестер Юнайтед» на фоне перестройки штаба",
@@ -1051,7 +1064,11 @@
     "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
     "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона",
     "Маурисио Почеттино вступился за Джошуа Зиркзе после поражения от «Кристал Пэлас»",
-    "Эрик Кантона: «На месте современных игроков я бы не стал приезжать на матч на Rolls Royce. Все знают, что вы получаете миллионы, что вы пытаетесь доказать? В мое время уважали всех»"
+    "Эрик Кантона: «На месте современных игроков я бы не стал приезжать на матч на Rolls Royce. Все знают, что вы получаете миллионы, что вы пытаетесь доказать? В мое время уважали всех»",
+    "Манчестер Юнайтед» рассматривает Алехандро Бальде как цель на январь",
+    "«Много разочарования»: Брайан Мбемо оценил поражение «Манчестер Юнайтед»",
+    "Энцо Мареска назвал двух молодых игроков будущими лидерами «Манчестер Сити»",
+    "«Манчестер Юнайтед» сделал первые запросы по трансферу Ардона Яшари"
   ],
   "daily": {
     "2026-12-13": [
@@ -1496,6 +1513,10 @@
       {
         "short": "Kantona futbolchilarni hurmatga chaqirdi",
         "link": "https://t.me/premliga_uz/802"
+      },
+      {
+        "short": "MYu Baldeni yanvar uchun nishon qildi",
+        "link": "https://t.me/premliga_uz/803"
       }
     ]
   },
