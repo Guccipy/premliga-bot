@@ -899,16 +899,7 @@
     "🗣 Entso Mareska ikki yosh o‘yinchini «Manchester Siti»ning bo‘lajak yetakchilari deb atadi",
     "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi"
   ],
-  "queue": [
-    {
-      "title": "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi",
-      "short": "MYu Yashari transferi bo‘yicha so‘rov yubordi",
-      "body": "«Manchester Yunayted» «Milan» yarimhimoyachisi Ardon Yashariga jiddiy qiziqish bildirmoqda. Ingliz klubi yanvar oyidagi transfer oynasi oldidan 24 yoshli shveysariyalik futbolchi bo‘yicha dastlabki so‘rovlarni amalga oshirdi.\n\nJurnalist Sasha Tavolyeri xabariga ko‘ra, mankunianliklar uni maydon markazini kuchaytirish varianti sifatida ko‘rmoqda, ammo rasmiy taklif berilmagan. Futbolchining agenti Agron Krasnichi ham hozirgi vaziyatdan kelib chiqib, barcha variantlarni ko‘rib chiqayotganini tasdiqladi.",
-      "image": "https://britball.net/_nw/154/98769685.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_sdelal_pervye_zaprosy_po_transferu_ardona_jashari/2026-12-14-15410"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797259656.3460588,
   "recent_originals": [
     "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
@@ -1513,6 +1504,10 @@
       {
         "short": "Mareska «Siti»ning bo‘lajak yetakchilarini aytdi",
         "link": "https://t.me/premliga_uz/804"
+      },
+      {
+        "short": "MYu Yashari transferi bo‘yicha so‘rov yubordi",
+        "link": "https://t.me/premliga_uz/805"
       }
     ]
   },
