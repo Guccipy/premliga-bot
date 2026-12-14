@@ -899,16 +899,7 @@
     "🗣 «Liverpul» Lyuis Xollning agenti bilan muzokara o‘tkazdi: transfer 80 mln funtdan qimmatroqqa tushishi mumkin",
     "👀 «Barselona» va «Atletiko» Aleksis Mak Allisterning «Liverpul»dagi vaziyatini kuzatmoqda"
   ],
-  "queue": [
-    {
-      "title": "👀 «Barselona» va «Atletiko» Aleksis Mak Allisterning «Liverpul»dagi vaziyatini kuzatmoqda",
-      "short": "«Barsa» va «Atletiko» Mak Allisterni kuzatmoqda",
-      "body": "«Barselona» «Liverpul» yarimhimoyachisi Aleksis Mak Allisterni o‘zining ehtimoliy transfer maqsadlaridan biri sifatida ko‘rib chiqmoqda.\n\nKataloniya klubi argentinalik futbolchining «Enfild»dagi kelajagi noaniq bo‘lib turgan bir paytda uning atrofidagi vaziyatni diqqat bilan kuzatib bormoqda.\n\nShuningdek, Mak Allisterga Madridning «Atletiko» klubi ham qiziqish bildirmoqda. «Real» esa o‘z yarimhimoyasini kuchaytirish uchun boshqa nomzodlarga e'tibor qaratgan.",
-      "image": "https://britball.net/_nw/153/08548289.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/barselona_i_atletiko_sledjat_za_situaciej_aleksisa_mak_allistera_v_liverpule/2026-12-13-15375"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797222100.6319377,
   "recent_originals": [
     "207 очков штрафа: подсчитано возможное наказание «Манчестер Сити» за финансовые нарушения",
@@ -1437,6 +1428,10 @@
       {
         "short": "«Liverpul» Lyuis Xoll uchun muzokara o‘tkazdi",
         "link": "https://t.me/premliga_uz/784"
+      },
+      {
+        "short": "«Barsa» va «Atletiko» Mak Allisterni kuzatmoqda",
+        "link": "https://t.me/premliga_uz/785"
       }
     ]
   },
