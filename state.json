@@ -899,16 +899,7 @@
     "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
     "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti"
   ],
-  "queue": [
-    {
-      "title": "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti",
-      "short": "«Tottenxem» «Xall»ga mag'lub bo'ldi",
-      "body": "«Tottenxem» Angliya Premyer-ligasi bahsida «Xall»ga 0:2 hisobida imkoniyatni boy berib qo'ydi. Uchrashuv davomida londonliklar to'pga egalik qilish bo'yicha 79 foizlik ustunlikka ega bo'lishsa-da, mag'lubiyatga uchradilar.\n\nShu tariqa, «shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti. Bungacha ular «Arsenal» (1:1) va «Fulxem» (1:1) bilan durang o'ynagan edi.\n\n15 turdan so'ng «Tottenxem» 20 ochko jamg'argan holda turnir jadvalida 12-o'rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/069/2/share/516303_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117470692-tottenxem-ustupil-xallu-v-apl-02-shpory-vladeli-myachom-79-vremeni.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797295070.6357064,
   "recent_originals": [
     "Почеттино об «МЮ»: «Я не главный тренер, а менеджер, потому что должен всем управлять. Я занимаюсь поиском игроков и трансферами, слежу, чтобы игроки были в форме»",
@@ -1285,6 +1276,10 @@
       {
         "short": "Evra «Siti»ning 2012 yilgi chempionligini tunash deb…",
         "link": "https://t.me/premliga_uz/818"
+      },
+      {
+        "short": "«Tottenxem» «Xall»ga mag'lub bo'ldi",
+        "link": "https://t.me/premliga_uz/819"
       }
     ]
   },
