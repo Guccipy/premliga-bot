@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Bavariya» «Arsenal»dagi shartnoma muammolari fonida Kay Xavertsni sotib olishi mumkin",
-      "short": "Bavariya Xavertsni sotib olishi mumkin",
-      "body": "Myunxenning «Bavariya» klubi 2027 yil yozida «Arsenal» hujumchisi Kay Xavertsni o‘z safiga qo‘shib olish imkoniyatini ko‘rib chiqishi mumkin.\n\nBild ma'lumotlariga ko‘ra, 27 yoshli germaniyalik futbolchining londonliklar bilan shartnomasini uzaytirish bo‘yicha muzokaralari hozircha oldinga siljimagan. Amaldagi bitim 2028 yil yozigacha mo‘ljallangan.\n\nXaverts Mikel Arteta qo‘l ostida ishlashdan mamnun bo‘lsa-da, boshqa klubga o‘tish variantini inkor etmaydi. Uning bozor qiymati 60 mln yevroga baholanmoqda.",
-      "image": "https://britball.net/_nw/154/08679850.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bavarija_mozhet_podpisat_kaja_khaverca_na_fone_problem_s_prodleniem_kontrakta_v_arsenale/2026-12-14-15444"
-    },
-    {
       "title": "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
       "short": "Inter Stounzni sotmoqchi",
       "body": "Milanliklarning «Inter» klubi himoyachi Jon Stounzni qishki transfer oynasida sotish niyatida, deb xabar beradi Sky Sports.\n\nManbaga ko‘ra, klub angliyalik himoyachini Premyer-liganing bir qator jamoalariga taklif qilishga ulgurgan. «Neradzurri» Stounzni yozda «Manchester Siti»dan erkin agent sifatida o‘z safiga qo‘shib olgandi.\n\nSentabrdan noyabrgacha son jarohati tufayli maydonga tusha olmagan 30 yoshli himoyachi Italiya A Seriyasining ushbu mavsumida bor-yo‘g‘i 6 ta bahsda ishtirok etdi.",
@@ -1269,6 +1261,10 @@
       {
         "short": "MYu Osimxenni olishi kerakmi yoki yo'q?",
         "link": "https://t.me/premliga_uz/810"
+      },
+      {
+        "short": "Bavariya Xavertsni sotib olishi mumkin",
+        "link": "https://t.me/premliga_uz/811"
       }
     ]
   },
