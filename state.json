@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
-      "short": "Inter Stounzni sotmoqchi",
-      "body": "Milanliklarning «Inter» klubi himoyachi Jon Stounzni qishki transfer oynasida sotish niyatida, deb xabar beradi Sky Sports.\n\nManbaga ko‘ra, klub angliyalik himoyachini Premyer-liganing bir qator jamoalariga taklif qilishga ulgurgan. «Neradzurri» Stounzni yozda «Manchester Siti»dan erkin agent sifatida o‘z safiga qo‘shib olgandi.\n\nSentabrdan noyabrgacha son jarohati tufayli maydonga tusha olmagan 30 yoshli himoyachi Italiya A Seriyasining ushbu mavsumida bor-yo‘g‘i 6 ta bahsda ishtirok etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/034/8/share/60022f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117470348-inter-xochet-prodat-stounza-v-yanvare-i-predlozhil-ego-anglijskim-klub.html"
-    },
-    {
       "title": "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»",
       "short": "Pochettino MYu mashg'ulotlari haqida gapirdi",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoada kuniga ikki mahal mashg‘ulot o‘tkazish variantini ko‘rib chiqmoqda.\n\n«Vazifamiz — futbolchilarga o‘sishga yordam berish. Agar to‘liq hafta bo‘lsa, yuklamalarni ehtiyotkorlik bilan taqsimlash lozim. Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo tarkibdagi jarohatlar va vaziyat sabab ehtiyotkor bo‘lishimiz kerak», — dedi Pochettino.\n\nUning fikricha, Yevrokubok o‘yinlarisiz o‘tadigan ikki to‘liq mashg‘ulot haftasi jamoaning o‘sishiga yaxshi ta'sir qiladi.",
@@ -1265,6 +1257,10 @@
       {
         "short": "Bavariya Xavertsni sotib olishi mumkin",
         "link": "https://t.me/premliga_uz/811"
+      },
+      {
+        "short": "Inter Stounzni sotmoqchi",
+        "link": "https://t.me/premliga_uz/812"
       }
     ]
   },
