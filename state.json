@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Entso Mareska ikki yosh o‘yinchini «Manchester Siti»ning bo‘lajak yetakchilari deb atadi",
-      "short": "Mareska «Siti»ning bo‘lajak yetakchilarini aytdi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska bo‘lajak yetakchilar sifatida Ayyub Buaddi va Elliot Andersonni ko‘rsatdi. Uning so‘zlariga ko‘ra, Buaddi yetakchilik salohiyatiga ega va jamoada yana ikki-uch nafar futbolchi oldinga qadam tashlashi zarur.\n\nShuningdek, murabbiy «Bredford»ga qarshi bo‘ladigan uchrashuv kam o‘yin amaliyotiga ega bo‘layotgan futbolchilar uchun imkoniyat bo‘lishini aytdi. Bu bahsda Rayan Sherki, Fil Foden, Niko O’Rayli va Riko Lyuis o‘zlarini ko‘rsatishlari mumkin.",
-      "image": "https://britball.net/_nw/154/08050410.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehnco_mareska_nazval_dvukh_molodykh_igrokov_budushhimi_liderami_manchester_siti/2026-12-14-15409"
-    },
-    {
       "title": "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi",
       "short": "MYu Yashari transferi bo‘yicha so‘rov yubordi",
       "body": "«Manchester Yunayted» «Milan» yarimhimoyachisi Ardon Yashariga jiddiy qiziqish bildirmoqda. Ingliz klubi yanvar oyidagi transfer oynasi oldidan 24 yoshli shveysariyalik futbolchi bo‘yicha dastlabki so‘rovlarni amalga oshirdi.\n\nJurnalist Sasha Tavolyeri xabariga ko‘ra, mankunianliklar uni maydon markazini kuchaytirish varianti sifatida ko‘rmoqda, ammo rasmiy taklif berilmagan. Futbolchining agenti Agron Krasnichi ham hozirgi vaziyatdan kelib chiqib, barcha variantlarni ko‘rib chiqayotganini tasdiqladi.",
@@ -1517,6 +1509,10 @@
       {
         "short": "MYu Baldeni yanvar uchun nishon qildi",
         "link": "https://t.me/premliga_uz/803"
+      },
+      {
+        "short": "Mareska «Siti»ning bo‘lajak yetakchilarini aytdi",
+        "link": "https://t.me/premliga_uz/804"
       }
     ]
   },
