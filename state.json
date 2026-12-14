@@ -1,18 +1,6 @@
 {
   "seen": {
     "britball": [
-      15114,
-      15115,
-      15117,
-      15119,
-      15120,
-      15122,
-      15124,
-      15126,
-      15127,
-      15128,
-      15129,
-      15132,
       15131,
       15133,
       15134,
@@ -300,14 +288,21 @@
       15417,
       15422,
       15423,
-      15424
+      15424,
+      15421,
+      15426,
+      15428,
+      15429,
+      15436,
+      15437,
+      15438,
+      15440,
+      15441,
+      15443,
+      15444,
+      15445
     ],
     "sportsru": [
-      1117459470,
-      1117459472,
-      1117459480,
-      1117459559,
-      1117459645,
       1117459700,
       1117459730,
       1117459743,
@@ -602,7 +597,12 @@
       1117469836,
       1117469992,
       1117470150,
-      1117470219
+      1117470219,
+      1117470316,
+      1117470348,
+      1117470408,
+      1117470428,
+      1117470430
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kantona o‘ng qanot vakillarining hokimiyatga kelishiga qarshi: «Ular jamiyatni parchalaydi, futbolda esa gohida tenglik bordek tuyuladi. Fransiya tarixidagi Kopa, Platini, Zidan va Mbappegacha bo‘lgan barcha buyuk o‘yinchilar — muhojirlarning farzandlari»",
-    "⭐️ Rojers gol urib, «Man Siti» va «Chelsi» bahsining eng yaxshi futbolchisi bo‘ldi",
-    "⚖️ Buyuk Britaniyaning firibgarlikka qarshi kurash boshqarmasi «Siti» ishi bilan shug‘ullanmoqchi",
-    "🗣 Kanchelskis «MYu» haqida: «Bazada 14 ta maydon, hamma sharoit bor, lekin natija yo‘q. Klub TV intervyumni o‘chirib tashladi»",
-    "🗣 Kantona Ispaniyada o‘ng qanot g‘alabasi haqida: «Bu meni g‘azablantirdi. Sanches hukumati namunali harakat qilayotgandi»",
     "👀 «Manchester Yunayted» va «Milan» Germaniya terma jamoasi himoyachisiga da'vogarlik qilmoqda",
     "⚡️ Transfer omadsizligidan qahramonlikka: Matias Fernandes-Pardoning taqdirini o‘zgartirishi mumkin bo‘lgan yetti daqiqa",
     "🛑 O‘tkazib yuborilmagan o‘yinlarsiz bir yarim yil: Virjil van Deykning aqlbovar qilmas seriyasi uzildi",
@@ -897,19 +892,49 @@
     "🗣 Erik Kantona: «Hozirgi futbolchilarning o‘rnida bo‘lganimda, o‘yinga Rolls Royce'da kelmagan bo‘lardim. Hamma millionlar olayotganingizni biladi, nimani isbotlamoqchisiz? Bizning davrimizda barchani hurmat qilishardi»",
     "👀 «Manchester Yunayted» Alexandro Baldeni yanvar uchun nishon sifatida ko‘rib chiqmoqda",
     "🗣 Entso Mareska ikki yosh o‘yinchini «Manchester Siti»ning bo‘lajak yetakchilari deb atadi",
-    "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi"
+    "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi",
+    "👑 Peres Vinisiusni sotmoqchi va 2027 yil yozida Xoland bilan shartnoma imzolamoqchi",
+    "⚖️ «Manchester Yunayted» Osimxenni sotib olishi kerak bo‘lgan uchta sabab va transferdan voz kechish uchun uchta omil",
+    "👀 «Bavariya» «Arsenal»dagi shartnoma muammolari fonida Kay Xavertsni sotib olishi mumkin",
+    "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
+    "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»"
   ],
-  "queue": [],
-  "gemini_next": 1797283610.6516752,
+  "queue": [
+    {
+      "title": "⚖️ «Manchester Yunayted» Osimxenni sotib olishi kerak bo‘lgan uchta sabab va transferdan voz kechish uchun uchta omil",
+      "short": "MYu Osimxenni olishi kerakmi yoki yo'q?",
+      "body": "«Galatasaroy» hujumchisi Viktor Osimxen «Manchester Yunayted» qiziqishlari doirasiga tushdi. Uning xizmatlariga «Bavariya» ham qiziqmoqda, biroq qishki transfer ehtimoldan yiroq.\n\nOsimxenni sotib olish foydasiga uning yuqori sermahsulligi, to‘psiz faol harakati hamda yuqori bosim ostida o‘ynash tajribasi xizmat qiladi.\n\nBiroq transferning 80-100 mln yevrodan qimmatligi va 13 mln funtlik maoshi, futbolchining yaqinda tizzasidan olgan jarohati hamda «MYu»dagi beqaror vaziyat xaridni jiddiy xavf ostiga qo‘yadi.",
+      "image": "https://britball.net/_nw/154/44911881.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tri_prichiny_pochemu_manchester_junajted_stoit_podpisat_osimkhena_i_tri_prichiny_otkazatsja_ot_transfera/2026-12-14-15443"
+    },
+    {
+      "title": "👀 «Bavariya» «Arsenal»dagi shartnoma muammolari fonida Kay Xavertsni sotib olishi mumkin",
+      "short": "Bavariya Xavertsni sotib olishi mumkin",
+      "body": "Myunxenning «Bavariya» klubi 2027 yil yozida «Arsenal» hujumchisi Kay Xavertsni o‘z safiga qo‘shib olish imkoniyatini ko‘rib chiqishi mumkin.\n\nBild ma'lumotlariga ko‘ra, 27 yoshli germaniyalik futbolchining londonliklar bilan shartnomasini uzaytirish bo‘yicha muzokaralari hozircha oldinga siljimagan. Amaldagi bitim 2028 yil yozigacha mo‘ljallangan.\n\nXaverts Mikel Arteta qo‘l ostida ishlashdan mamnun bo‘lsa-da, boshqa klubga o‘tish variantini inkor etmaydi. Uning bozor qiymati 60 mln yevroga baholanmoqda.",
+      "image": "https://britball.net/_nw/154/08679850.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bavarija_mozhet_podpisat_kaja_khaverca_na_fone_problem_s_prodleniem_kontrakta_v_arsenale/2026-12-14-15444"
+    },
+    {
+      "title": "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
+      "short": "Inter Stounzni sotmoqchi",
+      "body": "Milanliklarning «Inter» klubi himoyachi Jon Stounzni qishki transfer oynasida sotish niyatida, deb xabar beradi Sky Sports.\n\nManbaga ko‘ra, klub angliyalik himoyachini Premyer-liganing bir qator jamoalariga taklif qilishga ulgurgan. «Neradzurri» Stounzni yozda «Manchester Siti»dan erkin agent sifatida o‘z safiga qo‘shib olgandi.\n\nSentabrdan noyabrgacha son jarohati tufayli maydonga tusha olmagan 30 yoshli himoyachi Italiya A Seriyasining ushbu mavsumida bor-yo‘g‘i 6 ta bahsda ishtirok etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/034/8/share/60022f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470348-inter-xochet-prodat-stounza-v-yanvare-i-predlozhil-ego-anglijskim-klub.html"
+    },
+    {
+      "title": "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»",
+      "short": "Pochettino MYu mashg'ulotlari haqida gapirdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino jamoada kuniga ikki mahal mashg‘ulot o‘tkazish variantini ko‘rib chiqmoqda.\n\n«Vazifamiz — futbolchilarga o‘sishga yordam berish. Agar to‘liq hafta bo‘lsa, yuklamalarni ehtiyotkorlik bilan taqsimlash lozim. Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo tarkibdagi jarohatlar va vaziyat sabab ehtiyotkor bo‘lishimiz kerak», — dedi Pochettino.\n\nUning fikricha, Yevrokubok o‘yinlarisiz o‘tadigan ikki to‘liq mashg‘ulot haftasi jamoaning o‘sishiga yaxshi ta'sir qiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/040/8/share/72d450_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470408-maurisio-pochettino-inogda-my-planiruem-po-dve-trenirovki-v-den-no-ne-.html"
+    }
+  ],
+  "gemini_next": 1797286305.217771,
   "recent_originals": [
-    "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
-    "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»",
-    "Чарли Оуэн и Эд Ленг могут уйти из «Манчестер Юнайтед» на фоне перестройки штаба",
-    "Джейми Каррагер призвал Энцо Мареску остаться в «Манчестер Сити» даже при вылете клуба",
-    "Эммануэль Эмега может повторить непростой путь Ромелу Лукаку в «Челси»",
-    "«Боруссия» Дортмунд нацелилась на полузащитника «Сандерленда»",
-    "«Манчестер Юнайтед», «Тоттенхэм» и «Ньюкасл» следят за форвардом «Хоффенхайма»",
-    "«Челси» досрочно вернет Гарначо из аренды в «Астон Вилле». Алехандро не входит в планы Эмери и Алонсо, ему будут искать новый клуб зимой (Фабрицио Романо)",
     "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)",
     "Почеттино готов помочь «МЮ» с выбором спортивного директора. Тренер выступает за назначение Митчелла",
     "Дайо Упамекано заинтересовал клубы из Испании и Англии",
@@ -1051,283 +1076,17 @@
     "Манчестер Юнайтед» рассматривает Алехандро Бальде как цель на январь",
     "«Много разочарования»: Брайан Мбемо оценил поражение «Манчестер Юнайтед»",
     "Энцо Мареска назвал двух молодых игроков будущими лидерами «Манчестер Сити»",
-    "«Манчестер Юнайтед» сделал первые запросы по трансферу Ардона Яшари"
+    "«Манчестер Юнайтед» сделал первые запросы по трансферу Ардона Яшари",
+    "Перес хочет продать Винисиуса и подписать Холанда летом 2027 года",
+    "Три причины, почему «Манчестер Юнайтед» стоит подписать Осимхена, и три причины отказаться от трансфера",
+    "«Бавария» может подписать Кая Хаверца на фоне проблем с продлением контракта в «Арсенале»",
+    "7000 голов «Челси», 210 результативных действий Холанда и исторический хет-трик Джексона",
+    "«Интер» хочет продать Стоунза в январе и предложил защитника английским клубам. «Нерадзурри» подписали Джона летом",
+    "Маурисио Почеттино: «Иногда мы планируем по две тренировки в день, но не собираемся делать ничего экстремального. Две полноценные недели тренировок пойдут «МЮ» на пользу»",
+    "«ПСЖ» включил Нусу из «Лейпцига» в шорт-лист. Вингера, интересующего «Арсенал» и «Челси», оценивают в 85 млн евро (L’Équipe)",
+    "Вероятность вылета «МЮ» из АПЛ – 39%. Выше только у «Сандерленда», «Ковентри», «Кристал Пэлас» и «Ипсвича» (Opta)"
   ],
   "daily": {
-    "2026-12-13": [
-      {
-        "short": "Joau Feliks «Chelsi»ga qaytishi mumkin",
-        "link": "https://t.me/premliga_uz/686"
-      },
-      {
-        "short": "APL 15-turidan o'rin olgan 3 uchrashuv natijasi",
-        "link": "https://t.me/premliga_uz/687"
-      },
-      {
-        "short": "Kolvill Xoland va «Siti»ga qarshi bahs haqida",
-        "link": "https://t.me/premliga_uz/688"
-      },
-      {
-        "short": "Soboslai «Lids» bilan durang haqida",
-        "link": "https://t.me/premliga_uz/689"
-      },
-      {
-        "short": "Iraola «Lids» bilan durang sabablarini aytdi",
-        "link": "https://t.me/premliga_uz/690"
-      },
-      {
-        "short": "Xoland mavsumdagi 25-golini urdi",
-        "link": "https://t.me/premliga_uz/691"
-      },
-      {
-        "short": "Xoland APL tarixidagi rekordni o'rnatdi",
-        "link": "https://t.me/premliga_uz/692"
-      },
-      {
-        "short": "Ndiay «Manchester Siti» safida ilk golini urdi",
-        "link": "https://t.me/premliga_uz/693"
-      },
-      {
-        "short": "Gudmundsson «Liverpul» bilan durang haqida",
-        "link": "https://t.me/premliga_uz/694"
-      },
-      {
-        "short": "Starrij «Siti» — «Chelsi» bahsi haqida",
-        "link": "https://t.me/premliga_uz/695"
-      },
-      {
-        "short": "Richards «Siti» — «Chelsi» durangi haqida",
-        "link": "https://t.me/premliga_uz/696"
-      },
-      {
-        "short": "Palmerning «Siti»ga goli VARdan o‘tdi",
-        "link": "https://t.me/premliga_uz/697"
-      },
-      {
-        "short": "«Siti»ning 84-daqiqadagi goli hisoblandi",
-        "link": "https://t.me/premliga_uz/698"
-      },
-      {
-        "short": "«Chelsi» «Siti»ni 15 o‘yindan beri yuta olmayapti",
-        "link": "https://t.me/premliga_uz/699"
-      },
-      {
-        "short": "«Barsa» kuchli beshlik rekordini yangiladi",
-        "link": "https://t.me/premliga_uz/700"
-      },
-      {
-        "short": "Alonso «Siti» bilan 3:3 haqida gapirdi",
-        "link": "https://t.me/premliga_uz/701"
-      },
-      {
-        "short": "Palmer va Rojers hibsni tasvirlashdi",
-        "link": "https://t.me/premliga_uz/702"
-      },
-      {
-        "short": "Mareska «Chelsi» bilan 3:3 haqida gapirdi",
-        "link": "https://t.me/premliga_uz/703"
-      },
-      {
-        "short": "Kantona kimni tepishini aytdi",
-        "link": "https://t.me/premliga_uz/704"
-      },
-      {
-        "short": "Anderson «Chelsi» bilan durang haqida gapirdi",
-        "link": "https://t.me/premliga_uz/705"
-      },
-      {
-        "short": "Azar «Siti» — «Chelsi» o‘yinidagi VARni tanqid qildi",
-        "link": "https://t.me/premliga_uz/706"
-      },
-      {
-        "short": "Laviya «Siti» bilan durang haqida gapirdi",
-        "link": "https://t.me/premliga_uz/707"
-      },
-      {
-        "short": "Kantona Fransiyadagi noroziliklardan faxrlanadi",
-        "link": "https://t.me/premliga_uz/708"
-      },
-      {
-        "short": "Chelsi hisobda oldinda borib 10 ochko yo'qotdi",
-        "link": "https://t.me/premliga_uz/709"
-      },
-      {
-        "short": "Sobiq hakam «Siti» — «Chelsi» gollarini tahlil qildi",
-        "link": "https://t.me/premliga_uz/710"
-      },
-      {
-        "short": "Nevin «Siti» — «Chelsi» durangini tushuntirdi",
-        "link": "https://t.me/premliga_uz/711"
-      },
-      {
-        "short": "Nevill Xolandning xatosidan hayratda qoldi",
-        "link": "https://t.me/premliga_uz/712"
-      },
-      {
-        "short": "Arbeloa «Fulxem» futbolchilarini tanqid qildi",
-        "link": "https://t.me/premliga_uz/713"
-      },
-      {
-        "short": "Arteta Saka haqida yangilikni ma'lum qildi",
-        "link": "https://t.me/premliga_uz/714"
-      },
-      {
-        "short": "Yayssle «Ipsvich» ustidan qozonilgan g‘alabani baholadi",
-        "link": "https://t.me/premliga_uz/715"
-      },
-      {
-        "short": "MYu Vyetnamda PSJ bilan o‘ynaydi",
-        "link": "https://t.me/premliga_uz/716"
-      },
-      {
-        "short": "«Koventri» APLga murojaat qilmoqchi",
-        "link": "https://t.me/premliga_uz/717"
-      },
-      {
-        "short": "APL klublari marokashlik vinger uchun kurashmoqda",
-        "link": "https://t.me/premliga_uz/718"
-      },
-      {
-        "short": "«Liverpul» Virtsga qaram bo‘lib bormoqda",
-        "link": "https://t.me/premliga_uz/719"
-      },
-      {
-        "short": "Kantona o‘ng kuchlarning hokimiyatiga qarshi chiqdi",
-        "link": "https://t.me/premliga_uz/720"
-      },
-      {
-        "short": "Rojers «Siti» – «Chelsi» bahsida eng yaxshi bo‘ldi",
-        "link": "https://t.me/premliga_uz/721"
-      },
-      {
-        "short": "Britaniya hukumati «Siti» ishini tekshirishi mumkin",
-        "link": "https://t.me/premliga_uz/722"
-      },
-      {
-        "short": "Kanchelskis «MYu»ning hozirgi holatini tanqid qildi",
-        "link": "https://t.me/premliga_uz/723"
-      },
-      {
-        "short": "Kantona Ispaniyadagi saylov natijalarini tanqid qildi",
-        "link": "https://t.me/premliga_uz/724"
-      },
-      {
-        "short": "MYu va Milan Raumga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/725"
-      },
-      {
-        "short": "Fernandes-Pardo 7 daqiqada dubl qildi",
-        "link": "https://t.me/premliga_uz/726"
-      },
-      {
-        "short": "Van Deykning 1,5 yillik seriyasi uzildi",
-        "link": "https://t.me/premliga_uz/727"
-      },
-      {
-        "short": "Arsenal Moskerani 40 mln yevroga baholadi",
-        "link": "https://t.me/premliga_uz/728"
-      },
-      {
-        "short": "Barsa Abde transferidan 12 mln olishi mumkin",
-        "link": "https://t.me/premliga_uz/729"
-      },
-      {
-        "short": "Kanchelskis Fergyuson va qora ikra haqida",
-        "link": "https://t.me/premliga_uz/730"
-      },
-      {
-        "short": "Laporta Xoland va Lautaro haqida gapirdi",
-        "link": "https://t.me/premliga_uz/731"
-      },
-      {
-        "short": "«Santos» «Nottingem»ning taklifini rad etdi",
-        "link": "https://t.me/premliga_uz/732"
-      },
-      {
-        "short": "Muxlislar O'Nilning iste'fosini talab qildi",
-        "link": "https://t.me/premliga_uz/733"
-      },
-      {
-        "short": "Pochettino transferlar uchun qoida qo'ydi",
-        "link": "https://t.me/premliga_uz/734"
-      },
-      {
-        "short": "Kantona dunyodagi vaziyat haqida gapirdi",
-        "link": "https://t.me/premliga_uz/735"
-      },
-      {
-        "short": "Kanchelskis Bekxem haqida gapirdi",
-        "link": "https://t.me/premliga_uz/736"
-      },
-      {
-        "short": "Nevill Palmer va Rojersni tanqid qildi",
-        "link": "https://t.me/premliga_uz/737"
-      },
-      {
-        "short": "«Arsenal» «Bornmut»ga 2 ta penalti urdi",
-        "link": "https://t.me/premliga_uz/738"
-      },
-      {
-        "short": "Kanchelskis futboldagi ierarxiya haqida",
-        "link": "https://t.me/premliga_uz/739"
-      },
-      {
-        "short": "Van der Sar 56 yoshida mashg‘ulotlarga qaytdi",
-        "link": "https://t.me/premliga_uz/740"
-      },
-      {
-        "short": "Slot Diasning sotilishini xato deb atadi",
-        "link": "https://t.me/premliga_uz/741"
-      },
-      {
-        "short": "Gleyzerlar «MYu»ni sotishga tayyor",
-        "link": "https://t.me/premliga_uz/742"
-      },
-      {
-        "short": "«Man Siti» apellyatsiyasi eshituvlari boshlanmoqda",
-        "link": "https://t.me/premliga_uz/743"
-      },
-      {
-        "short": "«Arsenal» g‘alabasiz seriyasiga barham berdi",
-        "link": "https://t.me/premliga_uz/744"
-      },
-      {
-        "short": "«Arsenal» 15-turdan so‘ng APLda peshqadam",
-        "link": "https://t.me/premliga_uz/745"
-      },
-      {
-        "short": "Edegor «Arsenal» g‘alabasi haqida",
-        "link": "https://t.me/premliga_uz/746"
-      },
-      {
-        "short": "«Chelsi» Xakobo Ramonni kuzatmoqda",
-        "link": "https://t.me/premliga_uz/748"
-      },
-      {
-        "short": "«Chelsi» qishda hujumchi olmoqchi emas",
-        "link": "https://t.me/premliga_uz/749"
-      },
-      {
-        "short": "«Arsenal» Rojdestvoni peshqadam bo'lib kutadi",
-        "link": "https://t.me/premliga_uz/750"
-      },
-      {
-        "short": "Pirs Morgan Kol Palmerni tanqid qildi",
-        "link": "https://t.me/premliga_uz/751"
-      },
-      {
-        "short": "Arteta APL top-10 murabbiylari safida",
-        "link": "https://t.me/premliga_uz/752"
-      },
-      {
-        "short": "Arteta «Bornmut» bilan o‘yin haqida",
-        "link": "https://t.me/premliga_uz/753"
-      },
-      {
-        "short": "Kanchelskis kiyinish xonasida syomka qilinishiga qarshi",
-        "link": "https://t.me/premliga_uz/754"
-      }
-    ],
     "2026-12-14": [
       {
         "short": "Eberl «Bavariya»ning qishki transferlari haqida gapirdi",
@@ -1509,8 +1268,13 @@
         "short": "MYu Yashari transferi bo‘yicha so‘rov yubordi",
         "link": "https://t.me/premliga_uz/805"
       }
+    ],
+    "2026-12-15": [
+      {
+        "short": "Peres Xolandni olib, Vinisiusni sotmoqchi",
+        "link": "https://t.me/premliga_uz/809"
+      }
     ]
   },
-  "digest_sent": "2026-12-14",
-  "last_error": "2026-12-14 20:26 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-14"
 }
