@@ -303,13 +303,6 @@
       15445
     ],
     "sportsru": [
-      1117459700,
-      1117459730,
-      1117459743,
-      1117459808,
-      1117459827,
-      1117459846,
-      1117459925,
       1117460009,
       1117460024,
       1117460127,
@@ -602,7 +595,14 @@
       1117470348,
       1117470408,
       1117470428,
-      1117470430
+      1117470430,
+      1117470455,
+      1117470468,
+      1117470535,
+      1117470596,
+      1117470665,
+      1117470681,
+      1117470692
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «Manchester Yunayted» va «Milan» Germaniya terma jamoasi himoyachisiga da'vogarlik qilmoqda",
-    "⚡️ Transfer omadsizligidan qahramonlikka: Matias Fernandes-Pardoning taqdirini o‘zgartirishi mumkin bo‘lgan yetti daqiqa",
-    "🛑 O‘tkazib yuborilmagan o‘yinlarsiz bir yarim yil: Virjil van Deykning aqlbovar qilmas seriyasi uzildi",
-    "💰 «Arsenal» Kristian Moskerani 40 mln yevroga baholadi: himoyachi uchun kurash avj olmoqda",
-    "💰 «Barselona» «Arsenal»ning transfer rejalari tufayli 12 mln yevro ishlab olishi mumkin",
-    "🗣 Kanchelskis Fergyuson va qora ikra haqida: «Inglizlar odatda: «Fu, baliq tuxumi, buni qanday yeyish mumkin?», deyishadi, unga esa yoqdi. Men unga bankachalar olib kelardim, endi bu u uchun muqaddas narsa»",
     "🗣 Laporta «Barsa» 2022 yilda Xolandni, yozda esa Lautaroni olmoqchi bo‘lganini aytdi: «Rayola ikkimiz Erling o‘tishini xohlagandik, biroq «Siti»ning moliyasi ustun keldi. Marotta esa Lautaro sotilmasligini bildirdi»",
     "🗣 «Santos» prezidenti nima uchun «Nottingem Forest»ning katta taklifini rad etganini tushuntirdi",
     "😡 «Ipsvich» muxlislari o‘yinning 7-daqiqasidayoq Gari O’Nilning iste'fosini talab qilishdi",
@@ -897,18 +891,58 @@
     "⚖️ «Manchester Yunayted» Osimxenni sotib olishi kerak bo‘lgan uchta sabab va transferdan voz kechish uchun uchta omil",
     "👀 «Bavariya» «Arsenal»dagi shartnoma muammolari fonida Kay Xavertsni sotib olishi mumkin",
     "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
-    "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»"
+    "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»",
+    "🗣 Gari Nevill: ««Man Siti» atrofidagi voqealar klub futbolchilariga ta'sir qilmoqda. Inson hayotidagi mavhumlik unga ta'sir qilmasdan qolmaydi. Bu butun dunyo uchun ulkan voqelik»",
+    "🗣 Pol Merson: «Men «MYu»ni APLda tekinga saqlab qola olaman. Pochettino buni uddalasa, dunyoning eng yaxshisiga aylanadigandek tutmoqda. Kerrik davrida «Pelas»ga emas, «Siti» va «Chelsi»ga mag'lub bo'lishardi»",
+    "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
+    "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
+    "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
+    "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti"
   ],
-  "queue": [],
-  "gemini_next": 1797290147.6717405,
+  "queue": [
+    {
+      "title": "🗣 Pol Merson: «Men «MYu»ni APLda tekinga saqlab qola olaman. Pochettino buni uddalasa, dunyoning eng yaxshisiga aylanadigandek tutmoqda. Kerrik davrida «Pelas»ga emas, «Siti» va «Chelsi»ga mag'lub bo'lishardi»",
+      "short": "Merson «MYu»ni tekinga saqlab qolmoqchi",
+      "body": "«Arsenal»ning sobiq yarimhimoyachisi Pol Merson «Manchester Yunayted»ning APLdagi holati haqida fikr bildirdi. 15 turdan so'ng mankunianliklar 11 ochko bilan turnir jadvalida 19-o'rinni egallab turibdi.\n\nMerson jamoani APLda saqlab qolishga tayyorligini, buni tekinga bajarib, maoshni keyin olishi mumkinligini aytdi. Shuningdek, u Pochettinoni transferlar uchun emas, o'yinlarda g'alaba qozonish uchun taklif qilishganini ta'kidladi.\n\nUning eslashicha, Maykl Kerrik davrida jamoa «Kristal Pelas»ga emas, «Siti» va «Chelsi»ga yutqazgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/046/8/share/b2404a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470468-pol-merson-ya-mogu-soxranit-myu-v-apl-besplatno-pochettino-vedet-sebya.html"
+    },
+    {
+      "title": "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
+      "short": "Jerrard «MYu»ning ligadan chiqib ketishini bashorat qildi",
+      "body": "«Liverpul»ning sobiq yarimhimoyachisi Stiven Jerrard «Manchester Yunayted»ning «Kristal Pelas»dan uchragan mag'lubiyatidan (1:2) so'ng jamoaning APLdan chiqib ketish ehtimoli haqida gapirdi. Hozirda Pochettino shogirdlari 19-o'rinni egallab turibdi.\n\nJerrardning ta'kidlashicha, yangi murabbiy kelgani bilan jamoada hech qanday o'zgarish ko'rinmayapti. Himoyada tartib yo'q, futbolchilar esa maydonda bir-birini ayblamoqda.\n\nUning fikricha, agar yanvarda himoya chizig'i bo'yicha jiddiy choralar ko'rilmasa, «MYu» quyi ligaga tushib ketishi hech gap emas.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/053/5/share/85f500_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470535-dzherrad-ob-myu-oni-mogut-vyletet-esli-ne-usilyat-oboronu-u-nix-net-ko.html"
+    },
+    {
+      "title": "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
+      "short": "Jerrard Slotning «Liverpul» haqidagi gaplariga javob berdi",
+      "body": "«Liverpul»ning sobiq kapitani Stiven Jerrard jamoaning sobiq murabbiyi Arne Slotning birinchi mavsumdagi chempionlikdan so me'yordan ortiq yuqori kutuvlar paydo bo'lgani haqidagi fikrlariga munosabat bildirdi.\n\nJerrardning ta'kidlashicha, «Liverpul»da talablar va marra har doim yuqori bo'lib kelgan. Slot birinchi mavsumida ajoyib ish olib borib chempion bo'lgan bo'lsa-da, ikkinchi mavsumda jamoa o'yini zerikarli va sekin bo'lib qoldi.\n\nJerrard murabbiyni barcha mas'uliyatni o'z zimmasiga olishga va boshqa sabablarni qidirmaslikka chaqirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/059/6/share/b742b5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470596-dzherrad-o-slovax-slota-pro-nerealistichnye-ozhidaniya-v-liverpule-v-e.html"
+    },
+    {
+      "title": "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
+      "short": "Evra «Siti»ning 2012 yilgi chempionligini tunash deb atadi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra 2011/12 yilgi mavsumning so'nggi turida «Kuinz Park Reyndjers»ning «Manchester Siti»ga mag'lub bo'lgan (2:3) uchrashuvini esladi. Ushbu g'alaba evaziga «Siti» to'plar nisbatiga ko'ra «MYu»ni ortda qoldirib, chempion bo'lgan edi.\n\nEvraning so'zlariga ko'ra, «KPR» o'sha o'yinda bor kuchini ishga solmagan, chunki ular allaqachon APLda qolishini bilishgan. O'yin kechroq tugagan va natija ma'lum bo'lgan.\n\nFransiyalik sobiq futbolchi buni ataylab o'yinni topshirish emas, balki vazifa bajarilganini bilgan inson tabiatining bo'shashishi va eng katta «tunash» deb atadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/066/5/share/2e3724_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470665-evra-o-chempionskom-matche-man-siti-v-2012-m-samoe-bolshoe-ograblenie-.html"
+    },
+    {
+      "title": "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti",
+      "short": "«Tottenxem» «Xall»ga mag'lub bo'ldi",
+      "body": "«Tottenxem» Angliya Premyer-ligasi bahsida «Xall»ga 0:2 hisobida imkoniyatni boy berib qo'ydi. Uchrashuv davomida londonliklar to'pga egalik qilish bo'yicha 79 foizlik ustunlikka ega bo'lishsa-da, mag'lubiyatga uchradilar.\n\nShu tariqa, «shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti. Bungacha ular «Arsenal» (1:1) va «Fulxem» (1:1) bilan durang o'ynagan edi.\n\n15 turdan so'ng «Tottenxem» 20 ochko jamg'argan holda turnir jadvalida 12-o'rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/069/2/share/516303_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117470692-tottenxem-ustupil-xallu-v-apl-02-shpory-vladeli-myachom-79-vremeni.html"
+    }
+  ],
+  "gemini_next": 1797295070.6357064,
   "recent_originals": [
-    "«МЮ» интересуется вратарем «Брайтона» Вербрюггеном (Teamtalk)",
-    "Почеттино готов помочь «МЮ» с выбором спортивного директора. Тренер выступает за назначение Митчелла",
-    "Дайо Упамекано заинтересовал клубы из Испании и Англии",
-    "Стартовые составы на матчи «Ливерпуль» — «Лидс» и ещё две встречи АПЛ",
-    "Стали известны составы «Челси» и «Манчестер Сити» на центральный матч тура",
-    "«Ливерпулю» и «Тоттенхэму» интересен де Винтер. «Милан» хочет 40 млн евро за защитника (Nieuwsblad)",
-    "У «Ливерпуля» 1 победа, 2 ничьих и 2 поражения в 5 последних матчах",
     "Почеттино об «МЮ»: «Я не главный тренер, а менеджер, потому что должен всем управлять. Я занимаюсь поиском игроков и трансферами, слежу, чтобы игроки были в форме»",
     "Эрик Кантона: «Обожаю зрелищный футбол. А кто в него играет? «Барселона». Кройфф не звал меня туда, я играл за «МЮ», в таком клубе либо играешь до конца карьеры, либо ты глуп и уходишь»",
     "«Челси» сохраняет возможность возвращения Жоау Феликса",
@@ -1051,7 +1085,14 @@
     "«Интер» хочет продать Стоунза в январе и предложил защитника английским клубам. «Нерадзурри» подписали Джона летом",
     "Маурисио Почеттино: «Иногда мы планируем по две тренировки в день, но не собираемся делать ничего экстремального. Две полноценные недели тренировок пойдут «МЮ» на пользу»",
     "«ПСЖ» включил Нусу из «Лейпцига» в шорт-лист. Вингера, интересующего «Арсенал» и «Челси», оценивают в 85 млн евро (L’Équipe)",
-    "Вероятность вылета «МЮ» из АПЛ – 39%. Выше только у «Сандерленда», «Ковентри», «Кристал Пэлас» и «Ипсвича» (Opta)"
+    "Вероятность вылета «МЮ» из АПЛ – 39%. Выше только у «Сандерленда», «Ковентри», «Кристал Пэлас» и «Ипсвича» (Opta)",
+    "Гари Невилл: «Происходящее вокруг «Ман Сити» сказывается на игроках клуба. Неопределенность в жизни человека неизбежно на него влияет. Это огромная история для всего мира»",
+    "Пол Мерсон: «Я могу сохранить «МЮ» в АПЛ бесплатно. Почеттино ведет себя так, будто станет лучшим в мире, если справится. При Кэррике проигрывали «Сити» и «Челси», а не «Пэлас»",
+    "Джеррард об «МЮ»: «Они могут вылететь, если не усилят оборону. Вижу ошибки как у школьников, токсичное поведение. С Почеттино нет изменений»",
+    "Джеррард о словах Слота про нереалистичные ожидания в «Ливерпуле»: «В этом клубе планка всегда высока. В 1-й год он был великолепен, во 2-й команда выглядела ужасно – скучная, медленная игра»",
+    "Эвра о чемпионском матче «Ман Сити» в 2012-м: «Самое большое ограбление. «КПР» узнали, что не вылетят, и не играли в полную силу, расслабились. Это человеческая природа»",
+    "Ван дер Сар тренируется с клубом 3-й лиги Нидерландов, чтобы подготовиться к прощальному матчу Тевеса.  Так же экс-вратарь делал перед матчем легенд «МЮ»",
+    "«Тоттенхэм» уступил «Халлу» 0:2, владея мячом 79% времени матча. «Шпоры» не побеждают в 3 играх АПЛ подряд"
   ],
   "daily": {
     "2026-12-14": [
@@ -1256,9 +1297,12 @@
       {
         "short": "Pochettino MYu mashg'ulotlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/813"
+      },
+      {
+        "short": "Nevill «Siti»dagi vaziyat futbolchilarga ta'sirida",
+        "link": "https://t.me/premliga_uz/814"
       }
     ]
   },
-  "digest_sent": "2026-12-14",
-  "last_error": "2026-12-14 22:15 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-14"
 }
