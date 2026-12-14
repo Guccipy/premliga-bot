@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
-      "short": "Jerrard Slotning «Liverpul» haqidagi gaplariga javob berdi",
-      "body": "«Liverpul»ning sobiq kapitani Stiven Jerrard jamoaning sobiq murabbiyi Arne Slotning birinchi mavsumdagi chempionlikdan so me'yordan ortiq yuqori kutuvlar paydo bo'lgani haqidagi fikrlariga munosabat bildirdi.\n\nJerrardning ta'kidlashicha, «Liverpul»da talablar va marra har doim yuqori bo'lib kelgan. Slot birinchi mavsumida ajoyib ish olib borib chempion bo'lgan bo'lsa-da, ikkinchi mavsumda jamoa o'yini zerikarli va sekin bo'lib qoldi.\n\nJerrard murabbiyni barcha mas'uliyatni o'z zimmasiga olishga va boshqa sabablarni qidirmaslikka chaqirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/059/6/share/b742b5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117470596-dzherrad-o-slovax-slota-pro-nerealistichnye-ozhidaniya-v-liverpule-v-e.html"
-    },
-    {
       "title": "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
       "short": "Evra «Siti»ning 2012 yilgi chempionligini tunash deb atadi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra 2011/12 yilgi mavsumning so'nggi turida «Kuinz Park Reyndjers»ning «Manchester Siti»ga mag'lub bo'lgan (2:3) uchrashuvini esladi. Ushbu g'alaba evaziga «Siti» to'plar nisbatiga ko'ra «MYu»ni ortda qoldirib, chempion bo'lgan edi.\n\nEvraning so'zlariga ko'ra, «KPR» o'sha o'yinda bor kuchini ishga solmagan, chunki ular allaqachon APLda qolishini bilishgan. O'yin kechroq tugagan va natija ma'lum bo'lgan.\n\nFransiyalik sobiq futbolchi buni ataylab o'yinni topshirish emas, balki vazifa bajarilganini bilgan inson tabiatining bo'shashishi va eng katta «tunash» deb atadi.",
@@ -1293,6 +1285,10 @@
       {
         "short": "Jerrard «MYu»ning ligadan chiqib ketishini bashorat…",
         "link": "https://t.me/premliga_uz/816"
+      },
+      {
+        "short": "Jerrard Slotning «Liverpul» haqidagi gaplariga javob…",
+        "link": "https://t.me/premliga_uz/817"
       }
     ]
   },
