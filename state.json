@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pol Merson: «Men «MYu»ni APLda tekinga saqlab qola olaman. Pochettino buni uddalasa, dunyoning eng yaxshisiga aylanadigandek tutmoqda. Kerrik davrida «Pelas»ga emas, «Siti» va «Chelsi»ga mag'lub bo'lishardi»",
-      "short": "Merson «MYu»ni tekinga saqlab qolmoqchi",
-      "body": "«Arsenal»ning sobiq yarimhimoyachisi Pol Merson «Manchester Yunayted»ning APLdagi holati haqida fikr bildirdi. 15 turdan so'ng mankunianliklar 11 ochko bilan turnir jadvalida 19-o'rinni egallab turibdi.\n\nMerson jamoani APLda saqlab qolishga tayyorligini, buni tekinga bajarib, maoshni keyin olishi mumkinligini aytdi. Shuningdek, u Pochettinoni transferlar uchun emas, o'yinlarda g'alaba qozonish uchun taklif qilishganini ta'kidladi.\n\nUning eslashicha, Maykl Kerrik davrida jamoa «Kristal Pelas»ga emas, «Siti» va «Chelsi»ga yutqazgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/046/8/share/b2404a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117470468-pol-merson-ya-mogu-soxranit-myu-v-apl-besplatno-pochettino-vedet-sebya.html"
-    },
-    {
       "title": "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
       "short": "Jerrard «MYu»ning ligadan chiqib ketishini bashorat qildi",
       "body": "«Liverpul»ning sobiq yarimhimoyachisi Stiven Jerrard «Manchester Yunayted»ning «Kristal Pelas»dan uchragan mag'lubiyatidan (1:2) so'ng jamoaning APLdan chiqib ketish ehtimoli haqida gapirdi. Hozirda Pochettino shogirdlari 19-o'rinni egallab turibdi.\n\nJerrardning ta'kidlashicha, yangi murabbiy kelgani bilan jamoada hech qanday o'zgarish ko'rinmayapti. Himoyada tartib yo'q, futbolchilar esa maydonda bir-birini ayblamoqda.\n\nUning fikricha, agar yanvarda himoya chizig'i bo'yicha jiddiy choralar ko'rilmasa, «MYu» quyi ligaga tushib ketishi hech gap emas.",
@@ -1301,6 +1293,10 @@
       {
         "short": "Nevill «Siti»dagi vaziyat futbolchilarga ta'sirida",
         "link": "https://t.me/premliga_uz/814"
+      },
+      {
+        "short": "Merson «MYu»ni tekinga saqlab qolmoqchi",
+        "link": "https://t.me/premliga_uz/815"
       }
     ]
   },
