@@ -1,15 +1,6 @@
 {
   "seen": {
     "britball": [
-      15074,
-      15075,
-      15076,
-      15077,
-      15079,
-      15080,
-      15081,
-      15083,
-      15084,
       15085,
       15086,
       15087,
@@ -300,10 +291,18 @@
       15378,
       15365,
       15375,
-      15366
+      15366,
+      15383,
+      15384,
+      15390,
+      15385,
+      15386,
+      15387,
+      15388,
+      15389,
+      15391
     ],
     "sportsru": [
-      1117459433,
       1117459438,
       1117459442,
       1117459447,
@@ -602,7 +601,8 @@
       1117469434,
       1117469440,
       1117469471,
-      1117469476
+      1117469476,
+      1117469745
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👮‍♂️ Palmer va Rojers «Siti» darvozasiga urilgan golni nishonlashda hibsga olinganlarni tasvirlashdi. Avvalroq politsiya «Chelsi» futbolchilarini 12 nafar ayol bilan birga mehmonxonadan chiqarib yuborgandi",
-    "🗣 Mareska «Chelsi» bilan 3:3 haqida: «Barcha mayda tafsilotlar «Siti»ga qarshi ishlamoqda. G‘alaba uchun yetarlicha ish qildik, biroq oldini olishimiz shart bo‘lgan gollarni o‘tkazib yubordik»",
-    "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
-    "🗣 Anderson «Chelsi» bilan 3:3 haqida: «Barcha bahsli qarorlar «Siti»ning foydasiga bo‘lmayotgandek, ammo nolimoqchi emasman. Biz xafamiz, vaziyat o‘zgarishi kerak»",
-    "🗣 Eden Azar «Manchester Siti» — «Chelsi» o‘yinidan so‘ng VARni keskin tanqid qildi",
     "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»",
     "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»",
     "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da",
@@ -897,18 +892,49 @@
     "📉 24 ta zarba va navbatdagi mag‘lubiyat: «Manchester Yunayted» «Kristal Pelas»ga imkoniyatni boy berdi",
     "🗣 «Liverpul» Lyuis Xollning agenti bilan muzokara o‘tkazdi: transfer 80 mln funtdan qimmatroqqa tushishi mumkin",
     "👀 «Barselona» va «Atletiko» Aleksis Mak Allisterning «Liverpul»dagi vaziyatini kuzatmoqda",
-    "🎯 21 ta o‘yinda 19 ta samarali harakat: «Tottenxem» Antonio Nusani nishonga oldi"
+    "🎯 21 ta o‘yinda 19 ta samarali harakat: «Tottenxem» Antonio Nusani nishonga oldi",
+    "🗣 Din Xenderson «Manchester Yunayted» ustidan qozonilgan g‘alabadan so‘ng: «Bizda barcha davrlarning eng yaxshi hujumchisi bor»",
+    "🗣 Joze Mourinyu Tyago Pitarchni qo‘yib yubormaslik sababini tushuntirib, «Arsenal» futbolchisini misol keltirdi",
+    "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
+    "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
+    "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya"
   ],
-  "queue": [],
-  "gemini_next": 1797231099.2176347,
+  "queue": [
+    {
+      "title": "🗣 Joze Mourinyu Tyago Pitarchni qo‘yib yubormaslik sababini tushuntirib, «Arsenal» futbolchisini misol keltirdi",
+      "short": "Mourinyu Pitarch va Douman haqida gapirdi",
+      "body": "«Real» bosh murabbiyi Joze Mourinyu «Osasuna» ustidan qozonilgan g‘alabadan (5:0) so‘ng Tyago Pitarchning ijaraga ketishi imkonsizligini ta'kidladi va «Arsenal»ning iqtidorli yosh o‘yinchisi Maks Doumanga bo‘lgan munosabatini misol qilib keltirdi.\n\nMourinyuning ta'kidlashicha, «Arsenal» Doumanni ko‘proq o‘yin amaliyoti olishi uchun ijaraga berish haqida o‘ylamayapti. Portugaliyalik mutaxassis Pitarchga ham sabrli bo‘lishni va jamoada qolishni maslahat berdi.\n\nShuningdek, murabbiy o‘tgan yozda «Manchester Siti»dan erkin agent sifatida kelgan va Ispaniya chempionatidagi ilk golini urgan Bernardo Silvaning kamtarinligi hamda jamoaga qo‘shayotgan hissasini yuqori baholadi.",
+      "image": "https://britball.net/_nw/153/64812901.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zhoze_mourinju_privjol_v_primer_igroka_arsenala_objasnjaja_nezhelanie_otpuskat_tjago_pitarcha/2026-12-14-15386"
+    },
+    {
+      "title": "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
+      "short": "«MYu»ning APLdan chiqib ketish ehtimoli oshdi",
+      "body": "Opta superkompyuterining yangilangan prognoziga ko‘ra, «Kristal Pelas»ga uchralgan mag‘lubiyatdan (1:2) so‘ng «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli 38,35 foizga yetdi.\n\n15 turdan so‘ng mankunianliklar 11 ochko bilan musobaqa jadvalida 19-o‘rinni egallab turibdi. Opta prognoziga ko‘ra, «MYu» mavsumni taxminan 39 ochko bilan yakunlaydi — bu klub tarixidagi eng yomon ko‘rsatkich bo‘lishi mumkin.\n\nShunga qaramay, jamoa qutqaruvchi 17-o‘rindan bor-yo‘g‘i 2 ochko ortda qolmoqda. Pochettino shogirdlarini oldinda yetakchi «Arsenal»ga qarshi mushkul uchrashuv kutib turibdi.",
+      "image": "https://britball.net/_nw/153/45706605.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/verojatnost_vyleta_manchester_junajted_iz_premer_ligi_dostigla_rekordnogo_urovnja/2026-12-14-15388"
+    },
+    {
+      "title": "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
+      "short": "APLning so‘nggi transfer xabarlari",
+      "body": "«Manchester Yunayted» hujumni kuchaytirish uchun «Al-Hilol» forvardi Olli Uotkins nomzodini ko‘rib chiqmoqda. Shuningdek, klub jarohatdan qaytgan Benyamin Sheshkoni ijaraga berishi mumkin — sloveniyalik hujumchiga «Yuventus» qiziqmoqda.\n\nPSJ «Chelsi» vingeri Estevao Vilyan uchun 60 million yevro taklif qilishga tayyorlanmoqda. Uning xizmatlariga «MYu», «Tottenxem», «Barselona» va «Bavariya» ham da'vogarlik qilmoqda.\n\n«Liverpul» esa «Barselona»dan ijaraga olingan Ronald Arauxoni sotib olmoqchi, biroq urugvaylik himoyachi boshqa top-klublar qiziqishi fonida qaror qabul qilishga shoshilmayapti.",
+      "image": "https://britball.net/_nw/153/30704920.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/uotkins_dlja_manchester_junajted_ehstevao_za_60_mln_evro_i_budushhee_sheshko_transfernyj_dajdzhest_apl/2026-12-14-15389"
+    },
+    {
+      "title": "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
+      "short": "«Man Siti» — «Bredford» o‘yini prevyusi",
+      "body": "Seshanba kuni «Manchester Siti» Liga kubogi doirasida «Bredford»ni qabul qiladi. Enso Mareska ushbu bahsda yetakchi futbolchilarga dam berib, zaxira o‘yinchilariga imkoniyat taqdim etishi kutilmoqda.\n\n«Shaharliklar» yarimhimoyachisi Mateo Kovachich tovonidan olgan jarohati sababli uchrashuvni o‘tkazib yuboradi. Fil Foden va Rayan Sherki kabi o‘yinchilar esa asosiy tarkibda maydonga tushib, murabbiy ishonchini qozonishga harakat qilishadi.\n\nUchrashuv Toshkent vaqti bilan 01:00 da (ertasi kuni) start oladi. Mutaxassislar ushbu bellashuvda «Manchester Siti»ning 4:2 hisobidagi g‘alabasini taxmin qilishmoqda.",
+      "image": "https://britball.net/_nw/153/94363973.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_siti_brehdford_prevju_kadrovaja_situacija_prognoz_i_gde_smotret_match/2026-12-14-15391"
+    }
+  ],
+  "gemini_next": 1797233911.6816714,
   "recent_originals": [
-    "«Лидс» понёс серьёзные потери перед матчем с «Ливерпулем»",
-    "Артета о 2:4 с «Реалом»: «Игра могла сложиться совсем иначе, многое пошло не так. Замена Консы – мое решение, но он исключительно проявляет себя в «Арсенале»",
-    "Алонсо о реакции на вечеринку Палмера и Роджерса с 12 женщинами: «Это не публичная тема. Мы поговорили, но содержание разговора останется между нами»",
-    "Ираола о «Ливерпуле»: «После любого поражения хочется быстро реабилитироваться. Мне понравился настрой в матче с «Порту». Учитывая форму «Лидса», игра будет тяжелой»",
-    "Аренда, половина зарплаты и 60 млн евро: три условия «Арсенала» для трансфера Винисиуса Жуниора",
-    "Дэн Берн продлил контракт с «Ньюкаслом», ещё два футболиста близки к соглашению",
-    "Артета об обороне «Арсенала»: «Этого «монстра» мы создали сами, теперь это стандарт. Хочется выигрывать каждый матч, если начнем оправдываться, не удержим преимущество»",
     "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»",
     "Почеттино о Бруну: «Это бесценно – иметь такого игрока. Он всегда хочет играть, тренироваться и никогда не отдыхает. Хороший капитан и настоящий профессионал»",
     "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией",
@@ -1051,7 +1077,14 @@
     "24 удара и очередное поражение: «Манчестер Юнайтед» уступил «Кристал Пэлас»",
     "«Ливерпуль» провёл переговоры с агентом Льюиса Холла: трансфер может обойтись дороже 80 млн фунтов",
     "«Барселона» и «Атлетико» следят за ситуацией Алексиса Мак Аллистера в «Ливерпуле»",
-    "19 результативных действий в 21 матче: «Тоттенхэм» нацелился на Антонио Нусу"
+    "19 результативных действий в 21 матче: «Тоттенхэм» нацелился на Антонио Нусу",
+    "Дин Хендерсон после победы над «Манчестер Юнайтед»: «У нас лучший нападающий всех времён»",
+    "Жозе Моуринью привёл в пример игрока «Арсенала», объясняя нежелание отпускать Тьяго Питарча",
+    "Брайан Мбемо раскритиковал менталитет игроков «Манчестер Юнайтед»",
+    "Вероятность вылета «Манчестер Юнайтед» из Премьер-лиги достигла рекордного уровня",
+    "Уоткинс для «Манчестер Юнайтед», Эстевао за 60 млн евро и будущее Шешко: трансферный дайджест АПЛ",
+    "«Манчестер Сити» – «Брэдфорд»: превью, кадровая ситуация, прогноз и где смотреть матч",
+    "Почеттино о том, почему не заменил Хевена перед пропущенным голом: «Сказали, что сотрясения нет и он может играть дальше. В таких ситуациях ответственность на враче»"
   ],
   "daily": {
     "2026-12-13": [
@@ -1436,6 +1469,10 @@
       {
         "short": "«Tottenxem» Antonio Nusani nishonga oldi",
         "link": "https://t.me/premliga_uz/786"
+      },
+      {
+        "short": "Din Xenderson Mateta haqida gapirdi",
+        "link": "https://t.me/premliga_uz/787"
       }
     ]
   },
