@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
-      "short": "Jerrard «MYu»ning ligadan chiqib ketishini bashorat qildi",
-      "body": "«Liverpul»ning sobiq yarimhimoyachisi Stiven Jerrard «Manchester Yunayted»ning «Kristal Pelas»dan uchragan mag'lubiyatidan (1:2) so'ng jamoaning APLdan chiqib ketish ehtimoli haqida gapirdi. Hozirda Pochettino shogirdlari 19-o'rinni egallab turibdi.\n\nJerrardning ta'kidlashicha, yangi murabbiy kelgani bilan jamoada hech qanday o'zgarish ko'rinmayapti. Himoyada tartib yo'q, futbolchilar esa maydonda bir-birini ayblamoqda.\n\nUning fikricha, agar yanvarda himoya chizig'i bo'yicha jiddiy choralar ko'rilmasa, «MYu» quyi ligaga tushib ketishi hech gap emas.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/053/5/share/85f500_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117470535-dzherrad-ob-myu-oni-mogut-vyletet-esli-ne-usilyat-oboronu-u-nix-net-ko.html"
-    },
-    {
       "title": "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
       "short": "Jerrard Slotning «Liverpul» haqidagi gaplariga javob berdi",
       "body": "«Liverpul»ning sobiq kapitani Stiven Jerrard jamoaning sobiq murabbiyi Arne Slotning birinchi mavsumdagi chempionlikdan so me'yordan ortiq yuqori kutuvlar paydo bo'lgani haqidagi fikrlariga munosabat bildirdi.\n\nJerrardning ta'kidlashicha, «Liverpul»da talablar va marra har doim yuqori bo'lib kelgan. Slot birinchi mavsumida ajoyib ish olib borib chempion bo'lgan bo'lsa-da, ikkinchi mavsumda jamoa o'yini zerikarli va sekin bo'lib qoldi.\n\nJerrard murabbiyni barcha mas'uliyatni o'z zimmasiga olishga va boshqa sabablarni qidirmaslikka chaqirdi.",
@@ -1297,6 +1289,10 @@
       {
         "short": "Merson «MYu»ni tekinga saqlab qolmoqchi",
         "link": "https://t.me/premliga_uz/815"
+      },
+      {
+        "short": "Jerrard «MYu»ning ligadan chiqib ketishini bashorat…",
+        "link": "https://t.me/premliga_uz/816"
       }
     ]
   },
