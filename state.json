@@ -303,7 +303,6 @@
       15424
     ],
     "sportsru": [
-      1117459447,
       1117459458,
       1117459470,
       1117459472,
@@ -602,7 +601,8 @@
       1117469476,
       1117469745,
       1117469836,
-      1117469992
+      1117469992,
+      1117470150
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi"
   ],
   "queue": [],
-  "gemini_next": 1797275741.2268505,
+  "gemini_next": 1797279701.4693213,
   "recent_originals": [
     "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
     "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»",
@@ -1512,5 +1512,5 @@
     ]
   },
   "digest_sent": "2026-12-14",
-  "last_error": "2026-12-14 18:15 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-14 19:21 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
