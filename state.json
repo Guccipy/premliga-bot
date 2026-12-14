@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15086,
-      15087,
-      15088,
-      15089,
       15091,
       15093,
       15096,
@@ -300,7 +296,11 @@
       15388,
       15389,
       15391,
-      15392
+      15392,
+      15393,
+      15394,
+      15395,
+      15396
     ],
     "sportsru": [
       1117459442,
@@ -900,7 +900,7 @@
     "🚗 Xenderson o‘tgan mavsumda APL o‘yiniga ketayotib tezlikni oshirgani uchun 440 funt jarimaga tortildi"
   ],
   "queue": [],
-  "gemini_next": 1797243637.968185,
+  "gemini_next": 1797244947.4825306,
   "recent_originals": [
     "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией",
     "Премьер Великобритании Бернем опубликовал данные о 54 встречах с владельцами «Сити», когда был мэром Манчестера. Энди ранее заявлял об одной",
@@ -1467,5 +1467,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-13"
+  "digest_sent": "2026-12-13",
+  "last_error": "2026-12-14 10:32 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
