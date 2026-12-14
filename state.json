@@ -1,17 +1,6 @@
 {
   "seen": {
     "britball": [
-      15091,
-      15093,
-      15096,
-      15097,
-      15098,
-      15099,
-      15100,
-      15101,
-      15102,
-      15090,
-      15103,
       15092,
       15104,
       15105,
@@ -300,7 +289,18 @@
       15393,
       15394,
       15395,
-      15396
+      15396,
+      15382,
+      15397,
+      15398,
+      15399,
+      15400,
+      15401,
+      15402,
+      15403,
+      15404,
+      15405,
+      15406
     ],
     "sportsru": [
       1117459442,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da",
-    "🧐 Ofsayd va ehtimoliy fol: APL sobiq hakami «Manchester Siti» — «Chelsi» bahsidagi 2 ta bahsli golni tahlil qildi",
-    "🗣 Pet Nevin nima uchun «Chelsi»ning «Manchester Siti» bilan durangi qonuniy natija bo‘lganini tushuntirdi",
-    "😲 Gari Nevill «Chelsi» bilan o‘yinda Erling Xolandning xatosidan so‘ng o‘z ko‘zlariga ishona olmadi",
-    "🗣 O‘yinni dastlabki 15 daqiqada boy berdik: Alvaro Arbeloa «Fulxem» futbolchilarini tanqid qildi",
-    "🗣 Mikel Arteta Bukayo Saka haqida kutilgan yangilikni ma'lum qildi",
-    "🗣 «Nyukasl» «Sanderlend»dan uchralgan mag‘lubiyat uchun reabilitatsiya bo‘ldi: Mattias Yayssle g‘alabani baholadi",
     "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi",
     "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda",
     "🎯 APLning yetti klubi iqtidorli marokashlik vinger uchun kurashga qo‘shildi",
@@ -897,19 +890,67 @@
     "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
     "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
     "🗣 Xabi Alonso «Chelsi»ning o‘sishidan mamnun, ammo jamoani sur'atni pasaytirmaslikka chaqirdi",
-    "🚗 Xenderson o‘tgan mavsumda APL o‘yiniga ketayotib tezlikni oshirgani uchun 440 funt jarimaga tortildi"
+    "🚗 Xenderson o‘tgan mavsumda APL o‘yiniga ketayotib tezlikni oshirgani uchun 440 funt jarimaga tortildi",
+    "👀 Unai Emeri «Tottenxem» asosiy tarkibidagi o‘rnini yo‘qotgan Konor Gallaxerni o‘ziga og‘dirib olmoqchi",
+    "🗣 Bizning davrimizda bunday bo‘lmasdi: Rey Parlor Kay Xavertsning qaroridan hayratda",
+    "📉 Faqat to‘rtta klub ligada jon saqlab qolgan: «Manchester Yunayted» ayanchli tarixni takrorlash xavfi ostida",
+    "👀 Brunu Fernandeshning Joshua Zirkzee xatosiga reaksiyasi «MYu» tarkibni tozalashni kimdan boshlashi kerakligini ko‘rsatdi",
+    "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
+    "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
+    "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi"
   ],
-  "queue": [],
-  "gemini_next": 1797244947.4825306,
+  "queue": [
+    {
+      "title": "🗣 Bizning davrimizda bunday bo‘lmasdi: Rey Parlor Kay Xavertsning qaroridan hayratda",
+      "short": "Parlor Xavertsning penaltini berganiga hayron",
+      "body": "«Arsenal» afsonasi Rey Parlor «Bornmut»ga qarshi o‘yinda (4:1) Kay Xavertsning ikkinchi penaltini Martin Edegorga tepishga berganini tushunmadi.\n\nXaverts birinchi bo‘limda penaltini aniq amalga oshirib hisobni ochgan, biroq 52-daqiqada belgilangan navbatdagi 11 metrlik zarbani sardor Edegorga topshirgandi. Natijada Edegor ham gol urib jamoaga ishonchli g‘alaba keltirdi.\n\n«Bu ajoyib penalti bo‘ldi, ammo Edegor tepganida kulgim qistadi. Rayt yoki Anrining oldiga borib penalti so‘rasam, menga «imkonsiz» deyishardi. Bizning davrda bunaqasi bo‘lmasdi, Xavertsning nega tepmaganiga hayronman», — dedi Parlor.",
+      "image": "https://britball.net/_nw/154/72282496.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/v_nashe_vremja_takogo_by_ne_proizoshlo_rehj_parlor_udivljon_postupkom_kaja_khaverca/2026-12-14-15400"
+    },
+    {
+      "title": "📉 Faqat to‘rtta klub ligada jon saqlab qolgan: «Manchester Yunayted» ayanchli tarixni takrorlash xavfi ostida",
+      "short": "MYu Rojdestvoda oxirgi o‘ringa tushishi mumkin",
+      "body": "«Manchester Yunayted» Rojdestvoni APLning eng yomon jamoasi sifatida kutib olishi mumkin. «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mankunianliklar navbatdagi omadsizlik ortidan so‘nggi pog‘onaga tushib ketish xavfi ostida qoldi.\n\nMaurisio Pochettino shogirdlari 19-o‘rinda borib, «Kristal Pelas»ni faqat to‘plar nisbatiga ko‘ra ortda qoldirmoqda. Keyingi turda «MYu» amaldagi chempion va peshqadam «Arsenal»ga qarshi bahs olib boradi.\n\nAPL rasmiy sayti ma'lumotiga ko‘ra, liga tarixida faqat to‘rtta jamoa 25 dekabrda so‘nggi o‘rinda bo‘la turib elitada jon saqlab qolishni uddalagan.",
+      "image": "https://britball.net/_nw/154/54713799.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tolko_chetyre_kluba_spasalis_ot_vyleta_manchester_junajted_riskuet_povtorit_pechalnuju_istoriju/2026-12-14-15401"
+    },
+    {
+      "title": "👀 Brunu Fernandeshning Joshua Zirkzee xatosiga reaksiyasi «MYu» tarkibni tozalashni kimdan boshlashi kerakligini ko‘rsatdi",
+      "short": "MYu tozalashni Zirkzeedan boshlashi kerak",
+      "body": "«MYu» sardori Brunu Fernandesh «Kristal Pelas»ga qarshi o‘yinda (1:2) Joshua Zirkzee qulay vaziyatni qo‘ldan chiqargach, g‘azabini yashirib o‘tirmadi. Manchester Evening News nashrining yozishicha, Pochettino tarkibni yangilashni aynan niderlandiyalik forvardni sotishdan boshlashi lozim.\n\n10-daqiqada Fernandesh Zirkzeeni darvozabon bilan birga-bir chiqargan, biroq forvard to‘pni noaniq qabul qilib tribunaga tepgandi. Brunu esa norozi holda o‘girilib ketgan. Pochettino tanaffusdayoq uning o‘rniga Reshfordni tushirdi.\n\nNashr ta'kidlashicha, klassik markaziy hujumchi fazilatlariga ega bo‘lmagan Zirkzee APL darajasiga to‘g‘ri kelmayapti.",
+      "image": "https://britball.net/_nw/154/70154523.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/reakcija_brunu_fernandesha_na_promakh_dzhoshua_zirkze_pokazala_s_kogo_manchester_junajted_dolzhen_nachat_chistku_sostava/2026-12-14-15402"
+    },
+    {
+      "title": "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
+      "short": "Kelvert-Lyuin «Liverpul»ni yutishi mumkin edi",
+      "body": "Alli Makkoyst va Jeff Stelling «Lids» forvardi Dominik Kelvert-Lyuin «Enfild»da «Liverpul» ustidan g‘alaba keltirishi mumkin bo‘lganini ta'kidlashdi. Bahs 0:0 hisobidagi durang bilan yakunlangan.\n\n71-daqiqada Jeyden Boglning o‘ng qanotdan uzatmasidan so‘ng yolg‘iz qolgan Kelvert-Lyuin bosh bilan noaniq zarba berdi. talkSPORT efirida Stelling «Liverpul» yutqazib qo‘yishi mumkin bo‘lganini aytdi.\n\nMakkoyst ham unga qo‘shildi: «U haqlisan. Bogl ajoyib uzatma bergandi, Kelvert-Lyuin gol urishi kerak edi. Biroq bu sodir bo‘lmadi». Bu forvardning «Enfild»da gol urolmagan ketma-ket 8-o‘yini bo‘ldi.",
+      "image": "https://britball.net/_nw/154/47521301.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dominik_kalvert_ljuin_mog_ostavit_liverpul_bez_ochkov_ehksperty_ocenili_upushhennyj_moment/2026-12-14-15403"
+    },
+    {
+      "title": "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
+      "short": "Runi «Forest» golidagi VAR qaroriga qarshi",
+      "body": "«MYu» va Angliya terma jamoasi sobiq forvardi Ueyn Runi «Nottingem Forest»ning «Sanderlend» bilan bahsda (2:2) urgan ikkinchi golini inobatga olgan VAR qaroriga e'tiroz bildirdi. Ekspertning fikricha, ofsaydda turgan Daniel Munyos mezbonlar darvozaboni Robin Rufsga xalaqit qilgan.\n\nIkkinchi bo‘lim boshida Munyos to‘pga o‘ynamoqchi bo‘lib, so‘ng uni o‘tkazib yuborgan va Ndoysh vaziyatni davom ettirib Liam Delapga assist bergan. VAR golni hisobga oldi.\n\nBBC Match of the Day dasturida Runi shunday dedi: «Darvozabon Munyos zarba beradi deb o‘ylab joy tanladi, keyin zarba bo‘lmasligini tushunib harakat qildi. Menimcha, Munyos o‘yinga ta'sir ko‘rsatdi va ofsayd qayd etilishi kerak edi».",
+      "image": "https://britball.net/_nw/154/83311295.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/uehjn_runi_ne_soglasilsja_s_resheniem_var_posle_spornogo_gola_nottingem_forest/2026-12-14-15405"
+    },
+    {
+      "title": "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi",
+      "short": "«Milan» Xatchinson transfer narxini tushirmoqchi",
+      "body": "«Milan» «Nottingem Forest»dan Omari Xatchinsonni to‘liq sotib olish bitimiga ekvadorlik himoyachi Pervis Estupinyanni kiritish imkoniyatini ko‘rib chiqmoqda. Ingliz vingeri Ruben Amorim jamoasining muhim o‘yinchisiga aylandi, ammo uning to‘liq transferi juda qimmatga tushishi mumkin.\n\nIjaradagi sotib olish bandi 50 mln yevroni tashkil etadi. Calciomercato xabariga ko‘ra, «Milan» egasi Jerri Kardinale bu mablag‘ni to‘lashga tayyor emas.\n\nIjarani uzaytirish «Forest»ga to‘g‘ri kelmasligi mumkin, shuning uchun italyanlar rejalariga kirmayotgan Estupinyanni taklif qilish niyatida. Biroq 28 yoshli himoyachining himoyadagi intizomi transferga to‘siq bo‘lishi mumkin.",
+      "image": "https://britball.net/_nw/154/35083137.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/milan_pridumal_kak_snizit_stoimost_transfera_omari_khatchinsona/2026-12-14-15406"
+    }
+  ],
+  "gemini_next": 1797250004.211836,
   "recent_originals": [
-    "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией",
-    "Премьер Великобритании Бернем опубликовал данные о 54 встречах с владельцами «Сити», когда был мэром Манчестера. Энди ранее заявлял об одной",
-    "Премьер Великобритании попросил людей читать не только заголовок про 54 встречи с владельцами «Сити». Морган ответил Бернему: «Говорите правду – сделаем выводы, вы вводили всех в заблуждение»",
-    "Кантона считает, что ЧМ-2010 выиграла Каталония, а не Испания: «Та команда была «Барселоной», пропитанной философией Кройффа»",
-    "«Ливерпуль» примет «Лидс» в 15-м туре АПЛ. Начало матча – в 18:00",
-    "«Манчестер Сити» сыграет с «Челси» в 15-м туре АПЛ. Начало матча – в 20:30",
-    "«Валенсия» хочет расторгнуть аренду Эллиотта. У Харви нет голевых действий в 6 матчах Ла Лиги (Маттео Моретто)",
-    "«Ювентус» следит за Делапом и Шешко, но может не подписать форварда в январе из-за прогресса Эхатора (GdS)",
     "Жереми Жаке: «Ливерпуль» продолжает верить в борьбу за титул АПЛ»",
     "Джарелл Куанса может обойтись «Ливерпулю» в €60 миллионов",
     "Энцо Фернандес рассказал, как Энцо Мареска изменил его игру в «Челси»",
@@ -1051,7 +1092,15 @@
     "«Манчестер Сити» – «Брэдфорд»: превью, кадровая ситуация, прогноз и где смотреть матч",
     "Почеттино о том, почему не заменил Хевена перед пропущенным голом: «Сказали, что сотрясения нет и он может играть дальше. В таких ситуациях ответственность на враче»",
     "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты",
-    "Хендерсона оштрафовали на 440 фунтов за превышение скорости по дороге на матч АПЛ в прошлом сезоне"
+    "Хендерсона оштрафовали на 440 фунтов за превышение скорости по дороге на матч АПЛ в прошлом сезоне",
+    "Унаи Эмери хочет переманить Конора Галлахера, потерявшего место в основе «Тоттенхэма»",
+    "В наше время такого бы не произошло: Рэй Парлор удивлён поступком Кая Хаверца",
+    "Только четыре клуба спасались от вылета: «Манчестер Юнайтед» рискует повторить печальную историю",
+    "Реакция Бруну Фернандеша на промах Джошуа Зиркзе показала, с кого «Манчестер Юнайтед» должен начать чистку состава",
+    "Доминик Калверт-Льюин мог оставить «Ливерпуль» без очков: эксперты оценили упущенный момент",
+    "Гарри Кейн рассказал, как Жозе Моуринью сдержал обещание вывести его на уровень Месси и Роналду",
+    "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
+    "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона"
   ],
   "daily": {
     "2026-12-13": [
@@ -1464,9 +1513,12 @@
       {
         "short": "Xenderson tezlikni oshirgani uchun jarimaga tortildi",
         "link": "https://t.me/premliga_uz/793"
+      },
+      {
+        "short": "Emeri Gallaxerni «Aston Villa»ga chorlamoqda",
+        "link": "https://t.me/premliga_uz/795"
       }
     ]
   },
-  "digest_sent": "2026-12-13",
-  "last_error": "2026-12-14 10:32 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-13"
 }
