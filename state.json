@@ -303,7 +303,6 @@
       15377
     ],
     "sportsru": [
-      1117459429,
       1117459433,
       1117459438,
       1117459442,
@@ -602,7 +601,8 @@
       1117469400,
       1117469434,
       1117469440,
-      1117469471
+      1117469471,
+      1117469476
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚽️ Palmerning «Siti»ga urgan goli VARning uzoq tekshiruvidan so‘ng hisobga olindi",
     "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
     "❌ «Chelsi» 2021 yilgi YeChL finalidan beri «Man Siti»ni mag‘lub eta olmayapti — ketma-ket 15 ta o‘yin",
     "📊 «Barsa»da La Ligada ketma-ket 52 ta o‘yindan beri durang yo‘q — kuchli 5 liga tarixidagi mutlaq rekord. Kataloniyaliklar «Villa»ning XIX asrdagi natijasini ortda qoldirdi",
@@ -897,12 +896,12 @@
     "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
     "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
     "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»",
-    "📉 Pochettinoda «MYu» boshqaruvidagi dastlabki 5 APL bahsida 4 ta mag‘lubiyat — klub antirekordining takrorlanishi"
+    "📉 Pochettinoda «MYu» boshqaruvidagi dastlabki 5 APL bahsida 4 ta mag‘lubiyat — klub antirekordining takrorlanishi",
+    "🗣 «Ikkala Manchester klubi ham quyi ligaga tushib ketadi. Biri — korrupsiya tufayli, ikkinchisi — yaroqsizligi uchun». Morgan «MYu» va «Siti» haqida"
   ],
   "queue": [],
-  "gemini_next": 1797207483.024351,
+  "gemini_next": 1797212225.5220041,
   "recent_originals": [
-    "Мартинес о матче с «Сити»: «Очень важный, они одни из лучших команд в мировом футболе. «Челси» должен играть в ЛЧ в следующем сезоне, хотя это непросто»",
     "От Савиньо до Мудрика: четыре трансфера «Тоттенхэма», не оправдавших ожиданий",
     "«Ливерпуль» готов вступить в борьбу с «Манчестер Юнайтед» за Льюиса Холла и побить трансферный рекорд",
     "«Ливерпуль» и «Челси» хотят договориться о летнем трансфере Ламина Камара уже сейчас",
@@ -1051,7 +1050,8 @@
     "Магуайр 7 раз пробил по воротам в матче «МЮ» и «Кристал Пэлас» – больше всех. У Бруну в игре с «Ипсвичем» было 8 ударов",
     "Почеттино после 1:2 с «Пэлас»: «МЮ» доминировал, но не хватило точности. Хевен не виноват – если мы создаем вдвое больше, но не забиваем, проблема в другом»",
     "У Почеттино 4 поражения в первых 5 матчах АПЛ во главе «МЮ» – повторение клубного антирекорда",
-    "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»"
+    "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»",
+    "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»"
   ],
   "daily": {
     "2026-12-13": [
@@ -1416,6 +1416,10 @@
       {
         "short": "Pochettino «MYu» antirekordini takrorladi",
         "link": "https://t.me/premliga_uz/781"
+      },
+      {
+        "short": "Morgan Manchester klublarining quyi ligaga ketishini…",
+        "link": "https://t.me/premliga_uz/782"
       }
     ]
   },
