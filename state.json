@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
-      "short": "Kelvert-Lyuin «Liverpul»ni yutishi mumkin edi",
-      "body": "Alli Makkoyst va Jeff Stelling «Lids» forvardi Dominik Kelvert-Lyuin «Enfild»da «Liverpul» ustidan g‘alaba keltirishi mumkin bo‘lganini ta'kidlashdi. Bahs 0:0 hisobidagi durang bilan yakunlangan.\n\n71-daqiqada Jeyden Boglning o‘ng qanotdan uzatmasidan so‘ng yolg‘iz qolgan Kelvert-Lyuin bosh bilan noaniq zarba berdi. talkSPORT efirida Stelling «Liverpul» yutqazib qo‘yishi mumkin bo‘lganini aytdi.\n\nMakkoyst ham unga qo‘shildi: «U haqlisan. Bogl ajoyib uzatma bergandi, Kelvert-Lyuin gol urishi kerak edi. Biroq bu sodir bo‘lmadi». Bu forvardning «Enfild»da gol urolmagan ketma-ket 8-o‘yini bo‘ldi.",
-      "image": "https://britball.net/_nw/154/47521301.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dominik_kalvert_ljuin_mog_ostavit_liverpul_bez_ochkov_ehksperty_ocenili_upushhennyj_moment/2026-12-14-15403"
-    },
-    {
       "title": "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
       "short": "Runi «Forest» golidagi VAR qaroriga qarshi",
       "body": "«MYu» va Angliya terma jamoasi sobiq forvardi Ueyn Runi «Nottingem Forest»ning «Sanderlend» bilan bahsda (2:2) urgan ikkinchi golini inobatga olgan VAR qaroriga e'tiroz bildirdi. Ekspertning fikricha, ofsaydda turgan Daniel Munyos mezbonlar darvozaboni Robin Rufsga xalaqit qilgan.\n\nIkkinchi bo‘lim boshida Munyos to‘pga o‘ynamoqchi bo‘lib, so‘ng uni o‘tkazib yuborgan va Ndoysh vaziyatni davom ettirib Liam Delapga assist bergan. VAR golni hisobga oldi.\n\nBBC Match of the Day dasturida Runi shunday dedi: «Darvozabon Munyos zarba beradi deb o‘ylab joy tanladi, keyin zarba bo‘lmasligini tushunib harakat qildi. Menimcha, Munyos o‘yinga ta'sir ko‘rsatdi va ofsayd qayd etilishi kerak edi».",
@@ -1505,6 +1497,10 @@
       {
         "short": "MYu tozalashni Zirkzeedan boshlashi kerak",
         "link": "https://t.me/premliga_uz/798"
+      },
+      {
+        "short": "Kelvert-Lyuin «Liverpul»ni yutishi mumkin edi",
+        "link": "https://t.me/premliga_uz/799"
       }
     ]
   },
