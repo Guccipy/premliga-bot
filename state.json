@@ -900,7 +900,7 @@
     "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi"
   ],
   "queue": [],
-  "gemini_next": 1797259656.3460588,
+  "gemini_next": 1797260839.1969137,
   "recent_originals": [
     "«Бенфика» готовит €21 млн за Клаудио Эчеверри из «Манчестер Сити»",
     "Арне Слот: «Не исключаю, что до сих пор работал бы в «Ливерпуле», если бы не выиграл АПЛ. После титула переходный период продолжился, но ожидания стали нереалистичными»",
@@ -1511,5 +1511,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-13"
+  "digest_sent": "2026-12-13",
+  "last_error": "2026-12-14 14:57 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
