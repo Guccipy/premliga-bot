@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15085,
       15086,
       15087,
       15088,
@@ -300,7 +299,8 @@
       15387,
       15388,
       15389,
-      15391
+      15391,
+      15392
     ],
     "sportsru": [
       1117459438,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Romeo Laviya: «O‘zimizni juda qulay his qilmoqdamiz»",
     "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»",
     "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da",
     "🧐 Ofsayd va ehtimoliy fol: APL sobiq hakami «Manchester Siti» — «Chelsi» bahsidagi 2 ta bahsli golni tahlil qildi",
@@ -897,12 +896,12 @@
     "🗣 Joze Mourinyu Tyago Pitarchni qo‘yib yubormaslik sababini tushuntirib, «Arsenal» futbolchisini misol keltirdi",
     "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
     "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
-    "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya"
+    "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
+    "🗣 Xabi Alonso «Chelsi»ning o‘sishidan mamnun, ammo jamoani sur'atni pasaytirmaslikka chaqirdi"
   ],
   "queue": [],
-  "gemini_next": 1797233911.6816714,
+  "gemini_next": 1797238562.7891428,
   "recent_originals": [
-    "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»",
     "Почеттино о Бруну: «Это бесценно – иметь такого игрока. Он всегда хочет играть, тренироваться и никогда не отдыхает. Хороший капитан и настоящий профессионал»",
     "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией",
     "Премьер Великобритании Бернем опубликовал данные о 54 встречах с владельцами «Сити», когда был мэром Манчестера. Энди ранее заявлял об одной",
@@ -1051,7 +1050,8 @@
     "Вероятность вылета «Манчестер Юнайтед» из Премьер-лиги достигла рекордного уровня",
     "Уоткинс для «Манчестер Юнайтед», Эстевао за 60 млн евро и будущее Шешко: трансферный дайджест АПЛ",
     "«Манчестер Сити» – «Брэдфорд»: превью, кадровая ситуация, прогноз и где смотреть матч",
-    "Почеттино о том, почему не заменил Хевена перед пропущенным голом: «Сказали, что сотрясения нет и он может играть дальше. В таких ситуациях ответственность на враче»"
+    "Почеттино о том, почему не заменил Хевена перед пропущенным голом: «Сказали, что сотрясения нет и он может играть дальше. В таких ситуациях ответственность на враче»",
+    "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты"
   ],
   "daily": {
     "2026-12-13": [
@@ -1456,6 +1456,10 @@
       {
         "short": "«Man Siti» — «Bredford» o‘yini prevyusi",
         "link": "https://t.me/premliga_uz/791"
+      },
+      {
+        "short": "Xabi Alonso «Chelsi»ni bo‘shashmaslikka chaqirdi",
+        "link": "https://t.me/premliga_uz/792"
       }
     ]
   },
