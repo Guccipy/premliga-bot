@@ -899,16 +899,7 @@
     "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
     "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya"
   ],
-  "queue": [
-    {
-      "title": "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
-      "short": "«Man Siti» — «Bredford» o‘yini prevyusi",
-      "body": "Seshanba kuni «Manchester Siti» Liga kubogi doirasida «Bredford»ni qabul qiladi. Enso Mareska ushbu bahsda yetakchi futbolchilarga dam berib, zaxira o‘yinchilariga imkoniyat taqdim etishi kutilmoqda.\n\n«Shaharliklar» yarimhimoyachisi Mateo Kovachich tovonidan olgan jarohati sababli uchrashuvni o‘tkazib yuboradi. Fil Foden va Rayan Sherki kabi o‘yinchilar esa asosiy tarkibda maydonga tushib, murabbiy ishonchini qozonishga harakat qilishadi.\n\nUchrashuv Toshkent vaqti bilan 01:00 da (ertasi kuni) start oladi. Mutaxassislar ushbu bellashuvda «Manchester Siti»ning 4:2 hisobidagi g‘alabasini taxmin qilishmoqda.",
-      "image": "https://britball.net/_nw/153/94363973.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_siti_brehdford_prevju_kadrovaja_situacija_prognoz_i_gde_smotret_match/2026-12-14-15391"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797233911.6816714,
   "recent_originals": [
     "Почеттино об «МЮ»: «С первого дня вижу прогресс. Игроки преданы своему делу и переживают за команду. Судить о том, что было до моего прихода, несправедливо»",
@@ -1461,6 +1452,10 @@
       {
         "short": "APLning so‘nggi transfer xabarlari",
         "link": "https://t.me/premliga_uz/790"
+      },
+      {
+        "short": "«Man Siti» — «Bredford» o‘yini prevyusi",
+        "link": "https://t.me/premliga_uz/791"
       }
     ]
   },
