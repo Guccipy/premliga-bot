@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Bizning davrimizda bunday bo‘lmasdi: Rey Parlor Kay Xavertsning qaroridan hayratda",
-      "short": "Parlor Xavertsning penaltini berganiga hayron",
-      "body": "«Arsenal» afsonasi Rey Parlor «Bornmut»ga qarshi o‘yinda (4:1) Kay Xavertsning ikkinchi penaltini Martin Edegorga tepishga berganini tushunmadi.\n\nXaverts birinchi bo‘limda penaltini aniq amalga oshirib hisobni ochgan, biroq 52-daqiqada belgilangan navbatdagi 11 metrlik zarbani sardor Edegorga topshirgandi. Natijada Edegor ham gol urib jamoaga ishonchli g‘alaba keltirdi.\n\n«Bu ajoyib penalti bo‘ldi, ammo Edegor tepganida kulgim qistadi. Rayt yoki Anrining oldiga borib penalti so‘rasam, menga «imkonsiz» deyishardi. Bizning davrda bunaqasi bo‘lmasdi, Xavertsning nega tepmaganiga hayronman», — dedi Parlor.",
-      "image": "https://britball.net/_nw/154/72282496.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/v_nashe_vremja_takogo_by_ne_proizoshlo_rehj_parlor_udivljon_postupkom_kaja_khaverca/2026-12-14-15400"
-    },
-    {
       "title": "📉 Faqat to‘rtta klub ligada jon saqlab qolgan: «Manchester Yunayted» ayanchli tarixni takrorlash xavfi ostida",
       "short": "MYu Rojdestvoda oxirgi o‘ringa tushishi mumkin",
       "body": "«Manchester Yunayted» Rojdestvoni APLning eng yomon jamoasi sifatida kutib olishi mumkin. «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mankunianliklar navbatdagi omadsizlik ortidan so‘nggi pog‘onaga tushib ketish xavfi ostida qoldi.\n\nMaurisio Pochettino shogirdlari 19-o‘rinda borib, «Kristal Pelas»ni faqat to‘plar nisbatiga ko‘ra ortda qoldirmoqda. Keyingi turda «MYu» amaldagi chempion va peshqadam «Arsenal»ga qarshi bahs olib boradi.\n\nAPL rasmiy sayti ma'lumotiga ko‘ra, liga tarixida faqat to‘rtta jamoa 25 dekabrda so‘nggi o‘rinda bo‘la turib elitada jon saqlab qolishni uddalagan.",
@@ -1517,6 +1509,10 @@
       {
         "short": "Emeri Gallaxerni «Aston Villa»ga chorlamoqda",
         "link": "https://t.me/premliga_uz/795"
+      },
+      {
+        "short": "Parlor Xavertsning penaltini berganiga hayron",
+        "link": "https://t.me/premliga_uz/796"
       }
     ]
   },
