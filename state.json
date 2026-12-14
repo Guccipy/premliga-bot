@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Joze Mourinyu Tyago Pitarchni qo‘yib yubormaslik sababini tushuntirib, «Arsenal» futbolchisini misol keltirdi",
-      "short": "Mourinyu Pitarch va Douman haqida gapirdi",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu «Osasuna» ustidan qozonilgan g‘alabadan (5:0) so‘ng Tyago Pitarchning ijaraga ketishi imkonsizligini ta'kidladi va «Arsenal»ning iqtidorli yosh o‘yinchisi Maks Doumanga bo‘lgan munosabatini misol qilib keltirdi.\n\nMourinyuning ta'kidlashicha, «Arsenal» Doumanni ko‘proq o‘yin amaliyoti olishi uchun ijaraga berish haqida o‘ylamayapti. Portugaliyalik mutaxassis Pitarchga ham sabrli bo‘lishni va jamoada qolishni maslahat berdi.\n\nShuningdek, murabbiy o‘tgan yozda «Manchester Siti»dan erkin agent sifatida kelgan va Ispaniya chempionatidagi ilk golini urgan Bernardo Silvaning kamtarinligi hamda jamoaga qo‘shayotgan hissasini yuqori baholadi.",
-      "image": "https://britball.net/_nw/153/64812901.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zhoze_mourinju_privjol_v_primer_igroka_arsenala_objasnjaja_nezhelanie_otpuskat_tjago_pitarcha/2026-12-14-15386"
-    },
-    {
       "title": "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
       "short": "«MYu»ning APLdan chiqib ketish ehtimoli oshdi",
       "body": "Opta superkompyuterining yangilangan prognoziga ko‘ra, «Kristal Pelas»ga uchralgan mag‘lubiyatdan (1:2) so‘ng «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli 38,35 foizga yetdi.\n\n15 turdan so‘ng mankunianliklar 11 ochko bilan musobaqa jadvalida 19-o‘rinni egallab turibdi. Opta prognoziga ko‘ra, «MYu» mavsumni taxminan 39 ochko bilan yakunlaydi — bu klub tarixidagi eng yomon ko‘rsatkich bo‘lishi mumkin.\n\nShunga qaramay, jamoa qutqaruvchi 17-o‘rindan bor-yo‘g‘i 2 ochko ortda qolmoqda. Pochettino shogirdlarini oldinda yetakchi «Arsenal»ga qarshi mushkul uchrashuv kutib turibdi.",
@@ -1473,6 +1465,10 @@
       {
         "short": "Din Xenderson Mateta haqida gapirdi",
         "link": "https://t.me/premliga_uz/787"
+      },
+      {
+        "short": "Mourinyu Pitarch va Douman haqida gapirdi",
+        "link": "https://t.me/premliga_uz/788"
       }
     ]
   },
