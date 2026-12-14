@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15073,
       15074,
       15075,
       15076,
@@ -300,7 +299,8 @@
       15377,
       15378,
       15365,
-      15375
+      15375,
+      15366
     ],
     "sportsru": [
       1117459433,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Alonso «Man Siti» bilan 3:3 haqida: «Chelsi» taslim bo‘lmadi, xarakter ko‘rsatdi, hisobni tenglashtirdi va uch ochko olmoqchi bo‘ldi, ammo ustunlikni saqlab qola olmadi. Durang — adolatli natija»",
     "👮‍♂️ Palmer va Rojers «Siti» darvozasiga urilgan golni nishonlashda hibsga olinganlarni tasvirlashdi. Avvalroq politsiya «Chelsi» futbolchilarini 12 nafar ayol bilan birga mehmonxonadan chiqarib yuborgandi",
     "🗣 Mareska «Chelsi» bilan 3:3 haqida: «Barcha mayda tafsilotlar «Siti»ga qarshi ishlamoqda. G‘alaba uchun yetarlicha ish qildik, biroq oldini olishimiz shart bo‘lgan gollarni o‘tkazib yubordik»",
     "🗣 Kantona «Kristal Pelas» muxlisidek kimni tepishi mumkinligi haqida: «Netanyaxuni, ehtimol. Ro‘yxat qisqa emas»",
@@ -897,12 +896,12 @@
     "🗣 «Ikkala Manchester klubi ham quyi ligaga tushib ketadi. Biri — korrupsiya tufayli, ikkinchisi — yaroqsizligi uchun». Morgan «MYu» va «Siti» haqida",
     "📉 24 ta zarba va navbatdagi mag‘lubiyat: «Manchester Yunayted» «Kristal Pelas»ga imkoniyatni boy berdi",
     "🗣 «Liverpul» Lyuis Xollning agenti bilan muzokara o‘tkazdi: transfer 80 mln funtdan qimmatroqqa tushishi mumkin",
-    "👀 «Barselona» va «Atletiko» Aleksis Mak Allisterning «Liverpul»dagi vaziyatini kuzatmoqda"
+    "👀 «Barselona» va «Atletiko» Aleksis Mak Allisterning «Liverpul»dagi vaziyatini kuzatmoqda",
+    "🎯 21 ta o‘yinda 19 ta samarali harakat: «Tottenxem» Antonio Nusani nishonga oldi"
   ],
   "queue": [],
-  "gemini_next": 1797222100.6319377,
+  "gemini_next": 1797231099.2176347,
   "recent_originals": [
-    "207 очков штрафа: подсчитано возможное наказание «Манчестер Сити» за финансовые нарушения",
     "«Лидс» понёс серьёзные потери перед матчем с «Ливерпулем»",
     "Артета о 2:4 с «Реалом»: «Игра могла сложиться совсем иначе, многое пошло не так. Замена Консы – мое решение, но он исключительно проявляет себя в «Арсенале»",
     "Алонсо о реакции на вечеринку Палмера и Роджерса с 12 женщинами: «Это не публичная тема. Мы поговорили, но содержание разговора останется между нами»",
@@ -1051,7 +1050,8 @@
     "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»",
     "24 удара и очередное поражение: «Манчестер Юнайтед» уступил «Кристал Пэлас»",
     "«Ливерпуль» провёл переговоры с агентом Льюиса Холла: трансфер может обойтись дороже 80 млн фунтов",
-    "«Барселона» и «Атлетико» следят за ситуацией Алексиса Мак Аллистера в «Ливерпуле»"
+    "«Барселона» и «Атлетико» следят за ситуацией Алексиса Мак Аллистера в «Ливерпуле»",
+    "19 результативных действий в 21 матче: «Тоттенхэм» нацелился на Антонио Нусу"
   ],
   "daily": {
     "2026-12-13": [
@@ -1432,6 +1432,10 @@
       {
         "short": "«Barsa» va «Atletiko» Mak Allisterni kuzatmoqda",
         "link": "https://t.me/premliga_uz/785"
+      },
+      {
+        "short": "«Tottenxem» Antonio Nusani nishonga oldi",
+        "link": "https://t.me/premliga_uz/786"
       }
     ]
   },
