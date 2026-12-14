@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15092,
       15104,
       15105,
       15106,
@@ -300,10 +299,10 @@
       15403,
       15404,
       15405,
-      15406
+      15406,
+      15381
     ],
     "sportsru": [
-      1117459442,
       1117459447,
       1117459458,
       1117459470,
@@ -602,7 +601,8 @@
       1117469471,
       1117469476,
       1117469745,
-      1117469836
+      1117469836,
+      1117469992
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🌏 «MYu» 2027 yilgi mavsumoldi yig‘inining bir qismini Vyetnamda o‘tkazadi va «PSJ» bilan o‘ynaydi",
     "📄 «Koventri» «MYu»dan uchralgan mag‘lubiyatdan so‘ng APLga rasmiy murojaat tayyorlamoqda",
     "🎯 APLning yetti klubi iqtidorli marokashlik vinger uchun kurashga qo‘shildi",
     "🔍 Barchasi bir kishi uchun: nima sababdan «Liverpul» xavfli tarzda Florian Virtsga qaram bo‘lib bormoqda",
@@ -897,13 +896,12 @@
     "👀 Brunu Fernandeshning Joshua Zirkzee xatosiga reaksiyasi «MYu» tarkibni tozalashni kimdan boshlashi kerakligini ko‘rsatdi",
     "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
     "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
-    "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi"
+    "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi",
+    "🗣 Erik Kantona: «Hozirgi futbolchilarning o‘rnida bo‘lganimda, o‘yinga Rolls Royce'da kelmagan bo‘lardim. Hamma millionlar olayotganingizni biladi, nimani isbotlamoqchisiz? Bizning davrimizda barchani hurmat qilishardi»"
   ],
   "queue": [],
-  "gemini_next": 1797250004.211836,
+  "gemini_next": 1797254806.7563336,
   "recent_originals": [
-    "Жереми Жаке: «Ливерпуль» продолжает верить в борьбу за титул АПЛ»",
-    "Джарелл Куанса может обойтись «Ливерпулю» в €60 миллионов",
     "Энцо Фернандес рассказал, как Энцо Мареска изменил его игру в «Челси»",
     "Джейсон Уилкокс считает, что Майкл Каррик не раскрыл потенциал Андрея Сантоса",
     "Эмилиано Мартинес: «Я пришёл в «Челси», чтобы выигрывать титулы»",
@@ -1051,7 +1049,9 @@
     "Доминик Калверт-Льюин мог оставить «Ливерпуль» без очков: эксперты оценили упущенный момент",
     "Гарри Кейн рассказал, как Жозе Моуринью сдержал обещание вывести его на уровень Месси и Роналду",
     "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
-    "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона"
+    "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона",
+    "Маурисио Почеттино вступился за Джошуа Зиркзе после поражения от «Кристал Пэлас»",
+    "Эрик Кантона: «На месте современных игроков я бы не стал приезжать на матч на Rolls Royce. Все знают, что вы получаете миллионы, что вы пытаетесь доказать? В мое время уважали всех»"
   ],
   "daily": {
     "2026-12-13": [
@@ -1492,6 +1492,10 @@
       {
         "short": "«Milan» Xatchinson transfer narxini tushirmoqchi",
         "link": "https://t.me/premliga_uz/801"
+      },
+      {
+        "short": "Kantona futbolchilarni hurmatga chaqirdi",
+        "link": "https://t.me/premliga_uz/802"
       }
     ]
   },
