@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
-      "short": "APLning so‘nggi transfer xabarlari",
-      "body": "«Manchester Yunayted» hujumni kuchaytirish uchun «Al-Hilol» forvardi Olli Uotkins nomzodini ko‘rib chiqmoqda. Shuningdek, klub jarohatdan qaytgan Benyamin Sheshkoni ijaraga berishi mumkin — sloveniyalik hujumchiga «Yuventus» qiziqmoqda.\n\nPSJ «Chelsi» vingeri Estevao Vilyan uchun 60 million yevro taklif qilishga tayyorlanmoqda. Uning xizmatlariga «MYu», «Tottenxem», «Barselona» va «Bavariya» ham da'vogarlik qilmoqda.\n\n«Liverpul» esa «Barselona»dan ijaraga olingan Ronald Arauxoni sotib olmoqchi, biroq urugvaylik himoyachi boshqa top-klublar qiziqishi fonida qaror qabul qilishga shoshilmayapti.",
-      "image": "https://britball.net/_nw/153/30704920.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/uotkins_dlja_manchester_junajted_ehstevao_za_60_mln_evro_i_budushhee_sheshko_transfernyj_dajdzhest_apl/2026-12-14-15389"
-    },
-    {
       "title": "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
       "short": "«Man Siti» — «Bredford» o‘yini prevyusi",
       "body": "Seshanba kuni «Manchester Siti» Liga kubogi doirasida «Bredford»ni qabul qiladi. Enso Mareska ushbu bahsda yetakchi futbolchilarga dam berib, zaxira o‘yinchilariga imkoniyat taqdim etishi kutilmoqda.\n\n«Shaharliklar» yarimhimoyachisi Mateo Kovachich tovonidan olgan jarohati sababli uchrashuvni o‘tkazib yuboradi. Fil Foden va Rayan Sherki kabi o‘yinchilar esa asosiy tarkibda maydonga tushib, murabbiy ishonchini qozonishga harakat qilishadi.\n\nUchrashuv Toshkent vaqti bilan 01:00 da (ertasi kuni) start oladi. Mutaxassislar ushbu bellashuvda «Manchester Siti»ning 4:2 hisobidagi g‘alabasini taxmin qilishmoqda.",
@@ -1465,6 +1457,10 @@
       {
         "short": "«MYu»ning APLdan chiqib ketish ehtimoli oshdi",
         "link": "https://t.me/premliga_uz/789"
+      },
+      {
+        "short": "APLning so‘nggi transfer xabarlari",
+        "link": "https://t.me/premliga_uz/790"
       }
     ]
   },
