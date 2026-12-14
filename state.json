@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
-      "short": "Runi «Forest» golidagi VAR qaroriga qarshi",
-      "body": "«MYu» va Angliya terma jamoasi sobiq forvardi Ueyn Runi «Nottingem Forest»ning «Sanderlend» bilan bahsda (2:2) urgan ikkinchi golini inobatga olgan VAR qaroriga e'tiroz bildirdi. Ekspertning fikricha, ofsaydda turgan Daniel Munyos mezbonlar darvozaboni Robin Rufsga xalaqit qilgan.\n\nIkkinchi bo‘lim boshida Munyos to‘pga o‘ynamoqchi bo‘lib, so‘ng uni o‘tkazib yuborgan va Ndoysh vaziyatni davom ettirib Liam Delapga assist bergan. VAR golni hisobga oldi.\n\nBBC Match of the Day dasturida Runi shunday dedi: «Darvozabon Munyos zarba beradi deb o‘ylab joy tanladi, keyin zarba bo‘lmasligini tushunib harakat qildi. Menimcha, Munyos o‘yinga ta'sir ko‘rsatdi va ofsayd qayd etilishi kerak edi».",
-      "image": "https://britball.net/_nw/154/83311295.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/uehjn_runi_ne_soglasilsja_s_resheniem_var_posle_spornogo_gola_nottingem_forest/2026-12-14-15405"
-    },
-    {
       "title": "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi",
       "short": "«Milan» Xatchinson transfer narxini tushirmoqchi",
       "body": "«Milan» «Nottingem Forest»dan Omari Xatchinsonni to‘liq sotib olish bitimiga ekvadorlik himoyachi Pervis Estupinyanni kiritish imkoniyatini ko‘rib chiqmoqda. Ingliz vingeri Ruben Amorim jamoasining muhim o‘yinchisiga aylandi, ammo uning to‘liq transferi juda qimmatga tushishi mumkin.\n\nIjaradagi sotib olish bandi 50 mln yevroni tashkil etadi. Calciomercato xabariga ko‘ra, «Milan» egasi Jerri Kardinale bu mablag‘ni to‘lashga tayyor emas.\n\nIjarani uzaytirish «Forest»ga to‘g‘ri kelmasligi mumkin, shuning uchun italyanlar rejalariga kirmayotgan Estupinyanni taklif qilish niyatida. Biroq 28 yoshli himoyachining himoyadagi intizomi transferga to‘siq bo‘lishi mumkin.",
@@ -1501,6 +1493,10 @@
       {
         "short": "Kelvert-Lyuin «Liverpul»ni yutishi mumkin edi",
         "link": "https://t.me/premliga_uz/799"
+      },
+      {
+        "short": "Runi «Forest» golidagi VAR qaroriga qarshi",
+        "link": "https://t.me/premliga_uz/800"
       }
     ]
   },
