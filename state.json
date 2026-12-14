@@ -303,7 +303,6 @@
       15392
     ],
     "sportsru": [
-      1117459438,
       1117459442,
       1117459447,
       1117459458,
@@ -602,7 +601,8 @@
       1117469440,
       1117469471,
       1117469476,
-      1117469745
+      1117469745,
+      1117469836
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kantona Fransiyadagi noroziliklardan faxrlanadi: «Yoshlarning o‘z kelajagi uchun kurashayotganini ko‘rish ta'sirli. Bu mening Fransiyam, Buyuk fransuz inqilobi mamlakati»",
     "📉 «Chelsi» APLning joriy mavsumida hisobda oldinda borib, 10 ochko yo‘qotdi. Undan ko‘prog‘i faqat «Fulxem» va «Brentford»da",
     "🧐 Ofsayd va ehtimoliy fol: APL sobiq hakami «Manchester Siti» — «Chelsi» bahsidagi 2 ta bahsli golni tahlil qildi",
     "🗣 Pet Nevin nima uchun «Chelsi»ning «Manchester Siti» bilan durangi qonuniy natija bo‘lganini tushuntirdi",
@@ -897,12 +896,12 @@
     "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
     "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
     "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
-    "🗣 Xabi Alonso «Chelsi»ning o‘sishidan mamnun, ammo jamoani sur'atni pasaytirmaslikka chaqirdi"
+    "🗣 Xabi Alonso «Chelsi»ning o‘sishidan mamnun, ammo jamoani sur'atni pasaytirmaslikka chaqirdi",
+    "🚗 Xenderson o‘tgan mavsumda APL o‘yiniga ketayotib tezlikni oshirgani uchun 440 funt jarimaga tortildi"
   ],
   "queue": [],
-  "gemini_next": 1797238562.7891428,
+  "gemini_next": 1797243637.968185,
   "recent_originals": [
-    "Почеттино о Бруну: «Это бесценно – иметь такого игрока. Он всегда хочет играть, тренироваться и никогда не отдыхает. Хороший капитан и настоящий профессионал»",
     "Льорис объявил о завершении карьеры в 39 лет. Экс-вратарь «Тоттенхэма», «Лиона», «Ниццы» и «Лос-Анджелеса» выиграл 3 трофея на клубном уровне и ЧМ с Францией",
     "Премьер Великобритании Бернем опубликовал данные о 54 встречах с владельцами «Сити», когда был мэром Манчестера. Энди ранее заявлял об одной",
     "Премьер Великобритании попросил людей читать не только заголовок про 54 встречи с владельцами «Сити». Морган ответил Бернему: «Говорите правду – сделаем выводы, вы вводили всех в заблуждение»",
@@ -1051,7 +1050,8 @@
     "Уоткинс для «Манчестер Юнайтед», Эстевао за 60 млн евро и будущее Шешко: трансферный дайджест АПЛ",
     "«Манчестер Сити» – «Брэдфорд»: превью, кадровая ситуация, прогноз и где смотреть матч",
     "Почеттино о том, почему не заменил Хевена перед пропущенным голом: «Сказали, что сотрясения нет и он может играть дальше. В таких ситуациях ответственность на враче»",
-    "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты"
+    "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты",
+    "Хендерсона оштрафовали на 440 фунтов за превышение скорости по дороге на матч АПЛ в прошлом сезоне"
   ],
   "daily": {
     "2026-12-13": [
@@ -1460,6 +1460,10 @@
       {
         "short": "Xabi Alonso «Chelsi»ni bo‘shashmaslikka chaqirdi",
         "link": "https://t.me/premliga_uz/792"
+      },
+      {
+        "short": "Xenderson tezlikni oshirgani uchun jarimaga tortildi",
+        "link": "https://t.me/premliga_uz/793"
       }
     ]
   },
