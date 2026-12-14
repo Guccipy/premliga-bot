@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15071,
       15072,
       15078,
       15073,
@@ -300,7 +299,8 @@
       15373,
       15374,
       15376,
-      15377
+      15377,
+      15378
     ],
     "sportsru": [
       1117459433,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚽️ Kolvill Martinesga urildi, darvozabon to‘pni tushirib yubordi va u Livayning boshidan darvozaga kirdi. «Siti»ning 84-daqiqadagi goli VARda fol va ofsayd bo‘yicha tekshirildi",
     "❌ «Chelsi» 2021 yilgi YeChL finalidan beri «Man Siti»ni mag‘lub eta olmayapti — ketma-ket 15 ta o‘yin",
     "📊 «Barsa»da La Ligada ketma-ket 52 ta o‘yindan beri durang yo‘q — kuchli 5 liga tarixidagi mutlaq rekord. Kataloniyaliklar «Villa»ning XIX asrdagi natijasini ortda qoldirdi",
     "🗣 Alonso «Man Siti» bilan 3:3 haqida: «Chelsi» taslim bo‘lmadi, xarakter ko‘rsatdi, hisobni tenglashtirdi va uch ochko olmoqchi bo‘ldi, ammo ustunlikni saqlab qola olmadi. Durang — adolatli natija»",
@@ -897,12 +896,12 @@
     "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
     "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»",
     "📉 Pochettinoda «MYu» boshqaruvidagi dastlabki 5 APL bahsida 4 ta mag‘lubiyat — klub antirekordining takrorlanishi",
-    "🗣 «Ikkala Manchester klubi ham quyi ligaga tushib ketadi. Biri — korrupsiya tufayli, ikkinchisi — yaroqsizligi uchun». Morgan «MYu» va «Siti» haqida"
+    "🗣 «Ikkala Manchester klubi ham quyi ligaga tushib ketadi. Biri — korrupsiya tufayli, ikkinchisi — yaroqsizligi uchun». Morgan «MYu» va «Siti» haqida",
+    "📉 24 ta zarba va navbatdagi mag‘lubiyat: «Manchester Yunayted» «Kristal Pelas»ga imkoniyatni boy berdi"
   ],
   "queue": [],
-  "gemini_next": 1797212225.5220041,
+  "gemini_next": 1797216972.592941,
   "recent_originals": [
-    "От Савиньо до Мудрика: четыре трансфера «Тоттенхэма», не оправдавших ожиданий",
     "«Ливерпуль» готов вступить в борьбу с «Манчестер Юнайтед» за Льюиса Холла и побить трансферный рекорд",
     "«Ливерпуль» и «Челси» хотят договориться о летнем трансфере Ламина Камара уже сейчас",
     "207 очков штрафа: подсчитано возможное наказание «Манчестер Сити» за финансовые нарушения",
@@ -1051,7 +1050,8 @@
     "Почеттино после 1:2 с «Пэлас»: «МЮ» доминировал, но не хватило точности. Хевен не виноват – если мы создаем вдвое больше, но не забиваем, проблема в другом»",
     "У Почеттино 4 поражения в первых 5 матчах АПЛ во главе «МЮ» – повторение клубного антирекорда",
     "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»",
-    "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»"
+    "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»",
+    "24 удара и очередное поражение: «Манчестер Юнайтед» уступил «Кристал Пэлас»"
   ],
   "daily": {
     "2026-12-13": [
@@ -1420,6 +1420,10 @@
       {
         "short": "Morgan Manchester klublarining quyi ligaga ketishini…",
         "link": "https://t.me/premliga_uz/782"
+      },
+      {
+        "short": "MYu Kristal Pelasga yutqazdi",
+        "link": "https://t.me/premliga_uz/783"
       }
     ]
   },
