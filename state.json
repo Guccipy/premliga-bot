@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ «Manchester Yunayted» Osimxenni sotib olishi kerak bo‘lgan uchta sabab va transferdan voz kechish uchun uchta omil",
-      "short": "MYu Osimxenni olishi kerakmi yoki yo'q?",
-      "body": "«Galatasaroy» hujumchisi Viktor Osimxen «Manchester Yunayted» qiziqishlari doirasiga tushdi. Uning xizmatlariga «Bavariya» ham qiziqmoqda, biroq qishki transfer ehtimoldan yiroq.\n\nOsimxenni sotib olish foydasiga uning yuqori sermahsulligi, to‘psiz faol harakati hamda yuqori bosim ostida o‘ynash tajribasi xizmat qiladi.\n\nBiroq transferning 80-100 mln yevrodan qimmatligi va 13 mln funtlik maoshi, futbolchining yaqinda tizzasidan olgan jarohati hamda «MYu»dagi beqaror vaziyat xaridni jiddiy xavf ostiga qo‘yadi.",
-      "image": "https://britball.net/_nw/154/44911881.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/tri_prichiny_pochemu_manchester_junajted_stoit_podpisat_osimkhena_i_tri_prichiny_otkazatsja_ot_transfera/2026-12-14-15443"
-    },
-    {
       "title": "👀 «Bavariya» «Arsenal»dagi shartnoma muammolari fonida Kay Xavertsni sotib olishi mumkin",
       "short": "Bavariya Xavertsni sotib olishi mumkin",
       "body": "Myunxenning «Bavariya» klubi 2027 yil yozida «Arsenal» hujumchisi Kay Xavertsni o‘z safiga qo‘shib olish imkoniyatini ko‘rib chiqishi mumkin.\n\nBild ma'lumotlariga ko‘ra, 27 yoshli germaniyalik futbolchining londonliklar bilan shartnomasini uzaytirish bo‘yicha muzokaralari hozircha oldinga siljimagan. Amaldagi bitim 2028 yil yozigacha mo‘ljallangan.\n\nXaverts Mikel Arteta qo‘l ostida ishlashdan mamnun bo‘lsa-da, boshqa klubga o‘tish variantini inkor etmaydi. Uning bozor qiymati 60 mln yevroga baholanmoqda.",
@@ -1273,6 +1265,10 @@
       {
         "short": "Peres Xolandni olib, Vinisiusni sotmoqchi",
         "link": "https://t.me/premliga_uz/809"
+      },
+      {
+        "short": "MYu Osimxenni olishi kerakmi yoki yo'q?",
+        "link": "https://t.me/premliga_uz/810"
       }
     ]
   },
