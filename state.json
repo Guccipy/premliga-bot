@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 Brunu Fernandeshning Joshua Zirkzee xatosiga reaksiyasi «MYu» tarkibni tozalashni kimdan boshlashi kerakligini ko‘rsatdi",
-      "short": "MYu tozalashni Zirkzeedan boshlashi kerak",
-      "body": "«MYu» sardori Brunu Fernandesh «Kristal Pelas»ga qarshi o‘yinda (1:2) Joshua Zirkzee qulay vaziyatni qo‘ldan chiqargach, g‘azabini yashirib o‘tirmadi. Manchester Evening News nashrining yozishicha, Pochettino tarkibni yangilashni aynan niderlandiyalik forvardni sotishdan boshlashi lozim.\n\n10-daqiqada Fernandesh Zirkzeeni darvozabon bilan birga-bir chiqargan, biroq forvard to‘pni noaniq qabul qilib tribunaga tepgandi. Brunu esa norozi holda o‘girilib ketgan. Pochettino tanaffusdayoq uning o‘rniga Reshfordni tushirdi.\n\nNashr ta'kidlashicha, klassik markaziy hujumchi fazilatlariga ega bo‘lmagan Zirkzee APL darajasiga to‘g‘ri kelmayapti.",
-      "image": "https://britball.net/_nw/154/70154523.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/reakcija_brunu_fernandesha_na_promakh_dzhoshua_zirkze_pokazala_s_kogo_manchester_junajted_dolzhen_nachat_chistku_sostava/2026-12-14-15402"
-    },
-    {
       "title": "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
       "short": "Kelvert-Lyuin «Liverpul»ni yutishi mumkin edi",
       "body": "Alli Makkoyst va Jeff Stelling «Lids» forvardi Dominik Kelvert-Lyuin «Enfild»da «Liverpul» ustidan g‘alaba keltirishi mumkin bo‘lganini ta'kidlashdi. Bahs 0:0 hisobidagi durang bilan yakunlangan.\n\n71-daqiqada Jeyden Boglning o‘ng qanotdan uzatmasidan so‘ng yolg‘iz qolgan Kelvert-Lyuin bosh bilan noaniq zarba berdi. talkSPORT efirida Stelling «Liverpul» yutqazib qo‘yishi mumkin bo‘lganini aytdi.\n\nMakkoyst ham unga qo‘shildi: «U haqlisan. Bogl ajoyib uzatma bergandi, Kelvert-Lyuin gol urishi kerak edi. Biroq bu sodir bo‘lmadi». Bu forvardning «Enfild»da gol urolmagan ketma-ket 8-o‘yini bo‘ldi.",
@@ -1509,6 +1501,10 @@
       {
         "short": "MYu Rojdestvoda oxirgi o‘ringa tushishi mumkin",
         "link": "https://t.me/premliga_uz/797"
+      },
+      {
+        "short": "MYu tozalashni Zirkzeedan boshlashi kerak",
+        "link": "https://t.me/premliga_uz/798"
       }
     ]
   },
