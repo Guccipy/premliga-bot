@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Faqat to‘rtta klub ligada jon saqlab qolgan: «Manchester Yunayted» ayanchli tarixni takrorlash xavfi ostida",
-      "short": "MYu Rojdestvoda oxirgi o‘ringa tushishi mumkin",
-      "body": "«Manchester Yunayted» Rojdestvoni APLning eng yomon jamoasi sifatida kutib olishi mumkin. «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mankunianliklar navbatdagi omadsizlik ortidan so‘nggi pog‘onaga tushib ketish xavfi ostida qoldi.\n\nMaurisio Pochettino shogirdlari 19-o‘rinda borib, «Kristal Pelas»ni faqat to‘plar nisbatiga ko‘ra ortda qoldirmoqda. Keyingi turda «MYu» amaldagi chempion va peshqadam «Arsenal»ga qarshi bahs olib boradi.\n\nAPL rasmiy sayti ma'lumotiga ko‘ra, liga tarixida faqat to‘rtta jamoa 25 dekabrda so‘nggi o‘rinda bo‘la turib elitada jon saqlab qolishni uddalagan.",
-      "image": "https://britball.net/_nw/154/54713799.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/tolko_chetyre_kluba_spasalis_ot_vyleta_manchester_junajted_riskuet_povtorit_pechalnuju_istoriju/2026-12-14-15401"
-    },
-    {
       "title": "👀 Brunu Fernandeshning Joshua Zirkzee xatosiga reaksiyasi «MYu» tarkibni tozalashni kimdan boshlashi kerakligini ko‘rsatdi",
       "short": "MYu tozalashni Zirkzeedan boshlashi kerak",
       "body": "«MYu» sardori Brunu Fernandesh «Kristal Pelas»ga qarshi o‘yinda (1:2) Joshua Zirkzee qulay vaziyatni qo‘ldan chiqargach, g‘azabini yashirib o‘tirmadi. Manchester Evening News nashrining yozishicha, Pochettino tarkibni yangilashni aynan niderlandiyalik forvardni sotishdan boshlashi lozim.\n\n10-daqiqada Fernandesh Zirkzeeni darvozabon bilan birga-bir chiqargan, biroq forvard to‘pni noaniq qabul qilib tribunaga tepgandi. Brunu esa norozi holda o‘girilib ketgan. Pochettino tanaffusdayoq uning o‘rniga Reshfordni tushirdi.\n\nNashr ta'kidlashicha, klassik markaziy hujumchi fazilatlariga ega bo‘lmagan Zirkzee APL darajasiga to‘g‘ri kelmayapti.",
@@ -1513,6 +1505,10 @@
       {
         "short": "Parlor Xavertsning penaltini berganiga hayron",
         "link": "https://t.me/premliga_uz/796"
+      },
+      {
+        "short": "MYu Rojdestvoda oxirgi o‘ringa tushishi mumkin",
+        "link": "https://t.me/premliga_uz/797"
       }
     ]
   },
