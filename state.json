@@ -1,19 +1,6 @@
 {
   "seen": {
     "britball": [
-      15192,
-      15193,
-      15195,
-      15196,
-      15197,
-      15198,
-      15199,
-      15201,
-      15202,
-      15203,
-      15205,
-      15206,
-      15207,
       15208,
       15209,
       15210,
@@ -300,10 +287,22 @@
       15492,
       15493,
       15494,
-      15495
+      15495,
+      15496,
+      15497,
+      15498,
+      15499,
+      15500,
+      15502,
+      15507,
+      15503,
+      15504,
+      15505,
+      15506,
+      15508,
+      15509
     ],
     "sportsru": [
-      1117460618,
       1117460632,
       1117460942,
       1117460817,
@@ -602,7 +601,8 @@
       1117471697,
       1117471709,
       1117471764,
-      1117471801
+      1117471801,
+      1117471911
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Ikkala Manchester klubi ham quyi ligaga tushib ketadi. Biri — korrupsiya tufayli, ikkinchisi — yaroqsizligi uchun». Morgan «MYu» va «Siti» haqida",
-    "📉 24 ta zarba va navbatdagi mag‘lubiyat: «Manchester Yunayted» «Kristal Pelas»ga imkoniyatni boy berdi",
-    "🗣 «Liverpul» Lyuis Xollning agenti bilan muzokara o‘tkazdi: transfer 80 mln funtdan qimmatroqqa tushishi mumkin",
-    "👀 «Barselona» va «Atletiko» Aleksis Mak Allisterning «Liverpul»dagi vaziyatini kuzatmoqda",
-    "🎯 21 ta o‘yinda 19 ta samarali harakat: «Tottenxem» Antonio Nusani nishonga oldi",
     "🗣 Din Xenderson «Manchester Yunayted» ustidan qozonilgan g‘alabadan so‘ng: «Bizda barcha davrlarning eng yaxshi hujumchisi bor»",
     "🗣 Joze Mourinyu Tyago Pitarchni qo‘yib yubormaslik sababini tushuntirib, «Arsenal» futbolchisini misol keltirdi",
     "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
@@ -897,18 +892,49 @@
     "🗣 Osimxen «MYu» haqidagi mish-mishlar borasida: «Bu shunchaki g‘ashni keltirmoqda — yolg‘onni men va «Galatasaroy»ni yoqtirmaydiganlar tarqatmoqda. Vaqti kelganda ko‘p narsani gapirib beraman»",
     "🥳 «Spartak» va Rossiya terma jamoasi Pavlyuchenkoni 45 yoshlik yubileyi bilan tabrikladi",
     "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
-    "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi"
+    "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi",
+    "🗣 Runi «Manchester Yunayted»ni qishki transferlarga pul sarflashga chaqirdi",
+    "🗣 Andoni Iraola «Liverpul»ning qishki transferlar ustida ishlayotganini tasdiqladi",
+    "🎯 «Manchester Yunayted» Chempionshipdan hujumni kuchaytirish uchun nomzod topdi",
+    "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
+    "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi"
   ],
-  "queue": [],
-  "gemini_next": 1797371548.4973953,
+  "queue": [
+    {
+      "title": "🗣 Andoni Iraola «Liverpul»ning qishki transferlar ustida ishlayotganini tasdiqladi",
+      "short": "Iraola «Liverpul» transferlari haqida gapirdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola klub rahbariyati yanvarda tarkibni kuchaytirish ustida ishlayotganini tasdiqladi. Biroq u mersisaydliklar vaqtincha kadroviy muammolarni hal qilish uchungina futbolchi sotib olmoqchi emasligini ta'kidladi.\n\nUgo Ekitike, Konor va Djovanni hozircha jamoaga yordam bera olmayotgan bo‘lsa-da, Iraolaning aytishicha, jamoaga uzoq muddatli istiqbolda foyda keltirmaydigan o‘yinchilarni olib kelishdan ma'no yo‘q. Ma'lumotlarga ko‘ra, «Liverpul» «Monako» yarimhimoyachisi Lamin Kamarani nishonga olgan.",
+      "image": "https://britball.net/_nw/155/15599787.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/andoni_iraola_podtverdil_rabotu_liverpulja_nad_zimnimi_transferami/2026-12-15-15504"
+    },
+    {
+      "title": "🎯 «Manchester Yunayted» Chempionshipdan hujumni kuchaytirish uchun nomzod topdi",
+      "short": "«MYu» Chempionshipdan hujumchi topdi",
+      "body": "«Manchester Yunayted» yanvardagi transfer oynasida «Midlsbro»ning 21 yoshli hujumchisi Uill Lankshirni sotib olish imkoniyatini ko‘rib chiqmoqda. Angliyalik forvard o‘tgan yozda «Tottenxem»dan o‘tgan va Chempionshipning 18 ta o‘yinida 16 ta gol urishga erishgan.\n\nMankunianliklar Benyamin Sheshkoning jarohatidan so‘ng tiklanishi fonida hujum chizig‘ini kuchaytirmoqchi. Futbolchiga «Brayton», «Bornmut» va Bundesliga klublari ham qiziqmoqda, ammo «Midlsbro» uni mavsum o‘rtasida qo‘yib yubormoqchi emas.",
+      "image": "https://britball.net/_nw/155/45662252.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_nashjol_potencialnoe_usilenie_ataki_v_chempionshipe/2026-12-15-15505"
+    },
+    {
+      "title": "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
+      "short": "«Barselona» va «Arsenal» YeCHLda",
+      "body": "«Barselona» va «Arsenal» muxlislari jamoalarning Chempionlar ligasi pley-offidagi ehtimoliy to‘qnashuvini muhokama qilmoqda. Kataloniyaliklar kuchli hujum chizig‘iga tayonsa, londonliklar Mikel Artetaning taktik mahoratiga va raqib himoyasidagi zaifliklarga ishonishmoqda.\n\nXans-Diter Flik jamoasi YeCHL umumiy bosqichida 15 ochko bilan 2-o‘rinda bormoqda, «Arsenal» esa 11 ochko bilan 9-o‘rinni egallab turibdi. Shuningdek, «Barselona» pley-offda ilgari uch bor (2010, 2011, 2016 yillarda) «Arsenal»ni musobaqadan chiqarib yuborgan.",
+      "image": "https://britball.net/_nw/155/86444729.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/barselona_protiv_arsenala_kto_okazhetsja_silnee_v_plej_off_ligi_chempionov/2026-12-15-15506"
+    },
+    {
+      "title": "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi",
+      "short": "«Roma» Konening transferiga shart qo‘ydi",
+      "body": "«Chelsi» yanvardagi transfer oynasi oldidan «Roma» yarimhimoyachisi Manu Konega bo‘lgan qiziqishini qayta tikladi. Italiya klubi 25 yoshli fransiyalik futbolchini kamida 60 million yevroga baholamoqda.\n\nLekin «Roma» rahbariyati futbolchini faqat ikkita shart bajarilganda qo‘yib yuborishga tayyor: Konening o‘rnini bosa oladigan yarimhimoyachi sotib olish hamda Jan Pyero Gasperini jamoasi uchun yangi chap qanot himoyachisini taklif etish. Futbolchining o‘zi APLga o‘tishga qarshi emas.",
+      "image": "https://britball.net/_nw/155/00205217.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/roma_vydvinula_dva_uslovija_dlja_perekhoda_manu_kone_v_chelsi/2026-12-15-15509"
+    }
+  ],
+  "gemini_next": 1797374177.2562907,
   "recent_originals": [
-    "Теперь проблема не в нём: Как партнёры подводят Флориана Вирца в «Ливерпуле»",
-    "Почеттино об «МЮ»: «Работаем, чтобы создать философию, основанную на наших сильных сторонах. Мы пришли, чтобы настроить оптимальную стратегию для игроков и помочь клубу»",
-    "Канчельскис о Фергюсоне и черной икре: «У англичан обычно: «Фу, яйца рыбы, как это можно есть?», а ему понравилась. Я привозил ему баночки, теперь это святое для него»",
-    "Лапорта заявил, что «Барса» хотела подписать Холанда в 2022-м, а Лаутаро летом: «Мы с Райолой хотели, чтобы Эрлинг перешел, но финансы «Сити» взяли верх. Маротта сказал, что Лаутаро не продается»",
-    "Мареска после 3:3: «Игроки «Челси» были очень хороши в реализации, особенно на стандартах. В остальном они ничего не создали»",
-    "Президент «Сантоса» объяснил, почему отказался от крупного предложения «Ноттингем Форест»",
-    "Арне Слот считает, что чемпионство с «Ливерпулем» могло стоить ему работы",
     "Болельщики «Ипсвича» потребовали увольнения Гари О’Нила уже на 7-й минуте матча",
     "Никаких экспериментов: Маурисио Почеттино установил жёсткое правило для январских трансферов МЮ",
     "Эрик Кантона: «В 1929-м был экономический кризис, потом пришел Гитлер. История повторяется из-за невежества – у нас кризис и новый фашизм. Я не хочу отправлять своих детей на войну»",
@@ -1051,7 +1077,14 @@
     "Осимхен о слухах про «МЮ»: «Это уже просто раздражает – ложь распространяют те, кто не любит меня и «Галатасарай». Я многое расскажу, когда придет время»",
     "«Спартак» и сборная России поздравили Павлюченко с 45-летием",
     "Журналист The Telegraph Лоу предложил клубам АПЛ не продавать игроков «МЮ»: «Появился уникальный шанс – помочь отправить самый большой клуб Англии в Чемпионшип»",
-    "Златану сделали электроакупунктуру. Экс-форварду «Милана» установили иглы на татуированные ягодицы"
+    "Златану сделали электроакупунктуру. Экс-форварду «Милана» установили иглы на татуированные ягодицы",
+    "Руни призвал «Манчестер Юнайтед» потратиться на зимние трансферы",
+    "Андони Ираола подтвердил работу «Ливерпуля» над зимними трансферами",
+    "«Манчестер Юнайтед» нашёл потенциальное усиление атаки в Чемпионшипе",
+    "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
+    "«Реал» достиг предварительной договорённости с Эрлингом Холандом",
+    "«Рома» выдвинула два условия для перехода Ману Коне в «Челси»",
+    "Уэйн Руни: «МЮ» считает, что слишком хорош для борьбы за выживание, но может встретить Рождество на последнем месте. От вылета не застрахован никто»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1284,6 +1317,10 @@
       {
         "short": "Zlatanga elektroakupunktura muolajasi o‘tkazildi",
         "link": "https://t.me/premliga_uz/871"
+      },
+      {
+        "short": "Runi «MYu»ni transferlarga chaqirdi",
+        "link": "https://t.me/premliga_uz/872"
       }
     ]
   },
