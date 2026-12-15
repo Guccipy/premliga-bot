@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
-      "short": "Iraola Liverpulning omadsiz seriyasi haqida",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola jamoaning APLdagi joriy holati va ketma-ket uchta o‘yinda g‘alaba qozona olmagani haqida fikr bildirdi. Jamoa ayni vaqtda turnir jadvalida 4-o‘rinni egallab turibdi.\n\nIraolaning ta'kidlashicha, har bir jamoa shunday qiyin davrlarni boshdan kechiradi, ammo «Liverpul» kabi klubda bunday natijalar hech kimni qoniqtirmaydi. U oldindagi Liga kubogi o‘yini jamoaga kayfiyatni o‘zgartirish va yarimfinalga chiqish uchun yaxshi imkoniyat berishini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/162/3/share/8393ee_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471623-iraola-pro-polozhenie-liverpulya-v-turnirax-i-neudachnuyu-seriyu.html"
-    },
-    {
       "title": "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»",
       "short": "Iraola futbolchilar tatili haqida gapirdi",
       "body": "«Liverpul» ustozi Andoni Iraola futbolchilarning zich o‘yin grafigi va taqvim borasidagi talablar oshib borayotganini ta'kidladi. U FIFPro kasaba uyushmasining futbolchilarga dam berish haqidagi tashabbusiga munosabat bildirdi.\n\nIraolaning fikricha, o‘yinchilarga yozda kamida bir oy to‘liq tatil va yana bir oy mavsumoldi tayyorgarlik mashg‘ulotlari ajratilishi lozim. Hozirgi kunda har uch kunda o‘yin o‘tkazilayotgani sababli mavsum davomida futbolchilarga yetarlicha dam berishning imkoni yo‘q.",
@@ -1453,6 +1445,10 @@
       {
         "short": "Runi MYu natijalaridan shokka tushdi",
         "link": "https://t.me/premliga_uz/860"
+      },
+      {
+        "short": "Iraola Liverpulning omadsiz seriyasi haqida",
+        "link": "https://t.me/premliga_uz/861"
       }
     ]
   },
