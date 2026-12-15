@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15141,
-      15146,
-      15147,
       15148,
       15149,
       15150,
@@ -300,7 +297,10 @@
       15449,
       15430,
       15435,
-      15439
+      15439,
+      15427,
+      15450,
+      15451
     ],
     "sportsru": [
       1117460009,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🧤 Edvin van der Sar Karlos Tevesning xayrlashuv o‘yini uchun 56 yoshida mashg‘ulotlarni qayta boshladi",
-    "🗣 Arne Slot Luis Diasning sotilishini «Liverpul»ning xatolaridan biri deb tan oldi",
     "💰 Gleyzerlar oilasi agar Pochettino vaziyatni to‘g‘rilay olmasa, «Manchester Yunayted»ni sotishga tayyor",
     "👀 «Tottenxem» va «Manchester Yunayted» «Bryugge»ning ikki himoyachisini nishonga oldi",
     "⚖️ «Man Siti»ning apellyatsiyasi bo‘yicha eshituvlar ertaga boshlanadi va 24 dekabrgacha davom etadi",
@@ -897,14 +895,22 @@
     "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
     "📝 «Liverpul» Rio Ngumoxa uchun maoshi sezilarli darajada oshirilgan yangi shartnoma tayyorlamoqda",
     "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi",
-    "⚔️ «Chelsi» va «Arsenal» 71 mln funtlik Antonio Nusa uchun «PSJ» bilan kurashadi"
+    "⚔️ «Chelsi» va «Arsenal» 71 mln funtlik Antonio Nusa uchun «PSJ» bilan kurashadi",
+    "📉 46 ta o‘tkazib yuborilgan gol: «Manchester Yunayted» himoyasi Yevropaning top-5 ligalari klublari orasida eng yomoni bo‘ldi",
+    "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi"
   ],
-  "queue": [],
-  "gemini_next": 1797314474.6481376,
+  "queue": [
+    {
+      "title": "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi",
+      "short": "Mareska «Man Siti»dagi 4 oyini sarhisob qildi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska maydon tashqarisidagi muammolar va jamoaning so‘nggi natijalaridagi pasayishga qaramay, klubdagi dastlabki to‘rt oylik ishini ijobiy baholadi. U o‘zi nazorat qila oladigan narsalarga — jamoa va rivojlanishga e'tibor qaratayotganini ta'kidladi.\n\n«O‘ylashimcha, 1-noyabrgacha turnir jadvalida peshqadamlik qilayotgan edik, so‘nggi oyda esa bir nechta ochko yo‘qotdik. Ammo hozirgi vaziyatdagi barcha qiyinchiliklarni hisobga olsak, bu men uchun yoqimli sayohat bo‘ldi», — dedi Mareska.\n\nMutaxassis shuningdek, futbolchilarni har kuni yaqindan tanish orqali ko‘p narsani o‘rganganini va ularning yaxshilanishiga qanday yordam berishni tushunish muhimligini qo‘shimcha qildi.",
+      "image": "https://britball.net/_nw/154/73286635.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehnco_mareska_podvjol_itogi_pervykh_chetyrjokh_mesjacev_raboty_v_manchester_siti/2026-12-15-15450"
+    }
+  ],
+  "gemini_next": 1797319418.3084,
   "recent_originals": [
-    "Ндиай забил первый гол за «Сити» – «Челси» в пустые ворота. Вингера купили за 60+5 млн фунтов",
-    "Габриэль Гудмундссон: «На «Энфилде» мы довольны одним очком»",
-    "Дэниел Старридж объяснил, почему «Челси» может быть доволен ничьей с «Сити»",
     "Майка Ричардс назвал ничью «Манчестер Сити» и «Челси» справедливым результатом",
     "Гол Палмера «Сити» засчитали после долгой проверки ВАР на офсайд",
     "Колуилл врезался в Мартинеса, вратарь выронил мяч из рук, и тот от головы Ливая закатился в ворота. Гол «Сити» на 84-й проверяли с ВАР на предмет фола и офсайда",
@@ -1051,7 +1057,10 @@
     "«Манчестер Юнайтед» проведет трансферное совещание с Почеттино: клуб намерен усилить три позиции",
     "«Ливерпуль» готовит новый контракт для Рио Нгумоа с существенным повышением зарплаты",
     "Джеррард назвал главную проблему атаки «Ливерпуля» после ничьей с «Лидсом»",
-    "«Челси» и «Арсенал» поборются с «ПСЖ» за Антонио Нусу стоимостью 71 млн фунтов"
+    "«Челси» и «Арсенал» поборются с «ПСЖ» за Антонио Нусу стоимостью 71 млн фунтов",
+    "46 пропущенных голов: оборона «Манчестер Юнайтед» стала худшей среди клубов топ-5 лиг Европы",
+    "Энцо Мареска подвёл итоги первых четырёх месяцев работы в «Манчестер Сити»",
+    "Автогол Кински и пенальти Макберни принесли «Халл Сити» победу над «Тоттенхэмом»"
   ],
   "daily": {
     "2026-12-14": [
@@ -1316,6 +1325,10 @@
       {
         "short": "«Chelsi» va «Arsenal» Nusa uchun kurashadi",
         "link": "https://t.me/premliga_uz/828"
+      },
+      {
+        "short": "MYu himoyasi top-5 ligalarda eng yomoni bo'ldi",
+        "link": "https://t.me/premliga_uz/829"
       }
     ]
   },
