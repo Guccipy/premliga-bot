@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🥳 «Spartak» va Rossiya terma jamoasi Pavlyuchenkoni 45 yoshlik yubileyi bilan tabrikladi",
-      "short": "Pavlyuchenko 45 yoshni qarshi oldi",
-      "body": "«Spartak» klubi sobiq hujumchisi Roman Pavlyuchenkoni 45 yoshga to‘lishi munosabati bilan tabrikladi. Moskva klubi matbuot xizmati uning jamoadagi muvaffaqiyatli faoliyatini yodga oldi.\n\nRossiya terma jamoasi ham Yevro-2008 bronza medali sohibiga sihat-salomatlik va yangi zafarlar tilab bayram tabrigini e'lon qildi.\n\nE'tiborlisi, Pavlyuchenko 2008-yildan 2012-yilgacha to‘p surgan Londonning «Tottenxem» klubi matbuot xizmati sobiq futbolchisini qutlash borasida hech qanday post joylamadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/170/9/share/73c66e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471709-spartak-i-sbornaya-rossii-pozdravili-pavlyuchenko-s-45-letiem.html"
-    },
-    {
       "title": "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
       "short": "«MYu»ga futbolchi sotmaslik taklif qilindi",
       "body": "The Telegraph jurnalisti Mett Lou APL klublarini yanvar oyida «Manchester Yunayted»ga futbolchilarni sotmaslikka chaqirdi. Hozirda 19-o‘rinda borayotgan «MYu»ga yordam bermaslik orqali ularni Chempionshipga tushirib yuborish imkoniyati borligini ta'kidladi.\n\nJurnalistning fikricha, «Tottenxem» Risharlison bo‘yicha, «Chelsi» rahbariyati va «Kristal Pelas» esa Mateta bo‘yicha «MYu»dan tushgan takliflarni darhol rad etishi kerak.\n\nLou avvalroq klublar «Nyukasl»ga qarshi birlashganini eslatib, endi «Manchester Yunayted»ga nisbatan ham transfer boykotini qo‘llash vaqti kelganini bildirdi.",
@@ -1297,6 +1289,10 @@
       {
         "short": "Osimxen «MYu» haqidagi mish-mishlarni rad etdi",
         "link": "https://t.me/premliga_uz/868"
+      },
+      {
+        "short": "Pavlyuchenko 45 yoshni qarshi oldi",
+        "link": "https://t.me/premliga_uz/869"
       }
     ]
   },
