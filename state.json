@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15186,
-      15187,
-      15188,
-      15189,
-      15176,
-      15194,
       15190,
       15191,
       15192,
@@ -300,13 +294,15 @@
       15485,
       15486,
       15487,
-      15453
+      15453,
+      15488,
+      15489,
+      15490,
+      15491,
+      15492,
+      15493
     ],
     "sportsru": [
-      1117460407,
-      1117460427,
-      1117460441,
-      1117460444,
       1117460445,
       1117460502,
       1117460511,
@@ -602,7 +598,11 @@
       1117471307,
       1117471352,
       1117471416,
-      1117471467
+      1117471467,
+      1117471538,
+      1117471609,
+      1117471623,
+      1117471677
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Keyn Buyuk Britaniyada yil sportchisi sovrini haqida: «Bu men uchun katta sharaf. So‘nggi bir yilda «Bavariya» va Angliya terma jamoasida ko‘plab unutilmas lahzalar bo‘ldi»",
-    "❌ «MYu» «Pelas»dan 2-golni Xevenning xatosidan so‘ng o‘tkazdi — uni Osorio ortda qoldirdi. 4 daqiqa o‘tib himoyachi almashtirildi",
-    "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
-    "📉 «MYu» 15 turda 11 ochko bilan APLda 19-o‘rinda bormoqda. Mankunianliklar o‘zaro bahsdagi mag‘lubiyatdan so‘ng to‘plar farqiga ko‘ra «Kristal Pelas»dan oldinda",
-    "👀 «Barselona» Viktor Dokereshni Erling Xolandga muqobil sifatida ko‘rib chiqmoqda",
-    "🔒 «Bornmut» APLning uch klubi qiziqishi fonida Jeyms Xillni saqlab qolmoqchi",
-    "🎯 «Liverpul» va «Arsenal» «Palmeyras»ning yosh yulduziga da'vogarlik qilmoqda",
     "🦅 «MYu» ustidan qozonilgan 2:1 hisobidagi g‘alaba — «Kristal Pelas»ning Frank boshqaruvida APLdagi 5 o‘yinda ilk bor yutug‘i",
     "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
     "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
@@ -897,19 +890,67 @@
     "📊 85,7% g‘alaba usiz va 0% u bilan: Aleks Skottning hayratlanarli paradoksi",
     "🗣 Evra «MYu»ning hozirgi tarkibi haqida: «Ularga hatto butsalarimizni tozalashga ham ruxsat berishmasdi. Ularning hech biriga»",
     "🗣 Runi «MYu» haqida: «Maguayr va Shou — yaxshi yigitlar, ammo ular yetarlicha yaxshi emas, formalari qaytmaydi. Ular, Brunu va Reshford ayni damda tarkibda bo‘lmasligi kerak»",
-    "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»"
+    "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»",
+    "⚖️ «Jazo shafqatsiz bo‘lishi kerak»: Denni Mills «Manchester Siti» ishi haqida gapirdi",
+    "🎯 «Manchester Yunayted» yanvar oyidagi transferlar uchun uch futbolchini ko‘rib chiqmoqda",
+    "⚔️ «Chelsi», «Arsenal» va «Fulxem» «Sevilya» himoyachisi uchun kurashga qo‘shildi",
+    "🗣 Evra Morgan bilan suhbatda «Man Siti» ishi haqida: «Maydonda yutaman va yutqazaman. Ularning qilgan ishi ajoyib edi»",
+    "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
+    "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
+    "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1797358091.603564,
+  "queue": [
+    {
+      "title": "🎯 «Manchester Yunayted» yanvar oyidagi transferlar uchun uch futbolchini ko‘rib chiqmoqda",
+      "short": "MYu yanvarda uch futbolchini nishonga olgan",
+      "body": "«Manchester Yunayted» yanvardagi transfer oynasi oldidan jamoani kuchaytirish variantlarini o‘rganishda davom etmoqda. Mankunianliklar diqqat markazida uchta pozitsiya bo‘lib turibdi.\n\nKlub himoyani «Viktoriya Plzen» a'zosi Amar Memic bilan, yarimhimoyani «Milan» futbolchisi Ardon Yashari bilan va hujum chizig‘ini «Yuventus» hujumchisi Dushan Vlahovich bilan to‘ldirishni ko‘rib chiqmoqda. Vlahovichning ehtimoliy transferi taxminan 29 million funt sterlingga tushishi mumkin.",
+      "image": "https://britball.net/_nw/154/14595317.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_rassmatrivaet_trjokh_futbolistov_dlja_janvarskogo_transfernogo_okna/2026-12-15-15492"
+    },
+    {
+      "title": "⚔️ «Chelsi», «Arsenal» va «Fulxem» «Sevilya» himoyachisi uchun kurashga qo‘shildi",
+      "short": "Uch APL klubi Kike Salasga qiziqmoqda",
+      "body": "«Sevilya» markaziy himoyachisi Kike Salas Yevropaning bir qator top-klublari e'tiborini tortdi. 24 yoshli ispaniyalik futbolchi xizmatlariga Madridning «Real» klubidan tashqari «Chelsi», «Arsenal» va «Fulxem» ham jiddiy qiziqish bildirmoqda.\n\nSalas joriy mavsumda «Sevilya» safida 14 ta rasmiy o‘yinda maydonga tushib, 2 ta gol va 1 ta golli uzatmaga mualliflik qildi. Uning klub bilan amaldagi shartnomasi 2029-yilgacha mo‘ljallangan bo‘lib, shartnomadagi tovon puli miqdori 50 million yevroni tashkil etadi.",
+      "image": "https://britball.net/_nw/154/38372536.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_arsenal_i_fulkhehm_vkljuchilis_v_borbu_za_zashhitnika_sevili/2026-12-15-15493"
+    },
+    {
+      "title": "🗣 Evra Morgan bilan suhbatda «Man Siti» ishi haqida: «Maydonda yutaman va yutqazaman. Ularning qilgan ishi ajoyib edi»",
+      "short": "Evra Man Siti muvaffaqiyati haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra jurnalist Pirs Morgan bilan suhbatda «Manchester Siti»ning moliyaviy qoidabuzarliklari borasidagi ish haqida o‘z fikrini bildirdi.\n\nEvraning ta'kidlashicha, u g‘alaba va mag‘lubiyatni faqat futbol maydonida tan oladi. Morgan «Siti»ni g‘irromlikda ayblagan bo‘lsa-da, Evra mankunianliklarning maydonda ko‘rsatgan natijalari va erishgan muvaffaqiyatlari baribir tahsinga loyiq va ajoyib bo‘lganini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/153/8/share/5f7423_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471538-evra-morganu-o-dele-man-siti-ya-vyigryvayu-i-proigryvayu-na-pole-to-ch.html"
+    },
+    {
+      "title": "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
+      "short": "Runi MYu natijalaridan shokka tushdi",
+      "body": "«Manchester Yunayted» sobiq hujumchisi Ueyn Runi Avstraliya o‘rmonlarida o‘tkazilgan realiti-shoudagi ishtirokidan so‘ng jamoasining natijalaridan shokka tushganini tan oldi. U uch hafta davomida tashqi dunyo bilan aloqasiz yashagan.\n\nShu vaqt ichida «MYu» «Liverpul», «Brentford» va «Nyukasl»ga umumiy 1:10 hisobida imkoniyatni boy berib, turnir jadvalida 19-o‘ringa tushib ketgan edi. Runi bu natijalarni kutmaganini va buni ko‘rib yana o‘rmonga qaytib ketgisi kelganini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/160/9/share/6fdc5e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471609-runi-o-rezultatax-myu-vo-vremya-ego-uchastiya-v-realiti-shou-v-dzhungl.html"
+    },
+    {
+      "title": "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
+      "short": "Iraola Liverpulning omadsiz seriyasi haqida",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola jamoaning APLdagi joriy holati va ketma-ket uchta o‘yinda g‘alaba qozona olmagani haqida fikr bildirdi. Jamoa ayni vaqtda turnir jadvalida 4-o‘rinni egallab turibdi.\n\nIraolaning ta'kidlashicha, har bir jamoa shunday qiyin davrlarni boshdan kechiradi, ammo «Liverpul» kabi klubda bunday natijalar hech kimni qoniqtirmaydi. U oldindagi Liga kubogi o‘yini jamoaga kayfiyatni o‘zgartirish va yarimfinalga chiqish uchun yaxshi imkoniyat berishini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/162/3/share/8393ee_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471623-iraola-pro-polozhenie-liverpulya-v-turnirax-i-neudachnuyu-seriyu.html"
+    },
+    {
+      "title": "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»",
+      "short": "Iraola futbolchilar tatili haqida gapirdi",
+      "body": "«Liverpul» ustozi Andoni Iraola futbolchilarning zich o‘yin grafigi va taqvim borasidagi talablar oshib borayotganini ta'kidladi. U FIFPro kasaba uyushmasining futbolchilarga dam berish haqidagi tashabbusiga munosabat bildirdi.\n\nIraolaning fikricha, o‘yinchilarga yozda kamida bir oy to‘liq tatil va yana bir oy mavsumoldi tayyorgarlik mashg‘ulotlari ajratilishi lozim. Hozirgi kunda har uch kunda o‘yin o‘tkazilayotgani sababli mavsum davomida futbolchilarga yetarlicha dam berishning imkoni yo‘q.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/167/7/share/3d4b18_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471677-iraola-o-futbolnom-kalendare-trebovaniya-stanovyatsya-vse-vyshe-vsegad.html"
+    }
+  ],
+  "gemini_next": 1797360857.0912917,
   "recent_originals": [
-    "Семь клубов АПЛ включились в борьбу за талантливого марокканского вингера",
-    "Один за всех: почему «Ливерпуль» становится опасно зависимым от Флориана Вирца",
-    "Кантона против правых у власти: «Они разделяют общество, в футболе иногда кажется, что оно равноправно. Все великие игроки в истории Франции, от Копа до Платини, Зидана и Мбаппе – дети иммигрантов»",
-    "Роджерс с голом – лучший игрок матча «Ман Сити» и «Челси» с 7.8 по Индексу ГОЛа. У Палмера 7.6, у Холанда 7.5, у Доннаруммы 6.1, худший – Гвардиол с 6.0",
-    "Роджерс об изображении арестованных с Палмером: «Это была шутка – для болельщиков и остальных. Не думаю, что мы перегнули палку, вопрос исчерпан. Мы вернулись к делу и помогли «Челси»",
-    "Британское Управление по борьбе с крупным мошенничеством хочет заняться делом «Сити». Основатель Football Leaks Пинту согласился предоставить информацию",
-    "Канчельскис об «МЮ»: «Неприятно видеть нынешнее положение. Сказал: «У нас было полтора поля, и мы побеждали. У вас все есть – и вы нихрена не можете» – интервью удалили с клубного ТВ»",
-    "Кантона о победе правых в Испании: «Меня это разозлило. Правительство Санчеса образцово показало себя в вопросах исторической памяти и в палестинском вопросе»",
     "«Манчестер Юнайтед» и «Милан» претендуют на защитника сборной Германии",
     "Из трансферного разочарования в героя: семь минут, которые могут изменить судьбу Матиаса Фернандеса-Пардо",
     "Полтора года без пропущенных матчей: невероятная серия Вирджила ван Дейка прервалась",
@@ -1051,7 +1092,15 @@
     "85,7% побед без него и 0% с ним: удивительный парадокс Алекса Скотта",
     "Эвра о нынешнем составе «МЮ»: «Им бы не позволили бы даже чистить наши бутсы. Ни одному из них»",
     "Руни об «МЮ»: «Магуайр и Шоу – хорошие парни, но они уже недостаточно хороши, их форма не вернется. Их, Бруну и Рэшфорда не должно быть в составе в данный момент»",
-    "Эвра о словах Рэтклиффа про мигрантов: «Я не знаю его достаточно хорошо, чтобы назвать его расистом – то же самое я сказал про Суареса. Но они произнесли расистские слова»"
+    "Эвра о словах Рэтклиффа про мигрантов: «Я не знаю его достаточно хорошо, чтобы назвать его расистом – то же самое я сказал про Суареса. Но они произнесли расистские слова»",
+    "«Наказание должно быть суровым»: Дэнни Миллс высказался о деле «Манчестер Сити»",
+    "Уэйн Руни раскритиковал лидеров «Манчестер Юнайтед»: Фернандеш, Рэшфорд, Шоу и Магуайр должны уйти",
+    "«Манчестер Юнайтед» рассматривает трёх футболистов для январского трансферного окна",
+    "«Челси», «Арсенал» и «Фулхэм» включились в борьбу за защитника «Севильи»",
+    "Эвра – Моргану о деле «Ман Сити»: «Я выигрываю и проигрываю на поле. То, что сделали «горожане», было великолепно – хоть ты и говоришь, что они жульничали»",
+    "Руни о результатах «МЮ» во время его участия в реалити-шоу в джунглях: «Подумал: «Верните меня обратно». Не ожидал такого – возможно, я слишком наивен»",
+    "Ираола о «Ливерпуле»: «Сейчас мы 4-е в АПЛ, у нас три матча без побед – через подобное проходят все команды. В этом клубе такое не может тебя устраивать»",
+    "Ираола о футбольном календаре: «Требования становятся все выше. Всегада считал, что игрокам нужен хотя бы месяц отпуска и месяц на предсезонную подготовку»"
   ],
   "daily": {
     "2026-12-14": [
@@ -1416,9 +1465,12 @@
       {
         "short": "Evra Retkliffning gaplariga munosabat bildirdi",
         "link": "https://t.me/premliga_uz/855"
+      },
+      {
+        "short": "Denni Mills Man Siti ishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/856"
       }
     ]
   },
-  "digest_sent": "2026-12-14",
-  "last_error": "2026-12-15 17:58 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-14"
 }
