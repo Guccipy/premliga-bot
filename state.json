@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
-      "short": "Fernandesh nima uchun MYudan ketmasligi aytildi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Kuinton Fortun Brunu Fernandeshning yanvar oyidagi transfer oynasida jamoadan ketishini dargumon deb hisoblaydi. Uning fikricha, mankunianliklar sardori boshqa klubga o‘tishdan oldin «MYu» bilan sovrin yutishni maqsad qilgan.\n\nKlub 32 yoshli portugaliyalik bilan shartnomani 2028-yil yozigacha uzaytirish opsiyasini faollashtirdi. Saudiya Arabistoni klublari unga qiziqish bildirishda davom etmoqda, ammo Fortun Brunu kabi yetakchining o‘rnini bosadigan futbolchini topish qiyinligini ta'kidladi.\n\n«Brunu — jamoaning yetakchisi va sardori. O‘ylashimcha, u «MYu» bilan biror katta sovrin yutmoqchi. APLdagi g‘alaba yoki Chempionlar ligasidagi zafar uning faoliyatidagi eng yuqori nuqta bo‘lardi», — dedi Fortun.",
-      "image": "https://britball.net/_nw/154/71660898.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/snachala_nado_vyigrat_ligu_chempionov_pochemu_brunu_fernandesh_mozhet_otkazatsja_ot_ukhoda_iz_manchester_junajted/2026-12-15-15471"
-    },
-    {
       "title": "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»",
       "short": "Errera Realni eng buyuk klub deb atadi",
       "body": "«Saragosa» yarimhimoyachisi va «Manchester Yunayted»ning sobiq futbolchisi Ander Errera Madridning «Real» klubini futbol tarixidagi eng buyuk jamoa deb atadi. 37 yoshli ispaniyalik futbolchi bu haqda El Partidazo de COPE efirida gapirib o‘tdi.\n\n«Odamlarga yoqadimi-yo‘qmi, eng buyuk klub — bu «Real». Bu futbol tarixidagi eng muvaffaqiyatli jamoa. «Manchester Yunayted»da o‘ynaganingizda, bu butun umrga muhrlanib qoladi. «Boka Xuniors» va «Real»da o‘ynash ham xuddi shunday», — dedi Errera.\n\nU shuningdek, madriyliklar safida o‘ynashni orzu qilgani haqida gapirib, bu klub har bir futbolchining qalbidan chuqur joy olishini ta'kidladi.",
@@ -1385,6 +1377,10 @@
       {
         "short": "Makberni jarohat olib safdan chiqdi",
         "link": "https://t.me/premliga_uz/842"
+      },
+      {
+        "short": "Fernandesh nima uchun MYudan ketmasligi aytildi",
+        "link": "https://t.me/premliga_uz/843"
       }
     ]
   },
