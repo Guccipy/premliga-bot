@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Osimxen «MYu» haqidagi mish-mishlar borasida: «Bu shunchaki g‘ashni keltirmoqda — yolg‘onni men va «Galatasaroy»ni yoqtirmaydiganlar tarqatmoqda. Vaqti kelganda ko‘p narsani gapirib beraman»",
-      "short": "Osimxen «MYu» haqidagi mish-mishlarni rad etdi",
-      "body": "«Galatasaroy» hujumchisi Viktor Osimxen «Manchester Yunayted»ga o‘tishi mumkinligi haqidagi xabarlarni keskin rad etdi. U ertalabdan kechgacha tarqalayotgan mish-mishlar yolg‘on ekanini va bu vaziyat uning g‘ashini keltirayotganini ta'kidladi.\n\nFutbolchining so‘zlariga ko‘ra, vaqti kelganda u klub prezidenti Dursun O‘zbek bilan birgalikda barcha savollarga javob beradi va haqiqatni faqat ulardan eshitish mumkin bo‘ladi.\n\nStambul klubi prezidenti Dursun O‘zbek ham hujumchining yaqin orada jamoani tark etishi haqidagi gaplarni inkor qildi hamda Osimxen «Galatasaroy»da baxtli ekanini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/169/7/share/a859d8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471697-osimxen-o-sluxax-pro-myu-eto-uzhe-prosto-razdrazhaet-lozh-rasprostrany.html"
-    },
-    {
       "title": "🥳 «Spartak» va Rossiya terma jamoasi Pavlyuchenkoni 45 yoshlik yubileyi bilan tabrikladi",
       "short": "Pavlyuchenko 45 yoshni qarshi oldi",
       "body": "«Spartak» klubi sobiq hujumchisi Roman Pavlyuchenkoni 45 yoshga to‘lishi munosabati bilan tabrikladi. Moskva klubi matbuot xizmati uning jamoadagi muvaffaqiyatli faoliyatini yodga oldi.\n\nRossiya terma jamoasi ham Yevro-2008 bronza medali sohibiga sihat-salomatlik va yangi zafarlar tilab bayram tabrigini e'lon qildi.\n\nE'tiborlisi, Pavlyuchenko 2008-yildan 2012-yilgacha to‘p surgan Londonning «Tottenxem» klubi matbuot xizmati sobiq futbolchisini qutlash borasida hech qanday post joylamadi.",
@@ -1301,6 +1293,10 @@
       {
         "short": "Selin Dept Ronalduning vataniga bordi",
         "link": "https://t.me/premliga_uz/867"
+      },
+      {
+        "short": "Osimxen «MYu» haqidagi mish-mishlarni rad etdi",
+        "link": "https://t.me/premliga_uz/868"
       }
     ]
   },
