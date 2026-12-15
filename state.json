@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
-      "short": "Berta «Arsenal»ning maqsadlari haqida gapirdi",
-      "body": "«Arsenal» sport direktori Andrea Berta chempionlikdan so‘ng londonliklarning kelgusi maqsadlari haqida so‘z ochdi. U Golden Boy marosimida yilning eng yaxshi futbol rahbari sovrinini oladi.\n\n«Ertasigayoq futbolchilarga vazifamiz Premyer-ligada ketma-ket ikki bor g‘alaba qozonish ekanini aytdim», — dedi Berta. U, shuningdek, Mikel Artetani shubhasiz Premyer-liganing eng yaxshi murabbiyi deb atadi.\n\nChempionlar ligasi haqida to‘xtalgan mutaxassis jamoa sovrin yutishga juda yaqin kelgani va trofey qo‘lga kiritiladigan kunlar uzoq emasligini ta'kidladi.",
-      "image": "https://britball.net/_nw/154/81532896.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/andrea_berta_khochet_privesti_arsenal_ko_vtoromu_chempionstvu_podrjad_i_pobede_v_lige_chempionov/2026-12-14-15448"
-    },
-    {
       "title": "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
       "short": "«MYu» Pochettino bilan transferlarni muhokama qiladi",
       "body": "«Manchester Yunayted» rahbariyati qishki transfer rejasini muhokama qilish uchun ushbu haftada bosh murabbiy Maurisio Pochettino bilan yig‘ilish o‘tkazadi.\n\nInsayder Fabritsio Romanoning xabar berishicha, klub jamoaning turnir jadvali quyi qismida qolib ketayotganidan xavotirda. Yanvar uchun asosiy ustuvor maqsadlar — markaziy hujumchi, markaziy himoyachi va chap qanot himoyachisini sotib olish.\n\nYig‘ilishda Pochettino, klub direktorlari va boshqa rahbarlar qatnashadi. Murabbiy bo‘lajak yangi nomzodlar borasida o‘z fikrini bildirish imkoniyatiga ega bo‘ladi.",
@@ -1313,6 +1305,10 @@
       {
         "short": "«Man Siti»ning ikki rahbari ketishi mumkin",
         "link": "https://t.me/premliga_uz/823"
+      },
+      {
+        "short": "Berta «Arsenal»ning maqsadlari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/824"
       }
     ]
   },
