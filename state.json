@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
-      "short": "Dinining maqtovi muxlislarga yoqmadi",
-      "body": "«Uotford»ning sobiq hujumchisi Troy Dini «Ipsvich»ga qarshi o‘yinda (3:0) dubl qayd etgan «Nyukasl» futbolchisi Matias Fernandes-Pardoni APL 15-turining ramziy terma jamoasiga kiritgandi. Biroq ekspertning «Nihoyat, 15 turdan so‘ng u o‘zini ko‘rsatdi» degan izohi «zag‘izg‘onlar» muxlislarining e'tiroziga sabab bo‘ldi.\n\n21 yoshli futbolchi Angliyadagi faoliyatini 1 sentyabrda boshlagan, keyinchalik jarohat va xastalik tufayli ko‘p o‘yinlarni o‘tkazib yuborgan. U ushbu bahsgacha APLda bor-yo‘g‘i 4 ta o‘yinda asosiy tarkibda maydonga tushgan va umumiy 331 daqiqa o‘ynagan. Muxlislar unga 15 turdan so‘ng o‘ynay boshladi deya ta'na qilish adolatsizlik deb hisoblamoqda.",
-      "image": "https://britball.net/_nw/154/60907725.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pokhvala_s_podvokhom_pochemu_slova_troja_dini_ob_igroke_njukasla_vyzvali_nedovolstvo_fanatov/2026-12-15-15476"
-    },
-    {
       "title": "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi",
       "short": "APLdagi joriy mavsum statistik anomaliyalari",
       "body": "Premyer-liganing joriy mavsumida kutilmagan tendensiyalar kuzatilmoqda: grandlar barqaror ochko jamg‘ara olmayapti, odatiy ierarxiya esa yemirilib bormoqda.\n\n«Arsenal» 15 turdan so‘ng 34 ochko bilan 2-o‘rindan 6 ochkoga o‘zib ketdi. O‘tgan mavsumdagidan atigi 1 ochko ko‘p to‘plangan bo‘lsa-da, ustunlik uch baravarga oshdi. Biroq to‘plar nisbati (+13) 2015/16 yilgi mavsumdan beri peshqadam uchun eng yomon ko‘rsatkichdir. Shuningdek, 28 ochko to‘plagan «Manchester Siti» APL tarixida 15-turdan so‘ng 2-o‘rinni egallab turgan jamoalar orasida eng yomon natijalardan birini takrorladi. Ligada ketma-ket kamida 2 ta g‘alabaga erishgan yagona jamoa esa debyutant «Xall Siti» bo‘lib turibdi.",
@@ -1405,6 +1397,10 @@
       {
         "short": "Chelsi bosniyalik iqtidorga qiziqmoqda",
         "link": "https://t.me/premliga_uz/847"
+      },
+      {
+        "short": "Dinining maqtovi muxlislarga yoqmadi",
+        "link": "https://t.me/premliga_uz/848"
       }
     ]
   },
