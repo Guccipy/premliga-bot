@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Manchester Yunayted» yanvar oyidagi transferlar uchun uch futbolchini ko‘rib chiqmoqda",
-      "short": "MYu yanvarda uch futbolchini nishonga olgan",
-      "body": "«Manchester Yunayted» yanvardagi transfer oynasi oldidan jamoani kuchaytirish variantlarini o‘rganishda davom etmoqda. Mankunianliklar diqqat markazida uchta pozitsiya bo‘lib turibdi.\n\nKlub himoyani «Viktoriya Plzen» a'zosi Amar Memic bilan, yarimhimoyani «Milan» futbolchisi Ardon Yashari bilan va hujum chizig‘ini «Yuventus» hujumchisi Dushan Vlahovich bilan to‘ldirishni ko‘rib chiqmoqda. Vlahovichning ehtimoliy transferi taxminan 29 million funt sterlingga tushishi mumkin.",
-      "image": "https://britball.net/_nw/154/14595317.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_rassmatrivaet_trjokh_futbolistov_dlja_janvarskogo_transfernogo_okna/2026-12-15-15492"
-    },
-    {
       "title": "⚔️ «Chelsi», «Arsenal» va «Fulxem» «Sevilya» himoyachisi uchun kurashga qo‘shildi",
       "short": "Uch APL klubi Kike Salasga qiziqmoqda",
       "body": "«Sevilya» markaziy himoyachisi Kike Salas Yevropaning bir qator top-klublari e'tiborini tortdi. 24 yoshli ispaniyalik futbolchi xizmatlariga Madridning «Real» klubidan tashqari «Chelsi», «Arsenal» va «Fulxem» ham jiddiy qiziqish bildirmoqda.\n\nSalas joriy mavsumda «Sevilya» safida 14 ta rasmiy o‘yinda maydonga tushib, 2 ta gol va 1 ta golli uzatmaga mualliflik qildi. Uning klub bilan amaldagi shartnomasi 2029-yilgacha mo‘ljallangan bo‘lib, shartnomadagi tovon puli miqdori 50 million yevroni tashkil etadi.",
@@ -1469,6 +1461,10 @@
       {
         "short": "Denni Mills Man Siti ishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/856"
+      },
+      {
+        "short": "MYu yanvarda uch futbolchini nishonga olgan",
+        "link": "https://t.me/premliga_uz/857"
       }
     ]
   },
