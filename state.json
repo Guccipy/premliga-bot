@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Chelsi», «Arsenal» va «Fulxem» «Sevilya» himoyachisi uchun kurashga qo‘shildi",
-      "short": "Uch APL klubi Kike Salasga qiziqmoqda",
-      "body": "«Sevilya» markaziy himoyachisi Kike Salas Yevropaning bir qator top-klublari e'tiborini tortdi. 24 yoshli ispaniyalik futbolchi xizmatlariga Madridning «Real» klubidan tashqari «Chelsi», «Arsenal» va «Fulxem» ham jiddiy qiziqish bildirmoqda.\n\nSalas joriy mavsumda «Sevilya» safida 14 ta rasmiy o‘yinda maydonga tushib, 2 ta gol va 1 ta golli uzatmaga mualliflik qildi. Uning klub bilan amaldagi shartnomasi 2029-yilgacha mo‘ljallangan bo‘lib, shartnomadagi tovon puli miqdori 50 million yevroni tashkil etadi.",
-      "image": "https://britball.net/_nw/154/38372536.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_arsenal_i_fulkhehm_vkljuchilis_v_borbu_za_zashhitnika_sevili/2026-12-15-15493"
-    },
-    {
       "title": "🗣 Evra Morgan bilan suhbatda «Man Siti» ishi haqida: «Maydonda yutaman va yutqazaman. Ularning qilgan ishi ajoyib edi»",
       "short": "Evra Man Siti muvaffaqiyati haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra jurnalist Pirs Morgan bilan suhbatda «Manchester Siti»ning moliyaviy qoidabuzarliklari borasidagi ish haqida o‘z fikrini bildirdi.\n\nEvraning ta'kidlashicha, u g‘alaba va mag‘lubiyatni faqat futbol maydonida tan oladi. Morgan «Siti»ni g‘irromlikda ayblagan bo‘lsa-da, Evra mankunianliklarning maydonda ko‘rsatgan natijalari va erishgan muvaffaqiyatlari baribir tahsinga loyiq va ajoyib bo‘lganini aytdi.",
@@ -1465,6 +1457,10 @@
       {
         "short": "MYu yanvarda uch futbolchini nishonga olgan",
         "link": "https://t.me/premliga_uz/857"
+      },
+      {
+        "short": "Uch APL klubi Kike Salasga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/858"
       }
     ]
   },
