@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15131,
-      15133,
-      15134,
-      15136,
-      15135,
-      15137,
       15138,
       15139,
       15140,
@@ -300,7 +294,13 @@
       15441,
       15443,
       15444,
-      15445
+      15445,
+      15425,
+      15432,
+      15446,
+      15447,
+      15448,
+      15449
     ],
     "sportsru": [
       1117460009,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Laporta «Barsa» 2022 yilda Xolandni, yozda esa Lautaroni olmoqchi bo‘lganini aytdi: «Rayola ikkimiz Erling o‘tishini xohlagandik, biroq «Siti»ning moliyasi ustun keldi. Marotta esa Lautaro sotilmasligini bildirdi»",
-    "🗣 «Santos» prezidenti nima uchun «Nottingem Forest»ning katta taklifini rad etganini tushuntirdi",
-    "😡 «Ipsvich» muxlislari o‘yinning 7-daqiqasidayoq Gari O’Nilning iste'fosini talab qilishdi",
-    "❌ Hech qanday tajribalar yo‘q: Maurisio Pochettino «MYu»ning yanvar transferlari uchun qat'iy qoida o‘rnatdi",
-    "🗣 Erik Kantona: «1929 yilda iqtisodiy inqiroz bo‘lgan, keyin Gitler kelgan. Jaholat tufayli tarix takrorlanmoqda — bizda inqiroz va yangi fashizm bor. Farzandlarimni urushga jo‘natishni xohlamayman»",
-    "🗣 Kanchelskis Bekxem haqida: «U «MYu»dan ketganimdan keyin o‘ynab ketdi — bu haqda hatto kitobida ham yozgan. Agar qolsam, unda imkoniyat juda kam bo‘ladi deb o‘ylagandim»",
     "🗣 Nevill Palmer va Rojers haqida: «O‘zimiz ham tonggacha ichardik, bu meni xijolat qilmaydi, biroq hozir ayni vaqti emasdi. Ularning o‘yin darajasi tushib ketdi, 6-8 haftadan beri norozi edim»",
     "⚽️ «Arsenal» Adamsning qoidabuzarliklaridan so'ng «Bornmut»ga penaltidan ikki bor gol urdi",
     "🗣 Andrey Kanchelskis: «Futbolda ma'lum darajada kattalarga bo'ysunish bo'lishi kerak — katta jamoaga kelganda avval talablarni tushunib olish lozim. Hozir bu borada muammo bordek»",
@@ -897,17 +891,58 @@
     "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
     "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
     "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
-    "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti"
+    "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti",
+    "🚑 «Koventri» ustidan qozonilgan 6:0 hisobidagi g‘alaba «Aston Villa» uchun «Chelsi» bilan o‘yin oldidan ikki futbolchining yo‘qotilishiga aylandi",
+    "⚡️ «Manchester Yunayted» yanvarda Lisandro Martinesni sotib yuborishi mumkin",
+    "🤔 Brunu Fernandeshni zaxirada qoldirish vaqti keldimi? «Manchester Yunayted» sardorining statistikasi bahslarga sabab bo‘ldi",
+    "🚪 «Manchester Siti»ning ikki rahbari yanvarda klubni tark etishi mumkin, biroq muxlislar jamoaga sodiq qolmoqda",
+    "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
+    "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi"
   ],
-  "queue": [],
-  "gemini_next": 1797295070.6357064,
+  "queue": [
+    {
+      "title": "⚡️ «Manchester Yunayted» yanvarda Lisandro Martinesni sotib yuborishi mumkin",
+      "short": "«MYu» Martinesni yanvarda sotishi mumkin",
+      "body": "«Manchester Yunayted» markaziy himoyachisi Lisandro Martinesning klubdagi kelajagi mavhum bo‘lib turibdi.\n\nThe Sun xabariga ko‘ra, klub 28 yoshli argentinalik futbolchi bilan shartnomani hali uzaytirgani yo‘q. Amaldagi bitim 2027-yil yozigacha mo‘ljallangan bo‘lib, yana bir mavsumga uzaytirish bandiga ega. Agar «MYu» bu bandni yanvargacha faollashtirmasa, Martines xorij klublari bilan muzokara olib borishi mumkin bo‘ladi.\n\nFutbolchini tekinga qo‘ldan chiqarmaslik uchun mankunianliklar uni qishda sotishni ko‘rib chiqishga tayyor. Himoyachi hozirda tarkibdan tashqarida va so‘nggi 3 o‘yinni o‘tkazib yubordi.",
+      "image": "https://britball.net/_nw/154/16785085.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_mozhet_prodat_lisandro_martinesa_v_janvare/2026-12-14-15432"
+    },
+    {
+      "title": "🤔 Brunu Fernandeshni zaxirada qoldirish vaqti keldimi? «Manchester Yunayted» sardorining statistikasi bahslarga sabab bo‘ldi",
+      "short": "Brunu Fernandeshning statistikasi bahslarga sabab bo‘ldi",
+      "body": "«Manchester Yunayted» sardori Brunu Fernandesh so‘nggi o‘yinlarda to‘pni ko‘p yo‘qotgani tufayli tanqidlar nishoniga aylandi.\n\nStatistikaga ko‘ra, portugaliyalik yarimhimoyachi to‘liq o‘ynagan so‘nggi 5 ta bahsning har birida to‘pni kamida 20 martadan yo‘qotgan: «Kristal Pelas» va «RB Leypsig» bilan 26 martadan, «Koventri» bilan 25, «Nyukasl» bilan 22 va «Brentford» bilan 20 marta.\n\nMuxlislar uni «to‘p yo‘qotish mashinasi» deb atab, asosiy tarkibdagi o‘rnini shubha ostiga olishmoqda. Bu holat qisman keskin va murakkab paslar berishga urinish bilan bog‘liq bo‘lsa-da, «MYu»ning 15 turda atigi 11 ochko jamg‘argani fonida bahslar kuchaygan.",
+      "image": "https://britball.net/_nw/154/00226623.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pora_ostavit_brunu_fernandesha_na_skamejke_statistika_kapitana_manchester_junajted_vyzvala_spory/2026-12-14-15446"
+    },
+    {
+      "title": "🚪 «Manchester Siti»ning ikki rahbari yanvarda klubni tark etishi mumkin, biroq muxlislar jamoaga sodiq qolmoqda",
+      "short": "«Man Siti»ning ikki rahbari ketishi mumkin",
+      "body": "«Manchester Siti»dagi moliyaviy qoidabuzarliklar bo‘yicha tekshiruvlar fonida klub rahbariyatida jiddiy o‘zgarishlar kutilmoqda.\n\niNews xabariga ko‘ra, bosh ijrochi direktor Ferran Soriano va direktor Saymon Pirs ish bo‘yicha yakuniy qaror e'lon qilingach, yanvarda lavozimidan ketishi mumkin. Soriano oilasini Ispaniyaga qaytarishga tayyorgarlik ko‘rmoqda. Ular 850 mln funtlik munozarali sxemada ishtirok etganlikda gumonlanmoqda.\n\nShunga qaramay, klub egasi Shayx Mansur va rais Xaldun Al-Muborak muxlislar qo‘lloviga ega. Ishqibozlar jamoa quyi ligaga tushirib yuborilgan taqdirda ham klubga sodiq qolishlarini bildirishmoqda.",
+      "image": "https://britball.net/_nw/154/38563438.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dva_rukovoditelja_manchester_siti_mogut_pokinut_klub_v_janvare_no_bolelshhiki_sokhranjajut_vernost_komande/2026-12-14-15447"
+    },
+    {
+      "title": "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
+      "short": "Berta «Arsenal»ning maqsadlari haqida gapirdi",
+      "body": "«Arsenal» sport direktori Andrea Berta chempionlikdan so‘ng londonliklarning kelgusi maqsadlari haqida so‘z ochdi. U Golden Boy marosimida yilning eng yaxshi futbol rahbari sovrinini oladi.\n\n«Ertasigayoq futbolchilarga vazifamiz Premyer-ligada ketma-ket ikki bor g‘alaba qozonish ekanini aytdim», — dedi Berta. U, shuningdek, Mikel Artetani shubhasiz Premyer-liganing eng yaxshi murabbiyi deb atadi.\n\nChempionlar ligasi haqida to‘xtalgan mutaxassis jamoa sovrin yutishga juda yaqin kelgani va trofey qo‘lga kiritiladigan kunlar uzoq emasligini ta'kidladi.",
+      "image": "https://britball.net/_nw/154/81532896.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/andrea_berta_khochet_privesti_arsenal_ko_vtoromu_chempionstvu_podrjad_i_pobede_v_lige_chempionov/2026-12-14-15448"
+    },
+    {
+      "title": "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
+      "short": "«MYu» Pochettino bilan transferlarni muhokama qiladi",
+      "body": "«Manchester Yunayted» rahbariyati qishki transfer rejasini muhokama qilish uchun ushbu haftada bosh murabbiy Maurisio Pochettino bilan yig‘ilish o‘tkazadi.\n\nInsayder Fabritsio Romanoning xabar berishicha, klub jamoaning turnir jadvali quyi qismida qolib ketayotganidan xavotirda. Yanvar uchun asosiy ustuvor maqsadlar — markaziy hujumchi, markaziy himoyachi va chap qanot himoyachisini sotib olish.\n\nYig‘ilishda Pochettino, klub direktorlari va boshqa rahbarlar qatnashadi. Murabbiy bo‘lajak yangi nomzodlar borasida o‘z fikrini bildirish imkoniyatiga ega bo‘ladi.",
+      "image": "https://britball.net/_nw/154/15118188.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_provedet_transfernoe_soveshhanie_s_pochettino_klub_nameren_usilit_tri_pozicii/2026-12-14-15449"
+    }
+  ],
+  "gemini_next": 1797300067.8182228,
   "recent_originals": [
-    "Почеттино об «МЮ»: «Я не главный тренер, а менеджер, потому что должен всем управлять. Я занимаюсь поиском игроков и трансферами, слежу, чтобы игроки были в форме»",
-    "Эрик Кантона: «Обожаю зрелищный футбол. А кто в него играет? «Барселона». Кройфф не звал меня туда, я играл за «МЮ», в таком клубе либо играешь до конца карьеры, либо ты глуп и уходишь»",
-    "«Челси» сохраняет возможность возвращения Жоау Феликса",
-    "«Ньюкасл» разгромил «Ипсвич», «Брентфорд» победил «Фулхэм», «Ливерпуль» потерял очки",
-    "Леви Колвилл: «Мы должны соответствовать уровню этого матча»",
-    "Доминик Собослаи: «Мы заслуживали большего в матче с «Лидсом»",
     "Ираола о 0:0 с «Лидсом»: «Ливерпуль» должен был выигрывать и сегодня, и у «Порту», но все решает реализация. Когда у тебя есть такие моменты, нужно забивать»",
     "У Холанда 25 голов в 27 матчах сезона за клуб и сборную. Форвард «Ман Сити» забил «Челси»",
     "Холанд – первый игрок, забивший 125 голов в АПЛ меньше чем за 150 игр. Форварду «Ман Сити» понадобилось 147 матчей",
@@ -1051,7 +1086,13 @@
     "Джеррард о словах Слота про нереалистичные ожидания в «Ливерпуле»: «В этом клубе планка всегда высока. В 1-й год он был великолепен, во 2-й команда выглядела ужасно – скучная, медленная игра»",
     "Эвра о чемпионском матче «Ман Сити» в 2012-м: «Самое большое ограбление. «КПР» узнали, что не вылетят, и не играли в полную силу, расслабились. Это человеческая природа»",
     "Ван дер Сар тренируется с клубом 3-й лиги Нидерландов, чтобы подготовиться к прощальному матчу Тевеса.  Так же экс-вратарь делал перед матчем легенд «МЮ»",
-    "«Тоттенхэм» уступил «Халлу» 0:2, владея мячом 79% времени матча. «Шпоры» не побеждают в 3 играх АПЛ подряд"
+    "«Тоттенхэм» уступил «Халлу» 0:2, владея мячом 79% времени матча. «Шпоры» не побеждают в 3 играх АПЛ подряд",
+    "Разгром «Ковентри» со счётом 6:0 обернулся для «Астон Виллы» потерей двух футболистов перед матчем с «Челси»",
+    "«Манчестер Юнайтед» может продать Лисандро Мартинеса в январе",
+    "Пора оставить Бруну Фернандеша на скамейке? Статистика капитана «Манчестер Юнайтед» вызвала споры",
+    "Два руководителя «Манчестер Сити» могут покинуть клуб в январе, но болельщики сохраняют верность команде",
+    "Андреа Берта хочет привести «Арсенал» ко второму чемпионству подряд и победе в Лиге чемпионов",
+    "«Манчестер Юнайтед» проведет трансферное совещание с Почеттино: клуб намерен усилить три позиции"
   ],
   "daily": {
     "2026-12-14": [
@@ -1280,6 +1321,10 @@
       {
         "short": "«Tottenxem» «Xall»ga mag'lub bo'ldi",
         "link": "https://t.me/premliga_uz/819"
+      },
+      {
+        "short": "«Aston Villa» «Chelsi» oldidan ikki futbolchisini…",
+        "link": "https://t.me/premliga_uz/820"
       }
     ]
   },
