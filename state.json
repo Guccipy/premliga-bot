@@ -900,7 +900,7 @@
     "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»"
   ],
   "queue": [],
-  "gemini_next": 1797362838.9326422,
+  "gemini_next": 1797366720.311953,
   "recent_originals": [
     "«Манчестер Юнайтед» и «Милан» претендуют на защитника сборной Германии",
     "Из трансферного разочарования в героя: семь минут, которые могут изменить судьбу Матиаса Фернандеса-Пардо",
@@ -1448,5 +1448,5 @@
     ]
   },
   "digest_sent": "2026-12-15",
-  "last_error": "2026-12-15 19:17 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-15 19:32 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
