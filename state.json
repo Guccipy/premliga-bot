@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤔 Brunu Fernandeshni zaxirada qoldirish vaqti keldimi? «Manchester Yunayted» sardorining statistikasi bahslarga sabab bo‘ldi",
-      "short": "Brunu Fernandeshning statistikasi bahslarga sabab bo‘ldi",
-      "body": "«Manchester Yunayted» sardori Brunu Fernandesh so‘nggi o‘yinlarda to‘pni ko‘p yo‘qotgani tufayli tanqidlar nishoniga aylandi.\n\nStatistikaga ko‘ra, portugaliyalik yarimhimoyachi to‘liq o‘ynagan so‘nggi 5 ta bahsning har birida to‘pni kamida 20 martadan yo‘qotgan: «Kristal Pelas» va «RB Leypsig» bilan 26 martadan, «Koventri» bilan 25, «Nyukasl» bilan 22 va «Brentford» bilan 20 marta.\n\nMuxlislar uni «to‘p yo‘qotish mashinasi» deb atab, asosiy tarkibdagi o‘rnini shubha ostiga olishmoqda. Bu holat qisman keskin va murakkab paslar berishga urinish bilan bog‘liq bo‘lsa-da, «MYu»ning 15 turda atigi 11 ochko jamg‘argani fonida bahslar kuchaygan.",
-      "image": "https://britball.net/_nw/154/00226623.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pora_ostavit_brunu_fernandesha_na_skamejke_statistika_kapitana_manchester_junajted_vyzvala_spory/2026-12-14-15446"
-    },
-    {
       "title": "🚪 «Manchester Siti»ning ikki rahbari yanvarda klubni tark etishi mumkin, biroq muxlislar jamoaga sodiq qolmoqda",
       "short": "«Man Siti»ning ikki rahbari ketishi mumkin",
       "body": "«Manchester Siti»dagi moliyaviy qoidabuzarliklar bo‘yicha tekshiruvlar fonida klub rahbariyatida jiddiy o‘zgarishlar kutilmoqda.\n\niNews xabariga ko‘ra, bosh ijrochi direktor Ferran Soriano va direktor Saymon Pirs ish bo‘yicha yakuniy qaror e'lon qilingach, yanvarda lavozimidan ketishi mumkin. Soriano oilasini Ispaniyaga qaytarishga tayyorgarlik ko‘rmoqda. Ular 850 mln funtlik munozarali sxemada ishtirok etganlikda gumonlanmoqda.\n\nShunga qaramay, klub egasi Shayx Mansur va rais Xaldun Al-Muborak muxlislar qo‘lloviga ega. Ishqibozlar jamoa quyi ligaga tushirib yuborilgan taqdirda ham klubga sodiq qolishlarini bildirishmoqda.",
@@ -1321,6 +1313,10 @@
       {
         "short": "«MYu» Martinesni yanvarda sotishi mumkin",
         "link": "https://t.me/premliga_uz/821"
+      },
+      {
+        "short": "Brunu Fernandeshning statistikasi bahslarga sabab…",
+        "link": "https://t.me/premliga_uz/822"
       }
     ]
   },
