@@ -899,16 +899,7 @@
     "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
     "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi"
   ],
-  "queue": [
-    {
-      "title": "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi",
-      "short": "«Roma» Konening transferiga shart qo‘ydi",
-      "body": "«Chelsi» yanvardagi transfer oynasi oldidan «Roma» yarimhimoyachisi Manu Konega bo‘lgan qiziqishini qayta tikladi. Italiya klubi 25 yoshli fransiyalik futbolchini kamida 60 million yevroga baholamoqda.\n\nLekin «Roma» rahbariyati futbolchini faqat ikkita shart bajarilganda qo‘yib yuborishga tayyor: Konening o‘rnini bosa oladigan yarimhimoyachi sotib olish hamda Jan Pyero Gasperini jamoasi uchun yangi chap qanot himoyachisini taklif etish. Futbolchining o‘zi APLga o‘tishga qarshi emas.",
-      "image": "https://britball.net/_nw/155/00205217.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/roma_vydvinula_dva_uslovija_dlja_perekhoda_manu_kone_v_chelsi/2026-12-15-15509"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797374177.2562907,
   "recent_originals": [
     "Болельщики «Ипсвича» потребовали увольнения Гари О’Нила уже на 7-й минуте матча",
@@ -1309,6 +1300,10 @@
       {
         "short": "«Barselona» va «Arsenal» YeCHLda",
         "link": "https://t.me/premliga_uz/875"
+      },
+      {
+        "short": "«Roma» Konening transferiga shart qo‘ydi",
+        "link": "https://t.me/premliga_uz/876"
       }
     ]
   },
