@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
-      "short": "Runi MYu natijalaridan shokka tushdi",
-      "body": "«Manchester Yunayted» sobiq hujumchisi Ueyn Runi Avstraliya o‘rmonlarida o‘tkazilgan realiti-shoudagi ishtirokidan so‘ng jamoasining natijalaridan shokka tushganini tan oldi. U uch hafta davomida tashqi dunyo bilan aloqasiz yashagan.\n\nShu vaqt ichida «MYu» «Liverpul», «Brentford» va «Nyukasl»ga umumiy 1:10 hisobida imkoniyatni boy berib, turnir jadvalida 19-o‘ringa tushib ketgan edi. Runi bu natijalarni kutmaganini va buni ko‘rib yana o‘rmonga qaytib ketgisi kelganini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/160/9/share/6fdc5e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471609-runi-o-rezultatax-myu-vo-vremya-ego-uchastiya-v-realiti-shou-v-dzhungl.html"
-    },
-    {
       "title": "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
       "short": "Iraola Liverpulning omadsiz seriyasi haqida",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola jamoaning APLdagi joriy holati va ketma-ket uchta o‘yinda g‘alaba qozona olmagani haqida fikr bildirdi. Jamoa ayni vaqtda turnir jadvalida 4-o‘rinni egallab turibdi.\n\nIraolaning ta'kidlashicha, har bir jamoa shunday qiyin davrlarni boshdan kechiradi, ammo «Liverpul» kabi klubda bunday natijalar hech kimni qoniqtirmaydi. U oldindagi Liga kubogi o‘yini jamoaga kayfiyatni o‘zgartirish va yarimfinalga chiqish uchun yaxshi imkoniyat berishini qo‘shimcha qildi.",
@@ -1457,6 +1449,10 @@
       {
         "short": "Evra Man Siti muvaffaqiyati haqida gapirdi",
         "link": "https://t.me/premliga_uz/859"
+      },
+      {
+        "short": "Runi MYu natijalaridan shokka tushdi",
+        "link": "https://t.me/premliga_uz/860"
       }
     ]
   },
