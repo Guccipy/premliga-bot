@@ -899,16 +899,7 @@
     "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
     "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi"
   ],
-  "queue": [
-    {
-      "title": "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
-      "short": "«MYu» Pochettino bilan transferlarni muhokama qiladi",
-      "body": "«Manchester Yunayted» rahbariyati qishki transfer rejasini muhokama qilish uchun ushbu haftada bosh murabbiy Maurisio Pochettino bilan yig‘ilish o‘tkazadi.\n\nInsayder Fabritsio Romanoning xabar berishicha, klub jamoaning turnir jadvali quyi qismida qolib ketayotganidan xavotirda. Yanvar uchun asosiy ustuvor maqsadlar — markaziy hujumchi, markaziy himoyachi va chap qanot himoyachisini sotib olish.\n\nYig‘ilishda Pochettino, klub direktorlari va boshqa rahbarlar qatnashadi. Murabbiy bo‘lajak yangi nomzodlar borasida o‘z fikrini bildirish imkoniyatiga ega bo‘ladi.",
-      "image": "https://britball.net/_nw/154/15118188.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_provedet_transfernoe_soveshhanie_s_pochettino_klub_nameren_usilit_tri_pozicii/2026-12-14-15449"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797300067.8182228,
   "recent_originals": [
     "Ираола о 0:0 с «Лидсом»: «Ливерпуль» должен был выигрывать и сегодня, и у «Порту», но все решает реализация. Когда у тебя есть такие моменты, нужно забивать»",
@@ -1309,6 +1300,10 @@
       {
         "short": "Berta «Arsenal»ning maqsadlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/824"
+      },
+      {
+        "short": "«MYu» Pochettino bilan transferlarni muhokama qiladi",
+        "link": "https://t.me/premliga_uz/825"
       }
     ]
   },
