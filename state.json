@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15182,
-      15183,
       15184,
       15185,
       15186,
@@ -300,7 +298,9 @@
       15481,
       15482,
       15483,
-      15484
+      15484,
+      15485,
+      15486
     ],
     "sportsru": [
       1117460400,
@@ -900,7 +900,7 @@
     "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»"
   ],
   "queue": [],
-  "gemini_next": 1797349795.7908876,
+  "gemini_next": 1797350455.2409976,
   "recent_originals": [
     "Семь клубов АПЛ включились в борьбу за талантливого марокканского вингера",
     "Один за всех: почему «Ливерпуль» становится опасно зависимым от Флориана Вирца",
@@ -1420,5 +1420,5 @@
     ]
   },
   "digest_sent": "2026-12-14",
-  "last_error": "2026-12-15 15:39 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+  "last_error": "2026-12-15 15:50 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
