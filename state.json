@@ -899,16 +899,7 @@
     "📉 46 ta o‘tkazib yuborilgan gol: «Manchester Yunayted» himoyasi Yevropaning top-5 ligalari klublari orasida eng yomoni bo‘ldi",
     "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi"
   ],
-  "queue": [
-    {
-      "title": "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi",
-      "short": "Mareska «Man Siti»dagi 4 oyini sarhisob qildi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska maydon tashqarisidagi muammolar va jamoaning so‘nggi natijalaridagi pasayishga qaramay, klubdagi dastlabki to‘rt oylik ishini ijobiy baholadi. U o‘zi nazorat qila oladigan narsalarga — jamoa va rivojlanishga e'tibor qaratayotganini ta'kidladi.\n\n«O‘ylashimcha, 1-noyabrgacha turnir jadvalida peshqadamlik qilayotgan edik, so‘nggi oyda esa bir nechta ochko yo‘qotdik. Ammo hozirgi vaziyatdagi barcha qiyinchiliklarni hisobga olsak, bu men uchun yoqimli sayohat bo‘ldi», — dedi Mareska.\n\nMutaxassis shuningdek, futbolchilarni har kuni yaqindan tanish orqali ko‘p narsani o‘rganganini va ularning yaxshilanishiga qanday yordam berishni tushunish muhimligini qo‘shimcha qildi.",
-      "image": "https://britball.net/_nw/154/73286635.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehnco_mareska_podvjol_itogi_pervykh_chetyrjokh_mesjacev_raboty_v_manchester_siti/2026-12-15-15450"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797319418.3084,
   "recent_originals": [
     "Майка Ричардс назвал ничью «Манчестер Сити» и «Челси» справедливым результатом",
@@ -1329,6 +1320,10 @@
       {
         "short": "MYu himoyasi top-5 ligalarda eng yomoni bo'ldi",
         "link": "https://t.me/premliga_uz/829"
+      },
+      {
+        "short": "Mareska «Man Siti»dagi 4 oyini sarhisob qildi",
+        "link": "https://t.me/premliga_uz/830"
       }
     ]
   },
