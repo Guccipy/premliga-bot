@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⛔️ Joze Mourinyu Endrikning «Manchester Yunayted»ga transferini taqiqlab qo‘ydi",
-      "short": "Mourinyu Endrikning MYuga o‘tishini blokladi",
-      "body": "«Real» bosh murabbiyi Joze Mourinyu braziliyalik hujumchi Endrikning yanvar oyida «Manchester Yunayted»ga o‘tishi mumkin bo‘lgan transferini shaxsan taqiqlab qo‘ydi.\n\nMankunianliklar boldiridan jarohat olib tiklanayotgan Benyamin Sheshkoga raqobat tug‘diradigan markaziy hujumchi qidirmoqda. Endrikka «Arsenal» ham jiddiy qiziqish bildirayotgani aytilmoqda.\n\nMavsumda atigi bir marta La Ligada asosiy tarkibda tushgan 20 yoshli braziliyalik kam o‘yin amaliyotiga ega bo‘lishiga qaramay, Mourinyu La Liga va Chempionlar ligasidagi kurash uchun uni jamoada olib qolmoqchi.",
-      "image": "https://britball.net/_nw/154/23118327.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zhoze_mourinju_zablokiroval_transfer_ehndrika_v_manchester_junajted/2026-12-15-15460"
-    },
-    {
       "title": "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
       "short": "Transfer daydzhesti: Foden, Nusa va MYu",
       "body": "«Chelsi» «Manchester Siti» yarimhimoyachisi Fil Foden va shaharliklarning yana bir futbolchisi bilan muzokaralarni boshladi.\n\n«Manchester Yunayted» tarkibni kuchaytirish ishlarini faollashtirdi. Mankunianliklar ro‘yxatida Ardon Yashari, Jon Stounz hamda «Monako» hujumchisi Folarin Balogun bor.\n\n«Arsenal» uchun «RB Leyptsig» vingeri Antonio Nusani 100 million yevroga sotib olish ham foydali bitim bo‘lishi mumkin. «Liverpul» esa yosh iqtidor Rio Ngumoxa bilan shartnomani uzaytirishga yaqinlashdi va Ugo Ekitike jarohatidan tiklanishda muammo bo‘lsa, zaxira rejasini tayyorladi.",
@@ -1357,6 +1349,10 @@
       {
         "short": "«Napoli» Zirkzee bo‘yicha muzokara boshladi",
         "link": "https://t.me/premliga_uz/832"
+      },
+      {
+        "short": "Mourinyu Endrikning MYuga o‘tishini blokladi",
+        "link": "https://t.me/premliga_uz/833"
       }
     ]
   },
