@@ -899,16 +899,7 @@
     "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
     "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»",
-      "short": "Iraola futbolchilar tatili haqida gapirdi",
-      "body": "«Liverpul» ustozi Andoni Iraola futbolchilarning zich o‘yin grafigi va taqvim borasidagi talablar oshib borayotganini ta'kidladi. U FIFPro kasaba uyushmasining futbolchilarga dam berish haqidagi tashabbusiga munosabat bildirdi.\n\nIraolaning fikricha, o‘yinchilarga yozda kamida bir oy to‘liq tatil va yana bir oy mavsumoldi tayyorgarlik mashg‘ulotlari ajratilishi lozim. Hozirgi kunda har uch kunda o‘yin o‘tkazilayotgani sababli mavsum davomida futbolchilarga yetarlicha dam berishning imkoni yo‘q.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/167/7/share/3d4b18_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471677-iraola-o-futbolnom-kalendare-trebovaniya-stanovyatsya-vse-vyshe-vsegad.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797360857.0912917,
   "recent_originals": [
     "«Манчестер Юнайтед» и «Милан» претендуют на защитника сборной Германии",
@@ -1449,6 +1440,10 @@
       {
         "short": "Iraola Liverpulning omadsiz seriyasi haqida",
         "link": "https://t.me/premliga_uz/861"
+      },
+      {
+        "short": "Iraola futbolchilar tatili haqida gapirdi",
+        "link": "https://t.me/premliga_uz/862"
       }
     ]
   },
