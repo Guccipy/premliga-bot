@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚪 «Manchester Siti»ning ikki rahbari yanvarda klubni tark etishi mumkin, biroq muxlislar jamoaga sodiq qolmoqda",
-      "short": "«Man Siti»ning ikki rahbari ketishi mumkin",
-      "body": "«Manchester Siti»dagi moliyaviy qoidabuzarliklar bo‘yicha tekshiruvlar fonida klub rahbariyatida jiddiy o‘zgarishlar kutilmoqda.\n\niNews xabariga ko‘ra, bosh ijrochi direktor Ferran Soriano va direktor Saymon Pirs ish bo‘yicha yakuniy qaror e'lon qilingach, yanvarda lavozimidan ketishi mumkin. Soriano oilasini Ispaniyaga qaytarishga tayyorgarlik ko‘rmoqda. Ular 850 mln funtlik munozarali sxemada ishtirok etganlikda gumonlanmoqda.\n\nShunga qaramay, klub egasi Shayx Mansur va rais Xaldun Al-Muborak muxlislar qo‘lloviga ega. Ishqibozlar jamoa quyi ligaga tushirib yuborilgan taqdirda ham klubga sodiq qolishlarini bildirishmoqda.",
-      "image": "https://britball.net/_nw/154/38563438.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dva_rukovoditelja_manchester_siti_mogut_pokinut_klub_v_janvare_no_bolelshhiki_sokhranjajut_vernost_komande/2026-12-14-15447"
-    },
-    {
       "title": "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
       "short": "Berta «Arsenal»ning maqsadlari haqida gapirdi",
       "body": "«Arsenal» sport direktori Andrea Berta chempionlikdan so‘ng londonliklarning kelgusi maqsadlari haqida so‘z ochdi. U Golden Boy marosimida yilning eng yaxshi futbol rahbari sovrinini oladi.\n\n«Ertasigayoq futbolchilarga vazifamiz Premyer-ligada ketma-ket ikki bor g‘alaba qozonish ekanini aytdim», — dedi Berta. U, shuningdek, Mikel Artetani shubhasiz Premyer-liganing eng yaxshi murabbiyi deb atadi.\n\nChempionlar ligasi haqida to‘xtalgan mutaxassis jamoa sovrin yutishga juda yaqin kelgani va trofey qo‘lga kiritiladigan kunlar uzoq emasligini ta'kidladi.",
@@ -1317,6 +1309,10 @@
       {
         "short": "Brunu Fernandeshning statistikasi bahslarga sabab…",
         "link": "https://t.me/premliga_uz/822"
+      },
+      {
+        "short": "«Man Siti»ning ikki rahbari ketishi mumkin",
+        "link": "https://t.me/premliga_uz/823"
       }
     ]
   },
