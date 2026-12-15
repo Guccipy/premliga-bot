@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Arsenal», «Brayton» va «Ipsvich» Braziliyaning 18 yoshli himoyachisiga da'vogarlik qilmoqda",
-      "short": "Arsenal va boshqalar Vitaoga qiziqmoqda",
-      "body": "«Arsenal» «Atletiko Mineyro»ning 18 yoshli markaziy himoyachisi Vitao uchun kurashga qo‘shildi. U bilan shuningdek «Brayton» va «Ipsvich» ham qiziqmoqda. Biroq Italiyaning «Komo» klubi barchani ortda qoldirishi mumkin.\n\n«Komo» braziliyalik uchun 16 mln yevro kafolatlangan va 2 mln yevro bonus taklif qildi. «Atletiko Mineyro» buni rad etgan bo‘lsa-da, 18 mln yevroga kelishishga tayyor. Bunga qadar «Brayton»ning ikki taklifi rad etilgan edi.\n\nFutbolchining o‘ziga Sesk Fabregas boshchiligidagi «Komo» loyihasi maqul kelmoqda. Moliya inqirozini boshdan kechirayotgan «Atletiko Mineyro» joriy qishda himoyachini sotib yuborishi kutilmoqda.",
-      "image": "https://britball.net/_nw/154/39000001.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_brajton_i_ipsvich_pretendujut_na_18_letnego_zashhitnika_iz_brazilii/2026-12-15-15467"
-    },
-    {
       "title": "🗣 Djeymi Karrager Garri Maguayrning «Manchester Yunayted»ga xalaqit berayotgan odatini tanqid qildi",
       "short": "Karrager Maguayrning odatini tanqid qildi",
       "body": "«Liverpul»ning sobiq himoyachisi Djeymi Karrager «Manchester Yunayted»ning «Kristal Pelas»ga (1:2) mag‘lubiyatidan so‘ng Garri Maguayrni keskin tanqid qildi. Ekspertning fikricha, markaziy himoyachining uzoqdan samarasiz zarbalar berish odati Maurisio Pochettino jamoasining muammolarini yanada chuqurlashtirmoqda.\n\n«Pelas»ga qarshi o‘yinda Maguayr darvoza tomon 7 marta zarba berdi — bu o‘tgan turda APLdagi barcha futbolchilar orasida eng yuqori ko‘rsatkich bo‘ldi. Karrager ayniqsa uning uzoq masofadan yo‘llagan noaniq zarbalaridan naroziligini bildirdi.\n\n«Agar men «MYu» futbolchisi bo‘lganimda, bundan g‘azabga tushgan bo‘lardim. Markaziy himoyachining to‘pni darvoza yuqorisidan tepib yuborishidan yomonroq narsa yo‘q», — dedi Karrager.",
@@ -1401,6 +1393,10 @@
       {
         "short": "Xall Siti debyutantlar rekordini o'rnatdi",
         "link": "https://t.me/premliga_uz/838"
+      },
+      {
+        "short": "Arsenal va boshqalar Vitaoga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/839"
       }
     ]
   },
