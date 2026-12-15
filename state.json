@@ -900,7 +900,7 @@
     "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi"
   ],
   "queue": [],
-  "gemini_next": 1797335292.073294,
+  "gemini_next": 1797336447.3128946,
   "recent_originals": [
     "Микель Артета сообщил долгожданные новости о Букайо Сака",
     "«Ньюкасл» реабилитировался за поражение от «Сандерленда»: Маттиас Яйссле оценил победу",
@@ -1399,5 +1399,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-14"
+  "digest_sent": "2026-12-14",
+  "last_error": "2026-12-15 11:57 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
