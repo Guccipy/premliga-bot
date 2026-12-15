@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ «Manchester Yunayted» yanvarda Lisandro Martinesni sotib yuborishi mumkin",
-      "short": "«MYu» Martinesni yanvarda sotishi mumkin",
-      "body": "«Manchester Yunayted» markaziy himoyachisi Lisandro Martinesning klubdagi kelajagi mavhum bo‘lib turibdi.\n\nThe Sun xabariga ko‘ra, klub 28 yoshli argentinalik futbolchi bilan shartnomani hali uzaytirgani yo‘q. Amaldagi bitim 2027-yil yozigacha mo‘ljallangan bo‘lib, yana bir mavsumga uzaytirish bandiga ega. Agar «MYu» bu bandni yanvargacha faollashtirmasa, Martines xorij klublari bilan muzokara olib borishi mumkin bo‘ladi.\n\nFutbolchini tekinga qo‘ldan chiqarmaslik uchun mankunianliklar uni qishda sotishni ko‘rib chiqishga tayyor. Himoyachi hozirda tarkibdan tashqarida va so‘nggi 3 o‘yinni o‘tkazib yubordi.",
-      "image": "https://britball.net/_nw/154/16785085.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_mozhet_prodat_lisandro_martinesa_v_janvare/2026-12-14-15432"
-    },
-    {
       "title": "🤔 Brunu Fernandeshni zaxirada qoldirish vaqti keldimi? «Manchester Yunayted» sardorining statistikasi bahslarga sabab bo‘ldi",
       "short": "Brunu Fernandeshning statistikasi bahslarga sabab bo‘ldi",
       "body": "«Manchester Yunayted» sardori Brunu Fernandesh so‘nggi o‘yinlarda to‘pni ko‘p yo‘qotgani tufayli tanqidlar nishoniga aylandi.\n\nStatistikaga ko‘ra, portugaliyalik yarimhimoyachi to‘liq o‘ynagan so‘nggi 5 ta bahsning har birida to‘pni kamida 20 martadan yo‘qotgan: «Kristal Pelas» va «RB Leypsig» bilan 26 martadan, «Koventri» bilan 25, «Nyukasl» bilan 22 va «Brentford» bilan 20 marta.\n\nMuxlislar uni «to‘p yo‘qotish mashinasi» deb atab, asosiy tarkibdagi o‘rnini shubha ostiga olishmoqda. Bu holat qisman keskin va murakkab paslar berishga urinish bilan bog‘liq bo‘lsa-da, «MYu»ning 15 turda atigi 11 ochko jamg‘argani fonida bahslar kuchaygan.",
@@ -1325,6 +1317,10 @@
       {
         "short": "«Aston Villa» «Chelsi» oldidan ikki futbolchisini…",
         "link": "https://t.me/premliga_uz/820"
+      },
+      {
+        "short": "«MYu» Martinesni yanvarda sotishi mumkin",
+        "link": "https://t.me/premliga_uz/821"
       }
     ]
   },
