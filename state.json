@@ -899,16 +899,7 @@
     "📝 «Liverpul» Rio Ngumoxa uchun maoshi sezilarli darajada oshirilgan yangi shartnoma tayyorlamoqda",
     "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi"
   ],
-  "queue": [
-    {
-      "title": "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi",
-      "short": "Jerrard «Liverpul» hujumidagi muammoni aytdi",
-      "body": "«Liverpul»ning sobiq sardori Stiven Jerrard Premyer-ligada «Lids» bilan golsiz durangdan so'ng mersisaydliklar hujum chizig'idagi kamchiliklar haqida fikr bildirdi.\n\nJerrardning ta'kidlashicha, futbolchilarda hujumlarni yakunlashda sovuqqonlik va qat'iyat yetishmayapti:\n\n«Liverpul»da yaxshiroq vaziyatlar bo'ldi va ehtimol gol urish uchun «Lids»nikidan ko'proq imkoniyat yuzaga keldi. Shunchaki ayni paytda jamoada to'purarlik instinkti yetishmayapti. Agar hujumchilarning o'yinini tahlil qilsak, ular yakkama-yakka ham, o'zaro hamkorlikda ham bu hisni topishlari lozim. Aks holda beqaror natijalar davom etadi».",
-      "image": "https://britball.net/_nw/154/41559330.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dzherrard_nazval_glavnuju_problemu_ataki_liverpulja_posle_nichej_s_lidsom/2026-12-14-15435"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797304836.391405,
   "recent_originals": [
     "Холанд – первый игрок, забивший 125 голов в АПЛ меньше чем за 150 игр. Форварду «Ман Сити» понадобилось 147 матчей",
@@ -1317,6 +1308,10 @@
       {
         "short": "«Liverpul» Ngumoxaga yangi shartnoma tayyorlamoqda",
         "link": "https://t.me/premliga_uz/826"
+      },
+      {
+        "short": "Jerrard «Liverpul» hujumidagi muammoni aytdi",
+        "link": "https://t.me/premliga_uz/827"
       }
     ]
   },
