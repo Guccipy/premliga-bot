@@ -899,16 +899,7 @@
     "🗣 Evra «MYu»ning hozirgi tarkibi haqida: «Ularga hatto butsalarimizni tozalashga ham ruxsat berishmasdi. Ularning hech biriga»",
     "🗣 Runi «MYu» haqida: «Maguayr va Shou — yaxshi yigitlar, ammo ular yetarlicha yaxshi emas, formalari qaytmaydi. Ular, Brunu va Reshford ayni damda tarkibda bo‘lmasligi kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Runi «MYu» haqida: «Maguayr va Shou — yaxshi yigitlar, ammo ular yetarlicha yaxshi emas, formalari qaytmaydi. Ular, Brunu va Reshford ayni damda tarkibda bo‘lmasligi kerak»",
-      "short": "Runi Maguayr, Shou, Brunu va Reshfordni tanqid qildi",
-      "body": "«Manchester Yunayted»ning sobiq hujumchisi Ueyn Runi Stick to United podkastida jamoaning hozirgi yetakchilari haqida keskin fikr bildirdi.\n\n«Men Lyuk [Shou] va Xarrini [Maguayr] yaxshi taniyman, ular ajoyib yigitlar. Ammo ular yetarlicha yaxshi emas. Ular buni qanchalik tez tushunishsa, klub uchun shunchalik foydali. Formam qaytadi deb o‘ylash mumkin, biroq ularning formasi qaytmaydi. Reshford, Maguayr, Lyuk va Brunu ayni damda tarkibda bo‘lmasligi kerak», — dedi Runi.\n\nShuningdek, u yangi futbolchilar haqida ham to‘xtaldi: «Yana Mbemo, Kunya, Sheshko bor. Ular «MYu»ni istalgan cho‘qqiga olib chiqa oladimi? Yo‘q. Ular bunga yaqinlasha oladimi? Bunga ham shubham bor».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/135/2/share/83cf1a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471352-runi-ob-myu-maguajr-i-shou-xoroshie-parni-no-oni-uzhe-nedostatochno-xo.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797341252.1133664,
   "recent_originals": [
     "Нам точно будет не хватать этих очков: Андони Ираола объяснил очередную осечку «Ливерпуля»",
@@ -1417,6 +1408,10 @@
       {
         "short": "Evra: Hozirgi MYu butsalarimizni ham tozalolmasdi",
         "link": "https://t.me/premliga_uz/853"
+      },
+      {
+        "short": "Runi Maguayr, Shou, Brunu va Reshfordni tanqid qildi",
+        "link": "https://t.me/premliga_uz/854"
       }
     ]
   },
