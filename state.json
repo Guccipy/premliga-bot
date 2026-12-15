@@ -303,11 +303,6 @@
       15495
     ],
     "sportsru": [
-      1117460502,
-      1117460511,
-      1117460547,
-      1117460526,
-      1117460564,
       1117460618,
       1117460632,
       1117460942,
@@ -602,7 +597,12 @@
       1117471609,
       1117471623,
       1117471677,
-      1117471742
+      1117471742,
+      1117471676,
+      1117471697,
+      1117471709,
+      1117471764,
+      1117471801
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🦅 «MYu» ustidan qozonilgan 2:1 hisobidagi g‘alaba — «Kristal Pelas»ning Frank boshqaruvida APLdagi 5 o‘yinda ilk bor yutug‘i",
-    "🗣 Mbemo «Pelas» bilan 1:2 dan so‘ng: «Juda xafamiz — xatolar juda ko‘p, «MYu» doim quvib yetishga majbur. O‘ylaymanki, masala kayfiyatda»",
-    "📊 Maguayr «MYu» va «Kristal Pelas» o‘yinida darvoza tomon 7 marta zarba berdi — hammasidan ko‘p",
-    "🗣 Pochettino «Pelas» bilan 1:2 dan so‘ng: «MYu» ustunlik qildi, ammo aniqlik yetishmadi. Xeven aybdor emas — ikki barobar ko‘p vaziyat yaratib gol urolmasak, muammo boshqa narsada»",
-    "📉 Pochettinoda «MYu» boshqaruvidagi dastlabki 5 APL bahsida 4 ta mag‘lubiyat — klub antirekordining takrorlanishi",
     "🗣 «Ikkala Manchester klubi ham quyi ligaga tushib ketadi. Biri — korrupsiya tufayli, ikkinchisi — yaroqsizligi uchun». Morgan «MYu» va «Siti» haqida",
     "📉 24 ta zarba va navbatdagi mag‘lubiyat: «Manchester Yunayted» «Kristal Pelas»ga imkoniyatni boy berdi",
     "🗣 «Liverpul» Lyuis Xollning agenti bilan muzokara o‘tkazdi: transfer 80 mln funtdan qimmatroqqa tushishi mumkin",
@@ -897,16 +892,49 @@
     "🗣 Evra Morgan bilan suhbatda «Man Siti» ishi haqida: «Maydonda yutaman va yutqazaman. Ularning qilgan ishi ajoyib edi»",
     "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
     "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
-    "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»"
+    "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»",
+    "🐐 Bloger Selin Dept Ronalduning vataniga bordi — mo‘l-ko‘l arxiv xronikasi, qo‘shnilar hikoyasi va uning bolalik kadrlari",
+    "🗣 Osimxen «MYu» haqidagi mish-mishlar borasida: «Bu shunchaki g‘ashni keltirmoqda — yolg‘onni men va «Galatasaroy»ni yoqtirmaydiganlar tarqatmoqda. Vaqti kelganda ko‘p narsani gapirib beraman»",
+    "🥳 «Spartak» va Rossiya terma jamoasi Pavlyuchenkoni 45 yoshlik yubileyi bilan tabrikladi",
+    "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
+    "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi"
   ],
-  "queue": [],
-  "gemini_next": 1797366720.311953,
+  "queue": [
+    {
+      "title": "🗣 Osimxen «MYu» haqidagi mish-mishlar borasida: «Bu shunchaki g‘ashni keltirmoqda — yolg‘onni men va «Galatasaroy»ni yoqtirmaydiganlar tarqatmoqda. Vaqti kelganda ko‘p narsani gapirib beraman»",
+      "short": "Osimxen «MYu» haqidagi mish-mishlarni rad etdi",
+      "body": "«Galatasaroy» hujumchisi Viktor Osimxen «Manchester Yunayted»ga o‘tishi mumkinligi haqidagi xabarlarni keskin rad etdi. U ertalabdan kechgacha tarqalayotgan mish-mishlar yolg‘on ekanini va bu vaziyat uning g‘ashini keltirayotganini ta'kidladi.\n\nFutbolchining so‘zlariga ko‘ra, vaqti kelganda u klub prezidenti Dursun O‘zbek bilan birgalikda barcha savollarga javob beradi va haqiqatni faqat ulardan eshitish mumkin bo‘ladi.\n\nStambul klubi prezidenti Dursun O‘zbek ham hujumchining yaqin orada jamoani tark etishi haqidagi gaplarni inkor qildi hamda Osimxen «Galatasaroy»da baxtli ekanini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/169/7/share/a859d8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471697-osimxen-o-sluxax-pro-myu-eto-uzhe-prosto-razdrazhaet-lozh-rasprostrany.html"
+    },
+    {
+      "title": "🥳 «Spartak» va Rossiya terma jamoasi Pavlyuchenkoni 45 yoshlik yubileyi bilan tabrikladi",
+      "short": "Pavlyuchenko 45 yoshni qarshi oldi",
+      "body": "«Spartak» klubi sobiq hujumchisi Roman Pavlyuchenkoni 45 yoshga to‘lishi munosabati bilan tabrikladi. Moskva klubi matbuot xizmati uning jamoadagi muvaffaqiyatli faoliyatini yodga oldi.\n\nRossiya terma jamoasi ham Yevro-2008 bronza medali sohibiga sihat-salomatlik va yangi zafarlar tilab bayram tabrigini e'lon qildi.\n\nE'tiborlisi, Pavlyuchenko 2008-yildan 2012-yilgacha to‘p surgan Londonning «Tottenxem» klubi matbuot xizmati sobiq futbolchisini qutlash borasida hech qanday post joylamadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/170/9/share/73c66e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471709-spartak-i-sbornaya-rossii-pozdravili-pavlyuchenko-s-45-letiem.html"
+    },
+    {
+      "title": "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
+      "short": "«MYu»ga futbolchi sotmaslik taklif qilindi",
+      "body": "The Telegraph jurnalisti Mett Lou APL klublarini yanvar oyida «Manchester Yunayted»ga futbolchilarni sotmaslikka chaqirdi. Hozirda 19-o‘rinda borayotgan «MYu»ga yordam bermaslik orqali ularni Chempionshipga tushirib yuborish imkoniyati borligini ta'kidladi.\n\nJurnalistning fikricha, «Tottenxem» Risharlison bo‘yicha, «Chelsi» rahbariyati va «Kristal Pelas» esa Mateta bo‘yicha «MYu»dan tushgan takliflarni darhol rad etishi kerak.\n\nLou avvalroq klublar «Nyukasl»ga qarshi birlashganini eslatib, endi «Manchester Yunayted»ga nisbatan ham transfer boykotini qo‘llash vaqti kelganini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/176/4/share/bd8ebe_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471764-zhurnalist-mett-lou-predlagaet-klubam-apl-ne-prodavat-igrokov-myu-chto.html"
+    },
+    {
+      "title": "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi",
+      "short": "Zlatanga elektroakupunktura muolajasi o‘tkazildi",
+      "body": "«Milan», «MYu», «PSJ» va «Barselona» kabi klublarning sobiq hujumchisi Zlatan Ibragimovich elektroakupunktura muolajasini o‘tayotgani aks etgan videoni ulashdi. Hozirda «Milan» egalari maslahatchisi bo‘lib ishlayotgan 45 yoshli shved bunga «Qayta quvvatlanish» deb izoh qoldirdi.\n\nElektroakupunktura — ignalar va kuchsiz elektr toki yordamida biologik faol nuqtalarga ta'sir ko‘rsatish usuli hisoblanadi.\n\nVideoda Ibragimovichning tatuirovka tushirilgan dumbalariga ignalar o‘rnatilib, ular orqali tok o‘tkazilayotganini ko‘rish mumkin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/180/1/share/67db3c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471801-zlatan-pokazal-kak-proxodit-proczeduru-elektroakupunktury.html"
+    }
+  ],
+  "gemini_next": 1797371548.4973953,
   "recent_originals": [
-    "«Манчестер Юнайтед» и «Милан» претендуют на защитника сборной Германии",
-    "Из трансферного разочарования в героя: семь минут, которые могут изменить судьбу Матиаса Фернандеса-Пардо",
-    "Полтора года без пропущенных матчей: невероятная серия Вирджила ван Дейка прервалась",
-    "«Арсенал» оценил Кристиана Москеру в €40 млн: за защитника развернулась борьба",
-    "«Барселона» может заработать €12 млн благодаря трансферным планам «Арсенала»",
     "Теперь проблема не в нём: Как партнёры подводят Флориана Вирца в «Ливерпуле»",
     "Почеттино об «МЮ»: «Работаем, чтобы создать философию, основанную на наших сильных сторонах. Мы пришли, чтобы настроить оптимальную стратегию для игроков и помочь клубу»",
     "Канчельскис о Фергюсоне и черной икре: «У англичан обычно: «Фу, яйца рыбы, как это можно есть?», а ему понравилась. Я привозил ему баночки, теперь это святое для него»",
@@ -1051,191 +1079,14 @@
     "Эвра – Моргану о деле «Ман Сити»: «Я выигрываю и проигрываю на поле. То, что сделали «горожане», было великолепно – хоть ты и говоришь, что они жульничали»",
     "Руни о результатах «МЮ» во время его участия в реалити-шоу в джунглях: «Подумал: «Верните меня обратно». Не ожидал такого – возможно, я слишком наивен»",
     "Ираола о «Ливерпуле»: «Сейчас мы 4-е в АПЛ, у нас три матча без побед – через подобное проходят все команды. В этом клубе такое не может тебя устраивать»",
-    "Ираола о футбольном календаре: «Требования становятся все выше. Всегада считал, что игрокам нужен хотя бы месяц отпуска и месяц на предсезонную подготовку»"
+    "Ираола о футбольном календаре: «Требования становятся все выше. Всегада считал, что игрокам нужен хотя бы месяц отпуска и месяц на предсезонную подготовку»",
+    "Блогерша Селин Депт съездила на родину Роналду – море архивной хроники, рассказы соседей и кадры из его детства 🐐",
+    "Осимхен о слухах про «МЮ»: «Это уже просто раздражает – ложь распространяют те, кто не любит меня и «Галатасарай». Я многое расскажу, когда придет время»",
+    "«Спартак» и сборная России поздравили Павлюченко с 45-летием",
+    "Журналист The Telegraph Лоу предложил клубам АПЛ не продавать игроков «МЮ»: «Появился уникальный шанс – помочь отправить самый большой клуб Англии в Чемпионшип»",
+    "Златану сделали электроакупунктуру. Экс-форварду «Милана» установили иглы на татуированные ягодицы"
   ],
   "daily": {
-    "2026-12-14": [
-      {
-        "short": "Eberl «Bavariya»ning qishki transferlari haqida gapirdi",
-        "link": "https://t.me/premliga_uz/760"
-      },
-      {
-        "short": "Keyn Mourinyuning yordami haqida gapirdi",
-        "link": "https://t.me/premliga_uz/761"
-      },
-      {
-        "short": "«Aston Villa» «Koventri»ni 6:0 hisobida tor-mor etdi",
-        "link": "https://t.me/premliga_uz/762"
-      },
-      {
-        "short": "Gross APLda «gol+pas» bo‘yicha rekord o‘rnatdi",
-        "link": "https://t.me/premliga_uz/763"
-      },
-      {
-        "short": "«MYu» ketma-ket 18 ta o‘yinda gol o‘tkazdi",
-        "link": "https://t.me/premliga_uz/764"
-      },
-      {
-        "short": "Jekson «Aston Villa»da 20 yillik natijani qayd etdi",
-        "link": "https://t.me/premliga_uz/765"
-      },
-      {
-        "short": "Skott «Bornmut» bilan shartnomani uzaytirmayapti",
-        "link": "https://t.me/premliga_uz/766"
-      },
-      {
-        "short": "«Arsenal» Sales bo‘yicha muzokaralarni qayta boshladi",
-        "link": "https://t.me/premliga_uz/767"
-      },
-      {
-        "short": "«Arsenal» Alfadjo Sissega qiziqib qoldi",
-        "link": "https://t.me/premliga_uz/768"
-      },
-      {
-        "short": "Tryuffer «Tottenxem» nishoniga aylandi",
-        "link": "https://t.me/premliga_uz/769"
-      },
-      {
-        "short": "Keyn Buyuk Britaniyada yil sportchisi bo‘ldi",
-        "link": "https://t.me/premliga_uz/770"
-      },
-      {
-        "short": "«MYu» Xevenning xatosi sabab gol o‘tkazdi",
-        "link": "https://t.me/premliga_uz/771"
-      },
-      {
-        "short": "«MYu»da Pochettino davrida 7 o‘yinda 1 g‘alaba",
-        "link": "https://t.me/premliga_uz/772"
-      },
-      {
-        "short": "«MYu» 15 turdan so‘ng APLda 19-o‘rinda",
-        "link": "https://t.me/premliga_uz/773"
-      },
-      {
-        "short": "«Barselona» Dokereshni Xolandga muqobil qilmoqchi",
-        "link": "https://t.me/premliga_uz/774"
-      },
-      {
-        "short": "«Bornmut» Jeyms Xillni saqlab qolmoqchi",
-        "link": "https://t.me/premliga_uz/775"
-      },
-      {
-        "short": "«Liverpul» va «Arsenal» Arturga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/776"
-      },
-      {
-        "short": "Frank davrida «Pelas» APLda ilk bor yutdi",
-        "link": "https://t.me/premliga_uz/777"
-      },
-      {
-        "short": "Mbemo «MYu»dagi muammolar sababini aytdi",
-        "link": "https://t.me/premliga_uz/778"
-      },
-      {
-        "short": "Maguayr «Pelas»ga qarshi o‘yinda 7 bor zarba berdi",
-        "link": "https://t.me/premliga_uz/779"
-      },
-      {
-        "short": "Pochettino «Pelas»dan uchralgan mag‘lubiyat haqida",
-        "link": "https://t.me/premliga_uz/780"
-      },
-      {
-        "short": "Pochettino «MYu» antirekordini takrorladi",
-        "link": "https://t.me/premliga_uz/781"
-      },
-      {
-        "short": "Morgan Manchester klublarining quyi ligaga ketishini…",
-        "link": "https://t.me/premliga_uz/782"
-      },
-      {
-        "short": "MYu Kristal Pelasga yutqazdi",
-        "link": "https://t.me/premliga_uz/783"
-      },
-      {
-        "short": "«Liverpul» Lyuis Xoll uchun muzokara o‘tkazdi",
-        "link": "https://t.me/premliga_uz/784"
-      },
-      {
-        "short": "«Barsa» va «Atletiko» Mak Allisterni kuzatmoqda",
-        "link": "https://t.me/premliga_uz/785"
-      },
-      {
-        "short": "«Tottenxem» Antonio Nusani nishonga oldi",
-        "link": "https://t.me/premliga_uz/786"
-      },
-      {
-        "short": "Din Xenderson Mateta haqida gapirdi",
-        "link": "https://t.me/premliga_uz/787"
-      },
-      {
-        "short": "Mourinyu Pitarch va Douman haqida gapirdi",
-        "link": "https://t.me/premliga_uz/788"
-      },
-      {
-        "short": "«MYu»ning APLdan chiqib ketish ehtimoli oshdi",
-        "link": "https://t.me/premliga_uz/789"
-      },
-      {
-        "short": "APLning so‘nggi transfer xabarlari",
-        "link": "https://t.me/premliga_uz/790"
-      },
-      {
-        "short": "«Man Siti» — «Bredford» o‘yini prevyusi",
-        "link": "https://t.me/premliga_uz/791"
-      },
-      {
-        "short": "Xabi Alonso «Chelsi»ni bo‘shashmaslikka chaqirdi",
-        "link": "https://t.me/premliga_uz/792"
-      },
-      {
-        "short": "Xenderson tezlikni oshirgani uchun jarimaga tortildi",
-        "link": "https://t.me/premliga_uz/793"
-      },
-      {
-        "short": "Emeri Gallaxerni «Aston Villa»ga chorlamoqda",
-        "link": "https://t.me/premliga_uz/795"
-      },
-      {
-        "short": "Parlor Xavertsning penaltini berganiga hayron",
-        "link": "https://t.me/premliga_uz/796"
-      },
-      {
-        "short": "MYu Rojdestvoda oxirgi o‘ringa tushishi mumkin",
-        "link": "https://t.me/premliga_uz/797"
-      },
-      {
-        "short": "MYu tozalashni Zirkzeedan boshlashi kerak",
-        "link": "https://t.me/premliga_uz/798"
-      },
-      {
-        "short": "Kelvert-Lyuin «Liverpul»ni yutishi mumkin edi",
-        "link": "https://t.me/premliga_uz/799"
-      },
-      {
-        "short": "Runi «Forest» golidagi VAR qaroriga qarshi",
-        "link": "https://t.me/premliga_uz/800"
-      },
-      {
-        "short": "«Milan» Xatchinson transfer narxini tushirmoqchi",
-        "link": "https://t.me/premliga_uz/801"
-      },
-      {
-        "short": "Kantona futbolchilarni hurmatga chaqirdi",
-        "link": "https://t.me/premliga_uz/802"
-      },
-      {
-        "short": "MYu Baldeni yanvar uchun nishon qildi",
-        "link": "https://t.me/premliga_uz/803"
-      },
-      {
-        "short": "Mareska «Siti»ning bo‘lajak yetakchilarini aytdi",
-        "link": "https://t.me/premliga_uz/804"
-      },
-      {
-        "short": "MYu Yashari transferi bo‘yicha so‘rov yubordi",
-        "link": "https://t.me/premliga_uz/805"
-      }
-    ],
     "2026-12-15": [
       {
         "short": "Peres Xolandni olib, Vinisiusni sotmoqchi",
@@ -1445,8 +1296,13 @@
         "short": "Iraola futbolchilar tatili haqida gapirdi",
         "link": "https://t.me/premliga_uz/862"
       }
+    ],
+    "2026-12-16": [
+      {
+        "short": "Selin Dept Ronalduning vataniga bordi",
+        "link": "https://t.me/premliga_uz/867"
+      }
     ]
   },
-  "digest_sent": "2026-12-15",
-  "last_error": "2026-12-15 19:32 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-15"
 }
