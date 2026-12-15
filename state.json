@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15151,
-      15142,
-      15152,
       15153,
       15155,
       15156,
@@ -300,7 +297,10 @@
       15451,
       15452,
       15455,
-      15456
+      15456,
+      15431,
+      15434,
+      15454
     ],
     "sportsru": [
       1117460009,
@@ -900,7 +900,7 @@
     "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi"
   ],
   "queue": [],
-  "gemini_next": 1797323139.0131361,
+  "gemini_next": 1797324806.220947,
   "recent_originals": [
     "Майка Ричардс назвал ничью «Манчестер Сити» и «Челси» справедливым результатом",
     "Гол Палмера «Сити» засчитали после долгой проверки ВАР на офсайд",
@@ -1328,5 +1328,5 @@
     ]
   },
   "digest_sent": "2026-12-14",
-  "last_error": "2026-12-15 07:25 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-15 08:43 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
