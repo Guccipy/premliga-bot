@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 85,7% g‘alaba usiz va 0% u bilan: Aleks Skottning hayratlanarli paradoksi",
-      "short": "Aleks Skottning hayratlanarli statistik paradoksi",
-      "body": "«Bornmut»ning 23 yoshli yarimhimoyachisi Aleks Skott joriy mavsum APLning 15 turida g‘alati statistikaga duch keldi: u asosiy tarkibda maydonga tushgan 8 ta uchrashuvda jamoa biror marta ham g‘alaba qozonmadi (0%). U boshlang‘ich tarkibda bo‘lmagan 7 ta bahsda esa «Bornmut» 6 ta g‘alabaga erishdi (85,7%).\n\nBiroq bu ko‘rsatkich futbolchining darajasini to‘liq aks ettirmaydi. Skott oktyabr boshida terma jamoada sonidan jarohat olib, jamoaning muvaffaqiyatli g‘alabalar seriyasini o‘tkazib yubordi. Masalan, 29 noyabr kuni «Fulxem»ga qarshi o‘yinda u zaxiradan tushganidan 107 soniya o‘tib, Jyastin Klyuyvertga g‘alaba golini uzatdi (2:1). Ammo ushbu bahs ham rasman uning startsiz qayd etilgan g‘alabalari hisobiga kirdi.",
-      "image": "https://britball.net/_nw/154/26537196.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/85_7_pobed_bez_nego_i_0_s_nim_udivitelnyj_paradoks_aleksa_skotta/2026-12-15-15479"
-    },
-    {
       "title": "🗣 Evra «MYu»ning hozirgi tarkibi haqida: «Ularga hatto butsalarimizni tozalashga ham ruxsat berishmasdi. Ularning hech biriga»",
       "short": "Evra: Hozirgi MYu butsalarimizni ham tozalolmasdi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra klubning hozirgi tarkibini keskin tanqid qildi. U Premyer-ligada chempion bo‘lgan tarkibga ushbu o‘yinchilardan kimlar kira olardi degan savolga javob qaytardi.\n\n«Ularga hatto bizning butsalarimizni tozalashga ham ruxsat berishmasdi. Ularning birortasiga ham. Mentalitet bo‘yicha ularda umuman imkoniyat yo‘q, ular omon qolishmasdi», — dedi sobiq futbolchi.\n\nEvra ilgari klubda asosiy tarkib darajasiga yetish qiyin bo‘lganini eslatdi: «Denni Uelbek biz safida 5 ta o‘yin o‘tkazib ham, akademiya kiyinish xonasida kiyinardi. Hozir esa bitta o‘yin o‘tkaziboq asosiy jamoa xonasiga o‘tib olishadi. Ilgari bu mukofot hisoblanardi».",
@@ -1425,6 +1417,10 @@
       {
         "short": "Drogbaning Palmer va Rodjers nishonlashiga munosabati",
         "link": "https://t.me/premliga_uz/851"
+      },
+      {
+        "short": "Aleks Skottning hayratlanarli statistik paradoksi",
+        "link": "https://t.me/premliga_uz/852"
       }
     ]
   },
