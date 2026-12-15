@@ -303,7 +303,6 @@
       15479
     ],
     "sportsru": [
-      1117460180,
       1117460400,
       1117460407,
       1117460427,
@@ -602,7 +601,8 @@
       1117471147,
       1117471182,
       1117471307,
-      1117471352
+      1117471352,
+      1117471416
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 Adryen Tryuffer «Tottenxem»ning transfer maqsadlari safiga kirdi",
     "🗣 Keyn Buyuk Britaniyada yil sportchisi sovrini haqida: «Bu men uchun katta sharaf. So‘nggi bir yilda «Bavariya» va Angliya terma jamoasida ko‘plab unutilmas lahzalar bo‘ldi»",
     "❌ «MYu» «Pelas»dan 2-golni Xevenning xatosidan so‘ng o‘tkazdi — uni Osorio ortda qoldirdi. 4 daqiqa o‘tib himoyachi almashtirildi",
     "📉 «MYu»da Pochettino davrida 7 o‘yinda 1 ta g‘alaba. Keyingisi — «Arsenal» maydoniga safar",
@@ -897,12 +896,12 @@
     "🎭 Asl nusxami yoki ayanchli taqlid? Didye Drogba Koul Palmer va Morgan Rodjersning nishonlashiga munosabat bildirdi",
     "📊 85,7% g‘alaba usiz va 0% u bilan: Aleks Skottning hayratlanarli paradoksi",
     "🗣 Evra «MYu»ning hozirgi tarkibi haqida: «Ularga hatto butsalarimizni tozalashga ham ruxsat berishmasdi. Ularning hech biriga»",
-    "🗣 Runi «MYu» haqida: «Maguayr va Shou — yaxshi yigitlar, ammo ular yetarlicha yaxshi emas, formalari qaytmaydi. Ular, Brunu va Reshford ayni damda tarkibda bo‘lmasligi kerak»"
+    "🗣 Runi «MYu» haqida: «Maguayr va Shou — yaxshi yigitlar, ammo ular yetarlicha yaxshi emas, formalari qaytmaydi. Ular, Brunu va Reshford ayni damda tarkibda bo‘lmasligi kerak»",
+    "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»"
   ],
   "queue": [],
-  "gemini_next": 1797341252.1133664,
+  "gemini_next": 1797346046.6089702,
   "recent_originals": [
-    "Нам точно будет не хватать этих очков: Андони Ираола объяснил очередную осечку «Ливерпуля»",
     "Семь клубов АПЛ включились в борьбу за талантливого марокканского вингера",
     "Один за всех: почему «Ливерпуль» становится опасно зависимым от Флориана Вирца",
     "Кантона против правых у власти: «Они разделяют общество, в футболе иногда кажется, что оно равноправно. Все великие игроки в истории Франции, от Копа до Платини, Зидана и Мбаппе – дети иммигрантов»",
@@ -1051,7 +1050,8 @@
     "Оригинал или жалкая пародия? Дидье Дрогба отреагировал на празднование Коула Палмера и Моргана Роджерса",
     "85,7% побед без него и 0% с ним: удивительный парадокс Алекса Скотта",
     "Эвра о нынешнем составе «МЮ»: «Им бы не позволили бы даже чистить наши бутсы. Ни одному из них»",
-    "Руни об «МЮ»: «Магуайр и Шоу – хорошие парни, но они уже недостаточно хороши, их форма не вернется. Их, Бруну и Рэшфорда не должно быть в составе в данный момент»"
+    "Руни об «МЮ»: «Магуайр и Шоу – хорошие парни, но они уже недостаточно хороши, их форма не вернется. Их, Бруну и Рэшфорда не должно быть в составе в данный момент»",
+    "Эвра о словах Рэтклиффа про мигрантов: «Я не знаю его достаточно хорошо, чтобы назвать его расистом – то же самое я сказал про Суареса. Но они произнесли расистские слова»"
   ],
   "daily": {
     "2026-12-14": [
@@ -1412,6 +1412,10 @@
       {
         "short": "Runi Maguayr, Shou, Brunu va Reshfordni tanqid qildi",
         "link": "https://t.me/premliga_uz/854"
+      },
+      {
+        "short": "Evra Retkliffning gaplariga munosabat bildirdi",
+        "link": "https://t.me/premliga_uz/855"
       }
     ]
   },
