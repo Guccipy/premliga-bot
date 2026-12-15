@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15170,
-      15172,
-      15165,
-      15171,
-      15154,
-      15173,
       15174,
       15175,
       15177,
@@ -300,7 +294,13 @@
       15468,
       15469,
       15470,
-      15471
+      15471,
+      15472,
+      15473,
+      15474,
+      15475,
+      15476,
+      15477
     ],
     "sportsru": [
       1117460127,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Eberl «Bavariya»ning qishki transferlari haqida: «Keyn o‘rniga uchta forvard sotib olishim kerakmi? Tarkibimizga biroz xolisroq baho berishlarini xohlardim»",
-    "🗣 Keyn Mourinyu haqida: «U menga Messi va Ronaldu darajasiga yetishishga yordam berdi. «Tottenxem»dan ketganidan keyin ham har yili o‘sishda davom etganimni his qilaman»",
-    "💥 «Aston Villa» «Koventri»ni tor-mor etdi — 6:0: Jeksonda het-trik, Edvardda dubl, Manzambida 1+1. Birmingemliklar APLdagi eng yirik g‘alabasini takrorladi",
-    "🇩🇪 Gross APLdagi 262 bahsda «gol+pas» bo‘yicha 88 ochko jamg‘ardi — bu nemislar orasida rekord. Ozilda 184 o‘yinda 87 ochko bor",
-    "📉 «MYu» ketma-ket 18-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi",
     "⚡️ Jekson — «Aston Villa»ning 2006 yildan beri safarda het-trik qayd etgan ilk futbolchisi. Forvardda mavsumda 9 ta gol bor — faqat Xolandda ko‘proq",
     "⏳ Aleks Skott «Chelsi» va «Liverpul» qiziqishi fonida «Bornmut» bilan shartnomani uzaytirishga shoshilmayapti",
     "🔄 «Arsenal» 15 mln yevrolik taklif rad etilganidan so‘ng Breno Sales bo‘yicha muzokaralarni qayta boshladi",
@@ -897,17 +892,49 @@
     "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
     "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
     "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
-    "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»"
+    "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»",
+    "👁 «Chelsi» 4 kun ichida ikki bor «Portu» o‘yinlariga skautlarini yubordi: 3 ta ehtimoliy transfer maqsadi ma'lum qilindi",
+    "🗣 «U g‘ojirlash uchun tashlab qo‘yildi»: Pol Skoulz «Manchester Yunayted»ni noto‘g‘ri transfer siyosatida aybladi",
+    "🎯 17 yoshda 10 ta gol: «Chelsi» Bosniya futbolining bosh iqtidorlaridan biriga qiziqib qoldi",
+    "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
+    "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi"
   ],
-  "queue": [],
-  "gemini_next": 1797330446.612929,
+  "queue": [
+    {
+      "title": "🗣 «U g‘ojirlash uchun tashlab qo‘yildi»: Pol Skoulz «Manchester Yunayted»ni noto‘g‘ri transfer siyosatida aybladi",
+      "short": "Skoulz MYu transfer siyosatini tanqid qildi",
+      "body": "«Manchester Yunayted» afsonalari Pol Skoulz va Nikki Batt «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng klubning transfer siyosatini keskin tanqid qilishdi. Ularning fikricha, rahbariyat yosh markaziy himoyachilar Eyden Xeven va Leni Yoroni juda og‘ir ahvolga solib qo‘ydi.\n\nSkoulz Xevenning muammolari rahbariyatning transfer bozoridagi xatolari oqibati ekanini ta'kidladi: «Yosh Xeven himoya chizig‘ini kuchaytirish e'tiborsiz qoldirilgani sababli sherlarga yem qilindi. U ba'zan maydonda uxlab qoladi. Tarkibni ko‘rishim bilanoq Mateta unga qiyin kecha taqdim etishini his qildim». Batt ham buni qo‘llab-quvvatlab, klub barvaqt katta mas'uliyat yuklaganini aytdi.",
+      "image": "https://britball.net/_nw/154/61950319.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ego_brosili_na_rasterzanie_pol_skoulz_obvinil_manchester_junajted_v_nepravilnoj_transfernoj_politike/2026-12-15-15473"
+    },
+    {
+      "title": "🎯 17 yoshda 10 ta gol: «Chelsi» Bosniya futbolining bosh iqtidorlaridan biriga qiziqib qoldi",
+      "short": "Chelsi bosniyalik iqtidorga qiziqmoqda",
+      "body": "«Chelsi», «Brayton» va «Bornmut» Bosniya va Gersegovinaning eng iqtidorli futbolchilaridan biri Matey Deketni sotib olishga qiziqish bildirmoqda. Italiya matbuotida yangi Edin Dzeko deb atalayotgan 17 yoshli hujumchi allaqachon kattalar darajasida muntazam gol urmoqda.\n\nYosh bo‘lishiga qaramay, Deket Banya-Lukaning «Borats» jamoasi asosiy tarkibida 50 ta o‘yin o‘tkazib, 15 ta gol urgan. Joriy mavsumda u barcha musobaqalarda 10 ta gol urishga erishdi (jumladan, Konferensiyalar ligasida 2 ta gol). Futbolchiga Angliya klublaridan tashqari Italiyaning «Atalanta», «Udineze» hamda «Djenoa» jamoalari ham da'vogarlik qilmoqda.",
+      "image": "https://britball.net/_nw/154/73539888.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/10_golov_v_17_let_chelsi_zainteresovalsja_odnim_iz_glavnykh_talantov_bosnijskogo_futbola/2026-12-15-15475"
+    },
+    {
+      "title": "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
+      "short": "Dinining maqtovi muxlislarga yoqmadi",
+      "body": "«Uotford»ning sobiq hujumchisi Troy Dini «Ipsvich»ga qarshi o‘yinda (3:0) dubl qayd etgan «Nyukasl» futbolchisi Matias Fernandes-Pardoni APL 15-turining ramziy terma jamoasiga kiritgandi. Biroq ekspertning «Nihoyat, 15 turdan so‘ng u o‘zini ko‘rsatdi» degan izohi «zag‘izg‘onlar» muxlislarining e'tiroziga sabab bo‘ldi.\n\n21 yoshli futbolchi Angliyadagi faoliyatini 1 sentyabrda boshlagan, keyinchalik jarohat va xastalik tufayli ko‘p o‘yinlarni o‘tkazib yuborgan. U ushbu bahsgacha APLda bor-yo‘g‘i 4 ta o‘yinda asosiy tarkibda maydonga tushgan va umumiy 331 daqiqa o‘ynagan. Muxlislar unga 15 turdan so‘ng o‘ynay boshladi deya ta'na qilish adolatsizlik deb hisoblamoqda.",
+      "image": "https://britball.net/_nw/154/60907725.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pokhvala_s_podvokhom_pochemu_slova_troja_dini_ob_igroke_njukasla_vyzvali_nedovolstvo_fanatov/2026-12-15-15476"
+    },
+    {
+      "title": "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi",
+      "short": "APLdagi joriy mavsum statistik anomaliyalari",
+      "body": "Premyer-liganing joriy mavsumida kutilmagan tendensiyalar kuzatilmoqda: grandlar barqaror ochko jamg‘ara olmayapti, odatiy ierarxiya esa yemirilib bormoqda.\n\n«Arsenal» 15 turdan so‘ng 34 ochko bilan 2-o‘rindan 6 ochkoga o‘zib ketdi. O‘tgan mavsumdagidan atigi 1 ochko ko‘p to‘plangan bo‘lsa-da, ustunlik uch baravarga oshdi. Biroq to‘plar nisbati (+13) 2015/16 yilgi mavsumdan beri peshqadam uchun eng yomon ko‘rsatkichdir. Shuningdek, 28 ochko to‘plagan «Manchester Siti» APL tarixida 15-turdan so‘ng 2-o‘rinni egallab turgan jamoalar orasida eng yomon natijalardan birini takrorladi. Ligada ketma-ket kamida 2 ta g‘alabaga erishgan yagona jamoa esa debyutant «Xall Siti» bo‘lib turibdi.",
+      "image": "https://britball.net/_nw/154/87068202.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/apl_perevernulas_s_nog_na_golovu_tri_statisticheskie_anomalii_nyneshnego_sezona/2026-12-15-15477"
+    }
+  ],
+  "gemini_next": 1797335292.073294,
   "recent_originals": [
-    "«Челси» потерял 10 очков в сезоне АПЛ в матчах, ведя в счете. Больше лишь у «Фулхэма» и «Брентфорда»",
-    "Офсайд и возможный фол: бывший арбитр АПЛ разобрал 2 спорных гола в матче «Манчестер Сити» - «Челси»",
-    "Пэт Невин объяснил, почему ничья «Челси» с «Манчестер Сити» стала закономерным результатом",
-    "Гари Невилл не поверил своим глазам после промаха Эрлинга Холанда в матче с «Челси»",
-    "Я не просто тренер: Маурисио Почеттино рассказал о своих полномочиях в МЮ",
-    "Мы проиграли матч за первые 15 минут: Альваро Арбелоа раскритиковал футболистов «Фулхэма»",
     "Микель Артета сообщил долгожданные новости о Букайо Сака",
     "«Ньюкасл» реабилитировался за поражение от «Сандерленда»: Маттиас Яйссле оценил победу",
     "«МЮ» проведет часть предсезонки-2027 во Вьетнаме и сыграет с «ПСЖ»",
@@ -1051,7 +1078,13 @@
     "Он бы примчался в «Милан»: Паоло Ди Канио призвал итальянский клуб подписать Жана-Филиппа Матета",
     "От победного гола до обследования: Оли Макберни заставил болельщиков «Халл Сити» переживать",
     "Сначала надо выиграть Лигу Чемпионов: Почему Бруну Фернандеш может отказаться от ухода из «Манчестер Юнайтед»",
-    "Андер Эррера: «Реал» – величайший клуб из всех, нравится это людям или нет. Это самый успешный клуб в истории футбола»"
+    "Андер Эррера: «Реал» – величайший клуб из всех, нравится это людям или нет. Это самый успешный клуб в истории футбола»",
+    "«Челси» дважды за 4 дня отправил скаутов на матчи «Порту»: названы 3 вероятные трансферные цели",
+    "«Его бросили на растерзание»: Пол Скоулз обвинил «Манчестер Юнайтед» в неправильной трансферной политике",
+    "80% владения мячом и ни одного гола: «Тоттенхэм» угодил в тактическую ловушку «Халл Сити»",
+    "10 голов в 17 лет: «Челси» заинтересовался одним из главных талантов боснийского футбола",
+    "Похвала с подвохом: почему слова Троя Дини об игроке «Ньюкасла» вызвали недовольство фанатов",
+    "АПЛ перевернулась с ног на голову: Три статистические аномалии нынешнего сезона"
   ],
   "daily": {
     "2026-12-14": [
@@ -1376,6 +1409,10 @@
       {
         "short": "Errera Realni eng buyuk klub deb atadi",
         "link": "https://t.me/premliga_uz/844"
+      },
+      {
+        "short": "Chelsi Portu o'yinlariga skautlar yubordi",
+        "link": "https://t.me/premliga_uz/845"
       }
     ]
   },
