@@ -899,16 +899,7 @@
     "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
     "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi"
   ],
-  "queue": [
-    {
-      "title": "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi",
-      "short": "Zlatanga elektroakupunktura muolajasi o‘tkazildi",
-      "body": "«Milan», «MYu», «PSJ» va «Barselona» kabi klublarning sobiq hujumchisi Zlatan Ibragimovich elektroakupunktura muolajasini o‘tayotgani aks etgan videoni ulashdi. Hozirda «Milan» egalari maslahatchisi bo‘lib ishlayotgan 45 yoshli shved bunga «Qayta quvvatlanish» deb izoh qoldirdi.\n\nElektroakupunktura — ignalar va kuchsiz elektr toki yordamida biologik faol nuqtalarga ta'sir ko‘rsatish usuli hisoblanadi.\n\nVideoda Ibragimovichning tatuirovka tushirilgan dumbalariga ignalar o‘rnatilib, ular orqali tok o‘tkazilayotganini ko‘rish mumkin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/180/1/share/67db3c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471801-zlatan-pokazal-kak-proxodit-proczeduru-elektroakupunktury.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797371548.4973953,
   "recent_originals": [
     "Теперь проблема не в нём: Как партнёры подводят Флориана Вирца в «Ливерпуле»",
@@ -1289,6 +1280,10 @@
       {
         "short": "«MYu»ga futbolchi sotmaslik taklif qilindi",
         "link": "https://t.me/premliga_uz/870"
+      },
+      {
+        "short": "Zlatanga elektroakupunktura muolajasi o‘tkazildi",
+        "link": "https://t.me/premliga_uz/871"
       }
     ]
   },
