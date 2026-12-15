@@ -899,16 +899,7 @@
     "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
     "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»",
-      "short": "Errera Realni eng buyuk klub deb atadi",
-      "body": "«Saragosa» yarimhimoyachisi va «Manchester Yunayted»ning sobiq futbolchisi Ander Errera Madridning «Real» klubini futbol tarixidagi eng buyuk jamoa deb atadi. 37 yoshli ispaniyalik futbolchi bu haqda El Partidazo de COPE efirida gapirib o‘tdi.\n\n«Odamlarga yoqadimi-yo‘qmi, eng buyuk klub — bu «Real». Bu futbol tarixidagi eng muvaffaqiyatli jamoa. «Manchester Yunayted»da o‘ynaganingizda, bu butun umrga muhrlanib qoladi. «Boka Xuniors» va «Real»da o‘ynash ham xuddi shunday», — dedi Errera.\n\nU shuningdek, madriyliklar safida o‘ynashni orzu qilgani haqida gapirib, bu klub har bir futbolchining qalbidan chuqur joy olishini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/118/2/share/895e5e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471182-ander-errera-real-velichajshij-klub-iz-vsex-nravitsya-eto-lyudyam-ili-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797330446.612929,
   "recent_originals": [
     "«Челси» потерял 10 очков в сезоне АПЛ в матчах, ведя в счете. Больше лишь у «Фулхэма» и «Брентфорда»",
@@ -1381,6 +1372,10 @@
       {
         "short": "Fernandesh nima uchun MYudan ketmasligi aytildi",
         "link": "https://t.me/premliga_uz/843"
+      },
+      {
+        "short": "Errera Realni eng buyuk klub deb atadi",
+        "link": "https://t.me/premliga_uz/844"
       }
     ]
   },
