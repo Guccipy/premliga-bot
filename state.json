@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Manchester Yunayted» Chempionshipdan hujumni kuchaytirish uchun nomzod topdi",
-      "short": "«MYu» Chempionshipdan hujumchi topdi",
-      "body": "«Manchester Yunayted» yanvardagi transfer oynasida «Midlsbro»ning 21 yoshli hujumchisi Uill Lankshirni sotib olish imkoniyatini ko‘rib chiqmoqda. Angliyalik forvard o‘tgan yozda «Tottenxem»dan o‘tgan va Chempionshipning 18 ta o‘yinida 16 ta gol urishga erishgan.\n\nMankunianliklar Benyamin Sheshkoning jarohatidan so‘ng tiklanishi fonida hujum chizig‘ini kuchaytirmoqchi. Futbolchiga «Brayton», «Bornmut» va Bundesliga klublari ham qiziqmoqda, ammo «Midlsbro» uni mavsum o‘rtasida qo‘yib yubormoqchi emas.",
-      "image": "https://britball.net/_nw/155/45662252.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_nashjol_potencialnoe_usilenie_ataki_v_chempionshipe/2026-12-15-15505"
-    },
-    {
       "title": "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
       "short": "«Barselona» va «Arsenal» YeCHLda",
       "body": "«Barselona» va «Arsenal» muxlislari jamoalarning Chempionlar ligasi pley-offidagi ehtimoliy to‘qnashuvini muhokama qilmoqda. Kataloniyaliklar kuchli hujum chizig‘iga tayonsa, londonliklar Mikel Artetaning taktik mahoratiga va raqib himoyasidagi zaifliklarga ishonishmoqda.\n\nXans-Diter Flik jamoasi YeCHL umumiy bosqichida 15 ochko bilan 2-o‘rinda bormoqda, «Arsenal» esa 11 ochko bilan 9-o‘rinni egallab turibdi. Shuningdek, «Barselona» pley-offda ilgari uch bor (2010, 2011, 2016 yillarda) «Arsenal»ni musobaqadan chiqarib yuborgan.",
@@ -1317,6 +1309,10 @@
       {
         "short": "Iraola «Liverpul» transferlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/873"
+      },
+      {
+        "short": "«MYu» Chempionshipdan hujumchi topdi",
+        "link": "https://t.me/premliga_uz/874"
       }
     ]
   },
