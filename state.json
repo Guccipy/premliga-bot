@@ -899,16 +899,7 @@
     "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
     "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»",
-      "short": "Kanchelskis Gleyzerlarni keskin tanqid qildi",
-      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis klubning nazorat paketiga egalik qiluvchi Gleyzerlar oilasi haqida o‘z fikri bilan o‘rtoqlashdi.\n\nUning ta'kidlashicha, amerikalik egalarga futbol emas, faqat pul kerak. Ular klub xodimlari shtatini qisqartirib, stadionda farroshlar va oshpazlarni bo‘shatishmoqda, ammo futbolchilarni 100 million yevroga sotib olishmoqda.\n\nKanchelskis futbolchilar qanday vaziyatga tushib qolganini anglashlari va qishki transfer oynasini kutishlari kerakligini, tarkibning yarmini almashtirish lozimligini qo‘shimcha qildi. Hozirda «MYu» 15 turdan so‘ng 11 ochko bilan 19-o‘rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/114/7/share/73951e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471147-kanchelskis-o-glejzerax-amerikanczy-izdevayutsya-nad-futbolom-gnat-ix-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797327454.1639457,
   "recent_originals": [
     "Кантона о том, кого бы он пнул, как фаната «Кристал Палас»: «Нетаньяху, пожалуй. Список не короткий»",
@@ -1349,6 +1340,10 @@
       {
         "short": "Transfer daydzhesti: Foden, Nusa va MYu",
         "link": "https://t.me/premliga_uz/834"
+      },
+      {
+        "short": "Kanchelskis Gleyzerlarni keskin tanqid qildi",
+        "link": "https://t.me/premliga_uz/835"
       }
     ]
   },
