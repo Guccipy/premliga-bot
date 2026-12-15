@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
-      "short": "«MYu»ga futbolchi sotmaslik taklif qilindi",
-      "body": "The Telegraph jurnalisti Mett Lou APL klublarini yanvar oyida «Manchester Yunayted»ga futbolchilarni sotmaslikka chaqirdi. Hozirda 19-o‘rinda borayotgan «MYu»ga yordam bermaslik orqali ularni Chempionshipga tushirib yuborish imkoniyati borligini ta'kidladi.\n\nJurnalistning fikricha, «Tottenxem» Risharlison bo‘yicha, «Chelsi» rahbariyati va «Kristal Pelas» esa Mateta bo‘yicha «MYu»dan tushgan takliflarni darhol rad etishi kerak.\n\nLou avvalroq klublar «Nyukasl»ga qarshi birlashganini eslatib, endi «Manchester Yunayted»ga nisbatan ham transfer boykotini qo‘llash vaqti kelganini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/176/4/share/bd8ebe_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471764-zhurnalist-mett-lou-predlagaet-klubam-apl-ne-prodavat-igrokov-myu-chto.html"
-    },
-    {
       "title": "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi",
       "short": "Zlatanga elektroakupunktura muolajasi o‘tkazildi",
       "body": "«Milan», «MYu», «PSJ» va «Barselona» kabi klublarning sobiq hujumchisi Zlatan Ibragimovich elektroakupunktura muolajasini o‘tayotgani aks etgan videoni ulashdi. Hozirda «Milan» egalari maslahatchisi bo‘lib ishlayotgan 45 yoshli shved bunga «Qayta quvvatlanish» deb izoh qoldirdi.\n\nElektroakupunktura — ignalar va kuchsiz elektr toki yordamida biologik faol nuqtalarga ta'sir ko‘rsatish usuli hisoblanadi.\n\nVideoda Ibragimovichning tatuirovka tushirilgan dumbalariga ignalar o‘rnatilib, ular orqali tok o‘tkazilayotganini ko‘rish mumkin.",
@@ -1293,6 +1285,10 @@
       {
         "short": "Pavlyuchenko 45 yoshni qarshi oldi",
         "link": "https://t.me/premliga_uz/869"
+      },
+      {
+        "short": "«MYu»ga futbolchi sotmaslik taklif qilindi",
+        "link": "https://t.me/premliga_uz/870"
       }
     ]
   },
