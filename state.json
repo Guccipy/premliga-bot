@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Djeymi Karrager Garri Maguayrning «Manchester Yunayted»ga xalaqit berayotgan odatini tanqid qildi",
-      "short": "Karrager Maguayrning odatini tanqid qildi",
-      "body": "«Liverpul»ning sobiq himoyachisi Djeymi Karrager «Manchester Yunayted»ning «Kristal Pelas»ga (1:2) mag‘lubiyatidan so‘ng Garri Maguayrni keskin tanqid qildi. Ekspertning fikricha, markaziy himoyachining uzoqdan samarasiz zarbalar berish odati Maurisio Pochettino jamoasining muammolarini yanada chuqurlashtirmoqda.\n\n«Pelas»ga qarshi o‘yinda Maguayr darvoza tomon 7 marta zarba berdi — bu o‘tgan turda APLdagi barcha futbolchilar orasida eng yuqori ko‘rsatkich bo‘ldi. Karrager ayniqsa uning uzoq masofadan yo‘llagan noaniq zarbalaridan naroziligini bildirdi.\n\n«Agar men «MYu» futbolchisi bo‘lganimda, bundan g‘azabga tushgan bo‘lardim. Markaziy himoyachining to‘pni darvoza yuqorisidan tepib yuborishidan yomonroq narsa yo‘q», — dedi Karrager.",
-      "image": "https://britball.net/_nw/154/04824747.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dzhejmi_karrager_raskritikoval_privychku_garri_maguajra_kotoraja_meshaet_manchester_junajted/2026-12-15-15468"
-    },
-    {
       "title": "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
       "short": "Di Kanio Matetani Milanga tavsiya qildi",
       "body": "Italiya terma jamoasining sobiq hujumchisi Paolo Di Kanio «Milan»ga «Kristal Pelas» hujumchisi Jan-Filipp Matetani sotib olish haqida o‘ylab ko‘rishni maslahat berdi. Ekspert fransiyalik forvardning jismoniy holati va APLdagi tajribasi A Seriyada qo‘l kelishiga ishonmoqda.\n\n2026-yil yanvarida «Milan» Mateta bo‘yicha kelishuvga erishgan, ammo tibbiy ko‘rikdagi muammolar sabab transfer amalga oshmay qolgan edi. Keyinchalik fransiyalik futbolchi jarohatidan tuzaldi va Tomas Frank qo‘l ostida ketma-ket 7 o‘yinda 5 ta gol urib, ajoyib sport formasiga kirdi.\n\n«Bizga tayyor futbolchi kerak. Matetaning o‘yini juda nafis bo‘lmasligi mumkin, ammo jismoniy kuchi evaziga u A Seriyada ko‘p narsani o‘zgartirishi mumkin», — dedi Di Kanio.",
@@ -1397,6 +1389,10 @@
       {
         "short": "Arsenal va boshqalar Vitaoga qiziqmoqda",
         "link": "https://t.me/premliga_uz/839"
+      },
+      {
+        "short": "Karrager Maguayrning odatini tanqid qildi",
+        "link": "https://t.me/premliga_uz/840"
       }
     ]
   },
