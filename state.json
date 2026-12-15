@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
-      "short": "Makberni jarohat olib safdan chiqdi",
-      "body": "«Tottenxem» ustidan qozonilgan g‘alaba (2:0) «Xall Siti» uchun ko‘ngilsizlik bilan yakunlandi. Jamoaning eng yaxshi to‘purari Oli Makberni uchrashuvda jarohat olib, maydonni erta tark etishga majbur bo‘ldi.\n\nShotlandiyalik hujumchi 21-daqiqada penaltini aniq amalga oshirib, mezbonlarning ustunligini oshirgan edi. Biroq ikkinchi bo‘lim boshida u almashtirildi. O‘yindan so‘ng futbolchi seshanba kuni tibbiy ko‘rikdan o‘tishini va jarohati jiddiy emasligiga umid qilayotganini aytdi.\n\nJoriy APL mavsumida Makberni 7 ta gol urdi va 3 ta golli uzatmani amalga oshirdi. Uning safdan chiqishi Sergey Yakirovich jamoasi uchun tig‘iz bayram taqvimi oldidan og‘ir yo‘qotish bo‘lishi mumkin.",
-      "image": "https://britball.net/_nw/154/75263224.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ot_pobednogo_gola_do_obsledovanija_oli_makberni_zastavil_bolelshhikov_khall_siti_perezhivat/2026-12-15-15470"
-    },
-    {
       "title": "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
       "short": "Fernandesh nima uchun MYudan ketmasligi aytildi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Kuinton Fortun Brunu Fernandeshning yanvar oyidagi transfer oynasida jamoadan ketishini dargumon deb hisoblaydi. Uning fikricha, mankunianliklar sardori boshqa klubga o‘tishdan oldin «MYu» bilan sovrin yutishni maqsad qilgan.\n\nKlub 32 yoshli portugaliyalik bilan shartnomani 2028-yil yozigacha uzaytirish opsiyasini faollashtirdi. Saudiya Arabistoni klublari unga qiziqish bildirishda davom etmoqda, ammo Fortun Brunu kabi yetakchining o‘rnini bosadigan futbolchini topish qiyinligini ta'kidladi.\n\n«Brunu — jamoaning yetakchisi va sardori. O‘ylashimcha, u «MYu» bilan biror katta sovrin yutmoqchi. APLdagi g‘alaba yoki Chempionlar ligasidagi zafar uning faoliyatidagi eng yuqori nuqta bo‘lardi», — dedi Fortun.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Di Kanio Matetani Milanga tavsiya qildi",
         "link": "https://t.me/premliga_uz/841"
+      },
+      {
+        "short": "Makberni jarohat olib safdan chiqdi",
+        "link": "https://t.me/premliga_uz/842"
       }
     ]
   },
