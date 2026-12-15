@@ -303,7 +303,6 @@
       15453
     ],
     "sportsru": [
-      1117460400,
       1117460407,
       1117460427,
       1117460441,
@@ -602,7 +601,8 @@
       1117471182,
       1117471307,
       1117471352,
-      1117471416
+      1117471416,
+      1117471467
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»"
   ],
   "queue": [],
-  "gemini_next": 1797355268.8206313,
+  "gemini_next": 1797356251.117289,
   "recent_originals": [
     "Семь клубов АПЛ включились в борьбу за талантливого марокканского вингера",
     "Один за всех: почему «Ливерпуль» становится опасно зависимым от Флориана Вирца",
@@ -1420,5 +1420,5 @@
     ]
   },
   "digest_sent": "2026-12-14",
-  "last_error": "2026-12-15 17:11 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-15 17:27 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
