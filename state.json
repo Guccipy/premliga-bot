@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Andoni Iraola «Liverpul»ning qishki transferlar ustida ishlayotganini tasdiqladi",
-      "short": "Iraola «Liverpul» transferlari haqida gapirdi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola klub rahbariyati yanvarda tarkibni kuchaytirish ustida ishlayotganini tasdiqladi. Biroq u mersisaydliklar vaqtincha kadroviy muammolarni hal qilish uchungina futbolchi sotib olmoqchi emasligini ta'kidladi.\n\nUgo Ekitike, Konor va Djovanni hozircha jamoaga yordam bera olmayotgan bo‘lsa-da, Iraolaning aytishicha, jamoaga uzoq muddatli istiqbolda foyda keltirmaydigan o‘yinchilarni olib kelishdan ma'no yo‘q. Ma'lumotlarga ko‘ra, «Liverpul» «Monako» yarimhimoyachisi Lamin Kamarani nishonga olgan.",
-      "image": "https://britball.net/_nw/155/15599787.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/andoni_iraola_podtverdil_rabotu_liverpulja_nad_zimnimi_transferami/2026-12-15-15504"
-    },
-    {
       "title": "🎯 «Manchester Yunayted» Chempionshipdan hujumni kuchaytirish uchun nomzod topdi",
       "short": "«MYu» Chempionshipdan hujumchi topdi",
       "body": "«Manchester Yunayted» yanvardagi transfer oynasida «Midlsbro»ning 21 yoshli hujumchisi Uill Lankshirni sotib olish imkoniyatini ko‘rib chiqmoqda. Angliyalik forvard o‘tgan yozda «Tottenxem»dan o‘tgan va Chempionshipning 18 ta o‘yinida 16 ta gol urishga erishgan.\n\nMankunianliklar Benyamin Sheshkoning jarohatidan so‘ng tiklanishi fonida hujum chizig‘ini kuchaytirmoqchi. Futbolchiga «Brayton», «Bornmut» va Bundesliga klublari ham qiziqmoqda, ammo «Midlsbro» uni mavsum o‘rtasida qo‘yib yubormoqchi emas.",
@@ -1321,6 +1313,10 @@
       {
         "short": "Runi «MYu»ni transferlarga chaqirdi",
         "link": "https://t.me/premliga_uz/872"
+      },
+      {
+        "short": "Iraola «Liverpul» transferlari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/873"
       }
     ]
   },
