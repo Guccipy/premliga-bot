@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Evra Morgan bilan suhbatda «Man Siti» ishi haqida: «Maydonda yutaman va yutqazaman. Ularning qilgan ishi ajoyib edi»",
-      "short": "Evra Man Siti muvaffaqiyati haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra jurnalist Pirs Morgan bilan suhbatda «Manchester Siti»ning moliyaviy qoidabuzarliklari borasidagi ish haqida o‘z fikrini bildirdi.\n\nEvraning ta'kidlashicha, u g‘alaba va mag‘lubiyatni faqat futbol maydonida tan oladi. Morgan «Siti»ni g‘irromlikda ayblagan bo‘lsa-da, Evra mankunianliklarning maydonda ko‘rsatgan natijalari va erishgan muvaffaqiyatlari baribir tahsinga loyiq va ajoyib bo‘lganini aytdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/153/8/share/5f7423_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471538-evra-morganu-o-dele-man-siti-ya-vyigryvayu-i-proigryvayu-na-pole-to-ch.html"
-    },
-    {
       "title": "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
       "short": "Runi MYu natijalaridan shokka tushdi",
       "body": "«Manchester Yunayted» sobiq hujumchisi Ueyn Runi Avstraliya o‘rmonlarida o‘tkazilgan realiti-shoudagi ishtirokidan so‘ng jamoasining natijalaridan shokka tushganini tan oldi. U uch hafta davomida tashqi dunyo bilan aloqasiz yashagan.\n\nShu vaqt ichida «MYu» «Liverpul», «Brentford» va «Nyukasl»ga umumiy 1:10 hisobida imkoniyatni boy berib, turnir jadvalida 19-o‘ringa tushib ketgan edi. Runi bu natijalarni kutmaganini va buni ko‘rib yana o‘rmonga qaytib ketgisi kelganini bildirdi.",
@@ -1461,6 +1453,10 @@
       {
         "short": "Uch APL klubi Kike Salasga qiziqmoqda",
         "link": "https://t.me/premliga_uz/858"
+      },
+      {
+        "short": "Evra Man Siti muvaffaqiyati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/859"
       }
     ]
   },
