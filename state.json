@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇮🇹 «Napoli» Joshua Zirkzee transferi bo‘yicha «Manchester Yunayted» bilan muzokaralarni boshladi",
-      "short": "«Napoli» Zirkzee bo‘yicha muzokara boshladi",
-      "body": "«Napoli» «Manchester Yunayted» bilan hujumchi Joshua Zirkzeeni keyinchalik sotib olish huquqi bilan ijaraga olish masalasida bog‘landi. Mankunianliklar ma'lum shartlar bajarilganda majburiy sotib olish sharti bilan pullik ijarani ko‘rib chiqishga tayyor.\n\nNiderlandiyalik hujumchiga «Komo» klubi ham jiddiy qiziqish bildirmoqda. Ular Moyze Kinning jarohatlari va ishonchsiz o‘yini sababli yangi markaziy hujumchi izlamoqda.\n\nZirkzee Maurisio Pochettino qo‘l ostida ko‘proq o‘yin amaliyotiga ega bo‘lmoqda. U joriy mavsumda barcha musobaqalarda 17 ta o‘yinda maydonga tushib, 2 ta gol urdi va 1 ta golli uzatmani amalga oshirdi.",
-      "image": "https://britball.net/_nw/154/01581494.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/napoli_nachal_peregovory_s_manchester_junajted_po_transferu_dzhoshua_zirkze/2026-12-15-15459"
-    },
-    {
       "title": "⛔️ Joze Mourinyu Endrikning «Manchester Yunayted»ga transferini taqiqlab qo‘ydi",
       "short": "Mourinyu Endrikning MYuga o‘tishini blokladi",
       "body": "«Real» bosh murabbiyi Joze Mourinyu braziliyalik hujumchi Endrikning yanvar oyida «Manchester Yunayted»ga o‘tishi mumkin bo‘lgan transferini shaxsan taqiqlab qo‘ydi.\n\nMankunianliklar boldiridan jarohat olib tiklanayotgan Benyamin Sheshkoga raqobat tug‘diradigan markaziy hujumchi qidirmoqda. Endrikka «Arsenal» ham jiddiy qiziqish bildirayotgani aytilmoqda.\n\nMavsumda atigi bir marta La Ligada asosiy tarkibda tushgan 20 yoshli braziliyalik kam o‘yin amaliyotiga ega bo‘lishiga qaramay, Mourinyu La Liga va Chempionlar ligasidagi kurash uchun uni jamoada olib qolmoqchi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Kertis Djons «Inter»ga o‘tishi haqida",
         "link": "https://t.me/premliga_uz/831"
+      },
+      {
+        "short": "«Napoli» Zirkzee bo‘yicha muzokara boshladi",
+        "link": "https://t.me/premliga_uz/832"
       }
     ]
   },
