@@ -899,16 +899,7 @@
     "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
     "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi"
   ],
-  "queue": [
-    {
-      "title": "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi",
-      "short": "APLdagi joriy mavsum statistik anomaliyalari",
-      "body": "Premyer-liganing joriy mavsumida kutilmagan tendensiyalar kuzatilmoqda: grandlar barqaror ochko jamg‘ara olmayapti, odatiy ierarxiya esa yemirilib bormoqda.\n\n«Arsenal» 15 turdan so‘ng 34 ochko bilan 2-o‘rindan 6 ochkoga o‘zib ketdi. O‘tgan mavsumdagidan atigi 1 ochko ko‘p to‘plangan bo‘lsa-da, ustunlik uch baravarga oshdi. Biroq to‘plar nisbati (+13) 2015/16 yilgi mavsumdan beri peshqadam uchun eng yomon ko‘rsatkichdir. Shuningdek, 28 ochko to‘plagan «Manchester Siti» APL tarixida 15-turdan so‘ng 2-o‘rinni egallab turgan jamoalar orasida eng yomon natijalardan birini takrorladi. Ligada ketma-ket kamida 2 ta g‘alabaga erishgan yagona jamoa esa debyutant «Xall Siti» bo‘lib turibdi.",
-      "image": "https://britball.net/_nw/154/87068202.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/apl_perevernulas_s_nog_na_golovu_tri_statisticheskie_anomalii_nyneshnego_sezona/2026-12-15-15477"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797335292.073294,
   "recent_originals": [
     "Микель Артета сообщил долгожданные новости о Букайо Сака",
@@ -1401,6 +1392,10 @@
       {
         "short": "Dinining maqtovi muxlislarga yoqmadi",
         "link": "https://t.me/premliga_uz/848"
+      },
+      {
+        "short": "APLdagi joriy mavsum statistik anomaliyalari",
+        "link": "https://t.me/premliga_uz/849"
       }
     ]
   },
