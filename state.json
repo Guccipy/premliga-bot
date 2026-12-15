@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 17 yoshda 10 ta gol: «Chelsi» Bosniya futbolining bosh iqtidorlaridan biriga qiziqib qoldi",
-      "short": "Chelsi bosniyalik iqtidorga qiziqmoqda",
-      "body": "«Chelsi», «Brayton» va «Bornmut» Bosniya va Gersegovinaning eng iqtidorli futbolchilaridan biri Matey Deketni sotib olishga qiziqish bildirmoqda. Italiya matbuotida yangi Edin Dzeko deb atalayotgan 17 yoshli hujumchi allaqachon kattalar darajasida muntazam gol urmoqda.\n\nYosh bo‘lishiga qaramay, Deket Banya-Lukaning «Borats» jamoasi asosiy tarkibida 50 ta o‘yin o‘tkazib, 15 ta gol urgan. Joriy mavsumda u barcha musobaqalarda 10 ta gol urishga erishdi (jumladan, Konferensiyalar ligasida 2 ta gol). Futbolchiga Angliya klublaridan tashqari Italiyaning «Atalanta», «Udineze» hamda «Djenoa» jamoalari ham da'vogarlik qilmoqda.",
-      "image": "https://britball.net/_nw/154/73539888.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/10_golov_v_17_let_chelsi_zainteresovalsja_odnim_iz_glavnykh_talantov_bosnijskogo_futbola/2026-12-15-15475"
-    },
-    {
       "title": "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
       "short": "Dinining maqtovi muxlislarga yoqmadi",
       "body": "«Uotford»ning sobiq hujumchisi Troy Dini «Ipsvich»ga qarshi o‘yinda (3:0) dubl qayd etgan «Nyukasl» futbolchisi Matias Fernandes-Pardoni APL 15-turining ramziy terma jamoasiga kiritgandi. Biroq ekspertning «Nihoyat, 15 turdan so‘ng u o‘zini ko‘rsatdi» degan izohi «zag‘izg‘onlar» muxlislarining e'tiroziga sabab bo‘ldi.\n\n21 yoshli futbolchi Angliyadagi faoliyatini 1 sentyabrda boshlagan, keyinchalik jarohat va xastalik tufayli ko‘p o‘yinlarni o‘tkazib yuborgan. U ushbu bahsgacha APLda bor-yo‘g‘i 4 ta o‘yinda asosiy tarkibda maydonga tushgan va umumiy 331 daqiqa o‘ynagan. Muxlislar unga 15 turdan so‘ng o‘ynay boshladi deya ta'na qilish adolatsizlik deb hisoblamoqda.",
@@ -1409,6 +1401,10 @@
       {
         "short": "Skoulz MYu transfer siyosatini tanqid qildi",
         "link": "https://t.me/premliga_uz/846"
+      },
+      {
+        "short": "Chelsi bosniyalik iqtidorga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/847"
       }
     ]
   },
