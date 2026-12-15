@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      15153,
-      15155,
-      15156,
-      15157,
-      15158,
-      15159,
-      15160,
-      15161,
       15162,
       15164,
       15144,
@@ -300,10 +292,17 @@
       15456,
       15431,
       15434,
-      15454
+      15454,
+      15442,
+      15457,
+      15458,
+      15459,
+      15460,
+      15461,
+      15462,
+      15463
     ],
     "sportsru": [
-      1117460009,
       1117460024,
       1117460127,
       1117460347,
@@ -602,7 +601,8 @@
       1117470596,
       1117470665,
       1117470681,
-      1117470692
+      1117470692,
+      1117471147
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💰 Gleyzerlar oilasi agar Pochettino vaziyatni to‘g‘rilay olmasa, «Manchester Yunayted»ni sotishga tayyor",
-    "👀 «Tottenxem» va «Manchester Yunayted» «Bryugge»ning ikki himoyachisini nishonga oldi",
-    "⚖️ «Man Siti»ning apellyatsiyasi bo‘yicha eshituvlar ertaga boshlanadi va 24 dekabrgacha davom etadi",
-    "⚡️ «Arsenal» 7 ta o‘yindan beri ilk bor g‘alaba qozondi va Arteta davridagi eng uzun g‘alabasiz seriyaga chek qo‘ydi",
-    "🔝 «Arsenal» 15-turdan so‘ng APLda peshqadamlik qilmoqda. «Siti» 6, «Brayton» 7, «Liverpul» 8 ochko ortda qolmoqda",
     "⚽️ Dubl va uzoq kutilgan g‘alaba: Martin Edegor «Arsenal»ning inqirozdan chiqishi haqida",
     "👁 «Chelsi» «Komo» o‘yiniga skaut yubordi, ammo Xakobo Ramon transferiga «Real» xalaqit berishi mumkin",
     "🚑 Emanuel Emeganing jarohati «Chelsi»ning qishki transfer rejalarini o‘zgartirmadi",
@@ -897,19 +892,49 @@
     "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi",
     "⚔️ «Chelsi» va «Arsenal» 71 mln funtlik Antonio Nusa uchun «PSJ» bilan kurashadi",
     "📉 46 ta o‘tkazib yuborilgan gol: «Manchester Yunayted» himoyasi Yevropaning top-5 ligalari klublari orasida eng yomoni bo‘ldi",
-    "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi"
+    "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi",
+    "🇮🇹 Kertis Djons nima uchun «Inter» uchun «Liverpul» sardori bo‘lish orzusidan voz kechganini tushuntirdi",
+    "🇮🇹 «Napoli» Joshua Zirkzee transferi bo‘yicha «Manchester Yunayted» bilan muzokaralarni boshladi",
+    "⛔️ Joze Mourinyu Endrikning «Manchester Yunayted»ga transferini taqiqlab qo‘ydi",
+    "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
+    "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»"
   ],
-  "queue": [],
-  "gemini_next": 1797324806.220947,
+  "queue": [
+    {
+      "title": "🇮🇹 «Napoli» Joshua Zirkzee transferi bo‘yicha «Manchester Yunayted» bilan muzokaralarni boshladi",
+      "short": "«Napoli» Zirkzee bo‘yicha muzokara boshladi",
+      "body": "«Napoli» «Manchester Yunayted» bilan hujumchi Joshua Zirkzeeni keyinchalik sotib olish huquqi bilan ijaraga olish masalasida bog‘landi. Mankunianliklar ma'lum shartlar bajarilganda majburiy sotib olish sharti bilan pullik ijarani ko‘rib chiqishga tayyor.\n\nNiderlandiyalik hujumchiga «Komo» klubi ham jiddiy qiziqish bildirmoqda. Ular Moyze Kinning jarohatlari va ishonchsiz o‘yini sababli yangi markaziy hujumchi izlamoqda.\n\nZirkzee Maurisio Pochettino qo‘l ostida ko‘proq o‘yin amaliyotiga ega bo‘lmoqda. U joriy mavsumda barcha musobaqalarda 17 ta o‘yinda maydonga tushib, 2 ta gol urdi va 1 ta golli uzatmani amalga oshirdi.",
+      "image": "https://britball.net/_nw/154/01581494.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/napoli_nachal_peregovory_s_manchester_junajted_po_transferu_dzhoshua_zirkze/2026-12-15-15459"
+    },
+    {
+      "title": "⛔️ Joze Mourinyu Endrikning «Manchester Yunayted»ga transferini taqiqlab qo‘ydi",
+      "short": "Mourinyu Endrikning MYuga o‘tishini blokladi",
+      "body": "«Real» bosh murabbiyi Joze Mourinyu braziliyalik hujumchi Endrikning yanvar oyida «Manchester Yunayted»ga o‘tishi mumkin bo‘lgan transferini shaxsan taqiqlab qo‘ydi.\n\nMankunianliklar boldiridan jarohat olib tiklanayotgan Benyamin Sheshkoga raqobat tug‘diradigan markaziy hujumchi qidirmoqda. Endrikka «Arsenal» ham jiddiy qiziqish bildirayotgani aytilmoqda.\n\nMavsumda atigi bir marta La Ligada asosiy tarkibda tushgan 20 yoshli braziliyalik kam o‘yin amaliyotiga ega bo‘lishiga qaramay, Mourinyu La Liga va Chempionlar ligasidagi kurash uchun uni jamoada olib qolmoqchi.",
+      "image": "https://britball.net/_nw/154/23118327.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zhoze_mourinju_zablokiroval_transfer_ehndrika_v_manchester_junajted/2026-12-15-15460"
+    },
+    {
+      "title": "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
+      "short": "Transfer daydzhesti: Foden, Nusa va MYu",
+      "body": "«Chelsi» «Manchester Siti» yarimhimoyachisi Fil Foden va shaharliklarning yana bir futbolchisi bilan muzokaralarni boshladi.\n\n«Manchester Yunayted» tarkibni kuchaytirish ishlarini faollashtirdi. Mankunianliklar ro‘yxatida Ardon Yashari, Jon Stounz hamda «Monako» hujumchisi Folarin Balogun bor.\n\n«Arsenal» uchun «RB Leyptsig» vingeri Antonio Nusani 100 million yevroga sotib olish ham foydali bitim bo‘lishi mumkin. «Liverpul» esa yosh iqtidor Rio Ngumoxa bilan shartnomani uzaytirishga yaqinlashdi va Ugo Ekitike jarohatidan tiklanishda muammo bo‘lsa, zaxira rejasini tayyorladi.",
+      "image": "https://britball.net/_nw/154/39447539.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/transfernyj_dajdzhest_fil_foden_v_chelsi_antonio_nusa_za_100_mln_evro_i_novaja_cel_manchester_junajted/2026-12-15-15461"
+    },
+    {
+      "title": "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»",
+      "short": "Kanchelskis Gleyzerlarni keskin tanqid qildi",
+      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis klubning nazorat paketiga egalik qiluvchi Gleyzerlar oilasi haqida o‘z fikri bilan o‘rtoqlashdi.\n\nUning ta'kidlashicha, amerikalik egalarga futbol emas, faqat pul kerak. Ular klub xodimlari shtatini qisqartirib, stadionda farroshlar va oshpazlarni bo‘shatishmoqda, ammo futbolchilarni 100 million yevroga sotib olishmoqda.\n\nKanchelskis futbolchilar qanday vaziyatga tushib qolganini anglashlari va qishki transfer oynasini kutishlari kerakligini, tarkibning yarmini almashtirish lozimligini qo‘shimcha qildi. Hozirda «MYu» 15 turdan so‘ng 11 ochko bilan 19-o‘rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/114/7/share/73951e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471147-kanchelskis-o-glejzerax-amerikanczy-izdevayutsya-nad-futbolom-gnat-ix-.html"
+    }
+  ],
+  "gemini_next": 1797327454.1639457,
   "recent_originals": [
-    "Майка Ричардс назвал ничью «Манчестер Сити» и «Челси» справедливым результатом",
-    "Гол Палмера «Сити» засчитали после долгой проверки ВАР на офсайд",
-    "Колуилл врезался в Мартинеса, вратарь выронил мяч из рук, и тот от головы Ливая закатился в ворота. Гол «Сити» на 84-й проверяли с ВАР на предмет фола и офсайда",
-    "«Челси» не побеждает «Ман Сити» с финала ЛЧ 2021-го – 15 матчей подряд",
-    "У «Барсы» 52 матча Ла Лиги без ничьих – рекорд среди топ-5 лиг за всю историю. Каталонцы превзошли результат «Виллы» XIX века",
-    "Алонсо о 3:3 с «Ман Сити»: «Челси» не сдался, проявил характер, отыгрался и хотел взять три очка, но не смог уержать преимущество. Ничья – справедливый результат»",
-    "Палмер и Роджерс изобразили арестованных, праздуя гол в ворота «Сити». Полиция выпроводила игроков «Челси» из отеля вместе с 12 женщинами днями ранее",
-    "Мареска о 3:3 с «Челси»: «Все мелочи складываются против «Сити». Мы сделали достаточно для победы, но пропустили голы, которых должны были избежать»",
     "Кантона о том, кого бы он пнул, как фаната «Кристал Палас»: «Нетаньяху, пожалуй. Список не короткий»",
     "Андерсон о 3:3 с «Челси»: «Ощущение, будто все спорные решения не в пользу «Сити», но я не собираюсь ныть. Мы расстроены, ситуация должна измениться»",
     "Хаби Алонсо: «Одно очко в матче с «Сити» — справедливый результат»",
@@ -1051,7 +1076,15 @@
     "«Челси» и «Арсенал» поборются с «ПСЖ» за Антонио Нусу стоимостью 71 млн фунтов",
     "46 пропущенных голов: оборона «Манчестер Юнайтед» стала худшей среди клубов топ-5 лиг Европы",
     "Энцо Мареска подвёл итоги первых четырёх месяцев работы в «Манчестер Сити»",
-    "Автогол Кински и пенальти Макберни принесли «Халл Сити» победу над «Тоттенхэмом»"
+    "Автогол Кински и пенальти Макберни принесли «Халл Сити» победу над «Тоттенхэмом»",
+    "Кертис Джонс объяснил, почему отказался от мечты стать капитаном «Ливерпуля» ради «Интера»",
+    "Энцо Мареска признался, что обвинения против «Манчестер Сити» не волновали его при назначении",
+    "«Наполи» начал переговоры с «Манчестер Юнайтед» по трансферу Джошуа Зиркзе",
+    "Жозе Моуринью заблокировал трансфер Эндрика в «Манчестер Юнайтед»",
+    "Трансферный дайджест: Фил Фоден в «Челси», Антонио Нуса за 100 млн евро и новая цель «Манчестер Юнайтед»",
+    "Роберто Де Дзерби обвинил «Тоттенхэм» в рождественском подарке для «Халл Сити»",
+    "Кубок английской лиги: расписание, превью и прогнозы на 1/4 финала",
+    "Канчельскис о Глейзерах: «Американцы издеваются над футболом, гнать их в шею из «МЮ». На стадионе сокращают уборщиц и поваров, а игроков покупают по 100 млн евро»"
   ],
   "daily": {
     "2026-12-14": [
@@ -1324,9 +1357,12 @@
       {
         "short": "Mareska «Man Siti»dagi 4 oyini sarhisob qildi",
         "link": "https://t.me/premliga_uz/830"
+      },
+      {
+        "short": "Kertis Djons «Inter»ga o‘tishi haqida",
+        "link": "https://t.me/premliga_uz/831"
       }
     ]
   },
-  "digest_sent": "2026-12-14",
-  "last_error": "2026-12-15 08:43 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-14"
 }
