@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15140,
       15141,
       15146,
       15147,
@@ -300,7 +299,8 @@
       15448,
       15449,
       15430,
-      15435
+      15435,
+      15439
     ],
     "sportsru": [
       1117460009,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Andrey Kanchelskis: «Futbolda ma'lum darajada kattalarga bo'ysunish bo'lishi kerak — katta jamoaga kelganda avval talablarni tushunib olish lozim. Hozir bu borada muammo bordek»",
     "🧤 Edvin van der Sar Karlos Tevesning xayrlashuv o‘yini uchun 56 yoshida mashg‘ulotlarni qayta boshladi",
     "🗣 Arne Slot Luis Diasning sotilishini «Liverpul»ning xatolaridan biri deb tan oldi",
     "💰 Gleyzerlar oilasi agar Pochettino vaziyatni to‘g‘rilay olmasa, «Manchester Yunayted»ni sotishga tayyor",
@@ -897,12 +896,12 @@
     "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
     "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
     "📝 «Liverpul» Rio Ngumoxa uchun maoshi sezilarli darajada oshirilgan yangi shartnoma tayyorlamoqda",
-    "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi"
+    "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi",
+    "⚔️ «Chelsi» va «Arsenal» 71 mln funtlik Antonio Nusa uchun «PSJ» bilan kurashadi"
   ],
   "queue": [],
-  "gemini_next": 1797309335.546817,
+  "gemini_next": 1797314474.6481376,
   "recent_originals": [
-    "Холанд – первый игрок, забивший 125 голов в АПЛ меньше чем за 150 игр. Форварду «Ман Сити» понадобилось 147 матчей",
     "Ндиай забил первый гол за «Сити» – «Челси» в пустые ворота. Вингера купили за 60+5 млн фунтов",
     "Габриэль Гудмундссон: «На «Энфилде» мы довольны одним очком»",
     "Дэниел Старридж объяснил, почему «Челси» может быть доволен ничьей с «Сити»",
@@ -1051,7 +1050,8 @@
     "Андреа Берта хочет привести «Арсенал» ко второму чемпионству подряд и победе в Лиге чемпионов",
     "«Манчестер Юнайтед» проведет трансферное совещание с Почеттино: клуб намерен усилить три позиции",
     "«Ливерпуль» готовит новый контракт для Рио Нгумоа с существенным повышением зарплаты",
-    "Джеррард назвал главную проблему атаки «Ливерпуля» после ничьей с «Лидсом»"
+    "Джеррард назвал главную проблему атаки «Ливерпуля» после ничьей с «Лидсом»",
+    "«Челси» и «Арсенал» поборются с «ПСЖ» за Антонио Нусу стоимостью 71 млн фунтов"
   ],
   "daily": {
     "2026-12-14": [
@@ -1312,9 +1312,12 @@
       {
         "short": "Jerrard «Liverpul» hujumidagi muammoni aytdi",
         "link": "https://t.me/premliga_uz/827"
+      },
+      {
+        "short": "«Chelsi» va «Arsenal» Nusa uchun kurashadi",
+        "link": "https://t.me/premliga_uz/828"
       }
     ]
   },
-  "digest_sent": "2026-12-14",
-  "last_error": "2026-12-15 03:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-14"
 }
