@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📈 APLda 20 yildan beri bunday bo‘lmagandi: «Xall Siti» chempionat debyutantlari tarixini qayta yozmoqda",
-      "short": "Xall Siti debyutantlar rekordini o'rnatdi",
-      "body": "Sergey Yakirovich boshchiligidagi «Xall Siti» «Tottenxem» ustidan qozonilgan 2:0 hisobidagi g‘alabadan so‘ng Premyer-ligada 6-o‘ringa ko‘tarilib oldi. Dastlabki 15 turda «yo‘lbarslar» 6 ta g‘alaba, 6 ta durang va 3 ta mag‘lubiyat bilan 24 ochko jamg‘ardi.\n\nAPLda bunga qadar bunday yuqori natijani ko‘rsatgan oxirgi debyutant 2006/07 yilgi mavsumdagi «Reding» bo‘lib, u 25 ochko to‘plagan edi. Shuningdek, «Xall Siti» o‘z maydonida hali mag‘lub bo‘lmadi va joriy mavsumda 6 bor o‘z darvozasidan gol o‘tkazib yubormadi.\n\nEndi Yevrokuboklar va Chempionlar ligasi hududidan «Xall Siti»ni bor-yo‘g‘i ikki ochko ajratib turibdi. Ligaga qaytgan jamoa dekabr o‘rtalariga kelib kuchlilar safida mustahkam o‘rnashib oldi.",
-      "image": "https://britball.net/_nw/154/43427538.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/takogo_v_apl_ne_bylo_20_let_khall_siti_perepisyvaet_istoriju_novichkov_chempionata/2026-12-15-15466"
-    },
-    {
       "title": "👀 «Arsenal», «Brayton» va «Ipsvich» Braziliyaning 18 yoshli himoyachisiga da'vogarlik qilmoqda",
       "short": "Arsenal va boshqalar Vitaoga qiziqmoqda",
       "body": "«Arsenal» «Atletiko Mineyro»ning 18 yoshli markaziy himoyachisi Vitao uchun kurashga qo‘shildi. U bilan shuningdek «Brayton» va «Ipsvich» ham qiziqmoqda. Biroq Italiyaning «Komo» klubi barchani ortda qoldirishi mumkin.\n\n«Komo» braziliyalik uchun 16 mln yevro kafolatlangan va 2 mln yevro bonus taklif qildi. «Atletiko Mineyro» buni rad etgan bo‘lsa-da, 18 mln yevroga kelishishga tayyor. Bunga qadar «Brayton»ning ikki taklifi rad etilgan edi.\n\nFutbolchining o‘ziga Sesk Fabregas boshchiligidagi «Komo» loyihasi maqul kelmoqda. Moliya inqirozini boshdan kechirayotgan «Atletiko Mineyro» joriy qishda himoyachini sotib yuborishi kutilmoqda.",
@@ -1405,6 +1397,10 @@
       {
         "short": "Xall futbolchilari O‘Harani hazil qilishdi",
         "link": "https://t.me/premliga_uz/836"
+      },
+      {
+        "short": "Xall Siti debyutantlar rekordini o'rnatdi",
+        "link": "https://t.me/premliga_uz/838"
       }
     ]
   },
