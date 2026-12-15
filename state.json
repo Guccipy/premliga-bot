@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      15162,
-      15164,
-      15144,
-      15166,
-      15163,
-      15167,
-      15168,
-      15169,
       15170,
       15172,
       15165,
@@ -300,10 +292,17 @@
       15460,
       15461,
       15462,
-      15463
+      15463,
+      15464,
+      15465,
+      15466,
+      15467,
+      15468,
+      15469,
+      15470,
+      15471
     ],
     "sportsru": [
-      1117460024,
       1117460127,
       1117460347,
       1117460180,
@@ -602,7 +601,8 @@
       1117470665,
       1117470681,
       1117470692,
-      1117471147
+      1117471147,
+      1117471182
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚽️ Dubl va uzoq kutilgan g‘alaba: Martin Edegor «Arsenal»ning inqirozdan chiqishi haqida",
-    "👁 «Chelsi» «Komo» o‘yiniga skaut yubordi, ammo Xakobo Ramon transferiga «Real» xalaqit berishi mumkin",
-    "🚑 Emanuel Emeganing jarohati «Chelsi»ning qishki transfer rejalarini o‘zgartirmadi",
-    "🎄 «Arsenal» so‘nggi 5 yilda 4-marta Rojdestvoni 1-o‘rinda kutib oladi — bu APL dastlabki 30 mavsumidagidan ikki baravar ko‘p",
-    "🗣 «Palmer — ajoyib futbolchi, ammo ahmoq». Pirs Morgan «Chelsi» yarimhimoyachisining gol nishonlashini keskin tanqid qildi",
-    "📊 Arteta APLda g‘alabalar soni bo‘yicha top-10 murabbiy safiga kirdi — 159 ta g‘alaba",
-    "🗣 Arteta «Bornmut» ustidan qozonilgan 4:1 hisobidagi g‘alaba haqida: «Futbolchilar nimanidir o‘zgartirishni xohlashdi»",
-    "🗣 Andrey Kanchelskis: «Men kiyinish xonasidagi tasvirga olishlarga qarshiman — bu futbol emas, «Dom-2». Bu jamoaning ichki maydoni. Oilangizga ko‘chadan birovni kiritmaysiz-ku?»",
     "🗣 Eberl «Bavariya»ning qishki transferlari haqida: «Keyn o‘rniga uchta forvard sotib olishim kerakmi? Tarkibimizga biroz xolisroq baho berishlarini xohlardim»",
     "🗣 Keyn Mourinyu haqida: «U menga Messi va Ronaldu darajasiga yetishishga yordam berdi. «Tottenxem»dan ketganidan keyin ham har yili o‘sishda davom etganimni his qilaman»",
     "💥 «Aston Villa» «Koventri»ni tor-mor etdi — 6:0: Jeksonda het-trik, Edvardda dubl, Manzambida 1+1. Birmingemliklar APLdagi eng yirik g‘alabasini takrorladi",
@@ -897,19 +889,76 @@
     "🇮🇹 «Napoli» Joshua Zirkzee transferi bo‘yicha «Manchester Yunayted» bilan muzokaralarni boshladi",
     "⛔️ Joze Mourinyu Endrikning «Manchester Yunayted»ga transferini taqiqlab qo‘ydi",
     "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
-    "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»"
+    "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»",
+    "🎭 «Bu mening ajrashishimdan ham yomonroq»: «Xall Siti» futbolchilari Djeymi O‘Harani shafqatsizlarcha hazil qilishdi",
+    "📈 APLda 20 yildan beri bunday bo‘lmagandi: «Xall Siti» chempionat debyutantlari tarixini qayta yozmoqda",
+    "👀 «Arsenal», «Brayton» va «Ipsvich» Braziliyaning 18 yoshli himoyachisiga da'vogarlik qilmoqda",
+    "🗣 Djeymi Karrager Garri Maguayrning «Manchester Yunayted»ga xalaqit berayotgan odatini tanqid qildi",
+    "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
+    "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
+    "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
+    "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»"
   ],
-  "queue": [],
-  "gemini_next": 1797327454.1639457,
+  "queue": [
+    {
+      "title": "📈 APLda 20 yildan beri bunday bo‘lmagandi: «Xall Siti» chempionat debyutantlari tarixini qayta yozmoqda",
+      "short": "Xall Siti debyutantlar rekordini o'rnatdi",
+      "body": "Sergey Yakirovich boshchiligidagi «Xall Siti» «Tottenxem» ustidan qozonilgan 2:0 hisobidagi g‘alabadan so‘ng Premyer-ligada 6-o‘ringa ko‘tarilib oldi. Dastlabki 15 turda «yo‘lbarslar» 6 ta g‘alaba, 6 ta durang va 3 ta mag‘lubiyat bilan 24 ochko jamg‘ardi.\n\nAPLda bunga qadar bunday yuqori natijani ko‘rsatgan oxirgi debyutant 2006/07 yilgi mavsumdagi «Reding» bo‘lib, u 25 ochko to‘plagan edi. Shuningdek, «Xall Siti» o‘z maydonida hali mag‘lub bo‘lmadi va joriy mavsumda 6 bor o‘z darvozasidan gol o‘tkazib yubormadi.\n\nEndi Yevrokuboklar va Chempionlar ligasi hududidan «Xall Siti»ni bor-yo‘g‘i ikki ochko ajratib turibdi. Ligaga qaytgan jamoa dekabr o‘rtalariga kelib kuchlilar safida mustahkam o‘rnashib oldi.",
+      "image": "https://britball.net/_nw/154/43427538.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/takogo_v_apl_ne_bylo_20_let_khall_siti_perepisyvaet_istoriju_novichkov_chempionata/2026-12-15-15466"
+    },
+    {
+      "title": "👀 «Arsenal», «Brayton» va «Ipsvich» Braziliyaning 18 yoshli himoyachisiga da'vogarlik qilmoqda",
+      "short": "Arsenal va boshqalar Vitaoga qiziqmoqda",
+      "body": "«Arsenal» «Atletiko Mineyro»ning 18 yoshli markaziy himoyachisi Vitao uchun kurashga qo‘shildi. U bilan shuningdek «Brayton» va «Ipsvich» ham qiziqmoqda. Biroq Italiyaning «Komo» klubi barchani ortda qoldirishi mumkin.\n\n«Komo» braziliyalik uchun 16 mln yevro kafolatlangan va 2 mln yevro bonus taklif qildi. «Atletiko Mineyro» buni rad etgan bo‘lsa-da, 18 mln yevroga kelishishga tayyor. Bunga qadar «Brayton»ning ikki taklifi rad etilgan edi.\n\nFutbolchining o‘ziga Sesk Fabregas boshchiligidagi «Komo» loyihasi maqul kelmoqda. Moliya inqirozini boshdan kechirayotgan «Atletiko Mineyro» joriy qishda himoyachini sotib yuborishi kutilmoqda.",
+      "image": "https://britball.net/_nw/154/39000001.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_brajton_i_ipsvich_pretendujut_na_18_letnego_zashhitnika_iz_brazilii/2026-12-15-15467"
+    },
+    {
+      "title": "🗣 Djeymi Karrager Garri Maguayrning «Manchester Yunayted»ga xalaqit berayotgan odatini tanqid qildi",
+      "short": "Karrager Maguayrning odatini tanqid qildi",
+      "body": "«Liverpul»ning sobiq himoyachisi Djeymi Karrager «Manchester Yunayted»ning «Kristal Pelas»ga (1:2) mag‘lubiyatidan so‘ng Garri Maguayrni keskin tanqid qildi. Ekspertning fikricha, markaziy himoyachining uzoqdan samarasiz zarbalar berish odati Maurisio Pochettino jamoasining muammolarini yanada chuqurlashtirmoqda.\n\n«Pelas»ga qarshi o‘yinda Maguayr darvoza tomon 7 marta zarba berdi — bu o‘tgan turda APLdagi barcha futbolchilar orasida eng yuqori ko‘rsatkich bo‘ldi. Karrager ayniqsa uning uzoq masofadan yo‘llagan noaniq zarbalaridan naroziligini bildirdi.\n\n«Agar men «MYu» futbolchisi bo‘lganimda, bundan g‘azabga tushgan bo‘lardim. Markaziy himoyachining to‘pni darvoza yuqorisidan tepib yuborishidan yomonroq narsa yo‘q», — dedi Karrager.",
+      "image": "https://britball.net/_nw/154/04824747.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhejmi_karrager_raskritikoval_privychku_garri_maguajra_kotoraja_meshaet_manchester_junajted/2026-12-15-15468"
+    },
+    {
+      "title": "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
+      "short": "Di Kanio Matetani Milanga tavsiya qildi",
+      "body": "Italiya terma jamoasining sobiq hujumchisi Paolo Di Kanio «Milan»ga «Kristal Pelas» hujumchisi Jan-Filipp Matetani sotib olish haqida o‘ylab ko‘rishni maslahat berdi. Ekspert fransiyalik forvardning jismoniy holati va APLdagi tajribasi A Seriyada qo‘l kelishiga ishonmoqda.\n\n2026-yil yanvarida «Milan» Mateta bo‘yicha kelishuvga erishgan, ammo tibbiy ko‘rikdagi muammolar sabab transfer amalga oshmay qolgan edi. Keyinchalik fransiyalik futbolchi jarohatidan tuzaldi va Tomas Frank qo‘l ostida ketma-ket 7 o‘yinda 5 ta gol urib, ajoyib sport formasiga kirdi.\n\n«Bizga tayyor futbolchi kerak. Matetaning o‘yini juda nafis bo‘lmasligi mumkin, ammo jismoniy kuchi evaziga u A Seriyada ko‘p narsani o‘zgartirishi mumkin», — dedi Di Kanio.",
+      "image": "https://britball.net/_nw/154/61580153.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/on_by_primchalsja_v_milan_paolo_di_kanio_prizval_italjanskij_klub_podpisat_zhana_filippa_mateta/2026-12-15-15469"
+    },
+    {
+      "title": "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
+      "short": "Makberni jarohat olib safdan chiqdi",
+      "body": "«Tottenxem» ustidan qozonilgan g‘alaba (2:0) «Xall Siti» uchun ko‘ngilsizlik bilan yakunlandi. Jamoaning eng yaxshi to‘purari Oli Makberni uchrashuvda jarohat olib, maydonni erta tark etishga majbur bo‘ldi.\n\nShotlandiyalik hujumchi 21-daqiqada penaltini aniq amalga oshirib, mezbonlarning ustunligini oshirgan edi. Biroq ikkinchi bo‘lim boshida u almashtirildi. O‘yindan so‘ng futbolchi seshanba kuni tibbiy ko‘rikdan o‘tishini va jarohati jiddiy emasligiga umid qilayotganini aytdi.\n\nJoriy APL mavsumida Makberni 7 ta gol urdi va 3 ta golli uzatmani amalga oshirdi. Uning safdan chiqishi Sergey Yakirovich jamoasi uchun tig‘iz bayram taqvimi oldidan og‘ir yo‘qotish bo‘lishi mumkin.",
+      "image": "https://britball.net/_nw/154/75263224.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ot_pobednogo_gola_do_obsledovanija_oli_makberni_zastavil_bolelshhikov_khall_siti_perezhivat/2026-12-15-15470"
+    },
+    {
+      "title": "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
+      "short": "Fernandesh nima uchun MYudan ketmasligi aytildi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Kuinton Fortun Brunu Fernandeshning yanvar oyidagi transfer oynasida jamoadan ketishini dargumon deb hisoblaydi. Uning fikricha, mankunianliklar sardori boshqa klubga o‘tishdan oldin «MYu» bilan sovrin yutishni maqsad qilgan.\n\nKlub 32 yoshli portugaliyalik bilan shartnomani 2028-yil yozigacha uzaytirish opsiyasini faollashtirdi. Saudiya Arabistoni klublari unga qiziqish bildirishda davom etmoqda, ammo Fortun Brunu kabi yetakchining o‘rnini bosadigan futbolchini topish qiyinligini ta'kidladi.\n\n«Brunu — jamoaning yetakchisi va sardori. O‘ylashimcha, u «MYu» bilan biror katta sovrin yutmoqchi. APLdagi g‘alaba yoki Chempionlar ligasidagi zafar uning faoliyatidagi eng yuqori nuqta bo‘lardi», — dedi Fortun.",
+      "image": "https://britball.net/_nw/154/71660898.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/snachala_nado_vyigrat_ligu_chempionov_pochemu_brunu_fernandesh_mozhet_otkazatsja_ot_ukhoda_iz_manchester_junajted/2026-12-15-15471"
+    },
+    {
+      "title": "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»",
+      "short": "Errera Realni eng buyuk klub deb atadi",
+      "body": "«Saragosa» yarimhimoyachisi va «Manchester Yunayted»ning sobiq futbolchisi Ander Errera Madridning «Real» klubini futbol tarixidagi eng buyuk jamoa deb atadi. 37 yoshli ispaniyalik futbolchi bu haqda El Partidazo de COPE efirida gapirib o‘tdi.\n\n«Odamlarga yoqadimi-yo‘qmi, eng buyuk klub — bu «Real». Bu futbol tarixidagi eng muvaffaqiyatli jamoa. «Manchester Yunayted»da o‘ynaganingizda, bu butun umrga muhrlanib qoladi. «Boka Xuniors» va «Real»da o‘ynash ham xuddi shunday», — dedi Errera.\n\nU shuningdek, madriyliklar safida o‘ynashni orzu qilgani haqida gapirib, bu klub har bir futbolchining qalbidan chuqur joy olishini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/118/2/share/895e5e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471182-ander-errera-real-velichajshij-klub-iz-vsex-nravitsya-eto-lyudyam-ili-.html"
+    }
+  ],
+  "gemini_next": 1797330446.612929,
   "recent_originals": [
-    "Кантона о том, кого бы он пнул, как фаната «Кристал Палас»: «Нетаньяху, пожалуй. Список не короткий»",
-    "Андерсон о 3:3 с «Челси»: «Ощущение, будто все спорные решения не в пользу «Сити», но я не собираюсь ныть. Мы расстроены, ситуация должна измениться»",
-    "Хаби Алонсо: «Одно очко в матче с «Сити» — справедливый результат»",
-    "Эден Азар резко раскритиковал VAR после матча «Манчестер Сити» — «Челси»",
-    "Энцо Мареска: «Что ещё мы можем сделать, чтобы выигрывать матчи?»",
-    "Морган Роджерс: «Это была просто шутка между мной и Коулом»",
-    "Ромео Лавия: «Мы чувствуем себя очень комфортно»",
-    "Кантона гордится протестами во Франции: «Трогательно видеть, как молодые люди борются за свое будущее. Это моя Франция, страна Великой французской революции»",
     "«Челси» потерял 10 очков в сезоне АПЛ в матчах, ведя в счете. Больше лишь у «Фулхэма» и «Брентфорда»",
     "Офсайд и возможный фол: бывший арбитр АПЛ разобрал 2 спорных гола в матче «Манчестер Сити» - «Челси»",
     "Пэт Невин объяснил, почему ничья «Челси» с «Манчестер Сити» стала закономерным результатом",
@@ -1051,7 +1100,15 @@
     "Трансферный дайджест: Фил Фоден в «Челси», Антонио Нуса за 100 млн евро и новая цель «Манчестер Юнайтед»",
     "Роберто Де Дзерби обвинил «Тоттенхэм» в рождественском подарке для «Халл Сити»",
     "Кубок английской лиги: расписание, превью и прогнозы на 1/4 финала",
-    "Канчельскис о Глейзерах: «Американцы издеваются над футболом, гнать их в шею из «МЮ». На стадионе сокращают уборщиц и поваров, а игроков покупают по 100 млн евро»"
+    "Канчельскис о Глейзерах: «Американцы издеваются над футболом, гнать их в шею из «МЮ». На стадионе сокращают уборщиц и поваров, а игроков покупают по 100 млн евро»",
+    "«Это хуже моего развода»: футболисты «Халл Сити» жестоко разыграли Джейми О’Хару",
+    "Такого в АПЛ не было 20 лет: «Халл Сити» переписывает историю новичков чемпионата",
+    "«Арсенал», «Брайтон» и «Ипсвич» претендуют на 18-летнего защитника из Бразилии",
+    "Джейми Каррагер раскритиковал привычку Гарри Магуайра, которая мешает «Манчестер Юнайтед»",
+    "Он бы примчался в «Милан»: Паоло Ди Канио призвал итальянский клуб подписать Жана-Филиппа Матета",
+    "От победного гола до обследования: Оли Макберни заставил болельщиков «Халл Сити» переживать",
+    "Сначала надо выиграть Лигу Чемпионов: Почему Бруну Фернандеш может отказаться от ухода из «Манчестер Юнайтед»",
+    "Андер Эррера: «Реал» – величайший клуб из всех, нравится это людям или нет. Это самый успешный клуб в истории футбола»"
   ],
   "daily": {
     "2026-12-14": [
@@ -1344,6 +1401,10 @@
       {
         "short": "Kanchelskis Gleyzerlarni keskin tanqid qildi",
         "link": "https://t.me/premliga_uz/835"
+      },
+      {
+        "short": "Xall futbolchilari O‘Harani hazil qilishdi",
+        "link": "https://t.me/premliga_uz/836"
       }
     ]
   },
