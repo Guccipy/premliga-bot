@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
-      "short": "Transfer daydzhesti: Foden, Nusa va MYu",
-      "body": "«Chelsi» «Manchester Siti» yarimhimoyachisi Fil Foden va shaharliklarning yana bir futbolchisi bilan muzokaralarni boshladi.\n\n«Manchester Yunayted» tarkibni kuchaytirish ishlarini faollashtirdi. Mankunianliklar ro‘yxatida Ardon Yashari, Jon Stounz hamda «Monako» hujumchisi Folarin Balogun bor.\n\n«Arsenal» uchun «RB Leyptsig» vingeri Antonio Nusani 100 million yevroga sotib olish ham foydali bitim bo‘lishi mumkin. «Liverpul» esa yosh iqtidor Rio Ngumoxa bilan shartnomani uzaytirishga yaqinlashdi va Ugo Ekitike jarohatidan tiklanishda muammo bo‘lsa, zaxira rejasini tayyorladi.",
-      "image": "https://britball.net/_nw/154/39447539.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/transfernyj_dajdzhest_fil_foden_v_chelsi_antonio_nusa_za_100_mln_evro_i_novaja_cel_manchester_junajted/2026-12-15-15461"
-    },
-    {
       "title": "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»",
       "short": "Kanchelskis Gleyzerlarni keskin tanqid qildi",
       "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis klubning nazorat paketiga egalik qiluvchi Gleyzerlar oilasi haqida o‘z fikri bilan o‘rtoqlashdi.\n\nUning ta'kidlashicha, amerikalik egalarga futbol emas, faqat pul kerak. Ular klub xodimlari shtatini qisqartirib, stadionda farroshlar va oshpazlarni bo‘shatishmoqda, ammo futbolchilarni 100 million yevroga sotib olishmoqda.\n\nKanchelskis futbolchilar qanday vaziyatga tushib qolganini anglashlari va qishki transfer oynasini kutishlari kerakligini, tarkibning yarmini almashtirish lozimligini qo‘shimcha qildi. Hozirda «MYu» 15 turdan so‘ng 11 ochko bilan 19-o‘rinda bormoqda.",
@@ -1353,6 +1345,10 @@
       {
         "short": "Mourinyu Endrikning MYuga o‘tishini blokladi",
         "link": "https://t.me/premliga_uz/833"
+      },
+      {
+        "short": "Transfer daydzhesti: Foden, Nusa va MYu",
+        "link": "https://t.me/premliga_uz/834"
       }
     ]
   },
