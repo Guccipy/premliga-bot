@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
-      "short": "Di Kanio Matetani Milanga tavsiya qildi",
-      "body": "Italiya terma jamoasining sobiq hujumchisi Paolo Di Kanio «Milan»ga «Kristal Pelas» hujumchisi Jan-Filipp Matetani sotib olish haqida o‘ylab ko‘rishni maslahat berdi. Ekspert fransiyalik forvardning jismoniy holati va APLdagi tajribasi A Seriyada qo‘l kelishiga ishonmoqda.\n\n2026-yil yanvarida «Milan» Mateta bo‘yicha kelishuvga erishgan, ammo tibbiy ko‘rikdagi muammolar sabab transfer amalga oshmay qolgan edi. Keyinchalik fransiyalik futbolchi jarohatidan tuzaldi va Tomas Frank qo‘l ostida ketma-ket 7 o‘yinda 5 ta gol urib, ajoyib sport formasiga kirdi.\n\n«Bizga tayyor futbolchi kerak. Matetaning o‘yini juda nafis bo‘lmasligi mumkin, ammo jismoniy kuchi evaziga u A Seriyada ko‘p narsani o‘zgartirishi mumkin», — dedi Di Kanio.",
-      "image": "https://britball.net/_nw/154/61580153.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/on_by_primchalsja_v_milan_paolo_di_kanio_prizval_italjanskij_klub_podpisat_zhana_filippa_mateta/2026-12-15-15469"
-    },
-    {
       "title": "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
       "short": "Makberni jarohat olib safdan chiqdi",
       "body": "«Tottenxem» ustidan qozonilgan g‘alaba (2:0) «Xall Siti» uchun ko‘ngilsizlik bilan yakunlandi. Jamoaning eng yaxshi to‘purari Oli Makberni uchrashuvda jarohat olib, maydonni erta tark etishga majbur bo‘ldi.\n\nShotlandiyalik hujumchi 21-daqiqada penaltini aniq amalga oshirib, mezbonlarning ustunligini oshirgan edi. Biroq ikkinchi bo‘lim boshida u almashtirildi. O‘yindan so‘ng futbolchi seshanba kuni tibbiy ko‘rikdan o‘tishini va jarohati jiddiy emasligiga umid qilayotganini aytdi.\n\nJoriy APL mavsumida Makberni 7 ta gol urdi va 3 ta golli uzatmani amalga oshirdi. Uning safdan chiqishi Sergey Yakirovich jamoasi uchun tig‘iz bayram taqvimi oldidan og‘ir yo‘qotish bo‘lishi mumkin.",
@@ -1393,6 +1385,10 @@
       {
         "short": "Karrager Maguayrning odatini tanqid qildi",
         "link": "https://t.me/premliga_uz/840"
+      },
+      {
+        "short": "Di Kanio Matetani Milanga tavsiya qildi",
+        "link": "https://t.me/premliga_uz/841"
       }
     ]
   },
