@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
-      "short": "«Sanderlend» muhim o'yin oldidan yo'qotishlarga uchradi",
-      "body": "«Sanderlend» bosh murabbiyi Rejis Le Bri «Kristal Pelas»ga qarshi Liga kubogi 1/4 finali oldidan qiyin vaziyatga tushib qoldi. Jamoaning bir nechta yetakchi futbolchilari safdan chiqqan.\n\nGranit Jaka va Entso Le Fe hali maydonga qaytishga tayyor emas. Alan Braun mashg‘ulotda to‘pig‘idan jarohat oldi. «Nottingem» bilan o‘yinda jarohatlangan Vilson Isidor va Shemsdin Talbining maydonga tushishi ham amrimahol.\n\nYaxshi yangiliklar ham yo‘q emas: Brayan Brobbi va Xabib Diarra safga qaytishdi. «Sanderlend» so‘nggi 13 yil ichida ilk bor Liga kubogi yarimfinaliga chiqish uchun kurash olib boradi.",
-      "image": "https://britball.net/_nw/155/61392080.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/sanderlend_lishilsja_kljuchevykh_futbolistov_pered_vazhnejshim_matchem_kubka_ligi/2026-12-16-15538"
-    },
-    {
       "title": "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
       "short": "«Liverpul» Iraolani zaxira muammosi bilan tuzoqqa soldi",
       "body": "Katta transfer xarajatlariga qaramay, «Liverpul» jiddiy muammoga duch keldi: Andoni Iraolada yetakchilarni to‘liq almashtira oladigan zaxira o‘yinchilari yetishmayapti.\n\n«Lids» bilan bahs oldidan mersisaydliklarning to‘qqiz zaxira o‘yinchisi APLda jami bor-yo‘g‘i 1028 daqiqa harakat qilgan edi. Aprel oyidayoq Ugo Ekitikening uzoq muddatga safdan chiqqani ma'lum bo‘lsa-da, Aleksander Isakga munosib o‘rinbosar xarid qilinmadi.\n\nOqibatda Isak dekabr o‘rtalariga kelib allaqachon 21 ta o‘yinda maydonga tushdi va ketma-ket 5 o‘yindan beri gol ura olmayapti. Yosh Lyuis Kumas esa asosiy hujumchi o‘rnini to‘liq bosa olmayapti.",
@@ -1421,6 +1413,10 @@
       {
         "short": "«Liverpul»ning 5 futbolchisi diskvalifikatsiya yoqasida",
         "link": "https://t.me/premliga_uz/896"
+      },
+      {
+        "short": "«Sanderlend» muhim o'yin oldidan yo'qotishlarga uchradi",
+        "link": "https://t.me/premliga_uz/897"
       }
     ]
   },
