@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 David Rayya Chempionlar ligasini «Arsenal»ning bosh maqsadi deb atadi",
-      "short": "Rayya «Arsenal»ning bosh maqsadini aytdi",
-      "body": "«Arsenal» darvozaboni David Rayya «PSJ»dan Chempionlar ligasi finalidagi mag‘lubiyatdan keyingi kechinmalari bilan o‘rtoqlashdi va jamoaning kelajakdagi maqsadlarini aytdi. U bosh yevrokubokda g‘olib chiqishni o‘z kolleksiyasiga qo‘shishni xohlamoqda.\n\nShuningdek, Men in Blazers’ga bergan intervyusida u «Vest Xem»ning bekor qilingan goliga to‘xtalib, hakamlar qarorini qo‘llab-quvvatladi. Rayya uzoqlashayotganda raqib o‘yinchisi unga nisbatan fol ishlatganini va orqasidan turtganini ta'kidladi.\n\nIspaniyalik posbon o‘tgan mavsumdagi final mag‘lubiyatidan so‘ng deyarli uxlamaganini, ammo keyingi chempionlik paradi faoliyatidagi eng baxtli lahza bo‘lganini esladi. Endi u «Arsenal» bilan Chempionlar ligasini yutmoqchi.",
-      "image": "https://britball.net/_nw/155/95032104.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/david_rajja_nazval_ligu_chempionov_glavnoj_celju_arsenala/2026-12-16-15550"
-    },
-    {
       "title": "🤝 Zlatan Ibrahimovich va Tayson Fyuri Angliyaning «Morkamb» klubini sotib olishi mumkin",
       "short": "Ibrahimovich va Fyuri klub sotib olishi mumkin",
       "body": "Shvetsiya terma jamoasining sobiq hujumchisi Zlatan Ibrahimovich va britaniyalik bokschi Tayson Fyuri Angliyaning «Morkamb» klubini birgalikda sotib olish borasida muzokara olib borgan. The Sun xabariga ko‘ra, ular yirik sport loyihasini amalga oshirishni rejalashtirmoqda.\n\nG‘oya nafaqat jamoani rivojlantirish va quyi ligadan yuqoriga ko‘tarilishni, balki Netflix uchun hujjatli serial suratga olishni ham o‘z ichiga oladi. Manbaga ko‘ra, ushbu fikr ikki yulduzning Varshavadagi uchrashuvida paydo bo‘lgan.\n\n«Morkamb» Angliyaning oltinchi divizioni hisoblangan Milliy liga Shimolda ishtirok etmoqda. Loyihaning maqsadi — jamoani bosqichma-bosqich Premyer-ligagacha olib chiqish. Hozircha bitim bo‘yicha rasmiy e'lon berilmagan.",
@@ -1477,6 +1469,10 @@
       {
         "short": "Gakpo Liga kubogi haqida gapirdi",
         "link": "https://t.me/premliga_uz/911"
+      },
+      {
+        "short": "Rayya «Arsenal»ning bosh maqsadini aytdi",
+        "link": "https://t.me/premliga_uz/912"
       }
     ]
   },
