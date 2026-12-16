@@ -303,7 +303,6 @@
       15555
     ],
     "sportsru": [
-      1117461035,
       1117461059,
       1117461061,
       1117461064,
@@ -602,7 +601,8 @@
       1117472728,
       1117472766,
       1117472811,
-      1117472898
+      1117472898,
+      1117473133
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 46 ta o‘tkazib yuborilgan gol: «Manchester Yunayted» himoyasi Yevropaning top-5 ligalari klublari orasida eng yomoni bo‘ldi",
     "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi",
     "🇮🇹 Kertis Djons nima uchun «Inter» uchun «Liverpul» sardori bo‘lish orzusidan voz kechganini tushuntirdi",
     "🇮🇹 «Napoli» Joshua Zirkzee transferi bo‘yicha «Manchester Yunayted» bilan muzokaralarni boshladi",
@@ -897,12 +896,12 @@
     "🤝 Zlatan Ibrahimovich va Tayson Fyuri Angliyaning «Morkamb» klubini sotib olishi mumkin",
     "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
     "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
-    "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda"
+    "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
+    "🎙 Deputat Vorobyov: «Rossiya futboli tanazzuli haqida xulosa chiqarishga shoshilmang. Men fojia ko‘rmayapman. RPL yetakchilarining o‘yinlari ko‘pincha top-5 ligalarnikidan shiddatliroq»"
   ],
   "queue": [],
-  "gemini_next": 1797442064.2669256,
+  "gemini_next": 1797446914.3248596,
   "recent_originals": [
-    "У Почеттино 4 поражения в первых 5 матчах АПЛ во главе «МЮ» – повторение клубного антирекорда",
     "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»",
     "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»",
     "24 удара и очередное поражение: «Манчестер Юнайтед» уступил «Кристал Пэлас»",
@@ -1051,7 +1050,8 @@
     "Златан Ибрагимович и Тайсон Фьюри могут приобрести английский «Моркамб»",
     "Матеус Кунья предстанет перед судом перед матчем «Манчестер Юнайтед» с «Арсеналом»",
     "«Комо» рассматривает аренду Эммануэля Эмеги у «Челси»",
-    "Болельщики «Манчестер Юнайтед» усиливают протест против семьи Глейзеров"
+    "Болельщики «Манчестер Юнайтед» усиливают протест против семьи Глейзеров",
+    "Депутат Воробьев: «Не спешите с выводами о деградации российского футбола. Трагедии я не вижу. Матчи лидеров РПЛ зачастую превосходят по накалу игры лидеров из топ-5 лиг»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1456,6 +1456,10 @@
       {
         "short": "«MYu» muxlislari Gleyzerlarga qarshi",
         "link": "https://t.me/premliga_uz/916"
+      },
+      {
+        "short": "Vorobyov Rossiya futboli tanazzuli haqida",
+        "link": "https://t.me/premliga_uz/917"
       }
     ]
   },
