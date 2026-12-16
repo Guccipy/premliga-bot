@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
-      "short": "«Independente» prezidenti Martinesni qaytarmoqchi",
-      "body": "Argentinaning «Independente» klubi yangi prezidenti Lusiano Nakis «Chelsi» darvozaboni Emiliano Martinesni klubga qaytarishni orzu qilayotganini bildirdi. Jahon chempioni aynan ushbu klub tarbiyalanuvchisi hisoblanadi.\n\nNakisning aytishicha, klub o‘z akademiyasidan chiqqan yulduzlarni, jumladan Nikolas Talyafiko va Martinesni ortga qaytarish ustida ishlamoqda. Bu jarayonda rahbariyatga Serxio Aguero yordam bermoqda.\n\nMartinesning otasi avvalroq o‘g‘li faoliyatini yakunlash uchun emas, chempionlik yutish uchun Argentina jamoasiga qaytishni istashini aytgandi. Biroq posbonning «Chelsi» bilan 2029 yil yozigacha amalda bo‘lgan shartnomasi bor.",
-      "image": "https://britball.net/_nw/155/56168465.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehto_moja_mechta_prezident_argentinskogo_kluba_khochet_vernut_ehmiliano_martinesa_iz_chelsi/2026-12-16-15541"
-    },
-    {
       "title": "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi",
       "short": "«Arsenal» Timber bilan shartnomani uzaytirdi",
       "body": "«Arsenal» himoyachi Yurrien Timber bilan yangi uzoq muddatli shartnoma imzolaganini rasman e'lon qildi.\n\nJurnalist Ben Jeykobs bergan ma'lumotlarga ko‘ra, 25 yoshli niderlandiyalik futbolchi bilan tuzilgan yangi kelishuv 2031 yilgacha mo‘ljallangan.\n\nTimber London klubi safida 2023/24 yilgi mavsumdan buyon to‘p surib kelmoqda. U Premyer-liganing joriy mavsumida 10 ta uchrashuvda maydonga tushib, 1 ta gol urishga muvaffaq bo‘ldi.",
@@ -1409,6 +1401,10 @@
       {
         "short": "«Bornmut» «Enfild»da tarixiy natija qayd etishi mumkin",
         "link": "https://t.me/premliga_uz/899"
+      },
+      {
+        "short": "«Independente» prezidenti Martinesni qaytarmoqchi",
+        "link": "https://t.me/premliga_uz/900"
       }
     ]
   },
