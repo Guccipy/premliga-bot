@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⏳ Tarixga bitta o‘yin qoldi: «Bornmut» «Enfild»da o‘ziga xos natijaga erishishi mumkin",
-      "short": "«Bornmut» «Enfild»da tarixiy natija qayd etishi mumkin",
-      "body": "«Liverpul»ga qarshi bo‘lib o‘tadigan Liga kubogi chorakfinali «Bornmut» uchun tarixiy ahamiyatga ega bo‘lishi mumkin. Marko Roze jamoasi o‘z tarixida ilk bor yirik kubok turnirining yarimfinaliga chiqish ostonasida turibdi.\n\n«Bornmut» Liga kubogida to‘rtinchi bor chorakfinalgacha yetib keldi, avvalgi uchta urinish omadsiz yakunlangan. Qolaversa, «Liverpul» ushbu turnirda «Bornmut» bilan barcha 3 to‘qnashuvda g‘alaba qozongan.\n\nTarixiy imkoniyatga qaramay, Roze rotatsiyadan voz kechmoqchi emasligini, bayramlar oralig‘idagi tig‘iz taqvim tufayli ba'zi yetakchilarga dam berish kerakligini ma'lum qildi.",
-      "image": "https://britball.net/_nw/155/25725060.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/odin_match_do_istorii_bornmut_mozhet_dobitsja_unikalnogo_dostizhenija_na_ehnfilde/2026-12-16-15540"
-    },
-    {
       "title": "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
       "short": "«Independente» prezidenti Martinesni qaytarmoqchi",
       "body": "Argentinaning «Independente» klubi yangi prezidenti Lusiano Nakis «Chelsi» darvozaboni Emiliano Martinesni klubga qaytarishni orzu qilayotganini bildirdi. Jahon chempioni aynan ushbu klub tarbiyalanuvchisi hisoblanadi.\n\nNakisning aytishicha, klub o‘z akademiyasidan chiqqan yulduzlarni, jumladan Nikolas Talyafiko va Martinesni ortga qaytarish ustida ishlamoqda. Bu jarayonda rahbariyatga Serxio Aguero yordam bermoqda.\n\nMartinesning otasi avvalroq o‘g‘li faoliyatini yakunlash uchun emas, chempionlik yutish uchun Argentina jamoasiga qaytishni istashini aytgandi. Biroq posbonning «Chelsi» bilan 2029 yil yozigacha amalda bo‘lgan shartnomasi bor.",
@@ -1413,6 +1405,10 @@
       {
         "short": "«Liverpul» Iraolani zaxira muammosi bilan tuzoqqa soldi",
         "link": "https://t.me/premliga_uz/898"
+      },
+      {
+        "short": "«Bornmut» «Enfild»da tarixiy natija qayd etishi mumkin",
+        "link": "https://t.me/premliga_uz/899"
       }
     ]
   },
