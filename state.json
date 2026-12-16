@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15262,
-      15263,
       15264,
       15265,
       15266,
@@ -300,7 +298,9 @@
       15563,
       15564,
       15565,
-      15566
+      15566,
+      15568,
+      15567
     ],
     "sportsru": [
       1117461061,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
     "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»",
     "🎭 «Bu mening ajrashishimdan ham yomonroq»: «Xall Siti» futbolchilari Djeymi O‘Harani shafqatsizlarcha hazil qilishdi",
     "📈 APLda 20 yildan beri bunday bo‘lmagandi: «Xall Siti» chempionat debyutantlari tarixini qayta yozmoqda",
@@ -897,12 +896,12 @@
     "🇩🇪 «Bavariya» Kay Xavertsni 2028 yilda tekinga o‘ziga qo‘shib olmoqchi",
     "💸 Rossiyalik yarimhimoyachi uchun 80 mln yevrogacha: Angliya grandlari Batrakov uchun kurashishga tayyor",
     "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
-    "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»"
+    "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»",
+    "🤝 Egbali Xabi Alonso bilan uchrashdi: «Chelsi» kelajagi kechki ovqatda muhokama qilindi"
   ],
   "queue": [],
-  "gemini_next": 1797450675.2551572,
+  "gemini_next": 1797455635.8579981,
   "recent_originals": [
-    "Жозе Моуринью привёл в пример игрока «Арсенала», объясняя нежелание отпускать Тьяго Питарча",
     "Брайан Мбемо раскритиковал менталитет игроков «Манчестер Юнайтед»",
     "Вероятность вылета «Манчестер Юнайтед» из Премьер-лиги достигла рекордного уровня",
     "Уоткинс для «Манчестер Юнайтед», Эстевао за 60 млн евро и будущее Шешко: трансферный дайджест АПЛ",
@@ -1051,7 +1050,8 @@
     "До 80 млн евро за российского полузащитника: английские гранды готовы побороться за Батракова",
     "«Манчестер Юнайтед» может подписать защитника сборной Германии за 60 млн фунтов",
     "Батраков — потенциальный лидер «Арсенала»: почему россиянин мог бы впечатлить Арсена Венгера",
-    "Руни об «МЮ»: «Игроки боятся находиться на поле – как только они ошибаются, на них смотрят все. Когда не играешь, становишься лучше вроде как»"
+    "Руни об «МЮ»: «Игроки боятся находиться на поле – как только они ошибаются, на них смотрят все. Когда не играешь, становишься лучше вроде как»",
+    "Эгбали встретился с Хаби Алонсо: будущее «Челси» обсудили за ужином"
   ],
   "daily": {
     "2026-12-16": [
@@ -1268,6 +1268,10 @@
       {
         "short": "Runi MYu o'yinchilarini tanqid qildi",
         "link": "https://t.me/premliga_uz/926"
+      },
+      {
+        "short": "Egbali Alonso bilan uchrashuv o‘tkazdi",
+        "link": "https://t.me/premliga_uz/927"
       }
     ]
   },
