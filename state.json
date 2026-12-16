@@ -899,16 +899,7 @@
     "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
     "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»",
-      "short": "Mareska Sherkining o‘yinga munosabatini maqtadi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Liga kubogi 1/4 finalida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng futbolchilarning ishtiyoqidan mamnun bo‘lganini ta'kidladi. Uchrashuvda Rayan Sherki bitta gol urib, uchta golli uzatmaga mualliflik qildi.\n\n«Bizga professionalizm va jiddiy munosabat kerak. Rayan Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi. Tarkib tanlash qiyin, lekin hamma o‘z imkoniyatini kutishi va tayyor bo‘lishi lozim», — dedi Mareska.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/198/2/share/3f79d7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471982-mareska-posle-50-s-bredfordom-imenno-takogo-nastroya-nam-ne-xvatalo-ot.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797392492.8800092,
   "recent_originals": [
     "Андрей Канчельскис: «Определенная дедовщина в футболе должна быть – приходя в большую команду, ты должен сначала понять требования. Сейчас с этим есть проблема, кажется»",
@@ -1329,6 +1320,10 @@
       {
         "short": "«Chelsi» va «MYu» Kuansaga qiziqmoqda",
         "link": "https://t.me/premliga_uz/880"
+      },
+      {
+        "short": "Mareska Sherkining o‘yinga munosabatini maqtadi",
+        "link": "https://t.me/premliga_uz/881"
       }
     ]
   },
