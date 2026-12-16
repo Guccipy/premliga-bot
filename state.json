@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      15230,
-      15231,
-      15232,
-      15233,
-      15235,
-      15236,
-      15237,
       15238,
       15239,
       15240,
@@ -300,10 +293,16 @@
       15532,
       15533,
       15534,
-      15535
+      15535,
+      15536,
+      15537,
+      15538,
+      15539,
+      15540,
+      15541,
+      15542
     ],
     "sportsru": [
-      1117460882,
       1117460906,
       1117460943,
       1117460955,
@@ -602,7 +601,8 @@
       1117471947,
       1117471975,
       1117471982,
-      1117472347
+      1117472347,
+      1117472473
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi",
-    "👑 Peres Vinisiusni sotmoqchi va 2027 yil yozida Xoland bilan shartnoma imzolamoqchi",
-    "⚖️ «Manchester Yunayted» Osimxenni sotib olishi kerak bo‘lgan uchta sabab va transferdan voz kechish uchun uchta omil",
-    "👀 «Bavariya» «Arsenal»dagi shartnoma muammolari fonida Kay Xavertsni sotib olishi mumkin",
-    "🇮🇹 «Inter» Stounzni yanvarda sotmoqchi va himoyachini ingliz klublariga taklif qildi. «Neradzurri» Jonni yozda tekinga olgandi",
-    "🗣 Maurisio Pochettino: «Ba'zan kuniga ikki mahaldan mashg‘ulot o‘tkazishni rejalashtiramiz, ammo hech qanday favqulodda chora ko‘rmaymiz. Ikki to‘liq haftalik mashg‘ulot «MYu»ga foyda keltiradi»",
-    "🗣 Gari Nevill: ««Man Siti» atrofidagi voqealar klub futbolchilariga ta'sir qilmoqda. Inson hayotidagi mavhumlik unga ta'sir qilmasdan qolmaydi. Bu butun dunyo uchun ulkan voqelik»",
     "🗣 Pol Merson: «Men «MYu»ni APLda tekinga saqlab qola olaman. Pochettino buni uddalasa, dunyoning eng yaxshisiga aylanadigandek tutmoqda. Kerrik davrida «Pelas»ga emas, «Siti» va «Chelsi»ga mag'lub bo'lishardi»",
     "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
     "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
@@ -897,19 +890,67 @@
     "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
     "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
     "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
-    "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin"
+    "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin",
+    "🎯 15 o‘yinda 18 ta gol: Andoni Iraola «Liverpul»ning yosh to‘purariga e'tibor qaratdi",
+    "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
+    "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
+    "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
+    "⏳ Tarixga bitta o‘yin qoldi: «Bornmut» «Enfild»da o‘ziga xos natijaga erishishi mumkin",
+    "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
+    "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi"
   ],
-  "queue": [],
-  "gemini_next": 1797418946.2379358,
+  "queue": [
+    {
+      "title": "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
+      "short": "«Liverpul»ning 5 futbolchisi diskvalifikatsiya yoqasida",
+      "body": "Andoni Iraola «Bornmut»ga qarshi Liga kubogi 1/4 final o‘yini uchun tarkib tanlashda ehtiyotkor bo‘lishiga to‘g‘ri keladi. «Liverpul»ning birdaniga besh futbolchisi diskvalifikatsiya xavfi ostida turibdi.\n\nKlub rasmiy sayti bergan xabarga ko‘ra, Ronald Arauxo, Jeremi Frimpong, Milosh Kerkez, Lyuis Kumas va Jeyms Makkonnell bo‘lajak bahsda sariq kartochka olishsa, jamoa yarimfinalga chiqqan taqdirda dastlabki uchrashuvni o‘tkazib yuborishadi.\n\nVan Deyk, Bredli va Leoni jarohatda ekanligini hisobga olsak, ayniqsa himoyachilarning yo‘qotilishi Iraola uchun jiddiy muammo tug‘dirishi mumkin. Ammo Barkolya va Mak Allister diskvalifikatsiyadan so‘ng safga qaytdi.",
+      "image": "https://britball.net/_nw/155/93737385.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pjat_futbolistov_liverpulja_riskujut_propustit_polufinal_kubka_anglijskoj_ligi/2026-12-16-15537"
+    },
+    {
+      "title": "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
+      "short": "«Sanderlend» muhim o'yin oldidan yo'qotishlarga uchradi",
+      "body": "«Sanderlend» bosh murabbiyi Rejis Le Bri «Kristal Pelas»ga qarshi Liga kubogi 1/4 finali oldidan qiyin vaziyatga tushib qoldi. Jamoaning bir nechta yetakchi futbolchilari safdan chiqqan.\n\nGranit Jaka va Entso Le Fe hali maydonga qaytishga tayyor emas. Alan Braun mashg‘ulotda to‘pig‘idan jarohat oldi. «Nottingem» bilan o‘yinda jarohatlangan Vilson Isidor va Shemsdin Talbining maydonga tushishi ham amrimahol.\n\nYaxshi yangiliklar ham yo‘q emas: Brayan Brobbi va Xabib Diarra safga qaytishdi. «Sanderlend» so‘nggi 13 yil ichida ilk bor Liga kubogi yarimfinaliga chiqish uchun kurash olib boradi.",
+      "image": "https://britball.net/_nw/155/61392080.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sanderlend_lishilsja_kljuchevykh_futbolistov_pered_vazhnejshim_matchem_kubka_ligi/2026-12-16-15538"
+    },
+    {
+      "title": "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
+      "short": "«Liverpul» Iraolani zaxira muammosi bilan tuzoqqa soldi",
+      "body": "Katta transfer xarajatlariga qaramay, «Liverpul» jiddiy muammoga duch keldi: Andoni Iraolada yetakchilarni to‘liq almashtira oladigan zaxira o‘yinchilari yetishmayapti.\n\n«Lids» bilan bahs oldidan mersisaydliklarning to‘qqiz zaxira o‘yinchisi APLda jami bor-yo‘g‘i 1028 daqiqa harakat qilgan edi. Aprel oyidayoq Ugo Ekitikening uzoq muddatga safdan chiqqani ma'lum bo‘lsa-da, Aleksander Isakga munosib o‘rinbosar xarid qilinmadi.\n\nOqibatda Isak dekabr o‘rtalariga kelib allaqachon 21 ta o‘yinda maydonga tushdi va ketma-ket 5 o‘yindan beri gol ura olmayapti. Yosh Lyuis Kumas esa asosiy hujumchi o‘rnini to‘liq bosa olmayapti.",
+      "image": "https://britball.net/_nw/155/65495423.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/milliony_potracheny_a_skamejka_slabaja_kak_liverpul_zagnal_andoni_iraolu_v_lovushku/2026-12-16-15539"
+    },
+    {
+      "title": "⏳ Tarixga bitta o‘yin qoldi: «Bornmut» «Enfild»da o‘ziga xos natijaga erishishi mumkin",
+      "short": "«Bornmut» «Enfild»da tarixiy natija qayd etishi mumkin",
+      "body": "«Liverpul»ga qarshi bo‘lib o‘tadigan Liga kubogi chorakfinali «Bornmut» uchun tarixiy ahamiyatga ega bo‘lishi mumkin. Marko Roze jamoasi o‘z tarixida ilk bor yirik kubok turnirining yarimfinaliga chiqish ostonasida turibdi.\n\n«Bornmut» Liga kubogida to‘rtinchi bor chorakfinalgacha yetib keldi, avvalgi uchta urinish omadsiz yakunlangan. Qolaversa, «Liverpul» ushbu turnirda «Bornmut» bilan barcha 3 to‘qnashuvda g‘alaba qozongan.\n\nTarixiy imkoniyatga qaramay, Roze rotatsiyadan voz kechmoqchi emasligini, bayramlar oralig‘idagi tig‘iz taqvim tufayli ba'zi yetakchilarga dam berish kerakligini ma'lum qildi.",
+      "image": "https://britball.net/_nw/155/25725060.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/odin_match_do_istorii_bornmut_mozhet_dobitsja_unikalnogo_dostizhenija_na_ehnfilde/2026-12-16-15540"
+    },
+    {
+      "title": "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
+      "short": "«Independente» prezidenti Martinesni qaytarmoqchi",
+      "body": "Argentinaning «Independente» klubi yangi prezidenti Lusiano Nakis «Chelsi» darvozaboni Emiliano Martinesni klubga qaytarishni orzu qilayotganini bildirdi. Jahon chempioni aynan ushbu klub tarbiyalanuvchisi hisoblanadi.\n\nNakisning aytishicha, klub o‘z akademiyasidan chiqqan yulduzlarni, jumladan Nikolas Talyafiko va Martinesni ortga qaytarish ustida ishlamoqda. Bu jarayonda rahbariyatga Serxio Aguero yordam bermoqda.\n\nMartinesning otasi avvalroq o‘g‘li faoliyatini yakunlash uchun emas, chempionlik yutish uchun Argentina jamoasiga qaytishni istashini aytgandi. Biroq posbonning «Chelsi» bilan 2029 yil yozigacha amalda bo‘lgan shartnomasi bor.",
+      "image": "https://britball.net/_nw/155/56168465.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehto_moja_mechta_prezident_argentinskogo_kluba_khochet_vernut_ehmiliano_martinesa_iz_chelsi/2026-12-16-15541"
+    },
+    {
+      "title": "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi",
+      "short": "«Arsenal» Timber bilan shartnomani uzaytirdi",
+      "body": "«Arsenal» himoyachi Yurrien Timber bilan yangi uzoq muddatli shartnoma imzolaganini rasman e'lon qildi.\n\nJurnalist Ben Jeykobs bergan ma'lumotlarga ko‘ra, 25 yoshli niderlandiyalik futbolchi bilan tuzilgan yangi kelishuv 2031 yilgacha mo‘ljallangan.\n\nTimber London klubi safida 2023/24 yilgi mavsumdan buyon to‘p surib kelmoqda. U Premyer-liganing joriy mavsumida 10 ta uchrashuvda maydonga tushib, 1 ta gol urishga muvaffaq bo‘ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/247/3/share/9ba8e8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117472473-arsenal-i-timber-prodlili-kontrakt-do-2031-goda.html"
+    }
+  ],
+  "gemini_next": 1797421688.9340816,
   "recent_originals": [
-    "Андрей Канчельскис: «Я против съемок в раздевалке – это уже «Дом-2», а не футбол. Это внутреннее пространство команды. Вы же в семью никого с улицы не пускаете?»",
-    "Эберль о зимних трансферах «Баварии»: «Я должен подписать трех форвардов на замену Кейну? Хочется, чтобы наш состав оценивали чуть объективнее»",
-    "Кейн о Моуринью: «Он помог мне достичь уровня Месси и Роналду. Чувствую, что с каждым годом продолжал прогрессировать, даже после его ухода из «Тоттенхэма»",
-    "«Астон Вилла» разгромила «Ковентри» – 6:0, у Джексона хет-трик, у Эдварда дубль, у Манзамби 1+1. Бирмингемцы повторили свою крупнейшую победу в АПЛ",
-    "Гросс набрал 88 очков по системе «гол+пас» в АПЛ за 262 матча – больше всех среди немцев. У Озила – 87 за 184 игры",
-    "«МЮ» пропустил в 18-м матче подряд – это худшая серия клуба с сезона-1963/64",
-    "Джексон – первый с 2006-го игрок «Астон Виллы» с хет-триком на выезде. У форварда 9 голов в сезоне АПЛ – больше только у Холанда",
-    "Алекс Скотт не спешит продлевать контракт с «Борнмутом» на фоне интереса «Челси» и «Ливерпуля»",
     "«Арсенал» возобновил переговоры по Брену Салесу после отклонения предложения на 15 млн евро",
     "Десять голов в 17 матчах: «Арсенал» нацелился на молодую звезду «Милана» Альфаджо Сиссе",
     "Адриен Трюффер вошёл в число трансферных целей «Тоттенхэма»",
@@ -1051,7 +1092,15 @@
     "«Ливерпуль» и «Тоттенхэм» претендуют на лидера обороны «Милана» стоимостью €40 млн",
     "Меня это уже бесит: Виктор Осимхен взорвался из-за слухов о переходе в «Манчестер Юнайтед»",
     "«Ливерпуль» может бесплатно подписать бывшего полузащитника «Арсенала»",
-    "Мареска о Шерки: «Ман Сити» – один из лучших клубов мира, здесь нужно усердно работать каждый день. Мне нравится Райан, но никто не отличается от других»"
+    "Мареска о Шерки: «Ман Сити» – один из лучших клубов мира, здесь нужно усердно работать каждый день. Мне нравится Райан, но никто не отличается от других»",
+    "18 голов в 15 матчах: Андони Ираола обратил внимание на молодого бомбардира «Ливерпуля»",
+    "Пять футболистов «Ливерпуля» рискуют пропустить полуфинал Кубка английской лиги",
+    "«Сандерленд» лишился ключевых футболистов перед важнейшим матчем Кубка лиги",
+    "Миллионы потрачены, а скамейка слабая: Как «Ливерпуль» загнал Андони Ираолу в ловушку",
+    "Один матч до истории: «Борнмут» может добиться уникального достижения на «Энфилде»",
+    "«Это моя мечта»: Президент аргентинского клуба хочет вернуть Эмилиано Мартинеса из «Челси»",
+    "«Челси» и «Манчестер Юнайтед» нацелились на бывшего защитника «Ливерпуля», но есть одна проблема",
+    "«Арсенал» и Тимбер продлили контракт до 2031 года"
   ],
   "daily": {
     "2026-12-15": [
@@ -1372,9 +1421,12 @@
       {
         "short": "«Liverpul» Uillokni tekinga olmoqchi",
         "link": "https://t.me/premliga_uz/893"
+      },
+      {
+        "short": "Iraola «Liverpul» yoshlaridagi to'purarga qiziqdi",
+        "link": "https://t.me/premliga_uz/895"
       }
     ]
   },
-  "digest_sent": "2026-12-15",
-  "last_error": "2026-12-16 10:52 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-15"
 }
