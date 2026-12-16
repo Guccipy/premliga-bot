@@ -899,16 +899,7 @@
     "🏟 «Nyukasl» «Sent-Djeyms Park» yaqinida qiymati 1,3 mlrd funtlik yangi stadion quradi. Sig‘imi — kamida 66 ming o‘rin",
     "🗣 Kunya «Arsenal» oldidan «MYu» haqida: «Biz ishonch qozonishimiz kerak, barchaga nimalarga qodirligimizni ko‘rsatmoqchiman. Tashqaridan shovqin yetib kelmoqda, biroq eng muhimi — kayfiyat»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kunya «Arsenal» oldidan «MYu» haqida: «Biz ishonch qozonishimiz kerak, barchaga nimalarga qodirligimizni ko‘rsatmoqchiman. Tashqaridan shovqin yetib kelmoqda, biroq eng muhimi — kayfiyat»",
-      "short": "Kunya «Arsenal» bilan o‘yin haqida gapirdi",
-      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya 20-dekabr kuni «Arsenal»ga qarshi kechadigan 16-tur uchrashuvi oldidan jamoaning ruhiy holati haqida fikr bildirdi. Hozirda «qizil iblislar» APLda 19-o‘rinda bormoqda.\n\n«Eng muhimi — kayfiyat. Mavjud vaziyat tufayli shubhalar tug‘ilmoqda, tashqaridan shovqinlar yetib kelyapti. Jamoa sifatida ancha yaxshiroq o‘ynashimiz kerak. Gap kimnidir ayblashda emas — har kuni birgalikda ishlashimiz shart. Hozircha muvozanat yetishmayapti, gaplar esa maydondagi harakatlar bilan tasdiqlanmasa, hech narsani anglatmaydi.\n\nMaydonga tushib, qanday mehnat qilayotganimizni ko‘rsatishni va muxlislarga yana tabassum ulashishni istayman», — dedi Kunya.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/338/0/share/362479_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117473380-kunya-ob-myu-pered-arsenalom-nam-nuzhno-obresti-uverennost-ya-xochu-po.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797460321.2471576,
   "recent_originals": [
     "Уоткинс для «Манчестер Юнайтед», Эстевао за 60 млн евро и будущее Шешко: трансферный дайджест АПЛ",
@@ -1285,6 +1276,10 @@
       {
         "short": "«Nyukasl» 1,3 mlrd funtga stadion quradi",
         "link": "https://t.me/premliga_uz/928"
+      },
+      {
+        "short": "Kunya «Arsenal» bilan o‘yin haqida gapirdi",
+        "link": "https://t.me/premliga_uz/929"
       }
     ]
   },
