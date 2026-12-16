@@ -899,16 +899,7 @@
     "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
     "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi"
   ],
-  "queue": [
-    {
-      "title": "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi",
-      "short": "«Arsenal» Timber bilan shartnomani uzaytirdi",
-      "body": "«Arsenal» himoyachi Yurrien Timber bilan yangi uzoq muddatli shartnoma imzolaganini rasman e'lon qildi.\n\nJurnalist Ben Jeykobs bergan ma'lumotlarga ko‘ra, 25 yoshli niderlandiyalik futbolchi bilan tuzilgan yangi kelishuv 2031 yilgacha mo‘ljallangan.\n\nTimber London klubi safida 2023/24 yilgi mavsumdan buyon to‘p surib kelmoqda. U Premyer-liganing joriy mavsumida 10 ta uchrashuvda maydonga tushib, 1 ta gol urishga muvaffaq bo‘ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/247/3/share/9ba8e8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117472473-arsenal-i-timber-prodlili-kontrakt-do-2031-goda.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797421688.9340816,
   "recent_originals": [
     "«Арсенал» возобновил переговоры по Брену Салесу после отклонения предложения на 15 млн евро",
@@ -1405,6 +1396,10 @@
       {
         "short": "«Independente» prezidenti Martinesni qaytarmoqchi",
         "link": "https://t.me/premliga_uz/900"
+      },
+      {
+        "short": "«Arsenal» Timber bilan shartnomani uzaytirdi",
+        "link": "https://t.me/premliga_uz/901"
       }
     ]
   },
