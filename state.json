@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
-      "short": "Yang MYuga Brununi sotishni taklif qildi",
-      "body": "«Manchester Yunayted»ning sobiq sardori Eshli Yang klubga yanvar oyidagi transfer oynasida keskin choralar ko‘rishni taklif qildi. Uning fikricha, Brunu Fernandeshni sotib, o‘rniga «Nottingem Forest»dan Morgan Gibbs-Uaytni olish qolgan futbolchilarni o‘z zimmasiga ko‘proq mas'uliyat olishga majbur qilishi mumkin.\n\nNoyabr oxirida «MYu» Fernandesh shartnomasini 2028 yil yozigacha uzaytirgandi. Biroq ayanchli natijalar fonida sobiq futbolchilar tarkibni yangilashni talab qilmoqda. Gibbs-Uayt joriy mavsum APLda 3 gol va 4 assist muallifi bo‘ldi.\n\nYangning ta'kidlashicha, yetakchi futbolchi sotilsa, qolganlar o‘z ustida ishlashi kerakligini tushunib yetadi.",
-      "image": "https://britball.net/_nw/155/21049530.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/prodat_kapitana_radi_spasenija_kluba_ehshli_jang_predlozhil_radikalnoe_reshenie_dlja_manchester_junajted/2026-12-16-15528"
-    },
-    {
       "title": "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
       "short": "Frank Liga kubogi formatini tanqid qildi",
       "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank Angliya Liga kubogi tashkilotchilarini yarimfinaldagi ikki o‘yinlik tizimdan voz kechishga chaqirdi. Daniyalik mutaxassis amaldagi format futbolchilarning zo‘riqishini hisobga olmaydi deb hisoblaydi.\n\n«Kristal Pelas» 25 kun ichida 8 ta o‘yin o‘tkazdi. Yanvarda jamoani APLda beshta, Yevropa ligasida ikkita va Angliya kubogida bitta o‘yin kutmoqda. Liga kubogi yarimfinaliga chiqish esa yanvar va fevral oylariga yana ikkita bahsni qo‘shadi.\n\nFrank yarimfinal o‘yinlari nega ikkita bo‘lishini tushunmasligini aytdi. «Sanderlend»ga mag‘lub bo‘lish jamoani qo‘shimcha zo‘riqishdan qutqarsa-da, murabbiy futbolchilar g‘alaba uchun maydonga tushishini ta'kidladi.",
@@ -1389,6 +1381,10 @@
       {
         "short": "«Chelsi» nishoni Argentina chempioni",
         "link": "https://t.me/premliga_uz/889"
+      },
+      {
+        "short": "Yang MYuga Brununi sotishni taklif qildi",
+        "link": "https://t.me/premliga_uz/890"
       }
     ]
   },
