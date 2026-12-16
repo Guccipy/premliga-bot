@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15238,
       15239,
       15240,
       15241,
@@ -300,10 +299,10 @@
       15539,
       15540,
       15541,
-      15542
+      15542,
+      15544
     ],
     "sportsru": [
-      1117460955,
       1117460965,
       1117460972,
       1117461003,
@@ -602,7 +601,8 @@
       1117472347,
       1117472473,
       1117472417,
-      1117472509
+      1117472509,
+      1117472675
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
-    "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
     "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti",
     "🚑 «Koventri» ustidan qozonilgan 6:0 hisobidagi g‘alaba «Aston Villa» uchun «Chelsi» bilan o‘yin oldidan ikki futbolchining yo‘qotilishiga aylandi",
     "⚡️ «Manchester Yunayted» yanvarda Lisandro Martinesni sotib yuborishi mumkin",
@@ -897,13 +895,22 @@
     "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
     "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi",
     "⚡️ Yana 12 nafar ayol «Vest Xem» ham egasi Sallivanni jinsiy zo‘ravonlikda aybladi. Biznesmen ularning bayonotlarini «butunlay yolg‘on» deb atadi",
-    "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»"
+    "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»",
+    "🤝 «Chelsi» «Real» va «PSJ»ni ortda qoldirish uchun «Strasbur» bilan aloqalaridan foydalanishi mumkin",
+    "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»"
   ],
-  "queue": [],
-  "gemini_next": 1797426462.4263792,
+  "queue": [
+    {
+      "title": "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»",
+      "short": "Kanchelskis «MYu» kelajagi haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis jamoaning Premyer-ligadan chiqib ketish ehtimoli haqida fikr bildirdi. Hozirda «MYu» 15 turdan so‘ng 11 ochko bilan turnir jadvalida 19-o‘rinni egallab turibdi.\n\n««Yunayted»ning Chempionshipga ravona bo‘lishi men uchun va klubni qo‘llab-quvvatlaydigan barcha uchun shaxsiy fojia bo‘ladi. Hozir klubda chinakam tartibsizlik yuz bermoqda. Egalari futbol bilan shug‘ullanishni xohlashmaydi, ularni faqat biznes qiziqtiradi. Ammo Pochettino vaziyatni o‘nglay olishiga va jamoaning chiqib ketishiga yo‘l qo‘ymasligiga ishonaman», — dedi Kanchelskis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/267/5/share/45d06d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117472675-andrej-kanchelskis-vylet-myu-stanet-dlya-menya-lichnoj-tragediej-v-klu.html"
+    }
+  ],
+  "gemini_next": 1797431586.8616102,
   "recent_originals": [
-    "Адриен Трюффер вошёл в число трансферных целей «Тоттенхэма»",
-    "Кейн о награде лучшему спортсмену года в Великобритании: «Это большая честь для меня. За последний год было множество незабываемых моментов в «Баварии» и сборной Англии»",
     "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
     "У «МЮ» 1 победа в 7 матчах при Почеттино. Дальше – выезд к «Арсеналу»",
     "«МЮ» идет 19-м в АПЛ, набрав 11 очков за 15 туров. Манкунианцы обгоняют «Кристал Пэлас» из-за разницы мячей после поражения в очном матче",
@@ -1051,7 +1058,9 @@
     "«Челси» и «Манчестер Юнайтед» нацелились на бывшего защитника «Ливерпуля», но есть одна проблема",
     "«Арсенал» и Тимбер продлили контракт до 2031 года",
     "Еще 12 женщин обвинили совладельца «Вест Хэма» Салливана в сексуальном насилии. Бизнесмен назвал их заявления «полностью ложными»",
-    "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»"
+    "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»",
+    "«Челси» может воспользоваться связями со «Страсбуром», чтобы опередить «Реал» и ПСЖ",
+    "Андрей Канчельскис: «Вылет «МЮ» станет для меня личной трагедией. В клубе творится бардак, владельцам интересен только бизнес. Но верю, что Почеттино выправит положение»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1408,6 +1417,10 @@
       {
         "short": "Runi «MYu» futbolchilarini tanqid qildi",
         "link": "https://t.me/premliga_uz/903"
+      },
+      {
+        "short": "«Chelsi» Kulibali uchun kurashga qo‘shildi",
+        "link": "https://t.me/premliga_uz/904"
       }
     ]
   },
