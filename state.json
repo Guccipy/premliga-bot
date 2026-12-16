@@ -303,10 +303,6 @@
       15544
     ],
     "sportsru": [
-      1117460965,
-      1117460972,
-      1117461003,
-      1117461029,
       1117461035,
       1117461059,
       1117461061,
@@ -602,7 +598,11 @@
       1117472473,
       1117472417,
       1117472509,
-      1117472675
+      1117472675,
+      1117472728,
+      1117472766,
+      1117472811,
+      1117472898
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti",
-    "🚑 «Koventri» ustidan qozonilgan 6:0 hisobidagi g‘alaba «Aston Villa» uchun «Chelsi» bilan o‘yin oldidan ikki futbolchining yo‘qotilishiga aylandi",
-    "⚡️ «Manchester Yunayted» yanvarda Lisandro Martinesni sotib yuborishi mumkin",
-    "🤔 Brunu Fernandeshni zaxirada qoldirish vaqti keldimi? «Manchester Yunayted» sardorining statistikasi bahslarga sabab bo‘ldi",
     "🚪 «Manchester Siti»ning ikki rahbari yanvarda klubni tark etishi mumkin, biroq muxlislar jamoaga sodiq qolmoqda",
     "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
     "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
@@ -897,15 +893,40 @@
     "⚡️ Yana 12 nafar ayol «Vest Xem» ham egasi Sallivanni jinsiy zo‘ravonlikda aybladi. Biznesmen ularning bayonotlarini «butunlay yolg‘on» deb atadi",
     "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»",
     "🤝 «Chelsi» «Real» va «PSJ»ni ortda qoldirish uchun «Strasbur» bilan aloqalaridan foydalanishi mumkin",
-    "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»"
+    "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»",
+    "⚖️ APL komissiyasi: Xuper «Chelsi» — «Liverpul» o‘yinida van Deykning Uelbekga ishlatgan foli uchun penalti belgilashi kerak edi",
+    "🚫 Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas. SSKA «Palmeyras» hujumchisi uchun 26+6 mln yevro taklif qildi",
+    "🗣 Runi «MYu» haqida: «Barcha kuchni Keynni sotib olishga qaratish kerak edi, ular esa Sanchoni olishdi. Garri va Rays bilan klub hatto pul tejagan bo‘lardi»",
+    "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi"
   ],
-  "queue": [],
-  "gemini_next": 1797432409.9261968,
+  "queue": [
+    {
+      "title": "🚫 Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas. SSKA «Palmeyras» hujumchisi uchun 26+6 mln yevro taklif qildi",
+      "short": "Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas",
+      "body": "«Palmeyras» hujumchisi Flako Lopes Rossiyaning SSKA klubiga o‘tishga qiziqmayapti. Moskva klubi braziliyaliklar talab qilganidan ham ko‘proq — 26+6 million yevro taklif qilgan bo‘lsa-da, futbolchi va uning vakillari Sharqiy Yevropaga ko‘chib o‘tish variantini rad etishdi.\n\n25 yoshli argentinalik hujumchi Rossiya yoki Ukrainada o‘ynasa, e'tibordan chetda qolaman deb hisoblaydi. Ayni damda uning vaziyatini APLdan «Manchester Yunayted», «Tottenxem» va «Everton» kuzatib bormoqda, «Barselona» va «Atletiko» esa so‘rov yuborgan.\n\n2026 yilgi mavsumda Lopes «Palmeyras» tarkibida Braziliya chempionatida 33 ta o‘yinda maydonga tushib, 10 ta gol urdi va 7 ta golli uzatmani amalga oshirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/276/6/share/237353_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117472766-flako-lopes-ne-xochet-igrat-v-vostochnoj-evrope-czska-predlozhil-za-fo.html"
+    },
+    {
+      "title": "🗣 Runi «MYu» haqida: «Barcha kuchni Keynni sotib olishga qaratish kerak edi, ular esa Sanchoni olishdi. Garri va Rays bilan klub hatto pul tejagan bo‘lardi»",
+      "short": "Runi «MYu»ning transfer siyosatini tanqid qildi",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Ueyn Runi klubning transfer bozorigagi ishlarini keskin tanqid qildi. Uning ta'kidlashicha, bir necha yil avval rahbariyat bor kuchini Garri Keyn va Deklan Raysni sotib olishga qaratishi kerak edi.\n\n«Ular Keynning o‘rniga Djeydon Sanchoni olishdi. Oliy maqsadlarga erishish uchun ambitsiyali bo‘lish kerak. Keyn va Raysni sotib olsangiz, muvaffaqiyat va tijorat daromadlari evaziga aslida pul tejagan bo‘lardingiz. Ular boshqa va yosh futbolchilarni ham o‘stirishardi», — dedi Runi.\n\nRuni shuningdek klubning o‘rtamiyona futbolchilarga katta pul sarflayotganini ta'kidladi: «Antonini 82 mln funtga olib, 21,5 mln yevroga sotishdi. Foydasiz bo‘lib, tekinga ketgan yana 10 ta futbolchi bor».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/281/1/share/77dfc3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117472811-runi-ob-myu-stoilo-napravit-vse-sily-na-podpisanie-kejna-a-oni-vzyali-.html"
+    },
+    {
+      "title": "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi",
+      "short": "«Liverpul» Lamin Kamaraga taklif tayyorlamoqda",
+      "body": "«Liverpul» «Monako» yarimhimoyachisi Lamin Kamara xizmatlariga qiziqish bildirmoqda. Sky Sports xabariga ko‘ra, mersisaydliklar yanvar oyida senegallik futbolchini sotib olish bo‘yicha taklif yuborish imkoniyatini ko‘rib chiqmoqda.\n\n«Monako» futbolchini yozgacha saqlab qolmoqchi, biroq jozibador taklif tushsa, uni qishdayoq qo‘yib yuborishi mumkin. Transferni amalga oshirishdan oldin «Liverpul» tarkibdagi ba'zi o‘yinchilarni sotishi talab etiladi.\n\nYozgi transfer oynasi yopilishidan oldin Kamara 55 million yevro evaziga «Chelsi»ga o‘tishga juda yaqin kelgandi, biroq bitim amalga oshmay qolgan. Hozirda londonliklar yangi taklif berishni rejalashtirmayapti.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/289/8/share/9e4430_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117472898-liverpul-mozhet-sdelat-predlozhenie-po-kamara-iz-monako-zimoj-letom-so.html"
+    }
+  ],
+  "gemini_next": 1797437383.39858,
   "recent_originals": [
-    "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
-    "У «МЮ» 1 победа в 7 матчах при Почеттино. Дальше – выезд к «Арсеналу»",
-    "«МЮ» идет 19-м в АПЛ, набрав 11 очков за 15 туров. Манкунианцы обгоняют «Кристал Пэлас» из-за разницы мячей после поражения в очном матче",
-    "«Барселона» рассматривает Виктора Дьёкереша в качестве альтернативы Эрлингу Холанду",
     "«Борнмут» намерен удержать Джеймса Хилла на фоне интереса трёх клубов АПЛ",
     "«Ливерпуль» и «Арсенал» претендуют на восходящую звезду «Палмейраса»",
     "Хет-трик экс-игрока «Челси» помог «Астон Вилле» уничтожить «Ковентри» со счётом 6:0",
@@ -1051,7 +1072,11 @@
     "Еще 12 женщин обвинили совладельца «Вест Хэма» Салливана в сексуальном насилии. Бизнесмен назвал их заявления «полностью ложными»",
     "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»",
     "«Челси» может воспользоваться связями со «Страсбуром», чтобы опередить «Реал» и ПСЖ",
-    "Андрей Канчельскис: «Вылет «МЮ» станет для меня личной трагедией. В клубе творится бардак, владельцам интересен только бизнес. Но верю, что Почеттино выправит положение»"
+    "Андрей Канчельскис: «Вылет «МЮ» станет для меня личной трагедией. В клубе творится бардак, владельцам интересен только бизнес. Но верю, что Почеттино выправит положение»",
+    "Хупер должен был дать пенальти «Челси» в матче с «Ливерпулем» за фол ван Дейка на Уэлбеке, решила комиссия АПЛ",
+    "Флако Лопес не хочет играть в Восточной Европе. ЦСКА предложил за форварда «Палмейраса» 26+6 млн евро (RTI Esporte)",
+    "Руни об «МЮ»: «Стоило направить все силы на подписание Кейна, а они взяли Санчо. С Харри и Райсом клуб даже сэкономил бы деньги, получив большой доход»",
+    "«Ливерпуль» может сделать предложение по Камара из «Монако» зимой. Летом сорвался переход хавбека в «Челси»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1416,9 +1441,12 @@
       {
         "short": "Kanchelskis «MYu» kelajagi haqida gapirdi",
         "link": "https://t.me/premliga_uz/906"
+      },
+      {
+        "short": "Xuper «Chelsi»ga penalti berishi kerak edi",
+        "link": "https://t.me/premliga_uz/907"
       }
     ]
   },
-  "digest_sent": "2026-12-15",
-  "last_error": "2026-12-16 14:36 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-15"
 }
