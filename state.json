@@ -899,16 +899,7 @@
     "🤝 «Chelsi» «Real» va «PSJ»ni ortda qoldirish uchun «Strasbur» bilan aloqalaridan foydalanishi mumkin",
     "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»",
-      "short": "Kanchelskis «MYu» kelajagi haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis jamoaning Premyer-ligadan chiqib ketish ehtimoli haqida fikr bildirdi. Hozirda «MYu» 15 turdan so‘ng 11 ochko bilan turnir jadvalida 19-o‘rinni egallab turibdi.\n\n««Yunayted»ning Chempionshipga ravona bo‘lishi men uchun va klubni qo‘llab-quvvatlaydigan barcha uchun shaxsiy fojia bo‘ladi. Hozir klubda chinakam tartibsizlik yuz bermoqda. Egalari futbol bilan shug‘ullanishni xohlashmaydi, ularni faqat biznes qiziqtiradi. Ammo Pochettino vaziyatni o‘nglay olishiga va jamoaning chiqib ketishiga yo‘l qo‘ymasligiga ishonaman», — dedi Kanchelskis.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/267/5/share/45d06d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117472675-andrej-kanchelskis-vylet-myu-stanet-dlya-menya-lichnoj-tragediej-v-klu.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797431586.8616102,
   "recent_originals": [
     "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
@@ -1421,6 +1412,10 @@
       {
         "short": "«Chelsi» Kulibali uchun kurashga qo‘shildi",
         "link": "https://t.me/premliga_uz/904"
+      },
+      {
+        "short": "Kanchelskis «MYu» kelajagi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/906"
       }
     ]
   },
