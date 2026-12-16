@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Patris Evra: ««MYu»ning chiqib ketishini xohlayman — balki egalari klubni sotib yuborar. Shunda hammasini toza sahifadan boshlaymiz»",
-      "short": "Evra «MYu»ning APLdan chiqib ketishini xohlamoqda",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra agar bu o‘zgarishlarga olib kelsa, mankunianliklarning APLdan chiqib ketishiga ham rozi ekanini aytdi. 15 turdan so‘ng jamoa musobaqa jadvalida 19-o‘rinni egallab turibdi.\n\n«Pochettino murabbiy sifatida menga yoqadi. Lekin hozir nimani xohlashimni so‘rasangiz, «Yunayted»ning chiqib ketishini xohlayman deyman. Chunki shunda hammasini toza sahifadan boshlashimiz, balki egalari klubni sotib yuborishi mumkin. Muxlislar uchun Chempionshipda g‘olib chiqib, qaytish afzalroq bo‘lardi», — dedi Evra.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/193/8/share/af08bb_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471938-patris-evra-xochu-chtoby-myu-vyletel-mozhet-vladelczy-prodadut-klub-ta.html"
-    },
-    {
       "title": "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
       "short": "«Chelsi» va «MYu» Kuansaga qiziqmoqda",
       "body": "«Bayer» himoyachisi Djarell Kuansa APL klublarining e'tiborini tortmoqda. Sky Sport xabariga ko‘ra, «Liverpul»ning sobiq futbolchisini qishki transfer oynasida sotib olishga «Chelsi» va «Manchester Yunayted» qiziqish bildirmoqda.\n\nBiroq Leverkuzen klubi Kuansaning sotilishiga qarshi chiqmoqda. Futbolchining agentlari Yevropa ligasidagi «Beshiktash»ga qarshi o‘yindan so‘ng «Bayer» rahbariyati bilan uchrashgan. Ta'kidlanishicha, «Liverpul» yozda himoyachini 70 million yevroga qayta sotib olish huquqiga ega.",
@@ -1337,6 +1329,10 @@
       {
         "short": "Sherki «Bredford» bilan o‘yinda 1+3 ishladi",
         "link": "https://t.me/premliga_uz/878"
+      },
+      {
+        "short": "Evra «MYu»ning APLdan chiqib ketishini xohlamoqda",
+        "link": "https://t.me/premliga_uz/879"
       }
     ]
   },
