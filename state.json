@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15234,
-      15228,
-      15229,
       15230,
       15231,
       15232,
@@ -300,7 +297,10 @@
       15529,
       15530,
       15531,
-      15532
+      15532,
+      15533,
+      15534,
+      15535
     ],
     "sportsru": [
       1117460882,
@@ -900,7 +900,7 @@
     "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin"
   ],
   "queue": [],
-  "gemini_next": 1797417823.6887999,
+  "gemini_next": 1797418946.2379358,
   "recent_originals": [
     "Андрей Канчельскис: «Я против съемок в раздевалке – это уже «Дом-2», а не футбол. Это внутреннее пространство команды. Вы же в семью никого с улицы не пускаете?»",
     "Эберль о зимних трансферах «Баварии»: «Я должен подписать трех форвардов на замену Кейну? Хочется, чтобы наш состав оценивали чуть объективнее»",
@@ -1375,5 +1375,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-15"
+  "digest_sent": "2026-12-15",
+  "last_error": "2026-12-16 10:52 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
