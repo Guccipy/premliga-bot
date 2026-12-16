@@ -900,7 +900,7 @@
     "🎙 Deputat Vorobyov: «Rossiya futboli tanazzuli haqida xulosa chiqarishga shoshilmang. Men fojia ko‘rmayapman. RPL yetakchilarining o‘yinlari ko‘pincha top-5 ligalarnikidan shiddatliroq»"
   ],
   "queue": [],
-  "gemini_next": 1797446914.3248596,
+  "gemini_next": 1797447881.5281465,
   "recent_originals": [
     "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»",
     "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»",
@@ -1463,5 +1463,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-15"
+  "digest_sent": "2026-12-15",
+  "last_error": "2026-12-16 18:54 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
