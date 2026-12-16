@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
-      "short": "«Liverpul» Iraolani zaxira muammosi bilan tuzoqqa soldi",
-      "body": "Katta transfer xarajatlariga qaramay, «Liverpul» jiddiy muammoga duch keldi: Andoni Iraolada yetakchilarni to‘liq almashtira oladigan zaxira o‘yinchilari yetishmayapti.\n\n«Lids» bilan bahs oldidan mersisaydliklarning to‘qqiz zaxira o‘yinchisi APLda jami bor-yo‘g‘i 1028 daqiqa harakat qilgan edi. Aprel oyidayoq Ugo Ekitikening uzoq muddatga safdan chiqqani ma'lum bo‘lsa-da, Aleksander Isakga munosib o‘rinbosar xarid qilinmadi.\n\nOqibatda Isak dekabr o‘rtalariga kelib allaqachon 21 ta o‘yinda maydonga tushdi va ketma-ket 5 o‘yindan beri gol ura olmayapti. Yosh Lyuis Kumas esa asosiy hujumchi o‘rnini to‘liq bosa olmayapti.",
-      "image": "https://britball.net/_nw/155/65495423.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/milliony_potracheny_a_skamejka_slabaja_kak_liverpul_zagnal_andoni_iraolu_v_lovushku/2026-12-16-15539"
-    },
-    {
       "title": "⏳ Tarixga bitta o‘yin qoldi: «Bornmut» «Enfild»da o‘ziga xos natijaga erishishi mumkin",
       "short": "«Bornmut» «Enfild»da tarixiy natija qayd etishi mumkin",
       "body": "«Liverpul»ga qarshi bo‘lib o‘tadigan Liga kubogi chorakfinali «Bornmut» uchun tarixiy ahamiyatga ega bo‘lishi mumkin. Marko Roze jamoasi o‘z tarixida ilk bor yirik kubok turnirining yarimfinaliga chiqish ostonasida turibdi.\n\n«Bornmut» Liga kubogida to‘rtinchi bor chorakfinalgacha yetib keldi, avvalgi uchta urinish omadsiz yakunlangan. Qolaversa, «Liverpul» ushbu turnirda «Bornmut» bilan barcha 3 to‘qnashuvda g‘alaba qozongan.\n\nTarixiy imkoniyatga qaramay, Roze rotatsiyadan voz kechmoqchi emasligini, bayramlar oralig‘idagi tig‘iz taqvim tufayli ba'zi yetakchilarga dam berish kerakligini ma'lum qildi.",
@@ -1417,6 +1409,10 @@
       {
         "short": "«Sanderlend» muhim o'yin oldidan yo'qotishlarga uchradi",
         "link": "https://t.me/premliga_uz/897"
+      },
+      {
+        "short": "«Liverpul» Iraolani zaxira muammosi bilan tuzoqqa soldi",
+        "link": "https://t.me/premliga_uz/898"
       }
     ]
   },
