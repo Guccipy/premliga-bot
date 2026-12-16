@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
-      "short": "«Liverpul»ning 5 futbolchisi diskvalifikatsiya yoqasida",
-      "body": "Andoni Iraola «Bornmut»ga qarshi Liga kubogi 1/4 final o‘yini uchun tarkib tanlashda ehtiyotkor bo‘lishiga to‘g‘ri keladi. «Liverpul»ning birdaniga besh futbolchisi diskvalifikatsiya xavfi ostida turibdi.\n\nKlub rasmiy sayti bergan xabarga ko‘ra, Ronald Arauxo, Jeremi Frimpong, Milosh Kerkez, Lyuis Kumas va Jeyms Makkonnell bo‘lajak bahsda sariq kartochka olishsa, jamoa yarimfinalga chiqqan taqdirda dastlabki uchrashuvni o‘tkazib yuborishadi.\n\nVan Deyk, Bredli va Leoni jarohatda ekanligini hisobga olsak, ayniqsa himoyachilarning yo‘qotilishi Iraola uchun jiddiy muammo tug‘dirishi mumkin. Ammo Barkolya va Mak Allister diskvalifikatsiyadan so‘ng safga qaytdi.",
-      "image": "https://britball.net/_nw/155/93737385.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pjat_futbolistov_liverpulja_riskujut_propustit_polufinal_kubka_anglijskoj_ligi/2026-12-16-15537"
-    },
-    {
       "title": "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
       "short": "«Sanderlend» muhim o'yin oldidan yo'qotishlarga uchradi",
       "body": "«Sanderlend» bosh murabbiyi Rejis Le Bri «Kristal Pelas»ga qarshi Liga kubogi 1/4 finali oldidan qiyin vaziyatga tushib qoldi. Jamoaning bir nechta yetakchi futbolchilari safdan chiqqan.\n\nGranit Jaka va Entso Le Fe hali maydonga qaytishga tayyor emas. Alan Braun mashg‘ulotda to‘pig‘idan jarohat oldi. «Nottingem» bilan o‘yinda jarohatlangan Vilson Isidor va Shemsdin Talbining maydonga tushishi ham amrimahol.\n\nYaxshi yangiliklar ham yo‘q emas: Brayan Brobbi va Xabib Diarra safga qaytishdi. «Sanderlend» so‘nggi 13 yil ichida ilk bor Liga kubogi yarimfinaliga chiqish uchun kurash olib boradi.",
@@ -1425,6 +1417,10 @@
       {
         "short": "Iraola «Liverpul» yoshlaridagi to'purarga qiziqdi",
         "link": "https://t.me/premliga_uz/895"
+      },
+      {
+        "short": "«Liverpul»ning 5 futbolchisi diskvalifikatsiya yoqasida",
+        "link": "https://t.me/premliga_uz/896"
       }
     ]
   },
