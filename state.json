@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15208,
       15209,
       15210,
       15211,
@@ -300,14 +299,10 @@
       15505,
       15506,
       15508,
-      15509
+      15509,
+      15510
     ],
     "sportsru": [
-      1117460632,
-      1117460942,
-      1117460817,
-      1117460850,
-      1117460864,
       1117460868,
       1117460882,
       1117460906,
@@ -602,7 +597,12 @@
       1117471709,
       1117471764,
       1117471801,
-      1117471911
+      1117471911,
+      1117471934,
+      1117471938,
+      1117471947,
+      1117471975,
+      1117471982
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Din Xenderson «Manchester Yunayted» ustidan qozonilgan g‘alabadan so‘ng: «Bizda barcha davrlarning eng yaxshi hujumchisi bor»",
-    "🗣 Joze Mourinyu Tyago Pitarchni qo‘yib yubormaslik sababini tushuntirib, «Arsenal» futbolchisini misol keltirdi",
-    "📉 «Manchester Yunayted»ning Premyer-ligadan chiqib ketish ehtimoli rekord darajaga yetdi",
-    "🔄 «MYu» uchun Uotkins, 60 mln yevrolik Estevao va Sheshkoning kelajagi: APL transfer daydzhesti",
-    "🔮 «Manchester Siti» — «Bredford»: prevyu, tarkibdagi vaziyat, taxmin va translatsiya",
     "🗣 Xabi Alonso «Chelsi»ning o‘sishidan mamnun, ammo jamoani sur'atni pasaytirmaslikka chaqirdi",
     "🚗 Xenderson o‘tgan mavsumda APL o‘yiniga ketayotib tezlikni oshirgani uchun 440 funt jarimaga tortildi",
     "👀 Unai Emeri «Tottenxem» asosiy tarkibidagi o‘rnini yo‘qotgan Konor Gallaxerni o‘ziga og‘dirib olmoqchi",
@@ -897,17 +892,49 @@
     "🗣 Andoni Iraola «Liverpul»ning qishki transferlar ustida ishlayotganini tasdiqladi",
     "🎯 «Manchester Yunayted» Chempionshipdan hujumni kuchaytirish uchun nomzod topdi",
     "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
-    "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi"
+    "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi",
+    "💸 Moliyaviy falokat: «Manchester Yunayted» APLdan chiqib ketsa nimalarni yo‘qotadi",
+    "⚡️ Sherkida Liga kubogining «Bredford»ga qarshi o‘yinida 51 daqiqada 1+3 natija",
+    "🗣 Patris Evra: ««MYu»ning chiqib ketishini xohlayman — balki egalari klubni sotib yuborar. Shunda hammasini toza sahifadan boshlaymiz»",
+    "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
+    "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»"
   ],
-  "queue": [],
-  "gemini_next": 1797387641.6874168,
+  "queue": [
+    {
+      "title": "⚡️ Sherkida Liga kubogining «Bredford»ga qarshi o‘yinida 51 daqiqada 1+3 natija",
+      "short": "Sherki «Bredford» bilan o‘yinda 1+3 ishladi",
+      "body": "«Manchester Siti» yarim himoyachisi Rayan Sherki Angliya Liga kubogi 1/4 finalidan o‘rin olgan «Bredford»ga qarshi o‘yinda 51 daqiqa ichida 4 ta mahsuldor harakat amalga oshirdi.\n\nUchrashuvning birinchi bo‘limida 23 yoshli fransiyalik futbolchi Niko O’Rayli va Riko Lyuisga golli uzatma berdi. 47-daqiqada u Rayan Ait-Nuriga assistentlik qildi, 51-daqiqada esa Lyuisning uzatmasidan so‘ng o‘zi gol urdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/193/4/share/8d21fd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471934-u-sherki-13-za-51-minutu-v-matche-s-bredfordom-v-kubke-ligi.html"
+    },
+    {
+      "title": "🗣 Patris Evra: ««MYu»ning chiqib ketishini xohlayman — balki egalari klubni sotib yuborar. Shunda hammasini toza sahifadan boshlaymiz»",
+      "short": "Evra «MYu»ning APLdan chiqib ketishini xohlamoqda",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra agar bu o‘zgarishlarga olib kelsa, mankunianliklarning APLdan chiqib ketishiga ham rozi ekanini aytdi. 15 turdan so‘ng jamoa musobaqa jadvalida 19-o‘rinni egallab turibdi.\n\n«Pochettino murabbiy sifatida menga yoqadi. Lekin hozir nimani xohlashimni so‘rasangiz, «Yunayted»ning chiqib ketishini xohlayman deyman. Chunki shunda hammasini toza sahifadan boshlashimiz, balki egalari klubni sotib yuborishi mumkin. Muxlislar uchun Chempionshipda g‘olib chiqib, qaytish afzalroq bo‘lardi», — dedi Evra.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/193/8/share/af08bb_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471938-patris-evra-xochu-chtoby-myu-vyletel-mozhet-vladelczy-prodadut-klub-ta.html"
+    },
+    {
+      "title": "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
+      "short": "«Chelsi» va «MYu» Kuansaga qiziqmoqda",
+      "body": "«Bayer» himoyachisi Djarell Kuansa APL klublarining e'tiborini tortmoqda. Sky Sport xabariga ko‘ra, «Liverpul»ning sobiq futbolchisini qishki transfer oynasida sotib olishga «Chelsi» va «Manchester Yunayted» qiziqish bildirmoqda.\n\nBiroq Leverkuzen klubi Kuansaning sotilishiga qarshi chiqmoqda. Futbolchining agentlari Yevropa ligasidagi «Beshiktash»ga qarshi o‘yindan so‘ng «Bayer» rahbariyati bilan uchrashgan. Ta'kidlanishicha, «Liverpul» yozda himoyachini 70 million yevroga qayta sotib olish huquqiga ega.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/197/5/share/281508_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471975-chelsi-i-myu-xotyat-podpisat-kuansu-zimoj-bajer-ne-xochet-prodavat-zas.html"
+    },
+    {
+      "title": "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»",
+      "short": "Mareska Sherkining o‘yinga munosabatini maqtadi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Liga kubogi 1/4 finalida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng futbolchilarning ishtiyoqidan mamnun bo‘lganini ta'kidladi. Uchrashuvda Rayan Sherki bitta gol urib, uchta golli uzatmaga mualliflik qildi.\n\n«Bizga professionalizm va jiddiy munosabat kerak. Rayan Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi. Tarkib tanlash qiyin, lekin hamma o‘z imkoniyatini kutishi va tayyor bo‘lishi lozim», — dedi Mareska.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/198/2/share/3f79d7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117471982-mareska-posle-50-s-bredfordom-imenno-takogo-nastroya-nam-ne-xvatalo-ot.html"
+    }
+  ],
+  "gemini_next": 1797392492.8800092,
   "recent_originals": [
-    "Болельщики «Ипсвича» потребовали увольнения Гари О’Нила уже на 7-й минуте матча",
-    "Никаких экспериментов: Маурисио Почеттино установил жёсткое правило для январских трансферов МЮ",
-    "Эрик Кантона: «В 1929-м был экономический кризис, потом пришел Гитлер. История повторяется из-за невежества – у нас кризис и новый фашизм. Я не хочу отправлять своих детей на войну»",
-    "Канчельскис о Бекхэме: «Он заиграл, когда я ушел из «МЮ» – он даже в книге об этом писал. Я думал: у него будет очень мало шансов, если останусь»",
-    "Невилл о Палмере и Роджерсе: «Мы сами выпивали до утра, это меня ничуть не смущает, но сейчас было некстати. Уровень их игры упал, я был недоволен уже 6-8 недель»",
-    "«Арсенал» дважды забил «Борнмуту» с пенальти после фолов Адамса",
     "Андрей Канчельскис: «Определенная дедовщина в футболе должна быть – приходя в большую команду, ты должен сначала понять требования. Сейчас с этим есть проблема, кажется»",
     "Эдвин ван дер Сар возобновил тренировки в 56 лет ради прощального матча Карлоса Тевеса",
     "Арне Слот признал продажу Луиса Диаса одной из ошибок «Ливерпуля»",
@@ -1051,7 +1078,13 @@
     "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
     "«Реал» достиг предварительной договорённости с Эрлингом Холандом",
     "«Рома» выдвинула два условия для перехода Ману Коне в «Челси»",
-    "Уэйн Руни: «МЮ» считает, что слишком хорош для борьбы за выживание, но может встретить Рождество на последнем месте. От вылета не застрахован никто»"
+    "Уэйн Руни: «МЮ» считает, что слишком хорош для борьбы за выживание, но может встретить Рождество на последнем месте. От вылета не застрахован никто»",
+    "Финансовая катастрофа: что потеряет «Манчестер Юнайтед» в случае вылета из АПЛ",
+    "У Шерки 1+3 за 51 минуту в матче с «Брэдфордом» в Кубке лиги",
+    "Патрис Эвра: «Хочу, чтобы «МЮ» вылетел – может, владельцы продадут клуб. Так мы сможем начать все с чистого листа»",
+    "«Ман Сити» прервал 3-матчевую серию без побед. Было 2 ничьих и поражение от «Барсы»",
+    "«Челси» и «МЮ» хотят подписать Куансу зимой. «Байер» не намерен продавать защитника (Sky Sport)",
+    "Мареска после 5:0 с «Брэдфордом»: «Именно такого настроя нам не хватало от Шерки, как и от остальных. Профессионализм, серьезное отношение – вот что нам нужно»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1304,9 +1337,12 @@
       {
         "short": "«Roma» Konening transferiga shart qo‘ydi",
         "link": "https://t.me/premliga_uz/876"
+      },
+      {
+        "short": "MYu APLdan chiqib ketsa nimalarni yo‘qotadi",
+        "link": "https://t.me/premliga_uz/877"
       }
     ]
   },
-  "digest_sent": "2026-12-15",
-  "last_error": "2026-12-16 01:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-15"
 }
