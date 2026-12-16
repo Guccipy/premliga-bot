@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      15221,
-      15222,
-      15223,
-      15224,
-      15225,
-      15226,
-      15227,
       15234,
       15228,
       15229,
@@ -300,10 +293,16 @@
       15522,
       15523,
       15524,
-      15525
+      15525,
+      15526,
+      15527,
+      15528,
+      15529,
+      15530,
+      15531,
+      15532
     ],
     "sportsru": [
-      1117460868,
       1117460882,
       1117460906,
       1117460943,
@@ -602,7 +601,8 @@
       1117471938,
       1117471947,
       1117471975,
-      1117471982
+      1117471982,
+      1117472347
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
-    "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
-    "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi",
-    "🗣 Erik Kantona: «Hozirgi futbolchilarning o‘rnida bo‘lganimda, o‘yinga Rolls Royce'da kelmagan bo‘lardim. Hamma millionlar olayotganingizni biladi, nimani isbotlamoqchisiz? Bizning davrimizda barchani hurmat qilishardi»",
-    "👀 «Manchester Yunayted» Alexandro Baldeni yanvar uchun nishon sifatida ko‘rib chiqmoqda",
-    "🗣 Entso Mareska ikki yosh o‘yinchini «Manchester Siti»ning bo‘lajak yetakchilari deb atadi",
     "📞 «Manchester Yunayted» Ardon Yashari transferi bo‘yicha dastlabki so‘rovlarni yubordi",
     "👑 Peres Vinisiusni sotmoqchi va 2027 yil yozida Xoland bilan shartnoma imzolamoqchi",
     "⚖️ «Manchester Yunayted» Osimxenni sotib olishi kerak bo‘lgan uchta sabab va transferdan voz kechish uchun uchta omil",
@@ -897,19 +891,58 @@
     "⚖️ Xovard Uebb «Manchester Siti» «Arsenal»ga qarshi o‘yinda halol penaltidan mahrum bo‘lganini tan oldi",
     "🏆 Riko Lyuis «Manchester Siti»ga Liga kubogi sovrinini himoya qilishga yordam bermoqchi",
     "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
-    "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi"
+    "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi",
+    "😅 Firibgar deb o‘yladi: «Arsenal»ning sobiq yulduzi Aleksis Sanches rossiyalik modelni qanday zabt etdi",
+    "⭐️ Atigi beshta o‘yin va allaqachon Argentina chempioni: «Chelsi»ning transfer maqsadi Janubiy Amerikani zabt etmoqda",
+    "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
+    "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
+    "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
+    "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin"
   ],
-  "queue": [],
-  "gemini_next": 1797413040.477201,
+  "queue": [
+    {
+      "title": "⭐️ Atigi beshta o‘yin va allaqachon Argentina chempioni: «Chelsi»ning transfer maqsadi Janubiy Amerikani zabt etmoqda",
+      "short": "«Chelsi» nishoni Argentina chempioni",
+      "body": "«Chelsi» qiziqayotgan «River Pleyt»ning 18 yoshli yarimhimoyachisi Santyago Espindola Argentina futbolida tezlik bilan tilga tushmoqda. Kattalar futbolidagi debyutidan atigi 5 hafta o‘tib, u mamlakat chempioniga aylandi va JCH g‘oliblarining olqishiga sazovor bo‘ldi.\n\nOktabrda «River Pleyt» o‘rinbosarlarida o‘ynagan Espindola dekabrda «Rosario Sentral»ga qarshi finalda asosiy tarkibda maydonga tushdi. Jamoasi penaltilar seriyasida g‘alaba qozondi, Tyago Almada esa uning paydo bo‘lishi jamoani o‘zgartirganini ta'kidladi.\n\n«Chelsi» futbolchiga qiziqish bildirishda davom etmoqda va yanvarda Yevropaga o‘tishi mumkin, biroq rasmiy taklif hozircha yo‘q.",
+      "image": "https://britball.net/_nw/155/81487157.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vsego_pjat_matchej_i_uzhe_chempion_argentiny_transfernaja_cel_chelsi_pokorjaet_juzhnuju_ameriku/2026-12-16-15527"
+    },
+    {
+      "title": "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
+      "short": "Yang MYuga Brununi sotishni taklif qildi",
+      "body": "«Manchester Yunayted»ning sobiq sardori Eshli Yang klubga yanvar oyidagi transfer oynasida keskin choralar ko‘rishni taklif qildi. Uning fikricha, Brunu Fernandeshni sotib, o‘rniga «Nottingem Forest»dan Morgan Gibbs-Uaytni olish qolgan futbolchilarni o‘z zimmasiga ko‘proq mas'uliyat olishga majbur qilishi mumkin.\n\nNoyabr oxirida «MYu» Fernandesh shartnomasini 2028 yil yozigacha uzaytirgandi. Biroq ayanchli natijalar fonida sobiq futbolchilar tarkibni yangilashni talab qilmoqda. Gibbs-Uayt joriy mavsum APLda 3 gol va 4 assist muallifi bo‘ldi.\n\nYangning ta'kidlashicha, yetakchi futbolchi sotilsa, qolganlar o‘z ustida ishlashi kerakligini tushunib yetadi.",
+      "image": "https://britball.net/_nw/155/21049530.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/prodat_kapitana_radi_spasenija_kluba_ehshli_jang_predlozhil_radikalnoe_reshenie_dlja_manchester_junajted/2026-12-16-15528"
+    },
+    {
+      "title": "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
+      "short": "Frank Liga kubogi formatini tanqid qildi",
+      "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank Angliya Liga kubogi tashkilotchilarini yarimfinaldagi ikki o‘yinlik tizimdan voz kechishga chaqirdi. Daniyalik mutaxassis amaldagi format futbolchilarning zo‘riqishini hisobga olmaydi deb hisoblaydi.\n\n«Kristal Pelas» 25 kun ichida 8 ta o‘yin o‘tkazdi. Yanvarda jamoani APLda beshta, Yevropa ligasida ikkita va Angliya kubogida bitta o‘yin kutmoqda. Liga kubogi yarimfinaliga chiqish esa yanvar va fevral oylariga yana ikkita bahsni qo‘shadi.\n\nFrank yarimfinal o‘yinlari nega ikkita bo‘lishini tushunmasligini aytdi. «Sanderlend»ga mag‘lub bo‘lish jamoani qo‘shimcha zo‘riqishdan qutqarsa-da, murabbiy futbolchilar g‘alaba uchun maydonga tushishini ta'kidladi.",
+      "image": "https://britball.net/_nw/155/22649643.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehto_uzhasno_tomas_frank_potreboval_izmenit_format_kubka_anglijskoj_ligi/2026-12-16-15529"
+    },
+    {
+      "title": "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
+      "short": "De Vinterga Liverpul va Tottenxem da'vogar",
+      "body": "«Liverpul» va «Tottenxem» «Milan» markaziy himoyachisi Koni De Vinterni sotib olishga qiziqmoqda. Biroq Italiya klubi mavsum o‘rtasida o‘z yetakchilaridan birini qo‘yib yubormoqchi emas, ehtimoliy transfer summasi esa kamida 40 million yevroga baholanmoqda.\n\n24 yoshli belgiyalik futbolchi «Milan»ga 2025 yil yozida «Djenoa»dan o‘tgandi. U asta-sekin asosiy tarkibdan joy oldi va APL klublari e'tiborini tortdi. U joriy mavsum A Seriyada 15 ta o‘yinda maydonga tushdi.\n\nJurnalist Karlo Pellegattining ta'kidlashicha, Jerri Kardinale boshchiligidagi «Milan» yanvarda tarkibni qayta qurishni emas, kuchaytirishni xohlaydi.",
+      "image": "https://britball.net/_nw/155/76397111.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_i_tottenkhehm_pretendujut_na_lidera_oborony_milana_stoimostju_40_mln/2026-12-16-15530"
+    },
+    {
+      "title": "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin",
+      "short": "«Liverpul» Uillokni tekinga olmoqchi",
+      "body": "«Nyukasl» yarimhimoyachisi Jo Uillok kutilmaganda «Liverpul»ni kuchaytirishi mumkin bo‘lgan nomzodga aylandi. Mersisaydliklar 27 yoshli «Arsenal» sobiq futbolchisini kelasi yozda erkin agent sifatida o‘z safiga qo‘shib olish imkoniyatini o‘rganmoqda.\n\nDaily Mail xabariga ko‘ra, «Liverpul» vakillari angliyalik futbolchining ehtimoliy transferi bo‘yicha dastlabki muzokaralarni o‘tkazgan. Uning «Nyukasl» bilan amaldagi shartnomasi mavsum oxirida tugaydi.\n\nAndoni Iraola jamoasi yarimhimoyani kuchaytirishdan manfaatdor, biroq jurnalist Ben Jeykobs mersisaydliklar yanvarda o‘yinchini sotib olishni rejalashtirmayotganini ta'kidlamoqda.",
+      "image": "https://britball.net/_nw/155/57750722.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_mozhet_besplatno_podpisat_byvshego_poluzashhitnika_arsenala/2026-12-16-15532"
+    }
+  ],
+  "gemini_next": 1797417823.6887999,
   "recent_originals": [
-    "Дубль и долгожданная победа: Мартин Эдегор о выходе «Арсенала» из кризиса",
-    "«Челси» отправил скаута на матч «Комо», но трансфер Хакобо Рамона может осложнить «Реал»",
-    "Маурисио Почеттино обозначил главное требование к январским трансферам «Манчестер Юнайтед»",
-    "Травма Эмануэля Эмеги не изменила зимние трансферные планы «Челси»",
-    "«Арсенал» встретит Рождество на 1-м месте в 4-й раз за последние 5 лет – вдвое больше, чем за первые 30 сезонов существования АПЛ",
-    "«Палмер – блестящий футболист, но безмозглый #######. Он никогда не раскроет талант полностью, пока не повзрослеет». Морган о праздновании хавбека «Челси» в игре с «Сити»",
-    "Артета вошел в топ-10 тренеров по числу побед в АПЛ – 159. Лидирует Фергюсон – 528, Венгер – второй, Мойес – третий, Гвардиола – 4-й, Моуринью – 6-й, Клопп – 7-й",
-    "Артета о 4:1 с «Борнмутом»: «Результат – следствие того, что происходило с «Арсеналом» в последние дни, особенно после поражения от «Реала». Игроки хотели что-то изменить»",
     "Андрей Канчельскис: «Я против съемок в раздевалке – это уже «Дом-2», а не футбол. Это внутреннее пространство команды. Вы же в семью никого с улицы не пускаете?»",
     "Эберль о зимних трансферах «Баварии»: «Я должен подписать трех форвардов на замену Кейну? Хочется, чтобы наш состав оценивали чуть объективнее»",
     "Кейн о Моуринью: «Он помог мне достичь уровня Месси и Роналду. Чувствую, что с каждым годом продолжал прогрессировать, даже после его ухода из «Тоттенхэма»",
@@ -1051,7 +1084,15 @@
     "Райан Шерки поделился эмоциями после разгромной победы «Манчестер Сити» над «Брэдфордом»",
     "Энцо Мареска оценил профессионализм игроков «Манчестер Сити» после разгрома «Брэдфорда»",
     "Федерико Кьеза намерен покинуть «Ливерпуль» уже в январе",
-    "Алехандро Бальде хочет перебраться в АПЛ на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»"
+    "Алехандро Бальде хочет перебраться в АПЛ на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»",
+    "Приняла за мошенника: Как бывшая звезда «Арсенала» Алексис Санчес покорил русскую модель",
+    "Всего пять матчей и уже чемпион Аргентины: трансферная цель «Челси» покоряет Южную Америку",
+    "Продать капитана ради спасения клуба: Эшли Янг предложил радикальное решение для «Манчестер Юнайтед»",
+    "«Это ужасно»: Томас Франк потребовал изменить формат Кубка английской лиги",
+    "«Ливерпуль» и «Тоттенхэм» претендуют на лидера обороны «Милана» стоимостью €40 млн",
+    "Меня это уже бесит: Виктор Осимхен взорвался из-за слухов о переходе в «Манчестер Юнайтед»",
+    "«Ливерпуль» может бесплатно подписать бывшего полузащитника «Арсенала»",
+    "Мареска о Шерки: «Ман Сити» – один из лучших клубов мира, здесь нужно усердно работать каждый день. Мне нравится Райан, но никто не отличается от других»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1348,6 +1389,10 @@
       {
         "short": "Kyeza yanvarda Liverpuldan ketmoqchi",
         "link": "https://t.me/premliga_uz/887"
+      },
+      {
+        "short": "Sanches va rossiyalik model hikoyasi",
+        "link": "https://t.me/premliga_uz/888"
       }
     ]
   },
