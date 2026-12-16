@@ -899,16 +899,7 @@
     "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
     "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda"
   ],
-  "queue": [
-    {
-      "title": "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
-      "short": "«MYu» muxlislari Gleyzerlarga qarshi",
-      "body": "«Manchester Yunayted» ishqibozlarining klub rahbariyatidan noroziligi ortib bormoqda. Yangi PBL United muxlislar harakati amaldagi xo‘jayinlar va tijorat hamkorlariga qarshi kampaniya boshladi.\n\nHarakat Gleyzerlar oilasi 2005 yildan beri yig‘ib qo‘ygan majburiyatlar bo‘yicha foiz to‘lovlarini kuzatishni rejalashtirgan. Ma'lumotlarga ko‘ra, ushbu summa 864 million funt sterlingga yetgan.\n\nAktivistlar muxlislarni klubning rasmiy liboslar ishlab chiqaruvchisi Adidas brendiga boykot e'lon qilishga chaqirmoqda. Avvalroq norozilik namoyishlari sabab «Koventri Siti»ga qarshi o‘yin 95 minutga kechikkan edi.",
-      "image": "https://britball.net/_nw/155/27492961.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bolelshhiki_manchester_junajted_usilivajut_protest_protiv_semi_glejzerov/2026-12-16-15555"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797442064.2669256,
   "recent_originals": [
     "У Почеттино 4 поражения в первых 5 матчах АПЛ во главе «МЮ» – повторение клубного антирекорда",
@@ -1461,6 +1452,10 @@
       {
         "short": "«Komo» Emegani ijaraga olmoqchi",
         "link": "https://t.me/premliga_uz/915"
+      },
+      {
+        "short": "«MYu» muxlislari Gleyzerlarga qarshi",
+        "link": "https://t.me/premliga_uz/916"
       }
     ]
   },
