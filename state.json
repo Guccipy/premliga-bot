@@ -899,16 +899,7 @@
     "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
     "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin"
   ],
-  "queue": [
-    {
-      "title": "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin",
-      "short": "«Liverpul» Uillokni tekinga olmoqchi",
-      "body": "«Nyukasl» yarimhimoyachisi Jo Uillok kutilmaganda «Liverpul»ni kuchaytirishi mumkin bo‘lgan nomzodga aylandi. Mersisaydliklar 27 yoshli «Arsenal» sobiq futbolchisini kelasi yozda erkin agent sifatida o‘z safiga qo‘shib olish imkoniyatini o‘rganmoqda.\n\nDaily Mail xabariga ko‘ra, «Liverpul» vakillari angliyalik futbolchining ehtimoliy transferi bo‘yicha dastlabki muzokaralarni o‘tkazgan. Uning «Nyukasl» bilan amaldagi shartnomasi mavsum oxirida tugaydi.\n\nAndoni Iraola jamoasi yarimhimoyani kuchaytirishdan manfaatdor, biroq jurnalist Ben Jeykobs mersisaydliklar yanvarda o‘yinchini sotib olishni rejalashtirmayotganini ta'kidlamoqda.",
-      "image": "https://britball.net/_nw/155/57750722.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_mozhet_besplatno_podpisat_byvshego_poluzashhitnika_arsenala/2026-12-16-15532"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797417823.6887999,
   "recent_originals": [
     "Андрей Канчельскис: «Я против съемок в раздевалке – это уже «Дом-2», а не футбол. Это внутреннее пространство команды. Вы же в семью никого с улицы не пускаете?»",
@@ -1377,6 +1368,10 @@
       {
         "short": "De Vinterga Liverpul va Tottenxem da'vogar",
         "link": "https://t.me/premliga_uz/892"
+      },
+      {
+        "short": "«Liverpul» Uillokni tekinga olmoqchi",
+        "link": "https://t.me/premliga_uz/893"
       }
     ]
   },
