@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
-      "short": "MYu Shlotterbekni sotib olmoqchi",
-      "body": "\"Manchester Yunayted\" yanvardagi transfer oynasida Dortmundning \"Borussiya\" klubi markaziy himoyachisi Niko Shlotterbekni sotib olish imkoniyatini ko‘rib chiqmoqda.\n\nMankunianliklar himoyachilarning ko‘plab jarohatlari sabab yuzaga kelgan mudofaa muammolarini hal qilish uchun tarkibni kuchaytirmoqchi. Germaniyalik futbolchining o‘zi \"Old Trafford\"ga o‘tishga qiziqishi mumkin, ammo nemis klubi 60 million funt sterling talab qilmoqda.\n\nShu bilan birga, \"Manchester Yunayted\" boshqa nishonlarga o‘tishi ham mumkin. Avvalroq Maurisio Pochettino Premyer-ligada o‘ynash tajribasiga ega futbolchilarga afzallik berayotgani haqida xabar berilgandi.",
-      "image": "https://britball.net/_nw/155/34425735.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_mozhet_podpisat_zashhitnika_sbornoj_germanii_za_60_mln_funtov/2026-12-16-15565"
-    },
-    {
       "title": "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»",
       "short": "Runi MYu o'yinchilarini tanqid qildi",
       "body": "\"Manchester Yunayted\" sobiq hujumchisi Ueyn Runi jamoa futbolchilari maydonda xato qilishdan qo‘rqishadi deb hisoblaydi. Uning fikricha, o‘yinchilar diqqat markazida bo‘lishdan qochishga urinishmoqda.\n\nRunining ta'kidlashicha, \"MYu\" futbolchisi xato qilganda, boshqa hamma unga qarayotgani seziladi. Shuning uchun o‘yinchilar shunchaki maydonda bo‘lishdan qo‘rqishadi va hatto kichik jarohat olganda ham maydonni tark etishni ma'qul ko‘rishadi.\n\n\"Maydonda bo‘lmaganingda, go‘yo «eng yaxshi» futbolchiga aylanasan — chunki endi diqqat markazida emassan\", — dedi Runi Stick to United podkastida.",
@@ -1277,6 +1269,10 @@
       {
         "short": "APL grandlari Batrakov uchun kurashadi",
         "link": "https://t.me/premliga_uz/924"
+      },
+      {
+        "short": "MYu Shlotterbekni sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/925"
       }
     ]
   },
