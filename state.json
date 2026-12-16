@@ -899,16 +899,7 @@
     "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
     "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»",
-      "short": "Runi MYu o'yinchilarini tanqid qildi",
-      "body": "\"Manchester Yunayted\" sobiq hujumchisi Ueyn Runi jamoa futbolchilari maydonda xato qilishdan qo‘rqishadi deb hisoblaydi. Uning fikricha, o‘yinchilar diqqat markazida bo‘lishdan qochishga urinishmoqda.\n\nRunining ta'kidlashicha, \"MYu\" futbolchisi xato qilganda, boshqa hamma unga qarayotgani seziladi. Shuning uchun o‘yinchilar shunchaki maydonda bo‘lishdan qo‘rqishadi va hatto kichik jarohat olganda ham maydonni tark etishni ma'qul ko‘rishadi.\n\n\"Maydonda bo‘lmaganingda, go‘yo «eng yaxshi» futbolchiga aylanasan — chunki endi diqqat markazida emassan\", — dedi Runi Stick to United podkastida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/314/8/share/d33fe5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117473148-runi-ob-myu-igroki-boyatsya-naxoditsya-na-pole-kak-tolko-oni-oshibayut.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797450675.2551572,
   "recent_originals": [
     "Жозе Моуринью привёл в пример игрока «Арсенала», объясняя нежелание отпускать Тьяго Питарча",
@@ -1273,6 +1264,10 @@
       {
         "short": "MYu Shlotterbekni sotib olmoqchi",
         "link": "https://t.me/premliga_uz/925"
+      },
+      {
+        "short": "Runi MYu o'yinchilarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/926"
       }
     ]
   },
