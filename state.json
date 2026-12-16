@@ -1,17 +1,6 @@
 {
   "seen": {
     "britball": [
-      15252,
-      15253,
-      15254,
-      15255,
-      15256,
-      15257,
-      15258,
-      15248,
-      15259,
-      15260,
-      15261,
       15262,
       15263,
       15264,
@@ -300,10 +289,20 @@
       15551,
       15552,
       15553,
-      15555
+      15555,
+      15556,
+      15557,
+      15558,
+      15559,
+      15562,
+      15560,
+      15561,
+      15563,
+      15564,
+      15565,
+      15566
     ],
     "sportsru": [
-      1117461059,
       1117461061,
       1117461064,
       1117461073,
@@ -602,7 +601,8 @@
       1117472766,
       1117472811,
       1117472898,
-      1117473133
+      1117473133,
+      1117473148
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi",
-    "🇮🇹 Kertis Djons nima uchun «Inter» uchun «Liverpul» sardori bo‘lish orzusidan voz kechganini tushuntirdi",
-    "🇮🇹 «Napoli» Joshua Zirkzee transferi bo‘yicha «Manchester Yunayted» bilan muzokaralarni boshladi",
-    "⛔️ Joze Mourinyu Endrikning «Manchester Yunayted»ga transferini taqiqlab qo‘ydi",
     "🔄 Transfer daydzhesti: Fil Foden «Chelsi»da, 100 mln yevrolik Antonio Nusa va «MYu»ning yangi maqsadi",
     "🗣 Kanchelskis Gleyzerlar haqida: «Amerikaliklar futbol ustidan kulishmoqda, ularni «MYu»dan quvish kerak. Stadionda farrosh va oshpazlarni qisqartirishmoqda, o‘yinchilarni esa 100 mln yevroga sotib olishmoqda»",
     "🎭 «Bu mening ajrashishimdan ham yomonroq»: «Xall Siti» futbolchilari Djeymi O‘Harani shafqatsizlarcha hazil qilishdi",
@@ -897,18 +893,40 @@
     "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
     "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
     "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
-    "🎙 Deputat Vorobyov: «Rossiya futboli tanazzuli haqida xulosa chiqarishga shoshilmang. Men fojia ko‘rmayapman. RPL yetakchilarining o‘yinlari ko‘pincha top-5 ligalarnikidan shiddatliroq»"
+    "🎙 Deputat Vorobyov: «Rossiya futboli tanazzuli haqida xulosa chiqarishga shoshilmang. Men fojia ko‘rmayapman. RPL yetakchilarining o‘yinlari ko‘pincha top-5 ligalarnikidan shiddatliroq»",
+    "🇩🇪 «Bavariya» Kay Xavertsni 2028 yilda tekinga o‘ziga qo‘shib olmoqchi",
+    "💸 Rossiyalik yarimhimoyachi uchun 80 mln yevrogacha: Angliya grandlari Batrakov uchun kurashishga tayyor",
+    "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
+    "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»"
   ],
-  "queue": [],
-  "gemini_next": 1797447881.5281465,
+  "queue": [
+    {
+      "title": "💸 Rossiyalik yarimhimoyachi uchun 80 mln yevrogacha: Angliya grandlari Batrakov uchun kurashishga tayyor",
+      "short": "APL grandlari Batrakov uchun kurashadi",
+      "body": "Aleksey Batrakov Yevropa transfer bozorida eng talabgir yosh futbolchilardan biriga aylanmoqda. Rossiyalik yarimhimoyachining \"Galatasaroy\" safidagi muvaffaqiyatli o‘yinlari APLning yetakchi klublari e'tiborini tortdi.\n\n\"Chelsi\", \"Manchester Yunayted\" va \"Arsenal\" ikki oydan beri 21 yoshli futbolchining o‘yinlarini diqqat bilan kuzatib bormoqda. Turkiyaga 2026 yil yozida 25 mln yevroga o‘tgan futbolchining shartnomasida tovon puli 55 mln yevroni tashkil etadi.\n\nVaziyatga ko‘ra, potentsial transfer narxi 55–70 mln yevroga tushishi mumkin. Agar bir nechta APL vakillari kurashga qo‘shilsa, bitim summasi 75–80 mln yevroga yetishi ehtimoldan xoli emas. Qishda futbolchini sotib olishga eng asosiy nomzod sifatida \"Chelsi\" ko‘rilmoqda.",
+      "image": "https://britball.net/_nw/155/92259504.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/do_80_mln_evro_za_rossijskogo_poluzashhitnika_anglijskie_grandy_gotovy_poborotsja_za_batrakova/2026-12-16-15564"
+    },
+    {
+      "title": "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
+      "short": "MYu Shlotterbekni sotib olmoqchi",
+      "body": "\"Manchester Yunayted\" yanvardagi transfer oynasida Dortmundning \"Borussiya\" klubi markaziy himoyachisi Niko Shlotterbekni sotib olish imkoniyatini ko‘rib chiqmoqda.\n\nMankunianliklar himoyachilarning ko‘plab jarohatlari sabab yuzaga kelgan mudofaa muammolarini hal qilish uchun tarkibni kuchaytirmoqchi. Germaniyalik futbolchining o‘zi \"Old Trafford\"ga o‘tishga qiziqishi mumkin, ammo nemis klubi 60 million funt sterling talab qilmoqda.\n\nShu bilan birga, \"Manchester Yunayted\" boshqa nishonlarga o‘tishi ham mumkin. Avvalroq Maurisio Pochettino Premyer-ligada o‘ynash tajribasiga ega futbolchilarga afzallik berayotgani haqida xabar berilgandi.",
+      "image": "https://britball.net/_nw/155/34425735.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_mozhet_podpisat_zashhitnika_sbornoj_germanii_za_60_mln_funtov/2026-12-16-15565"
+    },
+    {
+      "title": "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»",
+      "short": "Runi MYu o'yinchilarini tanqid qildi",
+      "body": "\"Manchester Yunayted\" sobiq hujumchisi Ueyn Runi jamoa futbolchilari maydonda xato qilishdan qo‘rqishadi deb hisoblaydi. Uning fikricha, o‘yinchilar diqqat markazida bo‘lishdan qochishga urinishmoqda.\n\nRunining ta'kidlashicha, \"MYu\" futbolchisi xato qilganda, boshqa hamma unga qarayotgani seziladi. Shuning uchun o‘yinchilar shunchaki maydonda bo‘lishdan qo‘rqishadi va hatto kichik jarohat olganda ham maydonni tark etishni ma'qul ko‘rishadi.\n\n\"Maydonda bo‘lmaganingda, go‘yo «eng yaxshi» futbolchiga aylanasan — chunki endi diqqat markazida emassan\", — dedi Runi Stick to United podkastida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/314/8/share/d33fe5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117473148-runi-ob-myu-igroki-boyatsya-naxoditsya-na-pole-kak-tolko-oni-oshibayut.html"
+    }
+  ],
+  "gemini_next": 1797450675.2551572,
   "recent_originals": [
-    "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»",
-    "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»",
-    "24 удара и очередное поражение: «Манчестер Юнайтед» уступил «Кристал Пэлас»",
-    "«Ливерпуль» провёл переговоры с агентом Льюиса Холла: трансфер может обойтись дороже 80 млн фунтов",
-    "«Барселона» и «Атлетико» следят за ситуацией Алексиса Мак Аллистера в «Ливерпуле»",
-    "19 результативных действий в 21 матче: «Тоттенхэм» нацелился на Антонио Нусу",
-    "Дин Хендерсон после победы над «Манчестер Юнайтед»: «У нас лучший нападающий всех времён»",
     "Жозе Моуринью привёл в пример игрока «Арсенала», объясняя нежелание отпускать Тьяго Питарча",
     "Брайан Мбемо раскритиковал менталитет игроков «Манчестер Юнайтед»",
     "Вероятность вылета «Манчестер Юнайтед» из Премьер-лиги достигла рекордного уровня",
@@ -1051,219 +1069,16 @@
     "Матеус Кунья предстанет перед судом перед матчем «Манчестер Юнайтед» с «Арсеналом»",
     "«Комо» рассматривает аренду Эммануэля Эмеги у «Челси»",
     "Болельщики «Манчестер Юнайтед» усиливают протест против семьи Глейзеров",
-    "Депутат Воробьев: «Не спешите с выводами о деградации российского футбола. Трагедии я не вижу. Матчи лидеров РПЛ зачастую превосходят по накалу игры лидеров из топ-5 лиг»"
+    "Депутат Воробьев: «Не спешите с выводами о деградации российского футбола. Трагедии я не вижу. Матчи лидеров РПЛ зачастую превосходят по накалу игры лидеров из топ-5 лиг»",
+    "«Бавария» рассчитывает бесплатно подписать Кая Хаверца в 2028 году",
+    "«Продайте клуб»: фанаты «Манчестер Юнайтед» добрались до бизнеса дочери Глейзера",
+    "«Ливерпуль» заинтересовался футболистом, которого хотел подписать «Челси»",
+    "До 80 млн евро за российского полузащитника: английские гранды готовы побороться за Батракова",
+    "«Манчестер Юнайтед» может подписать защитника сборной Германии за 60 млн фунтов",
+    "Батраков — потенциальный лидер «Арсенала»: почему россиянин мог бы впечатлить Арсена Венгера",
+    "Руни об «МЮ»: «Игроки боятся находиться на поле – как только они ошибаются, на них смотрят все. Когда не играешь, становишься лучше вроде как»"
   ],
   "daily": {
-    "2026-12-15": [
-      {
-        "short": "Peres Xolandni olib, Vinisiusni sotmoqchi",
-        "link": "https://t.me/premliga_uz/809"
-      },
-      {
-        "short": "MYu Osimxenni olishi kerakmi yoki yo'q?",
-        "link": "https://t.me/premliga_uz/810"
-      },
-      {
-        "short": "Bavariya Xavertsni sotib olishi mumkin",
-        "link": "https://t.me/premliga_uz/811"
-      },
-      {
-        "short": "Inter Stounzni sotmoqchi",
-        "link": "https://t.me/premliga_uz/812"
-      },
-      {
-        "short": "Pochettino MYu mashg'ulotlari haqida gapirdi",
-        "link": "https://t.me/premliga_uz/813"
-      },
-      {
-        "short": "Nevill «Siti»dagi vaziyat futbolchilarga ta'sirida",
-        "link": "https://t.me/premliga_uz/814"
-      },
-      {
-        "short": "Merson «MYu»ni tekinga saqlab qolmoqchi",
-        "link": "https://t.me/premliga_uz/815"
-      },
-      {
-        "short": "Jerrard «MYu»ning ligadan chiqib ketishini bashorat…",
-        "link": "https://t.me/premliga_uz/816"
-      },
-      {
-        "short": "Jerrard Slotning «Liverpul» haqidagi gaplariga javob…",
-        "link": "https://t.me/premliga_uz/817"
-      },
-      {
-        "short": "Evra «Siti»ning 2012 yilgi chempionligini tunash deb…",
-        "link": "https://t.me/premliga_uz/818"
-      },
-      {
-        "short": "«Tottenxem» «Xall»ga mag'lub bo'ldi",
-        "link": "https://t.me/premliga_uz/819"
-      },
-      {
-        "short": "«Aston Villa» «Chelsi» oldidan ikki futbolchisini…",
-        "link": "https://t.me/premliga_uz/820"
-      },
-      {
-        "short": "«MYu» Martinesni yanvarda sotishi mumkin",
-        "link": "https://t.me/premliga_uz/821"
-      },
-      {
-        "short": "Brunu Fernandeshning statistikasi bahslarga sabab…",
-        "link": "https://t.me/premliga_uz/822"
-      },
-      {
-        "short": "«Man Siti»ning ikki rahbari ketishi mumkin",
-        "link": "https://t.me/premliga_uz/823"
-      },
-      {
-        "short": "Berta «Arsenal»ning maqsadlari haqida gapirdi",
-        "link": "https://t.me/premliga_uz/824"
-      },
-      {
-        "short": "«MYu» Pochettino bilan transferlarni muhokama qiladi",
-        "link": "https://t.me/premliga_uz/825"
-      },
-      {
-        "short": "«Liverpul» Ngumoxaga yangi shartnoma tayyorlamoqda",
-        "link": "https://t.me/premliga_uz/826"
-      },
-      {
-        "short": "Jerrard «Liverpul» hujumidagi muammoni aytdi",
-        "link": "https://t.me/premliga_uz/827"
-      },
-      {
-        "short": "«Chelsi» va «Arsenal» Nusa uchun kurashadi",
-        "link": "https://t.me/premliga_uz/828"
-      },
-      {
-        "short": "MYu himoyasi top-5 ligalarda eng yomoni bo'ldi",
-        "link": "https://t.me/premliga_uz/829"
-      },
-      {
-        "short": "Mareska «Man Siti»dagi 4 oyini sarhisob qildi",
-        "link": "https://t.me/premliga_uz/830"
-      },
-      {
-        "short": "Kertis Djons «Inter»ga o‘tishi haqida",
-        "link": "https://t.me/premliga_uz/831"
-      },
-      {
-        "short": "«Napoli» Zirkzee bo‘yicha muzokara boshladi",
-        "link": "https://t.me/premliga_uz/832"
-      },
-      {
-        "short": "Mourinyu Endrikning MYuga o‘tishini blokladi",
-        "link": "https://t.me/premliga_uz/833"
-      },
-      {
-        "short": "Transfer daydzhesti: Foden, Nusa va MYu",
-        "link": "https://t.me/premliga_uz/834"
-      },
-      {
-        "short": "Kanchelskis Gleyzerlarni keskin tanqid qildi",
-        "link": "https://t.me/premliga_uz/835"
-      },
-      {
-        "short": "Xall futbolchilari O‘Harani hazil qilishdi",
-        "link": "https://t.me/premliga_uz/836"
-      },
-      {
-        "short": "Xall Siti debyutantlar rekordini o'rnatdi",
-        "link": "https://t.me/premliga_uz/838"
-      },
-      {
-        "short": "Arsenal va boshqalar Vitaoga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/839"
-      },
-      {
-        "short": "Karrager Maguayrning odatini tanqid qildi",
-        "link": "https://t.me/premliga_uz/840"
-      },
-      {
-        "short": "Di Kanio Matetani Milanga tavsiya qildi",
-        "link": "https://t.me/premliga_uz/841"
-      },
-      {
-        "short": "Makberni jarohat olib safdan chiqdi",
-        "link": "https://t.me/premliga_uz/842"
-      },
-      {
-        "short": "Fernandesh nima uchun MYudan ketmasligi aytildi",
-        "link": "https://t.me/premliga_uz/843"
-      },
-      {
-        "short": "Errera Realni eng buyuk klub deb atadi",
-        "link": "https://t.me/premliga_uz/844"
-      },
-      {
-        "short": "Chelsi Portu o'yinlariga skautlar yubordi",
-        "link": "https://t.me/premliga_uz/845"
-      },
-      {
-        "short": "Skoulz MYu transfer siyosatini tanqid qildi",
-        "link": "https://t.me/premliga_uz/846"
-      },
-      {
-        "short": "Chelsi bosniyalik iqtidorga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/847"
-      },
-      {
-        "short": "Dinining maqtovi muxlislarga yoqmadi",
-        "link": "https://t.me/premliga_uz/848"
-      },
-      {
-        "short": "APLdagi joriy mavsum statistik anomaliyalari",
-        "link": "https://t.me/premliga_uz/849"
-      },
-      {
-        "short": "Drogbaning Palmer va Rodjers nishonlashiga munosabati",
-        "link": "https://t.me/premliga_uz/851"
-      },
-      {
-        "short": "Aleks Skottning hayratlanarli statistik paradoksi",
-        "link": "https://t.me/premliga_uz/852"
-      },
-      {
-        "short": "Evra: Hozirgi MYu butsalarimizni ham tozalolmasdi",
-        "link": "https://t.me/premliga_uz/853"
-      },
-      {
-        "short": "Runi Maguayr, Shou, Brunu va Reshfordni tanqid qildi",
-        "link": "https://t.me/premliga_uz/854"
-      },
-      {
-        "short": "Evra Retkliffning gaplariga munosabat bildirdi",
-        "link": "https://t.me/premliga_uz/855"
-      },
-      {
-        "short": "Denni Mills Man Siti ishi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/856"
-      },
-      {
-        "short": "MYu yanvarda uch futbolchini nishonga olgan",
-        "link": "https://t.me/premliga_uz/857"
-      },
-      {
-        "short": "Uch APL klubi Kike Salasga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/858"
-      },
-      {
-        "short": "Evra Man Siti muvaffaqiyati haqida gapirdi",
-        "link": "https://t.me/premliga_uz/859"
-      },
-      {
-        "short": "Runi MYu natijalaridan shokka tushdi",
-        "link": "https://t.me/premliga_uz/860"
-      },
-      {
-        "short": "Iraola Liverpulning omadsiz seriyasi haqida",
-        "link": "https://t.me/premliga_uz/861"
-      },
-      {
-        "short": "Iraola futbolchilar tatili haqida gapirdi",
-        "link": "https://t.me/premliga_uz/862"
-      }
-    ],
     "2026-12-16": [
       {
         "short": "Selin Dept Ronalduning vataniga bordi",
@@ -1461,8 +1276,13 @@
         "short": "Vorobyov Rossiya futboli tanazzuli haqida",
         "link": "https://t.me/premliga_uz/917"
       }
+    ],
+    "2026-12-17": [
+      {
+        "short": "Bavariya Xavertsni tekinga olmoqchi",
+        "link": "https://t.me/premliga_uz/922"
+      }
     ]
   },
-  "digest_sent": "2026-12-16",
-  "last_error": "2026-12-16 18:54 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-16"
 }
