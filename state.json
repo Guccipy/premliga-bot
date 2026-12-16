@@ -899,16 +899,7 @@
     "⚡️ Yana 12 nafar ayol «Vest Xem» ham egasi Sallivanni jinsiy zo‘ravonlikda aybladi. Biznesmen ularning bayonotlarini «butunlay yolg‘on» deb atadi",
     "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»",
-      "short": "Runi «MYu» futbolchilarini tanqid qildi",
-      "body": "«Manchester Yunayted»ning sobiq hujumchisi Ueyn Runi Stick to United podkastida jamoaning hozirgi futbolchilarini keskin tanqid qildi.\n\nUning so‘zlariga ko‘ra, futbolchilar klub uchun hech narsa qilmagan va uzoq vaqtdan beri yaxshi o‘yin ko‘rsatmayapti. Runi klub transfer siyosatida yetarlicha mahoratga ega bo‘lmagan va xarakteri to‘liq o‘rganilmagan futbolchilarni sotib olganini aytdi. U ko‘plab o‘yinchilar faqat o‘zini o‘ylayotgani va klubga nisbatan hurmatsizlik qilayotganini bildirdi.\n\nRuni bu o‘yinchilarni himoya qilishdan charchaganini va ularning harakatlarini kuzatish joniga tekkanini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/250/9/share/782e1b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117472509-runi-ob-myu-udivitelno-chto-u-etix-igrokov-takaya-vlast-oni-nichego-ne.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797426462.4263792,
   "recent_originals": [
     "Адриен Трюффер вошёл в число трансферных целей «Тоттенхэма»",
@@ -1413,6 +1404,10 @@
       {
         "short": "Sallivanga yangi ayblovlar qo‘yildi",
         "link": "https://t.me/premliga_uz/902"
+      },
+      {
+        "short": "Runi «MYu» futbolchilarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/903"
       }
     ]
   },
