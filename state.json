@@ -1463,6 +1463,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-15",
+  "digest_sent": "2026-12-16",
   "last_error": "2026-12-16 18:54 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
