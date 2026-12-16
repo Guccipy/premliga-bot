@@ -899,16 +899,7 @@
     "🗣 Runi «MYu» haqida: «Barcha kuchni Keynni sotib olishga qaratish kerak edi, ular esa Sanchoni olishdi. Garri va Rays bilan klub hatto pul tejagan bo‘lardi»",
     "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi",
-      "short": "«Liverpul» Lamin Kamaraga taklif tayyorlamoqda",
-      "body": "«Liverpul» «Monako» yarimhimoyachisi Lamin Kamara xizmatlariga qiziqish bildirmoqda. Sky Sports xabariga ko‘ra, mersisaydliklar yanvar oyida senegallik futbolchini sotib olish bo‘yicha taklif yuborish imkoniyatini ko‘rib chiqmoqda.\n\n«Monako» futbolchini yozgacha saqlab qolmoqchi, biroq jozibador taklif tushsa, uni qishdayoq qo‘yib yuborishi mumkin. Transferni amalga oshirishdan oldin «Liverpul» tarkibdagi ba'zi o‘yinchilarni sotishi talab etiladi.\n\nYozgi transfer oynasi yopilishidan oldin Kamara 55 million yevro evaziga «Chelsi»ga o‘tishga juda yaqin kelgandi, biroq bitim amalga oshmay qolgan. Hozirda londonliklar yangi taklif berishni rejalashtirmayapti.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/289/8/share/9e4430_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117472898-liverpul-mozhet-sdelat-predlozhenie-po-kamara-iz-monako-zimoj-letom-so.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797437383.39858,
   "recent_originals": [
     "«Борнмут» намерен удержать Джеймса Хилла на фоне интереса трёх клубов АПЛ",
@@ -1437,6 +1428,10 @@
       {
         "short": "Runi «MYu»ning transfer siyosatini tanqid qildi",
         "link": "https://t.me/premliga_uz/909"
+      },
+      {
+        "short": "«Liverpul» Lamin Kamaraga taklif tayyorlamoqda",
+        "link": "https://t.me/premliga_uz/910"
       }
     ]
   },
