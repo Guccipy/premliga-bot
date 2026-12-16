@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
-      "short": "De Vinterga Liverpul va Tottenxem da'vogar",
-      "body": "«Liverpul» va «Tottenxem» «Milan» markaziy himoyachisi Koni De Vinterni sotib olishga qiziqmoqda. Biroq Italiya klubi mavsum o‘rtasida o‘z yetakchilaridan birini qo‘yib yubormoqchi emas, ehtimoliy transfer summasi esa kamida 40 million yevroga baholanmoqda.\n\n24 yoshli belgiyalik futbolchi «Milan»ga 2025 yil yozida «Djenoa»dan o‘tgandi. U asta-sekin asosiy tarkibdan joy oldi va APL klublari e'tiborini tortdi. U joriy mavsum A Seriyada 15 ta o‘yinda maydonga tushdi.\n\nJurnalist Karlo Pellegattining ta'kidlashicha, Jerri Kardinale boshchiligidagi «Milan» yanvarda tarkibni qayta qurishni emas, kuchaytirishni xohlaydi.",
-      "image": "https://britball.net/_nw/155/76397111.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_i_tottenkhehm_pretendujut_na_lidera_oborony_milana_stoimostju_40_mln/2026-12-16-15530"
-    },
-    {
       "title": "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin",
       "short": "«Liverpul» Uillokni tekinga olmoqchi",
       "body": "«Nyukasl» yarimhimoyachisi Jo Uillok kutilmaganda «Liverpul»ni kuchaytirishi mumkin bo‘lgan nomzodga aylandi. Mersisaydliklar 27 yoshli «Arsenal» sobiq futbolchisini kelasi yozda erkin agent sifatida o‘z safiga qo‘shib olish imkoniyatini o‘rganmoqda.\n\nDaily Mail xabariga ko‘ra, «Liverpul» vakillari angliyalik futbolchining ehtimoliy transferi bo‘yicha dastlabki muzokaralarni o‘tkazgan. Uning «Nyukasl» bilan amaldagi shartnomasi mavsum oxirida tugaydi.\n\nAndoni Iraola jamoasi yarimhimoyani kuchaytirishdan manfaatdor, biroq jurnalist Ben Jeykobs mersisaydliklar yanvarda o‘yinchini sotib olishni rejalashtirmayotganini ta'kidlamoqda.",
@@ -1381,6 +1373,10 @@
       {
         "short": "Frank Liga kubogi formatini tanqid qildi",
         "link": "https://t.me/premliga_uz/891"
+      },
+      {
+        "short": "De Vinterga Liverpul va Tottenxem da'vogar",
+        "link": "https://t.me/premliga_uz/892"
       }
     ]
   },
