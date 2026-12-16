@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15210,
-      15211,
-      15212,
       15213,
       15214,
       15215,
@@ -300,7 +297,10 @@
       15508,
       15509,
       15510,
-      15511
+      15511,
+      15514,
+      15516,
+      15517
     ],
     "sportsru": [
       1117460868,
@@ -900,7 +900,7 @@
     "🏆 «Manchester Siti» javobsiz beshta gol urib, Liga kubogi yarimfinaliga chiqdi"
   ],
   "queue": [],
-  "gemini_next": 1797405987.1066766,
+  "gemini_next": 1797407259.7035735,
   "recent_originals": [
     "Эдвин ван дер Сар возобновил тренировки в 56 лет ради прощального матча Карлоса Тевеса",
     "Арне Слот признал продажу Луиса Диаса одной из ошибок «Ливерпуля»",
@@ -1331,5 +1331,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-15"
+  "digest_sent": "2026-12-15",
+  "last_error": "2026-12-16 07:37 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
