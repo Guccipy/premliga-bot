@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
-      "short": "«Komo» Emegani ijaraga olmoqchi",
-      "body": "Italiyaning «Komo» klubi yanvar oyida «Chelsi» hujumchisi Emmanuel Emegani ijaraga olish imkoniyatini o‘rganmoqda. Bosh murabbiy Sesk Fabregas bir necha oyga safdan chiqqan Moyze Kinning jarohatidan so‘ng hujum chizig‘ini kuchaytirmoqchi.\n\n23 yoshli gollandiyalik forvard «Chelsi»da doimiy asosiy tarkib o‘rniga ega emas. U Premyer-liganing dastlabki oltita o‘yinida 4 ta gol urgan bo‘lsa-da, faqat uch bor asosiy tarkibda maydonga tushdi.\n\n«Komo» va «Chelsi» o‘rtasida yaxshi aloqalar mavjud. Qolaversa, londonliklar «Komo» a'zolari Martin Baturina va Xakobo Ramonga qiziqish bildirmoqda.",
-      "image": "https://britball.net/_nw/155/25451960.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/komo_rassmatrivaet_arendu_ehmmanuehlja_ehmegi_u_chelsi/2026-12-16-15553"
-    },
-    {
       "title": "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
       "short": "«MYu» muxlislari Gleyzerlarga qarshi",
       "body": "«Manchester Yunayted» ishqibozlarining klub rahbariyatidan noroziligi ortib bormoqda. Yangi PBL United muxlislar harakati amaldagi xo‘jayinlar va tijorat hamkorlariga qarshi kampaniya boshladi.\n\nHarakat Gleyzerlar oilasi 2005 yildan beri yig‘ib qo‘ygan majburiyatlar bo‘yicha foiz to‘lovlarini kuzatishni rejalashtirgan. Ma'lumotlarga ko‘ra, ushbu summa 864 million funt sterlingga yetgan.\n\nAktivistlar muxlislarni klubning rasmiy liboslar ishlab chiqaruvchisi Adidas brendiga boykot e'lon qilishga chaqirmoqda. Avvalroq norozilik namoyishlari sabab «Koventri Siti»ga qarshi o‘yin 95 minutga kechikkan edi.",
@@ -1465,6 +1457,10 @@
       {
         "short": "Kunya o‘yin oldidan sudga chaqirildi",
         "link": "https://t.me/premliga_uz/914"
+      },
+      {
+        "short": "«Komo» Emegani ijaraga olmoqchi",
+        "link": "https://t.me/premliga_uz/915"
       }
     ]
   },
