@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
-      "short": "Frank Liga kubogi formatini tanqid qildi",
-      "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank Angliya Liga kubogi tashkilotchilarini yarimfinaldagi ikki o‘yinlik tizimdan voz kechishga chaqirdi. Daniyalik mutaxassis amaldagi format futbolchilarning zo‘riqishini hisobga olmaydi deb hisoblaydi.\n\n«Kristal Pelas» 25 kun ichida 8 ta o‘yin o‘tkazdi. Yanvarda jamoani APLda beshta, Yevropa ligasida ikkita va Angliya kubogida bitta o‘yin kutmoqda. Liga kubogi yarimfinaliga chiqish esa yanvar va fevral oylariga yana ikkita bahsni qo‘shadi.\n\nFrank yarimfinal o‘yinlari nega ikkita bo‘lishini tushunmasligini aytdi. «Sanderlend»ga mag‘lub bo‘lish jamoani qo‘shimcha zo‘riqishdan qutqarsa-da, murabbiy futbolchilar g‘alaba uchun maydonga tushishini ta'kidladi.",
-      "image": "https://britball.net/_nw/155/22649643.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehto_uzhasno_tomas_frank_potreboval_izmenit_format_kubka_anglijskoj_ligi/2026-12-16-15529"
-    },
-    {
       "title": "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
       "short": "De Vinterga Liverpul va Tottenxem da'vogar",
       "body": "«Liverpul» va «Tottenxem» «Milan» markaziy himoyachisi Koni De Vinterni sotib olishga qiziqmoqda. Biroq Italiya klubi mavsum o‘rtasida o‘z yetakchilaridan birini qo‘yib yubormoqchi emas, ehtimoliy transfer summasi esa kamida 40 million yevroga baholanmoqda.\n\n24 yoshli belgiyalik futbolchi «Milan»ga 2025 yil yozida «Djenoa»dan o‘tgandi. U asta-sekin asosiy tarkibdan joy oldi va APL klublari e'tiborini tortdi. U joriy mavsum A Seriyada 15 ta o‘yinda maydonga tushdi.\n\nJurnalist Karlo Pellegattining ta'kidlashicha, Jerri Kardinale boshchiligidagi «Milan» yanvarda tarkibni qayta qurishni emas, kuchaytirishni xohlaydi.",
@@ -1385,6 +1377,10 @@
       {
         "short": "Yang MYuga Brununi sotishni taklif qildi",
         "link": "https://t.me/premliga_uz/890"
+      },
+      {
+        "short": "Frank Liga kubogi formatini tanqid qildi",
+        "link": "https://t.me/premliga_uz/891"
       }
     ]
   },
