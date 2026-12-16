@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💸 Rossiyalik yarimhimoyachi uchun 80 mln yevrogacha: Angliya grandlari Batrakov uchun kurashishga tayyor",
-      "short": "APL grandlari Batrakov uchun kurashadi",
-      "body": "Aleksey Batrakov Yevropa transfer bozorida eng talabgir yosh futbolchilardan biriga aylanmoqda. Rossiyalik yarimhimoyachining \"Galatasaroy\" safidagi muvaffaqiyatli o‘yinlari APLning yetakchi klublari e'tiborini tortdi.\n\n\"Chelsi\", \"Manchester Yunayted\" va \"Arsenal\" ikki oydan beri 21 yoshli futbolchining o‘yinlarini diqqat bilan kuzatib bormoqda. Turkiyaga 2026 yil yozida 25 mln yevroga o‘tgan futbolchining shartnomasida tovon puli 55 mln yevroni tashkil etadi.\n\nVaziyatga ko‘ra, potentsial transfer narxi 55–70 mln yevroga tushishi mumkin. Agar bir nechta APL vakillari kurashga qo‘shilsa, bitim summasi 75–80 mln yevroga yetishi ehtimoldan xoli emas. Qishda futbolchini sotib olishga eng asosiy nomzod sifatida \"Chelsi\" ko‘rilmoqda.",
-      "image": "https://britball.net/_nw/155/92259504.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/do_80_mln_evro_za_rossijskogo_poluzashhitnika_anglijskie_grandy_gotovy_poborotsja_za_batrakova/2026-12-16-15564"
-    },
-    {
       "title": "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
       "short": "MYu Shlotterbekni sotib olmoqchi",
       "body": "\"Manchester Yunayted\" yanvardagi transfer oynasida Dortmundning \"Borussiya\" klubi markaziy himoyachisi Niko Shlotterbekni sotib olish imkoniyatini ko‘rib chiqmoqda.\n\nMankunianliklar himoyachilarning ko‘plab jarohatlari sabab yuzaga kelgan mudofaa muammolarini hal qilish uchun tarkibni kuchaytirmoqchi. Germaniyalik futbolchining o‘zi \"Old Trafford\"ga o‘tishga qiziqishi mumkin, ammo nemis klubi 60 million funt sterling talab qilmoqda.\n\nShu bilan birga, \"Manchester Yunayted\" boshqa nishonlarga o‘tishi ham mumkin. Avvalroq Maurisio Pochettino Premyer-ligada o‘ynash tajribasiga ega futbolchilarga afzallik berayotgani haqida xabar berilgandi.",
@@ -1281,6 +1273,10 @@
       {
         "short": "Bavariya Xavertsni tekinga olmoqchi",
         "link": "https://t.me/premliga_uz/922"
+      },
+      {
+        "short": "APL grandlari Batrakov uchun kurashadi",
+        "link": "https://t.me/premliga_uz/924"
       }
     ]
   },
