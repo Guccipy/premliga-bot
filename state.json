@@ -1,15 +1,6 @@
 {
   "seen": {
     "britball": [
-      15213,
-      15214,
-      15215,
-      15216,
-      15217,
-      15204,
-      15218,
-      15219,
-      15220,
       15221,
       15222,
       15223,
@@ -300,7 +291,16 @@
       15511,
       15514,
       15516,
-      15517
+      15517,
+      15512,
+      15518,
+      15519,
+      15520,
+      15521,
+      15522,
+      15523,
+      15524,
+      15525
     ],
     "sportsru": [
       1117460868,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚗 Xenderson o‘tgan mavsumda APL o‘yiniga ketayotib tezlikni oshirgani uchun 440 funt jarimaga tortildi",
-    "👀 Unai Emeri «Tottenxem» asosiy tarkibidagi o‘rnini yo‘qotgan Konor Gallaxerni o‘ziga og‘dirib olmoqchi",
-    "🗣 Bizning davrimizda bunday bo‘lmasdi: Rey Parlor Kay Xavertsning qaroridan hayratda",
-    "📉 Faqat to‘rtta klub ligada jon saqlab qolgan: «Manchester Yunayted» ayanchli tarixni takrorlash xavfi ostida",
-    "👀 Brunu Fernandeshning Joshua Zirkzee xatosiga reaksiyasi «MYu» tarkibni tozalashni kimdan boshlashi kerakligini ko‘rsatdi",
     "🗣 Dominik Kelvert-Lyuin «Liverpul»ni ochkosiz qoldirishi mumkin edi: ekspertlar boy berilgan vaziyatni baholashdi",
     "❌ Ueyn Runi «Nottingem Forest»ning bahsli golidan so‘ng VAR qaroriga qo‘shilmadi",
     "💡 «Milan» Omari Xatchinson transfer narxini tushirish yo‘lini o‘ylab topdi",
@@ -897,19 +892,49 @@
     "🗣 Patris Evra: ««MYu»ning chiqib ketishini xohlayman — balki egalari klubni sotib yuborar. Shunda hammasini toza sahifadan boshlaymiz»",
     "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
     "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»",
-    "🏆 «Manchester Siti» javobsiz beshta gol urib, Liga kubogi yarimfinaliga chiqdi"
+    "🏆 «Manchester Siti» javobsiz beshta gol urib, Liga kubogi yarimfinaliga chiqdi",
+    "🗣 Emmanuel Peti: «Men «Manchester Yunayted»ning ba'zi futbolchilari bilan kiyinish xonasida urishgan bo‘lardim»",
+    "⚖️ Xovard Uebb «Manchester Siti» «Arsenal»ga qarshi o‘yinda halol penaltidan mahrum bo‘lganini tan oldi",
+    "🏆 Riko Lyuis «Manchester Siti»ga Liga kubogi sovrinini himoya qilishga yordam bermoqchi",
+    "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
+    "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi"
   ],
-  "queue": [],
-  "gemini_next": 1797408171.8983061,
+  "queue": [
+    {
+      "title": "⚖️ Xovard Uebb «Manchester Siti» «Arsenal»ga qarshi o‘yinda halol penaltidan mahrum bo‘lganini tan oldi",
+      "short": "Uebb Man Siti penaltisiz qolganini tan oldi",
+      "body": "Angliya hakamlar korpusi rahbari Xovard Uebb o‘tgan oyda «Emireyts»da o‘tkazilgan «Arsenal»ga qarshi o‘yin oxirida «Manchester Siti» foydasiga penalti belgilanishi kerak bo‘lganini tan oldi. Yoshko Gvardiolning bosh bilan yo‘llagan zarbasidan so‘ng to‘p Viktor Dyoekereshning qo‘liga teqqan edi.\n\nAPLning mustaqil komissiyasi bosh hakam Jon Bruksning xatosini bir ovozdan tasdiqladi va VAR hakami Darren Inglend bosh hakamga epizodni qayta ko‘rishni tavsiya qilishi kerak bo‘lgan degan xulosaga keldi. Uebb VAR bilan ishlash qiyinligini, ammo bu vaziyatda noto‘g‘ri baho berilganini ta'kidladi.",
+      "image": "https://britball.net/_nw/155/85915983.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khovard_uehbb_priznal_chto_manchester_siti_lishilsja_zasluzhennogo_penalti_v_matche_s_arsenalom/2026-12-16-15520"
+    },
+    {
+      "title": "🏆 Riko Lyuis «Manchester Siti»ga Liga kubogi sovrinini himoya qilishga yordam bermoqchi",
+      "short": "Riko Lyuis Liga kubogi haqida gapirdi",
+      "body": "«Manchester Siti» himoyachisi Riko Lyuis Liga kubogi chorakfinalida «Bredford» ustidan qozonilgan yirik g‘alabadan (5:0) so‘ng jamoa ushbu sovrinni yana qo‘lga kiritmoqchi ekanligini ma'lum qildi. U uchrashuvda ikkinchi gol muallifiga aylangan edi.\n\nLyuis maydonga qaytganidan va Rayan Sherki kabi futbolchilar bilan birga o‘ynayotganidan xursandligini bildirdi. U o‘tgan mavsumda ham ushbu kubokni yutishganini eslatib, jamoaning maqsadi barcha musobaqalarda imkon qadar uzoqroq borish ekanligini ta'kidladi.",
+      "image": "https://britball.net/_nw/155/14828641.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/riko_ljuis_nameren_pomoch_manchester_siti_zashhitit_titul_obladatelja_kubka_ligi/2026-12-16-15521"
+    },
+    {
+      "title": "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
+      "short": "Sherki Bredford bilan o‘yindan so‘ng",
+      "body": "«Manchester Siti» yarimhimoyachisi Rayan Sherki Liga kubogi chorakfinalida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Fransiyalik futbolchi bitta gol urib, uchta golli uzatmani amalga oshirdi va o‘yinning eng yaxshi futbolchisi deb topildi.\n\nSherki futbol u uchun shunchaki imkoniyat emas, balki butun hayoti ekanligini va jamoadoshlari uchun borini berishga harakat qilishini aytdi. U har bir uchrashuvda g‘alaba qozonish muhimligini va endi diqqatni keyingi o‘yinga qaratishlarini ta'kidladi.",
+      "image": "https://britball.net/_nw/155/98740904.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/rajan_sherki_podelilsja_ehmocijami_posle_razgromnoj_pobedy_manchester_siti_nad_brehdfordom/2026-12-16-15522"
+    },
+    {
+      "title": "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi",
+      "short": "Kyeza yanvarda Liverpuldan ketmoqchi",
+      "body": "«Liverpul» vingeri Federiko Kyeza yanvardagi transfer oynasida Angliya klubini tark etish niyatida. Italiyalik jurnalist Nikolò Skira xabariga ko‘ra, futbolchi A Seriyaga qaytishni xohlamoqda.\n\nKyeza ingliz futbolida yo‘qotgan yetakchilik mavqeini Italiya chempionatida qayta tiklashga umid qilmoqda. Agar u ketadigan bo‘lsa, «Liverpul» ushbu qishda hujum chizig‘ida joy bo‘shatadi.",
+      "image": "https://britball.net/_nw/155/33855306.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/federiko_keza_nameren_pokinut_liverpul_uzhe_v_janvare/2026-12-16-15524"
+    }
+  ],
+  "gemini_next": 1797413040.477201,
   "recent_originals": [
-    "Эдвин ван дер Сар возобновил тренировки в 56 лет ради прощального матча Карлоса Тевеса",
-    "Арне Слот признал продажу Луиса Диаса одной из ошибок «Ливерпуля»",
-    "Семья Глейзеров готова продать «Манчестер Юнайтед», если Почеттино не исправит ситуацию",
-    "«Тоттенхэм» и «Манчестер Юнайтед» нацелились на двух защитников «Брюгге»",
-    "Слушания по апелляции «Ман Сити» начнутся завтра и продлятся до 24 декабря (Sky Sports News)",
-    "«Арсенал» выиграл впервые за 7 матчей и прервал самую длинную серию без побед при Артете",
-    "«Арсенал» лидирует в АПЛ после 15 туров. «Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8",
-    "Невилл о Палмере и Роджерсе против «Ман Сити»: «Достаточно сбавить обороты лишь на 1-2 процента, и это будет разрушительно. У них был удачный день, но теперь нужно прибавлять»",
     "Дубль и долгожданная победа: Мартин Эдегор о выходе «Арсенала» из кризиса",
     "«Челси» отправил скаута на матч «Комо», но трансфер Хакобо Рамона может осложнить «Реал»",
     "Маурисио Почеттино обозначил главное требование к январским трансферам «Манчестер Юнайтед»",
@@ -1051,7 +1076,15 @@
     "«Ман Сити» прервал 3-матчевую серию без побед. Было 2 ничьих и поражение от «Барсы»",
     "«Челси» и «МЮ» хотят подписать Куансу зимой. «Байер» не намерен продавать защитника (Sky Sport)",
     "Мареска после 5:0 с «Брэдфордом»: «Именно такого настроя нам не хватало от Шерки, как и от остальных. Профессионализм, серьезное отношение – вот что нам нужно»",
-    "«Манчестер Сити» забил пять безответных мячей и вышел в полуфинал Кубка лиги"
+    "«Манчестер Сити» забил пять безответных мячей и вышел в полуфинал Кубка лиги",
+    "Патрис Эвра обвинил КПР в намеренном поражении от «Манчестер Сити» в 2012 году",
+    "Эммануэль Пети: «Я бы, наверное, подрался с некоторыми игроками «Манчестер Юнайтед» в раздевалке»",
+    "Ховард Уэбб признал, что «Манчестер Сити» лишился заслуженного пенальти в матче с «Арсеналом»",
+    "Рико Льюис намерен помочь «Манчестер Сити» защитить титул обладателя Кубка лиги",
+    "Райан Шерки поделился эмоциями после разгромной победы «Манчестер Сити» над «Брэдфордом»",
+    "Энцо Мареска оценил профессионализм игроков «Манчестер Сити» после разгрома «Брэдфорда»",
+    "Федерико Кьеза намерен покинуть «Ливерпуль» уже в январе",
+    "Алехандро Бальде хочет перебраться в АПЛ на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1328,9 +1361,12 @@
       {
         "short": "«Manchester Siti» Liga kubogi yarimfinaliga chiqdi",
         "link": "https://t.me/premliga_uz/882"
+      },
+      {
+        "short": "Peti MYu futbolchilari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/883"
       }
     ]
   },
-  "digest_sent": "2026-12-15",
-  "last_error": "2026-12-16 07:52 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-15"
 }
