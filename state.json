@@ -1,18 +1,6 @@
 {
   "seen": {
     "britball": [
-      15239,
-      15240,
-      15241,
-      15242,
-      15243,
-      15244,
-      15245,
-      15246,
-      15247,
-      15249,
-      15250,
-      15251,
       15252,
       15253,
       15254,
@@ -300,7 +288,19 @@
       15540,
       15541,
       15542,
-      15544
+      15544,
+      15515,
+      15545,
+      15546,
+      15547,
+      15554,
+      15548,
+      15549,
+      15550,
+      15551,
+      15552,
+      15553,
+      15555
     ],
     "sportsru": [
       1117461035,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚪 «Manchester Siti»ning ikki rahbari yanvarda klubni tark etishi mumkin, biroq muxlislar jamoaga sodiq qolmoqda",
-    "🎯 Andrea Berta «Arsenal»ni ketma-ket ikkinchi chempionlik va Chempionlar ligasidagi g‘alabaga yetaklamoqchi",
-    "💼 «Manchester Yunayted» Pochettino bilan transfer yig‘ilishi o‘tkazadi: klub uch pozitsiyani kuchaytirmoqchi",
-    "📝 «Liverpul» Rio Ngumoxa uchun maoshi sezilarli darajada oshirilgan yangi shartnoma tayyorlamoqda",
-    "🗣 Jerrard «Lids» bilan durangdan so'ng «Liverpul» hujumidagi asosiy muammoni aytdi",
-    "⚔️ «Chelsi» va «Arsenal» 71 mln funtlik Antonio Nusa uchun «PSJ» bilan kurashadi",
     "📉 46 ta o‘tkazib yuborilgan gol: «Manchester Yunayted» himoyasi Yevropaning top-5 ligalari klublari orasida eng yomoni bo‘ldi",
     "🗣 Entso Mareska «Manchester Siti»dagi dastlabki to‘rt oylik faoliyati yakunlarini sarhisob qildi",
     "🇮🇹 Kertis Djons nima uchun «Inter» uchun «Liverpul» sardori bo‘lish orzusidan voz kechganini tushuntirdi",
@@ -897,18 +891,58 @@
     "⚖️ APL komissiyasi: Xuper «Chelsi» — «Liverpul» o‘yinida van Deykning Uelbekga ishlatgan foli uchun penalti belgilashi kerak edi",
     "🚫 Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas. SSKA «Palmeyras» hujumchisi uchun 26+6 mln yevro taklif qildi",
     "🗣 Runi «MYu» haqida: «Barcha kuchni Keynni sotib olishga qaratish kerak edi, ular esa Sanchoni olishdi. Garri va Rays bilan klub hatto pul tejagan bo‘lardi»",
-    "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi"
+    "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi",
+    "🏆 Kodi Gakpo Liga kubogi nima uchun «Liverpul»ning yangi davri boshlanishi bo‘lishi mumkinligini tushuntirdi",
+    "🎯 David Rayya Chempionlar ligasini «Arsenal»ning bosh maqsadi deb atadi",
+    "🤝 Zlatan Ibrahimovich va Tayson Fyuri Angliyaning «Morkamb» klubini sotib olishi mumkin",
+    "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
+    "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
+    "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797437383.39858,
+  "queue": [
+    {
+      "title": "🎯 David Rayya Chempionlar ligasini «Arsenal»ning bosh maqsadi deb atadi",
+      "short": "Rayya «Arsenal»ning bosh maqsadini aytdi",
+      "body": "«Arsenal» darvozaboni David Rayya «PSJ»dan Chempionlar ligasi finalidagi mag‘lubiyatdan keyingi kechinmalari bilan o‘rtoqlashdi va jamoaning kelajakdagi maqsadlarini aytdi. U bosh yevrokubokda g‘olib chiqishni o‘z kolleksiyasiga qo‘shishni xohlamoqda.\n\nShuningdek, Men in Blazers’ga bergan intervyusida u «Vest Xem»ning bekor qilingan goliga to‘xtalib, hakamlar qarorini qo‘llab-quvvatladi. Rayya uzoqlashayotganda raqib o‘yinchisi unga nisbatan fol ishlatganini va orqasidan turtganini ta'kidladi.\n\nIspaniyalik posbon o‘tgan mavsumdagi final mag‘lubiyatidan so‘ng deyarli uxlamaganini, ammo keyingi chempionlik paradi faoliyatidagi eng baxtli lahza bo‘lganini esladi. Endi u «Arsenal» bilan Chempionlar ligasini yutmoqchi.",
+      "image": "https://britball.net/_nw/155/95032104.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/david_rajja_nazval_ligu_chempionov_glavnoj_celju_arsenala/2026-12-16-15550"
+    },
+    {
+      "title": "🤝 Zlatan Ibrahimovich va Tayson Fyuri Angliyaning «Morkamb» klubini sotib olishi mumkin",
+      "short": "Ibrahimovich va Fyuri klub sotib olishi mumkin",
+      "body": "Shvetsiya terma jamoasining sobiq hujumchisi Zlatan Ibrahimovich va britaniyalik bokschi Tayson Fyuri Angliyaning «Morkamb» klubini birgalikda sotib olish borasida muzokara olib borgan. The Sun xabariga ko‘ra, ular yirik sport loyihasini amalga oshirishni rejalashtirmoqda.\n\nG‘oya nafaqat jamoani rivojlantirish va quyi ligadan yuqoriga ko‘tarilishni, balki Netflix uchun hujjatli serial suratga olishni ham o‘z ichiga oladi. Manbaga ko‘ra, ushbu fikr ikki yulduzning Varshavadagi uchrashuvida paydo bo‘lgan.\n\n«Morkamb» Angliyaning oltinchi divizioni hisoblangan Milliy liga Shimolda ishtirok etmoqda. Loyihaning maqsadi — jamoani bosqichma-bosqich Premyer-ligagacha olib chiqish. Hozircha bitim bo‘yicha rasmiy e'lon berilmagan.",
+      "image": "https://britball.net/_nw/155/89809802.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zlatan_ibragimovich_i_tajson_fjuri_mogut_priobresti_anglijskij_morkamb/2026-12-16-15551"
+    },
+    {
+      "title": "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
+      "short": "Kunya o‘yin oldidan sudga chaqirildi",
+      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya chorshanba, 16 dekabr kuni Boltonda bo‘lib o‘tadigan sud majlisida ishtirok etishi kerak. Ish tezlikni oshirish va haydovchi haqida ma'lumot berishdan bosh tortish bilan bog‘liq.\n\nIsh materiallariga ko‘ra, 27 yoshli braziliyalik futbolchi nomiga rasmiylashtirilgan Mercedes avtomobili soatiga 30 mil (48 km/soat) cheklov bo‘lgan hududda 37 mil (60 km/soat) tezlikda harakatlangan. Politsiya so‘rovlariga javob berilmagani sababli ikkita ayblov qo‘yilgan.\n\nSud jarayoni yakshanba kuni «Arsenal»ga qarshi kechadigan muhim o‘yin arafasida o‘tkazilmoqda. Kichik jarohati sabab «Kristal Pelas» bilan o‘yinni o‘tkazib yuborgan Kunyaning bo‘lajak bahsda maydonga tushishi so‘roq ostida qolmoqda.",
+      "image": "https://britball.net/_nw/155/33267688.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/mateus_kunja_predstanet_pered_sudom_pered_matchem_manchester_junajted_s_arsenalom/2026-12-16-15552"
+    },
+    {
+      "title": "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
+      "short": "«Komo» Emegani ijaraga olmoqchi",
+      "body": "Italiyaning «Komo» klubi yanvar oyida «Chelsi» hujumchisi Emmanuel Emegani ijaraga olish imkoniyatini o‘rganmoqda. Bosh murabbiy Sesk Fabregas bir necha oyga safdan chiqqan Moyze Kinning jarohatidan so‘ng hujum chizig‘ini kuchaytirmoqchi.\n\n23 yoshli gollandiyalik forvard «Chelsi»da doimiy asosiy tarkib o‘rniga ega emas. U Premyer-liganing dastlabki oltita o‘yinida 4 ta gol urgan bo‘lsa-da, faqat uch bor asosiy tarkibda maydonga tushdi.\n\n«Komo» va «Chelsi» o‘rtasida yaxshi aloqalar mavjud. Qolaversa, londonliklar «Komo» a'zolari Martin Baturina va Xakobo Ramonga qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/155/25451960.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/komo_rassmatrivaet_arendu_ehmmanuehlja_ehmegi_u_chelsi/2026-12-16-15553"
+    },
+    {
+      "title": "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
+      "short": "«MYu» muxlislari Gleyzerlarga qarshi",
+      "body": "«Manchester Yunayted» ishqibozlarining klub rahbariyatidan noroziligi ortib bormoqda. Yangi PBL United muxlislar harakati amaldagi xo‘jayinlar va tijorat hamkorlariga qarshi kampaniya boshladi.\n\nHarakat Gleyzerlar oilasi 2005 yildan beri yig‘ib qo‘ygan majburiyatlar bo‘yicha foiz to‘lovlarini kuzatishni rejalashtirgan. Ma'lumotlarga ko‘ra, ushbu summa 864 million funt sterlingga yetgan.\n\nAktivistlar muxlislarni klubning rasmiy liboslar ishlab chiqaruvchisi Adidas brendiga boykot e'lon qilishga chaqirmoqda. Avvalroq norozilik namoyishlari sabab «Koventri Siti»ga qarshi o‘yin 95 minutga kechikkan edi.",
+      "image": "https://britball.net/_nw/155/27492961.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bolelshhiki_manchester_junajted_usilivajut_protest_protiv_semi_glejzerov/2026-12-16-15555"
+    }
+  ],
+  "gemini_next": 1797442064.2669256,
   "recent_originals": [
-    "«Борнмут» намерен удержать Джеймса Хилла на фоне интереса трёх клубов АПЛ",
-    "«Ливерпуль» и «Арсенал» претендуют на восходящую звезду «Палмейраса»",
-    "Хет-трик экс-игрока «Челси» помог «Астон Вилле» уничтожить «Ковентри» со счётом 6:0",
-    "2:1 с «МЮ» – первая победа «Кристал Пэлас» в АПЛ за 5 матчей при Франке",
-    "Мбемо после 1:2 с «Пэлас»: «Мы очень разочарованы – слишком много ошибок, «МЮ» постоянно приходится догонять. Думаю, дело в настрое»",
-    "Магуайр 7 раз пробил по воротам в матче «МЮ» и «Кристал Пэлас» – больше всех. У Бруну в игре с «Ипсвичем» было 8 ударов",
-    "Почеттино после 1:2 с «Пэлас»: «МЮ» доминировал, но не хватило точности. Хевен не виноват – если мы создаем вдвое больше, но не забиваем, проблема в другом»",
     "У Почеттино 4 поражения в первых 5 матчах АПЛ во главе «МЮ» – повторение клубного антирекорда",
     "Почеттино об «МЮ» в зоне вылета: «Мы должны верить, сегодня не победили лишь потому, что не хватило реализации. Мы обсуждаем трансферный вопрос, в такой ситуации нужно искать усиление во всех линиях»",
     "«Оба манчестерских клуба вылетят. Один – за коррупцию, другой – за никчемность». Морган об «МЮ» и «Сити»",
@@ -1051,7 +1085,14 @@
     "Хупер должен был дать пенальти «Челси» в матче с «Ливерпулем» за фол ван Дейка на Уэлбеке, решила комиссия АПЛ",
     "Флако Лопес не хочет играть в Восточной Европе. ЦСКА предложил за форварда «Палмейраса» 26+6 млн евро (RTI Esporte)",
     "Руни об «МЮ»: «Стоило направить все силы на подписание Кейна, а они взяли Санчо. С Харри и Райсом клуб даже сэкономил бы деньги, получив большой доход»",
-    "«Ливерпуль» может сделать предложение по Камара из «Монако» зимой. Летом сорвался переход хавбека в «Челси»"
+    "«Ливерпуль» может сделать предложение по Камара из «Монако» зимой. Летом сорвался переход хавбека в «Челси»",
+    "Коди Гакпо объяснил, почему Кубок лиги может стать началом новой эпохи «Ливерпуля»",
+    "АПЛ признала ошибку VAR: «Челси» должен был получить пенальти в матче с «Ливерпулем»",
+    "Давид Райя назвал Лигу чемпионов главной целью «Арсенала»",
+    "Златан Ибрагимович и Тайсон Фьюри могут приобрести английский «Моркамб»",
+    "Матеус Кунья предстанет перед судом перед матчем «Манчестер Юнайтед» с «Арсеналом»",
+    "«Комо» рассматривает аренду Эммануэля Эмеги у «Челси»",
+    "Болельщики «Манчестер Юнайтед» усиливают протест против семьи Глейзеров"
   ],
   "daily": {
     "2026-12-15": [
@@ -1432,6 +1473,10 @@
       {
         "short": "«Liverpul» Lamin Kamaraga taklif tayyorlamoqda",
         "link": "https://t.me/premliga_uz/910"
+      },
+      {
+        "short": "Gakpo Liga kubogi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/911"
       }
     ]
   },
