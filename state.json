@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
-      "short": "Sherki Bredford bilan o‘yindan so‘ng",
-      "body": "«Manchester Siti» yarimhimoyachisi Rayan Sherki Liga kubogi chorakfinalida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Fransiyalik futbolchi bitta gol urib, uchta golli uzatmani amalga oshirdi va o‘yinning eng yaxshi futbolchisi deb topildi.\n\nSherki futbol u uchun shunchaki imkoniyat emas, balki butun hayoti ekanligini va jamoadoshlari uchun borini berishga harakat qilishini aytdi. U har bir uchrashuvda g‘alaba qozonish muhimligini va endi diqqatni keyingi o‘yinga qaratishlarini ta'kidladi.",
-      "image": "https://britball.net/_nw/155/98740904.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/rajan_sherki_podelilsja_ehmocijami_posle_razgromnoj_pobedy_manchester_siti_nad_brehdfordom/2026-12-16-15522"
-    },
-    {
       "title": "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi",
       "short": "Kyeza yanvarda Liverpuldan ketmoqchi",
       "body": "«Liverpul» vingeri Federiko Kyeza yanvardagi transfer oynasida Angliya klubini tark etish niyatida. Italiyalik jurnalist Nikolò Skira xabariga ko‘ra, futbolchi A Seriyaga qaytishni xohlamoqda.\n\nKyeza ingliz futbolida yo‘qotgan yetakchilik mavqeini Italiya chempionatida qayta tiklashga umid qilmoqda. Agar u ketadigan bo‘lsa, «Liverpul» ushbu qishda hujum chizig‘ida joy bo‘shatadi.",
@@ -1357,6 +1349,10 @@
       {
         "short": "Riko Lyuis Liga kubogi haqida gapirdi",
         "link": "https://t.me/premliga_uz/885"
+      },
+      {
+        "short": "Sherki Bredford bilan o‘yindan so‘ng",
+        "link": "https://t.me/premliga_uz/886"
       }
     ]
   },
