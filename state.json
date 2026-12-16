@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
-      "short": "Kunya o‘yin oldidan sudga chaqirildi",
-      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya chorshanba, 16 dekabr kuni Boltonda bo‘lib o‘tadigan sud majlisida ishtirok etishi kerak. Ish tezlikni oshirish va haydovchi haqida ma'lumot berishdan bosh tortish bilan bog‘liq.\n\nIsh materiallariga ko‘ra, 27 yoshli braziliyalik futbolchi nomiga rasmiylashtirilgan Mercedes avtomobili soatiga 30 mil (48 km/soat) cheklov bo‘lgan hududda 37 mil (60 km/soat) tezlikda harakatlangan. Politsiya so‘rovlariga javob berilmagani sababli ikkita ayblov qo‘yilgan.\n\nSud jarayoni yakshanba kuni «Arsenal»ga qarshi kechadigan muhim o‘yin arafasida o‘tkazilmoqda. Kichik jarohati sabab «Kristal Pelas» bilan o‘yinni o‘tkazib yuborgan Kunyaning bo‘lajak bahsda maydonga tushishi so‘roq ostida qolmoqda.",
-      "image": "https://britball.net/_nw/155/33267688.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mateus_kunja_predstanet_pered_sudom_pered_matchem_manchester_junajted_s_arsenalom/2026-12-16-15552"
-    },
-    {
       "title": "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
       "short": "«Komo» Emegani ijaraga olmoqchi",
       "body": "Italiyaning «Komo» klubi yanvar oyida «Chelsi» hujumchisi Emmanuel Emegani ijaraga olish imkoniyatini o‘rganmoqda. Bosh murabbiy Sesk Fabregas bir necha oyga safdan chiqqan Moyze Kinning jarohatidan so‘ng hujum chizig‘ini kuchaytirmoqchi.\n\n23 yoshli gollandiyalik forvard «Chelsi»da doimiy asosiy tarkib o‘rniga ega emas. U Premyer-liganing dastlabki oltita o‘yinida 4 ta gol urgan bo‘lsa-da, faqat uch bor asosiy tarkibda maydonga tushdi.\n\n«Komo» va «Chelsi» o‘rtasida yaxshi aloqalar mavjud. Qolaversa, londonliklar «Komo» a'zolari Martin Baturina va Xakobo Ramonga qiziqish bildirmoqda.",
@@ -1469,6 +1461,10 @@
       {
         "short": "Ibrahimovich va Fyuri klub sotib olishi mumkin",
         "link": "https://t.me/premliga_uz/913"
+      },
+      {
+        "short": "Kunya o‘yin oldidan sudga chaqirildi",
+        "link": "https://t.me/premliga_uz/914"
       }
     ]
   },
