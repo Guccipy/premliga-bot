@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
-      "short": "«Chelsi» va «MYu» Kuansaga qiziqmoqda",
-      "body": "«Bayer» himoyachisi Djarell Kuansa APL klublarining e'tiborini tortmoqda. Sky Sport xabariga ko‘ra, «Liverpul»ning sobiq futbolchisini qishki transfer oynasida sotib olishga «Chelsi» va «Manchester Yunayted» qiziqish bildirmoqda.\n\nBiroq Leverkuzen klubi Kuansaning sotilishiga qarshi chiqmoqda. Futbolchining agentlari Yevropa ligasidagi «Beshiktash»ga qarshi o‘yindan so‘ng «Bayer» rahbariyati bilan uchrashgan. Ta'kidlanishicha, «Liverpul» yozda himoyachini 70 million yevroga qayta sotib olish huquqiga ega.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/197/5/share/281508_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117471975-chelsi-i-myu-xotyat-podpisat-kuansu-zimoj-bajer-ne-xochet-prodavat-zas.html"
-    },
-    {
       "title": "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»",
       "short": "Mareska Sherkining o‘yinga munosabatini maqtadi",
       "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Liga kubogi 1/4 finalida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng futbolchilarning ishtiyoqidan mamnun bo‘lganini ta'kidladi. Uchrashuvda Rayan Sherki bitta gol urib, uchta golli uzatmaga mualliflik qildi.\n\n«Bizga professionalizm va jiddiy munosabat kerak. Rayan Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi. Tarkib tanlash qiyin, lekin hamma o‘z imkoniyatini kutishi va tayyor bo‘lishi lozim», — dedi Mareska.",
@@ -1333,6 +1325,10 @@
       {
         "short": "Evra «MYu»ning APLdan chiqib ketishini xohlamoqda",
         "link": "https://t.me/premliga_uz/879"
+      },
+      {
+        "short": "«Chelsi» va «MYu» Kuansaga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/880"
       }
     ]
   },
