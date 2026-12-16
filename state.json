@@ -303,8 +303,6 @@
       15542
     ],
     "sportsru": [
-      1117460906,
-      1117460943,
       1117460955,
       1117460965,
       1117460972,
@@ -602,7 +600,9 @@
       1117471975,
       1117471982,
       1117472347,
-      1117472473
+      1117472473,
+      1117472417,
+      1117472509
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Pol Merson: «Men «MYu»ni APLda tekinga saqlab qola olaman. Pochettino buni uddalasa, dunyoning eng yaxshisiga aylanadigandek tutmoqda. Kerrik davrida «Pelas»ga emas, «Siti» va «Chelsi»ga mag'lub bo'lishardi»",
-    "🗣 Jerrard «MYu» haqida: «Himoyani kuchaytirishmasa, ligadan chiqib ketishlari mumkin. Maktab o'quvchilarining xatolarini va toksik xulq-atvorni ko'ryapman. Pochettino bilan hech qanday o'zgarish yo'q»",
     "🗣 Jerrard Slotning «Liverpul»dagi nohaq kutuvlar haqidagi gaplariga: «Bu klubda marra har doim baland. Dastlabki yilda u ajoyib edi, ikkinchisida jamoa dabdala ko'rindi — zerikarli, sekin o'yin»",
     "🗣 Evra «Man Siti»ning 2012 yildagi chempionlik o'yini haqida: «Eng katta tunash. «KPR» ligadan chiqib ketmasligini bilib, bor kuch bilan o'ynamadi, bo'shashdi. Bu inson tabiati»",
     "📉 «Tottenxem» 79% to'p nazorati bilan «Xall»ga 0:2 hisobida yutqazdi. «Shporlar» APLda ketma-ket 3 ta o'yindan beri g'alaba qozona olmayapti",
@@ -897,13 +895,22 @@
     "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
     "⏳ Tarixga bitta o‘yin qoldi: «Bornmut» «Enfild»da o‘ziga xos natijaga erishishi mumkin",
     "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
-    "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi"
+    "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi",
+    "⚡️ Yana 12 nafar ayol «Vest Xem» ham egasi Sallivanni jinsiy zo‘ravonlikda aybladi. Biznesmen ularning bayonotlarini «butunlay yolg‘on» deb atadi",
+    "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»"
   ],
-  "queue": [],
-  "gemini_next": 1797421688.9340816,
+  "queue": [
+    {
+      "title": "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»",
+      "short": "Runi «MYu» futbolchilarini tanqid qildi",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Ueyn Runi Stick to United podkastida jamoaning hozirgi futbolchilarini keskin tanqid qildi.\n\nUning so‘zlariga ko‘ra, futbolchilar klub uchun hech narsa qilmagan va uzoq vaqtdan beri yaxshi o‘yin ko‘rsatmayapti. Runi klub transfer siyosatida yetarlicha mahoratga ega bo‘lmagan va xarakteri to‘liq o‘rganilmagan futbolchilarni sotib olganini aytdi. U ko‘plab o‘yinchilar faqat o‘zini o‘ylayotgani va klubga nisbatan hurmatsizlik qilayotganini bildirdi.\n\nRuni bu o‘yinchilarni himoya qilishdan charchaganini va ularning harakatlarini kuzatish joniga tekkanini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/250/9/share/782e1b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117472509-runi-ob-myu-udivitelno-chto-u-etix-igrokov-takaya-vlast-oni-nichego-ne.html"
+    }
+  ],
+  "gemini_next": 1797426462.4263792,
   "recent_originals": [
-    "«Арсенал» возобновил переговоры по Брену Салесу после отклонения предложения на 15 млн евро",
-    "Десять голов в 17 матчах: «Арсенал» нацелился на молодую звезду «Милана» Альфаджо Сиссе",
     "Адриен Трюффер вошёл в число трансферных целей «Тоттенхэма»",
     "Кейн о награде лучшему спортсмену года в Великобритании: «Это большая честь для меня. За последний год было множество незабываемых моментов в «Баварии» и сборной Англии»",
     "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
@@ -1051,7 +1058,9 @@
     "Один матч до истории: «Борнмут» может добиться уникального достижения на «Энфилде»",
     "«Это моя мечта»: Президент аргентинского клуба хочет вернуть Эмилиано Мартинеса из «Челси»",
     "«Челси» и «Манчестер Юнайтед» нацелились на бывшего защитника «Ливерпуля», но есть одна проблема",
-    "«Арсенал» и Тимбер продлили контракт до 2031 года"
+    "«Арсенал» и Тимбер продлили контракт до 2031 года",
+    "Еще 12 женщин обвинили совладельца «Вест Хэма» Салливана в сексуальном насилии. Бизнесмен назвал их заявления «полностью ложными»",
+    "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»"
   ],
   "daily": {
     "2026-12-15": [
@@ -1400,6 +1409,10 @@
       {
         "short": "«Arsenal» Timber bilan shartnomani uzaytirdi",
         "link": "https://t.me/premliga_uz/901"
+      },
+      {
+        "short": "Sallivanga yangi ayblovlar qo‘yildi",
+        "link": "https://t.me/premliga_uz/902"
       }
     ]
   },
