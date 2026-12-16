@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 Zlatan Ibrahimovich va Tayson Fyuri Angliyaning «Morkamb» klubini sotib olishi mumkin",
-      "short": "Ibrahimovich va Fyuri klub sotib olishi mumkin",
-      "body": "Shvetsiya terma jamoasining sobiq hujumchisi Zlatan Ibrahimovich va britaniyalik bokschi Tayson Fyuri Angliyaning «Morkamb» klubini birgalikda sotib olish borasida muzokara olib borgan. The Sun xabariga ko‘ra, ular yirik sport loyihasini amalga oshirishni rejalashtirmoqda.\n\nG‘oya nafaqat jamoani rivojlantirish va quyi ligadan yuqoriga ko‘tarilishni, balki Netflix uchun hujjatli serial suratga olishni ham o‘z ichiga oladi. Manbaga ko‘ra, ushbu fikr ikki yulduzning Varshavadagi uchrashuvida paydo bo‘lgan.\n\n«Morkamb» Angliyaning oltinchi divizioni hisoblangan Milliy liga Shimolda ishtirok etmoqda. Loyihaning maqsadi — jamoani bosqichma-bosqich Premyer-ligagacha olib chiqish. Hozircha bitim bo‘yicha rasmiy e'lon berilmagan.",
-      "image": "https://britball.net/_nw/155/89809802.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zlatan_ibragimovich_i_tajson_fjuri_mogut_priobresti_anglijskij_morkamb/2026-12-16-15551"
-    },
-    {
       "title": "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
       "short": "Kunya o‘yin oldidan sudga chaqirildi",
       "body": "«Manchester Yunayted» hujumchisi Mateus Kunya chorshanba, 16 dekabr kuni Boltonda bo‘lib o‘tadigan sud majlisida ishtirok etishi kerak. Ish tezlikni oshirish va haydovchi haqida ma'lumot berishdan bosh tortish bilan bog‘liq.\n\nIsh materiallariga ko‘ra, 27 yoshli braziliyalik futbolchi nomiga rasmiylashtirilgan Mercedes avtomobili soatiga 30 mil (48 km/soat) cheklov bo‘lgan hududda 37 mil (60 km/soat) tezlikda harakatlangan. Politsiya so‘rovlariga javob berilmagani sababli ikkita ayblov qo‘yilgan.\n\nSud jarayoni yakshanba kuni «Arsenal»ga qarshi kechadigan muhim o‘yin arafasida o‘tkazilmoqda. Kichik jarohati sabab «Kristal Pelas» bilan o‘yinni o‘tkazib yuborgan Kunyaning bo‘lajak bahsda maydonga tushishi so‘roq ostida qolmoqda.",
@@ -1473,6 +1465,10 @@
       {
         "short": "Rayya «Arsenal»ning bosh maqsadini aytdi",
         "link": "https://t.me/premliga_uz/912"
+      },
+      {
+        "short": "Ibrahimovich va Fyuri klub sotib olishi mumkin",
+        "link": "https://t.me/premliga_uz/913"
       }
     ]
   },
