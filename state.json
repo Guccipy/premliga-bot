@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Riko Lyuis «Manchester Siti»ga Liga kubogi sovrinini himoya qilishga yordam bermoqchi",
-      "short": "Riko Lyuis Liga kubogi haqida gapirdi",
-      "body": "«Manchester Siti» himoyachisi Riko Lyuis Liga kubogi chorakfinalida «Bredford» ustidan qozonilgan yirik g‘alabadan (5:0) so‘ng jamoa ushbu sovrinni yana qo‘lga kiritmoqchi ekanligini ma'lum qildi. U uchrashuvda ikkinchi gol muallifiga aylangan edi.\n\nLyuis maydonga qaytganidan va Rayan Sherki kabi futbolchilar bilan birga o‘ynayotganidan xursandligini bildirdi. U o‘tgan mavsumda ham ushbu kubokni yutishganini eslatib, jamoaning maqsadi barcha musobaqalarda imkon qadar uzoqroq borish ekanligini ta'kidladi.",
-      "image": "https://britball.net/_nw/155/14828641.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/riko_ljuis_nameren_pomoch_manchester_siti_zashhitit_titul_obladatelja_kubka_ligi/2026-12-16-15521"
-    },
-    {
       "title": "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
       "short": "Sherki Bredford bilan o‘yindan so‘ng",
       "body": "«Manchester Siti» yarimhimoyachisi Rayan Sherki Liga kubogi chorakfinalida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Fransiyalik futbolchi bitta gol urib, uchta golli uzatmani amalga oshirdi va o‘yinning eng yaxshi futbolchisi deb topildi.\n\nSherki futbol u uchun shunchaki imkoniyat emas, balki butun hayoti ekanligini va jamoadoshlari uchun borini berishga harakat qilishini aytdi. U har bir uchrashuvda g‘alaba qozonish muhimligini va endi diqqatni keyingi o‘yinga qaratishlarini ta'kidladi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Uebb Man Siti penaltisiz qolganini tan oldi",
         "link": "https://t.me/premliga_uz/884"
+      },
+      {
+        "short": "Riko Lyuis Liga kubogi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/885"
       }
     ]
   },
