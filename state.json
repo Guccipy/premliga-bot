@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚫 Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas. SSKA «Palmeyras» hujumchisi uchun 26+6 mln yevro taklif qildi",
-      "short": "Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas",
-      "body": "«Palmeyras» hujumchisi Flako Lopes Rossiyaning SSKA klubiga o‘tishga qiziqmayapti. Moskva klubi braziliyaliklar talab qilganidan ham ko‘proq — 26+6 million yevro taklif qilgan bo‘lsa-da, futbolchi va uning vakillari Sharqiy Yevropaga ko‘chib o‘tish variantini rad etishdi.\n\n25 yoshli argentinalik hujumchi Rossiya yoki Ukrainada o‘ynasa, e'tibordan chetda qolaman deb hisoblaydi. Ayni damda uning vaziyatini APLdan «Manchester Yunayted», «Tottenxem» va «Everton» kuzatib bormoqda, «Barselona» va «Atletiko» esa so‘rov yuborgan.\n\n2026 yilgi mavsumda Lopes «Palmeyras» tarkibida Braziliya chempionatida 33 ta o‘yinda maydonga tushib, 10 ta gol urdi va 7 ta golli uzatmani amalga oshirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/276/6/share/237353_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117472766-flako-lopes-ne-xochet-igrat-v-vostochnoj-evrope-czska-predlozhil-za-fo.html"
-    },
-    {
       "title": "🗣 Runi «MYu» haqida: «Barcha kuchni Keynni sotib olishga qaratish kerak edi, ular esa Sanchoni olishdi. Garri va Rays bilan klub hatto pul tejagan bo‘lardi»",
       "short": "Runi «MYu»ning transfer siyosatini tanqid qildi",
       "body": "«Manchester Yunayted»ning sobiq hujumchisi Ueyn Runi klubning transfer bozorigagi ishlarini keskin tanqid qildi. Uning ta'kidlashicha, bir necha yil avval rahbariyat bor kuchini Garri Keyn va Deklan Raysni sotib olishga qaratishi kerak edi.\n\n«Ular Keynning o‘rniga Djeydon Sanchoni olishdi. Oliy maqsadlarga erishish uchun ambitsiyali bo‘lish kerak. Keyn va Raysni sotib olsangiz, muvaffaqiyat va tijorat daromadlari evaziga aslida pul tejagan bo‘lardingiz. Ular boshqa va yosh futbolchilarni ham o‘stirishardi», — dedi Runi.\n\nRuni shuningdek klubning o‘rtamiyona futbolchilarga katta pul sarflayotganini ta'kidladi: «Antonini 82 mln funtga olib, 21,5 mln yevroga sotishdi. Foydasiz bo‘lib, tekinga ketgan yana 10 ta futbolchi bor».",
@@ -1445,6 +1437,10 @@
       {
         "short": "Xuper «Chelsi»ga penalti berishi kerak edi",
         "link": "https://t.me/premliga_uz/907"
+      },
+      {
+        "short": "Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas",
+        "link": "https://t.me/premliga_uz/908"
       }
     ]
   },
