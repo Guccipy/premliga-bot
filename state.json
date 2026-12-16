@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Xovard Uebb «Manchester Siti» «Arsenal»ga qarshi o‘yinda halol penaltidan mahrum bo‘lganini tan oldi",
-      "short": "Uebb Man Siti penaltisiz qolganini tan oldi",
-      "body": "Angliya hakamlar korpusi rahbari Xovard Uebb o‘tgan oyda «Emireyts»da o‘tkazilgan «Arsenal»ga qarshi o‘yin oxirida «Manchester Siti» foydasiga penalti belgilanishi kerak bo‘lganini tan oldi. Yoshko Gvardiolning bosh bilan yo‘llagan zarbasidan so‘ng to‘p Viktor Dyoekereshning qo‘liga teqqan edi.\n\nAPLning mustaqil komissiyasi bosh hakam Jon Bruksning xatosini bir ovozdan tasdiqladi va VAR hakami Darren Inglend bosh hakamga epizodni qayta ko‘rishni tavsiya qilishi kerak bo‘lgan degan xulosaga keldi. Uebb VAR bilan ishlash qiyinligini, ammo bu vaziyatda noto‘g‘ri baho berilganini ta'kidladi.",
-      "image": "https://britball.net/_nw/155/85915983.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/khovard_uehbb_priznal_chto_manchester_siti_lishilsja_zasluzhennogo_penalti_v_matche_s_arsenalom/2026-12-16-15520"
-    },
-    {
       "title": "🏆 Riko Lyuis «Manchester Siti»ga Liga kubogi sovrinini himoya qilishga yordam bermoqchi",
       "short": "Riko Lyuis Liga kubogi haqida gapirdi",
       "body": "«Manchester Siti» himoyachisi Riko Lyuis Liga kubogi chorakfinalida «Bredford» ustidan qozonilgan yirik g‘alabadan (5:0) so‘ng jamoa ushbu sovrinni yana qo‘lga kiritmoqchi ekanligini ma'lum qildi. U uchrashuvda ikkinchi gol muallifiga aylangan edi.\n\nLyuis maydonga qaytganidan va Rayan Sherki kabi futbolchilar bilan birga o‘ynayotganidan xursandligini bildirdi. U o‘tgan mavsumda ham ushbu kubokni yutishganini eslatib, jamoaning maqsadi barcha musobaqalarda imkon qadar uzoqroq borish ekanligini ta'kidladi.",
@@ -1365,6 +1357,10 @@
       {
         "short": "Peti MYu futbolchilari haqida gapirdi",
         "link": "https://t.me/premliga_uz/883"
+      },
+      {
+        "short": "Uebb Man Siti penaltisiz qolganini tan oldi",
+        "link": "https://t.me/premliga_uz/884"
       }
     ]
   },
