@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⭐️ Atigi beshta o‘yin va allaqachon Argentina chempioni: «Chelsi»ning transfer maqsadi Janubiy Amerikani zabt etmoqda",
-      "short": "«Chelsi» nishoni Argentina chempioni",
-      "body": "«Chelsi» qiziqayotgan «River Pleyt»ning 18 yoshli yarimhimoyachisi Santyago Espindola Argentina futbolida tezlik bilan tilga tushmoqda. Kattalar futbolidagi debyutidan atigi 5 hafta o‘tib, u mamlakat chempioniga aylandi va JCH g‘oliblarining olqishiga sazovor bo‘ldi.\n\nOktabrda «River Pleyt» o‘rinbosarlarida o‘ynagan Espindola dekabrda «Rosario Sentral»ga qarshi finalda asosiy tarkibda maydonga tushdi. Jamoasi penaltilar seriyasida g‘alaba qozondi, Tyago Almada esa uning paydo bo‘lishi jamoani o‘zgartirganini ta'kidladi.\n\n«Chelsi» futbolchiga qiziqish bildirishda davom etmoqda va yanvarda Yevropaga o‘tishi mumkin, biroq rasmiy taklif hozircha yo‘q.",
-      "image": "https://britball.net/_nw/155/81487157.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/vsego_pjat_matchej_i_uzhe_chempion_argentiny_transfernaja_cel_chelsi_pokorjaet_juzhnuju_ameriku/2026-12-16-15527"
-    },
-    {
       "title": "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
       "short": "Yang MYuga Brununi sotishni taklif qildi",
       "body": "«Manchester Yunayted»ning sobiq sardori Eshli Yang klubga yanvar oyidagi transfer oynasida keskin choralar ko‘rishni taklif qildi. Uning fikricha, Brunu Fernandeshni sotib, o‘rniga «Nottingem Forest»dan Morgan Gibbs-Uaytni olish qolgan futbolchilarni o‘z zimmasiga ko‘proq mas'uliyat olishga majbur qilishi mumkin.\n\nNoyabr oxirida «MYu» Fernandesh shartnomasini 2028 yil yozigacha uzaytirgandi. Biroq ayanchli natijalar fonida sobiq futbolchilar tarkibni yangilashni talab qilmoqda. Gibbs-Uayt joriy mavsum APLda 3 gol va 4 assist muallifi bo‘ldi.\n\nYangning ta'kidlashicha, yetakchi futbolchi sotilsa, qolganlar o‘z ustida ishlashi kerakligini tushunib yetadi.",
@@ -1393,6 +1385,10 @@
       {
         "short": "Sanches va rossiyalik model hikoyasi",
         "link": "https://t.me/premliga_uz/888"
+      },
+      {
+        "short": "«Chelsi» nishoni Argentina chempioni",
+        "link": "https://t.me/premliga_uz/889"
       }
     ]
   },
