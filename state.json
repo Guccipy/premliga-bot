@@ -899,16 +899,7 @@
     "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
     "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi"
   ],
-  "queue": [
-    {
-      "title": "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi",
-      "short": "Kyeza yanvarda Liverpuldan ketmoqchi",
-      "body": "«Liverpul» vingeri Federiko Kyeza yanvardagi transfer oynasida Angliya klubini tark etish niyatida. Italiyalik jurnalist Nikolò Skira xabariga ko‘ra, futbolchi A Seriyaga qaytishni xohlamoqda.\n\nKyeza ingliz futbolida yo‘qotgan yetakchilik mavqeini Italiya chempionatida qayta tiklashga umid qilmoqda. Agar u ketadigan bo‘lsa, «Liverpul» ushbu qishda hujum chizig‘ida joy bo‘shatadi.",
-      "image": "https://britball.net/_nw/155/33855306.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/federiko_keza_nameren_pokinut_liverpul_uzhe_v_janvare/2026-12-16-15524"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797413040.477201,
   "recent_originals": [
     "Дубль и долгожданная победа: Мартин Эдегор о выходе «Арсенала» из кризиса",
@@ -1353,6 +1344,10 @@
       {
         "short": "Sherki Bredford bilan o‘yindan so‘ng",
         "link": "https://t.me/premliga_uz/886"
+      },
+      {
+        "short": "Kyeza yanvarda Liverpuldan ketmoqchi",
+        "link": "https://t.me/premliga_uz/887"
       }
     ]
   },
