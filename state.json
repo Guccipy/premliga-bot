@@ -900,7 +900,7 @@
     "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»"
   ],
   "queue": [],
-  "gemini_next": 1797431586.8616102,
+  "gemini_next": 1797432409.9261968,
   "recent_originals": [
     "«МЮ» пропустил 2-й гол от «Пэлас» после ошибки Хевена, которого обогнал Осорио. Через 4 минуты защитника заменили",
     "У «МЮ» 1 победа в 7 матчах при Почеттино. Дальше – выезд к «Арсеналу»",
@@ -1419,5 +1419,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-15"
+  "digest_sent": "2026-12-15",
+  "last_error": "2026-12-16 14:36 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
