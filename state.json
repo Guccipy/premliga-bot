@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
-      "short": "Shayx Mansur klubni sotishga majbur bo‘lishi mumkin",
-      "body": "Angliya mustaqil futbol regulyatori (IFR) «Manchester Siti» xo‘jayini shayx Mansurni egalik talablariga nomuvofiq deb topsa, u klubni sotishga majbur bo‘lishi mumkin. Bu haqda BBC xabar bermoqda.\n\nMustaqil komissiya «shaharliklar» yashirin moliyalashtirish sxemasi orqali homiylik daromadlarini 830 million funtga oshirib ko‘rsatganini aniqlagan. 958 sahifalik hisobotga ko‘ra, shayx Mansur ushbu sxemadan bexabar bo‘lgan, biroq Xaldun Al Muborak boshchiligidagi rahbarlar bundan xabardor edi.\n\nEkspertlarning ta'kidlashicha, shayx Mansurning sxemadan bexabar bo‘lgani uni tekshiruvdan to‘liq xalos etmaydi.",
-      "image": "https://britball.net/_nw/156/00714479.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/shejkha_mansura_mogut_prinudit_k_prodazhe_manchester_siti/2026-12-17-15629"
-    },
-    {
       "title": "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
       "short": "MYu Palmer va Gyustoni sotib olmoqchi",
       "body": "«Manchester Yunayted» «Chelsi»ning birdaniga ikki nafar futbolchisi — hujumkor yarimhimoyachi Koul Palmer va o‘ng qanot himoyachisi Malo Gyustoni sotib olish variantini ko‘rib chiqmoqda.\n\nMankunianliklar qishki transfer oynasi oldidan hujum chizig‘ini hamda mudofaaning o‘ng qanotini kuchaytirish niyatida. \n\n«MYu» londonliklarning moliyaviy talablarini va futbolchilarning klubini o‘zgartirishga bo‘lgan munosabatini aniqlashi kerak. TalkSPORT xabariga ko‘ra, Palmer va Gyustoning agentlari bilan dastlabki aloqalar o‘rnatilgan, biroq rasmiy taklif hozircha berilmagan.",
@@ -1297,6 +1289,10 @@
       {
         "short": "Limpar Ayarining 100 mlnlik transferini bashorat qildi",
         "link": "https://t.me/premliga_uz/983"
+      },
+      {
+        "short": "Shayx Mansur klubni sotishga majbur bo‘lishi mumkin",
+        "link": "https://t.me/premliga_uz/984"
       }
     ]
   },
