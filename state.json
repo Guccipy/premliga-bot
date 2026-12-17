@@ -899,16 +899,7 @@
     "👔 «Nyukasl» Tom Boylni rahbarlik lavozimiga tayinlashga tayyorlanmoqda",
     "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»",
-      "short": "Alonso jarohatlanganlar holati haqida gapirdi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APLning 16-turida «Aston Villa»ga qarshi bo‘ladigan uchrashuv oldidan jarohatlangan futbolchilarning ahvoli haqida ma'lumot berdi.\n\nOktabrdan beri o‘ynamayotgan Joao Pedro haqida gapirar ekan, Alonso u hafta davomida uchta to‘liq mashg‘ulot o‘tkazganini va maydonga tushishiga umid borligini aytdi. «Manchester Siti» bilan o‘yinda jarohat olgan Moyses Kaysedo esa shunchaki zarba yegani va o‘yinga to‘liq tayyor ekani bildirildi.\n\nBiroq hujumchi Emmanuel Emega jarohat sabab bir necha haftani o‘tkazib yuboradi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/474/5/share/131715_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474745-alonso-pered-matchem-s-aston-villoj-zhoao-pedro-trenirovalsya-trizhdy-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797525467.6113353,
   "recent_originals": [
     "Ван дер Сар тренируется с клубом 3-й лиги Нидерландов, чтобы подготовиться к прощальному матчу Тевеса.  Так же экс-вратарь делал перед матчем легенд «МЮ»",
@@ -1393,6 +1384,10 @@
       {
         "short": "Nyukasl yangi rahbarni taklif qilmoqda",
         "link": "https://t.me/premliga_uz/958"
+      },
+      {
+        "short": "Alonso jarohatlanganlar holati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/959"
       }
     ]
   },
