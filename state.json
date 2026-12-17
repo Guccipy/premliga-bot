@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
-      "short": "MYu Kalvert-Lyuinni olish imkonini boy berdi",
-      "body": "«Manchester Yunayted» Dominik Kalvert-Lyuini nisbatan arzon narxda qo‘lga kiritish imkoniyatidan xabardor bo‘lgan, biroq transferni amalga oshirmadi. Jurnalist Ben Jeykobsning xabariga ko‘ra, hujumchining avvalgi shartnomasida 15 million funtlik tovon puli bandi mavjud edi.\n\nBiroq mankunianliklar bu imkoniyatdan foydalanmadi. 29 yoshli forvard «Lids»da qolishga qaror qildi va 2029 yilgacha yangi shartnoma imzoladi.\n\nYangi bitimda ham tovon puli ko‘rsatilgan bo‘lsa-da, avvalgi qulay shartlar bekor bo‘ldi. Endi «MYu» qishda boshqa hujumchilarni izlashiga to‘g‘ri keladi.",
-      "image": "https://britball.net/_nw/156/86275759.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_upustil_vozmozhnost_podpisat_kalverta_ljuina_za_15_mln/2026-12-17-15607"
-    },
-    {
       "title": "🗣 Mak Allisterning otasi «Liverpul» bilan yangi shartnoma bo‘yicha muzokaralar haqida gapirdi",
       "short": "Mak Allisterning otasi yangi shartnoma haqida",
       "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allisterning otasi va agenti Karlos o‘g‘lining yangi shartnomasi bo‘yicha muzokaralar borishini ma'lum qildi. Uning aytishicha, hozircha jiddiy siljish yo‘q, ammo har ikki tomon ham kelishuvga erishishdan manfaatdor.\n\n«Hozircha yangilik yo‘q. Muzokaralar vaqt talab qiladi va har ikki tomon bitim tuzishni xohlaydi. Hammasi qanday yakunlanishini ko‘ramiz», — dedi Karlos Mak Allister Al Arabiya telekanaliga.\n\n27 yoshli futbolchining amaldagi shartnomasi yakunlanishiga yana 18 oydan ko‘proq vaqt bor.",
@@ -1405,6 +1397,10 @@
       {
         "short": "O’Nil Ipsvichdan ketishi mumkin",
         "link": "https://t.me/premliga_uz/955"
+      },
+      {
+        "short": "MYu Kalvert-Lyuinni olish imkonini boy berdi",
+        "link": "https://t.me/premliga_uz/956"
       }
     ]
   },
