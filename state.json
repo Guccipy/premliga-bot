@@ -1,15 +1,6 @@
 {
   "seen": {
     "britball": [
-      15283,
-      15284,
-      15285,
-      15286,
-      15287,
-      15288,
-      15289,
-      15290,
-      15291,
       15292,
       15293,
       15294,
@@ -300,10 +291,18 @@
       15584,
       15586,
       15587,
-      15588
+      15588,
+      15590,
+      15591,
+      15592,
+      15593,
+      15594,
+      15595,
+      15596,
+      15597,
+      15598
     ],
     "sportsru": [
-      1117461088,
       1117461095,
       1117461143,
       1117461170,
@@ -602,7 +601,8 @@
       1117473363,
       1117473380,
       1117473421,
-      1117473653
+      1117473653,
+      1117474165
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 17 yoshda 10 ta gol: «Chelsi» Bosniya futbolining bosh iqtidorlaridan biriga qiziqib qoldi",
-    "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
-    "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi",
-    "🎭 Asl nusxami yoki ayanchli taqlid? Didye Drogba Koul Palmer va Morgan Rodjersning nishonlashiga munosabat bildirdi",
-    "📊 85,7% g‘alaba usiz va 0% u bilan: Aleks Skottning hayratlanarli paradoksi",
-    "🗣 Evra «MYu»ning hozirgi tarkibi haqida: «Ularga hatto butsalarimizni tozalashga ham ruxsat berishmasdi. Ularning hech biriga»",
-    "🗣 Runi «MYu» haqida: «Maguayr va Shou — yaxshi yigitlar, ammo ular yetarlicha yaxshi emas, formalari qaytmaydi. Ular, Brunu va Reshford ayni damda tarkibda bo‘lmasligi kerak»",
     "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»",
     "⚖️ «Jazo shafqatsiz bo‘lishi kerak»: Denni Mills «Manchester Siti» ishi haqida gapirdi",
     "🎯 «Manchester Yunayted» yanvar oyidagi transferlar uchun uch futbolchini ko‘rib chiqmoqda",
@@ -897,19 +890,67 @@
     "📤 «Liverpul» 15 o‘yinda 18 ta gol urgan futbolchisini ijaraga yubormoqchi",
     "🛫 Rayan Ait-Nuri «Atletiko»ga o‘tish uchun «Manchester Siti»ni tark etishi mumkin",
     "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
-    "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi"
+    "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi",
+    "📊 4:0 hisobida ham xotirjamlik yo‘q: Nega «Liverpul» himoyani yangilashi kerak",
+    "🇲🇦 «PSJ» va yana 3 ta klub «Chelsi» akademiyasidan «marokashlik Messi»ni o‘ziga og‘dirib olmoqchi",
+    "🗣 Fabritsio Romano Jon Stounzning «Inter»dagi muammolari haqida gapirdi: «Chelsi» himoyachini APLga qaytarishi mumkin",
+    "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
+    "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
+    "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
+    "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»"
   ],
-  "queue": [],
-  "gemini_next": 1797502849.6819649,
+  "queue": [
+    {
+      "title": "🇲🇦 «PSJ» va yana 3 ta klub «Chelsi» akademiyasidan «marokashlik Messi»ni o‘ziga og‘dirib olmoqchi",
+      "short": "PSJ Chelsi iqtidoriga qiziqmoqda",
+      "body": "«Chelsi» o‘z akademiyasining eng iqtidorli vakillaridan biri — 17 yoshli marokashlik vinger Ibrohim Robjajni saqlab qolish uchun kurashadi. Yosh futbolchiga «PSJ», «Ayaks», «Benfika» va «Bryugge» jiddiy qiziqish bildirmoqda.\n\nUning amaldagi shartnomasi 2028 yilgacha tuzilgan, ammo futbolchi ko‘proq o‘yin amaliyotiga ega bo‘lishni istagani bois bitimni uzaytirishga shoshilmayapti. 3 yanvar kuni u 18 yoshga to‘ladi va Yevropa Ittifoqi klubiga o‘tish huquqini qo‘lga kiritadi.\n\nLondonliklar vinger sotilishidan manfaatdor emas, ammo asosiy tarkibdagi katta raqobat uning yo‘lini ancha murakkablashtirmoqda.",
+      "image": "https://britball.net/_nw/155/65316119.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pszh_i_eshhjo_3_kluba_khotjat_peremanit_marokkanskogo_messi_iz_akademii_chelsi/2026-12-17-15593"
+    },
+    {
+      "title": "🗣 Fabritsio Romano Jon Stounzning «Inter»dagi muammolari haqida gapirdi: «Chelsi» himoyachini APLga qaytarishi mumkin",
+      "short": "Chelsi Stounzni APLga qaytarishi mumkin",
+      "body": "Milanning «Inter» klubida qiyinchiliklarga duch kelayotgan Jon Stounz faoliyatini «Chelsi» yoki «Everton»da davom ettirishi mumkin. Angliyalik 32 yoshli himoyachi yanvardagi transfer oynasidayoq Premyer-ligaga qaytishi ehtimoldan xoli emas.\n\nFabritsio Romanoning ta'kidlashicha, Stounz A Seriyada bor-yo‘g‘i 6 ta uchrashuv o‘tkazdi. Bunga jarohatlar va «Inter»ning 3 nafar markaziy himoyachi bilan o‘ynash tizimiga taktik moslashuvdagi muammolar sabab bo‘lmoqda.\n\nHozircha himoyachi rasman transferga qo‘yilmagan, biroq yaxshi taklif tushsa, vaziyat yanvarda o‘zgarishi mumkin.",
+      "image": "https://britball.net/_nw/155/88114936.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fabricio_romano_rasskazal_o_problemakh_dzhona_stounza_v_intere_chelsi_mozhet_vernut_zashhitnika_v_apl/2026-12-17-15594"
+    },
+    {
+      "title": "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
+      "short": "Dikov Man Siti haqida gapirdi",
+      "body": "«Manchester Siti»ning sobiq hujumchisi Pol Dikov Premyer-ligadagi so‘nggi 8 ta o‘yinda atigi 1 ta g‘alaba qayd etilganiga qaramay, Entso Mareska bosim ostida emasligini bildirdi.\n\nShotlandiyalik faxriy Gvardiolaning ketishi ortidan jamoaga vaqt zarurligini ta'kidladi: «Venger «Arsenal»dan, Fergyuson «MYu»dan va Klopp «Liverpul»dan ketganida nimalar bo‘lganiga qarang. Bundan tashqari, jamoani Rodri, Stounz va Bernardu Silva kabi yetakchilar ham tark etdi».\n\nDikovning aytishicha, mavsum startidagi 8 ta ketma-ket g‘alaba muxlislarda asossiz yuqori umidlar uyg‘otib, o‘ziga xos tuzoq vazifasini o‘tadi.",
+      "image": "https://britball.net/_nw/155/07817505.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/uspeshnyj_start_stal_lovushkoj_pol_dikov_objasnil_zavyshennye_ozhidanija_ot_manchester_siti/2026-12-17-15596"
+    },
+    {
+      "title": "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
+      "short": "Everton 10 yildagi ilk yarimfinalda",
+      "body": "«Everton» 10 yil ichida ilk bor yirik kubok yarimfinaliga chiqish ostonasida turibdi. Mersisaydliklar Angliya Liga kubogi chorakfinalida 4-divizion vakili «Flitvud Taun»ga qarshi bahs olib boradi.\n\nKlub 1995 yildan buyon birorta ham sovrin yutmagan, Liga kubogi esa jamoaga hali umuman nasib etmagan. Bosh murabbiy Devid Moyes sariq kartochkalari sabab diskvalifikatsiya qilingan, jamoani maydonga uning yordamchisi Alan Irvin boshlab tushadi.\n\n«Flitvud Taun» esa turnirning bosh shov-shuviga aylanib, avvalgi bosqichda «Arsenal»ni penaltilar seriyasida musobaqadan chiqarib yuborgan edi.",
+      "image": "https://britball.net/_nw/155/71475494.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pervyj_polufinal_za_10_let_ehverton_mozhet_priblizitsja_k_zaversheniju_31_letnej_trofejnoj_zasukhi/2026-12-17-15597"
+    },
+    {
+      "title": "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
+      "short": "Lyuis-Potterning hayratlanarli gollari",
+      "body": "«Brentford»ning chap qanot himoyachisi Kin Lyuis-Potter o‘z faoliyatining ajoyib davrini o‘tkazmoqda. 25 yoshli futbolchi joriy mavsum APLda himoyachi pozitsiyasida maydonga tushib, allaqachon 5 ta gol urishga erishdi.\n\nYevropaning top-ligalari himoyachilari orasida ushbu ko‘rsatkich bo‘yicha undan faqat Alexandro Grimaldo oldinda. U «Tottenxem», «Liverpul», «Fulxem» darvozasiga gol urdi hamda «Everton» bilan bahsda dubl qayd etdi.\n\nAvvallari hujumkor vinger bo‘lgan futbolchi himoyaga o‘tkazilgach ham o‘z mahoratini yo‘qotmadi va raqib jarima maydonchasidagi imkoniyatlardan unumli foydalanmoqda.",
+      "image": "https://britball.net/_nw/155/09194607.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/5_golov_s_pozicii_levogo_zashhitnika_udivitelnaja_transformacija_kina_ljuisa_pottera/2026-12-17-15598"
+    },
+    {
+      "title": "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
+      "short": "Given Sherki va Messi haqida",
+      "body": "«Manchester Siti»ning sobiq darvozaboni Shey Given Liga kubogi doirasida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng Rayan Sherkini Erik Kantona va Lionel Messi bilan taqqosladi.\n\nGiven uning o‘yinini shunday baholadi: «U o‘zgacha o‘yinchi. Mareska jamoasida himoya hali to‘liq yo‘lga qo‘yilmagan, biroq Messi himoyada ishlamasdan ham jahon chempionligini yutgan. Sherki atrofida jamoa tuzish mumkinmi? U buning uchun yetarlicha mahoratli».\n\nSobiq posbon Sherkining ko‘pchilik uddalay olmaydigan paslarni bera olishini hamda maydonda erkin va tabassum bilan to‘p surayotganini alohida e'tirof etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/416/5/share/804d36_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474165-given-o-sherki-on-mozhet-to-chto-ne-pod-silu-bolshinstvu-igraet-s-ulyb.html"
+    }
+  ],
+  "gemini_next": 1797505649.6821177,
   "recent_originals": [
-    "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
-    "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона",
-    "Маурисио Почеттино вступился за Джошуа Зиркзе после поражения от «Кристал Пэлас»",
-    "Эрик Кантона: «На месте современных игроков я бы не стал приезжать на матч на Rolls Royce. Все знают, что вы получаете миллионы, что вы пытаетесь доказать? В мое время уважали всех»",
-    "Манчестер Юнайтед» рассматривает Алехандро Бальде как цель на январь",
-    "«Много разочарования»: Брайан Мбемо оценил поражение «Манчестер Юнайтед»",
-    "Энцо Мареска назвал двух молодых игроков будущими лидерами «Манчестер Сити»",
-    "«Манчестер Юнайтед» сделал первые запросы по трансферу Ардона Яшари",
     "Перес хочет продать Винисиуса и подписать Холанда летом 2027 года",
     "Три причины, почему «Манчестер Юнайтед» стоит подписать Осимхена, и три причины отказаться от трансфера",
     "«Бавария» может подписать Кая Хаверца на фоне проблем с продлением контракта в «Арсенале»",
@@ -1051,7 +1092,15 @@
     "Райан Аит-Нури может покинуть «Манчестер Сити» ради трансфера в «Атлетико»",
     "«Ливерпуль» всерьёз рассматривает трансфер Ламина Камара в январе",
     "«Арсенал» активизировал наблюдение за 17-летним талантом «Милана»",
-    "Эрлинг Холанд стал главной трансферной целью «Барселоны» на лето 2027 года"
+    "Эрлинг Холанд стал главной трансферной целью «Барселоны» на лето 2027 года",
+    "Даже при счёте 4:0 нет спокойствия: Почему «Ливерпулю» пора обновлять оборону",
+    "ПСЖ и ещё 3 клуба хотят переманить «марокканского Месси» из академии «Челси»",
+    "Фабрицио Романо рассказал о проблемах Джона Стоунза в «Интере»: «Челси» может вернуть защитника в АПЛ",
+    "Андони Ираола нашёл неожиданную альтернативу Александеру Исаку",
+    "Успешный старт стал ловушкой: Пол Диков объяснил завышенные ожидания от «Манчестер Сити»",
+    "Первый полуфинал за 10 лет: «Эвертон» может приблизиться к завершению 31-летней трофейной засухи",
+    "5 голов с позиции левого защитника: Удивительная трансформация Кина Льюиса-Поттера",
+    "Гивен о Шерки: «У Марески не налажена игра в обороне, но Месси выиграл ЧМ, не отрабатывая в защите. Райан может то, что не под силу большинству, играет с улыбкой»"
   ],
   "daily": {
     "2026-12-16": [
@@ -1316,9 +1365,12 @@
       {
         "short": "Xoland «Barsa»ning 2027 yildagi asosiy maqsadiga…",
         "link": "https://t.me/premliga_uz/939"
+      },
+      {
+        "short": "Liverpul himoyasini yangilamoqchi",
+        "link": "https://t.me/premliga_uz/941"
       }
     ]
   },
-  "digest_sent": "2026-12-16",
-  "last_error": "2026-12-17 10:10 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-16"
 }
