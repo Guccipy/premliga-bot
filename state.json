@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ Gari O’Nil «Brayton» bilan o‘yindan so‘ng «Ipsvich»dan iste'foga chiqarilishi mumkin",
-      "short": "O’Nil Ipsvichdan ketishi mumkin",
-      "body": "«Ipsvich Taun» bosh murabbiyi Gari O’Nil qator muvaffaqiyatsiz natijalardan so‘ng jiddiy bosim ostida qoldi. talkSPORT bergan ma'lumotga ko‘ra, APLning navbatdagi turida «Brayton» mag‘lub etilmasa, ingliz mutaxassisi lavozimidan ayrilishi mumkin.\n\n«Ipsvich» ketma-ket 9 ta o‘yindan buyon g‘alaba qozona olmayapti. Bu seriya ishqibozlarning noroziligini kuchaytirdi.\n\nO’Nil o‘tgan yozda Kiran Makkenna kutilmaganda ketgach jamoani qabul qilib olgandi, biroq qoniqarsiz natijalar uning kelajagini xavf ostiga qo‘ydi.",
-      "image": "https://britball.net/_nw/156/63298029.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/gari_o_nil_mozhet_byt_uvolen_iz_ipsvicha_posle_matcha_s_brajtonom/2026-12-17-15606"
-    },
-    {
       "title": "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
       "short": "MYu Kalvert-Lyuinni olish imkonini boy berdi",
       "body": "«Manchester Yunayted» Dominik Kalvert-Lyuini nisbatan arzon narxda qo‘lga kiritish imkoniyatidan xabardor bo‘lgan, biroq transferni amalga oshirmadi. Jurnalist Ben Jeykobsning xabariga ko‘ra, hujumchining avvalgi shartnomasida 15 million funtlik tovon puli bandi mavjud edi.\n\nBiroq mankunianliklar bu imkoniyatdan foydalanmadi. 29 yoshli forvard «Lids»da qolishga qaror qildi va 2029 yilgacha yangi shartnoma imzoladi.\n\nYangi bitimda ham tovon puli ko‘rsatilgan bo‘lsa-da, avvalgi qulay shartlar bekor bo‘ldi. Endi «MYu» qishda boshqa hujumchilarni izlashiga to‘g‘ri keladi.",
@@ -1409,6 +1401,10 @@
       {
         "short": "MYu Fernandeshni sotmoqchi emas",
         "link": "https://t.me/premliga_uz/954"
+      },
+      {
+        "short": "O’Nil Ipsvichdan ketishi mumkin",
+        "link": "https://t.me/premliga_uz/955"
       }
     ]
   },
