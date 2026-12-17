@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
-      "short": "Lyuis-Potterning hayratlanarli gollari",
-      "body": "«Brentford»ning chap qanot himoyachisi Kin Lyuis-Potter o‘z faoliyatining ajoyib davrini o‘tkazmoqda. 25 yoshli futbolchi joriy mavsum APLda himoyachi pozitsiyasida maydonga tushib, allaqachon 5 ta gol urishga erishdi.\n\nYevropaning top-ligalari himoyachilari orasida ushbu ko‘rsatkich bo‘yicha undan faqat Alexandro Grimaldo oldinda. U «Tottenxem», «Liverpul», «Fulxem» darvozasiga gol urdi hamda «Everton» bilan bahsda dubl qayd etdi.\n\nAvvallari hujumkor vinger bo‘lgan futbolchi himoyaga o‘tkazilgach ham o‘z mahoratini yo‘qotmadi va raqib jarima maydonchasidagi imkoniyatlardan unumli foydalanmoqda.",
-      "image": "https://britball.net/_nw/155/09194607.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/5_golov_s_pozicii_levogo_zashhitnika_udivitelnaja_transformacija_kina_ljuisa_pottera/2026-12-17-15598"
-    },
-    {
       "title": "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
       "short": "Given Sherki va Messi haqida",
       "body": "«Manchester Siti»ning sobiq darvozaboni Shey Given Liga kubogi doirasida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng Rayan Sherkini Erik Kantona va Lionel Messi bilan taqqosladi.\n\nGiven uning o‘yinini shunday baholadi: «U o‘zgacha o‘yinchi. Mareska jamoasida himoya hali to‘liq yo‘lga qo‘yilmagan, biroq Messi himoyada ishlamasdan ham jahon chempionligini yutgan. Sherki atrofida jamoa tuzish mumkinmi? U buning uchun yetarlicha mahoratli».\n\nSobiq posbon Sherkining ko‘pchilik uddalay olmaydigan paslarni bera olishini hamda maydonda erkin va tabassum bilan to‘p surayotganini alohida e'tirof etdi.",
@@ -1353,6 +1345,10 @@
       {
         "short": "Everton 10 yildagi ilk yarimfinalda",
         "link": "https://t.me/premliga_uz/945"
+      },
+      {
+        "short": "Lyuis-Potterning hayratlanarli gollari",
+        "link": "https://t.me/premliga_uz/946"
       }
     ]
   },
