@@ -899,16 +899,7 @@
     "💰 «Liverpul» Klublar o‘rtasidagi JChda qatnashmagan bo‘lsa ham, FIFAdan 670 ming funt oladi",
     "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi"
   ],
-  "queue": [
-    {
-      "title": "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi",
-      "short": "Virts vaziyat yaratishda APLda peshqadam",
-      "body": "«Liverpul» yarimhimoyachisi Florian Virts joriy mavsumda 47 ta golli imkoniyat yaratib, APLda ushbu ko‘rsatkich bo‘yicha birinchi o‘ringa chiqib oldi. U eng yaqin taqibchisi Brunu Fernandeshdan bitta vaziyatga o‘zib ketgan. Shuningdek, nemis futbolchisi hisobida 5 ta golli uzatma ham bor.\n\nVirts noyabr oyida faoliyatida ilk bor APLda oyning eng yaxshi futbolchisi sovrinini qo‘lga kiritgan edi. Andoni Iraola qo‘l ostida uning pozitsiyasi markazga ko‘chirildi va jamoaning hujumkor o‘yini aynan Virts atrofida qurilmoqda.",
-      "image": "https://britball.net/_nw/156/06088495.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/virc_vozglavil_apl_po_sozdannym_momentam_i_zastavil_kritikov_zamolchat/2026-12-17-15601"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797520639.2419412,
   "recent_originals": [
     "Маурисио Почеттино: «Иногда мы планируем по две тренировки в день, но не собираемся делать ничего экстремального. Две полноценные недели тренировок пойдут «МЮ» на пользу»",
@@ -1369,6 +1360,10 @@
       {
         "short": "Liverpul FIFAdan 670 ming funt oladi",
         "link": "https://t.me/premliga_uz/951"
+      },
+      {
+        "short": "Virts vaziyat yaratishda APLda peshqadam",
+        "link": "https://t.me/premliga_uz/953"
       }
     ]
   },
