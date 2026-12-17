@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15270,
-      15271,
       15272,
       15273,
       15274,
@@ -300,7 +298,9 @@
       15571,
       15572,
       15573,
-      15574
+      15574,
+      15575,
+      15576
     ],
     "sportsru": [
       1117461088,
@@ -900,7 +900,7 @@
     "🗣 Iraola «Bornmut» bilan 4:2 haqida: «Munyos hujumchi varianti bo‘lishi mumkin. Makkonnell ajoyib o‘yin o‘tkazdi, Nyoni munosib saviya ko‘rsatmoqda»"
   ],
   "queue": [],
-  "gemini_next": 1797494749.4573097,
+  "gemini_next": 1797496167.5949233,
   "recent_originals": [
     "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты",
     "Хендерсона оштрафовали на 440 фунтов за превышение скорости по дороге на матч АПЛ в прошлом сезоне",
@@ -1292,5 +1292,5 @@
     ]
   },
   "digest_sent": "2026-12-16",
-  "last_error": "2026-12-17 07:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-17 08:19 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
