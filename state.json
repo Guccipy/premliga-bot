@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
-      "short": "Kanchelskis Safonov haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis «PSJ» posboni Matvey Safonovning Parij klubidagi o‘ninchi sovrini haqida fikr bildirdi. Chorshanba kuni «PSJ» FIFA Qit'alararo kubogi finalida Janubiy Afrikaning «Mamelodi Sundowns» klubini 2:0 hisobida mag‘lub etdi.\n\nKanchelskis Safonovni eng muvaffaqiyatli rossiyalik futbolchi deb atadi: «Bir-ikki yilda shuncha sovrin yutish katta mehnat. O‘ylaymanki, yaqin 20 yilda hech kim unga yaqinlasholmaydi. U o‘z vaqtida ketdi va bu hali cheklov emas».\n\nSobiq futbolchining ta'kidlashicha, uning faoliyatidagi keyingi qadam «Bavariya», «Real» yoki Angliyadagi kuchli klublar bo‘lishi kerak.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/488/6/share/c521c8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474886-kanchelskis-o-safonove-samyj-uspeshnyj-rossijskij-futbolist-nikto-i-bl.html"
-    },
-    {
       "title": "🎯 «Arsenal» va Nusa yanvardagi o‘tish bo‘yicha kelishib oldi. «RB Leyptsig» vingerni qishda sotmoqchi emas (Florian Plettenberg)",
       "short": "Arsenal Nusa bilan kelishib oldi",
       "body": "«Arsenal» Antonio Nusani sotib olishga yaqinlashdi. London klubi «RB Leyptsig» vingerining vakillari bilan yanvardagi transfer bo‘yicha kelishuvga erishib bo‘ldi.\n\nBiroq nemis klubi 21 yoshli norvegiyalik futbolchini qishki transfer oynasida sotmoqchi emas. Yozda bu transfer amalga oshishi mumkin bo‘ladi.\n\nAvvalroq futbolchiga «Chelsi» va «PSJ» klublari ham qiziqish bildirayotgani haqida xabarlar berilgan edi. Nusa joriy Bundesligada 13 o‘yinda 5 gol urdi va 7 assist amalga oshirdi.",
@@ -1449,6 +1441,10 @@
       {
         "short": "MYu Simakan ijarasini muhokama qilmoqda",
         "link": "https://t.me/premliga_uz/968"
+      },
+      {
+        "short": "Kanchelskis Safonov haqida gapirdi",
+        "link": "https://t.me/premliga_uz/969"
       }
     ]
   },
