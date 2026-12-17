@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15293,
-      15294,
-      15295,
       15296,
       15297,
       15298,
@@ -300,7 +297,10 @@
       15596,
       15597,
       15598,
-      15599
+      15599,
+      15602,
+      15600,
+      15601
     ],
     "sportsru": [
       1117461170,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚔️ «Chelsi», «Arsenal» va «Fulxem» «Sevilya» himoyachisi uchun kurashga qo‘shildi",
-    "🗣 Evra Morgan bilan suhbatda «Man Siti» ishi haqida: «Maydonda yutaman va yutqazaman. Ularning qilgan ishi ajoyib edi»",
     "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
     "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
     "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»",
@@ -897,13 +895,22 @@
     "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
     "💥 «Arsenal»dan 84 pogʻona pastda: «Flitvud Taun» qanday qilib Liga kubogining bosh sensatsiyasiga aylandi",
     "🤷‍♂️ «KPR» Evraning «Man Siti»ning 2012 yildagi chempionlik o‘yini haqidagi so‘zlariga «MYu» yetakchilik qilgan jadvalni ko‘rsatib javob qaytardi: «Aytgancha, 8 ochkolik farq🤷‍♂️»",
-    "😂 Santa qiyofasidagi Xoland «MYu»ning yosh muxlisi bilan uchrashdi — bola dadasi sabab «Siti»ni yoqtirmasligini tan oldi"
+    "😂 Santa qiyofasidagi Xoland «MYu»ning yosh muxlisi bilan uchrashdi — bola dadasi sabab «Siti»ni yoqtirmasligini tan oldi",
+    "💰 «Liverpul» Klublar o‘rtasidagi JChda qatnashmagan bo‘lsa ham, FIFAdan 670 ming funt oladi",
+    "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi"
   ],
-  "queue": [],
-  "gemini_next": 1797515228.6211848,
+  "queue": [
+    {
+      "title": "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi",
+      "short": "Virts vaziyat yaratishda APLda peshqadam",
+      "body": "«Liverpul» yarimhimoyachisi Florian Virts joriy mavsumda 47 ta golli imkoniyat yaratib, APLda ushbu ko‘rsatkich bo‘yicha birinchi o‘ringa chiqib oldi. U eng yaqin taqibchisi Brunu Fernandeshdan bitta vaziyatga o‘zib ketgan. Shuningdek, nemis futbolchisi hisobida 5 ta golli uzatma ham bor.\n\nVirts noyabr oyida faoliyatida ilk bor APLda oyning eng yaxshi futbolchisi sovrinini qo‘lga kiritgan edi. Andoni Iraola qo‘l ostida uning pozitsiyasi markazga ko‘chirildi va jamoaning hujumkor o‘yini aynan Virts atrofida qurilmoqda.",
+      "image": "https://britball.net/_nw/156/06088495.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/virc_vozglavil_apl_po_sozdannym_momentam_i_zastavil_kritikov_zamolchat/2026-12-17-15601"
+    }
+  ],
+  "gemini_next": 1797520639.2419412,
   "recent_originals": [
-    "7000 голов «Челси», 210 результативных действий Холанда и исторический хет-трик Джексона",
-    "«Интер» хочет продать Стоунза в январе и предложил защитника английским клубам. «Нерадзурри» подписали Джона летом",
     "Маурисио Почеттино: «Иногда мы планируем по две тренировки в день, но не собираемся делать ничего экстремального. Две полноценные недели тренировок пойдут «МЮ» на пользу»",
     "«ПСЖ» включил Нусу из «Лейпцига» в шорт-лист. Вингера, интересующего «Арсенал» и «Челси», оценивают в 85 млн евро (L’Équipe)",
     "Вероятность вылета «МЮ» из АПЛ – 39%. Выше только у «Сандерленда», «Ковентри», «Кристал Пэлас» и «Ипсвича» (Opta)",
@@ -1051,7 +1058,9 @@
     "Гивен о Шерки: «У Марески не налажена игра в обороне, но Месси выиграл ЧМ, не отрабатывая в защите. Райан может то, что не под силу большинству, играет с улыбкой»",
     "На 84 позиции ниже «Арсенала»: Как «Флитвуд Таун» стал главной сенсацией Кубка Лиги",
     "«КПР» ответили Эвра на слова о чемпионском матче «Ман Сити» в 2012-м, показав таблицу с лидирующим «МЮ» по ходу сезона: «8 очков отрыва, к слову🤷‍♂️»",
-    "Холанд в образе Санты встретился с юным фанатом «МЮ» – мальчик признался, что не любит «Сити» из-за папы 😂"
+    "Холанд в образе Санты встретился с юным фанатом «МЮ» – мальчик признался, что не любит «Сити» из-за папы 😂",
+    "«Ливерпуль» получит £670 тысяч от ФИФА, несмотря на отсутствие на клубном ЧМ",
+    "Флориан Вирц возглавил АПЛ по созданным моментам и заставил критиков замолчать"
   ],
   "daily": {
     "2026-12-16": [
@@ -1356,6 +1365,10 @@
       {
         "short": "Xoland Santa qiyofasida yosh «MYu» muxlisini uchratdi",
         "link": "https://t.me/premliga_uz/950"
+      },
+      {
+        "short": "Liverpul FIFAdan 670 ming funt oladi",
+        "link": "https://t.me/premliga_uz/951"
       }
     ]
   },
