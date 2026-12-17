@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🛫 Rayan Ait-Nuri «Atletiko»ga o‘tish uchun «Manchester Siti»ni tark etishi mumkin",
-      "short": "Ait-Nuri «Siti»dan «Atletiko»ga o'tishi mumkin",
-      "body": "«Manchester Siti»ning chap qanot himoyachisi Rayan Ait-Nuri yanvar oyida klubini o'zgartirishi mumkin. Jazoirlik futbolchi faoliyatini Madridning «Atletiko»sida davom ettirishi ehtimoli bor.\n\nEnso Mareska avvalroq himoyachining kam o'ynashini yuqori raqobat bilan izohlagan edi. Futbolchi hozircha ketish istagini rasman bildirmagan. U APLda o'ynamay, asosan Liga kubogida maydonga tushmoqda va «Bredford»ga qarshi bahsda (5:0) gol urdi.\n\n«Atletiko»da esa chap himoya pozitsiyasida muammolar mavjud, shu bois jazoirlik himoyachining hujumkor fazilatlari ularga asqotishi mumkin.",
-      "image": "https://britball.net/_nw/155/97551034.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/rajan_ait_nuri_mozhet_pokinut_manchester_siti_radi_transfera_v_atletiko/2026-12-17-15581"
-    },
-    {
       "title": "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
       "short": "«Arsenal» «Milan»ning yosh iqtidorini kuzatmoqda",
       "body": "«Arsenal» «Milan»ning 17 yoshli markaziy himoyachisi Yanis Messaudiga jiddiy qiziqish bildirmoqda. TEAMtalk ma'lumotlariga ko'ra, London klubi skautlari futbolchini bevosita ko'rish uchun bir necha bor Italiyaga borgan.\n\nMessaudi 2024 yilda «Rasing» klubidan «Milan»ga kelib qo'shilgan va yoshlar jamoasining doimiy futbolchisiga aylangan. Foot Mercato xabariga ko'ra, Jazoir o'smirlar terma jamoasi a'zosi «Borussiya Dortmund» e'tiborida ham turibdi.\n\nBiroq hozircha rasmiy taklif tushmagan. Himoyachining shartnomasi 2028 yilgacha mo'ljallangan, shu sababli uning yanvarda ketishi dargumon.",
@@ -1329,6 +1321,10 @@
       {
         "short": "«Liverpul» yosh to'purarini ijaraga yubormoqchi",
         "link": "https://t.me/premliga_uz/936"
+      },
+      {
+        "short": "Ait-Nuri «Siti»dan «Atletiko»ga o'tishi mumkin",
+        "link": "https://t.me/premliga_uz/937"
       }
     ]
   },
