@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
-      "short": "Everton 10 yildagi ilk yarimfinalda",
-      "body": "«Everton» 10 yil ichida ilk bor yirik kubok yarimfinaliga chiqish ostonasida turibdi. Mersisaydliklar Angliya Liga kubogi chorakfinalida 4-divizion vakili «Flitvud Taun»ga qarshi bahs olib boradi.\n\nKlub 1995 yildan buyon birorta ham sovrin yutmagan, Liga kubogi esa jamoaga hali umuman nasib etmagan. Bosh murabbiy Devid Moyes sariq kartochkalari sabab diskvalifikatsiya qilingan, jamoani maydonga uning yordamchisi Alan Irvin boshlab tushadi.\n\n«Flitvud Taun» esa turnirning bosh shov-shuviga aylanib, avvalgi bosqichda «Arsenal»ni penaltilar seriyasida musobaqadan chiqarib yuborgan edi.",
-      "image": "https://britball.net/_nw/155/71475494.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pervyj_polufinal_za_10_let_ehverton_mozhet_priblizitsja_k_zaversheniju_31_letnej_trofejnoj_zasukhi/2026-12-17-15597"
-    },
-    {
       "title": "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
       "short": "Lyuis-Potterning hayratlanarli gollari",
       "body": "«Brentford»ning chap qanot himoyachisi Kin Lyuis-Potter o‘z faoliyatining ajoyib davrini o‘tkazmoqda. 25 yoshli futbolchi joriy mavsum APLda himoyachi pozitsiyasida maydonga tushib, allaqachon 5 ta gol urishga erishdi.\n\nYevropaning top-ligalari himoyachilari orasida ushbu ko‘rsatkich bo‘yicha undan faqat Alexandro Grimaldo oldinda. U «Tottenxem», «Liverpul», «Fulxem» darvozasiga gol urdi hamda «Everton» bilan bahsda dubl qayd etdi.\n\nAvvallari hujumkor vinger bo‘lgan futbolchi himoyaga o‘tkazilgach ham o‘z mahoratini yo‘qotmadi va raqib jarima maydonchasidagi imkoniyatlardan unumli foydalanmoqda.",
@@ -1357,6 +1349,10 @@
       {
         "short": "Dikov Man Siti haqida gapirdi",
         "link": "https://t.me/premliga_uz/944"
+      },
+      {
+        "short": "Everton 10 yildagi ilk yarimfinalda",
+        "link": "https://t.me/premliga_uz/945"
       }
     ]
   },
