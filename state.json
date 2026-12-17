@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
-      "short": "Dikov Man Siti haqida gapirdi",
-      "body": "«Manchester Siti»ning sobiq hujumchisi Pol Dikov Premyer-ligadagi so‘nggi 8 ta o‘yinda atigi 1 ta g‘alaba qayd etilganiga qaramay, Entso Mareska bosim ostida emasligini bildirdi.\n\nShotlandiyalik faxriy Gvardiolaning ketishi ortidan jamoaga vaqt zarurligini ta'kidladi: «Venger «Arsenal»dan, Fergyuson «MYu»dan va Klopp «Liverpul»dan ketganida nimalar bo‘lganiga qarang. Bundan tashqari, jamoani Rodri, Stounz va Bernardu Silva kabi yetakchilar ham tark etdi».\n\nDikovning aytishicha, mavsum startidagi 8 ta ketma-ket g‘alaba muxlislarda asossiz yuqori umidlar uyg‘otib, o‘ziga xos tuzoq vazifasini o‘tadi.",
-      "image": "https://britball.net/_nw/155/07817505.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/uspeshnyj_start_stal_lovushkoj_pol_dikov_objasnil_zavyshennye_ozhidanija_ot_manchester_siti/2026-12-17-15596"
-    },
-    {
       "title": "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
       "short": "Everton 10 yildagi ilk yarimfinalda",
       "body": "«Everton» 10 yil ichida ilk bor yirik kubok yarimfinaliga chiqish ostonasida turibdi. Mersisaydliklar Angliya Liga kubogi chorakfinalida 4-divizion vakili «Flitvud Taun»ga qarshi bahs olib boradi.\n\nKlub 1995 yildan buyon birorta ham sovrin yutmagan, Liga kubogi esa jamoaga hali umuman nasib etmagan. Bosh murabbiy Devid Moyes sariq kartochkalari sabab diskvalifikatsiya qilingan, jamoani maydonga uning yordamchisi Alan Irvin boshlab tushadi.\n\n«Flitvud Taun» esa turnirning bosh shov-shuviga aylanib, avvalgi bosqichda «Arsenal»ni penaltilar seriyasida musobaqadan chiqarib yuborgan edi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Chelsi Stounzni APLga qaytarishi mumkin",
         "link": "https://t.me/premliga_uz/943"
+      },
+      {
+        "short": "Dikov Man Siti haqida gapirdi",
+        "link": "https://t.me/premliga_uz/944"
       }
     ]
   },
