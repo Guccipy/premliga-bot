@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ Alan Shirer «Manchester Yunayted» APLdan tushib ketishi mumkinligini aytdi",
-      "short": "Shirer MYu APLdan tushib ketishini taxmin qildi",
-      "body": "Angliyalik afsonaviy hujumchi Alan Shirer «Manchester Yunayted» 2026/27 yilgi mavsum yakunida Premer-ligadan chiqib ketishi mumkin deb hisoblaydi. Uning fikricha, jamoa Maurisio Pochettino tayinlangach yanada yomonroq o‘ynay boshladi.\n\n«Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mankunianliklar 15 o‘yinda 11 ochko jamg‘arib, 19-o‘rinni egallab turibdi. Pochettino kelganidan berigacha barcha musobaqalardagi g‘alabalar foizi 20 foizdan 14 foizga tushib ketdi, urilgan gollar soni kamayib, o‘tkazib yuborilganlar ko‘paydi.\n\nShirerning ta'kidlashicha, jamoa taktik jihatdan o‘zgarmasa va himoyani kuchaytirmasa, turnirdan chiqib ketish xavfi juda yuqori.",
-      "image": "https://britball.net/_nw/156/34214290.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/alan_shirer_predrek_manchester_junajted_vylet_iz_apl/2026-12-17-15624"
-    },
-    {
       "title": "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
       "short": "Pol Insga ayblov qo‘yildi",
       "body": "«Manchester Yunayted», «Liverpul» va Angliya terma jamoasining sobiq yarimhimoyachisi Pol Insga politsiya xodimiga hujum qilish, hibsga olish paytida qarshilik ko‘rsatish va yo‘l harakati qoidalarini buzish bo‘yicha ayblovlar qo‘yildi.\n\nHodisa 16 dekabr kuni Neston shahrida sodir bo‘lgan. Politsiyachilar tezlikni oshirgan avtomobilni payqashgan, 59 yoshli Ins esa darhol to‘xtamay, ushlanish paytida qarshilik ko‘rsatgan. Sobiq futbolchiga jami beshta ayblov qo‘yilgan.\n\nIns garov evaziga qo‘yib yuborildi. Sud majlisi 2027 yilning 15 fevraliga belgilangan.",
@@ -1289,6 +1281,10 @@
       {
         "short": "Nottingem Forest Murilyoni sotmoqchi emas",
         "link": "https://t.me/premliga_uz/977"
+      },
+      {
+        "short": "Shirer MYu APLdan tushib ketishini taxmin qildi",
+        "link": "https://t.me/premliga_uz/978"
       }
     ]
   },
