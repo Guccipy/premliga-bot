@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚑 «Xall Siti» o‘zining bosh to‘puraridan yanvar oxirigacha mahrum bo‘ldi",
-      "short": "Xall Siti yetakchisi jarohat oldi",
-      "body": "«Xall Siti» hujumchisi Oli Makberni sonning to‘rt boshli mushagi jarohati sababli taxminan besh haftaga safdan chiqdi. 30 yoshli shotlandiyalik futbolchi «Tottenxem»ga qarshi o‘yin oldidan chigal yozdi mashqlarida og‘riq his qilgan, ammo asosiy tarkibda maydonga tushib, penaltidan gol urgan va 60-daqiqada almashtirilgan edi.\n\nMakberni APLning 8 ta o‘yinini, jumladan «Manchester Siti», «Liverpul» va «Lids»ga qarshi bahslarni o‘tkazib yuborishi mumkin. Shuningdek, u Angliya kubogida «Brentford»ga qarshi bellashuvda ham o‘ynamaydi.\n\nFormada bo‘lgan hujumchi APLdagi oxirgi 8 o‘yinda 7 ta gol urib, «Xall Siti»ning 6-o‘ringa ko‘tarilishiga munosib hissa qo‘shgan edi.",
-      "image": "https://britball.net/_nw/156/83364417.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/khall_siti_lishilsja_svoego_glavnogo_bombardira_do_konca_janvarja/2026-12-17-15627"
-    },
-    {
       "title": "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
       "short": "Olid murabbiylikdagi stereotiplar haqida gapirdi",
       "body": "«Manchester Yunayted» ayollar jamoasi bosh murabbiyi Yeva Olid faoliyatida duch kelgan qarashlar va kamsitishlar haqida gapirib berdi. Ispaniyalik mutaxassis qo‘l ostida jamoa Ayollar Superligasida 5-o‘rinni egallab turibdi va mag‘lubiyatsiz 15 ta o‘yinlik rekord seriyani qayd etmoqda.\n\nOlidning so‘zlariga ko‘ra, 15 yil oldin insonlar pardoz qilgan, uzun soch va tirnoqlarga ega bo‘lgan ayol kishi jamoani boshqara olishiga ishonishmagan. Bu stereotiplar uni yanada ko‘proq mehnat qilishga undagan.\n\nMurabbiy har doim ayollar va erkaklar uchun teng imkoniyatlar yaratilishi uchun kurashishini ta'kidladi.",
@@ -1281,6 +1273,10 @@
       {
         "short": "Pol Insga ayblov qo‘yildi",
         "link": "https://t.me/premliga_uz/979"
+      },
+      {
+        "short": "Xall Siti yetakchisi jarohat oldi",
+        "link": "https://t.me/premliga_uz/980"
       }
     ]
   },
