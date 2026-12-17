@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
-      "short": "Uch klub «Chelsi»dan tovon talab qilmoqda",
-      "body": "«Lester Siti», «Liverpul» va «Tottenxem» «Chelsi»dan Roman Abramovich egaligi davrida Angliya futbol assotsiatsiyasi va Premyer-liga qoidalarini buzgani uchun kompensatsiya to‘lashni talab qilmoqda.\n\nDastlab bu masalani «Lester» ko‘targan bo‘lsa, keyinchalik unga yana ikki ingliz klubi qo‘shildi. Gap sobiq xo‘jayin boshqaruvi paytidagi qoidabuzarliklar haqida bormoqda.\n\nHozircha talab qilinayotgan tovon pulining moliyaviy tafsilotlari ochiqlanmagan. Kelishuvga erishilgan taqdirda bu uch klub qancha summa olishi hozircha noma'lum.",
-      "image": "https://britball.net/_nw/156/93523862.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/lester_liverpul_i_tottenkhehm_dobivajutsja_kompensacii_ot_chelsi/2026-12-17-15615"
-    },
-    {
       "title": "🎯 «Chelsi» Antonio Nusa transferi bo‘yicha rasmiy so‘rov yubordi",
       "short": "«Chelsi» Nusa transferi bo‘yicha so‘rov berdi",
       "body": "«Chelsi» «RB Leypsig» vingeri Antonio Nusa bo‘yicha nemis klubiga rasmiy so‘rov yo‘lladi. 21 yoshli Norvegiya terma jamoasi a'zosi, shuningdek, «Arsenal» ustozi Mikel Artetaning ham transfer ro‘yxatida bor.\n\n«RB Leypsig» Nusani yanvarda sotishga tayyor, ammo futbolchi uchun taxminan 108 million funt sterling talab qilishi mumkin.\n\n«Chelsi» kelishuvga Jeymi Gittensni qo‘shishni taklif etmoqda. O‘yin amaliyotiga ega bo‘lmayotgan 22 yoshli vingerga «Leypsig»dan tashqari «Milan» va «Roma» ham qiziqish bildirmoqda.",
@@ -1421,6 +1413,10 @@
       {
         "short": "Alonso «Chelsi»ning standartlardagi o‘sishi haqida",
         "link": "https://t.me/premliga_uz/961"
+      },
+      {
+        "short": "Uch klub «Chelsi»dan tovon talab qilmoqda",
+        "link": "https://t.me/premliga_uz/962"
       }
     ]
   },
