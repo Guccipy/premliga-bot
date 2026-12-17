@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📤 «Liverpul» 15 o‘yinda 18 ta gol urgan futbolchisini ijaraga yubormoqchi",
-      "short": "«Liverpul» yosh to'purarini ijaraga yubormoqchi",
-      "body": "«Liverpul» yosh hujumchisi Uill Raytni kattalar futbolida tajriba to'plashi uchun 2026/27 yilgi mavsumning ikkinchi yarmida ijaraga berishni rejalashtirmoqda.\n\n18 yoshli forvard asosiy jamoada hali debyut qilmagan bo'lsa-da, joriy mavsumda 15 ta o'yinda 18 ta gol urdi va 10 ta gol bilan UEFA Yoshlar ligasining eng yaxshi to'purari bo'lib turibdi. Avvalroq Andoni Iraola Raytni hujumni kuchaytirish varianti sifatida tilga olgandi.\n\nThe Athletic jurnalisti Endi Jonsning yozishicha, unga bir nechta klublar, xususan quyi ligalar, Shotlandiya va boshqa Yevropa jamoalari qiziqmoqda.",
-      "image": "https://britball.net/_nw/155/11352336.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_nameren_otpravit_v_arendu_igroka_zabivshego_18_golov_v_15_matchakh/2026-12-17-15580"
-    },
-    {
       "title": "🛫 Rayan Ait-Nuri «Atletiko»ga o‘tish uchun «Manchester Siti»ni tark etishi mumkin",
       "short": "Ait-Nuri «Siti»dan «Atletiko»ga o'tishi mumkin",
       "body": "«Manchester Siti»ning chap qanot himoyachisi Rayan Ait-Nuri yanvar oyida klubini o'zgartirishi mumkin. Jazoirlik futbolchi faoliyatini Madridning «Atletiko»sida davom ettirishi ehtimoli bor.\n\nEnso Mareska avvalroq himoyachining kam o'ynashini yuqori raqobat bilan izohlagan edi. Futbolchi hozircha ketish istagini rasman bildirmagan. U APLda o'ynamay, asosan Liga kubogida maydonga tushmoqda va «Bredford»ga qarshi bahsda (5:0) gol urdi.\n\n«Atletiko»da esa chap himoya pozitsiyasida muammolar mavjud, shu bois jazoirlik himoyachining hujumkor fazilatlari ularga asqotishi mumkin.",
@@ -1333,6 +1325,10 @@
       {
         "short": "«Trabzonspor» Onanani butunlay sotib olmoqchi",
         "link": "https://t.me/premliga_uz/935"
+      },
+      {
+        "short": "«Liverpul» yosh to'purarini ijaraga yubormoqchi",
+        "link": "https://t.me/premliga_uz/936"
       }
     ]
   },
