@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15310,
-      15311,
-      15313,
-      15312,
       15314,
       15315,
       15316,
@@ -300,13 +296,13 @@
       15614,
       15615,
       15621,
-      15625
+      15625,
+      15616,
+      15589,
+      15617,
+      15618
     ],
     "sportsru": [
-      1117461336,
-      1117461417,
-      1117461487,
-      1117461546,
       1117461548,
       1117461552,
       1117461587,
@@ -602,7 +598,11 @@
       1117474428,
       1117474478,
       1117474633,
-      1117474745
+      1117474745,
+      1117474818,
+      1117474886,
+      1117474887,
+      1117474904
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
-    "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi",
-    "💸 Moliyaviy falokat: «Manchester Yunayted» APLdan chiqib ketsa nimalarni yo‘qotadi",
-    "⚡️ Sherkida Liga kubogining «Bredford»ga qarshi o‘yinida 51 daqiqada 1+3 natija",
-    "🗣 Patris Evra: ««MYu»ning chiqib ketishini xohlayman — balki egalari klubni sotib yuborar. Shunda hammasini toza sahifadan boshlaymiz»",
-    "⚔️ «Chelsi» va «MYu» qishda Kuansani sotib olmoqchi. «Bayer» himoyachini sotmoqchi emas",
-    "🗣 Mareska «Bredford» bilan 5:0 dan so‘ng: «Bizga Sherki va boshqalardan aynan shunday kayfiyat yetishmayotgandi»",
     "🏆 «Manchester Siti» javobsiz beshta gol urib, Liga kubogi yarimfinaliga chiqdi",
     "🗣 Emmanuel Peti: «Men «Manchester Yunayted»ning ba'zi futbolchilari bilan kiyinish xonasida urishgan bo‘lardim»",
     "⚖️ Xovard Uebb «Manchester Siti» «Arsenal»ga qarshi o‘yinda halol penaltidan mahrum bo‘lganini tan oldi",
@@ -897,18 +890,67 @@
     "🗣 Xabi Alonso «Chelsi» standart vaziyatlarda nega o‘sishga erishganini tushuntirdi",
     "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
     "🎯 «Chelsi» Antonio Nusa transferi bo‘yicha rasmiy so‘rov yubordi",
-    "🗣 Alan Shirer «Nyukasl»ning yangi stadion qurish qarorini qo‘llab-quvvatladi"
+    "🗣 Alan Shirer «Nyukasl»ning yangi stadion qurish qarorini qo‘llab-quvvatladi",
+    "🎯 Butun «Tottenxem» qancha urgan bo‘lsa, shuncha gol urmoqda: Nima uchun Vangelis Pavlidis londonliklarga kerak",
+    "🗣 Alonso: Rodjers top-futbolchiga aylanish uchun to‘g‘ri yo‘lda",
+    "🎯 «Valensiya» «Aston Villa» hujumchisi bilan hujumni kuchaytirmoqchi",
+    "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
+    "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
+    "🎯 «Arsenal» va Nusa yanvardagi o‘tish bo‘yicha kelishib oldi. «RB Leyptsig» vingerni qishda sotmoqchi emas (Florian Plettenberg)",
+    "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»"
   ],
-  "queue": [],
-  "gemini_next": 1797530155.338533,
+  "queue": [
+    {
+      "title": "🗣 Alonso: Rodjers top-futbolchiga aylanish uchun to‘g‘ri yo‘lda",
+      "short": "Alonso Rodjers haqida gapirdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso Morgan Rodjersning London klubidagi birinchi mavsumidagi o‘yiniga baho berdi. Dushanba kuni «Chelsi» «Aston Villa»ga qarshi o‘ynaydi va Rodjers yozda 117 million funt evaziga o‘tganidan beri sobiq jamoasi bilan birinchi marta to‘qnash keladi.\n\nAlonso uning moslashuvini yuqori baholadi: «U juda yaxshi moslashdi. U aqlli, raqobatbardosh va turli pozitsiyalarda o‘ynay oladi. O‘ylaymanki, u hali o‘sishi mumkin, chunki u yosh, muvaffaqiyatga tashna va ajoyib futbol sifatlariga ega».\n\nIspaniyalik mutaxassisning ta'kidlashicha, Rodjers jamoa o‘yiniga katta ta'sir ko‘rsatmoqda va Angliya terma jamoasi asosiy tarkibida tez-tez maydonga tushmoqda. Alonso u top-futbolchiga aylanish uchun to‘g‘ri yo‘lda ekanini qo‘shimcha qildi.",
+      "image": "https://britball.net/_nw/156/16340958.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/alonso_rodzhers_na_pravilnom_puti_k_tomu_chtoby_stat_top_igrokom/2026-12-17-15617"
+    },
+    {
+      "title": "🎯 «Valensiya» «Aston Villa» hujumchisi bilan hujumni kuchaytirmoqchi",
+      "short": "Valensiya Avramni ijara olmoqchi",
+      "body": "«Valensiya» qishki transfer oynasida «Aston Villa» hujumchisi Temmi Avramni icaraga olish bo‘yicha muzokaralarni faollashtirdi. 29 yoshli ingliz futbolchisi sport direktori Braulio Vaskesning jamoa hujum chizig‘ini kuchaytirish uchun nomzodlar ro‘yxatidan joy olgan.\n\nBosh murabbiy Xavyer Agirre kuchli markaziy hujumchi va qanotda ham harakat qila oladigan harakatchan o‘yinchini tarkibga qo‘shib olmoqchi. Biroq hozircha klubning transfer byudjeti hali aniq belgilanmagan.\n\nAvram 2026-yilning yanvarida «Beshiktash»dan 20 million yevro evaziga «Aston Villa»ga qaytgan edi. Ammo u Unai Emeri jamoasining asosiy tarkibidan joy ola olmadi. «Valensiya» uni joriy mavsum oxirigacha ijaraga olishga umid qilmoqda.",
+      "image": "https://britball.net/_nw/156/09483023.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/valensija_namerena_usilit_ataku_napadajushhim_aston_villy/2026-12-17-15618"
+    },
+    {
+      "title": "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
+      "short": "MYu Simakan ijarasini muhokama qilmoqda",
+      "body": "«Manchester Yunayted» «Al-Nasr» himoyachisi Mohamed Simakanga qiziqish bildirmoqda. Angliya klubining skauting bo‘yicha direktori Kristofer Vivell so‘nggi kunlarda saudiyaliklar bilan o‘yinchini mavsum oxirida sotib olish huquqi bilan ijaraga olish masalasini muhokama qildi.\n\nTo‘liq transfer summasi taxminan 45 million funtni tashkil etishi mumkin. «Yunayted» markaziy himoyani kuchaytirish uchun Dortmundning «Borussiya» klubidan Niko Shlotterbek nomzodini ham ko‘rib chiqmoqda, ammo nemis klubi u uchun 60 million funtgacha talab qilishi mumkin.\n\nShuningdek, «MYu» Djerred Brentueyt, Kelvin Bassi va Entoni Robinsonni kuzatmoqda. Simakan ushbu mavsumda Saudiyada 11 o‘yinda 1 gol va 1 assist qayd etgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/481/8/share/aaf480_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474818-myu-obsuzhdaet-s-al-nasrom-arendu-zashhitnika-simakana-s-pravom-vykupa.html"
+    },
+    {
+      "title": "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
+      "short": "Kanchelskis Safonov haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis «PSJ» posboni Matvey Safonovning Parij klubidagi o‘ninchi sovrini haqida fikr bildirdi. Chorshanba kuni «PSJ» FIFA Qit'alararo kubogi finalida Janubiy Afrikaning «Mamelodi Sundowns» klubini 2:0 hisobida mag‘lub etdi.\n\nKanchelskis Safonovni eng muvaffaqiyatli rossiyalik futbolchi deb atadi: «Bir-ikki yilda shuncha sovrin yutish katta mehnat. O‘ylaymanki, yaqin 20 yilda hech kim unga yaqinlasholmaydi. U o‘z vaqtida ketdi va bu hali cheklov emas».\n\nSobiq futbolchining ta'kidlashicha, uning faoliyatidagi keyingi qadam «Bavariya», «Real» yoki Angliyadagi kuchli klublar bo‘lishi kerak.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/488/6/share/c521c8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474886-kanchelskis-o-safonove-samyj-uspeshnyj-rossijskij-futbolist-nikto-i-bl.html"
+    },
+    {
+      "title": "🎯 «Arsenal» va Nusa yanvardagi o‘tish bo‘yicha kelishib oldi. «RB Leyptsig» vingerni qishda sotmoqchi emas (Florian Plettenberg)",
+      "short": "Arsenal Nusa bilan kelishib oldi",
+      "body": "«Arsenal» Antonio Nusani sotib olishga yaqinlashdi. London klubi «RB Leyptsig» vingerining vakillari bilan yanvardagi transfer bo‘yicha kelishuvga erishib bo‘ldi.\n\nBiroq nemis klubi 21 yoshli norvegiyalik futbolchini qishki transfer oynasida sotmoqchi emas. Yozda bu transfer amalga oshishi mumkin bo‘ladi.\n\nAvvalroq futbolchiga «Chelsi» va «PSJ» klublari ham qiziqish bildirayotgani haqida xabarlar berilgan edi. Nusa joriy Bundesligada 13 o‘yinda 5 gol urdi va 7 assist amalga oshirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/488/7/share/5e9cfe_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474887-arsenal-i-nusa-dogovorilis-o-perexode-v-yanvare-rb-lejpczig-ne-nameren.html"
+    },
+    {
+      "title": "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»",
+      "short": "Evra Ronaldu ketishi haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra Pirs Morgan bilan suhbatda Krishtianu Ronaldu atrofidagi vaziyat bo‘yicha o‘z fikrlarini bildirdi. Evra murabbiylar Ronaldu hisobidan o‘z nomlarini ko‘tarmoqchi bo‘lishganini ta'kidladi.\n\nEvraning so‘zlariga ko‘ra, Erik ten Xag uch oydan keyin ham Krishtianu haqida gapirishda davom etgan. Ronaldu uning o‘ziga oilasiga hurmatsizlik qilishgani sababli klubdan ketganini va juda g‘azabda bo‘lganini aytgan.\n\n«Odamlar parda ortida nima bo‘layotganini tushunishmaydi. «U juda qari, u himoyalanmaydi» deyishadi. Xo‘sh, Messi qachon himoyada o‘ynaganini ko‘rgansiz?» — deya qo‘shimcha qildi Evra.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/490/4/share/8e14f7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474904-evra-ob-uxode-ronaldu-iz-myu-krishtianu-skazal-chto-k-ego-seme-proyavi.html"
+    }
+  ],
+  "gemini_next": 1797532983.04992,
   "recent_originals": [
-    "«Ливерпуль» готовит новый контракт для Рио Нгумоа с существенным повышением зарплаты",
-    "Джеррард назвал главную проблему атаки «Ливерпуля» после ничьей с «Лидсом»",
-    "«Челси» и «Арсенал» поборются с «ПСЖ» за Антонио Нусу стоимостью 71 млн фунтов",
-    "46 пропущенных голов: оборона «Манчестер Юнайтед» стала худшей среди клубов топ-5 лиг Европы",
-    "Энцо Мареска подвёл итоги первых четырёх месяцев работы в «Манчестер Сити»",
-    "Автогол Кински и пенальти Макберни принесли «Халл Сити» победу над «Тоттенхэмом»",
-    "Кертис Джонс объяснил, почему отказался от мечты стать капитаном «Ливерпуля» ради «Интера»",
     "Энцо Мареска признался, что обвинения против «Манчестер Сити» не волновали его при назначении",
     "«Наполи» начал переговоры с «Манчестер Юнайтед» по трансферу Джошуа Зиркзе",
     "Жозе Моуринью заблокировал трансфер Эндрика в «Манчестер Юнайтед»",
@@ -1051,7 +1093,14 @@
     "«Его трудно не выпускать»: Ираола высказался о прогрессе Трея Ньони",
     "«Лестер», «Ливерпуль» и «Тоттенхэм» добиваются компенсации от «Челси»",
     "«Челси» направил официальный запрос по трансферу Антонио Нусы",
-    "Алан Ширер поддержал строительство нового стадиона «Ньюкасла»"
+    "Алан Ширер поддержал строительство нового стадиона «Ньюкасла»",
+    "Забивает столько же, сколько весь «Тоттенхэм»: почему Вангелис Павлидис нужен лондонцам",
+    "Алонсо: Роджерс на правильном пути к тому, чтобы стать топ-игроком",
+    "«Валенсия» намерена усилить атаку нападающим «Астон Виллы»",
+    "«МЮ» обсуждает с «Аль-Насром» аренду защитника Симакана с правом выкупа за 45 млн фунтов",
+    "Канчельскис о Сафонове: «Самый успешный российский футболист, никто и близко не подойдет в ближайшие лет 20. Следующий шаг – «Бавария» или «Реал», сильные клубы в Англии»",
+    "«Арсенал» и Нуса договорились о переходе в январе. «РБ Лейпциг» не намерен продавать вингера зимой (Флориан Плеттенберг)",
+    "Эвра об уходе Роналду из «МЮ»: «Криштиану сказал, что к его семье проявили неуважение. «Он слишком стар, он не защищается». А где вы видели, чтобы Месси защищался?»"
   ],
   "daily": {
     "2026-12-16": [
@@ -1408,6 +1457,10 @@
       {
         "short": "Shirer «Nyukasl»ning yangi stadionini yoqladi",
         "link": "https://t.me/premliga_uz/964"
+      },
+      {
+        "short": "Nega Pavlidis Tottenxemga kerak",
+        "link": "https://t.me/premliga_uz/965"
       }
     ]
   },
