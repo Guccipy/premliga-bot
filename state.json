@@ -900,7 +900,7 @@
     "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun"
   ],
   "queue": [],
-  "gemini_next": 1797542747.549258,
+  "gemini_next": 1797546645.3966198,
   "recent_originals": [
     "От победного гола до обследования: Оли Макберни заставил болельщиков «Халл Сити» переживать",
     "Сначала надо выиграть Лигу Чемпионов: Почему Бруну Фернандеш может отказаться от ухода из «Манчестер Юнайтед»",
@@ -1287,5 +1287,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-17"
+  "digest_sent": "2026-12-17",
+  "last_error": "2026-12-17 21:30 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
