@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      15302,
-      15303,
-      15304,
-      15305,
-      15306,
-      15307,
-      15308,
-      15309,
       15310,
       15311,
       15313,
@@ -300,7 +292,15 @@
       15606,
       15607,
       15608,
-      15609
+      15609,
+      15610,
+      15611,
+      15612,
+      15613,
+      15614,
+      15615,
+      15621,
+      15625
     ],
     "sportsru": [
       1117461336,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
-    "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi",
-    "🗣 Runi «Manchester Yunayted»ni qishki transferlarga pul sarflashga chaqirdi",
-    "🗣 Andoni Iraola «Liverpul»ning qishki transferlar ustida ishlayotganini tasdiqladi",
-    "🎯 «Manchester Yunayted» Chempionshipdan hujumni kuchaytirish uchun nomzod topdi",
     "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq chiqadi?",
     "📋 «Roma» Manu Konening «Chelsi»ga o‘tishi uchun ikkita shart qo‘ydi",
     "💸 Moliyaviy falokat: «Manchester Yunayted» APLdan chiqib ketsa nimalarni yo‘qotadi",
@@ -897,19 +892,49 @@
     "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
     "🗣 Mak Allisterning otasi «Liverpul» bilan yangi shartnoma bo‘yicha muzokaralar haqida gapirdi",
     "👔 «Nyukasl» Tom Boylni rahbarlik lavozimiga tayinlashga tayyorlanmoqda",
-    "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»"
+    "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»",
+    "🎯 «Manchester Yunayted» Archi Braunning transferini 23 mln yevroga tayyorlamoqda",
+    "🗣 Xabi Alonso «Chelsi» standart vaziyatlarda nega o‘sishga erishganini tushuntirdi",
+    "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
+    "🎯 «Chelsi» Antonio Nusa transferi bo‘yicha rasmiy so‘rov yubordi",
+    "🗣 Alan Shirer «Nyukasl»ning yangi stadion qurish qarorini qo‘llab-quvvatladi"
   ],
-  "queue": [],
-  "gemini_next": 1797525467.6113353,
+  "queue": [
+    {
+      "title": "🗣 Xabi Alonso «Chelsi» standart vaziyatlarda nega o‘sishga erishganini tushuntirdi",
+      "short": "Alonso «Chelsi»ning standartlardagi o‘sishi haqida",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso standart vaziyatlar bo‘yicha mutaxassis Ostin Makfining mehnatini yuqori baholab, jamoaning bu boradagi o‘sishini aynan uning kelishi bilan bog‘ladi.\n\nLondonliklar «Manchester Siti» bilan 3:3 hisobida yakunlangan bahsda ikkita golni aynan standartdan — jarima zarbasi va burchak to‘pidan so‘ng kiritishdi. Makfi o‘tgan yozda «Aston Villa»dan «Chelsi»ga kelgan edi.\n\n«Albatta, biz eng yaxshi mutaxassislarga ega bo‘lishni istaymiz, Ostin esa o‘z sohasining haqiqiy ustasi. Hatto gol urolmayotgan paytimizda ham zo‘r ishlayotgandik va gollar kelishiga ishonardim», — dedi Alonso.",
+      "image": "https://britball.net/_nw/156/59130398.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khabi_alonso_objasnil_pochemu_chelsi_dobilsja_progressa_na_standartakh/2026-12-17-15613"
+    },
+    {
+      "title": "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
+      "short": "Uch klub «Chelsi»dan tovon talab qilmoqda",
+      "body": "«Lester Siti», «Liverpul» va «Tottenxem» «Chelsi»dan Roman Abramovich egaligi davrida Angliya futbol assotsiatsiyasi va Premyer-liga qoidalarini buzgani uchun kompensatsiya to‘lashni talab qilmoqda.\n\nDastlab bu masalani «Lester» ko‘targan bo‘lsa, keyinchalik unga yana ikki ingliz klubi qo‘shildi. Gap sobiq xo‘jayin boshqaruvi paytidagi qoidabuzarliklar haqida bormoqda.\n\nHozircha talab qilinayotgan tovon pulining moliyaviy tafsilotlari ochiqlanmagan. Kelishuvga erishilgan taqdirda bu uch klub qancha summa olishi hozircha noma'lum.",
+      "image": "https://britball.net/_nw/156/93523862.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/lester_liverpul_i_tottenkhehm_dobivajutsja_kompensacii_ot_chelsi/2026-12-17-15615"
+    },
+    {
+      "title": "🎯 «Chelsi» Antonio Nusa transferi bo‘yicha rasmiy so‘rov yubordi",
+      "short": "«Chelsi» Nusa transferi bo‘yicha so‘rov berdi",
+      "body": "«Chelsi» «RB Leypsig» vingeri Antonio Nusa bo‘yicha nemis klubiga rasmiy so‘rov yo‘lladi. 21 yoshli Norvegiya terma jamoasi a'zosi, shuningdek, «Arsenal» ustozi Mikel Artetaning ham transfer ro‘yxatida bor.\n\n«RB Leypsig» Nusani yanvarda sotishga tayyor, ammo futbolchi uchun taxminan 108 million funt sterling talab qilishi mumkin.\n\n«Chelsi» kelishuvga Jeymi Gittensni qo‘shishni taklif etmoqda. O‘yin amaliyotiga ega bo‘lmayotgan 22 yoshli vingerga «Leypsig»dan tashqari «Milan» va «Roma» ham qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/156/12187897.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_napravil_oficialnyj_zapros_po_transferu_antonio_nusy/2026-12-17-15621"
+    },
+    {
+      "title": "🗣 Alan Shirer «Nyukasl»ning yangi stadion qurish qarorini qo‘llab-quvvatladi",
+      "short": "Shirer «Nyukasl»ning yangi stadionini yoqladi",
+      "body": "«Nyukasl» afsonasi Alan Shirer klubning yangi stadion qurish va «Sent-Djeyms Park»dan ko‘chib o‘tish rejasi haqida fikr bildirib, bu tashabbusni qo‘llab-quvvatladi.\n\n«Bolalikdagi go‘zal xotiralar tufayli u yerdan ketish mayus tuyg‘ular uyg‘otadi. Ammo yangi arena hozirgisining yonida qurilsa, men bu g‘oyani to‘liq ma'qullayman. Bu klub daromadini oshiradi va kuchli futbolchilarni taklif qilishga yordam beradi», — dedi Shirer.\n\nShuningdek, afsonaviy to‘purar sig‘imni 66–68 ming qilish to‘g‘ri ekanini va eng asosiysi — «Sent-Djeyms Park»dagi jo‘shqin muhitni yangi arenada ham yaratish lozimligini ta'kidladi.",
+      "image": "https://britball.net/_nw/156/41973930.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/alan_shirer_podderzhal_stroitelstvo_novogo_stadiona_njukasla/2026-12-17-15625"
+    }
+  ],
+  "gemini_next": 1797530155.338533,
   "recent_originals": [
-    "Ван дер Сар тренируется с клубом 3-й лиги Нидерландов, чтобы подготовиться к прощальному матчу Тевеса.  Так же экс-вратарь делал перед матчем легенд «МЮ»",
-    "«Тоттенхэм» уступил «Халлу» 0:2, владея мячом 79% времени матча. «Шпоры» не побеждают в 3 играх АПЛ подряд",
-    "Разгром «Ковентри» со счётом 6:0 обернулся для «Астон Виллы» потерей двух футболистов перед матчем с «Челси»",
-    "«Манчестер Юнайтед» может продать Лисандро Мартинеса в январе",
-    "Пора оставить Бруну Фернандеша на скамейке? Статистика капитана «Манчестер Юнайтед» вызвала споры",
-    "Два руководителя «Манчестер Сити» могут покинуть клуб в январе, но болельщики сохраняют верность команде",
-    "Андреа Берта хочет привести «Арсенал» ко второму чемпионству подряд и победе в Лиге чемпионов",
-    "«Манчестер Юнайтед» проведет трансферное совещание с Почеттино: клуб намерен усилить три позиции",
     "«Ливерпуль» готовит новый контракт для Рио Нгумоа с существенным повышением зарплаты",
     "Джеррард назвал главную проблему атаки «Ливерпуля» после ничьей с «Лидсом»",
     "«Челси» и «Арсенал» поборются с «ПСЖ» за Антонио Нусу стоимостью 71 млн фунтов",
@@ -1051,7 +1076,15 @@
     "Отец Мак Аллистера рассказал о переговорах с «Ливерпулем» по новому контракту",
     "«Ньюкасл» готовит назначение Тома Бойла на руководящую должность",
     "Янг об «МЮ»: «Думал ли Почеттино, что все будет настолько плохо? Не уверен. В январе стоит избавиться от Бруну и взять Гиббс-Уайта – может, игроки подумают: «Пора включаться»",
-    "Алонсо перед матчем с «Астон Виллой»: «Жоао Педро тренировался трижды, я настроен оптимистично. Кайседо готов, у него был ушиб. Эмега выбыл на несколько недель»"
+    "Алонсо перед матчем с «Астон Виллой»: «Жоао Педро тренировался трижды, я настроен оптимистично. Кайседо готов, у него был ушиб. Эмега выбыл на несколько недель»",
+    "«Манчестер Юнайтед» готовит трансфер Арчи Брауна за €23 млн",
+    "«Продать его в январе»: Эшли Янг предложил МЮ неожиданную перестройку полузащиты",
+    "«Челси» получил хорошие новости перед матчем с «Астон Виллой»: Кайседо готов играть",
+    "Хаби Алонсо объяснил, почему «Челси» добился прогресса на стандартах",
+    "«Его трудно не выпускать»: Ираола высказался о прогрессе Трея Ньони",
+    "«Лестер», «Ливерпуль» и «Тоттенхэм» добиваются компенсации от «Челси»",
+    "«Челси» направил официальный запрос по трансферу Антонио Нусы",
+    "Алан Ширер поддержал строительство нового стадиона «Ньюкасла»"
   ],
   "daily": {
     "2026-12-16": [
@@ -1388,6 +1421,10 @@
       {
         "short": "Alonso jarohatlanganlar holati haqida gapirdi",
         "link": "https://t.me/premliga_uz/959"
+      },
+      {
+        "short": "MYu Braun transferini tayyorlamoqda",
+        "link": "https://t.me/premliga_uz/960"
       }
     ]
   },
