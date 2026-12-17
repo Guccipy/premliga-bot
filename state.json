@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15292,
       15293,
       15294,
       15295,
@@ -300,7 +299,8 @@
       15595,
       15596,
       15597,
-      15598
+      15598,
+      15599
     ],
     "sportsru": [
       1117461095,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Evra Retkliffning migrantlar haqidagi gaplari borasida: «Uni irqchi deyish uchun yetarlicha yaxshi bilmayman — Suares haqida ham shunday degandim. Lekin ular irqchilik so‘zlarini ishlatishdi»",
     "⚖️ «Jazo shafqatsiz bo‘lishi kerak»: Denni Mills «Manchester Siti» ishi haqida gapirdi",
     "🎯 «Manchester Yunayted» yanvar oyidagi transferlar uchun uch futbolchini ko‘rib chiqmoqda",
     "⚔️ «Chelsi», «Arsenal» va «Fulxem» «Sevilya» himoyachisi uchun kurashga qo‘shildi",
@@ -897,12 +896,12 @@
     "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
     "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
     "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
-    "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»"
+    "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
+    "💥 «Arsenal»dan 84 pogʻona pastda: «Flitvud Taun» qanday qilib Liga kubogining bosh sensatsiyasiga aylandi"
   ],
   "queue": [],
-  "gemini_next": 1797505649.6821177,
+  "gemini_next": 1797510455.0025485,
   "recent_originals": [
-    "Перес хочет продать Винисиуса и подписать Холанда летом 2027 года",
     "Три причины, почему «Манчестер Юнайтед» стоит подписать Осимхена, и три причины отказаться от трансфера",
     "«Бавария» может подписать Кая Хаверца на фоне проблем с продлением контракта в «Арсенале»",
     "7000 голов «Челси», 210 результативных действий Холанда и исторический хет-трик Джексона",
@@ -1051,7 +1050,8 @@
     "Успешный старт стал ловушкой: Пол Диков объяснил завышенные ожидания от «Манчестер Сити»",
     "Первый полуфинал за 10 лет: «Эвертон» может приблизиться к завершению 31-летней трофейной засухи",
     "5 голов с позиции левого защитника: Удивительная трансформация Кина Льюиса-Поттера",
-    "Гивен о Шерки: «У Марески не налажена игра в обороне, но Месси выиграл ЧМ, не отрабатывая в защите. Райан может то, что не под силу большинству, играет с улыбкой»"
+    "Гивен о Шерки: «У Марески не налажена игра в обороне, но Месси выиграл ЧМ, не отрабатывая в защите. Райан может то, что не под силу большинству, играет с улыбкой»",
+    "На 84 позиции ниже «Арсенала»: Как «Флитвуд Таун» стал главной сенсацией Кубка Лиги"
   ],
   "daily": {
     "2026-12-16": [
@@ -1344,6 +1344,10 @@
       {
         "short": "Given Sherki va Messi haqida",
         "link": "https://t.me/premliga_uz/947"
+      },
+      {
+        "short": "Flitvud Taun Liga kubogi sensatsiyasi",
+        "link": "https://t.me/premliga_uz/948"
       }
     ]
   },
