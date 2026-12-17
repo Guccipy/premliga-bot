@@ -899,16 +899,7 @@
     "🎯 «Arsenal» va Nusa yanvardagi o‘tish bo‘yicha kelishib oldi. «RB Leyptsig» vingerni qishda sotmoqchi emas (Florian Plettenberg)",
     "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»",
-      "short": "Evra Ronaldu ketishi haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra Pirs Morgan bilan suhbatda Krishtianu Ronaldu atrofidagi vaziyat bo‘yicha o‘z fikrlarini bildirdi. Evra murabbiylar Ronaldu hisobidan o‘z nomlarini ko‘tarmoqchi bo‘lishganini ta'kidladi.\n\nEvraning so‘zlariga ko‘ra, Erik ten Xag uch oydan keyin ham Krishtianu haqida gapirishda davom etgan. Ronaldu uning o‘ziga oilasiga hurmatsizlik qilishgani sababli klubdan ketganini va juda g‘azabda bo‘lganini aytgan.\n\n«Odamlar parda ortida nima bo‘layotganini tushunishmaydi. «U juda qari, u himoyalanmaydi» deyishadi. Xo‘sh, Messi qachon himoyada o‘ynaganini ko‘rgansiz?» — deya qo‘shimcha qildi Evra.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/490/4/share/8e14f7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474904-evra-ob-uxode-ronaldu-iz-myu-krishtianu-skazal-chto-k-ego-seme-proyavi.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797532983.04992,
   "recent_originals": [
     "Энцо Мареска признался, что обвинения против «Манчестер Сити» не волновали его при назначении",
@@ -1441,6 +1432,10 @@
       {
         "short": "Arsenal Nusa bilan kelishib oldi",
         "link": "https://t.me/premliga_uz/970"
+      },
+      {
+        "short": "Evra Ronaldu ketishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/971"
       }
     ]
   },
