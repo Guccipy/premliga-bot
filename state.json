@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤫 «Barselona» «Arsenal» futbolchisini qanday qilib yashirincha sotib olgani ma'lum bo‘ldi",
-      "short": "«Barselona» Jezusni qanday yashirincha sotib olgani ma'lum",
-      "body": "«Barselona» «Arsenal» hujumchisi Gabriel Jezusni 10 million yevroga sotib oldi. Muzokaralar to'liq maxfiylikda, bor-yo'g'i 14 kun ichida yakunlangan.\n\nSport xabariga ko'ra, 16-avgust kuni Deku braziliyalik futbolchining agenti Jovanni Brankini bilan bog'lanib, muzokaralarni sir saqlashni so'ragan. Ikkala klub ham narx ko'tarilishi yoki bitim qiyinlashishining oldini olish uchun ma'lumot sizib chiqmasligiga intilgan.\n\nJezusning Kataloniya klubida o'ynash istagi asosiy omil bo'ldi. Tomonlar tezda kelishuvga erishib, transferni 30-avgustda rasmiylashtirishdi.",
-      "image": "https://britball.net/_nw/155/43748962.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/stalo_izvestno_kak_barselona_tajno_kupila_igroka_arsenala/2026-12-17-15578"
-    },
-    {
       "title": "🇹🇷 «Trabzonspor» Andre Onanani «Manchester Yunayted»dan to‘liq sotib olmoqchi",
       "short": "«Trabzonspor» Onanani butunlay sotib olmoqchi",
       "body": "«Trabzonspor» «Manchester Yunayted» darvozaboni Andre Onananing to'laqonli transferi ustida ishlarni jadallashtirdi. Fotomac bergan xabarga ko'ra, turk klubi kamerunlik posbonning ijara doirasidagi o'yinlaridan juda mamnun.\n\nKlub prezidenti Ertug'rul Dog'an 30 yoshli posbon bilan muzokara o'tkazdi, agenti bilan aloqalar ham ijobiy o'tgan. Unga 5 yillik shartnoma taklif qilinmoqda.\n\n«MYu» Onanani 8 mln yevroga baholamoqda, biroq turklar yanvarda summani tushirish niyatida. Darvozabon ham maoshi kamayishiga rozi bo'lishi kerak bo'ladi.",
@@ -1341,6 +1333,10 @@
       {
         "short": "«MYu» va «Liverpul» ikki himoyachi uchun kurashadi",
         "link": "https://t.me/premliga_uz/933"
+      },
+      {
+        "short": "«Barselona» Jezusni qanday yashirincha sotib olgani…",
+        "link": "https://t.me/premliga_uz/934"
       }
     ]
   },
