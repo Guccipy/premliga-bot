@@ -899,16 +899,7 @@
     "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
     "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi"
   ],
-  "queue": [
-    {
-      "title": "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi",
-      "short": "Xoland «Barsa»ning 2027 yildagi asosiy maqsadiga aylandi",
-      "body": "«Barselona» «Manchester Siti» to'purari Erling Xolandni 2027 yilning yozi uchun bosh transfer maqsadi deb belgiladi, deya xabar beradi El Chiringuito TV jurnalisti Xose Alvares.\n\nKataloniya klubi APL qoidalarini buzgani uchun jiddiy jazolarga uchrashi mumkin bo'lgan «Manchester Siti» atrofidagi vaziyatni diqqat bilan kuzatmoqda. Xoland Xansi Flik loyihasini yuqori baholaydi, Joan Laporta esa agent Rafaela Pimenta bilan a'lo munosabatda.\n\nBiroq reja dastlabki bosqichda. Klubning moliyaviy holati va Xolandning 2034 yilgacha amalda bo'lgan shartnomasi transfer yo'lida qiyinchilik tug'dirishi mumkin.",
-      "image": "https://britball.net/_nw/155/73332898.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehrling_kholand_stal_glavnoj_transfernoj_celju_barselony_na_leto_2027_goda/2026-12-17-15584"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797500842.8309312,
   "recent_originals": [
     "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
@@ -1321,6 +1312,10 @@
       {
         "short": "«Arsenal» «Milan»ning yosh iqtidorini kuzatmoqda",
         "link": "https://t.me/premliga_uz/938"
+      },
+      {
+        "short": "Xoland «Barsa»ning 2027 yildagi asosiy maqsadiga…",
+        "link": "https://t.me/premliga_uz/939"
       }
     ]
   },
