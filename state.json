@@ -899,16 +899,7 @@
     "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
     "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
-      "short": "Given Sherki va Messi haqida",
-      "body": "«Manchester Siti»ning sobiq darvozaboni Shey Given Liga kubogi doirasida «Bredford» ustidan qozonilgan 5:0 hisobidagi g‘alabadan so‘ng Rayan Sherkini Erik Kantona va Lionel Messi bilan taqqosladi.\n\nGiven uning o‘yinini shunday baholadi: «U o‘zgacha o‘yinchi. Mareska jamoasida himoya hali to‘liq yo‘lga qo‘yilmagan, biroq Messi himoyada ishlamasdan ham jahon chempionligini yutgan. Sherki atrofida jamoa tuzish mumkinmi? U buning uchun yetarlicha mahoratli».\n\nSobiq posbon Sherkining ko‘pchilik uddalay olmaydigan paslarni bera olishini hamda maydonda erkin va tabassum bilan to‘p surayotganini alohida e'tirof etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/416/5/share/804d36_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474165-given-o-sherki-on-mozhet-to-chto-ne-pod-silu-bolshinstvu-igraet-s-ulyb.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797505649.6821177,
   "recent_originals": [
     "Перес хочет продать Винисиуса и подписать Холанда летом 2027 года",
@@ -1349,6 +1340,10 @@
       {
         "short": "Lyuis-Potterning hayratlanarli gollari",
         "link": "https://t.me/premliga_uz/946"
+      },
+      {
+        "short": "Given Sherki va Messi haqida",
+        "link": "https://t.me/premliga_uz/947"
       }
     ]
   },
