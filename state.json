@@ -303,10 +303,6 @@
       15630
     ],
     "sportsru": [
-      1117461640,
-      1117461761,
-      1117461837,
-      1117461816,
       1117461853,
       1117461874,
       1117461881,
@@ -602,7 +598,11 @@
       1117474901,
       1117474956,
       1117474979,
-      1117475121
+      1117475121,
+      1117475257,
+      1117475265,
+      1117475314,
+      1117475342
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin",
     "🎯 15 o‘yinda 18 ta gol: Andoni Iraola «Liverpul»ning yosh to‘purariga e'tibor qaratdi",
     "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
     "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
@@ -897,15 +896,12 @@
     "🔮 Anders Limpar Yasin Ayarining 100 million funtga transfer qilinishini bashorat qildi",
     "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
     "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
-    "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun"
+    "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
+    "🏆 «Monako», «Frayburg», «Atalanta», «Brayton» Konferensiyalar ligasi 1/8 finaliga chiqdi, «Srvena Zvezda», «Ayaks» va «Xetafe» pley-offda o‘ynaydi. «Kayrat» musobaqadan chiqib ketdi"
   ],
   "queue": [],
-  "gemini_next": 1797546645.3966198,
+  "gemini_next": 1797551503.0791538,
   "recent_originals": [
-    "От победного гола до обследования: Оли Макберни заставил болельщиков «Халл Сити» переживать",
-    "Сначала надо выиграть Лигу Чемпионов: Почему Бруну Фернандеш может отказаться от ухода из «Манчестер Юнайтед»",
-    "Андер Эррера: «Реал» – величайший клуб из всех, нравится это людям или нет. Это самый успешный клуб в истории футбола»",
-    "«Челси» дважды за 4 дня отправил скаутов на матчи «Порту»: названы 3 вероятные трансферные цели",
     "«Его бросили на растерзание»: Пол Скоулз обвинил «Манчестер Юнайтед» в неправильной трансферной политике",
     "80% владения мячом и ни одного гола: «Тоттенхэм» угодил в тактическую ловушку «Халл Сити»",
     "10 голов в 17 лет: «Челси» заинтересовался одним из главных талантов боснийского футбола",
@@ -1051,7 +1047,11 @@
     "Андерс Лимпар предрек трансфер Ясина Аяри за 100 миллионов фунтов",
     "Шейха Мансура могут принудить к продаже «Манчестер Сити»",
     "«Манчестер Юнайтед» намерен начать переговоры с «Челси» по Палмеру и Гюсто",
-    "Дьокереш получил «Золотой мяч» как футболист года в Швеции – за вклад в игру сборной и «Арсенала»"
+    "Дьокереш получил «Золотой мяч» как футболист года в Швеции – за вклад в игру сборной и «Арсенала»",
+    "Канчельскис о Глейзерах: «До чего довели «МЮ»... Идиоты просто, больные люди, гнать их в шею! Просто негодяи эти американцы»",
+    "Тренер женского «МЮ» Олид о походе на матч мужской команды в 2014-м: «Я видела игроков вблизи и вела себя как самая ярая фанатка. А теперь посмотрите, где я»",
+    "Кунья о матче с «Арсеналом»: «МЮ» уверен, что может обыграть их, это нам вполне по силам. Возможно, именно эта игра станет поворотным моментом сезона»",
+    "«Монако», «Фрайбург», «Аталанта», «Брайтон» вышли в 1/8 финала Лиги конференций, «Црвена Звезда», «Аякс» и «Хетафе» сыграют в стыках. «Кайрат» вылетел"
   ],
   "daily": {
     "2026-12-17": [
@@ -1284,9 +1284,12 @@
       {
         "short": "Dyokeresh Shvetsiyada yil futbolchisi bo‘ldi",
         "link": "https://t.me/premliga_uz/986"
+      },
+      {
+        "short": "Brayton Konferensiyalar ligasi 1/8 finaliga chiqdi",
+        "link": "https://t.me/premliga_uz/987"
       }
     ]
   },
-  "digest_sent": "2026-12-17",
-  "last_error": "2026-12-17 21:30 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-17"
 }
