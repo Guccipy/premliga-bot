@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
-      "short": "«Arsenal» «Milan»ning yosh iqtidorini kuzatmoqda",
-      "body": "«Arsenal» «Milan»ning 17 yoshli markaziy himoyachisi Yanis Messaudiga jiddiy qiziqish bildirmoqda. TEAMtalk ma'lumotlariga ko'ra, London klubi skautlari futbolchini bevosita ko'rish uchun bir necha bor Italiyaga borgan.\n\nMessaudi 2024 yilda «Rasing» klubidan «Milan»ga kelib qo'shilgan va yoshlar jamoasining doimiy futbolchisiga aylangan. Foot Mercato xabariga ko'ra, Jazoir o'smirlar terma jamoasi a'zosi «Borussiya Dortmund» e'tiborida ham turibdi.\n\nBiroq hozircha rasmiy taklif tushmagan. Himoyachining shartnomasi 2028 yilgacha mo'ljallangan, shu sababli uning yanvarda ketishi dargumon.",
-      "image": "https://britball.net/_nw/155/51943002.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_aktiviziroval_nabljudenie_za_17_letnim_talantom_milana/2026-12-17-15583"
-    },
-    {
       "title": "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi",
       "short": "Xoland «Barsa»ning 2027 yildagi asosiy maqsadiga aylandi",
       "body": "«Barselona» «Manchester Siti» to'purari Erling Xolandni 2027 yilning yozi uchun bosh transfer maqsadi deb belgiladi, deya xabar beradi El Chiringuito TV jurnalisti Xose Alvares.\n\nKataloniya klubi APL qoidalarini buzgani uchun jiddiy jazolarga uchrashi mumkin bo'lgan «Manchester Siti» atrofidagi vaziyatni diqqat bilan kuzatmoqda. Xoland Xansi Flik loyihasini yuqori baholaydi, Joan Laporta esa agent Rafaela Pimenta bilan a'lo munosabatda.\n\nBiroq reja dastlabki bosqichda. Klubning moliyaviy holati va Xolandning 2034 yilgacha amalda bo'lgan shartnomasi transfer yo'lida qiyinchilik tug'dirishi mumkin.",
@@ -1325,6 +1317,10 @@
       {
         "short": "Ait-Nuri «Siti»dan «Atletiko»ga o'tishi mumkin",
         "link": "https://t.me/premliga_uz/937"
+      },
+      {
+        "short": "«Arsenal» «Milan»ning yosh iqtidorini kuzatmoqda",
+        "link": "https://t.me/premliga_uz/938"
       }
     ]
   },
