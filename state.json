@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
-      "short": "Olid murabbiylikdagi stereotiplar haqida gapirdi",
-      "body": "«Manchester Yunayted» ayollar jamoasi bosh murabbiyi Yeva Olid faoliyatida duch kelgan qarashlar va kamsitishlar haqida gapirib berdi. Ispaniyalik mutaxassis qo‘l ostida jamoa Ayollar Superligasida 5-o‘rinni egallab turibdi va mag‘lubiyatsiz 15 ta o‘yinlik rekord seriyani qayd etmoqda.\n\nOlidning so‘zlariga ko‘ra, 15 yil oldin insonlar pardoz qilgan, uzun soch va tirnoqlarga ega bo‘lgan ayol kishi jamoani boshqara olishiga ishonishmagan. Bu stereotiplar uni yanada ko‘proq mehnat qilishga undagan.\n\nMurabbiy har doim ayollar va erkaklar uchun teng imkoniyatlar yaratilishi uchun kurashishini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/490/1/share/76a80c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474901-trener-zhenskogo-myu-olid-nikto-ne-veril-chto-zhenshhina-s-dlinnymi-no.html"
-    },
-    {
       "title": "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»",
       "short": "Skoulz MYu futbolchilari haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Pol Skoulz Ueyn Runining jamoaning hozirgi futbolchilari haqidagi fikrlariga munosabat bildirdi. U Reshford, Maguayr va Shou haqida Runining fikriga qo‘shilishini, ular 2-3 yil oldin jamoani tark etishi kerak bo‘lganini ta'kidladi.\n\nBiroq Skoulz Brunu Fernandesh borasida boshqacha fikrda. U Brununing o‘yini ba'zan asabga tegsa-da, portugaliyalik yarimhimoyachisiz jamoa qanday qilib gol urishini tasavvur qila olmasligini aytdi.\n\nSkoulzning qo‘shimcha qilishicha, futbolchilar klubda 6-7 yil davomida muvaffaqiyatga erishmasdan qolayotgani ko‘p narsadan dalolat beradi.",
@@ -1277,6 +1269,10 @@
       {
         "short": "Xall Siti yetakchisi jarohat oldi",
         "link": "https://t.me/premliga_uz/980"
+      },
+      {
+        "short": "Olid murabbiylikdagi stereotiplar haqida gapirdi",
+        "link": "https://t.me/premliga_uz/981"
       }
     ]
   },
