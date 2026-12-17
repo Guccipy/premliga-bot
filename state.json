@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      15314,
-      15315,
-      15316,
-      15317,
-      15318,
       15319,
       15320,
       15321,
@@ -300,12 +295,14 @@
       15616,
       15589,
       15617,
-      15618
+      15618,
+      15622,
+      15623,
+      15624,
+      15626,
+      15627
     ],
     "sportsru": [
-      1117461548,
-      1117461552,
-      1117461587,
       1117461720,
       1117461640,
       1117461761,
@@ -602,7 +599,10 @@
       1117474818,
       1117474886,
       1117474887,
-      1117474904
+      1117474904,
+      1117474901,
+      1117474956,
+      1117474979
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🏆 «Manchester Siti» javobsiz beshta gol urib, Liga kubogi yarimfinaliga chiqdi",
-    "🗣 Emmanuel Peti: «Men «Manchester Yunayted»ning ba'zi futbolchilari bilan kiyinish xonasida urishgan bo‘lardim»",
-    "⚖️ Xovard Uebb «Manchester Siti» «Arsenal»ga qarshi o‘yinda halol penaltidan mahrum bo‘lganini tan oldi",
-    "🏆 Riko Lyuis «Manchester Siti»ga Liga kubogi sovrinini himoya qilishga yordam bermoqchi",
-    "🗣 Rayan Sherki «Manchester Siti»ning «Bredford» ustidan qozonilgan yirik g‘alabasidan so‘ng hissiyotlari bilan o‘rtoqlashdi",
-    "🚪 Federiko Kyeza yanvar oyidayoq «Liverpul»ni tark etmoqchi",
-    "😅 Firibgar deb o‘yladi: «Arsenal»ning sobiq yulduzi Aleksis Sanches rossiyalik modelni qanday zabt etdi",
     "⭐️ Atigi beshta o‘yin va allaqachon Argentina chempioni: «Chelsi»ning transfer maqsadi Janubiy Amerikani zabt etmoqda",
     "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
     "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
@@ -897,19 +890,67 @@
     "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
     "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
     "🎯 «Arsenal» va Nusa yanvardagi o‘tish bo‘yicha kelishib oldi. «RB Leyptsig» vingerni qishda sotmoqchi emas (Florian Plettenberg)",
-    "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»"
+    "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»",
+    "💰 «Brayton» va «Ipsvich» Vitao uchun 16 million yevrodan taklif qildi",
+    "🔒 «Nottingem Forest» yanvarda Murilyoni sotmoqchi emas",
+    "⚠️ Alan Shirer «Manchester Yunayted» APLdan tushib ketishi mumkinligini aytdi",
+    "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
+    "🚑 «Xall Siti» o‘zining bosh to‘puraridan yanvar oxirigacha mahrum bo‘ldi",
+    "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
+    "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»"
   ],
-  "queue": [],
-  "gemini_next": 1797532983.04992,
+  "queue": [
+    {
+      "title": "🔒 «Nottingem Forest» yanvarda Murilyoni sotmoqchi emas",
+      "short": "Nottingem Forest Murilyoni sotmoqchi emas",
+      "body": "«Manchester Yunayted» qishki transfer oynasida «Nottingem Forest» markaziy himoyachisi Murilyoni sotib olishda jiddiy qiyinchiliklarga duch keladi. Jurnalist Mayk Kiganning ta'kidlashicha, «Nottingem Forest» 24 yoshli braziliyalik futbolchi uchun juda katta pul talab qiladi va uning yanvarda ketishiga yo‘l qo‘ymaydi.\n\nHozirda himoyachining narxi 70–80 million funt sterlingga baholanmoqda. Uning xizmatlariga «Manchester Yunayted»dan tashqari «Liverpul» va «Chelsi» ham qiziqmoqda. Biroq «Nottingem Forest» kamroq summaga muzokaralar olib borishga tayyor emas va qiziqayotgan klublar yozgacha kutishiga to‘g‘ri keladi.",
+      "image": "https://britball.net/_nw/156/78454438.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nottingem_forest_ne_nameren_prodavat_murillo_v_janvare/2026-12-17-15623"
+    },
+    {
+      "title": "⚠️ Alan Shirer «Manchester Yunayted» APLdan tushib ketishi mumkinligini aytdi",
+      "short": "Shirer MYu APLdan tushib ketishini taxmin qildi",
+      "body": "Angliyalik afsonaviy hujumchi Alan Shirer «Manchester Yunayted» 2026/27 yilgi mavsum yakunida Premer-ligadan chiqib ketishi mumkin deb hisoblaydi. Uning fikricha, jamoa Maurisio Pochettino tayinlangach yanada yomonroq o‘ynay boshladi.\n\n«Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng mankunianliklar 15 o‘yinda 11 ochko jamg‘arib, 19-o‘rinni egallab turibdi. Pochettino kelganidan berigacha barcha musobaqalardagi g‘alabalar foizi 20 foizdan 14 foizga tushib ketdi, urilgan gollar soni kamayib, o‘tkazib yuborilganlar ko‘paydi.\n\nShirerning ta'kidlashicha, jamoa taktik jihatdan o‘zgarmasa va himoyani kuchaytirmasa, turnirdan chiqib ketish xavfi juda yuqori.",
+      "image": "https://britball.net/_nw/156/34214290.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/alan_shirer_predrek_manchester_junajted_vylet_iz_apl/2026-12-17-15624"
+    },
+    {
+      "title": "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
+      "short": "Pol Insga ayblov qo‘yildi",
+      "body": "«Manchester Yunayted», «Liverpul» va Angliya terma jamoasining sobiq yarimhimoyachisi Pol Insga politsiya xodimiga hujum qilish, hibsga olish paytida qarshilik ko‘rsatish va yo‘l harakati qoidalarini buzish bo‘yicha ayblovlar qo‘yildi.\n\nHodisa 16 dekabr kuni Neston shahrida sodir bo‘lgan. Politsiyachilar tezlikni oshirgan avtomobilni payqashgan, 59 yoshli Ins esa darhol to‘xtamay, ushlanish paytida qarshilik ko‘rsatgan. Sobiq futbolchiga jami beshta ayblov qo‘yilgan.\n\nIns garov evaziga qo‘yib yuborildi. Sud majlisi 2027 yilning 15 fevraliga belgilangan.",
+      "image": "https://britball.net/_nw/156/25520582.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pola_insa_obvinili_v_napadenii_na_policejskogo_i_soprotivlenii_pri_zaderzhanii/2026-12-17-15626"
+    },
+    {
+      "title": "🚑 «Xall Siti» o‘zining bosh to‘puraridan yanvar oxirigacha mahrum bo‘ldi",
+      "short": "Xall Siti yetakchisi jarohat oldi",
+      "body": "«Xall Siti» hujumchisi Oli Makberni sonning to‘rt boshli mushagi jarohati sababli taxminan besh haftaga safdan chiqdi. 30 yoshli shotlandiyalik futbolchi «Tottenxem»ga qarshi o‘yin oldidan chigal yozdi mashqlarida og‘riq his qilgan, ammo asosiy tarkibda maydonga tushib, penaltidan gol urgan va 60-daqiqada almashtirilgan edi.\n\nMakberni APLning 8 ta o‘yinini, jumladan «Manchester Siti», «Liverpul» va «Lids»ga qarshi bahslarni o‘tkazib yuborishi mumkin. Shuningdek, u Angliya kubogida «Brentford»ga qarshi bellashuvda ham o‘ynamaydi.\n\nFormada bo‘lgan hujumchi APLdagi oxirgi 8 o‘yinda 7 ta gol urib, «Xall Siti»ning 6-o‘ringa ko‘tarilishiga munosib hissa qo‘shgan edi.",
+      "image": "https://britball.net/_nw/156/83364417.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khall_siti_lishilsja_svoego_glavnogo_bombardira_do_konca_janvarja/2026-12-17-15627"
+    },
+    {
+      "title": "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
+      "short": "Olid murabbiylikdagi stereotiplar haqida gapirdi",
+      "body": "«Manchester Yunayted» ayollar jamoasi bosh murabbiyi Yeva Olid faoliyatida duch kelgan qarashlar va kamsitishlar haqida gapirib berdi. Ispaniyalik mutaxassis qo‘l ostida jamoa Ayollar Superligasida 5-o‘rinni egallab turibdi va mag‘lubiyatsiz 15 ta o‘yinlik rekord seriyani qayd etmoqda.\n\nOlidning so‘zlariga ko‘ra, 15 yil oldin insonlar pardoz qilgan, uzun soch va tirnoqlarga ega bo‘lgan ayol kishi jamoani boshqara olishiga ishonishmagan. Bu stereotiplar uni yanada ko‘proq mehnat qilishga undagan.\n\nMurabbiy har doim ayollar va erkaklar uchun teng imkoniyatlar yaratilishi uchun kurashishini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/490/1/share/76a80c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474901-trener-zhenskogo-myu-olid-nikto-ne-veril-chto-zhenshhina-s-dlinnymi-no.html"
+    },
+    {
+      "title": "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»",
+      "short": "Skoulz MYu futbolchilari haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Pol Skoulz Ueyn Runining jamoaning hozirgi futbolchilari haqidagi fikrlariga munosabat bildirdi. U Reshford, Maguayr va Shou haqida Runining fikriga qo‘shilishini, ular 2-3 yil oldin jamoani tark etishi kerak bo‘lganini ta'kidladi.\n\nBiroq Skoulz Brunu Fernandesh borasida boshqacha fikrda. U Brununing o‘yini ba'zan asabga tegsa-da, portugaliyalik yarimhimoyachisiz jamoa qanday qilib gol urishini tasavvur qila olmasligini aytdi.\n\nSkoulzning qo‘shimcha qilishicha, futbolchilar klubda 6-7 yil davomida muvaffaqiyatga erishmasdan qolayotgani ko‘p narsadan dalolat beradi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/497/9/share/b82047_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474979-skoulz-ob-myu-reshfordu-maguajru-i-shou-stoilo-ujti-eshhe-2-3-goda-naz.html"
+    }
+  ],
+  "gemini_next": 1797537965.80576,
   "recent_originals": [
-    "Энцо Мареска признался, что обвинения против «Манчестер Сити» не волновали его при назначении",
-    "«Наполи» начал переговоры с «Манчестер Юнайтед» по трансферу Джошуа Зиркзе",
-    "Жозе Моуринью заблокировал трансфер Эндрика в «Манчестер Юнайтед»",
-    "Трансферный дайджест: Фил Фоден в «Челси», Антонио Нуса за 100 млн евро и новая цель «Манчестер Юнайтед»",
-    "Роберто Де Дзерби обвинил «Тоттенхэм» в рождественском подарке для «Халл Сити»",
-    "Кубок английской лиги: расписание, превью и прогнозы на 1/4 финала",
-    "Канчельскис о Глейзерах: «Американцы издеваются над футболом, гнать их в шею из «МЮ». На стадионе сокращают уборщиц и поваров, а игроков покупают по 100 млн евро»",
-    "«Это хуже моего развода»: футболисты «Халл Сити» жестоко разыграли Джейми О’Хару",
     "Такого в АПЛ не было 20 лет: «Халл Сити» переписывает историю новичков чемпионата",
     "«Арсенал», «Брайтон» и «Ипсвич» претендуют на 18-летнего защитника из Бразилии",
     "Джейми Каррагер раскритиковал привычку Гарри Магуайра, которая мешает «Манчестер Юнайтед»",
@@ -1051,7 +1092,15 @@
     "«МЮ» обсуждает с «Аль-Насром» аренду защитника Симакана с правом выкупа за 45 млн фунтов",
     "Канчельскис о Сафонове: «Самый успешный российский футболист, никто и близко не подойдет в ближайшие лет 20. Следующий шаг – «Бавария» или «Реал», сильные клубы в Англии»",
     "«Арсенал» и Нуса договорились о переходе в январе. «РБ Лейпциг» не намерен продавать вингера зимой (Флориан Плеттенберг)",
-    "Эвра об уходе Роналду из «МЮ»: «Криштиану сказал, что к его семье проявили неуважение. «Он слишком стар, он не защищается». А где вы видели, чтобы Месси защищался?»"
+    "Эвра об уходе Роналду из «МЮ»: «Криштиану сказал, что к его семье проявили неуважение. «Он слишком стар, он не защищается». А где вы видели, чтобы Месси защищался?»",
+    "«Брайтон» и «Ипсвич» предложили по 16 миллионов евро за Витао",
+    "«Ноттингем Форест» не намерен продавать Мурильо в январе",
+    "Алан Ширер предрек «Манчестер Юнайтед» вылет из АПЛ",
+    "Пола Инса обвинили в нападении на полицейского и сопротивлении при задержании",
+    "«Халл Сити» лишился своего главного бомбардира до конца января",
+    "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
+    "«Баварии» интересен Хавертц, переход может зависеть от ситуации с Мусиалой и Карлом. Трансфер на позицию форварда летом маловероятен (Флориан Плеттенберг)",
+    "Скоулз об «МЮ»: «Рэшфорду, Магуайру и Шоу стоило уйти еще 2-3 года назад. Бруну порой раздражает, но не представляю, как забивать без него»"
   ],
   "daily": {
     "2026-12-16": [
@@ -1436,6 +1485,10 @@
       {
         "short": "Evra Ronaldu ketishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/971"
+      },
+      {
+        "short": "Brayton va Ipsvich Vitao uchun taklif berdi",
+        "link": "https://t.me/premliga_uz/972"
       }
     ]
   },
