@@ -899,16 +899,7 @@
     "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
     "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»",
-      "short": "Skoulz MYu futbolchilari haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Pol Skoulz Ueyn Runining jamoaning hozirgi futbolchilari haqidagi fikrlariga munosabat bildirdi. U Reshford, Maguayr va Shou haqida Runining fikriga qo‘shilishini, ular 2-3 yil oldin jamoani tark etishi kerak bo‘lganini ta'kidladi.\n\nBiroq Skoulz Brunu Fernandesh borasida boshqacha fikrda. U Brununing o‘yini ba'zan asabga tegsa-da, portugaliyalik yarimhimoyachisiz jamoa qanday qilib gol urishini tasavvur qila olmasligini aytdi.\n\nSkoulzning qo‘shimcha qilishicha, futbolchilar klubda 6-7 yil davomida muvaffaqiyatga erishmasdan qolayotgani ko‘p narsadan dalolat beradi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/497/9/share/b82047_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474979-skoulz-ob-myu-reshfordu-maguajru-i-shou-stoilo-ujti-eshhe-2-3-goda-naz.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797537965.80576,
   "recent_originals": [
     "Такого в АПЛ не было 20 лет: «Халл Сити» переписывает историю новичков чемпионата",
@@ -1273,6 +1264,10 @@
       {
         "short": "Olid murabbiylikdagi stereotiplar haqida gapirdi",
         "link": "https://t.me/premliga_uz/981"
+      },
+      {
+        "short": "Skoulz MYu futbolchilari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/982"
       }
     ]
   },
