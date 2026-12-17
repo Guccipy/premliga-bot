@@ -899,16 +899,7 @@
     "🤷‍♂️ «KPR» Evraning «Man Siti»ning 2012 yildagi chempionlik o‘yini haqidagi so‘zlariga «MYu» yetakchilik qilgan jadvalni ko‘rsatib javob qaytardi: «Aytgancha, 8 ochkolik farq🤷‍♂️»",
     "😂 Santa qiyofasidagi Xoland «MYu»ning yosh muxlisi bilan uchrashdi — bola dadasi sabab «Siti»ni yoqtirmasligini tan oldi"
   ],
-  "queue": [
-    {
-      "title": "😂 Santa qiyofasidagi Xoland «MYu»ning yosh muxlisi bilan uchrashdi — bola dadasi sabab «Siti»ni yoqtirmasligini tan oldi",
-      "short": "Xoland Santa qiyofasida yosh «MYu» muxlisini uchratdi",
-      "body": "«Manchester Siti» hujumchisi Erling Xoland Santa Klaus qiyofasiga kirib, yosh bolakay bilan uchrashdi.\n\nQiziqarli uchrashuv davomida yosh muxlis «Manchester Yunayted»ga muxlislik qilishini va otasi sababli «Manchester Siti»ni yoqtirmasligini ochiqchasiga tan oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/447/8/share/8e67fe_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474478-xoland-v-obraze-santy-vstretilsya-s-yunym-fanatom-myu-malchik-priznals.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797515228.6211848,
   "recent_originals": [
     "7000 голов «Челси», 210 результативных действий Холанда и исторический хет-трик Джексона",
@@ -1361,6 +1352,10 @@
       {
         "short": "«KPR» Evraga 2012 yilgi jadval bilan javob qaytardi",
         "link": "https://t.me/premliga_uz/949"
+      },
+      {
+        "short": "Xoland Santa qiyofasida yosh «MYu» muxlisini uchratdi",
+        "link": "https://t.me/premliga_uz/950"
       }
     ]
   },
