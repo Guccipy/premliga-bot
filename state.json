@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15296,
-      15297,
-      15298,
-      15300,
-      15299,
-      15301,
       15302,
       15303,
       15304,
@@ -300,11 +294,15 @@
       15599,
       15602,
       15600,
-      15601
+      15601,
+      15603,
+      15604,
+      15606,
+      15607,
+      15608,
+      15609
     ],
     "sportsru": [
-      1117461170,
-      1117461232,
       1117461336,
       1117461417,
       1117461487,
@@ -602,7 +600,9 @@
       1117473653,
       1117474165,
       1117474428,
-      1117474478
+      1117474478,
+      1117474633,
+      1117474745
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "😮 Runi realiti-shoudan so‘ng «MYu» natijalarini ko‘rib hayratda qoldi: «Meni zudlik bilan ortga qaytaringlar deb o‘yladim»",
-    "🗣 Iraola «Liverpul»ning 3 ta o‘yindan beri g‘alaba qozonolmayotgani haqida: «Bunday holat seni qoniqtira olmaydi»",
-    "🗓 Iraola futbol taqvimi haqida: «Futbolchilarga kamida bir oy tatil va bir oy mavsumoldi tayyorgarlik kerak»",
-    "🐐 Bloger Selin Dept Ronalduning vataniga bordi — mo‘l-ko‘l arxiv xronikasi, qo‘shnilar hikoyasi va uning bolalik kadrlari",
-    "🗣 Osimxen «MYu» haqidagi mish-mishlar borasida: «Bu shunchaki g‘ashni keltirmoqda — yolg‘onni men va «Galatasaroy»ni yoqtirmaydiganlar tarqatmoqda. Vaqti kelganda ko‘p narsani gapirib beraman»",
-    "🥳 «Spartak» va Rossiya terma jamoasi Pavlyuchenkoni 45 yoshlik yubileyi bilan tabrikladi",
     "📰 The Telegraph jurnalisti Lou APL klublariga «MYu»ga futbolchi sotmaslikni taklif qildi: «Angliyaning eng katta klubini Chempionshipga ravona qilish uchun noyob imkoniyat paydo bo‘ldi»",
     "💉 Zlatanga elektroakupunktura muolajasi o‘tkazildi. «Milan» sobiq hujumchisining tatuirovkali dumbalariga ignalar o‘rnatildi",
     "🗣 Runi «Manchester Yunayted»ni qishki transferlarga pul sarflashga chaqirdi",
@@ -897,19 +891,58 @@
     "🤷‍♂️ «KPR» Evraning «Man Siti»ning 2012 yildagi chempionlik o‘yini haqidagi so‘zlariga «MYu» yetakchilik qilgan jadvalni ko‘rsatib javob qaytardi: «Aytgancha, 8 ochkolik farq🤷‍♂️»",
     "😂 Santa qiyofasidagi Xoland «MYu»ning yosh muxlisi bilan uchrashdi — bola dadasi sabab «Siti»ni yoqtirmasligini tan oldi",
     "💰 «Liverpul» Klublar o‘rtasidagi JChda qatnashmagan bo‘lsa ham, FIFAdan 670 ming funt oladi",
-    "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi"
+    "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi",
+    "🔒 «Manchester Yunayted» katta pul taklif qilinsa ham Brunu Fernandeshni sotishdan bosh tortadi",
+    "⚠️ Gari O’Nil «Brayton» bilan o‘yindan so‘ng «Ipsvich»dan iste'foga chiqarilishi mumkin",
+    "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
+    "🗣 Mak Allisterning otasi «Liverpul» bilan yangi shartnoma bo‘yicha muzokaralar haqida gapirdi",
+    "👔 «Nyukasl» Tom Boylni rahbarlik lavozimiga tayinlashga tayyorlanmoqda",
+    "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»"
   ],
-  "queue": [],
-  "gemini_next": 1797520639.2419412,
+  "queue": [
+    {
+      "title": "⚠️ Gari O’Nil «Brayton» bilan o‘yindan so‘ng «Ipsvich»dan iste'foga chiqarilishi mumkin",
+      "short": "O’Nil Ipsvichdan ketishi mumkin",
+      "body": "«Ipsvich Taun» bosh murabbiyi Gari O’Nil qator muvaffaqiyatsiz natijalardan so‘ng jiddiy bosim ostida qoldi. talkSPORT bergan ma'lumotga ko‘ra, APLning navbatdagi turida «Brayton» mag‘lub etilmasa, ingliz mutaxassisi lavozimidan ayrilishi mumkin.\n\n«Ipsvich» ketma-ket 9 ta o‘yindan buyon g‘alaba qozona olmayapti. Bu seriya ishqibozlarning noroziligini kuchaytirdi.\n\nO’Nil o‘tgan yozda Kiran Makkenna kutilmaganda ketgach jamoani qabul qilib olgandi, biroq qoniqarsiz natijalar uning kelajagini xavf ostiga qo‘ydi.",
+      "image": "https://britball.net/_nw/156/63298029.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/gari_o_nil_mozhet_byt_uvolen_iz_ipsvicha_posle_matcha_s_brajtonom/2026-12-17-15606"
+    },
+    {
+      "title": "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
+      "short": "MYu Kalvert-Lyuinni olish imkonini boy berdi",
+      "body": "«Manchester Yunayted» Dominik Kalvert-Lyuini nisbatan arzon narxda qo‘lga kiritish imkoniyatidan xabardor bo‘lgan, biroq transferni amalga oshirmadi. Jurnalist Ben Jeykobsning xabariga ko‘ra, hujumchining avvalgi shartnomasida 15 million funtlik tovon puli bandi mavjud edi.\n\nBiroq mankunianliklar bu imkoniyatdan foydalanmadi. 29 yoshli forvard «Lids»da qolishga qaror qildi va 2029 yilgacha yangi shartnoma imzoladi.\n\nYangi bitimda ham tovon puli ko‘rsatilgan bo‘lsa-da, avvalgi qulay shartlar bekor bo‘ldi. Endi «MYu» qishda boshqa hujumchilarni izlashiga to‘g‘ri keladi.",
+      "image": "https://britball.net/_nw/156/86275759.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_upustil_vozmozhnost_podpisat_kalverta_ljuina_za_15_mln/2026-12-17-15607"
+    },
+    {
+      "title": "🗣 Mak Allisterning otasi «Liverpul» bilan yangi shartnoma bo‘yicha muzokaralar haqida gapirdi",
+      "short": "Mak Allisterning otasi yangi shartnoma haqida",
+      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allisterning otasi va agenti Karlos o‘g‘lining yangi shartnomasi bo‘yicha muzokaralar borishini ma'lum qildi. Uning aytishicha, hozircha jiddiy siljish yo‘q, ammo har ikki tomon ham kelishuvga erishishdan manfaatdor.\n\n«Hozircha yangilik yo‘q. Muzokaralar vaqt talab qiladi va har ikki tomon bitim tuzishni xohlaydi. Hammasi qanday yakunlanishini ko‘ramiz», — dedi Karlos Mak Allister Al Arabiya telekanaliga.\n\n27 yoshli futbolchining amaldagi shartnomasi yakunlanishiga yana 18 oydan ko‘proq vaqt bor.",
+      "image": "https://britball.net/_nw/156/80346161.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/otec_mak_allistera_rasskazal_o_peregovorakh_s_liverpulem_po_novomu_kontraktu/2026-12-17-15608"
+    },
+    {
+      "title": "👔 «Nyukasl» Tom Boylni rahbarlik lavozimiga tayinlashga tayyorlanmoqda",
+      "short": "Nyukasl yangi rahbarni taklif qilmoqda",
+      "body": "«Nyukasl Yunayted» Saudiya Arabistonining «Al-Qodisiya» klubida tijorat direktori lavozimida ishlayotgan Tom Boylni o‘z safiga jalb qilmoqchi. Jurnalist Ben Jeykobs bergan xabarga ko‘ra, mutaxassis vataniga qaytishni rejalashtirmoqda.\n\nBoyl bir muddat avval «Al-Qodisiya» rahbariyatiga Angliyaga qaytish istagini bildirgan. Tomonlar kelishuvga yaqin turibdi.\n\nUning 2027 yil boshida «Nyukasl»dagi ishiga kirishishi kutilmoqda. Bu tayinlov klubning maydondan tashqaridagi tijoriy faoliyatini rivojlantirishga yordam beradi.",
+      "image": "https://britball.net/_nw/156/76185258.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/njukasl_gotovit_naznachenie_toma_bojla_na_rukovodjashhuju_dolzhnost/2026-12-17-15609"
+    },
+    {
+      "title": "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»",
+      "short": "Alonso jarohatlanganlar holati haqida gapirdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APLning 16-turida «Aston Villa»ga qarshi bo‘ladigan uchrashuv oldidan jarohatlangan futbolchilarning ahvoli haqida ma'lumot berdi.\n\nOktabrdan beri o‘ynamayotgan Joao Pedro haqida gapirar ekan, Alonso u hafta davomida uchta to‘liq mashg‘ulot o‘tkazganini va maydonga tushishiga umid borligini aytdi. «Manchester Siti» bilan o‘yinda jarohat olgan Moyses Kaysedo esa shunchaki zarba yegani va o‘yinga to‘liq tayyor ekani bildirildi.\n\nBiroq hujumchi Emmanuel Emega jarohat sabab bir necha haftani o‘tkazib yuboradi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/474/5/share/131715_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117474745-alonso-pered-matchem-s-aston-villoj-zhoao-pedro-trenirovalsya-trizhdy-.html"
+    }
+  ],
+  "gemini_next": 1797525467.6113353,
   "recent_originals": [
-    "Маурисио Почеттино: «Иногда мы планируем по две тренировки в день, но не собираемся делать ничего экстремального. Две полноценные недели тренировок пойдут «МЮ» на пользу»",
-    "«ПСЖ» включил Нусу из «Лейпцига» в шорт-лист. Вингера, интересующего «Арсенал» и «Челси», оценивают в 85 млн евро (L’Équipe)",
-    "Вероятность вылета «МЮ» из АПЛ – 39%. Выше только у «Сандерленда», «Ковентри», «Кристал Пэлас» и «Ипсвича» (Opta)",
-    "Гари Невилл: «Происходящее вокруг «Ман Сити» сказывается на игроках клуба. Неопределенность в жизни человека неизбежно на него влияет. Это огромная история для всего мира»",
-    "Пол Мерсон: «Я могу сохранить «МЮ» в АПЛ бесплатно. Почеттино ведет себя так, будто станет лучшим в мире, если справится. При Кэррике проигрывали «Сити» и «Челси», а не «Пэлас»",
-    "Джеррард об «МЮ»: «Они могут вылететь, если не усилят оборону. Вижу ошибки как у школьников, токсичное поведение. С Почеттино нет изменений»",
-    "Джеррард о словах Слота про нереалистичные ожидания в «Ливерпуле»: «В этом клубе планка всегда высока. В 1-й год он был великолепен, во 2-й команда выглядела ужасно – скучная, медленная игра»",
-    "Эвра о чемпионском матче «Ман Сити» в 2012-м: «Самое большое ограбление. «КПР» узнали, что не вылетят, и не играли в полную силу, расслабились. Это человеческая природа»",
     "Ван дер Сар тренируется с клубом 3-й лиги Нидерландов, чтобы подготовиться к прощальному матчу Тевеса.  Так же экс-вратарь делал перед матчем легенд «МЮ»",
     "«Тоттенхэм» уступил «Халлу» 0:2, владея мячом 79% времени матча. «Шпоры» не побеждают в 3 играх АПЛ подряд",
     "Разгром «Ковентри» со счётом 6:0 обернулся для «Астон Виллы» потерей двух футболистов перед матчем с «Челси»",
@@ -1051,7 +1084,15 @@
     "«КПР» ответили Эвра на слова о чемпионском матче «Ман Сити» в 2012-м, показав таблицу с лидирующим «МЮ» по ходу сезона: «8 очков отрыва, к слову🤷‍♂️»",
     "Холанд в образе Санты встретился с юным фанатом «МЮ» – мальчик признался, что не любит «Сити» из-за папы 😂",
     "«Ливерпуль» получит £670 тысяч от ФИФА, несмотря на отсутствие на клубном ЧМ",
-    "Флориан Вирц возглавил АПЛ по созданным моментам и заставил критиков замолчать"
+    "Флориан Вирц возглавил АПЛ по созданным моментам и заставил критиков замолчать",
+    "«Барселона» предпочла Холанда Альваресу: каталонцы определились с главной целью",
+    "«Манчестер Юнайтед» откажется продавать Бруну Фернандеша даже за огромные деньги",
+    "Гари О’Нил может быть уволен из «Ипсвича» после матча с «Брайтоном»",
+    "«Манчестер Юнайтед» упустил возможность подписать Калверта-Льюина за £15 млн",
+    "Отец Мак Аллистера рассказал о переговорах с «Ливерпулем» по новому контракту",
+    "«Ньюкасл» готовит назначение Тома Бойла на руководящую должность",
+    "Янг об «МЮ»: «Думал ли Почеттино, что все будет настолько плохо? Не уверен. В январе стоит избавиться от Бруну и взять Гиббс-Уайта – может, игроки подумают: «Пора включаться»",
+    "Алонсо перед матчем с «Астон Виллой»: «Жоао Педро тренировался трижды, я настроен оптимистично. Кайседо готов, у него был ушиб. Эмега выбыл на несколько недель»"
   ],
   "daily": {
     "2026-12-16": [
@@ -1364,6 +1405,10 @@
       {
         "short": "Virts vaziyat yaratishda APLda peshqadam",
         "link": "https://t.me/premliga_uz/953"
+      },
+      {
+        "short": "MYu Fernandeshni sotmoqchi emas",
+        "link": "https://t.me/premliga_uz/954"
       }
     ]
   },
