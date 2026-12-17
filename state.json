@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
-      "short": "Pol Insga ayblov qo‘yildi",
-      "body": "«Manchester Yunayted», «Liverpul» va Angliya terma jamoasining sobiq yarimhimoyachisi Pol Insga politsiya xodimiga hujum qilish, hibsga olish paytida qarshilik ko‘rsatish va yo‘l harakati qoidalarini buzish bo‘yicha ayblovlar qo‘yildi.\n\nHodisa 16 dekabr kuni Neston shahrida sodir bo‘lgan. Politsiyachilar tezlikni oshirgan avtomobilni payqashgan, 59 yoshli Ins esa darhol to‘xtamay, ushlanish paytida qarshilik ko‘rsatgan. Sobiq futbolchiga jami beshta ayblov qo‘yilgan.\n\nIns garov evaziga qo‘yib yuborildi. Sud majlisi 2027 yilning 15 fevraliga belgilangan.",
-      "image": "https://britball.net/_nw/156/25520582.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pola_insa_obvinili_v_napadenii_na_policejskogo_i_soprotivlenii_pri_zaderzhanii/2026-12-17-15626"
-    },
-    {
       "title": "🚑 «Xall Siti» o‘zining bosh to‘puraridan yanvar oxirigacha mahrum bo‘ldi",
       "short": "Xall Siti yetakchisi jarohat oldi",
       "body": "«Xall Siti» hujumchisi Oli Makberni sonning to‘rt boshli mushagi jarohati sababli taxminan besh haftaga safdan chiqdi. 30 yoshli shotlandiyalik futbolchi «Tottenxem»ga qarshi o‘yin oldidan chigal yozdi mashqlarida og‘riq his qilgan, ammo asosiy tarkibda maydonga tushib, penaltidan gol urgan va 60-daqiqada almashtirilgan edi.\n\nMakberni APLning 8 ta o‘yinini, jumladan «Manchester Siti», «Liverpul» va «Lids»ga qarshi bahslarni o‘tkazib yuborishi mumkin. Shuningdek, u Angliya kubogida «Brentford»ga qarshi bellashuvda ham o‘ynamaydi.\n\nFormada bo‘lgan hujumchi APLdagi oxirgi 8 o‘yinda 7 ta gol urib, «Xall Siti»ning 6-o‘ringa ko‘tarilishiga munosib hissa qo‘shgan edi.",
@@ -1285,6 +1277,10 @@
       {
         "short": "Shirer MYu APLdan tushib ketishini taxmin qildi",
         "link": "https://t.me/premliga_uz/978"
+      },
+      {
+        "short": "Pol Insga ayblov qo‘yildi",
+        "link": "https://t.me/premliga_uz/979"
       }
     ]
   },
