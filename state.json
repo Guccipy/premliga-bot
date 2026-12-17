@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👔 «Nyukasl» Tom Boylni rahbarlik lavozimiga tayinlashga tayyorlanmoqda",
-      "short": "Nyukasl yangi rahbarni taklif qilmoqda",
-      "body": "«Nyukasl Yunayted» Saudiya Arabistonining «Al-Qodisiya» klubida tijorat direktori lavozimida ishlayotgan Tom Boylni o‘z safiga jalb qilmoqchi. Jurnalist Ben Jeykobs bergan xabarga ko‘ra, mutaxassis vataniga qaytishni rejalashtirmoqda.\n\nBoyl bir muddat avval «Al-Qodisiya» rahbariyatiga Angliyaga qaytish istagini bildirgan. Tomonlar kelishuvga yaqin turibdi.\n\nUning 2027 yil boshida «Nyukasl»dagi ishiga kirishishi kutilmoqda. Bu tayinlov klubning maydondan tashqaridagi tijoriy faoliyatini rivojlantirishga yordam beradi.",
-      "image": "https://britball.net/_nw/156/76185258.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/njukasl_gotovit_naznachenie_toma_bojla_na_rukovodjashhuju_dolzhnost/2026-12-17-15609"
-    },
-    {
       "title": "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»",
       "short": "Alonso jarohatlanganlar holati haqida gapirdi",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso APLning 16-turida «Aston Villa»ga qarshi bo‘ladigan uchrashuv oldidan jarohatlangan futbolchilarning ahvoli haqida ma'lumot berdi.\n\nOktabrdan beri o‘ynamayotgan Joao Pedro haqida gapirar ekan, Alonso u hafta davomida uchta to‘liq mashg‘ulot o‘tkazganini va maydonga tushishiga umid borligini aytdi. «Manchester Siti» bilan o‘yinda jarohat olgan Moyses Kaysedo esa shunchaki zarba yegani va o‘yinga to‘liq tayyor ekani bildirildi.\n\nBiroq hujumchi Emmanuel Emega jarohat sabab bir necha haftani o‘tkazib yuboradi.",
@@ -1397,6 +1389,10 @@
       {
         "short": "Mak Allisterning otasi yangi shartnoma haqida",
         "link": "https://t.me/premliga_uz/957"
+      },
+      {
+        "short": "Nyukasl yangi rahbarni taklif qilmoqda",
+        "link": "https://t.me/premliga_uz/958"
       }
     ]
   },
