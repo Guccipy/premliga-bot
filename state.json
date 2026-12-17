@@ -899,16 +899,7 @@
     "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
     "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun"
   ],
-  "queue": [
-    {
-      "title": "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
-      "short": "Dyokeresh Shvetsiyada yil futbolchisi bo‘ldi",
-      "body": "«Arsenal» hujumchisi Viktor Dyokeresh Shvetsiyada yilning eng yaxshi futbolchisi deb topildi. 28 yoshli forvard Shvetsiya futbol ittifoqi va Aftonbladet nashri tomonidan topshiriladigan nufuzli «Guldbollen» («Oltin to‘p») mukofotiga loyiq ko‘rildi.\n\n«Viktor Dyokeresh «Guldbollen»ni terma jamoa va «Arsenal»dagi ulkan hissasi uchun olmoqda. «Arsenal» chempion bo‘lganida u eng ko‘p gol urdi. Shvetsiyaga eng zarur paytlarda muhim to‘plarni kiritdi. O‘zining yetakchiligi bilan shved futbolini yuqoriga ko‘tardi», — deyiladi hay'at bayonotida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/512/1/share/5837c4_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117475121-dokeresh-priznan-igrokom-goda-v-shveczii-forvard-arsenala-poluchil-pre.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797542747.549258,
   "recent_originals": [
     "От победного гола до обследования: Оли Макберни заставил болельщиков «Халл Сити» переживать",
@@ -1289,6 +1280,10 @@
       {
         "short": "MYu Palmer va Gyustoni sotib olmoqchi",
         "link": "https://t.me/premliga_uz/985"
+      },
+      {
+        "short": "Dyokeresh Shvetsiyada yil futbolchisi bo‘ldi",
+        "link": "https://t.me/premliga_uz/986"
       }
     ]
   },
