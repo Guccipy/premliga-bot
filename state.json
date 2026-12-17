@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
-      "short": "MYu Simakan ijarasini muhokama qilmoqda",
-      "body": "«Manchester Yunayted» «Al-Nasr» himoyachisi Mohamed Simakanga qiziqish bildirmoqda. Angliya klubining skauting bo‘yicha direktori Kristofer Vivell so‘nggi kunlarda saudiyaliklar bilan o‘yinchini mavsum oxirida sotib olish huquqi bilan ijaraga olish masalasini muhokama qildi.\n\nTo‘liq transfer summasi taxminan 45 million funtni tashkil etishi mumkin. «Yunayted» markaziy himoyani kuchaytirish uchun Dortmundning «Borussiya» klubidan Niko Shlotterbek nomzodini ham ko‘rib chiqmoqda, ammo nemis klubi u uchun 60 million funtgacha talab qilishi mumkin.\n\nShuningdek, «MYu» Djerred Brentueyt, Kelvin Bassi va Entoni Robinsonni kuzatmoqda. Simakan ushbu mavsumda Saudiyada 11 o‘yinda 1 gol va 1 assist qayd etgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/481/8/share/aaf480_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117474818-myu-obsuzhdaet-s-al-nasrom-arendu-zashhitnika-simakana-s-pravom-vykupa.html"
-    },
-    {
       "title": "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
       "short": "Kanchelskis Safonov haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis «PSJ» posboni Matvey Safonovning Parij klubidagi o‘ninchi sovrini haqida fikr bildirdi. Chorshanba kuni «PSJ» FIFA Qit'alararo kubogi finalida Janubiy Afrikaning «Mamelodi Sundowns» klubini 2:0 hisobida mag‘lub etdi.\n\nKanchelskis Safonovni eng muvaffaqiyatli rossiyalik futbolchi deb atadi: «Bir-ikki yilda shuncha sovrin yutish katta mehnat. O‘ylaymanki, yaqin 20 yilda hech kim unga yaqinlasholmaydi. U o‘z vaqtida ketdi va bu hali cheklov emas».\n\nSobiq futbolchining ta'kidlashicha, uning faoliyatidagi keyingi qadam «Bavariya», «Real» yoki Angliyadagi kuchli klublar bo‘lishi kerak.",
@@ -1453,6 +1445,10 @@
       {
         "short": "Valensiya Avramni ijara olmoqchi",
         "link": "https://t.me/premliga_uz/967"
+      },
+      {
+        "short": "MYu Simakan ijarasini muhokama qilmoqda",
+        "link": "https://t.me/premliga_uz/968"
       }
     ]
   },
