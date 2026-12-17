@@ -303,7 +303,6 @@
       15567
     ],
     "sportsru": [
-      1117461074,
       1117461088,
       1117461095,
       1117461143,
@@ -602,7 +601,8 @@
       1117473148,
       1117473363,
       1117473380,
-      1117473421
+      1117473421,
+      1117473653
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «Arsenal», «Brayton» va «Ipsvich» Braziliyaning 18 yoshli himoyachisiga da'vogarlik qilmoqda",
     "🗣 Djeymi Karrager Garri Maguayrning «Manchester Yunayted»ga xalaqit berayotgan odatini tanqid qildi",
     "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
     "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
@@ -897,12 +896,12 @@
     "🤝 Egbali Xabi Alonso bilan uchrashdi: «Chelsi» kelajagi kechki ovqatda muhokama qilindi",
     "🏟 «Nyukasl» «Sent-Djeyms Park» yaqinida qiymati 1,3 mlrd funtlik yangi stadion quradi. Sig‘imi — kamida 66 ming o‘rin",
     "🗣 Kunya «Arsenal» oldidan «MYu» haqida: «Biz ishonch qozonishimiz kerak, barchaga nimalarga qodirligimizni ko‘rsatmoqchiman. Tashqaridan shovqin yetib kelmoqda, biroq eng muhimi — kayfiyat»",
-    "🏆 «Man Siti» kuboklardan birida g‘alaba qozonsa, APL sanksiyalariga qaramay yevrokuboklarga chiqadi. Taqiqlash faqat FA yoki UEFA darajasida mumkin"
+    "🏆 «Man Siti» kuboklardan birida g‘alaba qozonsa, APL sanksiyalariga qaramay yevrokuboklarga chiqadi. Taqiqlash faqat FA yoki UEFA darajasida mumkin",
+    "🗣 Iraola «Bornmut» bilan 4:2 haqida: «Munyos hujumchi varianti bo‘lishi mumkin. Makkonnell ajoyib o‘yin o‘tkazdi, Nyoni munosib saviya ko‘rsatmoqda»"
   ],
   "queue": [],
-  "gemini_next": 1797465170.0340838,
+  "gemini_next": 1797476762.6721413,
   "recent_originals": [
-    "«Манчестер Сити» – «Брэдфорд»: превью, кадровая ситуация, прогноз и где смотреть матч",
     "Почеттино о том, почему не заменил Хевена перед пропущенным голом: «Сказали, что сотрясения нет и он может играть дальше. В таких ситуациях ответственность на враче»",
     "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты",
     "Хендерсона оштрафовали на 440 фунтов за превышение скорости по дороге на матч АПЛ в прошлом сезоне",
@@ -1051,7 +1050,8 @@
     "Эгбали встретился с Хаби Алонсо: будущее «Челси» обсудили за ужином",
     "«Ньюкасл» построит новый стадион стоимостью 1,3 млрд фунтов недалеко от «Сент-Джеймс Парк». Вместимость – не менее 66 тысяч мест",
     "Кунья об «МЮ» перед «Арсеналом»: «Нам нужно обрести уверенность, я хочу показать всем, на что мы способны. До нас доносится шум извне, но самое главное – настрой»",
-    "«Ман Сити» выйдет в еврокубки при победе в одном из кубков, несмотря на потенциальные санкции АПЛ. Бан возможен лишь на уровне FA или УЕФА (BBC)"
+    "«Ман Сити» выйдет в еврокубки при победе в одном из кубков, несмотря на потенциальные санкции АПЛ. Бан возможен лишь на уровне FA или УЕФА (BBC)",
+    "Ираола про 4:2 с «Борнмутом»: «Муньос может рассматриваться как вариант на позицию форварда. Макконнелл выдал отличный матч, Ньони показывает достойный уровень игры с предсезонки»"
   ],
   "daily": {
     "2026-12-16": [
@@ -1284,6 +1284,10 @@
       {
         "short": "«Man Siti» kuboklar orqali yevrokuboklarga chiqishi…",
         "link": "https://t.me/premliga_uz/930"
+      },
+      {
+        "short": "Iraola «Bornmut» bilan o‘yinni baholadi",
+        "link": "https://t.me/premliga_uz/931"
       }
     ]
   },
