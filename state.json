@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      15272,
-      15273,
-      15274,
-      15275,
-      15276,
-      15277,
-      15281,
-      15278,
       15279,
       15280,
       15282,
@@ -300,7 +292,15 @@
       15573,
       15574,
       15575,
-      15576
+      15576,
+      15577,
+      15578,
+      15579,
+      15580,
+      15581,
+      15582,
+      15583,
+      15584
     ],
     "sportsru": [
       1117461088,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Djeymi Karrager Garri Maguayrning «Manchester Yunayted»ga xalaqit berayotgan odatini tanqid qildi",
-    "🗣 «U «Milan»ga yugurib kelardi»: Paolo Di Kanio Italiya klubini Jan-Filipp Matetani sotib olishga chaqirdi",
-    "🚑 G‘alaba golidan tibbiy ko‘rikgacha: Oli Makberni «Xall Siti» muxlislarini xavotirga solib qo‘ydi",
-    "🏆 Avval Chempionlar ligasini yutish kerak: Nima uchun Brunu Fernandesh «Manchester Yunayted»dan ketishdan bosh tortishi mumkin",
-    "🗣 Ander Errera: ««Real» — odamlarga yoqadimi-yo‘qmi, eng buyuk klub. Bu futbol tarixidagi eng muvaffaqiyatli klub»",
-    "👁 «Chelsi» 4 kun ichida ikki bor «Portu» o‘yinlariga skautlarini yubordi: 3 ta ehtimoliy transfer maqsadi ma'lum qilindi",
-    "🗣 «U g‘ojirlash uchun tashlab qo‘yildi»: Pol Skoulz «Manchester Yunayted»ni noto‘g‘ri transfer siyosatida aybladi",
     "🎯 17 yoshda 10 ta gol: «Chelsi» Bosniya futbolining bosh iqtidorlaridan biriga qiziqib qoldi",
     "🗣 Shubhali maqtov: Troy Dinining «Nyukasl» futbolchisi haqidagi gaplari nega muxlislarning e'tiroziga sabab bo‘ldi",
     "📊 APL ostin-ustun bo‘lib ketdi: joriy mavsumning uchta statistik anomaliyasi",
@@ -897,19 +890,67 @@
     "🏟 «Nyukasl» «Sent-Djeyms Park» yaqinida qiymati 1,3 mlrd funtlik yangi stadion quradi. Sig‘imi — kamida 66 ming o‘rin",
     "🗣 Kunya «Arsenal» oldidan «MYu» haqida: «Biz ishonch qozonishimiz kerak, barchaga nimalarga qodirligimizni ko‘rsatmoqchiman. Tashqaridan shovqin yetib kelmoqda, biroq eng muhimi — kayfiyat»",
     "🏆 «Man Siti» kuboklardan birida g‘alaba qozonsa, APL sanksiyalariga qaramay yevrokuboklarga chiqadi. Taqiqlash faqat FA yoki UEFA darajasida mumkin",
-    "🗣 Iraola «Bornmut» bilan 4:2 haqida: «Munyos hujumchi varianti bo‘lishi mumkin. Makkonnell ajoyib o‘yin o‘tkazdi, Nyoni munosib saviya ko‘rsatmoqda»"
+    "🗣 Iraola «Bornmut» bilan 4:2 haqida: «Munyos hujumchi varianti bo‘lishi mumkin. Makkonnell ajoyib o‘yin o‘tkazdi, Nyoni munosib saviya ko‘rsatmoqda»",
+    "⚔️ «Liverpul» va «Manchester Yunayted» 95 mln funtlik ikki himoyachi uchun kurashadi",
+    "🤫 «Barselona» «Arsenal» futbolchisini qanday qilib yashirincha sotib olgani ma'lum bo‘ldi",
+    "🇹🇷 «Trabzonspor» Andre Onanani «Manchester Yunayted»dan to‘liq sotib olmoqchi",
+    "📤 «Liverpul» 15 o‘yinda 18 ta gol urgan futbolchisini ijaraga yubormoqchi",
+    "🛫 Rayan Ait-Nuri «Atletiko»ga o‘tish uchun «Manchester Siti»ni tark etishi mumkin",
+    "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
+    "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi"
   ],
-  "queue": [],
-  "gemini_next": 1797496167.5949233,
+  "queue": [
+    {
+      "title": "🤫 «Barselona» «Arsenal» futbolchisini qanday qilib yashirincha sotib olgani ma'lum bo‘ldi",
+      "short": "«Barselona» Jezusni qanday yashirincha sotib olgani ma'lum",
+      "body": "«Barselona» «Arsenal» hujumchisi Gabriel Jezusni 10 million yevroga sotib oldi. Muzokaralar to'liq maxfiylikda, bor-yo'g'i 14 kun ichida yakunlangan.\n\nSport xabariga ko'ra, 16-avgust kuni Deku braziliyalik futbolchining agenti Jovanni Brankini bilan bog'lanib, muzokaralarni sir saqlashni so'ragan. Ikkala klub ham narx ko'tarilishi yoki bitim qiyinlashishining oldini olish uchun ma'lumot sizib chiqmasligiga intilgan.\n\nJezusning Kataloniya klubida o'ynash istagi asosiy omil bo'ldi. Tomonlar tezda kelishuvga erishib, transferni 30-avgustda rasmiylashtirishdi.",
+      "image": "https://britball.net/_nw/155/43748962.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/stalo_izvestno_kak_barselona_tajno_kupila_igroka_arsenala/2026-12-17-15578"
+    },
+    {
+      "title": "🇹🇷 «Trabzonspor» Andre Onanani «Manchester Yunayted»dan to‘liq sotib olmoqchi",
+      "short": "«Trabzonspor» Onanani butunlay sotib olmoqchi",
+      "body": "«Trabzonspor» «Manchester Yunayted» darvozaboni Andre Onananing to'laqonli transferi ustida ishlarni jadallashtirdi. Fotomac bergan xabarga ko'ra, turk klubi kamerunlik posbonning ijara doirasidagi o'yinlaridan juda mamnun.\n\nKlub prezidenti Ertug'rul Dog'an 30 yoshli posbon bilan muzokara o'tkazdi, agenti bilan aloqalar ham ijobiy o'tgan. Unga 5 yillik shartnoma taklif qilinmoqda.\n\n«MYu» Onanani 8 mln yevroga baholamoqda, biroq turklar yanvarda summani tushirish niyatida. Darvozabon ham maoshi kamayishiga rozi bo'lishi kerak bo'ladi.",
+      "image": "https://britball.net/_nw/155/22270765.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/trabzonspor_nameren_vykupit_andre_onana_u_manchester_junajted/2026-12-17-15579"
+    },
+    {
+      "title": "📤 «Liverpul» 15 o‘yinda 18 ta gol urgan futbolchisini ijaraga yubormoqchi",
+      "short": "«Liverpul» yosh to'purarini ijaraga yubormoqchi",
+      "body": "«Liverpul» yosh hujumchisi Uill Raytni kattalar futbolida tajriba to'plashi uchun 2026/27 yilgi mavsumning ikkinchi yarmida ijaraga berishni rejalashtirmoqda.\n\n18 yoshli forvard asosiy jamoada hali debyut qilmagan bo'lsa-da, joriy mavsumda 15 ta o'yinda 18 ta gol urdi va 10 ta gol bilan UEFA Yoshlar ligasining eng yaxshi to'purari bo'lib turibdi. Avvalroq Andoni Iraola Raytni hujumni kuchaytirish varianti sifatida tilga olgandi.\n\nThe Athletic jurnalisti Endi Jonsning yozishicha, unga bir nechta klublar, xususan quyi ligalar, Shotlandiya va boshqa Yevropa jamoalari qiziqmoqda.",
+      "image": "https://britball.net/_nw/155/11352336.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_nameren_otpravit_v_arendu_igroka_zabivshego_18_golov_v_15_matchakh/2026-12-17-15580"
+    },
+    {
+      "title": "🛫 Rayan Ait-Nuri «Atletiko»ga o‘tish uchun «Manchester Siti»ni tark etishi mumkin",
+      "short": "Ait-Nuri «Siti»dan «Atletiko»ga o'tishi mumkin",
+      "body": "«Manchester Siti»ning chap qanot himoyachisi Rayan Ait-Nuri yanvar oyida klubini o'zgartirishi mumkin. Jazoirlik futbolchi faoliyatini Madridning «Atletiko»sida davom ettirishi ehtimoli bor.\n\nEnso Mareska avvalroq himoyachining kam o'ynashini yuqori raqobat bilan izohlagan edi. Futbolchi hozircha ketish istagini rasman bildirmagan. U APLda o'ynamay, asosan Liga kubogida maydonga tushmoqda va «Bredford»ga qarshi bahsda (5:0) gol urdi.\n\n«Atletiko»da esa chap himoya pozitsiyasida muammolar mavjud, shu bois jazoirlik himoyachining hujumkor fazilatlari ularga asqotishi mumkin.",
+      "image": "https://britball.net/_nw/155/97551034.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/rajan_ait_nuri_mozhet_pokinut_manchester_siti_radi_transfera_v_atletiko/2026-12-17-15581"
+    },
+    {
+      "title": "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
+      "short": "«Arsenal» «Milan»ning yosh iqtidorini kuzatmoqda",
+      "body": "«Arsenal» «Milan»ning 17 yoshli markaziy himoyachisi Yanis Messaudiga jiddiy qiziqish bildirmoqda. TEAMtalk ma'lumotlariga ko'ra, London klubi skautlari futbolchini bevosita ko'rish uchun bir necha bor Italiyaga borgan.\n\nMessaudi 2024 yilda «Rasing» klubidan «Milan»ga kelib qo'shilgan va yoshlar jamoasining doimiy futbolchisiga aylangan. Foot Mercato xabariga ko'ra, Jazoir o'smirlar terma jamoasi a'zosi «Borussiya Dortmund» e'tiborida ham turibdi.\n\nBiroq hozircha rasmiy taklif tushmagan. Himoyachining shartnomasi 2028 yilgacha mo'ljallangan, shu sababli uning yanvarda ketishi dargumon.",
+      "image": "https://britball.net/_nw/155/51943002.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_aktiviziroval_nabljudenie_za_17_letnim_talantom_milana/2026-12-17-15583"
+    },
+    {
+      "title": "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi",
+      "short": "Xoland «Barsa»ning 2027 yildagi asosiy maqsadiga aylandi",
+      "body": "«Barselona» «Manchester Siti» to'purari Erling Xolandni 2027 yilning yozi uchun bosh transfer maqsadi deb belgiladi, deya xabar beradi El Chiringuito TV jurnalisti Xose Alvares.\n\nKataloniya klubi APL qoidalarini buzgani uchun jiddiy jazolarga uchrashi mumkin bo'lgan «Manchester Siti» atrofidagi vaziyatni diqqat bilan kuzatmoqda. Xoland Xansi Flik loyihasini yuqori baholaydi, Joan Laporta esa agent Rafaela Pimenta bilan a'lo munosabatda.\n\nBiroq reja dastlabki bosqichda. Klubning moliyaviy holati va Xolandning 2034 yilgacha amalda bo'lgan shartnomasi transfer yo'lida qiyinchilik tug'dirishi mumkin.",
+      "image": "https://britball.net/_nw/155/73332898.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehrling_kholand_stal_glavnoj_transfernoj_celju_barselony_na_leto_2027_goda/2026-12-17-15584"
+    }
+  ],
+  "gemini_next": 1797500842.8309312,
   "recent_originals": [
-    "Хаби Алонсо доволен прогрессом «Челси», но призывает команду не сбавлять обороты",
-    "Хендерсона оштрафовали на 440 фунтов за превышение скорости по дороге на матч АПЛ в прошлом сезоне",
-    "Унаи Эмери хочет переманить Конора Галлахера, потерявшего место в основе «Тоттенхэма»",
-    "В наше время такого бы не произошло: Рэй Парлор удивлён поступком Кая Хаверца",
-    "Только четыре клуба спасались от вылета: «Манчестер Юнайтед» рискует повторить печальную историю",
-    "Реакция Бруну Фернандеша на промах Джошуа Зиркзе показала, с кого «Манчестер Юнайтед» должен начать чистку состава",
-    "Доминик Калверт-Льюин мог оставить «Ливерпуль» без очков: эксперты оценили упущенный момент",
-    "Гарри Кейн рассказал, как Жозе Моуринью сдержал обещание вывести его на уровень Месси и Роналду",
     "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
     "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона",
     "Маурисио Почеттино вступился за Джошуа Зиркзе после поражения от «Кристал Пэлас»",
@@ -1051,7 +1092,15 @@
     "Кунья об «МЮ» перед «Арсеналом»: «Нам нужно обрести уверенность, я хочу показать всем, на что мы способны. До нас доносится шум извне, но самое главное – настрой»",
     "«Ман Сити» выйдет в еврокубки при победе в одном из кубков, несмотря на потенциальные санкции АПЛ. Бан возможен лишь на уровне FA или УЕФА (BBC)",
     "Ираола про 4:2 с «Борнмутом»: «Муньос может рассматриваться как вариант на позицию форварда. Макконнелл выдал отличный матч, Ньони показывает достойный уровень игры с предсезонки»",
-    "Дубль Виктора Муньоса вывел «Ливерпуль» в полуфинал Кубка лиги"
+    "Дубль Виктора Муньоса вывел «Ливерпуль» в полуфинал Кубка лиги",
+    "«Ливерпуль» и «Манчестер Юнайтед» поборются за двух защитников стоимостью 95 млн фунтов",
+    "Стало известно, как «Барселона» тайно купила игрока «Арсенала»",
+    "«Трабзонспор» намерен выкупить Андре Онана у «Манчестер Юнайтед»",
+    "«Ливерпуль» намерен отправить в аренду игрока, забившего 18 голов в 15 матчах",
+    "Райан Аит-Нури может покинуть «Манчестер Сити» ради трансфера в «Атлетико»",
+    "«Ливерпуль» всерьёз рассматривает трансфер Ламина Камара в январе",
+    "«Арсенал» активизировал наблюдение за 17-летним талантом «Милана»",
+    "Эрлинг Холанд стал главной трансферной целью «Барселоны» на лето 2027 года"
   ],
   "daily": {
     "2026-12-16": [
@@ -1288,9 +1337,12 @@
       {
         "short": "Iraola «Bornmut» bilan o‘yinni baholadi",
         "link": "https://t.me/premliga_uz/931"
+      },
+      {
+        "short": "«MYu» va «Liverpul» ikki himoyachi uchun kurashadi",
+        "link": "https://t.me/premliga_uz/933"
       }
     ]
   },
-  "digest_sent": "2026-12-16",
-  "last_error": "2026-12-17 08:19 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-16"
 }
