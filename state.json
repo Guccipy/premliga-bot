@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15319,
-      15320,
-      15321,
       15322,
       15323,
       15324,
@@ -300,10 +297,12 @@
       15623,
       15624,
       15626,
-      15627
+      15627,
+      15628,
+      15629,
+      15630
     ],
     "sportsru": [
-      1117461720,
       1117461640,
       1117461761,
       1117461837,
@@ -602,7 +601,8 @@
       1117474904,
       1117474901,
       1117474956,
-      1117474979
+      1117474979,
+      1117475121
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⭐️ Atigi beshta o‘yin va allaqachon Argentina chempioni: «Chelsi»ning transfer maqsadi Janubiy Amerikani zabt etmoqda",
-    "🗣 Klubni qutqarish uchun sardorni sotish: Eshli Yang «Manchester Yunayted» uchun keskin yechim taklif qildi",
-    "🗣 «Bu dabdala»: Tomas Frank Angliya Liga kubogi formatini o‘zgartirishni talab qildi",
-    "🎯 «Liverpul» va «Tottenxem» «Milan»ning 40 mln yevrolik himoyachisiga da'vogarlik qilmoqda",
     "👀 «Liverpul» «Arsenal»ning sobiq futbolchisini tekinga qo‘lga kiritishi mumkin",
     "🎯 15 o‘yinda 18 ta gol: Andoni Iraola «Liverpul»ning yosh to‘purariga e'tibor qaratdi",
     "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
@@ -897,15 +893,40 @@
     "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
     "🚑 «Xall Siti» o‘zining bosh to‘puraridan yanvar oxirigacha mahrum bo‘ldi",
     "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
-    "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»"
+    "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»",
+    "🔮 Anders Limpar Yasin Ayarining 100 million funtga transfer qilinishini bashorat qildi",
+    "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
+    "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
+    "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun"
   ],
-  "queue": [],
-  "gemini_next": 1797537965.80576,
+  "queue": [
+    {
+      "title": "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
+      "short": "Shayx Mansur klubni sotishga majbur bo‘lishi mumkin",
+      "body": "Angliya mustaqil futbol regulyatori (IFR) «Manchester Siti» xo‘jayini shayx Mansurni egalik talablariga nomuvofiq deb topsa, u klubni sotishga majbur bo‘lishi mumkin. Bu haqda BBC xabar bermoqda.\n\nMustaqil komissiya «shaharliklar» yashirin moliyalashtirish sxemasi orqali homiylik daromadlarini 830 million funtga oshirib ko‘rsatganini aniqlagan. 958 sahifalik hisobotga ko‘ra, shayx Mansur ushbu sxemadan bexabar bo‘lgan, biroq Xaldun Al Muborak boshchiligidagi rahbarlar bundan xabardor edi.\n\nEkspertlarning ta'kidlashicha, shayx Mansurning sxemadan bexabar bo‘lgani uni tekshiruvdan to‘liq xalos etmaydi.",
+      "image": "https://britball.net/_nw/156/00714479.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/shejkha_mansura_mogut_prinudit_k_prodazhe_manchester_siti/2026-12-17-15629"
+    },
+    {
+      "title": "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
+      "short": "MYu Palmer va Gyustoni sotib olmoqchi",
+      "body": "«Manchester Yunayted» «Chelsi»ning birdaniga ikki nafar futbolchisi — hujumkor yarimhimoyachi Koul Palmer va o‘ng qanot himoyachisi Malo Gyustoni sotib olish variantini ko‘rib chiqmoqda.\n\nMankunianliklar qishki transfer oynasi oldidan hujum chizig‘ini hamda mudofaaning o‘ng qanotini kuchaytirish niyatida. \n\n«MYu» londonliklarning moliyaviy talablarini va futbolchilarning klubini o‘zgartirishga bo‘lgan munosabatini aniqlashi kerak. TalkSPORT xabariga ko‘ra, Palmer va Gyustoning agentlari bilan dastlabki aloqalar o‘rnatilgan, biroq rasmiy taklif hozircha berilmagan.",
+      "image": "https://britball.net/_nw/156/84083595.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_nameren_nachat_peregovory_s_chelsi_po_palmeru_i_gjusto/2026-12-17-15630"
+    },
+    {
+      "title": "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
+      "short": "Dyokeresh Shvetsiyada yil futbolchisi bo‘ldi",
+      "body": "«Arsenal» hujumchisi Viktor Dyokeresh Shvetsiyada yilning eng yaxshi futbolchisi deb topildi. 28 yoshli forvard Shvetsiya futbol ittifoqi va Aftonbladet nashri tomonidan topshiriladigan nufuzli «Guldbollen» («Oltin to‘p») mukofotiga loyiq ko‘rildi.\n\n«Viktor Dyokeresh «Guldbollen»ni terma jamoa va «Arsenal»dagi ulkan hissasi uchun olmoqda. «Arsenal» chempion bo‘lganida u eng ko‘p gol urdi. Shvetsiyaga eng zarur paytlarda muhim to‘plarni kiritdi. O‘zining yetakchiligi bilan shved futbolini yuqoriga ko‘tardi», — deyiladi hay'at bayonotida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/512/1/share/5837c4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117475121-dokeresh-priznan-igrokom-goda-v-shveczii-forvard-arsenala-poluchil-pre.html"
+    }
+  ],
+  "gemini_next": 1797542747.549258,
   "recent_originals": [
-    "Такого в АПЛ не было 20 лет: «Халл Сити» переписывает историю новичков чемпионата",
-    "«Арсенал», «Брайтон» и «Ипсвич» претендуют на 18-летнего защитника из Бразилии",
-    "Джейми Каррагер раскритиковал привычку Гарри Магуайра, которая мешает «Манчестер Юнайтед»",
-    "Он бы примчался в «Милан»: Паоло Ди Канио призвал итальянский клуб подписать Жана-Филиппа Матета",
     "От победного гола до обследования: Оли Макберни заставил болельщиков «Халл Сити» переживать",
     "Сначала надо выиграть Лигу Чемпионов: Почему Бруну Фернандеш может отказаться от ухода из «Манчестер Юнайтед»",
     "Андер Эррера: «Реал» – величайший клуб из всех, нравится это людям или нет. Это самый успешный клуб в истории футбола»",
@@ -1051,7 +1072,11 @@
     "«Халл Сити» лишился своего главного бомбардира до конца января",
     "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
     "«Баварии» интересен Хавертц, переход может зависеть от ситуации с Мусиалой и Карлом. Трансфер на позицию форварда летом маловероятен (Флориан Плеттенберг)",
-    "Скоулз об «МЮ»: «Рэшфорду, Магуайру и Шоу стоило уйти еще 2-3 года назад. Бруну порой раздражает, но не представляю, как забивать без него»"
+    "Скоулз об «МЮ»: «Рэшфорду, Магуайру и Шоу стоило уйти еще 2-3 года назад. Бруну порой раздражает, но не представляю, как забивать без него»",
+    "Андерс Лимпар предрек трансфер Ясина Аяри за 100 миллионов фунтов",
+    "Шейха Мансура могут принудить к продаже «Манчестер Сити»",
+    "«Манчестер Юнайтед» намерен начать переговоры с «Челси» по Палмеру и Гюсто",
+    "Дьокереш получил «Золотой мяч» как футболист года в Швеции – за вклад в игру сборной и «Арсенала»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1268,6 +1293,10 @@
       {
         "short": "Skoulz MYu futbolchilari haqida gapirdi",
         "link": "https://t.me/premliga_uz/982"
+      },
+      {
+        "short": "Limpar Ayarining 100 mlnlik transferini bashorat qildi",
+        "link": "https://t.me/premliga_uz/983"
       }
     ]
   },
