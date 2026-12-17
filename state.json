@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Xabi Alonso «Chelsi» standart vaziyatlarda nega o‘sishga erishganini tushuntirdi",
-      "short": "Alonso «Chelsi»ning standartlardagi o‘sishi haqida",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso standart vaziyatlar bo‘yicha mutaxassis Ostin Makfining mehnatini yuqori baholab, jamoaning bu boradagi o‘sishini aynan uning kelishi bilan bog‘ladi.\n\nLondonliklar «Manchester Siti» bilan 3:3 hisobida yakunlangan bahsda ikkita golni aynan standartdan — jarima zarbasi va burchak to‘pidan so‘ng kiritishdi. Makfi o‘tgan yozda «Aston Villa»dan «Chelsi»ga kelgan edi.\n\n«Albatta, biz eng yaxshi mutaxassislarga ega bo‘lishni istaymiz, Ostin esa o‘z sohasining haqiqiy ustasi. Hatto gol urolmayotgan paytimizda ham zo‘r ishlayotgandik va gollar kelishiga ishonardim», — dedi Alonso.",
-      "image": "https://britball.net/_nw/156/59130398.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/khabi_alonso_objasnil_pochemu_chelsi_dobilsja_progressa_na_standartakh/2026-12-17-15613"
-    },
-    {
       "title": "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
       "short": "Uch klub «Chelsi»dan tovon talab qilmoqda",
       "body": "«Lester Siti», «Liverpul» va «Tottenxem» «Chelsi»dan Roman Abramovich egaligi davrida Angliya futbol assotsiatsiyasi va Premyer-liga qoidalarini buzgani uchun kompensatsiya to‘lashni talab qilmoqda.\n\nDastlab bu masalani «Lester» ko‘targan bo‘lsa, keyinchalik unga yana ikki ingliz klubi qo‘shildi. Gap sobiq xo‘jayin boshqaruvi paytidagi qoidabuzarliklar haqida bormoqda.\n\nHozircha talab qilinayotgan tovon pulining moliyaviy tafsilotlari ochiqlanmagan. Kelishuvga erishilgan taqdirda bu uch klub qancha summa olishi hozircha noma'lum.",
@@ -1425,6 +1417,10 @@
       {
         "short": "MYu Braun transferini tayyorlamoqda",
         "link": "https://t.me/premliga_uz/960"
+      },
+      {
+        "short": "Alonso «Chelsi»ning standartlardagi o‘sishi haqida",
+        "link": "https://t.me/premliga_uz/961"
       }
     ]
   },
