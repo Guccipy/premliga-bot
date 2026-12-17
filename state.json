@@ -900,7 +900,7 @@
     "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi"
   ],
   "queue": [],
-  "gemini_next": 1797500842.8309312,
+  "gemini_next": 1797501856.8060508,
   "recent_originals": [
     "Уэйн Руни не согласился с решением VAR после спорного гола «Ноттингем Форест»",
     "«Милан» придумал, как снизить стоимость трансфера Омари Хатчинсона",
@@ -1319,5 +1319,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-16"
+  "digest_sent": "2026-12-16",
+  "last_error": "2026-12-17 09:54 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
