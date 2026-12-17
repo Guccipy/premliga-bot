@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Alonso: Rodjers top-futbolchiga aylanish uchun to‘g‘ri yo‘lda",
-      "short": "Alonso Rodjers haqida gapirdi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso Morgan Rodjersning London klubidagi birinchi mavsumidagi o‘yiniga baho berdi. Dushanba kuni «Chelsi» «Aston Villa»ga qarshi o‘ynaydi va Rodjers yozda 117 million funt evaziga o‘tganidan beri sobiq jamoasi bilan birinchi marta to‘qnash keladi.\n\nAlonso uning moslashuvini yuqori baholadi: «U juda yaxshi moslashdi. U aqlli, raqobatbardosh va turli pozitsiyalarda o‘ynay oladi. O‘ylaymanki, u hali o‘sishi mumkin, chunki u yosh, muvaffaqiyatga tashna va ajoyib futbol sifatlariga ega».\n\nIspaniyalik mutaxassisning ta'kidlashicha, Rodjers jamoa o‘yiniga katta ta'sir ko‘rsatmoqda va Angliya terma jamoasi asosiy tarkibida tez-tez maydonga tushmoqda. Alonso u top-futbolchiga aylanish uchun to‘g‘ri yo‘lda ekanini qo‘shimcha qildi.",
-      "image": "https://britball.net/_nw/156/16340958.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/alonso_rodzhers_na_pravilnom_puti_k_tomu_chtoby_stat_top_igrokom/2026-12-17-15617"
-    },
-    {
       "title": "🎯 «Valensiya» «Aston Villa» hujumchisi bilan hujumni kuchaytirmoqchi",
       "short": "Valensiya Avramni ijara olmoqchi",
       "body": "«Valensiya» qishki transfer oynasida «Aston Villa» hujumchisi Temmi Avramni icaraga olish bo‘yicha muzokaralarni faollashtirdi. 29 yoshli ingliz futbolchisi sport direktori Braulio Vaskesning jamoa hujum chizig‘ini kuchaytirish uchun nomzodlar ro‘yxatidan joy olgan.\n\nBosh murabbiy Xavyer Agirre kuchli markaziy hujumchi va qanotda ham harakat qila oladigan harakatchan o‘yinchini tarkibga qo‘shib olmoqchi. Biroq hozircha klubning transfer byudjeti hali aniq belgilanmagan.\n\nAvram 2026-yilning yanvarida «Beshiktash»dan 20 million yevro evaziga «Aston Villa»ga qaytgan edi. Ammo u Unai Emeri jamoasining asosiy tarkibidan joy ola olmadi. «Valensiya» uni joriy mavsum oxirigacha ijaraga olishga umid qilmoqda.",
@@ -1461,6 +1453,10 @@
       {
         "short": "Nega Pavlidis Tottenxemga kerak",
         "link": "https://t.me/premliga_uz/965"
+      },
+      {
+        "short": "Alonso Rodjers haqida gapirdi",
+        "link": "https://t.me/premliga_uz/966"
       }
     ]
   },
