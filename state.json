@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Fabritsio Romano Jon Stounzning «Inter»dagi muammolari haqida gapirdi: «Chelsi» himoyachini APLga qaytarishi mumkin",
-      "short": "Chelsi Stounzni APLga qaytarishi mumkin",
-      "body": "Milanning «Inter» klubida qiyinchiliklarga duch kelayotgan Jon Stounz faoliyatini «Chelsi» yoki «Everton»da davom ettirishi mumkin. Angliyalik 32 yoshli himoyachi yanvardagi transfer oynasidayoq Premyer-ligaga qaytishi ehtimoldan xoli emas.\n\nFabritsio Romanoning ta'kidlashicha, Stounz A Seriyada bor-yo‘g‘i 6 ta uchrashuv o‘tkazdi. Bunga jarohatlar va «Inter»ning 3 nafar markaziy himoyachi bilan o‘ynash tizimiga taktik moslashuvdagi muammolar sabab bo‘lmoqda.\n\nHozircha himoyachi rasman transferga qo‘yilmagan, biroq yaxshi taklif tushsa, vaziyat yanvarda o‘zgarishi mumkin.",
-      "image": "https://britball.net/_nw/155/88114936.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fabricio_romano_rasskazal_o_problemakh_dzhona_stounza_v_intere_chelsi_mozhet_vernut_zashhitnika_v_apl/2026-12-17-15594"
-    },
-    {
       "title": "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
       "short": "Dikov Man Siti haqida gapirdi",
       "body": "«Manchester Siti»ning sobiq hujumchisi Pol Dikov Premyer-ligadagi so‘nggi 8 ta o‘yinda atigi 1 ta g‘alaba qayd etilganiga qaramay, Entso Mareska bosim ostida emasligini bildirdi.\n\nShotlandiyalik faxriy Gvardiolaning ketishi ortidan jamoaga vaqt zarurligini ta'kidladi: «Venger «Arsenal»dan, Fergyuson «MYu»dan va Klopp «Liverpul»dan ketganida nimalar bo‘lganiga qarang. Bundan tashqari, jamoani Rodri, Stounz va Bernardu Silva kabi yetakchilar ham tark etdi».\n\nDikovning aytishicha, mavsum startidagi 8 ta ketma-ket g‘alaba muxlislarda asossiz yuqori umidlar uyg‘otib, o‘ziga xos tuzoq vazifasini o‘tadi.",
@@ -1365,6 +1357,10 @@
       {
         "short": "PSJ Chelsi iqtidoriga qiziqmoqda",
         "link": "https://t.me/premliga_uz/942"
+      },
+      {
+        "short": "Chelsi Stounzni APLga qaytarishi mumkin",
+        "link": "https://t.me/premliga_uz/943"
       }
     ]
   },
