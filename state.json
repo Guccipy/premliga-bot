@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Nik Voltemade «Nyukasl»dagi mavhum kelajak fonida Italiyadagi hayoti haqida gapirdi",
-      "short": "Voltemade Italiyadagi hayoti haqida gapirdi",
-      "body": "«Nyukasl»dan ijara asosida «Yuventus»da o‘ynayotgan hujumchi Nik Voltemade Turindagi hayotiga ko‘nikib qolganini bildirdi. 24 yoshli forvard Mattias Yayssle tayinlangach, ingliz klubi rejalariga kirmay qolgandi.\n\nA Seriyadagi dastlabki 8 o‘yinda gol urolmagan forvard so‘nggi 5 uchrashuvda 4 ta gol va 1 ta assist qayd etdi.\n\nVoltemade Turinda o‘zini uydagidek his qilayotganini, oilasi va do‘stlari tez-tez mehmonga kelib turishini, Germaniyaga qaraganda bu yerda hayot xotirjamroq va stressdan xoli ekanini ta'kidladi.",
-      "image": "https://britball.net/_nw/156/96543356.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/nik_voltemade_rasskazal_o_zhizni_v_italii_na_fone_neopredeljonnosti_s_budushhim_v_njukasle/2026-12-18-15650"
-    },
-    {
       "title": "⚡️ 19 o‘yinda 13 ta gol: Tyerno Barri «Everton»ga 10 yillik kutilishga chek qo‘yishga yordam berdi",
       "short": "Barri «Everton»ning yarimfinalga chiqishiga yordam berdi",
       "body": "«Everton» hujumchisi Tyerno Barri Liga kubogi chorakfinalida «Flitvud Taun» ustidan qozonilgan yirik g‘alabadan (4:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Jamoa 2015/16 yilgi mavsumdan beri ilk bor ichki kubok yarimfinaliga chiqdi.\n\n24 yoshli fransiyalik forvard 6 daqiqa ichida dubl qayd etib, barcha turnirlardagi gollari sonini 19 o‘yinda 13 taga yetkazdi.\n\nBarri Devid Moyes ushbu bahsning klub uchun naqadar muhimligini uqtirganini aytdi. Endi mersisaydliklar yarimfinalda turnirning amaldagi sohibi «Manchester Siti» bilan to‘qnash keladi.",
@@ -1365,6 +1357,10 @@
       {
         "short": "«Everton» Kofaneni sotib olmoqchi",
         "link": "https://t.me/premliga_uz/997"
+      },
+      {
+        "short": "Voltemade Italiyadagi hayoti haqida gapirdi",
+        "link": "https://t.me/premliga_uz/998"
       }
     ]
   },
