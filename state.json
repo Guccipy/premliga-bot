@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📋 «Manchester Yunayted» Pochettinoning shtabiga jarohatlar profilaktikasi bo‘yicha mutaxassis taklif qildi",
-      "short": "MYu shtabiga yangi mutaxassis jalb etildi",
-      "body": "«Manchester Yunayted» Silviya Tuya Vinyasni Maurisio Pochettinoning murabbiylar shtabiga rasman kiritdi. Sport fani bo‘yicha doktorlik darajasiga ega mutaxassis jarohatlarning oldini olish va jismoniy tayyorgarlik dasturlarini ishlab chiqish bilan shug‘ullanadi.\n\nVinyas avval AQSH terma jamoasida Pochettino bilan birga ishlagan. Endilikda u Buyuk Britaniya vizasini olib, klubdagi faoliyatini boshladi.\n\nPochettino jamoada jarohatlarning oldini olishga qaratilgan maxsus reja tayyorlanganini ta'kidladi. Joriy mavsumning dastlabki 5 ta uchrashuvining har birida mankunianliklar safida o‘yinchilar jarohat olgandi.",
-      "image": "https://britball.net/_nw/156/40391808.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_priglasil_specialista_po_profilaktike_travm_v_shtab_pochettino/2026-12-18-15669"
-    },
-    {
       "title": "🇮🇹 Federiko Keza «Liverpul»da o‘yin amaliyoti yetishmasligi sabab Italiyaga qaytishni ko‘rib chiqmoqda",
       "short": "Keza Italiyaga qaytish haqida o‘ylamoqda",
       "body": "Federiko Keza muntazam o‘yin amaliyotiga ega bo‘lish maqsadida «Liverpul»ni tark etishi mumkin. Italiyalik vingyerning agenti Fali Ramadani o‘z mijozi uchun vatanida variantlar qidirishni boshladi.\n\nKeza joriy APL mavsumida bor-yo‘g‘i bitta o‘yinda 2 daqiqa maydonda bo‘ldi, Chempionlar ligasida esa umuman o‘ynamadi. Bosh murabbiy Andoni Iraola hozirda Lyuis Kumusga ko‘proq ishonch bildirayotganini tan oldi.\n\nFutbolchiga «Latsio» qiziqish bildirmoqda. Biroq Kyezaning mavsumiga 6 million yevrolik maoshi asosiy to‘siq bo‘lib qolmoqda — shu sababli «Liverpul» xarajatlarning bir qismini o‘z zimmasiga olishi talab etilishi mumkin.",
@@ -1457,6 +1449,10 @@
       {
         "short": "Barns Liverpul nega ko‘p sarflamasligini aytdi",
         "link": "https://t.me/premliga_uz/1018"
+      },
+      {
+        "short": "MYu shtabiga yangi mutaxassis jalb etildi",
+        "link": "https://t.me/premliga_uz/1019"
       }
     ]
   },
