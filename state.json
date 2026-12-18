@@ -1,14 +1,6 @@
 {
   "seen": {
     "britball": [
-      15345,
-      15346,
-      15347,
-      15348,
-      15349,
-      15351,
-      15352,
-      15353,
       15354,
       15355,
       15356,
@@ -300,11 +292,17 @@
       15651,
       15652,
       15653,
-      15654
+      15654,
+      15655,
+      15656,
+      15657,
+      15658,
+      15659,
+      15660,
+      15661,
+      15662
     ],
     "sportsru": [
-      1117461970,
-      1117461974,
       1117461990,
       1117461992,
       1117462030,
@@ -602,7 +600,9 @@
       1117475757,
       1117476208,
       1117476317,
-      1117476379
+      1117476379,
+      1117476469,
+      1117476528
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi",
-    "🏆 Kodi Gakpo Liga kubogi nima uchun «Liverpul»ning yangi davri boshlanishi bo‘lishi mumkinligini tushuntirdi",
-    "🎯 David Rayya Chempionlar ligasini «Arsenal»ning bosh maqsadi deb atadi",
-    "🤝 Zlatan Ibrahimovich va Tayson Fyuri Angliyaning «Morkamb» klubini sotib olishi mumkin",
-    "⚖️ Mateus Kunya «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yini oldidan sudga keladi",
-    "🎯 «Komo» «Chelsi»dan Emmanuel Emegani ijaraga olishni ko‘rib chiqmoqda",
     "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
     "🎙 Deputat Vorobyov: «Rossiya futboli tanazzuli haqida xulosa chiqarishga shoshilmang. Men fojia ko‘rmayapman. RPL yetakchilarining o‘yinlari ko‘pincha top-5 ligalarnikidan shiddatliroq»",
     "🇩🇪 «Bavariya» Kay Xavertsni 2028 yilda tekinga o‘ziga qo‘shib olmoqchi",
@@ -897,19 +891,58 @@
     "⚡️ 19 o‘yinda 13 ta gol: Tyerno Barri «Everton»ga 10 yillik kutilishga chek qo‘yishga yordam berdi",
     "⚡️ Jamoaviy futbol o‘rniga 10 ta duel: APLni o‘zgartirayotgan taktik inqilob",
     "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
-    "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda"
+    "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda",
+    "📺 «Bavariya» APL telehuquqlari daromadlari bilan raqobatlasha olmaydi: Vensan Kompani Afrikaga safarni tushuntirdi",
+    "🗣 Alan Smit «Manchester Yunayted»ning birorta sog‘lom futbolchisi «Arsenal» tarkibiga kirmasligini aytdi",
+    "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
+    "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
+    "🌟 Ingliz futboli kelajagi: Rio Ngumoa va Luka Uilyams-Barnett «Enfild»dagi jangga tayyor",
+    "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»"
   ],
-  "queue": [],
-  "gemini_next": 1797591974.5492296,
+  "queue": [
+    {
+      "title": "🗣 Alan Smit «Manchester Yunayted»ning birorta sog‘lom futbolchisi «Arsenal» tarkibiga kirmasligini aytdi",
+      "short": "Smit «MYu» o‘yinchilari «Arsenal»ga kirmasligini aytdi",
+      "body": "«Arsenal»ning sobiq hujumchisi Alan Smit ayni paytda Maurisio Pochettino ixtiyorida bo‘lgan «Manchester Yunayted»ning birorta sog‘lom futbolchisi London klubi tarkibiga kira olmasligini aytdi.\n\nEkspert yagona ehtimoliy istisno sifatida hozirda jarohati bor Benyamin Sheshkoni tilga oldi. Uning so‘zlariga ko‘ra, sloveniyalik forvardda salohiyat bor, biroq ayni paytda maydonga tushayotganlardan hech biri, hattoki Brunu Fernandesh ham «Arsenal» darajasiga yaqin kelolmaydi.\n\nSheshko boldir jarohati sabab bo‘lajak bahsni o‘tkazib yuboradi va uning maydonga qaytishi yanvar oxiridan oldin kutilmayapti.",
+      "image": "https://britball.net/_nw/156/84419873.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/alan_smit_schitaet_chto_ni_odin_iz_zdorovykh_futbolistov_manchester_junajted_ne_popal_by_v_sostav_arsenala/2026-12-18-15658"
+    },
+    {
+      "title": "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
+      "short": "Emeri Rodjers o‘rniga Manzambini kashf etdi",
+      "body": "Yozda Morgan Rodjers «Chelsi»ga sotilgach, «Aston Villa» ustozi Unai Emeri 21 yoshli Yoxan Manzambini jamoaning asosiy hujumkor kuchlaridan biriga aylantirdi.\n\n«Frayburg»da markazda to‘p tepgan shveytsariyalik futbolchi Birmingemda qanot va hujumkor yarimhimoyada harakat qilib, raqib darvozasiga yaqinroq o‘ynamoqda. U to‘p bilan ilgarilash va raqiblarni aldab o‘tishda katta foyda keltirmoqda.\n\nJoriy APL mavsumida Manzambi 803 daqiqada 3 ta gol urib, 5 ta assist amalga oshirdi. Ligada 21 yosh yoki undan kichik hech bir futbolchi golda ishtirok etish bo‘yicha undan ustun emas.",
+      "image": "https://britball.net/_nw/156/22992653.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kak_aston_villa_perezhila_prodazhu_morgana_rodzhersa_unai_ehmeri_raskryvaet_jokhana_manzambi/2026-12-18-15659"
+    },
+    {
+      "title": "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
+      "short": "Robertson APLda tarixiy rekord o‘rnatishi mumkin",
+      "body": "«Tottenxem» himoyachisi Endi Robertson sobiq jamoasi «Liverpul»ga qarshi bo‘lajak o‘yinda o‘z ampluasidagi futbolchilar orasida APLning mutlaq rekordini yangilashi mumkin.\n\nShotlandiyalik futbolchi «Arsenal» bilan bahsda golli uzatma berib, ligadagi assistlari sonini 64 taga yetkazdi va Trent Aleksander-Arnoldga yetib oldi. «Enfild»dagi bitta samarali uzatma uni yagona rekordchiga aylantiradi.\n\nRobertson 2026 yilda erkin agent sifatida «Liverpul»dan ketgandi. Uning o‘rniga 40 mln funtga olingan Milosh Kerkez esa 20 ta o‘yinda birorta ham assist qayd etgani yo‘q.",
+      "image": "https://britball.net/_nw/156/02901887.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehndi_robertson_mozhet_ustanovit_istoricheskij_rekord_apl_v_matche_protiv_liverpulja/2026-12-18-15660"
+    },
+    {
+      "title": "🌟 Ingliz futboli kelajagi: Rio Ngumoa va Luka Uilyams-Barnett «Enfild»dagi jangga tayyor",
+      "short": "Ngumoa va Uilyams-Barnett «Enfild»da to‘qnashadi",
+      "body": "«Liverpul» va «Tottenxem»ning bo‘lajak uchrashuvi ingliz futbolining 18 yoshli ikki iqtidori — Rio Ngumoa hamda Luka Uilyams-Barnett o‘rtasidagi bahs bilan ham qiziqarli bo‘ladi.\n\nNgumoa 16 yosh-u 361 kunligida gol urib, «Liverpul» tarixidagi eng yosh to‘purarga aylangandi. U allaqachon Angliya terma jamoasida 4 ta o‘yin o‘tkazib ulgurgan.\n\n«Tottenxem» vingeri Uilyams-Barnett esa APLdagi ilk start uchrashuvidayoq gol urib, uzatma berdi. Ligada faqat Maykl Ouen undan yoshroq paytda bu ishni uddalagan. Roberto De Dzerbi unga so‘nggi uch o‘yinda asosiy tarkibdan joy ajratmoqda.",
+      "image": "https://britball.net/_nw/156/98490441.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/budushhee_anglijskogo_futbola_rio_ngumoa_i_luka_uiljams_barnett_gotovy_k_bitve_na_ehnfilde/2026-12-18-15662"
+    },
+    {
+      "title": "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»",
+      "short": "Nevill Gleyzerlar «MYu»ni sotishi mumkinligini aytdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill ortib borayotgan bosim va og‘ir moliyaviy vaziyat tufayli Gleyzerlar oilasi klubni sotishga majbur bo‘lishi mumkinligini bildirdi.\n\nNevillning so‘zlariga ko‘ra, klubga yangi sarmoyalar zarur, ammo egalari shaxsiy mablag‘larini sarflashni istamaydi. Agar jamoa Chempionlar ligasiga chiqa olmasa, qishda yana 50–75 mln funt ajratishga to‘g‘ri keladi, xo‘jayinlar esa yuzlab million kiritishga tayyor emas.\n\n«Qarzlar va Chempionlar ligasi yo‘qligiga qarasak, o‘zgarishlar bo‘lishi shart. Ularning yarim milliard kiritishiga esa ishonmayman», — dedi u.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/646/9/share/1240d9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476469-nevill-schitaet-chto-glejzery-mogut-prodat-myu-klubu-nuzhny-dengi-poet.html"
+    }
+  ],
+  "gemini_next": 1797594903.2104752,
   "recent_originals": [
-    "Ираола о футбольном календаре: «Требования становятся все выше. Всегада считал, что игрокам нужен хотя бы месяц отпуска и месяц на предсезонную подготовку»",
-    "Блогерша Селин Депт съездила на родину Роналду – море архивной хроники, рассказы соседей и кадры из его детства 🐐",
-    "Осимхен о слухах про «МЮ»: «Это уже просто раздражает – ложь распространяют те, кто не любит меня и «Галатасарай». Я многое расскажу, когда придет время»",
-    "«Спартак» и сборная России поздравили Павлюченко с 45-летием",
-    "Журналист The Telegraph Лоу предложил клубам АПЛ не продавать игроков «МЮ»: «Появился уникальный шанс – помочь отправить самый большой клуб Англии в Чемпионшип»",
-    "Златану сделали электроакупунктуру. Экс-форварду «Милана» установили иглы на татуированные ягодицы",
-    "Руни призвал «Манчестер Юнайтед» потратиться на зимние трансферы",
-    "Андони Ираола подтвердил работу «Ливерпуля» над зимними трансферами",
     "«Манчестер Юнайтед» нашёл потенциальное усиление атаки в Чемпионшипе",
     "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
     "«Реал» достиг предварительной договорённости с Эрлингом Холандом",
@@ -1051,7 +1084,15 @@
     "13 голов за 19 матчей: Тьерно Барри помог «Эвертону» прервать 10-летнее ожидание",
     "10 дуэлей вместо командного футбола: Тактическая революция, которая меняет АПЛ",
     "«Фулхэм» сделал запрос по бывшему вратарю «Челси», который ранее отказал «Сандерленду»",
-    "Восемь очков отставания не приговор: Лукас Лейва верит в чемпионские шансы «Ливерпуля»"
+    "Восемь очков отставания не приговор: Лукас Лейва верит в чемпионские шансы «Ливерпуля»",
+    "«Бавария» не может конкурировать с доходами от телеправ АПЛ: Венсан Компани объяснил поездку в Африку",
+    "Алан Смит считает, что ни один из здоровых футболистов «Манчестер Юнайтед» не попал бы в состав «Арсенала»",
+    "Как «Астон Вилла» пережила продажу Моргана Роджерса: Унаи Эмери раскрывает Йохана Манзамби",
+    "Энди Робертсон может установить исторический рекорд АПЛ в матче против «Ливерпуля»",
+    "Угрозы и шантаж: Дело защитника «Тоттенхэма» Дестини Удоджи дошло до суда",
+    "Будущее английского футбола: Рио Нгумоа и Лука Уильямс-Барнетт готовы к битве на «Энфилде»",
+    "Невилл считает, что Глейзеры могут продать «МЮ»: «Клубу нужны деньги, поэтому должны произойти перемены. Не верю, что они вложат средства, учитывая долги и непопадание в ЛЧ»",
+    "Фальк сообщил, что Хавертц не прочь перейти в «Баварию»: «Игрока привлекает перспектива переезда в Мюнхен, он вполне может представить себя в команде»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1344,6 +1385,10 @@
       {
         "short": "Leyva «Liverpul»ning chempionligiga ishonmoqda",
         "link": "https://t.me/premliga_uz/1002"
+      },
+      {
+        "short": "Kompani «Bavariya»ning Afrikaga safarini tushuntirdi",
+        "link": "https://t.me/premliga_uz/1003"
       }
     ]
   },
