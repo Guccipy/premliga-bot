@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
-      "short": "«Fulxem» Martsin Bulka bo‘yicha so‘rov yubordi",
-      "body": "«Fulxem» Saudiya Arabistonining «Neom» klubida to‘p surayotgan Polsha terma jamoasi darvozaboni Martsin Bulkaga qiziqmoqda va dastlabki so‘rovni yubordi. \n\nJurnalist Adam Slavinskiy «Komo», «Fiorentina» va «Fulxem»dan so‘rov bo‘lganini, ammo transfer 99% ehtimol bilan yozda ro‘y berishini bildirdi. «Neom» posbonni 15 mln yevroga olgan va uni foyda bilan sotish niyatida.\n\n27 yoshli posbon avvalroq «Chelsi» akademiyasida o‘qigan va Saudiyaga yo‘l olishdan oldin «Sanderlend» taklifini rad etgani, «Milan» hamda «Galatasaroy» bilan ham muzokara o‘tkazganini aytib o‘tgandi.",
-      "image": "https://britball.net/_nw/156/34843531.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fulkhehm_sdelal_zapros_po_byvshemu_vratarju_chelsi_kotoryj_ranee_otkazal_sanderlendu/2026-12-18-15653"
-    },
-    {
       "title": "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda",
       "short": "Leyva «Liverpul»ning chempionligiga ishonmoqda",
       "body": "«Liverpul»ning sobiq yarimhimoyachisi Lukas Leyvaning fikricha, Andoni Iraola jamoasini chempionlik poygasidan chiqarishga hali erta. Mersisaydliklar yetakchi «Arsenal»dan 8 ochko ortda qolmoqda.\n\nBraziliyalik sobiq futbolchi Soccerway nashriga bergan intervyusida jamoada chempionlik uchun yetarli mahorat borligini, muhimi barqarorlikka erishish va muntazam ochko to‘plash kerakligini aytdi.\n\nShuningdek, Leyva joriy mavsumda Jeremi Jake, Florian Virts, Trey Nyoni va Rio Ngumoaning o‘yinlari unda iliq taassurot qoldirayotganini alohida e'tirof etdi.",
@@ -1353,6 +1345,10 @@
       {
         "short": "APLda yakkama-yakka kurashlar taktikasi ommalashmoqda",
         "link": "https://t.me/premliga_uz/1000"
+      },
+      {
+        "short": "«Fulxem» Martsin Bulka bo‘yicha so‘rov yubordi",
+        "link": "https://t.me/premliga_uz/1001"
       }
     ]
   },
