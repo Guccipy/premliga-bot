@@ -899,16 +899,7 @@
     "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
     "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»",
-      "short": "Merino Artetaning mahorat darslari haqida",
-      "body": "«Arsenal» yarimhimoyachisi Mikel Merino jamoa bosh murabbiyi Mikel Arteta bilan birga ishlash jarayoni haqida fikr bildirdi.\n\n«Mikel bilan aqlbovar qilmas darajada ishlayapmiz: hamma narsa millimetrigacha hisoblangan, hech bir o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U o‘tmishda yarimhimoyachi bo‘lgan va o‘yinni butunicha ko‘ra oladi — biz futbolni xudbinlik deb qabul qilmaymiz.\n\nUning har bir ko‘rsatmasi — haqiqiy mahorat darsi, omadim kelgan: u tufayli har kuni o‘yinchi sifatida yaxshilanib boryapman», — dedi Merino.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/637/9/share/eed948_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117476379-merino-ob-artete-kazhdaya-ego-ustanovka-nastoyashhij-master-klass-ni-o.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797587260.3705928,
   "recent_originals": [
     "Эвра о словах Рэтклиффа про мигрантов: «Я не знаю его достаточно хорошо, чтобы назвать его расистом – то же самое я сказал про Суареса. Но они произнесли расистские слова»",
@@ -1321,6 +1312,10 @@
       {
         "short": "Udojiga qurol bilan tahdid qilganlar ayblandi",
         "link": "https://t.me/premliga_uz/994"
+      },
+      {
+        "short": "Merino Artetaning mahorat darslari haqida",
+        "link": "https://t.me/premliga_uz/995"
       }
     ]
   },
