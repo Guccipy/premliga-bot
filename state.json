@@ -303,7 +303,6 @@
       15678
     ],
     "sportsru": [
-      1117462257,
       1117462290,
       1117462336,
       1117462318,
@@ -602,7 +601,8 @@
       1117477315,
       1117477434,
       1117477462,
-      1117477531
+      1117477531,
+      1117477599
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
     "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
     "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
     "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
@@ -897,12 +896,12 @@
     "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
     "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
     "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
-    "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya"
+    "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
+    "👵 Yangning buvisi nevarasidan Fergyuson uni xafa qilmayaptimi deb doim so‘rardi. Ayol bu savolni har daqiqada bera boshlagach, oila unda dementsiya borligini tushundi"
   ],
   "queue": [],
-  "gemini_next": 1797623795.1830928,
+  "gemini_next": 1797628876.4355783,
   "recent_originals": [
-    "Меня это уже бесит: Виктор Осимхен взорвался из-за слухов о переходе в «Манчестер Юнайтед»",
     "«Ливерпуль» может бесплатно подписать бывшего полузащитника «Арсенала»",
     "Мареска о Шерки: «Ман Сити» – один из лучших клубов мира, здесь нужно усердно работать каждый день. Мне нравится Райан, но никто не отличается от других»",
     "18 голов в 15 матчах: Андони Ираола обратил внимание на молодого бомбардира «Ливерпуля»",
@@ -1051,199 +1050,10 @@
     "Впервые в истории «МЮ» в тренерский штаб вошла женщина. Сильвия Туя будет отвечать за физподготовку при Почеттино",
     "Франк зол из-за календаря «Кристал Пэлас»: «Мы проведем 14 игр за 45 дней, «Ливерпуль» и «Сити» – за 47. У нас, небольших клубов, на два дня отдыха меньше, а это настоящая катастрофа»",
     "Анри с голым торсом попал на обложку Men’s Health: «Хочешь стать лучше – должен быть рядом с лучшими. Здоровая конкуренция играет ключевую роль»",
-    "На стадионе «Тоттенхэма» больше всего травм в топ-лигах в последние годы, арены «Арсенала», «Монако», «Наполи» –  в десятке. Самый травмоопасный чемпионат – Серия А"
+    "На стадионе «Тоттенхэма» больше всего травм в топ-лигах в последние годы, арены «Арсенала», «Монако», «Наполи» –  в десятке. Самый травмоопасный чемпионат – Серия А",
+    "Бабушка Янга постоянно спрашивала внука, не обижает ли его Фергюсон. Семья поняла, что у женщины деменция, когда она начала задавать вопрос каждую минуту"
   ],
   "daily": {
-    "2026-12-17": [
-      {
-        "short": "Bavariya Xavertsni tekinga olmoqchi",
-        "link": "https://t.me/premliga_uz/922"
-      },
-      {
-        "short": "APL grandlari Batrakov uchun kurashadi",
-        "link": "https://t.me/premliga_uz/924"
-      },
-      {
-        "short": "MYu Shlotterbekni sotib olmoqchi",
-        "link": "https://t.me/premliga_uz/925"
-      },
-      {
-        "short": "Runi MYu o'yinchilarini tanqid qildi",
-        "link": "https://t.me/premliga_uz/926"
-      },
-      {
-        "short": "Egbali Alonso bilan uchrashuv o‘tkazdi",
-        "link": "https://t.me/premliga_uz/927"
-      },
-      {
-        "short": "«Nyukasl» 1,3 mlrd funtga stadion quradi",
-        "link": "https://t.me/premliga_uz/928"
-      },
-      {
-        "short": "Kunya «Arsenal» bilan o‘yin haqida gapirdi",
-        "link": "https://t.me/premliga_uz/929"
-      },
-      {
-        "short": "«Man Siti» kuboklar orqali yevrokuboklarga chiqishi…",
-        "link": "https://t.me/premliga_uz/930"
-      },
-      {
-        "short": "Iraola «Bornmut» bilan o‘yinni baholadi",
-        "link": "https://t.me/premliga_uz/931"
-      },
-      {
-        "short": "«MYu» va «Liverpul» ikki himoyachi uchun kurashadi",
-        "link": "https://t.me/premliga_uz/933"
-      },
-      {
-        "short": "«Barselona» Jezusni qanday yashirincha sotib olgani…",
-        "link": "https://t.me/premliga_uz/934"
-      },
-      {
-        "short": "«Trabzonspor» Onanani butunlay sotib olmoqchi",
-        "link": "https://t.me/premliga_uz/935"
-      },
-      {
-        "short": "«Liverpul» yosh to'purarini ijaraga yubormoqchi",
-        "link": "https://t.me/premliga_uz/936"
-      },
-      {
-        "short": "Ait-Nuri «Siti»dan «Atletiko»ga o'tishi mumkin",
-        "link": "https://t.me/premliga_uz/937"
-      },
-      {
-        "short": "«Arsenal» «Milan»ning yosh iqtidorini kuzatmoqda",
-        "link": "https://t.me/premliga_uz/938"
-      },
-      {
-        "short": "Xoland «Barsa»ning 2027 yildagi asosiy maqsadiga…",
-        "link": "https://t.me/premliga_uz/939"
-      },
-      {
-        "short": "Liverpul himoyasini yangilamoqchi",
-        "link": "https://t.me/premliga_uz/941"
-      },
-      {
-        "short": "PSJ Chelsi iqtidoriga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/942"
-      },
-      {
-        "short": "Chelsi Stounzni APLga qaytarishi mumkin",
-        "link": "https://t.me/premliga_uz/943"
-      },
-      {
-        "short": "Dikov Man Siti haqida gapirdi",
-        "link": "https://t.me/premliga_uz/944"
-      },
-      {
-        "short": "Everton 10 yildagi ilk yarimfinalda",
-        "link": "https://t.me/premliga_uz/945"
-      },
-      {
-        "short": "Lyuis-Potterning hayratlanarli gollari",
-        "link": "https://t.me/premliga_uz/946"
-      },
-      {
-        "short": "Given Sherki va Messi haqida",
-        "link": "https://t.me/premliga_uz/947"
-      },
-      {
-        "short": "Flitvud Taun Liga kubogi sensatsiyasi",
-        "link": "https://t.me/premliga_uz/948"
-      },
-      {
-        "short": "«KPR» Evraga 2012 yilgi jadval bilan javob qaytardi",
-        "link": "https://t.me/premliga_uz/949"
-      },
-      {
-        "short": "Xoland Santa qiyofasida yosh «MYu» muxlisini uchratdi",
-        "link": "https://t.me/premliga_uz/950"
-      },
-      {
-        "short": "Liverpul FIFAdan 670 ming funt oladi",
-        "link": "https://t.me/premliga_uz/951"
-      },
-      {
-        "short": "Virts vaziyat yaratishda APLda peshqadam",
-        "link": "https://t.me/premliga_uz/953"
-      },
-      {
-        "short": "MYu Fernandeshni sotmoqchi emas",
-        "link": "https://t.me/premliga_uz/954"
-      },
-      {
-        "short": "O’Nil Ipsvichdan ketishi mumkin",
-        "link": "https://t.me/premliga_uz/955"
-      },
-      {
-        "short": "MYu Kalvert-Lyuinni olish imkonini boy berdi",
-        "link": "https://t.me/premliga_uz/956"
-      },
-      {
-        "short": "Mak Allisterning otasi yangi shartnoma haqida",
-        "link": "https://t.me/premliga_uz/957"
-      },
-      {
-        "short": "Nyukasl yangi rahbarni taklif qilmoqda",
-        "link": "https://t.me/premliga_uz/958"
-      },
-      {
-        "short": "Alonso jarohatlanganlar holati haqida gapirdi",
-        "link": "https://t.me/premliga_uz/959"
-      },
-      {
-        "short": "MYu Braun transferini tayyorlamoqda",
-        "link": "https://t.me/premliga_uz/960"
-      },
-      {
-        "short": "Alonso «Chelsi»ning standartlardagi o‘sishi haqida",
-        "link": "https://t.me/premliga_uz/961"
-      },
-      {
-        "short": "Uch klub «Chelsi»dan tovon talab qilmoqda",
-        "link": "https://t.me/premliga_uz/962"
-      },
-      {
-        "short": "«Chelsi» Nusa transferi bo‘yicha so‘rov berdi",
-        "link": "https://t.me/premliga_uz/963"
-      },
-      {
-        "short": "Shirer «Nyukasl»ning yangi stadionini yoqladi",
-        "link": "https://t.me/premliga_uz/964"
-      },
-      {
-        "short": "Nega Pavlidis Tottenxemga kerak",
-        "link": "https://t.me/premliga_uz/965"
-      },
-      {
-        "short": "Alonso Rodjers haqida gapirdi",
-        "link": "https://t.me/premliga_uz/966"
-      },
-      {
-        "short": "Valensiya Avramni ijara olmoqchi",
-        "link": "https://t.me/premliga_uz/967"
-      },
-      {
-        "short": "MYu Simakan ijarasini muhokama qilmoqda",
-        "link": "https://t.me/premliga_uz/968"
-      },
-      {
-        "short": "Kanchelskis Safonov haqida gapirdi",
-        "link": "https://t.me/premliga_uz/969"
-      },
-      {
-        "short": "Arsenal Nusa bilan kelishib oldi",
-        "link": "https://t.me/premliga_uz/970"
-      },
-      {
-        "short": "Evra Ronaldu ketishi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/971"
-      },
-      {
-        "short": "Brayton va Ipsvich Vitao uchun taklif berdi",
-        "link": "https://t.me/premliga_uz/972"
-      }
-    ],
     "2026-12-18": [
       {
         "short": "Nottingem Forest Murilyoni sotmoqchi emas",
@@ -1452,6 +1262,12 @@
       {
         "short": "Eng ko‘p jarohat «Tottenxem» maydonida",
         "link": "https://t.me/premliga_uz/1029"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "short": "Yang buvisida dementsiya qanday aniqlanganini aytdi",
+        "link": "https://t.me/premliga_uz/1034"
       }
     ]
   },
