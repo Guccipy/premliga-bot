@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Jamoaviy futbol o‘rniga 10 ta duel: APLni o‘zgartirayotgan taktik inqilob",
-      "short": "APLda yakkama-yakka kurashlar taktikasi ommalashmoqda",
-      "body": "APLda butun maydon bo‘ylab agressiv individual qo‘riqlash (personal himoya) taktikasi ommalashmoqda. Bu tizim raqib yetakchilarini to‘pni qabul qilish va qaror chiqarish vaqtidan mahrum etishga xizmat qiladi.\n\n5 ta zaxira qoidasi va yuqori jismoniy tayyorgarlik pressing jadalligini saqlashga yordam beradi. Biroq ushbu modelning kamchiligi ham bor: bir o‘yinchi yakkama-yakka duelni boy bersa, raqib uchun bo‘sh hudud ochiladi.\n\nShu bois Doku yoki Ngumoa kabi birga-bir vaziyatlarda aldab o‘ta oladigan futbolchilarning qadri oshmoqda. «Arsenal» esa yaqinda «Bornmut»ga qarshi bahsda (4:1) Kaverttsning jismoniy ustunligi orqali uzun paslar bilan raqib bosimini yorib o‘tdi.",
-      "image": "https://britball.net/_nw/156/82614558.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/10_duehlej_vmesto_komandnogo_futbola_takticheskaja_revoljucija_kotoraja_menjaet_apl/2026-12-18-15652"
-    },
-    {
       "title": "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
       "short": "«Fulxem» Martsin Bulka bo‘yicha so‘rov yubordi",
       "body": "«Fulxem» Saudiya Arabistonining «Neom» klubida to‘p surayotgan Polsha terma jamoasi darvozaboni Martsin Bulkaga qiziqmoqda va dastlabki so‘rovni yubordi. \n\nJurnalist Adam Slavinskiy «Komo», «Fiorentina» va «Fulxem»dan so‘rov bo‘lganini, ammo transfer 99% ehtimol bilan yozda ro‘y berishini bildirdi. «Neom» posbonni 15 mln yevroga olgan va uni foyda bilan sotish niyatida.\n\n27 yoshli posbon avvalroq «Chelsi» akademiyasida o‘qigan va Saudiyaga yo‘l olishdan oldin «Sanderlend» taklifini rad etgani, «Milan» hamda «Galatasaroy» bilan ham muzokara o‘tkazganini aytib o‘tgandi.",
@@ -1357,6 +1349,10 @@
       {
         "short": "Barri «Everton»ning yarimfinalga chiqishiga yordam…",
         "link": "https://t.me/premliga_uz/999"
+      },
+      {
+        "short": "APLda yakkama-yakka kurashlar taktikasi ommalashmoqda",
+        "link": "https://t.me/premliga_uz/1000"
       }
     ]
   },
