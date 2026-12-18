@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15354,
-      15355,
       15356,
       15357,
       15358,
@@ -300,10 +298,11 @@
       15659,
       15660,
       15661,
-      15662
+      15662,
+      15663,
+      15664
     ],
     "sportsru": [
-      1117461990,
       1117461992,
       1117462030,
       1117462106,
@@ -602,7 +601,8 @@
       1117476317,
       1117476379,
       1117476469,
-      1117476528
+      1117476528,
+      1117476828
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📣 «Manchester Yunayted» muxlislari Gleyzerlar oilasiga qarshi norozilikni kuchaytirmoqda",
-    "🎙 Deputat Vorobyov: «Rossiya futboli tanazzuli haqida xulosa chiqarishga shoshilmang. Men fojia ko‘rmayapman. RPL yetakchilarining o‘yinlari ko‘pincha top-5 ligalarnikidan shiddatliroq»",
-    "🇩🇪 «Bavariya» Kay Xavertsni 2028 yilda tekinga o‘ziga qo‘shib olmoqchi",
     "💸 Rossiyalik yarimhimoyachi uchun 80 mln yevrogacha: Angliya grandlari Batrakov uchun kurashishga tayyor",
     "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
     "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»",
@@ -897,14 +894,31 @@
     "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
     "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
     "🌟 Ingliz futboli kelajagi: Rio Ngumoa va Luka Uilyams-Barnett «Enfild»dagi jangga tayyor",
-    "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»"
+    "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»",
+    "✈️ Uchta shaxsiy samolyot va bor-yo‘g‘i bitta gol: «Sanderlend» Malik Fofana uchun kurashda qanday g‘olib chiqqandi",
+    "🌟 APL klublari uchun umid: Endrik «Real»dan ketish istagini ochiq e'lon qildi",
+    "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1797594903.2104752,
+  "queue": [
+    {
+      "title": "🌟 APL klublari uchun umid: Endrik «Real»dan ketish istagini ochiq e'lon qildi",
+      "short": "Endrik «Real»dan ketmoqchi ekanini aytdi",
+      "body": "«Real» hujumchisi Endrik o‘yin amaliyoti yetishmayotgani sababli qishki transfer oynasida klubni tark etish niyatida ekanini ochiq bildirdi. Ispaniya kubogida «Real Avila» ustidan qozonilgan g‘alabadan (3:1) so‘ng futbolchi: «Mourinyo — ajoyib murabbiy. Biroq men ketishni va muntazam o‘ynashni xohlayman», — deya dekabr oxiri yoki yanvarda jamoasini almashtirishga umid qilishini aytdi.\n\nJoze Mourinyo esa «Real» har qanday murabbiy yoki futbolchidan ustunligini aytib, braziliyalik iqtidorni jamoada saqlab qolmoqchi. Hujumchiga «Arsenal», «Manchester Yunayted», «Liverpul», «Aston Villa» hamda «Milan» qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/156/02655603.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nadezhda_dlja_klubov_apl_ehndrik_publichno_zajavil_o_zhelanii_ujti_iz_reala/2026-12-18-15664"
+    },
+    {
+      "title": "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»",
+      "short": "Pochettino «MYu»ning jozibadorligi haqida",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino klubning futbolchilar uchun qanchalik jozibador ekani haqidagi savolga javob berdi.\n\n«Ha, «Yunayted» hamon «Yunayted» bo‘lib qolmoqda. Gap klub brendi va uning buyuk tarixida. Butun dunyoda ulkan muxlislar bazamiz bor. Hatto hozirgi murakkab vaziyatda ham klub dunyodagi 90 foiz jamoalardan ko‘ra jozibadorroq va biz bundan to‘g‘ri foydalana olishimiz lozim», — dedi mutaxassis.\n\nPochettino murabbiylar shtabi bu ulkan jamoani yanada buyukroq qilishga bor e'tiborini qaratganini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/682/8/share/727889_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476828-pochettino-ob-myu-on-ostaetsya-privlekatelnee-chem-90-drugix-klubov-mi.html"
+    }
+  ],
+  "gemini_next": 1797599457.0673926,
   "recent_originals": [
-    "«Манчестер Юнайтед» нашёл потенциальное усиление атаки в Чемпионшипе",
-    "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
-    "«Реал» достиг предварительной договорённости с Эрлингом Холандом",
     "«Рома» выдвинула два условия для перехода Ману Коне в «Челси»",
     "Уэйн Руни: «МЮ» считает, что слишком хорош для борьбы за выживание, но может встретить Рождество на последнем месте. От вылета не застрахован никто»",
     "Финансовая катастрофа: что потеряет «Манчестер Юнайтед» в случае вылета из АПЛ",
@@ -1051,7 +1065,10 @@
     "Угрозы и шантаж: Дело защитника «Тоттенхэма» Дестини Удоджи дошло до суда",
     "Будущее английского футбола: Рио Нгумоа и Лука Уильямс-Барнетт готовы к битве на «Энфилде»",
     "Невилл считает, что Глейзеры могут продать «МЮ»: «Клубу нужны деньги, поэтому должны произойти перемены. Не верю, что они вложат средства, учитывая долги и непопадание в ЛЧ»",
-    "Фальк сообщил, что Хавертц не прочь перейти в «Баварию»: «Игрока привлекает перспектива переезда в Мюнхен, он вполне может представить себя в команде»"
+    "Фальк сообщил, что Хавертц не прочь перейти в «Баварию»: «Игрока привлекает перспектива переезда в Мюнхен, он вполне может представить себя в команде»",
+    "Три частных самолёта и всего один гол: Как «Сандерленд» выиграл борьбу за Малика Фофана",
+    "Надежда для клубов АПЛ: Эндрик публично заявил о желании уйти из «Реала»",
+    "Почеттино об «МЮ»: «Остается привлекательнее 90% клубов мира – дело в истории, бренде. Нужно правильно этим воспользоваться»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1368,6 +1385,10 @@
       {
         "short": "Nevill Gleyzerlar «MYu»ni sotishi mumkinligini aytdi",
         "link": "https://t.me/premliga_uz/1008"
+      },
+      {
+        "short": "«Sanderlend» Fofana transferi tafsilotlari",
+        "link": "https://t.me/premliga_uz/1009"
       }
     ]
   },
