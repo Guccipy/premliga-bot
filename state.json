@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      15364,
-      15367,
-      15368,
-      15369,
-      15370,
       15371,
       15372,
       15373,
@@ -300,11 +295,14 @@
       15670,
       15671,
       15672,
-      15673
+      15673,
+      15674,
+      15675,
+      15676,
+      15677,
+      15678
     ],
     "sportsru": [
-      1117462168,
-      1117462152,
       1117462166,
       1117462219,
       1117462257,
@@ -602,7 +600,9 @@
       1117476857,
       1117476946,
       1117476976,
-      1117477163
+      1117477163,
+      1117477315,
+      1117477434
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
-    "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi",
-    "📊 4:0 hisobida ham xotirjamlik yo‘q: Nega «Liverpul» himoyani yangilashi kerak",
     "🇲🇦 «PSJ» va yana 3 ta klub «Chelsi» akademiyasidan «marokashlik Messi»ni o‘ziga og‘dirib olmoqchi",
     "🗣 Fabritsio Romano Jon Stounzning «Inter»dagi muammolari haqida gapirdi: «Chelsi» himoyachini APLga qaytarishi mumkin",
     "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
@@ -897,18 +894,31 @@
     "🗣 «PSJ»ga Rayan Sherkini «Manchester Siti»dan transfer qilishni ko‘rib chiqish tavsiya etildi",
     "⚖️ Muxlislar noroziligi fonida futbol regulyatori «Manchester Yunayted» atrofidagi vaziyatga aralashdi",
     "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
-    "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»"
+    "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
+    "🤝 «Arsenal» Martin Edegor bilan shartnomani uzaytirish bo‘yicha muzokaralarni boshladi",
+    "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
+    "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»"
   ],
-  "queue": [],
-  "gemini_next": 1797614347.7525318,
+  "queue": [
+    {
+      "title": "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
+      "short": "Iraola «Tottenxem» pressingi haqida gapirdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola «Tottenxem»ga qarshi bo‘lajak uchrashuv oldidan o‘z fikrlari bilan o‘rtoqlashdi. Mutaxassis raqibning o‘yin sifatidagi o‘sishini va to‘p nazoratini yuqori baholadi.\n\nIraolaning ta'kidlashicha, «Tottenxem»ning yuqori pressing qo‘llashi va ko‘p vaqtini raqib maydonida o‘tkazishi himoyachilar ortida bo‘sh hududlar qoldiradi: «Bu biz uchun yaxshi imkoniyat. Ular qoldirgan bo‘shliqlar boshqa jamoalarga qarshi o‘yinlarda uchramaydigan xavfli vaziyatlarni yaratishga imkon beradi».",
+      "image": "https://britball.net/_nw/156/07280357.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/andoni_iraola_objasnil_pochemu_vysokij_pressing_tottenkhehma_mozhet_pomoch_liverpulju/2026-12-18-15675"
+    },
+    {
+      "title": "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
+      "short": "Frank taqvimidan qattiq g‘azablandi",
+      "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank yaqin bir yarim oylik taqvimdan qattiq norozi bo‘ldi. Jamoa 27 dekabrdan 9 fevralgacha 45 kun ichida 14 ta uchrashuv o‘tkazishi lozim.\n\n«Bu meni g‘azablantirdi. Ayni shu davrda «Manchester Siti» va «Liverpul» 14 ta o‘yinni 47 kunda o‘tkazadi. Bu biz kabi kichik klublarda dam olish uchun ikki kun kamroq vaqt borligini anglatadi, bu esa haqiqiy fojia», — deya ta'kidladi mutaxassis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/743/4/share/53fce9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117477434-frank-zol-iz-za-kalendarya-kristal-pelas-my-provedem-14-igr-za-45-dnej.html"
+    }
+  ],
+  "gemini_next": 1797619044.7661548,
   "recent_originals": [
-    "Райан Шерки поделился эмоциями после разгромной победы «Манчестер Сити» над «Брэдфордом»",
-    "Энцо Мареска оценил профессионализм игроков «Манчестер Сити» после разгрома «Брэдфорда»",
-    "Федерико Кьеза намерен покинуть «Ливерпуль» уже в январе",
-    "Алехандро Бальде хочет перебраться в АПЛ на фоне интереса «Манчестер Юнайтед» и «Ливерпуля»",
-    "Приняла за мошенника: Как бывшая звезда «Арсенала» Алексис Санчес покорил русскую модель",
-    "Всего пять матчей и уже чемпион Аргентины: трансферная цель «Челси» покоряет Южную Америку",
-    "Продать капитана ради спасения клуба: Эшли Янг предложил радикальное решение для «Манчестер Юнайтед»",
     "«Это ужасно»: Томас Франк потребовал изменить формат Кубка английской лиги",
     "«Ливерпуль» и «Тоттенхэм» претендуют на лидера обороны «Милана» стоимостью €40 млн",
     "Меня это уже бесит: Виктор Осимхен взорвался из-за слухов о переходе в «Манчестер Юнайтед»",
@@ -1051,7 +1061,14 @@
     "ПСЖ призвали рассмотреть трансфер Райана Шерки из «Манчестер Сити»",
     "Футбольный регулятор вмешался в ситуацию вокруг «Манчестер Юнайтед» на фоне протестов болельщиков",
     "Микель Артета сообщил о скором возвращении Букайо Сака к тренировкам",
-    "Артета считает, что «МЮ» не вылетит из АПЛ: «Они заслуживают гораздо большего, чем имеют сейчас. Им откровенно не везло. Уважаю клуб и Почеттино, которого хорошо знаю»"
+    "Артета считает, что «МЮ» не вылетит из АПЛ: «Они заслуживают гораздо большего, чем имеют сейчас. Им откровенно не везло. Уважаю клуб и Почеттино, которого хорошо знаю»",
+    "«Арсенал» начал переговоры о продлении соглашения с Мартином Эдегором",
+    "Андони Ираола объяснил, почему высокий прессинг «Тоттенхэма» может помочь «Ливерпулю»",
+    "Хаби Алонсо: «У нас достаточно игроков, чтобы бороться в Премьер-лиге и Кубке Англии»",
+    "«Первым ко мне в кабинет пришёл он»: Маурисио Почеттино высказался о Рэшфорде",
+    "«Барселона», «Реал», ПСЖ или «Арсенал»: где продолжит карьеру Эрлинг Холанд?",
+    "Впервые в истории «МЮ» в тренерский штаб вошла женщина. Сильвия Туя будет отвечать за физподготовку при Почеттино",
+    "Франк зол из-за календаря «Кристал Пэлас»: «Мы проведем 14 игр за 45 дней, «Ливерпуль» и «Сити» – за 47. У нас, небольших клубов, на два дня отдыха меньше, а это настоящая катастрофа»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1432,6 +1449,10 @@
       {
         "short": "Arteta MYuning quyi ligaga tushmasligiga ishonadi",
         "link": "https://t.me/premliga_uz/1024"
+      },
+      {
+        "short": "«Arsenal» Edegor bilan muzokaralarni boshladi",
+        "link": "https://t.me/premliga_uz/1025"
       }
     ]
   },
