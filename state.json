@@ -303,8 +303,6 @@
       15678
     ],
     "sportsru": [
-      1117462166,
-      1117462219,
       1117462257,
       1117462290,
       1117462336,
@@ -602,7 +600,9 @@
       1117476976,
       1117477163,
       1117477315,
-      1117477434
+      1117477434,
+      1117477462,
+      1117477531
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🇲🇦 «PSJ» va yana 3 ta klub «Chelsi» akademiyasidan «marokashlik Messi»ni o‘ziga og‘dirib olmoqchi",
-    "🗣 Fabritsio Romano Jon Stounzning «Inter»dagi muammolari haqida gapirdi: «Chelsi» himoyachini APLga qaytarishi mumkin",
     "⚠️ Muvaffaqiyatli start tuzoqqa aylandi: Pol Dikov «Manchester Siti»dan haddan tashqari umidlar sababini tushuntirdi",
     "⏳ 10 yildagi ilk yarimfinal: «Everton» 31 yillik sovrinsiz davrga chek qo‘yishga yaqinlashishi mumkin",
     "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
@@ -897,13 +895,22 @@
     "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
     "🤝 «Arsenal» Martin Edegor bilan shartnomani uzaytirish bo‘yicha muzokaralarni boshladi",
     "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
-    "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»"
+    "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
+    "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
+    "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya"
   ],
-  "queue": [],
-  "gemini_next": 1797619044.7661548,
+  "queue": [
+    {
+      "title": "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
+      "short": "Eng ko‘p jarohat «Tottenxem» maydonida",
+      "body": "PlayersTime portali Transfermarkt ma'lumotlariga tayanib, top-5 ligalardagi so‘nggi uch mavsumning 5 256 ta o‘yinini tahlil qildi. Natijaga ko‘ra, futbolchilar eng ko‘p «Tottenxem Xotspur Stedium»da jarohat oladi — har bir bahsda o‘rtacha 1,123 ta shikastlanish.\n\nKuchli o‘ntalikka «Monako», «Napoli», «Sassuolo» hamda «Arsenal»ning («Emireyts» — 1,018) arenalari ham kirdi. Ligalar kesimida A Seriya (653 o‘yinda jarohatli almashtirish) peshqadam bo‘ldi, APL 3-o‘rinda (607). Klublar orasida eng ko‘p yo‘qotish «Latsio» (76), «Sevilya» (63) va «Nyukasl»da (59) qayd etilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/753/1/share/704287_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117477531-na-stadione-tottenxema-igroki-poluchayut-bolshe-vsego-travm-v-evrope-v.html"
+    }
+  ],
+  "gemini_next": 1797623795.1830928,
   "recent_originals": [
-    "«Это ужасно»: Томас Франк потребовал изменить формат Кубка английской лиги",
-    "«Ливерпуль» и «Тоттенхэм» претендуют на лидера обороны «Милана» стоимостью €40 млн",
     "Меня это уже бесит: Виктор Осимхен взорвался из-за слухов о переходе в «Манчестер Юнайтед»",
     "«Ливерпуль» может бесплатно подписать бывшего полузащитника «Арсенала»",
     "Мареска о Шерки: «Ман Сити» – один из лучших клубов мира, здесь нужно усердно работать каждый день. Мне нравится Райан, но никто не отличается от других»",
@@ -1051,7 +1058,9 @@
     "«Первым ко мне в кабинет пришёл он»: Маурисио Почеттино высказался о Рэшфорде",
     "«Барселона», «Реал», ПСЖ или «Арсенал»: где продолжит карьеру Эрлинг Холанд?",
     "Впервые в истории «МЮ» в тренерский штаб вошла женщина. Сильвия Туя будет отвечать за физподготовку при Почеттино",
-    "Франк зол из-за календаря «Кристал Пэлас»: «Мы проведем 14 игр за 45 дней, «Ливерпуль» и «Сити» – за 47. У нас, небольших клубов, на два дня отдыха меньше, а это настоящая катастрофа»"
+    "Франк зол из-за календаря «Кристал Пэлас»: «Мы проведем 14 игр за 45 дней, «Ливерпуль» и «Сити» – за 47. У нас, небольших клубов, на два дня отдыха меньше, а это настоящая катастрофа»",
+    "Анри с голым торсом попал на обложку Men’s Health: «Хочешь стать лучше – должен быть рядом с лучшими. Здоровая конкуренция играет ключевую роль»",
+    "На стадионе «Тоттенхэма» больше всего травм в топ-лигах в последние годы, арены «Арсенала», «Монако», «Наполи» –  в десятке. Самый травмоопасный чемпионат – Серия А"
   ],
   "daily": {
     "2026-12-17": [
@@ -1444,6 +1453,10 @@
       {
         "short": "Frank taqvimidan qattiq g‘azablandi",
         "link": "https://t.me/premliga_uz/1027"
+      },
+      {
+        "short": "Anri Men’s Health jurnali muqovasida chiqdi",
+        "link": "https://t.me/premliga_uz/1028"
       }
     ]
   },
