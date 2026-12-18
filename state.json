@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Muxlislar noroziligi fonida futbol regulyatori «Manchester Yunayted» atrofidagi vaziyatga aralashdi",
-      "short": "Regulyator MYudagi vaziyatga aralashdi",
-      "body": "Angliya mustaqil futbol regulyatori (IFR) muxlislar noroziligi oqibatida APL uchrashuvi 95 daqiqaga kechiktirilgach, «Manchester Yunayted» va fan-klublar bilan muzokaralar olib bormoqda, deb xabar beradi Bloomberg.\n\nDekabr oyida muxlislar bazada jamoa avtobusini to‘sib qo‘yib, xalqaro teletranslyatsiyalar jadvalini ham buzishgandi. Muxlislarning asosiy noroziligi chiptalarning bekor qilinishi, stadiondagi o‘rindiqlar tartibi va yangi arena rejalari bilan bog‘liq.\n\nTurnir jadvalida 19-o‘rinda borayotgan «MYu» Chempionshipga tushib ketsa, yillik 678 mln funtlik daromadining yarmidan mahrum bo‘lishi xavfi mavjud.",
-      "image": "https://britball.net/_nw/156/24902679.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/futbolnyj_reguljator_vmeshalsja_v_situaciju_vokrug_manchester_junajted_na_fone_protestov_bolelshhikov/2026-12-18-15672"
-    },
-    {
       "title": "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
       "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta Bukayo Sakaning holati haqida yangi ma'lumotlarni ochiqladi. Vingyer tez orada maydonga tushmasa-da, mashg‘ulotlarga qaytish arafasida.\n\n«U tez orada mashg‘ulotlarga qaytadi. Qachon maydonga tushishi yoki qaydnomaga kirishini hozircha bilmayman, biroq yaqin orada jamoa bilan shug‘ullana boshlaydi deb o‘ylayman», — dedi Arteta.\n\n25 yoshli futbolchi sentyabr oyida «Bavariya»ga qarshi bahsda (2:2) jarohat olganidan beri o‘ynamayapti. Klub Sakaning yil oxirigacha safga qaytishidan umidvor, ammo tiklanish cho‘zilsa, uning qaytishi 2027 yil boshiga to‘g‘ri kelishi mumkin.",
@@ -1445,6 +1437,10 @@
       {
         "short": "PSJga Sherkini sotib olish tavsiya qilindi",
         "link": "https://t.me/premliga_uz/1021"
+      },
+      {
+        "short": "Regulyator MYudagi vaziyatga aralashdi",
+        "link": "https://t.me/premliga_uz/1022"
       }
     ]
   },
