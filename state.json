@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ 19 o‘yinda 13 ta gol: Tyerno Barri «Everton»ga 10 yillik kutilishga chek qo‘yishga yordam berdi",
-      "short": "Barri «Everton»ning yarimfinalga chiqishiga yordam berdi",
-      "body": "«Everton» hujumchisi Tyerno Barri Liga kubogi chorakfinalida «Flitvud Taun» ustidan qozonilgan yirik g‘alabadan (4:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Jamoa 2015/16 yilgi mavsumdan beri ilk bor ichki kubok yarimfinaliga chiqdi.\n\n24 yoshli fransiyalik forvard 6 daqiqa ichida dubl qayd etib, barcha turnirlardagi gollari sonini 19 o‘yinda 13 taga yetkazdi.\n\nBarri Devid Moyes ushbu bahsning klub uchun naqadar muhimligini uqtirganini aytdi. Endi mersisaydliklar yarimfinalda turnirning amaldagi sohibi «Manchester Siti» bilan to‘qnash keladi.",
-      "image": "https://britball.net/_nw/156/46425045.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/13_golov_za_19_matchej_terno_barri_pomog_ehvertonu_prervat_10_letnee_ozhidanie/2026-12-18-15651"
-    },
-    {
       "title": "⚡️ Jamoaviy futbol o‘rniga 10 ta duel: APLni o‘zgartirayotgan taktik inqilob",
       "short": "APLda yakkama-yakka kurashlar taktikasi ommalashmoqda",
       "body": "APLda butun maydon bo‘ylab agressiv individual qo‘riqlash (personal himoya) taktikasi ommalashmoqda. Bu tizim raqib yetakchilarini to‘pni qabul qilish va qaror chiqarish vaqtidan mahrum etishga xizmat qiladi.\n\n5 ta zaxira qoidasi va yuqori jismoniy tayyorgarlik pressing jadalligini saqlashga yordam beradi. Biroq ushbu modelning kamchiligi ham bor: bir o‘yinchi yakkama-yakka duelni boy bersa, raqib uchun bo‘sh hudud ochiladi.\n\nShu bois Doku yoki Ngumoa kabi birga-bir vaziyatlarda aldab o‘ta oladigan futbolchilarning qadri oshmoqda. «Arsenal» esa yaqinda «Bornmut»ga qarshi bahsda (4:1) Kaverttsning jismoniy ustunligi orqali uzun paslar bilan raqib bosimini yorib o‘tdi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Voltemade Italiyadagi hayoti haqida gapirdi",
         "link": "https://t.me/premliga_uz/998"
+      },
+      {
+        "short": "Barri «Everton»ning yarimfinalga chiqishiga yordam…",
+        "link": "https://t.me/premliga_uz/999"
       }
     ]
   },
