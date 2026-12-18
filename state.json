@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Everton» Bundesligadan yirik qishki transferni amalga oshirishi mumkin",
-      "short": "«Everton» Kofaneni sotib olmoqchi",
-      "body": "«Everton» yanvar oyida «Bayer» hujumchisi Kristian Kofaneni xarid qilish imkoniyatini ko‘rib chiqmoqda. 20 yoshli futbolchining o‘zi APLda to‘p tepishdan manfaatdor.\n\nFabritsio Romanoning xabar berishicha, mersisaydliklar qadam tashlab bo‘lgan, ammo Leverkuzen klubi kamerunlik hujumchini mavsum o‘rtasida qo‘yib yubormoqchi emas. Uning narxi 50-60 mln funtga baholanmoqda, shartnomasi esa 2029 yilgacha mo‘ljallangan.\n\nHujum chizig‘ini kuchaytirish Devid Moyes uchun ustuvor vazifa bo‘lib, «Everton» APLning 15 o‘yinida bor-yo‘g‘i 17 ta gol urgan va 13-o‘rinda bormoqda.",
-      "image": "https://britball.net/_nw/156/41581434.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehverton_mozhet_sovershit_krupnyj_zimnij_transfer_iz_bundesligi/2026-12-18-15648"
-    },
-    {
       "title": "🗣 Nik Voltemade «Nyukasl»dagi mavhum kelajak fonida Italiyadagi hayoti haqida gapirdi",
       "short": "Voltemade Italiyadagi hayoti haqida gapirdi",
       "body": "«Nyukasl»dan ijara asosida «Yuventus»da o‘ynayotgan hujumchi Nik Voltemade Turindagi hayotiga ko‘nikib qolganini bildirdi. 24 yoshli forvard Mattias Yayssle tayinlangach, ingliz klubi rejalariga kirmay qolgandi.\n\nA Seriyadagi dastlabki 8 o‘yinda gol urolmagan forvard so‘nggi 5 uchrashuvda 4 ta gol va 1 ta assist qayd etdi.\n\nVoltemade Turinda o‘zini uydagidek his qilayotganini, oilasi va do‘stlari tez-tez mehmonga kelib turishini, Germaniyaga qaraganda bu yerda hayot xotirjamroq va stressdan xoli ekanini ta'kidladi.",
@@ -1369,6 +1361,10 @@
       {
         "short": "Lokatelli nima sababdan APLga o‘tmaganini aytdi",
         "link": "https://t.me/premliga_uz/996"
+      },
+      {
+        "short": "«Everton» Kofaneni sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/997"
       }
     ]
   },
