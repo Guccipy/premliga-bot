@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
-      "short": "Robertson APLda tarixiy rekord o‘rnatishi mumkin",
-      "body": "«Tottenxem» himoyachisi Endi Robertson sobiq jamoasi «Liverpul»ga qarshi bo‘lajak o‘yinda o‘z ampluasidagi futbolchilar orasida APLning mutlaq rekordini yangilashi mumkin.\n\nShotlandiyalik futbolchi «Arsenal» bilan bahsda golli uzatma berib, ligadagi assistlari sonini 64 taga yetkazdi va Trent Aleksander-Arnoldga yetib oldi. «Enfild»dagi bitta samarali uzatma uni yagona rekordchiga aylantiradi.\n\nRobertson 2026 yilda erkin agent sifatida «Liverpul»dan ketgandi. Uning o‘rniga 40 mln funtga olingan Milosh Kerkez esa 20 ta o‘yinda birorta ham assist qayd etgani yo‘q.",
-      "image": "https://britball.net/_nw/156/02901887.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehndi_robertson_mozhet_ustanovit_istoricheskij_rekord_apl_v_matche_protiv_liverpulja/2026-12-18-15660"
-    },
-    {
       "title": "🌟 Ingliz futboli kelajagi: Rio Ngumoa va Luka Uilyams-Barnett «Enfild»dagi jangga tayyor",
       "short": "Ngumoa va Uilyams-Barnett «Enfild»da to‘qnashadi",
       "body": "«Liverpul» va «Tottenxem»ning bo‘lajak uchrashuvi ingliz futbolining 18 yoshli ikki iqtidori — Rio Ngumoa hamda Luka Uilyams-Barnett o‘rtasidagi bahs bilan ham qiziqarli bo‘ladi.\n\nNgumoa 16 yosh-u 361 kunligida gol urib, «Liverpul» tarixidagi eng yosh to‘purarga aylangandi. U allaqachon Angliya terma jamoasida 4 ta o‘yin o‘tkazib ulgurgan.\n\n«Tottenxem» vingeri Uilyams-Barnett esa APLdagi ilk start uchrashuvidayoq gol urib, uzatma berdi. Ligada faqat Maykl Ouen undan yoshroq paytda bu ishni uddalagan. Roberto De Dzerbi unga so‘nggi uch o‘yinda asosiy tarkibdan joy ajratmoqda.",
@@ -1381,6 +1373,10 @@
       {
         "short": "Emeri Rodjers o‘rniga Manzambini kashf etdi",
         "link": "https://t.me/premliga_uz/1005"
+      },
+      {
+        "short": "Robertson APLda tarixiy rekord o‘rnatishi mumkin",
+        "link": "https://t.me/premliga_uz/1006"
       }
     ]
   },
