@@ -899,16 +899,7 @@
     "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
     "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
-      "short": "Arteta MYuning quyi ligaga tushmasligiga ishonadi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 16-turi doirasida 20 dekabr kuni «Manchester Yunayted»ga qarshi bo‘ladigan uchrashuv oldidan o‘z fikrlari bilan o‘rtoqlashdi. Ayni paytda «to‘pchilar» 1-o‘rinda, mankunianliklar esa 19-pog‘onada bormoqda.\n\n«So‘nggi o‘yinlariga qarasak, ular hozirgi holatidan ancha ko‘prog‘iga loyiq edi. Hal qiluvchi pallalarda ularga ochiqchasiga omad yetishmadi. Klubga, jamoaga va o‘zim yaxshi taniydigan bosh murabbiy Maurisio Pochettinoga hurmatim cheksiz», — dedi u.\n\n«MYu» ligadan tushib ketadimi?» degan savolga Arteta qat'iy qilib: «Yo‘q», — deya javob qaytardi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/716/3/share/336988_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117477163-arteta-schitaet-chto-myu-ne-vyletit-iz-apl-oni-zasluzhivayut-gorazdo-b.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797614347.7525318,
   "recent_originals": [
     "Райан Шерки поделился эмоциями после разгромной победы «Манчестер Сити» над «Брэдфордом»",
@@ -1437,6 +1428,10 @@
       {
         "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1023"
+      },
+      {
+        "short": "Arteta MYuning quyi ligaga tushmasligiga ishonadi",
+        "link": "https://t.me/premliga_uz/1024"
       }
     ]
   },
