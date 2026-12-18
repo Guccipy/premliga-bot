@@ -899,16 +899,7 @@
     "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
     "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»"
   ],
-  "queue": [
-    {
-      "title": "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
-      "short": "Frank taqvimidan qattiq g‘azablandi",
-      "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank yaqin bir yarim oylik taqvimdan qattiq norozi bo‘ldi. Jamoa 27 dekabrdan 9 fevralgacha 45 kun ichida 14 ta uchrashuv o‘tkazishi lozim.\n\n«Bu meni g‘azablantirdi. Ayni shu davrda «Manchester Siti» va «Liverpul» 14 ta o‘yinni 47 kunda o‘tkazadi. Bu biz kabi kichik klublarda dam olish uchun ikki kun kamroq vaqt borligini anglatadi, bu esa haqiqiy fojia», — deya ta'kidladi mutaxassis.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/743/4/share/53fce9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117477434-frank-zol-iz-za-kalendarya-kristal-pelas-my-provedem-14-igr-za-45-dnej.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797619044.7661548,
   "recent_originals": [
     "«Это ужасно»: Томас Франк потребовал изменить формат Кубка английской лиги",
@@ -1449,6 +1440,10 @@
       {
         "short": "Iraola «Tottenxem» pressingi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1026"
+      },
+      {
+        "short": "Frank taqvimidan qattiq g‘azablandi",
+        "link": "https://t.me/premliga_uz/1027"
       }
     ]
   },
