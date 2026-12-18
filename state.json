@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Alan Smit «Manchester Yunayted»ning birorta sog‘lom futbolchisi «Arsenal» tarkibiga kirmasligini aytdi",
-      "short": "Smit «MYu» o‘yinchilari «Arsenal»ga kirmasligini aytdi",
-      "body": "«Arsenal»ning sobiq hujumchisi Alan Smit ayni paytda Maurisio Pochettino ixtiyorida bo‘lgan «Manchester Yunayted»ning birorta sog‘lom futbolchisi London klubi tarkibiga kira olmasligini aytdi.\n\nEkspert yagona ehtimoliy istisno sifatida hozirda jarohati bor Benyamin Sheshkoni tilga oldi. Uning so‘zlariga ko‘ra, sloveniyalik forvardda salohiyat bor, biroq ayni paytda maydonga tushayotganlardan hech biri, hattoki Brunu Fernandesh ham «Arsenal» darajasiga yaqin kelolmaydi.\n\nSheshko boldir jarohati sabab bo‘lajak bahsni o‘tkazib yuboradi va uning maydonga qaytishi yanvar oxiridan oldin kutilmayapti.",
-      "image": "https://britball.net/_nw/156/84419873.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/alan_smit_schitaet_chto_ni_odin_iz_zdorovykh_futbolistov_manchester_junajted_ne_popal_by_v_sostav_arsenala/2026-12-18-15658"
-    },
-    {
       "title": "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
       "short": "Emeri Rodjers o‘rniga Manzambini kashf etdi",
       "body": "Yozda Morgan Rodjers «Chelsi»ga sotilgach, «Aston Villa» ustozi Unai Emeri 21 yoshli Yoxan Manzambini jamoaning asosiy hujumkor kuchlaridan biriga aylantirdi.\n\n«Frayburg»da markazda to‘p tepgan shveytsariyalik futbolchi Birmingemda qanot va hujumkor yarimhimoyada harakat qilib, raqib darvozasiga yaqinroq o‘ynamoqda. U to‘p bilan ilgarilash va raqiblarni aldab o‘tishda katta foyda keltirmoqda.\n\nJoriy APL mavsumida Manzambi 803 daqiqada 3 ta gol urib, 5 ta assist amalga oshirdi. Ligada 21 yosh yoki undan kichik hech bir futbolchi golda ishtirok etish bo‘yicha undan ustun emas.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Kompani «Bavariya»ning Afrikaga safarini tushuntirdi",
         "link": "https://t.me/premliga_uz/1003"
+      },
+      {
+        "short": "Smit «MYu» o‘yinchilari «Arsenal»ga kirmasligini aytdi",
+        "link": "https://t.me/premliga_uz/1004"
       }
     ]
   },
