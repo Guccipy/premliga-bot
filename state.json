@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🌟 APL klublari uchun umid: Endrik «Real»dan ketish istagini ochiq e'lon qildi",
-      "short": "Endrik «Real»dan ketmoqchi ekanini aytdi",
-      "body": "«Real» hujumchisi Endrik o‘yin amaliyoti yetishmayotgani sababli qishki transfer oynasida klubni tark etish niyatida ekanini ochiq bildirdi. Ispaniya kubogida «Real Avila» ustidan qozonilgan g‘alabadan (3:1) so‘ng futbolchi: «Mourinyo — ajoyib murabbiy. Biroq men ketishni va muntazam o‘ynashni xohlayman», — deya dekabr oxiri yoki yanvarda jamoasini almashtirishga umid qilishini aytdi.\n\nJoze Mourinyo esa «Real» har qanday murabbiy yoki futbolchidan ustunligini aytib, braziliyalik iqtidorni jamoada saqlab qolmoqchi. Hujumchiga «Arsenal», «Manchester Yunayted», «Liverpul», «Aston Villa» hamda «Milan» qiziqish bildirmoqda.",
-      "image": "https://britball.net/_nw/156/02655603.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/nadezhda_dlja_klubov_apl_ehndrik_publichno_zajavil_o_zhelanii_ujti_iz_reala/2026-12-18-15664"
-    },
-    {
       "title": "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»",
       "short": "Pochettino «MYu»ning jozibadorligi haqida",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino klubning futbolchilar uchun qanchalik jozibador ekani haqidagi savolga javob berdi.\n\n«Ha, «Yunayted» hamon «Yunayted» bo‘lib qolmoqda. Gap klub brendi va uning buyuk tarixida. Butun dunyoda ulkan muxlislar bazamiz bor. Hatto hozirgi murakkab vaziyatda ham klub dunyodagi 90 foiz jamoalardan ko‘ra jozibadorroq va biz bundan to‘g‘ri foydalana olishimiz lozim», — dedi mutaxassis.\n\nPochettino murabbiylar shtabi bu ulkan jamoani yanada buyukroq qilishga bor e'tiborini qaratganini qo‘shimcha qildi.",
@@ -1389,6 +1381,10 @@
       {
         "short": "«Sanderlend» Fofana transferi tafsilotlari",
         "link": "https://t.me/premliga_uz/1009"
+      },
+      {
+        "short": "Endrik «Real»dan ketmoqchi ekanini aytdi",
+        "link": "https://t.me/premliga_uz/1010"
       }
     ]
   },
