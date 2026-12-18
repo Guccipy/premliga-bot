@@ -899,16 +899,7 @@
     "🌟 Ingliz futboli kelajagi: Rio Ngumoa va Luka Uilyams-Barnett «Enfild»dagi jangga tayyor",
     "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»",
-      "short": "Nevill Gleyzerlar «MYu»ni sotishi mumkinligini aytdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill ortib borayotgan bosim va og‘ir moliyaviy vaziyat tufayli Gleyzerlar oilasi klubni sotishga majbur bo‘lishi mumkinligini bildirdi.\n\nNevillning so‘zlariga ko‘ra, klubga yangi sarmoyalar zarur, ammo egalari shaxsiy mablag‘larini sarflashni istamaydi. Agar jamoa Chempionlar ligasiga chiqa olmasa, qishda yana 50–75 mln funt ajratishga to‘g‘ri keladi, xo‘jayinlar esa yuzlab million kiritishga tayyor emas.\n\n«Qarzlar va Chempionlar ligasi yo‘qligiga qarasak, o‘zgarishlar bo‘lishi shart. Ularning yarim milliard kiritishiga esa ishonmayman», — dedi u.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/646/9/share/1240d9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117476469-nevill-schitaet-chto-glejzery-mogut-prodat-myu-klubu-nuzhny-dengi-poet.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797594903.2104752,
   "recent_originals": [
     "«Манчестер Юнайтед» нашёл потенциальное усиление атаки в Чемпионшипе",
@@ -1373,6 +1364,10 @@
       {
         "short": "Ngumoa va Uilyams-Barnett «Enfild»da to‘qnashadi",
         "link": "https://t.me/premliga_uz/1007"
+      },
+      {
+        "short": "Nevill Gleyzerlar «MYu»ni sotishi mumkinligini aytdi",
+        "link": "https://t.me/premliga_uz/1008"
       }
     ]
   },
