@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Manchester Siti» – «Xall»: tarkibiy yangiliklar, asosiy intrigalar, o‘yin prognozi va onlayn translyatsiya",
-      "short": "«Man Siti» – «Xall» o‘yini oldidan",
-      "body": "Shanba kuni «Manchester Siti» APL doirasida turnir jadvalida 6-o‘rinda borayotgan «Xall Siti»ni qabul qiladi. Uchrashuv Toshkent vaqti bilan 20:00 da boshlanadi.\n\n«Shaharliklar» safida tovon jarohati sabab faqat Mateo Kovachich maydonga tusha olmaydi. Mehmonlar esa jiddiy muammolarga duch kelgan: to‘purar Oli Makberni, Rayan Jaylz, Mett Targett, Xidemasa Morita, Elliot Straud, Tim Irogbunam va Eliot Matazo jamoaga yordam bera olmaydi.\n\nMezbonlar tarkibida Liga kubogida gol urib, 3 ta assist qayd etgan Rayan Sherkining asosiy tarkibga qaytishi kutilmoqda.",
-      "image": "https://britball.net/_nw/156/71536072.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_siti_khall_kadrovye_novosti_glavnye_intrigi_prognoz_na_match_i_onlajn_transljacija/2026-12-18-15642"
-    },
-    {
       "title": "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
       "short": "«Milan» Estupinyanning o‘rniga o‘yinchi qidirmoqda",
       "body": "«Milan» yanvar oyida yangi chap qanot himoyachisini o‘z safiga qo‘shib olmoqchi. «Rossoneri» Pervis Estupinyan bilan xayrlashishni rejalashtirgan va uning o‘rniga asosiy nomzod sifatida «Renn» vakili Maxamadu Nagidani ko‘rib chiqmoqda.\n\nFransiya klubi 21 yoshli kamerunlik futbolchi uchun 20 mln yevrodan sal kamroq so‘ramoqda, «Milan» esa 10 mln yevro taklif qilishga tayyor.\n\nShuningdek, «Milan»ning short-listiga boshqa chap qanot himoyachilari — Destini Udoji («Tottenxem») va Rayan Ait-Nuri («Manchester Siti») ham kiritilgan.",
@@ -1333,6 +1325,10 @@
       {
         "short": "Alvares «Chelsi»ga transferga rozi bo‘ldi",
         "link": "https://t.me/premliga_uz/991"
+      },
+      {
+        "short": "«Man Siti» – «Xall» o‘yini oldidan",
+        "link": "https://t.me/premliga_uz/992"
       }
     ]
   },
