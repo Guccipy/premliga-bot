@@ -900,7 +900,7 @@
     "🏆 «Man Siti» Liga kubogi yarimfinalida «Everton» bilan, «Liverpul» esa «Kristal Pelas» bilan o‘ynaydi"
   ],
   "queue": [],
-  "gemini_next": 1797558139.864804,
+  "gemini_next": 1797563383.8939078,
   "recent_originals": [
     "80% владения мячом и ни одного гола: «Тоттенхэм» угодил в тактическую ловушку «Халл Сити»",
     "10 голов в 17 лет: «Челси» заинтересовался одним из главных талантов боснийского футбола",
@@ -1295,5 +1295,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-17"
+  "digest_sent": "2026-12-17",
+  "last_error": "2026-12-18 02:59 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
