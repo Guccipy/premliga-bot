@@ -899,16 +899,7 @@
     "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
     "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya"
   ],
-  "queue": [
-    {
-      "title": "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
-      "short": "Eng ko‘p jarohat «Tottenxem» maydonida",
-      "body": "PlayersTime portali Transfermarkt ma'lumotlariga tayanib, top-5 ligalardagi so‘nggi uch mavsumning 5 256 ta o‘yinini tahlil qildi. Natijaga ko‘ra, futbolchilar eng ko‘p «Tottenxem Xotspur Stedium»da jarohat oladi — har bir bahsda o‘rtacha 1,123 ta shikastlanish.\n\nKuchli o‘ntalikka «Monako», «Napoli», «Sassuolo» hamda «Arsenal»ning («Emireyts» — 1,018) arenalari ham kirdi. Ligalar kesimida A Seriya (653 o‘yinda jarohatli almashtirish) peshqadam bo‘ldi, APL 3-o‘rinda (607). Klublar orasida eng ko‘p yo‘qotish «Latsio» (76), «Sevilya» (63) va «Nyukasl»da (59) qayd etilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/753/1/share/704287_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117477531-na-stadione-tottenxema-igroki-poluchayut-bolshe-vsego-travm-v-evrope-v.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797623795.1830928,
   "recent_originals": [
     "Меня это уже бесит: Виктор Осимхен взорвался из-за слухов о переходе в «Манчестер Юнайтед»",
@@ -1457,6 +1448,10 @@
       {
         "short": "Anri Men’s Health jurnali muqovasida chiqdi",
         "link": "https://t.me/premliga_uz/1028"
+      },
+      {
+        "short": "Eng ko‘p jarohat «Tottenxem» maydonida",
+        "link": "https://t.me/premliga_uz/1029"
       }
     ]
   },
