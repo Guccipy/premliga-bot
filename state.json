@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      15358,
-      15359,
-      15360,
-      15361,
-      15350,
-      15362,
-      15363,
       15364,
       15367,
       15368,
@@ -300,10 +293,16 @@
       15663,
       15664,
       15665,
-      15666
+      15666,
+      15667,
+      15668,
+      15669,
+      15670,
+      15671,
+      15672,
+      15673
     ],
     "sportsru": [
-      1117462133,
       1117462168,
       1117462152,
       1117462166,
@@ -602,7 +601,8 @@
       1117476828,
       1117476857,
       1117476946,
-      1117476976
+      1117476976,
+      1117477163
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kunya «Arsenal» oldidan «MYu» haqida: «Biz ishonch qozonishimiz kerak, barchaga nimalarga qodirligimizni ko‘rsatmoqchiman. Tashqaridan shovqin yetib kelmoqda, biroq eng muhimi — kayfiyat»",
-    "🏆 «Man Siti» kuboklardan birida g‘alaba qozonsa, APL sanksiyalariga qaramay yevrokuboklarga chiqadi. Taqiqlash faqat FA yoki UEFA darajasida mumkin",
-    "🗣 Iraola «Bornmut» bilan 4:2 haqida: «Munyos hujumchi varianti bo‘lishi mumkin. Makkonnell ajoyib o‘yin o‘tkazdi, Nyoni munosib saviya ko‘rsatmoqda»",
-    "⚔️ «Liverpul» va «Manchester Yunayted» 95 mln funtlik ikki himoyachi uchun kurashadi",
-    "🤫 «Barselona» «Arsenal» futbolchisini qanday qilib yashirincha sotib olgani ma'lum bo‘ldi",
-    "🇹🇷 «Trabzonspor» Andre Onanani «Manchester Yunayted»dan to‘liq sotib olmoqchi",
-    "📤 «Liverpul» 15 o‘yinda 18 ta gol urgan futbolchisini ijaraga yubormoqchi",
-    "🛫 Rayan Ait-Nuri «Atletiko»ga o‘tish uchun «Manchester Siti»ni tark etishi mumkin",
     "👀 «Arsenal» «Milan»ning 17 yoshli iqtidorini kuzatishni faollashtirdi",
     "🎯 Erling Xoland 2027 yil yozi uchun «Barselona»ning bosh transfer maqsadiga aylandi",
     "📊 4:0 hisobida ham xotirjamlik yo‘q: Nega «Liverpul» himoyani yangilashi kerak",
@@ -897,19 +889,76 @@
     "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bu qutulib qolishning yagona yo‘li emas. «Tottenxem»da 1,5 yil bir funt ham sarflamay YECHL finaliga chiqqanmiz. Qaror qabul qilishda ishtirok etaman»",
     "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi",
     "❌ «Chelsi» yanvarda yirik transferlarni rejalashtirmayapti va e'tiborini yozga qaratadi",
-    "❌ Entso Mareska «Manchester Siti»ning qishki transferlarini istisno qildi, ammo bitta shart qoldirdi"
+    "❌ Entso Mareska «Manchester Siti»ning qishki transferlarini istisno qildi, ammo bitta shart qoldirdi",
+    "🗣 Maurisio Pochettino «Arsenal» bilan o‘yin oldidan «Manchester Yunayted»dagi kadrlar holati haqida gapirdi",
+    "🗣 Jon Barns «Liverpul» nega yanvarda katta pul sarflamasligi kerakligini tushuntirdi",
+    "📋 «Manchester Yunayted» Pochettinoning shtabiga jarohatlar profilaktikasi bo‘yicha mutaxassis taklif qildi",
+    "🇮🇹 Federiko Keza «Liverpul»da o‘yin amaliyoti yetishmasligi sabab Italiyaga qaytishni ko‘rib chiqmoqda",
+    "🗣 «PSJ»ga Rayan Sherkini «Manchester Siti»dan transfer qilishni ko‘rib chiqish tavsiya etildi",
+    "⚖️ Muxlislar noroziligi fonida futbol regulyatori «Manchester Yunayted» atrofidagi vaziyatga aralashdi",
+    "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
+    "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»"
   ],
-  "queue": [],
-  "gemini_next": 1797609401.8134334,
+  "queue": [
+    {
+      "title": "🗣 Jon Barns «Liverpul» nega yanvarda katta pul sarflamasligi kerakligini tushuntirdi",
+      "short": "Barns Liverpul nega ko‘p sarflamasligini aytdi",
+      "body": "«Liverpul» afsonasi Jon Barns jamoaning yanvarda katta transferlar qilishiga qarshi chiqdi. Uning fikricha, tarkibni yangi o‘yinchilar bilan to‘ldirib tashlash o‘rniga, mavjud futbolchilardan samaraliroq foydalanish lozim.\n\n«Tarkibimizda o‘yinchilar yetarli. Borlaridan yaxshiroq bo‘lgan har qanday futbolchi esa yanvarda «Liverpul»ga o‘tmaydi», — deydi Barns. U misol tariqasida Bellingem, Vinisius va Keyn kabi nomlarni keltirib, qishda bunday darajadagi transferlar ilojsiz ekanini ta'kidladi.\n\nJoriy APL mavsumida mersisaydliklar safida atigi 21 futbolchi maydonga tushgan — bu ligadagi eng past ko‘rsatkichlardan biri.",
+      "image": "https://britball.net/_nw/156/45939314.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhon_barns_objasnil_pochemu_liverpulju_ne_stoit_tratit_bolshie_dengi_v_janvare/2026-12-18-15668"
+    },
+    {
+      "title": "📋 «Manchester Yunayted» Pochettinoning shtabiga jarohatlar profilaktikasi bo‘yicha mutaxassis taklif qildi",
+      "short": "MYu shtabiga yangi mutaxassis jalb etildi",
+      "body": "«Manchester Yunayted» Silviya Tuya Vinyasni Maurisio Pochettinoning murabbiylar shtabiga rasman kiritdi. Sport fani bo‘yicha doktorlik darajasiga ega mutaxassis jarohatlarning oldini olish va jismoniy tayyorgarlik dasturlarini ishlab chiqish bilan shug‘ullanadi.\n\nVinyas avval AQSH terma jamoasida Pochettino bilan birga ishlagan. Endilikda u Buyuk Britaniya vizasini olib, klubdagi faoliyatini boshladi.\n\nPochettino jamoada jarohatlarning oldini olishga qaratilgan maxsus reja tayyorlanganini ta'kidladi. Joriy mavsumning dastlabki 5 ta uchrashuvining har birida mankunianliklar safida o‘yinchilar jarohat olgandi.",
+      "image": "https://britball.net/_nw/156/40391808.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_priglasil_specialista_po_profilaktike_travm_v_shtab_pochettino/2026-12-18-15669"
+    },
+    {
+      "title": "🇮🇹 Federiko Keza «Liverpul»da o‘yin amaliyoti yetishmasligi sabab Italiyaga qaytishni ko‘rib chiqmoqda",
+      "short": "Keza Italiyaga qaytish haqida o‘ylamoqda",
+      "body": "Federiko Keza muntazam o‘yin amaliyotiga ega bo‘lish maqsadida «Liverpul»ni tark etishi mumkin. Italiyalik vingyerning agenti Fali Ramadani o‘z mijozi uchun vatanida variantlar qidirishni boshladi.\n\nKeza joriy APL mavsumida bor-yo‘g‘i bitta o‘yinda 2 daqiqa maydonda bo‘ldi, Chempionlar ligasida esa umuman o‘ynamadi. Bosh murabbiy Andoni Iraola hozirda Lyuis Kumusga ko‘proq ishonch bildirayotganini tan oldi.\n\nFutbolchiga «Latsio» qiziqish bildirmoqda. Biroq Kyezaning mavsumiga 6 million yevrolik maoshi asosiy to‘siq bo‘lib qolmoqda — shu sababli «Liverpul» xarajatlarning bir qismini o‘z zimmasiga olishi talab etilishi mumkin.",
+      "image": "https://britball.net/_nw/156/24323544.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/federiko_keza_rassmatrivaet_vozvrashhenie_v_italiju_iz_za_nekhvatki_igrovogo_vremeni_v_liverpule/2026-12-18-15670"
+    },
+    {
+      "title": "🗣 «PSJ»ga Rayan Sherkini «Manchester Siti»dan transfer qilishni ko‘rib chiqish tavsiya etildi",
+      "short": "PSJga Sherkini sotib olish tavsiya qilindi",
+      "body": "Fransiyalik ekspert Adem Juadi After Foot efirida «PSJ» Rayan Sherkini «Manchester Siti»dan sotib olish imkoniyatini ko‘rib chiqishi kerakligini aytdi. Mutaxassisning fikricha, hujumkor yarimhimoyachi parijliklar hujumiga kreativlik va yangicha variantlar qo‘sha oladi.\n\n«U boshqa turdagi o‘yinchi va jamoaga yangilik olib kira oladi. Mareska bilan muammolari bor. Sherki o‘ng qanotda o‘ynay oladi, u uzoq muddatli ajoyib variantga aylanib, jamoaga kreativlik baxsh etishi mumkin», — dedi ekspert.\n\nFransiyalik futbolchining maydonni ko‘ra olishi va vaziyatlar yaratish mahorati Luis Enrike tizimiga juda mos kelishi aytilmoqda.",
+      "image": "https://britball.net/_nw/156/63698342.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pszh_prizvali_rassmotret_transfer_rajana_sherki_iz_manchester_siti/2026-12-18-15671"
+    },
+    {
+      "title": "⚖️ Muxlislar noroziligi fonida futbol regulyatori «Manchester Yunayted» atrofidagi vaziyatga aralashdi",
+      "short": "Regulyator MYudagi vaziyatga aralashdi",
+      "body": "Angliya mustaqil futbol regulyatori (IFR) muxlislar noroziligi oqibatida APL uchrashuvi 95 daqiqaga kechiktirilgach, «Manchester Yunayted» va fan-klublar bilan muzokaralar olib bormoqda, deb xabar beradi Bloomberg.\n\nDekabr oyida muxlislar bazada jamoa avtobusini to‘sib qo‘yib, xalqaro teletranslyatsiyalar jadvalini ham buzishgandi. Muxlislarning asosiy noroziligi chiptalarning bekor qilinishi, stadiondagi o‘rindiqlar tartibi va yangi arena rejalari bilan bog‘liq.\n\nTurnir jadvalida 19-o‘rinda borayotgan «MYu» Chempionshipga tushib ketsa, yillik 678 mln funtlik daromadining yarmidan mahrum bo‘lishi xavfi mavjud.",
+      "image": "https://britball.net/_nw/156/24902679.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/futbolnyj_reguljator_vmeshalsja_v_situaciju_vokrug_manchester_junajted_na_fone_protestov_bolelshhikov/2026-12-18-15672"
+    },
+    {
+      "title": "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
+      "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Bukayo Sakaning holati haqida yangi ma'lumotlarni ochiqladi. Vingyer tez orada maydonga tushmasa-da, mashg‘ulotlarga qaytish arafasida.\n\n«U tez orada mashg‘ulotlarga qaytadi. Qachon maydonga tushishi yoki qaydnomaga kirishini hozircha bilmayman, biroq yaqin orada jamoa bilan shug‘ullana boshlaydi deb o‘ylayman», — dedi Arteta.\n\n25 yoshli futbolchi sentyabr oyida «Bavariya»ga qarshi bahsda (2:2) jarohat olganidan beri o‘ynamayapti. Klub Sakaning yil oxirigacha safga qaytishidan umidvor, ammo tiklanish cho‘zilsa, uning qaytishi 2027 yil boshiga to‘g‘ri kelishi mumkin.",
+      "image": "https://britball.net/_nw/156/32398527.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/mikel_arteta_soobshhil_o_skorom_vozvrashhenii_bukajo_saka_k_trenirovkam/2026-12-18-15673"
+    },
+    {
+      "title": "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
+      "short": "Arteta MYuning quyi ligaga tushmasligiga ishonadi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 16-turi doirasida 20 dekabr kuni «Manchester Yunayted»ga qarshi bo‘ladigan uchrashuv oldidan o‘z fikrlari bilan o‘rtoqlashdi. Ayni paytda «to‘pchilar» 1-o‘rinda, mankunianliklar esa 19-pog‘onada bormoqda.\n\n«So‘nggi o‘yinlariga qarasak, ular hozirgi holatidan ancha ko‘prog‘iga loyiq edi. Hal qiluvchi pallalarda ularga ochiqchasiga omad yetishmadi. Klubga, jamoaga va o‘zim yaxshi taniydigan bosh murabbiy Maurisio Pochettinoga hurmatim cheksiz», — dedi u.\n\n«MYu» ligadan tushib ketadimi?» degan savolga Arteta qat'iy qilib: «Yo‘q», — deya javob qaytardi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/716/3/share/336988_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117477163-arteta-schitaet-chto-myu-ne-vyletit-iz-apl-oni-zasluzhivayut-gorazdo-b.html"
+    }
+  ],
+  "gemini_next": 1797614347.7525318,
   "recent_originals": [
-    "«Ман Сити» прервал 3-матчевую серию без побед. Было 2 ничьих и поражение от «Барсы»",
-    "«Челси» и «МЮ» хотят подписать Куансу зимой. «Байер» не намерен продавать защитника (Sky Sport)",
-    "Мареска после 5:0 с «Брэдфордом»: «Именно такого настроя нам не хватало от Шерки, как и от остальных. Профессионализм, серьезное отношение – вот что нам нужно»",
-    "«Манчестер Сити» забил пять безответных мячей и вышел в полуфинал Кубка лиги",
-    "Патрис Эвра обвинил КПР в намеренном поражении от «Манчестер Сити» в 2012 году",
-    "Эммануэль Пети: «Я бы, наверное, подрался с некоторыми игроками «Манчестер Юнайтед» в раздевалке»",
-    "Ховард Уэбб признал, что «Манчестер Сити» лишился заслуженного пенальти в матче с «Арсеналом»",
-    "Рико Льюис намерен помочь «Манчестер Сити» защитить титул обладателя Кубка лиги",
     "Райан Шерки поделился эмоциями после разгромной победы «Манчестер Сити» над «Брэдфордом»",
     "Энцо Мареска оценил профессионализм игроков «Манчестер Сити» после разгрома «Брэдфорда»",
     "Федерико Кьеза намерен покинуть «Ливерпуль» уже в январе",
@@ -1051,7 +1100,15 @@
     "Почеттино о зимних трансферах «МЮ»: «Это не единственный способ спастись. Мы не потратили ни фунта в «Тоттенхэме» за 1,5 года и вышли в финал ЛЧ. Я буду участвовать в принятии решений»",
     "Рэшфорда заметили в ночном клубе после поражения от «Кристал Пэлас». Почеттино сообщил форварду «МЮ», что он не нарушил командные правила",
     "«Челси» не планирует крупных трансферов в январе и сосредоточится на лете",
-    "Энцо Мареска исключил зимние трансферы «Манчестер Сити», но оставил одну оговорку"
+    "Энцо Мареска исключил зимние трансферы «Манчестер Сити», но оставил одну оговорку",
+    "Маурисио Почеттино рассказал о кадровой ситуации в «Манчестер Юнайтед» перед матчем с «Арсеналом»",
+    "Джон Барнс объяснил, почему «Ливерпулю» не стоит тратить большие деньги в январе",
+    "«Манчестер Юнайтед» пригласил специалиста по профилактике травм в штаб Почеттино",
+    "Федерико Кьеза рассматривает возвращение в Италию из-за нехватки игрового времени в «Ливерпуле»",
+    "ПСЖ призвали рассмотреть трансфер Райана Шерки из «Манчестер Сити»",
+    "Футбольный регулятор вмешался в ситуацию вокруг «Манчестер Юнайтед» на фоне протестов болельщиков",
+    "Микель Артета сообщил о скором возвращении Букайо Сака к тренировкам",
+    "Артета считает, что «МЮ» не вылетит из АПЛ: «Они заслуживают гораздо большего, чем имеют сейчас. Им откровенно не везло. Уважаю клуб и Почеттино, которого хорошо знаю»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1400,6 +1457,10 @@
       {
         "short": "Mareska «Siti»ning qishki transferlarini rad etdi",
         "link": "https://t.me/premliga_uz/1016"
+      },
+      {
+        "short": "Pochettino MYu tarkibidagi holat haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1017"
       }
     ]
   },
