@@ -303,9 +303,6 @@
       15664
     ],
     "sportsru": [
-      1117461992,
-      1117462030,
-      1117462106,
       1117462133,
       1117462168,
       1117462152,
@@ -602,7 +599,10 @@
       1117476379,
       1117476469,
       1117476528,
-      1117476828
+      1117476828,
+      1117476857,
+      1117476946,
+      1117476976
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💸 Rossiyalik yarimhimoyachi uchun 80 mln yevrogacha: Angliya grandlari Batrakov uchun kurashishga tayyor",
-    "🎯 «Manchester Yunayted» Germaniya terma jamoasi himoyachisini 60 mln funtga sotib olishi mumkin",
-    "🗣 Runi «MYu» haqida: «Futbolchilar maydonda bo‘lishdan qo‘rqishadi — xato qilishlari bilan barcha ularga qaraydi»",
     "🤝 Egbali Xabi Alonso bilan uchrashdi: «Chelsi» kelajagi kechki ovqatda muhokama qilindi",
     "🏟 «Nyukasl» «Sent-Djeyms Park» yaqinida qiymati 1,3 mlrd funtlik yangi stadion quradi. Sig‘imi — kamida 66 ming o‘rin",
     "🗣 Kunya «Arsenal» oldidan «MYu» haqida: «Biz ishonch qozonishimiz kerak, barchaga nimalarga qodirligimizni ko‘rsatmoqchiman. Tashqaridan shovqin yetib kelmoqda, biroq eng muhimi — kayfiyat»",
@@ -897,14 +894,31 @@
     "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»",
     "✈️ Uchta shaxsiy samolyot va bor-yo‘g‘i bitta gol: «Sanderlend» Malik Fofana uchun kurashda qanday g‘olib chiqqandi",
     "🌟 APL klublari uchun umid: Endrik «Real»dan ketish istagini ochiq e'lon qildi",
-    "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»"
+    "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»",
+    "🗣 Mareska «Siti» haqida: «Birinchi kundan baxtliman, ammo mashg‘ulot o‘tkazishga imkoniyat yo‘qligi achinarli. Har ikki kunda o‘yin bo‘lsa, vaqt umuman qolmaydi»",
+    "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bu qutulib qolishning yagona yo‘li emas. «Tottenxem»da 1,5 yil bir funt ham sarflamay YECHL finaliga chiqqanmiz. Qaror qabul qilishda ishtirok etaman»",
+    "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi"
   ],
-  "queue": [],
-  "gemini_next": 1797599457.0673926,
+  "queue": [
+    {
+      "title": "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bu qutulib qolishning yagona yo‘li emas. «Tottenxem»da 1,5 yil bir funt ham sarflamay YECHL finaliga chiqqanmiz. Qaror qabul qilishda ishtirok etaman»",
+      "short": "Pochettino qishki transferlar haqida gapirdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda 19-o‘rinda borayotgan jamoaning qishki transferlarsiz ligada qolishi mumkinligi haqidagi savolga javob berdi.\n\n«Bu qutulib qolishning yagona yo‘li deb o‘ylaysizmi? Men bunday hisoblamayman. «Tottenxem»da 18 oy davomida bir funt ham sarflamaganmiz, hech kimni sotib olmasdan va sotmasdan Chempionlar ligasi finaligacha borganmiz. Futbolda birga-bir ba'zan ikki, ba'zan esa uch yoki o‘nga teng bo‘ladi», — dedi murabbiy.\n\nShuningdek, u bosh murabbiy sifatida klubdagi barcha transfer qarorlarida shaxsan ishtirok etishini va javobgarlikni bo‘yniga olishini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/694/6/share/c938b0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476946-pochettino-o-zimnix-transferax-myu-ne-dumayu-chto-eto-edinstvennyj-spo.html"
+    },
+    {
+      "title": "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi",
+      "short": "Reshford tungi klubda ko‘rindi",
+      "body": "«Manchester Yunayted» hujumchisi Markus Reshford APL doirasida «Kristal Pelas»ga qarshi o‘yindagi mag‘lubiyatdan (1:2) keyin tungi klubda payqaldi. Uchrashuvda u zaxiradan maydonga tushib, Brayan Mbemoga assist bergan edi.\n\nBosh murabbiy Maurisio Pochettino futbolchi bilan ushbu vaziyat yuzasidan shaxsan suhbatlashganini va uning harakatlarida klub qoidalari buzilishi holati yo‘qligini bildirdi.\n\n«Seshanba kuni xonamga birinchi bo‘lib Markus kirdi, uni o‘zim chaqirdim. Bu yaxshi, samimiy suhbat bo‘ldi. Muhimi — yakkama-yakka gaplashish. U biz birga belgilagan qoidalarga amal qilishi va intizomni saqlashi shart», — dedi Pochettino.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/697/6/share/aeaa65_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476976-reshforda-zametili-v-nochnom-klube-posle-porazheniya-ot-kristal-pelas-.html"
+    }
+  ],
+  "gemini_next": 1797604361.5758195,
   "recent_originals": [
-    "«Рома» выдвинула два условия для перехода Ману Коне в «Челси»",
-    "Уэйн Руни: «МЮ» считает, что слишком хорош для борьбы за выживание, но может встретить Рождество на последнем месте. От вылета не застрахован никто»",
-    "Финансовая катастрофа: что потеряет «Манчестер Юнайтед» в случае вылета из АПЛ",
     "У Шерки 1+3 за 51 минуту в матче с «Брэдфордом» в Кубке лиги",
     "Патрис Эвра: «Хочу, чтобы «МЮ» вылетел – может, владельцы продадут клуб. Так мы сможем начать все с чистого листа»",
     "«Ман Сити» прервал 3-матчевую серию без побед. Было 2 ничьих и поражение от «Барсы»",
@@ -1051,7 +1065,10 @@
     "Фальк сообщил, что Хавертц не прочь перейти в «Баварию»: «Игрока привлекает перспектива переезда в Мюнхен, он вполне может представить себя в команде»",
     "Три частных самолёта и всего один гол: Как «Сандерленд» выиграл борьбу за Малика Фофана",
     "Надежда для клубов АПЛ: Эндрик публично заявил о желании уйти из «Реала»",
-    "Почеттино об «МЮ»: «Остается привлекательнее 90% клубов мира – дело в истории, бренде. Нужно правильно этим воспользоваться»"
+    "Почеттино об «МЮ»: «Остается привлекательнее 90% клубов мира – дело в истории, бренде. Нужно правильно этим воспользоваться»",
+    "Мареска о «Сити»: «Я счастлив с первого дня, но досадно, что у нас нет возможности тренироваться. Когда матчи каждые два дня, времени просто не остается»",
+    "Почеттино о зимних трансферах «МЮ»: «Это не единственный способ спастись. Мы не потратили ни фунта в «Тоттенхэме» за 1,5 года и вышли в финал ЛЧ. Я буду участвовать в принятии решений»",
+    "Рэшфорда заметили в ночном клубе после поражения от «Кристал Пэлас». Почеттино сообщил форварду «МЮ», что он не нарушил командные правила"
   ],
   "daily": {
     "2026-12-17": [
@@ -1380,6 +1397,10 @@
       {
         "short": "Pochettino «MYu»ning jozibadorligi haqida",
         "link": "https://t.me/premliga_uz/1011"
+      },
+      {
+        "short": "Mareska «Siti»dagi muammo haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1012"
       }
     ]
   },
