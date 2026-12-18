@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bu qutulib qolishning yagona yo‘li emas. «Tottenxem»da 1,5 yil bir funt ham sarflamay YECHL finaliga chiqqanmiz. Qaror qabul qilishda ishtirok etaman»",
-      "short": "Pochettino qishki transferlar haqida gapirdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda 19-o‘rinda borayotgan jamoaning qishki transferlarsiz ligada qolishi mumkinligi haqidagi savolga javob berdi.\n\n«Bu qutulib qolishning yagona yo‘li deb o‘ylaysizmi? Men bunday hisoblamayman. «Tottenxem»da 18 oy davomida bir funt ham sarflamaganmiz, hech kimni sotib olmasdan va sotmasdan Chempionlar ligasi finaligacha borganmiz. Futbolda birga-bir ba'zan ikki, ba'zan esa uch yoki o‘nga teng bo‘ladi», — dedi murabbiy.\n\nShuningdek, u bosh murabbiy sifatida klubdagi barcha transfer qarorlarida shaxsan ishtirok etishini va javobgarlikni bo‘yniga olishini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/694/6/share/c938b0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117476946-pochettino-o-zimnix-transferax-myu-ne-dumayu-chto-eto-edinstvennyj-spo.html"
-    },
-    {
       "title": "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi",
       "short": "Reshford tungi klubda ko‘rindi",
       "body": "«Manchester Yunayted» hujumchisi Markus Reshford APL doirasida «Kristal Pelas»ga qarshi o‘yindagi mag‘lubiyatdan (1:2) keyin tungi klubda payqaldi. Uchrashuvda u zaxiradan maydonga tushib, Brayan Mbemoga assist bergan edi.\n\nBosh murabbiy Maurisio Pochettino futbolchi bilan ushbu vaziyat yuzasidan shaxsan suhbatlashganini va uning harakatlarida klub qoidalari buzilishi holati yo‘qligini bildirdi.\n\n«Seshanba kuni xonamga birinchi bo‘lib Markus kirdi, uni o‘zim chaqirdim. Bu yaxshi, samimiy suhbat bo‘ldi. Muhimi — yakkama-yakka gaplashish. U biz birga belgilagan qoidalarga amal qilishi va intizomni saqlashi shart», — dedi Pochettino.",
@@ -1401,6 +1393,10 @@
       {
         "short": "Mareska «Siti»dagi muammo haqida gapirdi",
         "link": "https://t.me/premliga_uz/1012"
+      },
+      {
+        "short": "Pochettino qishki transferlar haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1013"
       }
     ]
   },
