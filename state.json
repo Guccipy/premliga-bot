@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Jon Barns «Liverpul» nega yanvarda katta pul sarflamasligi kerakligini tushuntirdi",
-      "short": "Barns Liverpul nega ko‘p sarflamasligini aytdi",
-      "body": "«Liverpul» afsonasi Jon Barns jamoaning yanvarda katta transferlar qilishiga qarshi chiqdi. Uning fikricha, tarkibni yangi o‘yinchilar bilan to‘ldirib tashlash o‘rniga, mavjud futbolchilardan samaraliroq foydalanish lozim.\n\n«Tarkibimizda o‘yinchilar yetarli. Borlaridan yaxshiroq bo‘lgan har qanday futbolchi esa yanvarda «Liverpul»ga o‘tmaydi», — deydi Barns. U misol tariqasida Bellingem, Vinisius va Keyn kabi nomlarni keltirib, qishda bunday darajadagi transferlar ilojsiz ekanini ta'kidladi.\n\nJoriy APL mavsumida mersisaydliklar safida atigi 21 futbolchi maydonga tushgan — bu ligadagi eng past ko‘rsatkichlardan biri.",
-      "image": "https://britball.net/_nw/156/45939314.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dzhon_barns_objasnil_pochemu_liverpulju_ne_stoit_tratit_bolshie_dengi_v_janvare/2026-12-18-15668"
-    },
-    {
       "title": "📋 «Manchester Yunayted» Pochettinoning shtabiga jarohatlar profilaktikasi bo‘yicha mutaxassis taklif qildi",
       "short": "MYu shtabiga yangi mutaxassis jalb etildi",
       "body": "«Manchester Yunayted» Silviya Tuya Vinyasni Maurisio Pochettinoning murabbiylar shtabiga rasman kiritdi. Sport fani bo‘yicha doktorlik darajasiga ega mutaxassis jarohatlarning oldini olish va jismoniy tayyorgarlik dasturlarini ishlab chiqish bilan shug‘ullanadi.\n\nVinyas avval AQSH terma jamoasida Pochettino bilan birga ishlagan. Endilikda u Buyuk Britaniya vizasini olib, klubdagi faoliyatini boshladi.\n\nPochettino jamoada jarohatlarning oldini olishga qaratilgan maxsus reja tayyorlanganini ta'kidladi. Joriy mavsumning dastlabki 5 ta uchrashuvining har birida mankunianliklar safida o‘yinchilar jarohat olgandi.",
@@ -1461,6 +1453,10 @@
       {
         "short": "Pochettino MYu tarkibidagi holat haqida gapirdi",
         "link": "https://t.me/premliga_uz/1017"
+      },
+      {
+        "short": "Barns Liverpul nega ko‘p sarflamasligini aytdi",
+        "link": "https://t.me/premliga_uz/1018"
       }
     ]
   },
