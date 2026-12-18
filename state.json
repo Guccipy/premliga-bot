@@ -899,16 +899,7 @@
     "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
     "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda"
   ],
-  "queue": [
-    {
-      "title": "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda",
-      "short": "Leyva «Liverpul»ning chempionligiga ishonmoqda",
-      "body": "«Liverpul»ning sobiq yarimhimoyachisi Lukas Leyvaning fikricha, Andoni Iraola jamoasini chempionlik poygasidan chiqarishga hali erta. Mersisaydliklar yetakchi «Arsenal»dan 8 ochko ortda qolmoqda.\n\nBraziliyalik sobiq futbolchi Soccerway nashriga bergan intervyusida jamoada chempionlik uchun yetarli mahorat borligini, muhimi barqarorlikka erishish va muntazam ochko to‘plash kerakligini aytdi.\n\nShuningdek, Leyva joriy mavsumda Jeremi Jake, Florian Virts, Trey Nyoni va Rio Ngumoaning o‘yinlari unda iliq taassurot qoldirayotganini alohida e'tirof etdi.",
-      "image": "https://britball.net/_nw/156/90850884.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/vosem_ochkov_otstavanija_ne_prigovor_lukas_lejva_verit_v_chempionskie_shansy_liverpulja/2026-12-18-15654"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797591974.5492296,
   "recent_originals": [
     "Ираола о футбольном календаре: «Требования становятся все выше. Всегада считал, что игрокам нужен хотя бы месяц отпуска и месяц на предсезонную подготовку»",
@@ -1349,6 +1340,10 @@
       {
         "short": "«Fulxem» Martsin Bulka bo‘yicha so‘rov yubordi",
         "link": "https://t.me/premliga_uz/1001"
+      },
+      {
+        "short": "Leyva «Liverpul»ning chempionligiga ishonmoqda",
+        "link": "https://t.me/premliga_uz/1002"
       }
     ]
   },
