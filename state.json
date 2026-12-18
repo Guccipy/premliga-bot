@@ -303,7 +303,6 @@
       15630
     ],
     "sportsru": [
-      1117461853,
       1117461874,
       1117461881,
       1117461945,
@@ -602,7 +601,8 @@
       1117475257,
       1117475265,
       1117475314,
-      1117475342
+      1117475342,
+      1117475501
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 15 o‘yinda 18 ta gol: Andoni Iraola «Liverpul»ning yosh to‘purariga e'tibor qaratdi",
     "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
     "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
     "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
@@ -897,12 +896,12 @@
     "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
     "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
     "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
-    "🏆 «Monako», «Frayburg», «Atalanta», «Brayton» Konferensiyalar ligasi 1/8 finaliga chiqdi, «Srvena Zvezda», «Ayaks» va «Xetafe» pley-offda o‘ynaydi. «Kayrat» musobaqadan chiqib ketdi"
+    "🏆 «Monako», «Frayburg», «Atalanta», «Brayton» Konferensiyalar ligasi 1/8 finaliga chiqdi, «Srvena Zvezda», «Ayaks» va «Xetafe» pley-offda o‘ynaydi. «Kayrat» musobaqadan chiqib ketdi",
+    "🏆 «Man Siti» Liga kubogi yarimfinalida «Everton» bilan, «Liverpul» esa «Kristal Pelas» bilan o‘ynaydi"
   ],
   "queue": [],
-  "gemini_next": 1797553359.9544828,
+  "gemini_next": 1797558139.864804,
   "recent_originals": [
-    "«Его бросили на растерзание»: Пол Скоулз обвинил «Манчестер Юнайтед» в неправильной трансферной политике",
     "80% владения мячом и ни одного гола: «Тоттенхэм» угодил в тактическую ловушку «Халл Сити»",
     "10 голов в 17 лет: «Челси» заинтересовался одним из главных талантов боснийского футбола",
     "Похвала с подвохом: почему слова Троя Дини об игроке «Ньюкасла» вызвали недовольство фанатов",
@@ -1051,7 +1050,8 @@
     "Канчельскис о Глейзерах: «До чего довели «МЮ»... Идиоты просто, больные люди, гнать их в шею! Просто негодяи эти американцы»",
     "Тренер женского «МЮ» Олид о походе на матч мужской команды в 2014-м: «Я видела игроков вблизи и вела себя как самая ярая фанатка. А теперь посмотрите, где я»",
     "Кунья о матче с «Арсеналом»: «МЮ» уверен, что может обыграть их, это нам вполне по силам. Возможно, именно эта игра станет поворотным моментом сезона»",
-    "«Монако», «Фрайбург», «Аталанта», «Брайтон» вышли в 1/8 финала Лиги конференций, «Црвена Звезда», «Аякс» и «Хетафе» сыграют в стыках. «Кайрат» вылетел"
+    "«Монако», «Фрайбург», «Аталанта», «Брайтон» вышли в 1/8 финала Лиги конференций, «Црвена Звезда», «Аякс» и «Хетафе» сыграют в стыках. «Кайрат» вылетел",
+    "«Ман Сити» сыграет с «Эвертоном» в полуфинале Кубка лиги, «Ливерпуль» – с «Кристал Пэлас»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1288,9 +1288,12 @@
       {
         "short": "Brayton Konferensiyalar ligasi 1/8 finaliga chiqdi",
         "link": "https://t.me/premliga_uz/987"
+      },
+      {
+        "short": "Liga kubogi yarimfinal juftliklari ma'lum bo'ldi",
+        "link": "https://t.me/premliga_uz/988"
       }
     ]
   },
-  "digest_sent": "2026-12-17",
-  "last_error": "2026-12-18 00:12 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-17"
 }
