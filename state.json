@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
-      "short": "Emeri Rodjers o‘rniga Manzambini kashf etdi",
-      "body": "Yozda Morgan Rodjers «Chelsi»ga sotilgach, «Aston Villa» ustozi Unai Emeri 21 yoshli Yoxan Manzambini jamoaning asosiy hujumkor kuchlaridan biriga aylantirdi.\n\n«Frayburg»da markazda to‘p tepgan shveytsariyalik futbolchi Birmingemda qanot va hujumkor yarimhimoyada harakat qilib, raqib darvozasiga yaqinroq o‘ynamoqda. U to‘p bilan ilgarilash va raqiblarni aldab o‘tishda katta foyda keltirmoqda.\n\nJoriy APL mavsumida Manzambi 803 daqiqada 3 ta gol urib, 5 ta assist amalga oshirdi. Ligada 21 yosh yoki undan kichik hech bir futbolchi golda ishtirok etish bo‘yicha undan ustun emas.",
-      "image": "https://britball.net/_nw/156/22992653.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/kak_aston_villa_perezhila_prodazhu_morgana_rodzhersa_unai_ehmeri_raskryvaet_jokhana_manzambi/2026-12-18-15659"
-    },
-    {
       "title": "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
       "short": "Robertson APLda tarixiy rekord o‘rnatishi mumkin",
       "body": "«Tottenxem» himoyachisi Endi Robertson sobiq jamoasi «Liverpul»ga qarshi bo‘lajak o‘yinda o‘z ampluasidagi futbolchilar orasida APLning mutlaq rekordini yangilashi mumkin.\n\nShotlandiyalik futbolchi «Arsenal» bilan bahsda golli uzatma berib, ligadagi assistlari sonini 64 taga yetkazdi va Trent Aleksander-Arnoldga yetib oldi. «Enfild»dagi bitta samarali uzatma uni yagona rekordchiga aylantiradi.\n\nRobertson 2026 yilda erkin agent sifatida «Liverpul»dan ketgandi. Uning o‘rniga 40 mln funtga olingan Milosh Kerkez esa 20 ta o‘yinda birorta ham assist qayd etgani yo‘q.",
@@ -1385,6 +1377,10 @@
       {
         "short": "Smit «MYu» o‘yinchilari «Arsenal»ga kirmasligini aytdi",
         "link": "https://t.me/premliga_uz/1004"
+      },
+      {
+        "short": "Emeri Rodjers o‘rniga Manzambini kashf etdi",
+        "link": "https://t.me/premliga_uz/1005"
       }
     ]
   },
