@@ -900,7 +900,7 @@
     "🏆 «Monako», «Frayburg», «Atalanta», «Brayton» Konferensiyalar ligasi 1/8 finaliga chiqdi, «Srvena Zvezda», «Ayaks» va «Xetafe» pley-offda o‘ynaydi. «Kayrat» musobaqadan chiqib ketdi"
   ],
   "queue": [],
-  "gemini_next": 1797552618.0049813,
+  "gemini_next": 1797553359.9544828,
   "recent_originals": [
     "«Его бросили на растерзание»: Пол Скоулз обвинил «Манчестер Юнайтед» в неправильной трансферной политике",
     "80% владения мячом и ни одного гола: «Тоттенхэм» угодил в тактическую ловушку «Халл Сити»",
@@ -1292,5 +1292,5 @@
     ]
   },
   "digest_sent": "2026-12-17",
-  "last_error": "2026-12-18 00:00 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-18 00:12 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
