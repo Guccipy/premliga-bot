@@ -1,18 +1,6 @@
 {
   "seen": {
     "britball": [
-      15334,
-      15335,
-      15336,
-      15328,
-      15337,
-      15338,
-      15339,
-      15340,
-      15341,
-      15342,
-      15343,
-      15344,
       15345,
       15346,
       15347,
@@ -300,7 +288,19 @@
       15640,
       15641,
       15642,
-      15643
+      15643,
+      15636,
+      15644,
+      15645,
+      15646,
+      15647,
+      15648,
+      15649,
+      15650,
+      15651,
+      15652,
+      15653,
+      15654
     ],
     "sportsru": [
       1117461970,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚡️ Yana 12 nafar ayol «Vest Xem» ham egasi Sallivanni jinsiy zo‘ravonlikda aybladi. Biznesmen ularning bayonotlarini «butunlay yolg‘on» deb atadi",
-    "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»",
-    "🤝 «Chelsi» «Real» va «PSJ»ni ortda qoldirish uchun «Strasbur» bilan aloqalaridan foydalanishi mumkin",
-    "🗣 Andrey Kanchelskis: ««MYu»ning chiqib ketishi men uchun shaxsiy fojia bo‘ladi. Klubda tartibsizlik hukmron, egalariga faqat biznes qiziq. Lekin Pochettino vaziyatni o‘nglashiga ishonaman»",
-    "⚖️ APL komissiyasi: Xuper «Chelsi» — «Liverpul» o‘yinida van Deykning Uelbekga ishlatgan foli uchun penalti belgilashi kerak edi",
-    "🚫 Flako Lopes Sharqiy Yevropada o‘ynamoqchi emas. SSKA «Palmeyras» hujumchisi uchun 26+6 mln yevro taklif qildi",
-    "🗣 Runi «MYu» haqida: «Barcha kuchni Keynni sotib olishga qaratish kerak edi, ular esa Sanchoni olishdi. Garri va Rays bilan klub hatto pul tejagan bo‘lardi»",
     "🎯 «Liverpul» qishda «Monako» a'zosi Kamara bo‘yicha taklif berishi mumkin. Yozda yarimhimoyachining «Chelsi»ga o‘tishi barbod bo‘lgandi",
     "🏆 Kodi Gakpo Liga kubogi nima uchun «Liverpul»ning yangi davri boshlanishi bo‘lishi mumkinligini tushuntirdi",
     "🎯 David Rayya Chempionlar ligasini «Arsenal»ning bosh maqsadi deb atadi",
@@ -897,19 +890,67 @@
     "⚔️ «Manchester Siti» – «Xall»: tarkibiy yangiliklar, asosiy intrigalar, o‘yin prognozi va onlayn translyatsiya",
     "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
     "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
-    "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»"
+    "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»",
+    "🗣 Manuel Lokatelli «Chelsi» va «Arsenal»ning manfaatli takliflarini nega rad etganini aytdi",
+    "🎯 «Everton» Bundesligadan yirik qishki transferni amalga oshirishi mumkin",
+    "🗣 Nik Voltemade «Nyukasl»dagi mavhum kelajak fonida Italiyadagi hayoti haqida gapirdi",
+    "⚡️ 19 o‘yinda 13 ta gol: Tyerno Barri «Everton»ga 10 yillik kutilishga chek qo‘yishga yordam berdi",
+    "⚡️ Jamoaviy futbol o‘rniga 10 ta duel: APLni o‘zgartirayotgan taktik inqilob",
+    "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
+    "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797587260.3705928,
+  "queue": [
+    {
+      "title": "🎯 «Everton» Bundesligadan yirik qishki transferni amalga oshirishi mumkin",
+      "short": "«Everton» Kofaneni sotib olmoqchi",
+      "body": "«Everton» yanvar oyida «Bayer» hujumchisi Kristian Kofaneni xarid qilish imkoniyatini ko‘rib chiqmoqda. 20 yoshli futbolchining o‘zi APLda to‘p tepishdan manfaatdor.\n\nFabritsio Romanoning xabar berishicha, mersisaydliklar qadam tashlab bo‘lgan, ammo Leverkuzen klubi kamerunlik hujumchini mavsum o‘rtasida qo‘yib yubormoqchi emas. Uning narxi 50-60 mln funtga baholanmoqda, shartnomasi esa 2029 yilgacha mo‘ljallangan.\n\nHujum chizig‘ini kuchaytirish Devid Moyes uchun ustuvor vazifa bo‘lib, «Everton» APLning 15 o‘yinida bor-yo‘g‘i 17 ta gol urgan va 13-o‘rinda bormoqda.",
+      "image": "https://britball.net/_nw/156/41581434.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehverton_mozhet_sovershit_krupnyj_zimnij_transfer_iz_bundesligi/2026-12-18-15648"
+    },
+    {
+      "title": "🗣 Nik Voltemade «Nyukasl»dagi mavhum kelajak fonida Italiyadagi hayoti haqida gapirdi",
+      "short": "Voltemade Italiyadagi hayoti haqida gapirdi",
+      "body": "«Nyukasl»dan ijara asosida «Yuventus»da o‘ynayotgan hujumchi Nik Voltemade Turindagi hayotiga ko‘nikib qolganini bildirdi. 24 yoshli forvard Mattias Yayssle tayinlangach, ingliz klubi rejalariga kirmay qolgandi.\n\nA Seriyadagi dastlabki 8 o‘yinda gol urolmagan forvard so‘nggi 5 uchrashuvda 4 ta gol va 1 ta assist qayd etdi.\n\nVoltemade Turinda o‘zini uydagidek his qilayotganini, oilasi va do‘stlari tez-tez mehmonga kelib turishini, Germaniyaga qaraganda bu yerda hayot xotirjamroq va stressdan xoli ekanini ta'kidladi.",
+      "image": "https://britball.net/_nw/156/96543356.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nik_voltemade_rasskazal_o_zhizni_v_italii_na_fone_neopredeljonnosti_s_budushhim_v_njukasle/2026-12-18-15650"
+    },
+    {
+      "title": "⚡️ 19 o‘yinda 13 ta gol: Tyerno Barri «Everton»ga 10 yillik kutilishga chek qo‘yishga yordam berdi",
+      "short": "Barri «Everton»ning yarimfinalga chiqishiga yordam berdi",
+      "body": "«Everton» hujumchisi Tyerno Barri Liga kubogi chorakfinalida «Flitvud Taun» ustidan qozonilgan yirik g‘alabadan (4:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi. Jamoa 2015/16 yilgi mavsumdan beri ilk bor ichki kubok yarimfinaliga chiqdi.\n\n24 yoshli fransiyalik forvard 6 daqiqa ichida dubl qayd etib, barcha turnirlardagi gollari sonini 19 o‘yinda 13 taga yetkazdi.\n\nBarri Devid Moyes ushbu bahsning klub uchun naqadar muhimligini uqtirganini aytdi. Endi mersisaydliklar yarimfinalda turnirning amaldagi sohibi «Manchester Siti» bilan to‘qnash keladi.",
+      "image": "https://britball.net/_nw/156/46425045.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/13_golov_za_19_matchej_terno_barri_pomog_ehvertonu_prervat_10_letnee_ozhidanie/2026-12-18-15651"
+    },
+    {
+      "title": "⚡️ Jamoaviy futbol o‘rniga 10 ta duel: APLni o‘zgartirayotgan taktik inqilob",
+      "short": "APLda yakkama-yakka kurashlar taktikasi ommalashmoqda",
+      "body": "APLda butun maydon bo‘ylab agressiv individual qo‘riqlash (personal himoya) taktikasi ommalashmoqda. Bu tizim raqib yetakchilarini to‘pni qabul qilish va qaror chiqarish vaqtidan mahrum etishga xizmat qiladi.\n\n5 ta zaxira qoidasi va yuqori jismoniy tayyorgarlik pressing jadalligini saqlashga yordam beradi. Biroq ushbu modelning kamchiligi ham bor: bir o‘yinchi yakkama-yakka duelni boy bersa, raqib uchun bo‘sh hudud ochiladi.\n\nShu bois Doku yoki Ngumoa kabi birga-bir vaziyatlarda aldab o‘ta oladigan futbolchilarning qadri oshmoqda. «Arsenal» esa yaqinda «Bornmut»ga qarshi bahsda (4:1) Kaverttsning jismoniy ustunligi orqali uzun paslar bilan raqib bosimini yorib o‘tdi.",
+      "image": "https://britball.net/_nw/156/82614558.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/10_duehlej_vmesto_komandnogo_futbola_takticheskaja_revoljucija_kotoraja_menjaet_apl/2026-12-18-15652"
+    },
+    {
+      "title": "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
+      "short": "«Fulxem» Martsin Bulka bo‘yicha so‘rov yubordi",
+      "body": "«Fulxem» Saudiya Arabistonining «Neom» klubida to‘p surayotgan Polsha terma jamoasi darvozaboni Martsin Bulkaga qiziqmoqda va dastlabki so‘rovni yubordi. \n\nJurnalist Adam Slavinskiy «Komo», «Fiorentina» va «Fulxem»dan so‘rov bo‘lganini, ammo transfer 99% ehtimol bilan yozda ro‘y berishini bildirdi. «Neom» posbonni 15 mln yevroga olgan va uni foyda bilan sotish niyatida.\n\n27 yoshli posbon avvalroq «Chelsi» akademiyasida o‘qigan va Saudiyaga yo‘l olishdan oldin «Sanderlend» taklifini rad etgani, «Milan» hamda «Galatasaroy» bilan ham muzokara o‘tkazganini aytib o‘tgandi.",
+      "image": "https://britball.net/_nw/156/34843531.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fulkhehm_sdelal_zapros_po_byvshemu_vratarju_chelsi_kotoryj_ranee_otkazal_sanderlendu/2026-12-18-15653"
+    },
+    {
+      "title": "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda",
+      "short": "Leyva «Liverpul»ning chempionligiga ishonmoqda",
+      "body": "«Liverpul»ning sobiq yarimhimoyachisi Lukas Leyvaning fikricha, Andoni Iraola jamoasini chempionlik poygasidan chiqarishga hali erta. Mersisaydliklar yetakchi «Arsenal»dan 8 ochko ortda qolmoqda.\n\nBraziliyalik sobiq futbolchi Soccerway nashriga bergan intervyusida jamoada chempionlik uchun yetarli mahorat borligini, muhimi barqarorlikka erishish va muntazam ochko to‘plash kerakligini aytdi.\n\nShuningdek, Leyva joriy mavsumda Jeremi Jake, Florian Virts, Trey Nyoni va Rio Ngumoaning o‘yinlari unda iliq taassurot qoldirayotganini alohida e'tirof etdi.",
+      "image": "https://britball.net/_nw/156/90850884.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vosem_ochkov_otstavanija_ne_prigovor_lukas_lejva_verit_v_chempionskie_shansy_liverpulja/2026-12-18-15654"
+    }
+  ],
+  "gemini_next": 1797591974.5492296,
   "recent_originals": [
-    "Эвра о словах Рэтклиффа про мигрантов: «Я не знаю его достаточно хорошо, чтобы назвать его расистом – то же самое я сказал про Суареса. Но они произнесли расистские слова»",
-    "«Наказание должно быть суровым»: Дэнни Миллс высказался о деле «Манчестер Сити»",
-    "Уэйн Руни раскритиковал лидеров «Манчестер Юнайтед»: Фернандеш, Рэшфорд, Шоу и Магуайр должны уйти",
-    "«Манчестер Юнайтед» рассматривает трёх футболистов для январского трансферного окна",
-    "«Челси», «Арсенал» и «Фулхэм» включились в борьбу за защитника «Севильи»",
-    "Эвра – Моргану о деле «Ман Сити»: «Я выигрываю и проигрываю на поле. То, что сделали «горожане», было великолепно – хоть ты и говоришь, что они жульничали»",
-    "Руни о результатах «МЮ» во время его участия в реалити-шоу в джунглях: «Подумал: «Верните меня обратно». Не ожидал такого – возможно, я слишком наивен»",
-    "Ираола о «Ливерпуле»: «Сейчас мы 4-е в АПЛ, у нас три матча без побед – через подобное проходят все команды. В этом клубе такое не может тебя устраивать»",
     "Ираола о футбольном календаре: «Требования становятся все выше. Всегада считал, что игрокам нужен хотя бы месяц отпуска и месяц на предсезонную подготовку»",
     "Блогерша Селин Депт съездила на родину Роналду – море архивной хроники, рассказы соседей и кадры из его детства 🐐",
     "Осимхен о слухах про «МЮ»: «Это уже просто раздражает – ложь распространяют те, кто не любит меня и «Галатасарай». Я многое расскажу, когда придет время»",
@@ -1051,7 +1092,15 @@
     "«Челси» потерял Эмануэля Эмегу на несколько недель, Жоао Педро вернулся к тренировкам",
     "«Милан» расстанется с Эступиньяном зимой и рассматривает защитника «Ренна» Нагида. В шорт-листе также Удоджи и Аит-Нури",
     "Угрожавшим Удоджи оружием агенту и еще одному мужчине предъявлены обвинения в шантаже и хранении муляжа огнестрела с целью запугивания",
-    "Мерино об Артете: «Каждая его установка – настоящий мастер-класс, ни один игровой момент не оставлен на волю случая. Благодаря ему я становлюсь все лучше»"
+    "Мерино об Артете: «Каждая его установка – настоящий мастер-класс, ни один игровой момент не оставлен на волю случая. Благодаря ему я становлюсь все лучше»",
+    "Мануэль Локателли рассказал, почему отверг выгодные предложения «Челси» и «Арсенала»",
+    "«Эвертон» может совершить крупный зимний трансфер из Бундеслиги",
+    "«Арсенал» достиг соглашения с Антонио Нусой, но «РБ Лейпциг» отказывается продавать футболиста",
+    "Ник Вольтемаде рассказал о жизни в Италии на фоне неопределённости с будущим в «Ньюкасле»",
+    "13 голов за 19 матчей: Тьерно Барри помог «Эвертону» прервать 10-летнее ожидание",
+    "10 дуэлей вместо командного футбола: Тактическая революция, которая меняет АПЛ",
+    "«Фулхэм» сделал запрос по бывшему вратарю «Челси», который ранее отказал «Сандерленду»",
+    "Восемь очков отставания не приговор: Лукас Лейва верит в чемпионские шансы «Ливерпуля»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1316,6 +1365,10 @@
       {
         "short": "Merino Artetaning mahorat darslari haqida",
         "link": "https://t.me/premliga_uz/995"
+      },
+      {
+        "short": "Lokatelli nima sababdan APLga o‘tmaganini aytdi",
+        "link": "https://t.me/premliga_uz/996"
       }
     ]
   },
