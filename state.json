@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      15329,
-      15330,
-      15331,
-      15332,
-      15333,
       15334,
       15335,
       15336,
@@ -300,12 +295,14 @@
       15634,
       15637,
       15638,
-      15632
+      15632,
+      15639,
+      15640,
+      15641,
+      15642,
+      15643
     ],
     "sportsru": [
-      1117461881,
-      1117461945,
-      1117461962,
       1117461970,
       1117461974,
       1117461990,
@@ -602,7 +599,10 @@
       1117475314,
       1117475342,
       1117475501,
-      1117475757
+      1117475757,
+      1117476208,
+      1117476317,
+      1117476379
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚠️ «Liverpul»ning besh futbolchisi Liga kubogi yarimfinalini o‘tkazib yuborish xavfi ostida",
-    "🚑 «Sanderlend» Liga kubogining eng muhim o‘yini oldidan yetakchilaridan mahrum bo‘ldi",
-    "📉 Millionlar sarflandi, biroq zaxira zaif: «Liverpul» Andoni Iraolani qanday qilib tuzoqqa tushirdi",
-    "⏳ Tarixga bitta o‘yin qoldi: «Bornmut» «Enfild»da o‘ziga xos natijaga erishishi mumkin",
-    "🗣 «Bu mening orzuim»: Argentina klubi prezidenti Emiliano Martinesni «Chelsi»dan qaytarmoqchi",
-    "📝 «Arsenal» va Timber shartnomani 2031 yilgacha uzaytirdi",
     "⚡️ Yana 12 nafar ayol «Vest Xem» ham egasi Sallivanni jinsiy zo‘ravonlikda aybladi. Biznesmen ularning bayonotlarini «butunlay yolg‘on» deb atadi",
     "🗣 Runi «MYu» haqida: «Bu o‘yinchilarda shunday hokimiyat borligi hayratlanarli — ular klub uchun hech narsa qilishmagan va uni hurmat qilishmaydi. Ko‘plari faqat o‘zini o‘ylaydi. Buni tomosha qilish jonimga tegdi»",
     "🤝 «Chelsi» «Real» va «PSJ»ni ortda qoldirish uchun «Strasbur» bilan aloqalaridan foydalanishi mumkin",
@@ -897,19 +891,58 @@
     "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
     "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
     "🏆 «Monako», «Frayburg», «Atalanta», «Brayton» Konferensiyalar ligasi 1/8 finaliga chiqdi, «Srvena Zvezda», «Ayaks» va «Xetafe» pley-offda o‘ynaydi. «Kayrat» musobaqadan chiqib ketdi",
-    "🏆 «Man Siti» Liga kubogi yarimfinalida «Everton» bilan, «Liverpul» esa «Kristal Pelas» bilan o‘ynaydi"
+    "🏆 «Man Siti» Liga kubogi yarimfinalida «Everton» bilan, «Liverpul» esa «Kristal Pelas» bilan o‘ynaydi",
+    "🔄 Transferlar dayjesti: Xoland «Barselona»ga qiziqmoqda, «Chelsi» Nusa uchun kurashadi, Lempard esa Mauntni xohlamoqda",
+    "🟢 Xulian Alvares «Chelsi»ga ehtimoliy transferga «yashil chiroq» yoqdi",
+    "⚔️ «Manchester Siti» – «Xall»: tarkibiy yangiliklar, asosiy intrigalar, o‘yin prognozi va onlayn translyatsiya",
+    "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
+    "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
+    "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»"
   ],
-  "queue": [],
-  "gemini_next": 1797584631.6471567,
+  "queue": [
+    {
+      "title": "🟢 Xulian Alvares «Chelsi»ga ehtimoliy transferga «yashil chiroq» yoqdi",
+      "short": "Alvares «Chelsi»ga transferga rozi bo‘ldi",
+      "body": "«Atletiko Madrid» hujumchisi Xulian Alvares 2027 yilda «Chelsi»ga o‘tish variantini ko‘rib chiqishga tayyor. Argentinalik forvardning vakillari London klubini futbolchi taklifni tinglashga tayyor ekanidan xabardor qildi.\n\nO‘tgan yozda 26 yoshli forvard «Barselona»ga o‘tmoqchi bo‘lgan, biroq «matraschilar» uni prinsipial raqibiga sotishni istamagan, Alvaresning o‘zi esa «Arsenal»ga o‘tishni rad etgan. U 2024 yilda Xolandning soyasida qolmaslik uchun «Man Siti»dan «Atletiko»ga 82 million funtgacha yetadigan mablag‘ evaziga ko‘chib o‘tgan edi.",
+      "image": "https://britball.net/_nw/156/54099687.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/khulian_alvares_dal_zeljonyj_svet_vozmozhnomu_transferu_v_chelsi/2026-12-18-15640"
+    },
+    {
+      "title": "⚔️ «Manchester Siti» – «Xall»: tarkibiy yangiliklar, asosiy intrigalar, o‘yin prognozi va onlayn translyatsiya",
+      "short": "«Man Siti» – «Xall» o‘yini oldidan",
+      "body": "Shanba kuni «Manchester Siti» APL doirasida turnir jadvalida 6-o‘rinda borayotgan «Xall Siti»ni qabul qiladi. Uchrashuv Toshkent vaqti bilan 20:00 da boshlanadi.\n\n«Shaharliklar» safida tovon jarohati sabab faqat Mateo Kovachich maydonga tusha olmaydi. Mehmonlar esa jiddiy muammolarga duch kelgan: to‘purar Oli Makberni, Rayan Jaylz, Mett Targett, Xidemasa Morita, Elliot Straud, Tim Irogbunam va Eliot Matazo jamoaga yordam bera olmaydi.\n\nMezbonlar tarkibida Liga kubogida gol urib, 3 ta assist qayd etgan Rayan Sherkining asosiy tarkibga qaytishi kutilmoqda.",
+      "image": "https://britball.net/_nw/156/71536072.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_siti_khall_kadrovye_novosti_glavnye_intrigi_prognoz_na_match_i_onlajn_transljacija/2026-12-18-15642"
+    },
+    {
+      "title": "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
+      "short": "«Milan» Estupinyanning o‘rniga o‘yinchi qidirmoqda",
+      "body": "«Milan» yanvar oyida yangi chap qanot himoyachisini o‘z safiga qo‘shib olmoqchi. «Rossoneri» Pervis Estupinyan bilan xayrlashishni rejalashtirgan va uning o‘rniga asosiy nomzod sifatida «Renn» vakili Maxamadu Nagidani ko‘rib chiqmoqda.\n\nFransiya klubi 21 yoshli kamerunlik futbolchi uchun 20 mln yevrodan sal kamroq so‘ramoqda, «Milan» esa 10 mln yevro taklif qilishga tayyor.\n\nShuningdek, «Milan»ning short-listiga boshqa chap qanot himoyachilari — Destini Udoji («Tottenxem») va Rayan Ait-Nuri («Manchester Siti») ham kiritilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/620/8/share/21aa06_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476208-milan-rasstanetsya-s-estupinyanom-zimoj-i-rassmatrivaet-zashhitnika-re.html"
+    },
+    {
+      "title": "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
+      "short": "Udojiga qurol bilan tahdid qilganlar ayblandi",
+      "body": "«Tottenxem» himoyachisi Destini Udojiga tahdid qilgan ikki erkakka rasman ayblov e'lon qilindi. 2025 yil sentyabrida London ko‘chasida noma'lum APL futbolchisiga o‘qotar qurol bilan tahdid qilingani va politsiya agentni hibsga olgani ma'lum bo‘lgandi. O‘sha futbolchi Udoji bo‘lib chiqdi.\n\n«Milluoll» yoshlar jamoasining sobiq a'zosi, 33 yoshli agent Tobi Alabiga tovlamachilik va qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi. 42 yoshli Filipp D’Souza esa tovlamachilikda ayblanmoqda.\n\nHar ikki ayblanuvchi 12 yanvar kuni Uillesden magistratura sudi oldida javob beradi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/631/7/share/3da22f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476317-ugrozhavshim-udodzhi-oruzhiem-agentu-i-eshhe-odnomu-muzhchine-predyavl.html"
+    },
+    {
+      "title": "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»",
+      "short": "Merino Artetaning mahorat darslari haqida",
+      "body": "«Arsenal» yarimhimoyachisi Mikel Merino jamoa bosh murabbiyi Mikel Arteta bilan birga ishlash jarayoni haqida fikr bildirdi.\n\n«Mikel bilan aqlbovar qilmas darajada ishlayapmiz: hamma narsa millimetrigacha hisoblangan, hech bir o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U o‘tmishda yarimhimoyachi bo‘lgan va o‘yinni butunicha ko‘ra oladi — biz futbolni xudbinlik deb qabul qilmaymiz.\n\nUning har bir ko‘rsatmasi — haqiqiy mahorat darsi, omadim kelgan: u tufayli har kuni o‘yinchi sifatida yaxshilanib boryapman», — dedi Merino.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/637/9/share/eed948_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117476379-merino-ob-artete-kazhdaya-ego-ustanovka-nastoyashhij-master-klass-ni-o.html"
+    }
+  ],
+  "gemini_next": 1797587260.3705928,
   "recent_originals": [
-    "80% владения мячом и ни одного гола: «Тоттенхэм» угодил в тактическую ловушку «Халл Сити»",
-    "10 голов в 17 лет: «Челси» заинтересовался одним из главных талантов боснийского футбола",
-    "Похвала с подвохом: почему слова Троя Дини об игроке «Ньюкасла» вызвали недовольство фанатов",
-    "АПЛ перевернулась с ног на голову: Три статистические аномалии нынешнего сезона",
-    "Оригинал или жалкая пародия? Дидье Дрогба отреагировал на празднование Коула Палмера и Моргана Роджерса",
-    "85,7% побед без него и 0% с ним: удивительный парадокс Алекса Скотта",
-    "Эвра о нынешнем составе «МЮ»: «Им бы не позволили бы даже чистить наши бутсы. Ни одному из них»",
-    "Руни об «МЮ»: «Магуайр и Шоу – хорошие парни, но они уже недостаточно хороши, их форма не вернется. Их, Бруну и Рэшфорда не должно быть в составе в данный момент»",
     "Эвра о словах Рэтклиффа про мигрантов: «Я не знаю его достаточно хорошо, чтобы назвать его расистом – то же самое я сказал про Суареса. Но они произнесли расистские слова»",
     "«Наказание должно быть суровым»: Дэнни Миллс высказался о деле «Манчестер Сити»",
     "Уэйн Руни раскритиковал лидеров «Манчестер Юнайтед»: Фернандеш, Рэшфорд, Шоу и Магуайр должны уйти",
@@ -1051,7 +1084,15 @@
     "Тренер женского «МЮ» Олид о походе на матч мужской команды в 2014-м: «Я видела игроков вблизи и вела себя как самая ярая фанатка. А теперь посмотрите, где я»",
     "Кунья о матче с «Арсеналом»: «МЮ» уверен, что может обыграть их, это нам вполне по силам. Возможно, именно эта игра станет поворотным моментом сезона»",
     "«Монако», «Фрайбург», «Аталанта», «Брайтон» вышли в 1/8 финала Лиги конференций, «Црвена Звезда», «Аякс» и «Хетафе» сыграют в стыках. «Кайрат» вылетел",
-    "«Ман Сити» сыграет с «Эвертоном» в полуфинале Кубка лиги, «Ливерпуль» – с «Кристал Пэлас»"
+    "«Ман Сити» сыграет с «Эвертоном» в полуфинале Кубка лиги, «Ливерпуль» – с «Кристал Пэлас»",
+    "Трансферный дайджест: Холанд заинтересован в «Барселоне», «Челси» поборется за Нусу, а Лэмпард хочет Маунта",
+    "Хулиан Альварес дал зелёный свет возможному трансферу в «Челси»",
+    "Состоялась жеребьёвка полуфинала Кубка английской лиги",
+    "«Манчестер Сити» – «Халл»: кадровые новости, главные интриги, прогноз на матч и онлайн трансляция",
+    "«Челси» потерял Эмануэля Эмегу на несколько недель, Жоао Педро вернулся к тренировкам",
+    "«Милан» расстанется с Эступиньяном зимой и рассматривает защитника «Ренна» Нагида. В шорт-листе также Удоджи и Аит-Нури",
+    "Угрожавшим Удоджи оружием агенту и еще одному мужчине предъявлены обвинения в шантаже и хранении муляжа огнестрела с целью запугивания",
+    "Мерино об Артете: «Каждая его установка – настоящий мастер-класс, ни один игровой момент не оставлен на волю случая. Благодаря ему я становлюсь все лучше»"
   ],
   "daily": {
     "2026-12-17": [
@@ -1292,9 +1333,12 @@
       {
         "short": "Liga kubogi yarimfinal juftliklari ma'lum bo'ldi",
         "link": "https://t.me/premliga_uz/988"
+      },
+      {
+        "short": "Transferlar dayjesti: Xoland, Nusa va Maunt",
+        "link": "https://t.me/premliga_uz/990"
       }
     ]
   },
-  "digest_sent": "2026-12-17",
-  "last_error": "2026-12-18 08:53 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-17"
 }
