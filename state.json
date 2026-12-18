@@ -899,16 +899,7 @@
     "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bu qutulib qolishning yagona yo‘li emas. «Tottenxem»da 1,5 yil bir funt ham sarflamay YECHL finaliga chiqqanmiz. Qaror qabul qilishda ishtirok etaman»",
     "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi"
   ],
-  "queue": [
-    {
-      "title": "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi",
-      "short": "Reshford tungi klubda ko‘rindi",
-      "body": "«Manchester Yunayted» hujumchisi Markus Reshford APL doirasida «Kristal Pelas»ga qarshi o‘yindagi mag‘lubiyatdan (1:2) keyin tungi klubda payqaldi. Uchrashuvda u zaxiradan maydonga tushib, Brayan Mbemoga assist bergan edi.\n\nBosh murabbiy Maurisio Pochettino futbolchi bilan ushbu vaziyat yuzasidan shaxsan suhbatlashganini va uning harakatlarida klub qoidalari buzilishi holati yo‘qligini bildirdi.\n\n«Seshanba kuni xonamga birinchi bo‘lib Markus kirdi, uni o‘zim chaqirdim. Bu yaxshi, samimiy suhbat bo‘ldi. Muhimi — yakkama-yakka gaplashish. U biz birga belgilagan qoidalarga amal qilishi va intizomni saqlashi shart», — dedi Pochettino.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/697/6/share/aeaa65_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117476976-reshforda-zametili-v-nochnom-klube-posle-porazheniya-ot-kristal-pelas-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797604361.5758195,
   "recent_originals": [
     "У Шерки 1+3 за 51 минуту в матче с «Брэдфордом» в Кубке лиги",
@@ -1397,6 +1388,10 @@
       {
         "short": "Pochettino qishki transferlar haqida gapirdi",
         "link": "https://t.me/premliga_uz/1013"
+      },
+      {
+        "short": "Reshford tungi klubda ko‘rindi",
+        "link": "https://t.me/premliga_uz/1014"
       }
     ]
   },
