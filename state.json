@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
-      "short": "«Milan» Estupinyanning o‘rniga o‘yinchi qidirmoqda",
-      "body": "«Milan» yanvar oyida yangi chap qanot himoyachisini o‘z safiga qo‘shib olmoqchi. «Rossoneri» Pervis Estupinyan bilan xayrlashishni rejalashtirgan va uning o‘rniga asosiy nomzod sifatida «Renn» vakili Maxamadu Nagidani ko‘rib chiqmoqda.\n\nFransiya klubi 21 yoshli kamerunlik futbolchi uchun 20 mln yevrodan sal kamroq so‘ramoqda, «Milan» esa 10 mln yevro taklif qilishga tayyor.\n\nShuningdek, «Milan»ning short-listiga boshqa chap qanot himoyachilari — Destini Udoji («Tottenxem») va Rayan Ait-Nuri («Manchester Siti») ham kiritilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/620/8/share/21aa06_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117476208-milan-rasstanetsya-s-estupinyanom-zimoj-i-rassmatrivaet-zashhitnika-re.html"
-    },
-    {
       "title": "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
       "short": "Udojiga qurol bilan tahdid qilganlar ayblandi",
       "body": "«Tottenxem» himoyachisi Destini Udojiga tahdid qilgan ikki erkakka rasman ayblov e'lon qilindi. 2025 yil sentyabrida London ko‘chasida noma'lum APL futbolchisiga o‘qotar qurol bilan tahdid qilingani va politsiya agentni hibsga olgani ma'lum bo‘lgandi. O‘sha futbolchi Udoji bo‘lib chiqdi.\n\n«Milluoll» yoshlar jamoasining sobiq a'zosi, 33 yoshli agent Tobi Alabiga tovlamachilik va qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi. 42 yoshli Filipp D’Souza esa tovlamachilikda ayblanmoqda.\n\nHar ikki ayblanuvchi 12 yanvar kuni Uillesden magistratura sudi oldida javob beradi.",
@@ -1329,6 +1321,10 @@
       {
         "short": "«Man Siti» – «Xall» o‘yini oldidan",
         "link": "https://t.me/premliga_uz/992"
+      },
+      {
+        "short": "«Milan» Estupinyanning o‘rniga o‘yinchi qidirmoqda",
+        "link": "https://t.me/premliga_uz/993"
       }
     ]
   },
