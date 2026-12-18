@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «PSJ»ga Rayan Sherkini «Manchester Siti»dan transfer qilishni ko‘rib chiqish tavsiya etildi",
-      "short": "PSJga Sherkini sotib olish tavsiya qilindi",
-      "body": "Fransiyalik ekspert Adem Juadi After Foot efirida «PSJ» Rayan Sherkini «Manchester Siti»dan sotib olish imkoniyatini ko‘rib chiqishi kerakligini aytdi. Mutaxassisning fikricha, hujumkor yarimhimoyachi parijliklar hujumiga kreativlik va yangicha variantlar qo‘sha oladi.\n\n«U boshqa turdagi o‘yinchi va jamoaga yangilik olib kira oladi. Mareska bilan muammolari bor. Sherki o‘ng qanotda o‘ynay oladi, u uzoq muddatli ajoyib variantga aylanib, jamoaga kreativlik baxsh etishi mumkin», — dedi ekspert.\n\nFransiyalik futbolchining maydonni ko‘ra olishi va vaziyatlar yaratish mahorati Luis Enrike tizimiga juda mos kelishi aytilmoqda.",
-      "image": "https://britball.net/_nw/156/63698342.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pszh_prizvali_rassmotret_transfer_rajana_sherki_iz_manchester_siti/2026-12-18-15671"
-    },
-    {
       "title": "⚖️ Muxlislar noroziligi fonida futbol regulyatori «Manchester Yunayted» atrofidagi vaziyatga aralashdi",
       "short": "Regulyator MYudagi vaziyatga aralashdi",
       "body": "Angliya mustaqil futbol regulyatori (IFR) muxlislar noroziligi oqibatida APL uchrashuvi 95 daqiqaga kechiktirilgach, «Manchester Yunayted» va fan-klublar bilan muzokaralar olib bormoqda, deb xabar beradi Bloomberg.\n\nDekabr oyida muxlislar bazada jamoa avtobusini to‘sib qo‘yib, xalqaro teletranslyatsiyalar jadvalini ham buzishgandi. Muxlislarning asosiy noroziligi chiptalarning bekor qilinishi, stadiondagi o‘rindiqlar tartibi va yangi arena rejalari bilan bog‘liq.\n\nTurnir jadvalida 19-o‘rinda borayotgan «MYu» Chempionshipga tushib ketsa, yillik 678 mln funtlik daromadining yarmidan mahrum bo‘lishi xavfi mavjud.",
@@ -1449,6 +1441,10 @@
       {
         "short": "Keza Italiyaga qaytish haqida o‘ylamoqda",
         "link": "https://t.me/premliga_uz/1020"
+      },
+      {
+        "short": "PSJga Sherkini sotib olish tavsiya qilindi",
+        "link": "https://t.me/premliga_uz/1021"
       }
     ]
   },
