@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
-      "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Bukayo Sakaning holati haqida yangi ma'lumotlarni ochiqladi. Vingyer tez orada maydonga tushmasa-da, mashg‘ulotlarga qaytish arafasida.\n\n«U tez orada mashg‘ulotlarga qaytadi. Qachon maydonga tushishi yoki qaydnomaga kirishini hozircha bilmayman, biroq yaqin orada jamoa bilan shug‘ullana boshlaydi deb o‘ylayman», — dedi Arteta.\n\n25 yoshli futbolchi sentyabr oyida «Bavariya»ga qarshi bahsda (2:2) jarohat olganidan beri o‘ynamayapti. Klub Sakaning yil oxirigacha safga qaytishidan umidvor, ammo tiklanish cho‘zilsa, uning qaytishi 2027 yil boshiga to‘g‘ri kelishi mumkin.",
-      "image": "https://britball.net/_nw/156/32398527.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mikel_arteta_soobshhil_o_skorom_vozvrashhenii_bukajo_saka_k_trenirovkam/2026-12-18-15673"
-    },
-    {
       "title": "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
       "short": "Arteta MYuning quyi ligaga tushmasligiga ishonadi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 16-turi doirasida 20 dekabr kuni «Manchester Yunayted»ga qarshi bo‘ladigan uchrashuv oldidan o‘z fikrlari bilan o‘rtoqlashdi. Ayni paytda «to‘pchilar» 1-o‘rinda, mankunianliklar esa 19-pog‘onada bormoqda.\n\n«So‘nggi o‘yinlariga qarasak, ular hozirgi holatidan ancha ko‘prog‘iga loyiq edi. Hal qiluvchi pallalarda ularga ochiqchasiga omad yetishmadi. Klubga, jamoaga va o‘zim yaxshi taniydigan bosh murabbiy Maurisio Pochettinoga hurmatim cheksiz», — dedi u.\n\n«MYu» ligadan tushib ketadimi?» degan savolga Arteta qat'iy qilib: «Yo‘q», — deya javob qaytardi.",
@@ -1441,6 +1433,10 @@
       {
         "short": "Regulyator MYudagi vaziyatga aralashdi",
         "link": "https://t.me/premliga_uz/1022"
+      },
+      {
+        "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1023"
       }
     ]
   },
