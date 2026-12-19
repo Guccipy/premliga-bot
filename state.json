@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
-      "short": "APLning to‘rt klubi Uotkinsga qiziqmoqda",
-      "body": "«Manchester Yunayted», «Arsenal», «Tottenxem» va «Everton» yanvarda «Al-Hilol» hujumchisi Olli Uotkinsni xarid qilish imkoniyatini muhokama qilmoqda, deb xabar beradi Daily Mail.\n\n30 yoshli ingliz futbolchisi avgustda «Aston Villa»dan 51 million funtga ko‘chib o‘tgan bo‘lsa-da, barchasi ko‘ngildagidek kechmayapti. Yaqinda uning rafiqasi Saudiya Arabistoniga qilingan raketa zarbalari sabab ikki farzandi bilan Angliyaga qaytganini bildirdi. Shuningdek, payshanba kuni u jamoadoshi Krisensio Sammervill bilan nizolashib qolgan.\n\n«Al-Hilol» 17 o‘yinda 15 gol urgan to‘purarini saqlab qolmoqchi.",
-      "image": "https://britball.net/_nw/157/71443445.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chetyre_kluba_premer_ligi_rassmatrivajut_vozvrashhenie_olli_uotkinsa_v_angliju/2026-12-19-15706"
-    },
-    {
       "title": "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
       "short": "MYu muxlislari Chempionshipga tushishni istamoqda",
       "body": "«Manchester Yunayted»ning «Kristal Pelas»dan uchralgan mag‘lubiyatidan (1:2) so‘ng, ayrim muxlislar APLdan Chempionshipga tushib ketishni orzu qila boshladi. Ular buni Gleyzerlar sulolasidan qutulishning birdan-bir yo‘li deb bilmoqda.\n\nBBC Radio 5 Live dasturida qatnashgan muxlislardan biri: «Agar quyi ligaga tushish Gleyzerlarning ketishini kafolatlasa, mayli shunday bo‘lsin. Boshqa chora ko‘rmayapman», deya fikr bildirdi. Yana boshqa bir muxlis Maurisio Pochettino yanvarda yangi futbolchilar olmasa, jamoa aniq tushib ketishini ta'kidladi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Birlashgan futbol muxlislari nimalarga qodir",
         "link": "https://t.me/premliga_uz/1054"
+      },
+      {
+        "short": "APLning to‘rt klubi Uotkinsga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1055"
       }
     ]
   },
