@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
-      "short": "Endryus Mbappening «Brentford»ga o‘tishi haqida hazillashdi",
-      "body": "«Brentford» bosh murabbiyi Kit Endryus «Xall» ustozi Sergey Yakirovichning Fabio Karvalyo transferiga qiziqishi haqidagi savolga javob berayotib, «Real» hujumchisi Kilian Mbappe haqida hazil qildi.\n\n«Agar kimdir uchun qiziq bo‘lsa, xo‘jayinimizning sevimli futbolchisi — Mbappe. Ehtimol, uning transferi bo‘yicha ham kelishuvga erishsa bo‘lardi», — dedi Endryus.\n\nAyni paytda klublar o‘rtasidagi transfer mish-mishlari va murabbiylarning o‘zaro fikr almashishlari futbol jamoatchiligida qiziqish uyg‘otmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/934/1/share/4a85ae_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479341-trener-brentforda-endryus-mbappe-lyubimyj-igrok-nashego-vladelcza-vozm.html"
-    },
-    {
       "title": "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi",
       "short": "Xoland «Xall»ga gol urib seriyasini davom ettirdi",
       "body": "«Manchester Siti» hujumchisi Erling Xoland klub va terma jamoa miqyosida joriy mavsumdagi 28-o‘yinida 26-golini urdi. U APLning 16-turidan o‘rin olgan «Xall»ga qarshi bahsda hisobni ochdi.\n\nNorvegiyalik forvard Angliya chempionatida ketma-ket 5 ta o‘yinda raqiblar darvozasini ishg‘ol qilmoqda. Bungacha u «Chelsi», «Brentford», «Lids» va «Arsenal» jamoalariga gol urgan edi.\n\nUshbu mavsumda Xoland APLda 16 ta uchrashuv o‘tkazib, o‘z hisobiga 14 ta gol yozdirib qo‘ydi.",
@@ -1445,6 +1437,10 @@
       {
         "short": "Pennant «Arsenal»ni Malen transferidan ogohlantirdi",
         "link": "https://t.me/premliga_uz/1077"
+      },
+      {
+        "short": "Endryus Mbappening «Brentford»ga o‘tishi haqida…",
+        "link": "https://t.me/premliga_uz/1078"
       }
     ]
   },
