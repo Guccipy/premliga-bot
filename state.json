@@ -1,18 +1,6 @@
 {
   "seen": {
     "britball": [
-      15365,
-      15375,
-      15366,
-      15383,
-      15384,
-      15390,
-      15385,
-      15386,
-      15387,
-      15388,
-      15389,
-      15391,
       15392,
       15393,
       15394,
@@ -300,11 +288,21 @@
       15681,
       15682,
       15683,
-      15684
+      15684,
+      15688,
+      15691,
+      15694,
+      15695,
+      15696,
+      15697,
+      15698,
+      15699,
+      15700,
+      15701,
+      15702,
+      15703
     ],
     "sportsru": [
-      1117462506,
-      1117462510,
       1117462513,
       1117462530,
       1117462555,
@@ -602,7 +600,9 @@
       1117478309,
       1117478496,
       1117478563,
-      1117478580
+      1117478580,
+      1117478719,
+      1117478730
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔒 «Manchester Yunayted» katta pul taklif qilinsa ham Brunu Fernandeshni sotishdan bosh tortadi",
-    "⚠️ Gari O’Nil «Brayton» bilan o‘yindan so‘ng «Ipsvich»dan iste'foga chiqarilishi mumkin",
-    "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
-    "🗣 Mak Allisterning otasi «Liverpul» bilan yangi shartnoma bo‘yicha muzokaralar haqida gapirdi",
-    "👔 «Nyukasl» Tom Boylni rahbarlik lavozimiga tayinlashga tayyorlanmoqda",
-    "🗣 Alonso «Aston Villa»ga qarshi o‘yin oldidan: «Joao Pedro 3 marta mashg‘ulot o‘tkazdi, optimistik kayfiyatdaman. Kaysedo tayyor, Emega esa bir necha haftaga safdan chiqdi»",
-    "🎯 «Manchester Yunayted» Archi Braunning transferini 23 mln yevroga tayyorlamoqda",
     "🗣 Xabi Alonso «Chelsi» standart vaziyatlarda nega o‘sishga erishganini tushuntirdi",
     "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
     "🎯 «Chelsi» Antonio Nusa transferi bo‘yicha rasmiy so‘rov yubordi",
@@ -897,19 +890,67 @@
     "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
     "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»",
     "🗣 «Safonov — dunyoning eng yaxshi darvozabonlaridan biri, u Martines, Donnarumma va Simondan yaxshiroq. U ko‘proq ishonch bag‘ishlaydi va jamoa natijalariga ko‘proq ta'sir qiladi». Sobiq velopoygachi Pino Matvey haqida",
-    "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»"
+    "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»",
+    "🗣 Roberto De Dzerbi Mixail Mudrikning ijarasi muddatidan oldin bekor qilinishini istisno etmadi",
+    "⚖️ Jon Bruksning «Chelsi»ga qarshi o‘yinga tayinlanishi «Aston Villa» muxlislarini quvontirishi mumkin",
+    "👀 «Chelsi» Deklan Raysga qiyoslanayotgan futbolchini kuzatmoqda",
+    "🎯 «Fenerbaxche» «Arsenal» futbolchisini ijaraga olish harakatlarini faollashtirdi",
+    "❌ «Bayer» «Everton»ning Kristian Kofane bo‘yicha 60 mln yevrolik taklifini rad etdi",
+    "💰 «Manchester Yunayted» Doniell Malenning transfer narxini bilib oldi",
+    "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi"
   ],
-  "queue": [],
-  "gemini_next": 1797676047.7625878,
+  "queue": [
+    {
+      "title": "⚖️ Jon Bruksning «Chelsi»ga qarshi o‘yinga tayinlanishi «Aston Villa» muxlislarini quvontirishi mumkin",
+      "short": "Jon Bruks «Chelsi» — «Aston Villa» hakamiga aylandi",
+      "body": "Jon Bruks «Chelsi» va «Aston Villa» o‘rtasidagi dushanba kungi Premyer-liga o‘yiniga bosh hakam etib tayinlandi. Bu tayinlov birmingemliklar muxlislari uchun ijobiy yangilik bo‘lishi mumkin.\n\nBruks boshqargan 9 ta APL uchrashuvida «Aston Villa» 7 marta g‘alaba qozonib, 1 durang va 1 mag‘lubiyat qayd etgan. U joriy mavsumda «Chelsi»ning faqat bitta («Fulxem» ustidan 3:2 hisobidagi g‘alaba) o‘yinini boshqardi.\n\nUnai Emeri jamoasi APLda 11 o‘yindan iborat mag‘lubiyatsiz seriya bilan bormoqda. Turnir jadvalida «Chelsi» 23 ochko bilan 8-o‘rinda, «Villa» esa 22 ochko bilan 9-pog‘onada bormoqda.",
+      "image": "https://britball.net/_nw/156/53630255.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/naznachenie_dzhona_bruksa_na_match_s_chelsi_mozhet_obradovat_bolelshhikov_aston_villy/2026-12-19-15699"
+    },
+    {
+      "title": "👀 «Chelsi» Deklan Raysga qiyoslanayotgan futbolchini kuzatmoqda",
+      "short": "«Chelsi» Armstrongni kuzatmoqda",
+      "body": "«Chelsi» «Everton» yarimhimoyachisi Harrison Armstrongga qiziqish bildirmoqda, ammo yanvarda futbolchi bo‘yicha taklif bilan chiqishi dargumon.\n\nLondonliklar Devid Moyes qo‘l ostidagi o‘yinlari bilan taassurot qoldirayotgan yosh angliyalikni diqqat bilan kuzatmoqda. Armstrong hatto Deklan Raysga qiyoslanmoqda.\n\n«Chelsi» yirik transferlarni yozgacha kechiktirishni ma'qul ko‘rmoqda, ammo boshqa da'vogarlarning faolligi ularni yanvar oyidayoq harakat qilishga majbur qilishi mumkin.",
+      "image": "https://britball.net/_nw/157/75520542.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_sledit_za_igrokom_kotorogo_sravnivajut_s_deklanom_rajsom/2026-12-19-15700"
+    },
+    {
+      "title": "🎯 «Fenerbaxche» «Arsenal» futbolchisini ijaraga olish harakatlarini faollashtirdi",
+      "short": "«Fenerbaxche» Moskerani ijaraga olmoqchi",
+      "body": "«Fenerbaxche» yanvar oyida «Arsenal» markaziy himoyachisi Kristian Moskerani ijaraga olish bo‘yicha harakatlarini kuchaytirdi.\n\n22 yoshli ispaniyalik himoyachi joriy mavsumda o‘yin amaliyoti yetishmasligidan aziyat chekmoqda. Mosquera avgust oyidan buyon Premyer-ligada maydonga tushmadi va «kanonirlar»ning so‘nggi uchta chempionat bahsi qaydnomasiga ham kiritilmadi.\n\nHimoyachiga «Inter» va «Benfika» ham qiziqmoqda, biroq hozirda turk klubi uni taklif qilish ustida eng faol ishlamoqda.",
+      "image": "https://britball.net/_nw/157/34564341.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fenerbakhche_aktiviziroval_popytki_arendovat_igroka_arsenala/2026-12-19-15701"
+    },
+    {
+      "title": "❌ «Bayer» «Everton»ning Kristian Kofane bo‘yicha 60 mln yevrolik taklifini rad etdi",
+      "short": "«Bayer» «Everton»ning 60 mlnlik taklifini rad etdi",
+      "body": "Leverkuzenning «Bayer» klubi «Everton»ning hujumchi Kristian Kofane bo‘yicha umumiy qiymati 60 million yevrolik taklifini rad etdi.\n\nMersisaydliklar hujum chizig‘ini kuchaytirish uchun kamerunlik forvard evaziga 40 million yevro to‘lashga va yana 20 million yevroni bonus sifatida taqdim etishga tayyor edi.\n\nKofanening o‘zi klubini o‘zgartirishdan manfaatdor, biroq «Bayer» rahbariyatiga bu shartlar ma'qul kelmadi. Nemis klubi forvard uchun 100 million yevro talab qilgandi. Kurashga «Arsenal» ham aralashishi mumkin.",
+      "image": "https://britball.net/_nw/157/50749192.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bajer_otklonil_predlozhenie_ehvertona_v_razmere_60_mln_evro_za_kristiana_kofane/2026-12-19-15702"
+    },
+    {
+      "title": "💰 «Manchester Yunayted» Doniell Malenning transfer narxini bilib oldi",
+      "short": "«MYu» Malenning transfer narxini bildi",
+      "body": "«Roma» «Manchester Yunayted» qiziqayotgan hujumchi Doniell Malen bo‘yicha 96 million yevro atrofidagi takliflarni ko‘rib chiqishga tayyor.\n\nNiderlandiyalik futbolchi Italiyadagi faoliyati tufayli Yevropaning eng xaridorgir forvardlaridan biriga aylandi. Rim klubi u bilan xayrlashishni istamayapti, ammo UEFA moliyaviy talablariga rioya qilish zarurati uni sotishga majbur qilishi mumkin.\n\n«MYu» yoki boshqa da'vogarlarning Malen uchun 90 million yevrodan ko‘p to‘lashi dargumon, biroq mablag‘ jalb qilish zarurati «Roma»ni talablarini qayta ko‘rib chiqishga majbur qilishi mumkin.",
+      "image": "https://britball.net/_nw/157/24322500.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_uznal_stoimost_transfera_doniella_malena/2026-12-19-15703"
+    },
+    {
+      "title": "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi",
+      "short": "«MYu» Gabriel uchun «Real»dan 1 mln funtdan ko‘p oladi",
+      "body": "«Manchester Yunayted» 16 yoshli hujumkor yarimhimoyachi Jyey-Jyey Gabrielning «Real»ga o‘tishi uchun yirik tovon puli oladi. Klublar kelishuv shartlarini yakunlashga yaqin.\n\nFIFA qoidalariga ko‘ra, madridliklar futbolchi tarbiyasi uchun taxminan 300 ming funt to‘lashi kerak edi. Biroq «MYu» uning ketishidan norozi bo‘lgani bois, «Real» yaxshi munosabatlarni saqlash maqsadida yetti xonali to‘lovga rozi bo‘ldi. Shuningdek, mankunianliklar kelgusi sotuvdan foiz oladi.\n\nGabriel yanvarda «Real» safiga qo‘shiladi, U19 jamoasida ro‘yxatdan o‘tib, «Kastilya»da o‘ynaydi va asosiy tarkib bilan mashg‘ulot o‘tkazadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/873/0/share/bb67e8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117478730-myu-poluchit-ot-reala-bolee-milliona-funtov-za-16-letnego-dzhej-dzheya.html"
+    }
+  ],
+  "gemini_next": 1797678912.5366907,
   "recent_originals": [
-    "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»",
-    "«Челси» может воспользоваться связями со «Страсбуром», чтобы опередить «Реал» и ПСЖ",
-    "Андрей Канчельскис: «Вылет «МЮ» станет для меня личной трагедией. В клубе творится бардак, владельцам интересен только бизнес. Но верю, что Почеттино выправит положение»",
-    "Хупер должен был дать пенальти «Челси» в матче с «Ливерпулем» за фол ван Дейка на Уэлбеке, решила комиссия АПЛ",
-    "Флако Лопес не хочет играть в Восточной Европе. ЦСКА предложил за форварда «Палмейраса» 26+6 млн евро (RTI Esporte)",
-    "Руни об «МЮ»: «Стоило направить все силы на подписание Кейна, а они взяли Санчо. С Харри и Райсом клуб даже сэкономил бы деньги, получив большой доход»",
-    "«Ливерпуль» может сделать предложение по Камара из «Монако» зимой. Летом сорвался переход хавбека в «Челси»",
-    "Коди Гакпо объяснил, почему Кубок лиги может стать началом новой эпохи «Ливерпуля»",
     "АПЛ признала ошибку VAR: «Челси» должен был получить пенальти в матче с «Ливерпулем»",
     "Давид Райя назвал Лигу чемпионов главной целью «Арсенала»",
     "Златан Ибрагимович и Тайсон Фьюри могут приобрести английский «Моркамб»",
@@ -1051,7 +1092,15 @@
     "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
     "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
     "«Сафонов – один из лучших вратарей мира, он лучше Мартинеса, Доннаруммы и Симона. Он внушает больше уверенности и больше влияет на результаты команды». Экс-велогонщик Пино о Матвее",
-    "Аморим о работе в «Милане» после увольнения из «МЮ»: «Счастлив. После сложного периода в карьере чувствовать себя частью великого клуба – нечто особенное»"
+    "Аморим о работе в «Милане» после увольнения из «МЮ»: «Счастлив. После сложного периода в карьере чувствовать себя частью великого клуба – нечто особенное»",
+    "Роберто Де Дзерби допустил досрочное прекращение аренды Михаила Мудрика",
+    "Назначение Джона Брукса на матч с «Челси» может обрадовать болельщиков «Астон Виллы»",
+    "«Челси» следит за игроком, которого сравнивают с Декланом Райсом",
+    "«Фенербахче» активизировал попытки арендовать игрока «Арсенала»",
+    "«Байер» отклонил предложение «Эвертона» в размере 60 млн евро за Кристиана Кофане",
+    "«Манчестер Юнайтед» узнал стоимость трансфера Дониелла Малена",
+    "Де Дзерби не знает, останется ли Мудрик в «Тоттенхэме» до конца сезона: «Нам нужно разобраться с его травмой и физическим состоянием. Потом поговорим с ним и с «Челси»",
+    "«МЮ» получит от «Реала» более миллиона фунтов за 16-летнего Габриэла, хотя мадридцы обязаны выплатить лишь 300 тысяч. У манкунианцев также будет процент от перепродажи"
   ],
   "daily": {
     "2026-12-18": [
@@ -1300,6 +1349,10 @@
       {
         "short": "Amorim «Milan»dagi faoliyati haqida gapirdi",
         "link": "https://t.me/premliga_uz/1044"
+      },
+      {
+        "short": "De Dzerbi Mudrikning ijarasi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1045"
       }
     ]
   },
