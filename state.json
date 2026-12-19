@@ -899,16 +899,7 @@
     "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
     "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi"
   ],
-  "queue": [
-    {
-      "title": "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi",
-      "short": "Iraola «Liverpul» bilan 25 o‘yinda 14 ta g‘alaba qozondi",
-      "body": "«Liverpul» APL uchrashuvida «Tottenxem» ustidan 2:1 hisobida g‘alaba qozondi.\n\nUshbu muvaffaqiyat Andoni Iraola uchun «qizillar» bosh murabbiyi sifatidagi 25 uchrashuvda 14-g‘alaba bo‘ldi. Uning qo‘l ostida mersisaydliklar shuningdek 6 marta durang qayd etib, 5 bor mag‘lubiyat alamini totib ko‘rdi.\n\nIraola yozda Arne Slot o‘rniga jamoa boshqaruviga kelgandi. 16 turdan so‘ng «Liverpul» 29 ochko bilan jadvalda vaqtincha 3-o‘rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/983/7/share/80920d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479837-u-iraoly-14-pobed-za-25-matchej-v-liverpule.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797715367.5343776,
   "recent_originals": [
     "«Ньюкасл» готовит назначение Тома Бойла на руководящую должность",
@@ -1301,6 +1292,10 @@
       {
         "short": "«Tottenxem» APLda ketma-ket 4 o‘yinda g‘alaba qozonmadi",
         "link": "https://t.me/premliga_uz/1099"
+      },
+      {
+        "short": "Iraola «Liverpul» bilan 25 o‘yinda 14 ta g‘alaba…",
+        "link": "https://t.me/premliga_uz/1100"
       }
     ]
   },
