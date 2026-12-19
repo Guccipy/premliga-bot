@@ -303,8 +303,6 @@
       15684
     ],
     "sportsru": [
-      1117462422,
-      1117462481,
       1117462506,
       1117462510,
       1117462513,
@@ -602,7 +600,9 @@
       1117478262,
       1117478376,
       1117478309,
-      1117478496
+      1117478496,
+      1117478563,
+      1117478580
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💰 «Liverpul» Klublar o‘rtasidagi JChda qatnashmagan bo‘lsa ham, FIFAdan 670 ming funt oladi",
-    "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi",
     "🔒 «Manchester Yunayted» katta pul taklif qilinsa ham Brunu Fernandeshni sotishdan bosh tortadi",
     "⚠️ Gari O’Nil «Brayton» bilan o‘yindan so‘ng «Ipsvich»dan iste'foga chiqarilishi mumkin",
     "❌ «Manchester Yunayted» Kalvert-Lyuini 15 mln funtga sotib olish imkoniyatini qo‘ldan chiqardi",
@@ -897,13 +895,22 @@
     "🌟 «Aston Villa»ning sobiq yarimhimoyachisi Karles Xil MLS tarixiga kirishi mumkin",
     "🎯 Maurisio Pochettino «Manchester Yunayted»da Entoni Robinson bilan qayta birlashishi mumkin",
     "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
-    "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»"
+    "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»",
+    "🗣 «Safonov — dunyoning eng yaxshi darvozabonlaridan biri, u Martines, Donnarumma va Simondan yaxshiroq. U ko‘proq ishonch bag‘ishlaydi va jamoa natijalariga ko‘proq ta'sir qiladi». Sobiq velopoygachi Pino Matvey haqida",
+    "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»"
   ],
-  "queue": [],
-  "gemini_next": 1797671207.4993906,
+  "queue": [
+    {
+      "title": "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»",
+      "short": "Amorim «Milan»dagi faoliyati haqida gapirdi",
+      "body": "Ruben Amorim «Manchester Yunayted»dan iste'foga chiqarilganidan keyin «Milan»dagi faoliyati haqida gapirdi. Portugaliyalik mutaxassis iyun oyida «rossoneri» boshqaruviga kelgan edi. A Seriyaning so‘nggi 9 ta o‘yinida 7 ta g‘alaba qozongan jamoa turnir jadvalida peshqadam «Latsio»dan bitta zaxira o‘yini bilan 8 ochko ortda qolib, 3-o‘rinda bormoqda.\n\n«Bu o‘zgacha davr. Bu yerda juda baxtliman. Faoliyatimdagi murakkab palladan so‘ng bunday mehrni tuyish va buyuk klubning bir bo‘lagi ekanimni his etish men uchun chinakamiga alohida ahamiyatga ega. Biroq shanba kuni ham g‘alaba qozonishimiz kerak», — dedi Amorim.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/858/0/share/62a716_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117478580-amorim-o-rabote-v-milane-posle-uvolneniya-iz-myu-posle-slozhnogo-perio.html"
+    }
+  ],
+  "gemini_next": 1797676047.7625878,
   "recent_originals": [
-    "«Арсенал» и Тимбер продлили контракт до 2031 года",
-    "Еще 12 женщин обвинили совладельца «Вест Хэма» Салливана в сексуальном насилии. Бизнесмен назвал их заявления «полностью ложными»",
     "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»",
     "«Челси» может воспользоваться связями со «Страсбуром», чтобы опередить «Реал» и ПСЖ",
     "Андрей Канчельскис: «Вылет «МЮ» станет для меня личной трагедией. В клубе творится бардак, владельцам интересен только бизнес. Но верю, что Почеттино выправит положение»",
@@ -1051,7 +1058,9 @@
     "Микель Артета не верит в вылет «Манчестер Юнайтед» и предупреждает об опасности команды Почеттино",
     "Маурисио Почеттино может воссоединиться с Энтони Робинсоном в «Манчестер Юнайтед»",
     "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
-    "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»"
+    "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
+    "«Сафонов – один из лучших вратарей мира, он лучше Мартинеса, Доннаруммы и Симона. Он внушает больше уверенности и больше влияет на результаты команды». Экс-велогонщик Пино о Матвее",
+    "Аморим о работе в «Милане» после увольнения из «МЮ»: «Счастлив. После сложного периода в карьере чувствовать себя частью великого клуба – нечто особенное»"
   ],
   "daily": {
     "2026-12-18": [
@@ -1292,6 +1301,10 @@
       {
         "short": "Mareska «Siti» transferlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/1042"
+      },
+      {
+        "short": "Pino: Safonov Martines va Donnarummadan yaxshiroq",
+        "link": "https://t.me/premliga_uz/1043"
       }
     ]
   },
