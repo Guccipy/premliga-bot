@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏃‍♂️ Pochettino «Pelas»dan uchralgan mag‘lubiyatdan so‘ng «MYu»da kuniga ikki mahal mashg‘ulot joriy etdi: «Futbolchilarga og‘ir bo‘ldi, ammo bu jazo emas»",
-      "short": "Pochettino MYuda kuniga 2 mahal mashg'ulot o'tkazmoqda",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng jamoaga kuniga ikki mahallik mashg‘ulotlarni joriy etdi.\n\n«Bu og‘ir bo‘ldi, chunki futbolchilar bunday rejimga o‘rganmagan. Lekin bu jazo emas. Maktabdagidek yomon ish qilgani uchun jazolash professional futbolchilarga to‘g‘ri kelmaydi. Ular yosh bola emas. Agar xato qilishsa, ularni koiyish emas, to‘g‘ri tushuntirish kerak», — dedi Pochettino.\n\nYakshanba kuni «MYu» safarda APL peshqadami «Arsenal»ga qarshi maydonga tushadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/920/3/share/033873_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479203-pochettino-vvel-dvuxrazovye-trenirovki-v-myu-posle-porazheniya-ot-pela.html"
-    },
-    {
       "title": "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
       "short": "Kantona tanho yashashni sinab ko'rmoqchi",
       "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona bir kun kelib tanho hayot kechirishni sinab ko‘rmoqchi ekanligini tan oldi.\n\n«Mening kumirim — bu mening tog‘amning amakisi. U tog‘ cho‘qqisida, tabiat qo‘ynida, dunyodan uzilgan holda yashagan tarkidunyo qilgan odam edi. Men buni albatta sinab ko‘raman. Bu qilish mumkin bo‘lgan eng jo‘n, ammo o‘zing bilan yolg‘iz qolish nuqtai nazaridan eng qiyin narsa. Va albatta, smartfonsiz», — dedi Kantona.\n\nShuningdek, Kantona smartfonlar va ijtimoiy tarmoqlar bolalar uchun og‘ir og‘u ekanini va kattalar buning uchun mas'uliyatni yoshlar zimmasiga yuklamasliklari kerakligini ta'kidladi.",
@@ -1417,6 +1409,10 @@
       {
         "short": "Arauxo ruhiy muammolari haqida gapirdi",
         "link": "https://t.me/premliga_uz/1068"
+      },
+      {
+        "short": "Pochettino MYuda kuniga 2 mahal mashg'ulot o'tkazmoqda",
+        "link": "https://t.me/premliga_uz/1069"
       }
     ]
   },
