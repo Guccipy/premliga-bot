@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
-      "short": "MYu muxlislari Chempionshipga tushishni istamoqda",
-      "body": "«Manchester Yunayted»ning «Kristal Pelas»dan uchralgan mag‘lubiyatidan (1:2) so‘ng, ayrim muxlislar APLdan Chempionshipga tushib ketishni orzu qila boshladi. Ular buni Gleyzerlar sulolasidan qutulishning birdan-bir yo‘li deb bilmoqda.\n\nBBC Radio 5 Live dasturida qatnashgan muxlislardan biri: «Agar quyi ligaga tushish Gleyzerlarning ketishini kafolatlasa, mayli shunday bo‘lsin. Boshqa chora ko‘rmayapman», deya fikr bildirdi. Yana boshqa bir muxlis Maurisio Pochettino yanvarda yangi futbolchilar olmasa, jamoa aniq tushib ketishini ta'kidladi.",
-      "image": "https://britball.net/_nw/157/75931591.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/vylet_radi_spasenija_pochemu_nekotorye_bolelshhiki_manchester_junajted_khotjat_uvidet_svoj_klub_v_chempionshipe/2026-12-19-15707"
-    },
-    {
       "title": "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?",
       "short": "MYu asosi va «Arsenal» zaxirasi solishtirildi",
       "body": "APLda so‘nggi o‘rinlardan birini egallab turgan «Manchester Yunayted» yakshanba kuni «Arsenal» mehmoni bo‘ladi. Shu munosabat bilan mankunianliklarning asosiy tarkibi londonliklarning zaxira o‘yinchilari bilan solishtirilib, ramziy jamoa tuzildi.\n\nUnga ko‘ra, darvozabon sifatida Kepa Arrisabalagadan ko‘ra Senne Lammens ma'qul ko‘rildi. Mudofaada esa Ben Uayt, Ezri Konsa, Kristian Moskera va Pyero Inkapye o‘rin oldi. Maydon markazida Martin Subimendi hamda Maylz Lyuis-Skelli tanlandi. Hatto «kanonirlar»ning zaxirasi ham ko‘p pozitsiyalarda MYu asosiy futbolchilaridan ustun baholandi.",
@@ -1357,6 +1349,10 @@
       {
         "short": "APLning to‘rt klubi Uotkinsga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1055"
+      },
+      {
+        "short": "MYu muxlislari Chempionshipga tushishni istamoqda",
+        "link": "https://t.me/premliga_uz/1056"
       }
     ]
   },
