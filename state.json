@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «Bayer» «Everton»ning Kristian Kofane bo‘yicha 60 mln yevrolik taklifini rad etdi",
-      "short": "«Bayer» «Everton»ning 60 mlnlik taklifini rad etdi",
-      "body": "Leverkuzenning «Bayer» klubi «Everton»ning hujumchi Kristian Kofane bo‘yicha umumiy qiymati 60 million yevrolik taklifini rad etdi.\n\nMersisaydliklar hujum chizig‘ini kuchaytirish uchun kamerunlik forvard evaziga 40 million yevro to‘lashga va yana 20 million yevroni bonus sifatida taqdim etishga tayyor edi.\n\nKofanening o‘zi klubini o‘zgartirishdan manfaatdor, biroq «Bayer» rahbariyatiga bu shartlar ma'qul kelmadi. Nemis klubi forvard uchun 100 million yevro talab qilgandi. Kurashga «Arsenal» ham aralashishi mumkin.",
-      "image": "https://britball.net/_nw/157/50749192.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bajer_otklonil_predlozhenie_ehvertona_v_razmere_60_mln_evro_za_kristiana_kofane/2026-12-19-15702"
-    },
-    {
       "title": "💰 «Manchester Yunayted» Doniell Malenning transfer narxini bilib oldi",
       "short": "«MYu» Malenning transfer narxini bildi",
       "body": "«Roma» «Manchester Yunayted» qiziqayotgan hujumchi Doniell Malen bo‘yicha 96 million yevro atrofidagi takliflarni ko‘rib chiqishga tayyor.\n\nNiderlandiyalik futbolchi Italiyadagi faoliyati tufayli Yevropaning eng xaridorgir forvardlaridan biriga aylandi. Rim klubi u bilan xayrlashishni istamayapti, ammo UEFA moliyaviy talablariga rioya qilish zarurati uni sotishga majbur qilishi mumkin.\n\n«MYu» yoki boshqa da'vogarlarning Malen uchun 90 million yevrodan ko‘p to‘lashi dargumon, biroq mablag‘ jalb qilish zarurati «Roma»ni talablarini qayta ko‘rib chiqishga majbur qilishi mumkin.",
@@ -1341,6 +1333,10 @@
       {
         "short": "«Fenerbaxche» Moskerani ijaraga olmoqchi",
         "link": "https://t.me/premliga_uz/1049"
+      },
+      {
+        "short": "«Bayer» «Everton»ning 60 mlnlik taklifini rad etdi",
+        "link": "https://t.me/premliga_uz/1050"
       }
     ]
   },
