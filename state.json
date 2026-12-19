@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15401,
-      15402,
-      15403,
-      15404,
       15405,
       15406,
       15381,
@@ -300,13 +296,13 @@
       15711,
       15709,
       15710,
-      15712
+      15712,
+      15714,
+      15687,
+      15713,
+      15715
     ],
     "sportsru": [
-      1117462612,
-      1117462662,
-      1117462713,
-      1117462770,
       1117462773,
       1117462782,
       1117462811,
@@ -602,7 +598,11 @@
       1117479010,
       1117478735,
       1117479062,
-      1117479134
+      1117479134,
+      1117479168,
+      1117479203,
+      1117479249,
+      1117479252
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔒 «Nottingem Forest» yanvarda Murilyoni sotmoqchi emas",
-    "⚠️ Alan Shirer «Manchester Yunayted» APLdan tushib ketishi mumkinligini aytdi",
-    "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
-    "🚑 «Xall Siti» o‘zining bosh to‘puraridan yanvar oxirigacha mahrum bo‘ldi",
-    "🗣 «MYu» ayollar jamoasi murabbiyi Olid: «Pardoz va uzun tirnoqli ayol murabbiy bo‘lishiga hech kim ishonmasdi»",
-    "🗣 Skoulz «MYu» haqida: «Reshford, Maguayr va Shou 2-3 yil oldin ketishi kerak edi. Brunu ba'zan g‘ashga tegadi, lekin usiz qanday gol urishni tasavvur qilolmayman»",
-    "🔮 Anders Limpar Yasin Ayarining 100 million funtga transfer qilinishini bashorat qildi",
     "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
     "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
     "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
@@ -897,18 +890,67 @@
     "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
     "🤨 Evra «Manchester Yunayted»dagi sobiq jamoadoshining ko‘z tuzilishi haqida hazillashdi — va Teves bilan birga qah-qah urib kuldi",
     "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
-    "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda"
+    "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda",
+    "🧱 Janluidji Donnarumma tanqidlarga qaramay «Manchester Siti»ni tark etmoqchi emas",
+    "⏳ «Barselona» Baldedan dekabr oxirigacha kelajagi bo‘yicha bir qarorga kelishni talab qildi",
+    "🗣 Roberto De Dzerbi Mateus Fernandesh nega «Tottenxem»dagi o‘rnini yo‘qotganini tushuntirdi",
+    "🗣 Arauxo «Barsa»dagi ruhiy muammolar haqida: «Bir yildan ortiq uyqu dori ichdim. Xotinim hatto dorilarni yashirardi»",
+    "🏃‍♂️ Pochettino «Pelas»dan uchralgan mag‘lubiyatdan so‘ng «MYu»da kuniga ikki mahal mashg‘ulot joriy etdi: «Futbolchilarga og‘ir bo‘ldi, ammo bu jazo emas»",
+    "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
+    "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»"
   ],
-  "queue": [],
-  "gemini_next": 1797693159.9533746,
+  "queue": [
+    {
+      "title": "⏳ «Barselona» Baldedan dekabr oxirigacha kelajagi bo‘yicha bir qarorga kelishni talab qildi",
+      "short": "Barselona Baldedan yakuniy qaror talab qildi",
+      "body": "«Barselona» himoyachi Alexandro Balde yanvar oyidagi transfer oynasida jamoani tark etmoqchi bo‘lsa, dekabr oxirigacha o‘z kelajagi bo‘yicha bir qarorga kelishini talab qildi. Hans-Diter Flik 23 yoshli futbolchiga mavsum oxirigacha ishonch bildirishga tayyor, ammo agent Xorxe Mendes kam o‘yin amaliyoti sabab variantlarni ko‘rib chiqmoqda.\n\nIspaniyalik futbolchiga «Liverpul», «Roma» va «Milan» da'vogarlik qilmoqda. Baldening o‘zi faoliyatini Angliya Premyer-ligasida davom ettirishni afzal ko‘rmoqda, bu esa mersisaydliklarga ustunlik beradi. Kataloniyaliklar to‘liq sotuvni xohlashsa, da'vogarlar xarid qilish huquqi bilan ijarani o‘rganmoqda.\n\nJoriy mavsumda Balde 9 ta o‘yinda qatnashib, faqat 2 marta asosiy tarkibda maydonga tushgan.",
+      "image": "https://britball.net/_nw/157/48644317.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/barselona_potrebovala_ot_balde_opredelitsja_s_budushhim_do_konca_dekabrja/2026-12-19-15713"
+    },
+    {
+      "title": "🗣 Roberto De Dzerbi Mateus Fernandesh nega «Tottenxem»dagi o‘rnini yo‘qotganini tushuntirdi",
+      "short": "De Dzerbi Fernandesh zaxirada qolganini tushuntirdi",
+      "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi 85 million funtga sotib olingan yarimhimoyachi Mateus Fernandesh bilan mojarosi borligi haqidagi xabarlarni rad etdi. Mutaxassis portugaliyalik futbolchining iqtidorini yuqori baholadi va undan Rodrigo Bentankurdan o‘rganishda davom etishni so‘radi.\n\nDe Dzerbining ta'kidlashicha, Fernandesh maydondagi vazifasini yaxshiroq tushunishi kerak. Bentankur esa top-darajadagi futbolchi bo‘lgani uchun so‘nggi uchrashuvlarda asosiy tarkibda tushmoqda.\n\nFernandesh ketma-ket ikki o‘yinda maydonga tushmadi. Biroq murabbiy uning «Liverpul»ga qarshi bahsda tarkibga qaytishini istisno etmadi.",
+      "image": "https://britball.net/_nw/157/85233633.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/roberto_de_dzerbi_objasnil_pochemu_mateus_fernandesh_poterjal_mesto_v_sostave_tottenkhehma/2026-12-19-15715"
+    },
+    {
+      "title": "🗣 Arauxo «Barsa»dagi ruhiy muammolar haqida: «Bir yildan ortiq uyqu dori ichdim. Xotinim hatto dorilarni yashirardi»",
+      "short": "Arauxo ruhiy muammolari haqida gapirdi",
+      "body": "«Liverpul»ga ijara berilgan himoyachi Ronald Arauxo «Barselona»dagi faoliyati davomida duch kelgan ruhiy muammolari haqida gapirib berdi. Urugvaylik futbolchi uzoq vaqt davomida uyqu bilan bog‘liq qiyinchiliklarga duch kelganini tan oldi. U uchun «Chelsi»ga qarshi o‘yindagi chetlatish burilish nuqtasi bo‘lgan.\n\n«Bir yildan ortiq vaqt davomida uxlash uchun dorilar ichdim. Xotinim hatto dorilarni yashirib qo‘yardi va ularni ichmasligimni aytardi. Uxlashim uchun ular kerakligini aytib urushardik», — deydi Arauxo.\n\nFutbolchi faoliyatida bir oylik tanaffus olib, mutaxassislarga murojaat qilgan va ko‘plab hamkasblaridan qo‘llab-quvvatlovchi xabarlar olgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/916/8/share/81fb86_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479168-arauxo-o-psixologicheskix-problemax-v-barse-bolshe-goda-ya-prinimal-sn.html"
+    },
+    {
+      "title": "🏃‍♂️ Pochettino «Pelas»dan uchralgan mag‘lubiyatdan so‘ng «MYu»da kuniga ikki mahal mashg‘ulot joriy etdi: «Futbolchilarga og‘ir bo‘ldi, ammo bu jazo emas»",
+      "short": "Pochettino MYuda kuniga 2 mahal mashg'ulot o'tkazmoqda",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng jamoaga kuniga ikki mahallik mashg‘ulotlarni joriy etdi.\n\n«Bu og‘ir bo‘ldi, chunki futbolchilar bunday rejimga o‘rganmagan. Lekin bu jazo emas. Maktabdagidek yomon ish qilgani uchun jazolash professional futbolchilarga to‘g‘ri kelmaydi. Ular yosh bola emas. Agar xato qilishsa, ularni koiyish emas, to‘g‘ri tushuntirish kerak», — dedi Pochettino.\n\nYakshanba kuni «MYu» safarda APL peshqadami «Arsenal»ga qarshi maydonga tushadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/920/3/share/033873_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479203-pochettino-vvel-dvuxrazovye-trenirovki-v-myu-posle-porazheniya-ot-pela.html"
+    },
+    {
+      "title": "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
+      "short": "Kantona tanho yashashni sinab ko'rmoqchi",
+      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona bir kun kelib tanho hayot kechirishni sinab ko‘rmoqchi ekanligini tan oldi.\n\n«Mening kumirim — bu mening tog‘amning amakisi. U tog‘ cho‘qqisida, tabiat qo‘ynida, dunyodan uzilgan holda yashagan tarkidunyo qilgan odam edi. Men buni albatta sinab ko‘raman. Bu qilish mumkin bo‘lgan eng jo‘n, ammo o‘zing bilan yolg‘iz qolish nuqtai nazaridan eng qiyin narsa. Va albatta, smartfonsiz», — dedi Kantona.\n\nShuningdek, Kantona smartfonlar va ijtimoiy tarmoqlar bolalar uchun og‘ir og‘u ekanini va kattalar buning uchun mas'uliyatni yoshlar zimmasiga yuklamasliklari kerakligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/924/9/share/5d8350_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479249-erik-kantona-moj-dvoyurodnyj-dedushka-byl-otshelnikom-zhil-na-vershine.html"
+    },
+    {
+      "title": "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»",
+      "short": "Shlager futbolchilar va shifokorlar haqida gapirdi",
+      "body": "«Nottingem Forest» yarimhimoyachisi Ksaver Shlager futbolchilarning jamiyatdagi imtiyozli mavqeyi haqida fikr bildirdi. 29 yoshli avstriyalik futbolchining ta'kidlashicha, shifokorlar va futbolchilar mehnatini tenglashtirib bo‘lmaydi.\n\n«Futbolchi va shifokorni solishtirsa, kimning mehnati muhimroq? Shifokorniki. Ular hayotni saqlab qolishadi. Men esa hayot qutqarmayman, shunchaki to‘p ortidan yugurib, katta pul olaman. Hammaga bir xil munosabatda bo‘lish kerak, mashhurligi uchun kimdir alohida bo‘lib qolmasligi lozim», — dedi Shlager.\n\nShlager mashg‘ulotlarga velosipedda qatnaydi, xayriya aksiyalarida qatnashadi va Common Goal tashabbusi doirasida maoshining 1 foizini ijtimoiy loyihalarga o‘tkazadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/925/2/share/8e0f4e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479252-xavbek-nottingema-shlager-vrachi-spasayut-zhizni-a-ya-prosto-begayu-za.html"
+    }
+  ],
+  "gemini_next": 1797695956.337767,
   "recent_originals": [
-    "Эгбали встретился с Хаби Алонсо: будущее «Челси» обсудили за ужином",
-    "«Ньюкасл» построит новый стадион стоимостью 1,3 млрд фунтов недалеко от «Сент-Джеймс Парк». Вместимость – не менее 66 тысяч мест",
-    "Кунья об «МЮ» перед «Арсеналом»: «Нам нужно обрести уверенность, я хочу показать всем, на что мы способны. До нас доносится шум извне, но самое главное – настрой»",
-    "«Ман Сити» выйдет в еврокубки при победе в одном из кубков, несмотря на потенциальные санкции АПЛ. Бан возможен лишь на уровне FA или УЕФА (BBC)",
-    "Ираола про 4:2 с «Борнмутом»: «Муньос может рассматриваться как вариант на позицию форварда. Макконнелл выдал отличный матч, Ньони показывает достойный уровень игры с предсезонки»",
-    "Дубль Виктора Муньоса вывел «Ливерпуль» в полуфинал Кубка лиги",
-    "«Ливерпуль» и «Манчестер Юнайтед» поборются за двух защитников стоимостью 95 млн фунтов",
     "Стало известно, как «Барселона» тайно купила игрока «Арсенала»",
     "«Трабзонспор» намерен выкупить Андре Онана у «Манчестер Юнайтед»",
     "«Ливерпуль» намерен отправить в аренду игрока, забившего 18 голов в 15 матчах",
@@ -1051,7 +1093,14 @@
     "Томми Элфик рассказал, как детская любовь к «Ливерпулю» привела его в клуб",
     "Эвра пошутил про разрез глаз экс-партнера по «Манчестер Юнайтед» – и расхохотался вместе с Тевесом 🤨",
     "«Тоттенхэм» выкупит Мармуша у «Ман Сити» за 50+10 млн фунтов, если не вылетит из АПЛ",
-    "В Англии начали расследование в отношении «Халла». Клуб подозревают в получении кредита под залог стадиона без разрешения регулятора"
+    "В Англии начали расследование в отношении «Халла». Клуб подозревают в получении кредита под залог стадиона без разрешения регулятора",
+    "Джанлуиджи Доннарумма не намерен покидать «Манчестер Сити», несмотря на критику",
+    "«Барселона» потребовала от Бальде определиться с будущим до конца декабря",
+    "Роберто Де Дзерби объяснил, почему Матеус Фернандеш потерял место в составе «Тоттенхэма»",
+    "Араухо о психологических проблемах в «Барсе»: «Больше года я принимал снотворное. Жена даже прятала от меня таблетки, мы ссорились из-за этого»",
+    "Почеттино ввел двухразовые тренировки в «МЮ» после поражения от «Пэлас»: «Игрокам было тяжело, они к такому не привыкли. Но это не наказание»",
+    "Эрик Кантона: «Мой двоюродный дедушка был отшельником, жил на вершине горы. Я обязательно попробую. Это самое простое, что можно сделать, но самое сложное – быть наедине с собой»",
+    "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»"
   ],
   "daily": {
     "2026-12-18": [
@@ -1376,6 +1425,10 @@
       {
         "short": "«Xall»ga nisbatan tergov boshlandi",
         "link": "https://t.me/premliga_uz/1064"
+      },
+      {
+        "short": "Donnarumma «Man Siti»dan ketmoqchi emas",
+        "link": "https://t.me/premliga_uz/1065"
       }
     ]
   },
