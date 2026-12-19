@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Liverpul» «Tottenxem»ga qarshi so‘nggi 6 o‘yinda umumiy 16:4 hisobi bilan 5 g‘alaba va bir durang qayd etdi",
-      "short": "«Liverpul» «Tottenxem»ga deyarli 2 yildan beri yutqazmayapti",
-      "body": "«Liverpul» deyarli ikki yildan buyon «Tottenxem»ga mag‘lub bo‘lmay kelmoqda.\n\nAPLning 16-turida Andoni Iraola shogirdlari Roberto De Dzerbi jamoasini 2:1 hisobida mag‘lubiyatga uchratdi.\n\nMersisaydliklar londonliklarga so‘nggi marta 2025 yil yanvarida yutqazgandi. O‘shandan buyon ular 5 ta g‘alaba (4:0, 5:1, 2:1, 3:1 va 2:1) qayd etib, bir marta durang (1:1) o‘ynadi. Jamoalarning navbatdagi to‘qnashuvi fevral oyi oxiriga belgilangan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/980/4/share/783769_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479804-u-liverpulya-5-pobed-i-nichya-v-6-poslednix-matchax-s-tottenxemom.html"
-    },
-    {
       "title": "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
       "short": "«Tottenxem» APLda ketma-ket 4 o‘yinda g‘alaba qozonmadi",
       "body": "«Tottenxem» Premyer-liga bahsida «Liverpul»ga 1:2 hisobida imkoniyatni boy berdi.\n\nBu mag‘lubiyat «shporlar» uchun APLda qatorasiga g‘alabasiz o‘tgan 4-o‘yin bo‘ldi. Bungacha londonliklar «Xall»ga yutqazgan (0:2) hamda «Arsenal» (1:1) va «Fulxem» (1:1) bilan durang o‘ynagan edi. Mavsum boshida ham klubda 5 o‘yinlik g‘alabasiz seriya kuzatilgandi.\n\nAPLning 16 turidan keyin «Tottenxem» 20 ochko to‘plagan holda turnir jadvalida vaqtincha 12-o‘rinni egallab turibdi.",
@@ -1309,6 +1301,10 @@
       {
         "short": "Eshton Jerrardni boshqa darajadagi o‘yinchi deb atadi",
         "link": "https://t.me/premliga_uz/1097"
+      },
+      {
+        "short": "«Liverpul» «Tottenxem»ga deyarli 2 yildan beri…",
+        "link": "https://t.me/premliga_uz/1098"
       }
     ]
   },
