@@ -899,16 +899,7 @@
     "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
     "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?"
   ],
-  "queue": [
-    {
-      "title": "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?",
-      "short": "MYu asosi va «Arsenal» zaxirasi solishtirildi",
-      "body": "APLda so‘nggi o‘rinlardan birini egallab turgan «Manchester Yunayted» yakshanba kuni «Arsenal» mehmoni bo‘ladi. Shu munosabat bilan mankunianliklarning asosiy tarkibi londonliklarning zaxira o‘yinchilari bilan solishtirilib, ramziy jamoa tuzildi.\n\nUnga ko‘ra, darvozabon sifatida Kepa Arrisabalagadan ko‘ra Senne Lammens ma'qul ko‘rildi. Mudofaada esa Ben Uayt, Ezri Konsa, Kristian Moskera va Pyero Inkapye o‘rin oldi. Maydon markazida Martin Subimendi hamda Maylz Lyuis-Skelli tanlandi. Hatto «kanonirlar»ning zaxirasi ham ko‘p pozitsiyalarda MYu asosiy futbolchilaridan ustun baholandi.",
-      "image": "https://britball.net/_nw/157/95694083.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/osnova_manchester_junajted_protiv_rezervistov_arsenala_kto_popadjot_v_simvolicheskuju_sbornuju/2026-12-19-15708"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797683493.4222276,
   "recent_originals": [
     "Депутат Воробьев: «Не спешите с выводами о деградации российского футбола. Трагедии я не вижу. Матчи лидеров РПЛ зачастую превосходят по накалу игры лидеров из топ-5 лиг»",
@@ -1353,6 +1344,10 @@
       {
         "short": "MYu muxlislari Chempionshipga tushishni istamoqda",
         "link": "https://t.me/premliga_uz/1056"
+      },
+      {
+        "short": "MYu asosi va «Arsenal» zaxirasi solishtirildi",
+        "link": "https://t.me/premliga_uz/1057"
       }
     ]
   },
