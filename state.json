@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
-      "short": "«Tottenxem» APLda ketma-ket 4 o‘yinda g‘alaba qozonmadi",
-      "body": "«Tottenxem» Premyer-liga bahsida «Liverpul»ga 1:2 hisobida imkoniyatni boy berdi.\n\nBu mag‘lubiyat «shporlar» uchun APLda qatorasiga g‘alabasiz o‘tgan 4-o‘yin bo‘ldi. Bungacha londonliklar «Xall»ga yutqazgan (0:2) hamda «Arsenal» (1:1) va «Fulxem» (1:1) bilan durang o‘ynagan edi. Mavsum boshida ham klubda 5 o‘yinlik g‘alabasiz seriya kuzatilgandi.\n\nAPLning 16 turidan keyin «Tottenxem» 20 ochko to‘plagan holda turnir jadvalida vaqtincha 12-o‘rinni egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/982/7/share/c41720_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479827-tottenxem-ne-pobezhdaet-v-4-matchax-apl-podryad.html"
-    },
-    {
       "title": "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi",
       "short": "Iraola «Liverpul» bilan 25 o‘yinda 14 ta g‘alaba qozondi",
       "body": "«Liverpul» APL uchrashuvida «Tottenxem» ustidan 2:1 hisobida g‘alaba qozondi.\n\nUshbu muvaffaqiyat Andoni Iraola uchun «qizillar» bosh murabbiyi sifatidagi 25 uchrashuvda 14-g‘alaba bo‘ldi. Uning qo‘l ostida mersisaydliklar shuningdek 6 marta durang qayd etib, 5 bor mag‘lubiyat alamini totib ko‘rdi.\n\nIraola yozda Arne Slot o‘rniga jamoa boshqaruviga kelgandi. 16 turdan so‘ng «Liverpul» 29 ochko bilan jadvalda vaqtincha 3-o‘rinda bormoqda.",
@@ -1305,6 +1297,10 @@
       {
         "short": "«Liverpul» «Tottenxem»ga deyarli 2 yildan beri…",
         "link": "https://t.me/premliga_uz/1098"
+      },
+      {
+        "short": "«Tottenxem» APLda ketma-ket 4 o‘yinda g‘alaba qozonmadi",
+        "link": "https://t.me/premliga_uz/1099"
       }
     ]
   },
