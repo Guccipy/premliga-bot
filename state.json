@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Gap individual mahoratda emas»: Marko Palestra «Chelsi»ning jamoaviy ruhi haqida gapirdi",
-      "short": "Palestra «Chelsi»dagi ruh haqida",
-      "body": "«Chelsi» himoyachisi Marko Palestra jamoa birdamligi va ichki muhit futbolchilarning individual mahoratidan kam bo‘lmagan darajada muhim deb hisoblaydi. Uning fikricha, aynan jamoaviy ruh londonliklarga sovrinlar uchun kurashda ko‘maklashadi.\n\nDushanba kuni «Aston Villa»ga qarshi bo‘lib o‘tadigan uchrashuv oldidan italiyalik himoyachi o‘z fikrlari bilan o‘rtoqlashdi: «Men uchun eng muhimi alohida o‘yinchilarning mahorati emas, balki birdamlik va jamoaviy ruhdir».\n\nPalestra bosh murabbiy Xabi Alonsoga Angliya futboliga moslashishdagi yordami uchun minnatdorlik bildirib, uning qo‘l ostida o‘sishda davom etmoqchi ekanini ta'kidladi.",
-      "image": "https://britball.net/_nw/157/59358254.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/delo_ne_v_individualnom_masterstve_marko_palestra_vyskazalsja_o_komandnom_dukhe_chelsi/2026-12-19-15722"
-    },
-    {
       "title": "❌ Maurisio Pochettino «Manchester Yunayted» o‘yinchilari uchun an'anaviy bazmdan voz kechdi",
       "short": "Pochettino «MYu» bayramini bekor qildi",
       "body": "«Manchester Yunayted» o‘yinchilar uchun Manchesterda o‘tkaziladigan an'anaviy Rojdestvo kechasidan voz kechdi. Maurisio Pochettino jamoasi bor e'tiborini Premyer-ligada qolish uchun kurashga qaratgan.\n\nKlub rahbariyati bazm uyushtirmaslikka qaror qildi. Buning o‘rniga futbolchilar Kerringtondagi mashg‘ulot bazasida birgalikda kechki ovqat tanovul qilishadi. Qolaversa, futbolchilar 27 dekabrda «Nottingem Forest»ga qarshi bo‘ladigan uchrashuv tufayli 25 dekabr kuni ham mashg‘ulotga chiqishadi.\n\n15 turdan so‘ng 11 ochko jamg‘argan «MYu» quyi pog‘onalarda bormoqda va hatto bayramga qadar so‘nggi o‘ringa tushib qolish xavfi ostida turibdi.",
@@ -1497,6 +1489,10 @@
       {
         "short": "Kunya «Arsenal» bilan o‘yinga qaytdi",
         "link": "https://t.me/premliga_uz/1080"
+      },
+      {
+        "short": "Palestra «Chelsi»dagi ruh haqida",
+        "link": "https://t.me/premliga_uz/1081"
       }
     ]
   },
