@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Xolandning dubli «Manchester Siti»ga g‘alaba keltirdi, «Lids» «Fulxem» darvozasiga uchta to‘p kiritdi, «Bornmut» esa «Koventri» bilan ochko yo‘qotdi",
-      "short": "APLda shanba kungi o‘yinlar natijalari",
-      "body": "Premyer-liganing 16-turida uch uchrashuv yakunlandi. «Lids» bir kishi kam bo‘lib qolgan «Fulxem»ni 3:0 hisobida mag‘lub etdi: Kalvert-Lyuin dubl qayd etdi, yana bir gol Deniel Jeyms hisobiga yozildi.\n\n«Manchester Siti» o‘z maydonida «Xall»dan ustun keldi (2:1). Holand ikkita to‘p kiritib dublga erishdi, mehmonlardan esa Ansax javob qaytardi.\n\n«Bornmut» o‘z uyida «Koventri Siti» bilan 1:1 hisobida durang o‘ynadi. Mezbonlar Silva goli evaziga oldinga chiqqan bo‘lsa, 89-daqiqada Sakamoto muvozanatni tikladi.",
-      "image": "https://britball.net/_nw/157/90537880.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dubl_kholanda_prinjos_manchester_siti_pobedu_lids_zabil_trizhdy_fulkhehmu_a_bornmut_poterjal_ochki_s_koventri/2026-12-19-15727"
-    },
-    {
       "title": "🗣 «Davom etishimiz kerak»: Daniel Farke «Lids»ning yirik g‘alabasidan so‘ng fikr bildirdi",
       "short": "Farke Lidsning yirik g‘alabasiga baho berdi",
       "body": "«Lids Yunayted» ustozi Daniel Farke «Fulxem» ustidan qozonilgan 3:0 hisobidagi g‘alabadan keyin o‘z fikrlari bilan o‘rtoqlashdi. Nemis mutaxassisi natijadan mamnunligini, ammo jamoa yanada ko‘proq vaziyatlarni golga aylantirishi kerakligini ta'kidladi.\n\n«Bu qiyin g‘alaba bo‘ldi. Yakuniy pallada sovuqqonlik yetishmadi, o‘ta qulay vaziyatlarni ko‘kka sovurdik, lekin g‘alaba munosib bo‘ldi», — dedi Farke BBC nashriga.\n\nUshbu muvaffaqiyatdan so‘ng «Lids» hisobidagi ochkolar 27 taga yetdi. Farke jamoa 40 ochko to‘plaganidan keyin ham to‘xtab qolmasligi lozimligini bildirdi.",
@@ -1341,6 +1333,10 @@
       {
         "short": "Liverpul Avom transferiga tayyorlanmoqda",
         "link": "https://t.me/premliga_uz/1101"
+      },
+      {
+        "short": "APLda shanba kungi o‘yinlar natijalari",
+        "link": "https://t.me/premliga_uz/1102"
       }
     ]
   },
