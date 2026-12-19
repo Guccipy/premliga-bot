@@ -303,7 +303,6 @@
       15635
     ],
     "sportsru": [
-      1117462336,
       1117462318,
       1117462391,
       1117462422,
@@ -602,7 +601,8 @@
       1117477462,
       1117477531,
       1117477599,
-      1117478262
+      1117478262,
+      1117478376
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Man Siti» «Xall»ni qabul qiladi, «Liverpul» «Tottenxem»ga qarshi, «Arsenal» yakshanba kuni «MYu» bilan o‘ynaydi"
   ],
   "queue": [],
-  "gemini_next": 1797660098.2725875,
+  "gemini_next": 1797661103.6817927,
   "recent_originals": [
     "18 голов в 15 матчах: Андони Ираола обратил внимание на молодого бомбардира «Ливерпуля»",
     "Пять футболистов «Ливерпуля» рискуют пропустить полуфинал Кубка английской лиги",
@@ -1279,5 +1279,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-18"
+  "digest_sent": "2026-12-18",
+  "last_error": "2026-12-19 06:08 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
