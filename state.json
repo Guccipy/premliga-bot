@@ -899,16 +899,7 @@
     "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
     "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»",
-      "short": "Mareska «Siti» transferlari haqida gapirdi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska klub atrofidagi moliyaviy qoidabuzarliklar bo‘yicha tergov ehtimoliy yangi futbolchilarning transferiga xalaqit berishi mumkinligi haqidagi savolga javob berdi.\n\nUning ta'kidlashicha, hozircha klubning o‘zida ham aniq javob yo‘q. Yozda kelgan barcha futbolchilar «Siti»da o‘ynayotganidan xursand va yanvarda taklif etilishi mumkin bo‘lgan o‘yinchilar ham jamoaga qo‘shilishdan mamnun bo‘lishadi.\n\nMareska, shuningdek, hozircha hech bir futbolchi kam o‘yin amaliyoti sababli kelasi oyda jamoani tark etish bo‘yicha murojaat qilmaganini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/849/6/share/d47d79_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117478496-mareska-o-transferax-na-fone-dela-o-finansovyx-narusheniyax-polagayu-t.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797671207.4993906,
   "recent_originals": [
     "«Арсенал» и Тимбер продлили контракт до 2031 года",
@@ -1297,6 +1288,10 @@
       {
         "short": "Shey Leysi MYuda imkoniyat oladi",
         "link": "https://t.me/premliga_uz/1041"
+      },
+      {
+        "short": "Mareska «Siti» transferlari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1042"
       }
     ]
   },
