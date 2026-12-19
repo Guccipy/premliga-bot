@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arauxo «Barsa»dagi ruhiy muammolar haqida: «Bir yildan ortiq uyqu dori ichdim. Xotinim hatto dorilarni yashirardi»",
-      "short": "Arauxo ruhiy muammolari haqida gapirdi",
-      "body": "«Liverpul»ga ijara berilgan himoyachi Ronald Arauxo «Barselona»dagi faoliyati davomida duch kelgan ruhiy muammolari haqida gapirib berdi. Urugvaylik futbolchi uzoq vaqt davomida uyqu bilan bog‘liq qiyinchiliklarga duch kelganini tan oldi. U uchun «Chelsi»ga qarshi o‘yindagi chetlatish burilish nuqtasi bo‘lgan.\n\n«Bir yildan ortiq vaqt davomida uxlash uchun dorilar ichdim. Xotinim hatto dorilarni yashirib qo‘yardi va ularni ichmasligimni aytardi. Uxlashim uchun ular kerakligini aytib urushardik», — deydi Arauxo.\n\nFutbolchi faoliyatida bir oylik tanaffus olib, mutaxassislarga murojaat qilgan va ko‘plab hamkasblaridan qo‘llab-quvvatlovchi xabarlar olgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/916/8/share/81fb86_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479168-arauxo-o-psixologicheskix-problemax-v-barse-bolshe-goda-ya-prinimal-sn.html"
-    },
-    {
       "title": "🏃‍♂️ Pochettino «Pelas»dan uchralgan mag‘lubiyatdan so‘ng «MYu»da kuniga ikki mahal mashg‘ulot joriy etdi: «Futbolchilarga og‘ir bo‘ldi, ammo bu jazo emas»",
       "short": "Pochettino MYuda kuniga 2 mahal mashg'ulot o'tkazmoqda",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda «Kristal Pelas»dan uchralgan mag‘lubiyatdan (1:2) so‘ng jamoaga kuniga ikki mahallik mashg‘ulotlarni joriy etdi.\n\n«Bu og‘ir bo‘ldi, chunki futbolchilar bunday rejimga o‘rganmagan. Lekin bu jazo emas. Maktabdagidek yomon ish qilgani uchun jazolash professional futbolchilarga to‘g‘ri kelmaydi. Ular yosh bola emas. Agar xato qilishsa, ularni koiyish emas, to‘g‘ri tushuntirish kerak», — dedi Pochettino.\n\nYakshanba kuni «MYu» safarda APL peshqadami «Arsenal»ga qarshi maydonga tushadi.",
@@ -1421,6 +1413,10 @@
       {
         "short": "De Dzerbi Fernandesh zaxirada qolganini tushuntirdi",
         "link": "https://t.me/premliga_uz/1067"
+      },
+      {
+        "short": "Arauxo ruhiy muammolari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1068"
       }
     ]
   },
