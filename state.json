@@ -899,16 +899,7 @@
     "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
     "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi"
   ],
-  "queue": [
-    {
-      "title": "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
-      "short": "«Man Siti» ketma-ket ikkita o‘yinda yutdi",
-      "body": "«Manchester Siti» so‘nggi ikki oy ichida birinchi marta ketma-ket ikki bor g‘alaba nashidasini surdi.\n\nEntso Mareska jamoasi Premyer-liganing 16-turida «Xall» ustidan 2:1 hisobida ustun keldi. 15 dekabr kuni esa Angliya liga kubogida «Bredford» tor-mor etilgan edi (5:0). Bungacha «shaharliklar» so‘nggi marta oktyabr oyi o‘rtalarida ketma-ket g‘alabalarni qayd etgan edi.\n\n«Manchester Siti» 26 dekabr kuni safarda «Nyukasl» mehmoni bo‘ladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/958/7/share/0d619a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479587-man-siti-vyigral-dva-matcha-podryad-vpervye-s-oktyabrya.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797705774.693589,
   "recent_originals": [
     "«КПР» ответили Эвра на слова о чемпионском матче «Ман Сити» в 2012-м, показав таблицу с лидирующим «МЮ» по ходу сезона: «8 очков отрыва, к слову🤷‍♂️»",
@@ -1473,6 +1464,10 @@
       {
         "short": "Donnarummaning xatosi golga olib keldi",
         "link": "https://t.me/premliga_uz/1086"
+      },
+      {
+        "short": "«Man Siti» ketma-ket ikkita o‘yinda yutdi",
+        "link": "https://t.me/premliga_uz/1087"
       }
     ]
   },
