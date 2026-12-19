@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Uni olib qolmoqchimiz»: Andoni Iraola Rio Ngumoaning kelajagi haqida gapirdi",
-      "short": "Iraola Ngumoaning kelajagi haqida gapirdi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola 18 yoshli futbolchi Rio Ngumoa klub bilan yangi uzoq muddatli shartnoma imzolashiga umid bildirdi. Mutaxassis yosh o‘yinchining o‘sishidan mamnun va u jamoada rivojlanishda davom etishiga ishonmoqda.\n\nIraola yaqinda Trey Nyoni bilan shartnoma uzaytirilganini eslatib, Ngumoa bilan ham muzokaralar xuddi shunday muvaffaqiyatli yakunlanishiga umid qilishini aytdi.\n\nShuningdek, angliyalik iqtidorli futbolchiga Myunxenning «Bavariya» klubi qiziqish bildirmoqda. Nemis klubi vaziyatni diqqat bilan kuzatmoqda va faqat shartnoma bo‘yicha kelishuv amalga oshmasa, «Liverpul»ga murojaat qilishga tayyor.",
-      "image": "https://britball.net/_nw/157/26732368.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/my_khotim_ego_ostavit_andoni_iraola_vyskazalsja_o_budushhem_rio_ngumoa/2026-12-19-15719"
-    },
-    {
       "title": "⚡️ Xarvi Barns dubl qayd etdi, «Nyukasl» bir kishi kam bo‘lib qolgan «Brentford»ni tor-mor etdi",
       "short": "«Nyukasl» «Brentford»ni yirik hisobda mag‘lub etdi",
       "body": "«Nyukasl» mehmonda «Brentford» ustidan 4:1 hisobida irodali g‘alabani qo‘lga kiritdi. Mattias Yayssle shogirdlari mezonlar darvozabonining chetlatilishidan unumli foydalanib, to‘rtta gol urishga erishdi.\n\nO‘yinda hisobni «Brentford» futbolchisi Dango Uattara ochdi. Biroq ko‘p o‘tmay darvozabon Kuivin Kellexer Joelintonga ishlatgan qo‘polligi uchun qizil kartochka oldi. Shundan so‘ng Xarvi Barns jarima zarbasidan hisobni tenglashtirdi.\n\nIkkinchi bo‘limda mehmonlar ustunlikni to‘liq o‘z qo‘liga oldi. Joelinton, Xarvi Barns va Matias Fernandes-Pardo kiritgan gollar «Nyukasl»ga yirik g‘alaba keltirdi.",
@@ -1457,6 +1449,10 @@
       {
         "short": "Antoniga sobiq sevgilisiga hujum ayblovi qo‘yildi",
         "link": "https://t.me/premliga_uz/1074"
+      },
+      {
+        "short": "Iraola Ngumoaning kelajagi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1075"
       }
     ]
   },
