@@ -899,16 +899,7 @@
     "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
     "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda"
   ],
-  "queue": [
-    {
-      "title": "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda",
-      "short": "«Xall»ga nisbatan tergov boshlandi",
-      "body": "Angliya mustaqil futbol regulyatori (IFR) «Xall Siti»ga nisbatan tergov boshladi.\n\nBBC xabariga ko‘ra, klub o‘z uy stadioni huquqlarini garovga qo‘yib, IFR roziligisiz kredit olganlikda gumon qilinmoqda. 2025 yilda qabul qilingan qoidalar bo‘yicha, bunday bitimlarga regulyator ruxsati majburiy hisoblanadi. Qoidabuzarlik tasdiqlansa, klub jarimaga tortilishi mumkin, biroq sport sanksiyalari regulyator vakolatiga kirmaydi.\n\n«Xall» tergov bilan hamkorlik qilayotganini ma'lum qildi. Jamoa ayni damda APL turnir jadvalida 6-o‘rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/913/4/share/b0f43b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479134-v-anglii-nachali-rassledovanie-v-otnoshenii-xalla-klub-podozrevayut-v-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797693159.9533746,
   "recent_originals": [
     "Эгбали встретился с Хаби Алонсо: будущее «Челси» обсудили за ужином",
@@ -1381,6 +1372,10 @@
       {
         "short": "«Tottenxem» Marmushni sotib oladi",
         "link": "https://t.me/premliga_uz/1063"
+      },
+      {
+        "short": "«Xall»ga nisbatan tergov boshlandi",
+        "link": "https://t.me/premliga_uz/1064"
       }
     ]
   },
