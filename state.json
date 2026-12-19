@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15372,
-      15373,
-      15374,
-      15376,
-      15377,
-      15378,
       15365,
       15375,
       15366,
@@ -300,10 +294,15 @@
       15676,
       15677,
       15678,
-      15635
+      15635,
+      15679,
+      15680,
+      15681,
+      15682,
+      15683,
+      15684
     ],
     "sportsru": [
-      1117462391,
       1117462422,
       1117462481,
       1117462506,
@@ -602,7 +601,8 @@
       1117477599,
       1117478262,
       1117478376,
-      1117478309
+      1117478309,
+      1117478496
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
-    "💥 «Arsenal»dan 84 pogʻona pastda: «Flitvud Taun» qanday qilib Liga kubogining bosh sensatsiyasiga aylandi",
-    "🤷‍♂️ «KPR» Evraning «Man Siti»ning 2012 yildagi chempionlik o‘yini haqidagi so‘zlariga «MYu» yetakchilik qilgan jadvalni ko‘rsatib javob qaytardi: «Aytgancha, 8 ochkolik farq🤷‍♂️»",
-    "😂 Santa qiyofasidagi Xoland «MYu»ning yosh muxlisi bilan uchrashdi — bola dadasi sabab «Siti»ni yoqtirmasligini tan oldi",
     "💰 «Liverpul» Klublar o‘rtasidagi JChda qatnashmagan bo‘lsa ham, FIFAdan 670 ming funt oladi",
     "⚡️ Florian Virts yaratilgan vaziyatlar bo‘yicha APLda peshqadamga aylandi va tanqidchilarni jim qildi",
     "🔒 «Manchester Yunayted» katta pul taklif qilinsa ham Brunu Fernandeshni sotishdan bosh tortadi",
@@ -897,17 +893,40 @@
     "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
     "👵 Yangning buvisi nevarasidan Fergyuson uni xafa qilmayaptimi deb doim so‘rardi. Ayol bu savolni har daqiqada bera boshlagach, oila unda dementsiya borligini tushundi",
     "🗣 Tyerri Anri «Arsenal»ni Bukayo Sakaning qaytishiga shoshilmaslikka chaqirdi",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Man Siti» «Xall»ni qabul qiladi, «Liverpul» «Tottenxem»ga qarshi, «Arsenal» yakshanba kuni «MYu» bilan o‘ynaydi"
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Man Siti» «Xall»ni qabul qiladi, «Liverpul» «Tottenxem»ga qarshi, «Arsenal» yakshanba kuni «MYu» bilan o‘ynaydi",
+    "🌟 «Aston Villa»ning sobiq yarimhimoyachisi Karles Xil MLS tarixiga kirishi mumkin",
+    "🎯 Maurisio Pochettino «Manchester Yunayted»da Entoni Robinson bilan qayta birlashishi mumkin",
+    "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
+    "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»"
   ],
-  "queue": [],
-  "gemini_next": 1797666132.428194,
+  "queue": [
+    {
+      "title": "🎯 Maurisio Pochettino «Manchester Yunayted»da Entoni Robinson bilan qayta birlashishi mumkin",
+      "short": "MYu Robinsonni sotib olmoqchi",
+      "body": "«Manchester Yunayted» yanvar oyida «Fulxem»ning chap qanot himoyachisi Entoni Robinsonni sotib olishga harakat qilmoqchi. Bu haqda Sky Sports jurnalisti Rob Dorsett xabar bermoqda.\n\nMaurisio Pochettino 29 yoshli amerikalik futbolchining imkoniyatlari bilan AQSH terma jamoasidagi birgalikdagi faoliyati orqali yaxshi tanish. Robinson londonliklar safida 172 ta o‘yinda maydonga tushgan. Ammo «Fulxem» shartnomasi 2028-yilgacha mo‘ljallangan futbolchini sotmoqchi emas.\n\nShuningdek, «MYu» «Nyukasl» himoyachisi Lyuis Xollga ham qiziqish bildirmoqda. Biroq sentabrda u klub bilan shartnomasini 2031-yilgacha uzaytirgan.",
+      "image": "https://britball.net/_nw/156/72725982.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/maurisio_pochettino_mozhet_vossoedinitsja_s_ehntoni_robinsonom_v_manchester_junajted/2026-12-19-15683"
+    },
+    {
+      "title": "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
+      "short": "Shey Leysi MYuda imkoniyat oladi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino 19 yoshli Shey Leysini birinchi jamoa o‘yinlariga jalb qilishda davom etmoqchi, biroq futbolchi hali muntazam ravishda asosiy tarkibda tushishga tayyor emas deb hisoblaydi.\n\nAmad Diallo va Markus Reshfordning past mahsuldorligi fonida «MYu» muxlislari akademiya tarbiyalanuvchisiga ko‘proq o‘yin vaqti berilishini talab qilmoqdalar. Leysi Liga kubogida «Brayton»ga gol urgan va Chempionlar ligasida «Roma»ga qarshi o‘yinda assist muallifi bo‘lgandi.\n\nPochettino yosh futbolchining iqtidorini va mashg‘ulotlardagi mehnatsevarligini yuqori baholamoqda.",
+      "image": "https://britball.net/_nw/156/38662808.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/shej_lejsi_prodolzhit_poluchat_shansy_v_pervoj_komande_manchester_junajted/2026-12-19-15684"
+    },
+    {
+      "title": "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»",
+      "short": "Mareska «Siti» transferlari haqida gapirdi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska klub atrofidagi moliyaviy qoidabuzarliklar bo‘yicha tergov ehtimoliy yangi futbolchilarning transferiga xalaqit berishi mumkinligi haqidagi savolga javob berdi.\n\nUning ta'kidlashicha, hozircha klubning o‘zida ham aniq javob yo‘q. Yozda kelgan barcha futbolchilar «Siti»da o‘ynayotganidan xursand va yanvarda taklif etilishi mumkin bo‘lgan o‘yinchilar ham jamoaga qo‘shilishdan mamnun bo‘lishadi.\n\nMareska, shuningdek, hozircha hech bir futbolchi kam o‘yin amaliyoti sababli kelasi oyda jamoani tark etish bo‘yicha murojaat qilmaganini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/849/6/share/d47d79_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117478496-mareska-o-transferax-na-fone-dela-o-finansovyx-narusheniyax-polagayu-t.html"
+    }
+  ],
+  "gemini_next": 1797671207.4993906,
   "recent_originals": [
-    "Пять футболистов «Ливерпуля» рискуют пропустить полуфинал Кубка английской лиги",
-    "«Сандерленд» лишился ключевых футболистов перед важнейшим матчем Кубка лиги",
-    "Миллионы потрачены, а скамейка слабая: Как «Ливерпуль» загнал Андони Ираолу в ловушку",
-    "Один матч до истории: «Борнмут» может добиться уникального достижения на «Энфилде»",
-    "«Это моя мечта»: Президент аргентинского клуба хочет вернуть Эмилиано Мартинеса из «Челси»",
-    "«Челси» и «Манчестер Юнайтед» нацелились на бывшего защитника «Ливерпуля», но есть одна проблема",
     "«Арсенал» и Тимбер продлили контракт до 2031 года",
     "Еще 12 женщин обвинили совладельца «Вест Хэма» Салливана в сексуальном насилии. Бизнесмен назвал их заявления «полностью ложными»",
     "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»",
@@ -1051,7 +1070,13 @@
     "Бабушка Янга постоянно спрашивала внука, не обижает ли его Фергюсон. Семья поняла, что у женщины деменция, когда она начала задавать вопрос каждую минуту",
     "Тьерри Анри призвал «Арсенал» не торопиться с возвращением Букайо Сака",
     "Чемпионат Англии. «Ман Сити» примет «Халл», «Ливерпуль» против «Тоттенхэма», «Арсенал» сыграет с «МЮ» в воскресенье",
-    "«Манчестер Сити» примет «Халл» в 16-м туре АПЛ. Начало матча – в 18:00"
+    "«Манчестер Сити» примет «Халл» в 16-м туре АПЛ. Начало матча – в 18:00",
+    "Бывший полузащитник «Астон Виллы» Карлес Хиль может войти в историю МЛС",
+    "Превью 16-го тура АПЛ: «Арсенал» против «Манчестер Юнайтед», испытание для «Ливерпуля» и возвращение Джексона",
+    "Микель Артета не верит в вылет «Манчестер Юнайтед» и предупреждает об опасности команды Почеттино",
+    "Маурисио Почеттино может воссоединиться с Энтони Робинсоном в «Манчестер Юнайтед»",
+    "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
+    "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»"
   ],
   "daily": {
     "2026-12-18": [
@@ -1276,6 +1301,10 @@
       {
         "short": "APLda 16-tur uchrashuvlari bo'lib o'tadi",
         "link": "https://t.me/premliga_uz/1037"
+      },
+      {
+        "short": "Karles Xil MLS tarixiga kirishi mumkin",
+        "link": "https://t.me/premliga_uz/1038"
       }
     ]
   },
