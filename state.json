@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Din Eshton: «Doim Jerrard, Lempard yoki Skoulzdan kim yaxshiroq deb bahslashishardi. Ammo Stiven ularga, Runi va Bekxemga qaraganda mutlaqo boshqa darajada edi, u tamoman o‘zgacha o‘yinchi bo‘lgan»",
-      "short": "Eshton Jerrardni boshqa darajadagi o‘yinchi deb atadi",
-      "body": "Angliya terma jamoasining sobiq hujumchisi Din Eshton Stiven Jerrard o‘z davrining boshqa yulduzlaridan ancha ustun bo‘lganini ta'kidladi.\n\nUning so‘zlariga ko‘ra, Jerrard, Lempard va Skoulz o‘rtasidagi bahslarga qaramay, Stiven Runi, Bekxem va qolganlarga nisbatan mutlaqo boshqa saviyada turgan.\n\nEshton bunday futbolchi bilan birga shug‘ullanib, uni boshqalar fonida ko‘rgandagina uning haqiqiy mahorat darajasini va atrofidagilardan qanchalik ustun bo‘lganini tushunish mumkinligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/976/8/share/40a187_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479768-din-eshton-vsegda-sporili-kto-luchshe-dzherrard-lempard-ili-skoulz-no-.html"
-    },
-    {
       "title": "📊 «Liverpul» «Tottenxem»ga qarshi so‘nggi 6 o‘yinda umumiy 16:4 hisobi bilan 5 g‘alaba va bir durang qayd etdi",
       "short": "«Liverpul» «Tottenxem»ga deyarli 2 yildan beri yutqazmayapti",
       "body": "«Liverpul» deyarli ikki yildan buyon «Tottenxem»ga mag‘lub bo‘lmay kelmoqda.\n\nAPLning 16-turida Andoni Iraola shogirdlari Roberto De Dzerbi jamoasini 2:1 hisobida mag‘lubiyatga uchratdi.\n\nMersisaydliklar londonliklarga so‘nggi marta 2025 yil yanvarida yutqazgandi. O‘shandan buyon ular 5 ta g‘alaba (4:0, 5:1, 2:1, 3:1 va 2:1) qayd etib, bir marta durang (1:1) o‘ynadi. Jamoalarning navbatdagi to‘qnashuvi fevral oyi oxiriga belgilangan.",
@@ -1313,6 +1305,10 @@
       {
         "short": "«Fulxem» qatorasiga 8 o‘yinda g‘alaba qozonmadi",
         "link": "https://t.me/premliga_uz/1096"
+      },
+      {
+        "short": "Eshton Jerrardni boshqa darajadagi o‘yinchi deb atadi",
+        "link": "https://t.me/premliga_uz/1097"
       }
     ]
   },
