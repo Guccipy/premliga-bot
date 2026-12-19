@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Xarvi Barns dubl qayd etdi, «Nyukasl» bir kishi kam bo‘lib qolgan «Brentford»ni tor-mor etdi",
-      "short": "«Nyukasl» «Brentford»ni yirik hisobda mag‘lub etdi",
-      "body": "«Nyukasl» mehmonda «Brentford» ustidan 4:1 hisobida irodali g‘alabani qo‘lga kiritdi. Mattias Yayssle shogirdlari mezonlar darvozabonining chetlatilishidan unumli foydalanib, to‘rtta gol urishga erishdi.\n\nO‘yinda hisobni «Brentford» futbolchisi Dango Uattara ochdi. Biroq ko‘p o‘tmay darvozabon Kuivin Kellexer Joelintonga ishlatgan qo‘polligi uchun qizil kartochka oldi. Shundan so‘ng Xarvi Barns jarima zarbasidan hisobni tenglashtirdi.\n\nIkkinchi bo‘limda mehmonlar ustunlikni to‘liq o‘z qo‘liga oldi. Joelinton, Xarvi Barns va Matias Fernandes-Pardo kiritgan gollar «Nyukasl»ga yirik g‘alaba keltirdi.",
-      "image": "https://britball.net/_nw/157/39322492.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/kharvi_barns_oformil_dubl_njukasl_razgromil_ostavshijsja_v_menshinstve_brentford/2026-12-19-15720"
-    },
-    {
       "title": "⚠️ Djermeyn Pennant «Arsenal»ni Doniell Malen transferidan ogohlantirdi",
       "short": "Pennant «Arsenal»ni Malen transferidan ogohlantirdi",
       "body": "«Arsenal»ning sobiq yarimhimoyachisi Djermeyn Pennant London klubini «Roma» hujumchisi Doniell Malenni sotib olishda ehtiyotkor bo‘lishga chaqirdi. Ekspert niderlandiyalik forvard A Seriyadagi sermaxsulligini Premyer-ligada takrorlay olishiga shubha qilmoqda.\n\n«Arsenal»ning yanvardagi asosiy maqsadi «RB Leyptsig» vingeri Antonio Nusa bo‘lib turibdi, ammo nemis jamoasi uni qishda qo‘yib yubormoqchi emas. Shu sababli «Roma»da 19 ta gol urgan Malen muqobil variant sifatida ko‘rilmoqda.\n\nPennant Malenning avval «Aston Villa»da Premyer-ligada o‘zini ko‘rsata olmaganini eslatib, APL darajasi boshqa chempionatlardan tubdan farq qilishini ta'kidladi.",
@@ -1453,6 +1445,10 @@
       {
         "short": "Iraola Ngumoaning kelajagi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1075"
+      },
+      {
+        "short": "«Nyukasl» «Brentford»ni yirik hisobda mag‘lub etdi",
+        "link": "https://t.me/premliga_uz/1076"
       }
     ]
   },
