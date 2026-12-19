@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Jon Bruksning «Chelsi»ga qarshi o‘yinga tayinlanishi «Aston Villa» muxlislarini quvontirishi mumkin",
-      "short": "Jon Bruks «Chelsi» — «Aston Villa» hakamiga aylandi",
-      "body": "Jon Bruks «Chelsi» va «Aston Villa» o‘rtasidagi dushanba kungi Premyer-liga o‘yiniga bosh hakam etib tayinlandi. Bu tayinlov birmingemliklar muxlislari uchun ijobiy yangilik bo‘lishi mumkin.\n\nBruks boshqargan 9 ta APL uchrashuvida «Aston Villa» 7 marta g‘alaba qozonib, 1 durang va 1 mag‘lubiyat qayd etgan. U joriy mavsumda «Chelsi»ning faqat bitta («Fulxem» ustidan 3:2 hisobidagi g‘alaba) o‘yinini boshqardi.\n\nUnai Emeri jamoasi APLda 11 o‘yindan iborat mag‘lubiyatsiz seriya bilan bormoqda. Turnir jadvalida «Chelsi» 23 ochko bilan 8-o‘rinda, «Villa» esa 22 ochko bilan 9-pog‘onada bormoqda.",
-      "image": "https://britball.net/_nw/156/53630255.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/naznachenie_dzhona_bruksa_na_match_s_chelsi_mozhet_obradovat_bolelshhikov_aston_villy/2026-12-19-15699"
-    },
-    {
       "title": "👀 «Chelsi» Deklan Raysga qiyoslanayotgan futbolchini kuzatmoqda",
       "short": "«Chelsi» Armstrongni kuzatmoqda",
       "body": "«Chelsi» «Everton» yarimhimoyachisi Harrison Armstrongga qiziqish bildirmoqda, ammo yanvarda futbolchi bo‘yicha taklif bilan chiqishi dargumon.\n\nLondonliklar Devid Moyes qo‘l ostidagi o‘yinlari bilan taassurot qoldirayotgan yosh angliyalikni diqqat bilan kuzatmoqda. Armstrong hatto Deklan Raysga qiyoslanmoqda.\n\n«Chelsi» yirik transferlarni yozgacha kechiktirishni ma'qul ko‘rmoqda, ammo boshqa da'vogarlarning faolligi ularni yanvar oyidayoq harakat qilishga majbur qilishi mumkin.",
@@ -1353,6 +1345,10 @@
       {
         "short": "De Dzerbi Mudrikning ijarasi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1045"
+      },
+      {
+        "short": "Jon Bruks «Chelsi» — «Aston Villa» hakamiga aylandi",
+        "link": "https://t.me/premliga_uz/1047"
       }
     ]
   },
