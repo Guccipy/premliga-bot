@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Arbeloaning «Fulxem»i APLda ketma-ket 8 o‘yindan beri g‘alaba qozonmayapti. Bugun — «Lids» bilan 0:3",
-      "short": "«Fulxem» qatorasiga 8 o‘yinda g‘alaba qozonmadi",
-      "body": "«Fulxem» Premyer-liganing navbatdagi uchrashuvida «Lids»ga yirik 0:3 hisobida imkoniyatni boy berdi.\n\nAlvaro Arbeloa shogirdlari APLda ketma-ket 8 ta o‘yindan beri g‘alaba nimaligini bilmay kelmoqda: ushbu oraliqda jamoa 3 bor mag‘lubiyatga uchrab, 5 marta durang o‘ynadi.\n\nPremyer-liganing 16 turidan so‘ng «Fulxem» hisobida 13 ochko bor va jamoa turnir jadvalida vaqtincha 16-o‘rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/975/6/share/9a84f0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479756-fulxem-arbeloa-ne-pobezhdaet-v-apl-8-matchej-podryad-segodnya-03-s-lid.html"
-    },
-    {
       "title": "🗣 Din Eshton: «Doim Jerrard, Lempard yoki Skoulzdan kim yaxshiroq deb bahslashishardi. Ammo Stiven ularga, Runi va Bekxemga qaraganda mutlaqo boshqa darajada edi, u tamoman o‘zgacha o‘yinchi bo‘lgan»",
       "short": "Eshton Jerrardni boshqa darajadagi o‘yinchi deb atadi",
       "body": "Angliya terma jamoasining sobiq hujumchisi Din Eshton Stiven Jerrard o‘z davrining boshqa yulduzlaridan ancha ustun bo‘lganini ta'kidladi.\n\nUning so‘zlariga ko‘ra, Jerrard, Lempard va Skoulz o‘rtasidagi bahslarga qaramay, Stiven Runi, Bekxem va qolganlarga nisbatan mutlaqo boshqa saviyada turgan.\n\nEshton bunday futbolchi bilan birga shug‘ullanib, uni boshqalar fonida ko‘rgandagina uning haqiqiy mahorat darajasini va atrofidagilardan qanchalik ustun bo‘lganini tushunish mumkinligini qo‘shimcha qildi.",
@@ -1317,6 +1309,10 @@
       {
         "short": "Keyta «Liverpul»ning eng yomon transferi deb topildi",
         "link": "https://t.me/premliga_uz/1095"
+      },
+      {
+        "short": "«Fulxem» qatorasiga 8 o‘yinda g‘alaba qozonmadi",
+        "link": "https://t.me/premliga_uz/1096"
       }
     ]
   },
