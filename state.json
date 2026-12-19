@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Roberto De Dzerbi Mateus Fernandesh nega «Tottenxem»dagi o‘rnini yo‘qotganini tushuntirdi",
-      "short": "De Dzerbi Fernandesh zaxirada qolganini tushuntirdi",
-      "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi 85 million funtga sotib olingan yarimhimoyachi Mateus Fernandesh bilan mojarosi borligi haqidagi xabarlarni rad etdi. Mutaxassis portugaliyalik futbolchining iqtidorini yuqori baholadi va undan Rodrigo Bentankurdan o‘rganishda davom etishni so‘radi.\n\nDe Dzerbining ta'kidlashicha, Fernandesh maydondagi vazifasini yaxshiroq tushunishi kerak. Bentankur esa top-darajadagi futbolchi bo‘lgani uchun so‘nggi uchrashuvlarda asosiy tarkibda tushmoqda.\n\nFernandesh ketma-ket ikki o‘yinda maydonga tushmadi. Biroq murabbiy uning «Liverpul»ga qarshi bahsda tarkibga qaytishini istisno etmadi.",
-      "image": "https://britball.net/_nw/157/85233633.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/roberto_de_dzerbi_objasnil_pochemu_mateus_fernandesh_poterjal_mesto_v_sostave_tottenkhehma/2026-12-19-15715"
-    },
-    {
       "title": "🗣 Arauxo «Barsa»dagi ruhiy muammolar haqida: «Bir yildan ortiq uyqu dori ichdim. Xotinim hatto dorilarni yashirardi»",
       "short": "Arauxo ruhiy muammolari haqida gapirdi",
       "body": "«Liverpul»ga ijara berilgan himoyachi Ronald Arauxo «Barselona»dagi faoliyati davomida duch kelgan ruhiy muammolari haqida gapirib berdi. Urugvaylik futbolchi uzoq vaqt davomida uyqu bilan bog‘liq qiyinchiliklarga duch kelganini tan oldi. U uchun «Chelsi»ga qarshi o‘yindagi chetlatish burilish nuqtasi bo‘lgan.\n\n«Bir yildan ortiq vaqt davomida uxlash uchun dorilar ichdim. Xotinim hatto dorilarni yashirib qo‘yardi va ularni ichmasligimni aytardi. Uxlashim uchun ular kerakligini aytib urushardik», — deydi Arauxo.\n\nFutbolchi faoliyatida bir oylik tanaffus olib, mutaxassislarga murojaat qilgan va ko‘plab hamkasblaridan qo‘llab-quvvatlovchi xabarlar olgan.",
@@ -1425,6 +1417,10 @@
       {
         "short": "Barselona Baldedan yakuniy qaror talab qildi",
         "link": "https://t.me/premliga_uz/1066"
+      },
+      {
+        "short": "De Dzerbi Fernandesh zaxirada qolganini tushuntirdi",
+        "link": "https://t.me/premliga_uz/1067"
       }
     ]
   },
