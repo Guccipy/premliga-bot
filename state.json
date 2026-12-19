@@ -899,16 +899,7 @@
     "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
     "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi"
   ],
-  "queue": [
-    {
-      "title": "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi",
-      "short": "Xoland «Xall»ga gol urib seriyasini davom ettirdi",
-      "body": "«Manchester Siti» hujumchisi Erling Xoland klub va terma jamoa miqyosida joriy mavsumdagi 28-o‘yinida 26-golini urdi. U APLning 16-turidan o‘rin olgan «Xall»ga qarshi bahsda hisobni ochdi.\n\nNorvegiyalik forvard Angliya chempionatida ketma-ket 5 ta o‘yinda raqiblar darvozasini ishg‘ol qilmoqda. Bungacha u «Chelsi», «Brentford», «Lids» va «Arsenal» jamoalariga gol urgan edi.\n\nUshbu mavsumda Xoland APLda 16 ta uchrashuv o‘tkazib, o‘z hisobiga 14 ta gol yozdirib qo‘ydi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/942/9/share/ecf981_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479429-u-xolanda-26-golov-v-28-matchax-sezona-forvard-zabil-xallu-15-j-gol-v-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797702061.2721446,
   "recent_originals": [
     "ПСЖ и ещё 3 клуба хотят переманить «марокканского Месси» из академии «Челси»",
@@ -1441,6 +1432,10 @@
       {
         "short": "Endryus Mbappening «Brentford»ga o‘tishi haqida…",
         "link": "https://t.me/premliga_uz/1078"
+      },
+      {
+        "short": "Xoland «Xall»ga gol urib seriyasini davom ettirdi",
+        "link": "https://t.me/premliga_uz/1079"
       }
     ]
   },
