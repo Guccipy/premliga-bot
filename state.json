@@ -899,16 +899,7 @@
     "🎅 «Men yaxshi Santaman»: Erling Xoland rojdestvo an'anasi haqida hazillashdi",
     "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi",
-      "short": "Arteta «Arsenal»dagi yetti yili haqida gapirdi",
-      "body": "Mikel Arteta «Arsenal» boshqaruvidagi yetti yillik davri haqida fikr bildirib, jamoani boshqarish huquqini har kuni o‘z mehnati, odamlarga bo‘lgan munosabati va natijalar bilan isbotlash lozimligini ta'kidladi. Ispaniyalik mutaxassis ushbu sanani yakshanba kuni «Emireyts»da «Manchester Yunayted»ga qarshi uchrashuvda nishonlaydi.\n\n2019 yil dekabrida klubni qabul qilib olgan Arteta jamoani yana yetakchilar safiga qaytardi. Murabbiy yetti yil muqaddam klubda bunchalik uzoq muddat qolishini tasavvur ham qilmaganini va bu lavozim ulkan mas'uliyat yuklashini aytdi.",
-      "image": "https://britball.net/_nw/157/86039413.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/kazhdyj_den_nuzhno_zasluzhivat_pravo_byt_zdes_arteta_vyskazalsja_o_semi_godakh_v_arsenale/2026-12-19-15731"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797724571.5236585,
   "recent_originals": [
     "Алонсо: Роджерс на правильном пути к тому, чтобы стать топ-игроком",
@@ -1333,6 +1324,10 @@
       {
         "short": "Xoland rojdestvo an'anasi haqida hazillashdi",
         "link": "https://t.me/premliga_uz/1107"
+      },
+      {
+        "short": "Arteta «Arsenal»dagi yetti yili haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1108"
       }
     ]
   },
