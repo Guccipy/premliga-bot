@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
-      "short": "Elfik «Liverpul»ga muhabbati haqida gapirdi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraolaning yordamchisi Tommi Elfik bolaligidan mersisaydliklarga muxlislik qilganini aytdi. 39 yoshli mutaxassis uchun o‘tgan yozda murabbiylar shtabiga taklif etilish bolalikdagi orzusining ro‘yobi bo‘ldi.\n\nElfik bolaligida mashhur Candy libosidagi Jon Barns va Ian Rash harakatlarini ko‘rib, shuningdek, liverpullik qo‘shnilari sabab jamoaga ko‘ngil qo‘yganini esladi.\n\n«Brayton», «Bornmut» va «Aston Villa»ning sobiq himoyachisi o‘zi bolalikdan sevgan klubida bosh murabbiyga yordam berish mas'uliyati uning uchun alohida ahamiyat kasb etishini ta'kidladi.",
-      "image": "https://britball.net/_nw/157/25517395.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/tommi_ehlfik_rasskazal_kak_detskaja_ljubov_k_liverpulju_privela_ego_v_klub/2026-12-19-15712"
-    },
-    {
       "title": "🤨 Evra «Manchester Yunayted»dagi sobiq jamoadoshining ko‘z tuzilishi haqida hazillashdi — va Teves bilan birga qah-qah urib kuldi",
       "short": "Evra sobiq jamoadoshi haqida hazillashdi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra «qizil iblislar» safidagi sobiq jamoadoshlaridan birining ko‘z tuzilishi haqida hazil qildi.\n\nFransiyalik sobiq futbolchining bu so‘zlaridan so‘ng, mankunianliklarning yana bir sobiq forvardi Karlos Teves u bilan birgalikda qah-qah urib kulib yubordi.",
@@ -1393,6 +1385,10 @@
       {
         "short": "Alonso Lavianing o‘sishiga baho berdi",
         "link": "https://t.me/premliga_uz/1060"
+      },
+      {
+        "short": "Elfik «Liverpul»ga muhabbati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1061"
       }
     ]
   },
