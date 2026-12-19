@@ -899,16 +899,7 @@
     "🗣 «Safonov — dunyoning eng yaxshi darvozabonlaridan biri, u Martines, Donnarumma va Simondan yaxshiroq. U ko‘proq ishonch bag‘ishlaydi va jamoa natijalariga ko‘proq ta'sir qiladi». Sobiq velopoygachi Pino Matvey haqida",
     "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»",
-      "short": "Amorim «Milan»dagi faoliyati haqida gapirdi",
-      "body": "Ruben Amorim «Manchester Yunayted»dan iste'foga chiqarilganidan keyin «Milan»dagi faoliyati haqida gapirdi. Portugaliyalik mutaxassis iyun oyida «rossoneri» boshqaruviga kelgan edi. A Seriyaning so‘nggi 9 ta o‘yinida 7 ta g‘alaba qozongan jamoa turnir jadvalida peshqadam «Latsio»dan bitta zaxira o‘yini bilan 8 ochko ortda qolib, 3-o‘rinda bormoqda.\n\n«Bu o‘zgacha davr. Bu yerda juda baxtliman. Faoliyatimdagi murakkab palladan so‘ng bunday mehrni tuyish va buyuk klubning bir bo‘lagi ekanimni his etish men uchun chinakamiga alohida ahamiyatga ega. Biroq shanba kuni ham g‘alaba qozonishimiz kerak», — dedi Amorim.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/858/0/share/62a716_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117478580-amorim-o-rabote-v-milane-posle-uvolneniya-iz-myu-posle-slozhnogo-perio.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797676047.7625878,
   "recent_originals": [
     "Руни об «МЮ»: «Удивительно, что у этих игроков такая власть – они ничего не сделали для клуба и не уважают его. Многие думают только о себе. Мне недоело на это смотреть»",
@@ -1305,6 +1296,10 @@
       {
         "short": "Pino: Safonov Martines va Donnarummadan yaxshiroq",
         "link": "https://t.me/premliga_uz/1043"
+      },
+      {
+        "short": "Amorim «Milan»dagi faoliyati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1044"
       }
     ]
   },
