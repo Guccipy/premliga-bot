@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Chelsi» Deklan Raysga qiyoslanayotgan futbolchini kuzatmoqda",
-      "short": "«Chelsi» Armstrongni kuzatmoqda",
-      "body": "«Chelsi» «Everton» yarimhimoyachisi Harrison Armstrongga qiziqish bildirmoqda, ammo yanvarda futbolchi bo‘yicha taklif bilan chiqishi dargumon.\n\nLondonliklar Devid Moyes qo‘l ostidagi o‘yinlari bilan taassurot qoldirayotgan yosh angliyalikni diqqat bilan kuzatmoqda. Armstrong hatto Deklan Raysga qiyoslanmoqda.\n\n«Chelsi» yirik transferlarni yozgacha kechiktirishni ma'qul ko‘rmoqda, ammo boshqa da'vogarlarning faolligi ularni yanvar oyidayoq harakat qilishga majbur qilishi mumkin.",
-      "image": "https://britball.net/_nw/157/75520542.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_sledit_za_igrokom_kotorogo_sravnivajut_s_deklanom_rajsom/2026-12-19-15700"
-    },
-    {
       "title": "🎯 «Fenerbaxche» «Arsenal» futbolchisini ijaraga olish harakatlarini faollashtirdi",
       "short": "«Fenerbaxche» Moskerani ijaraga olmoqchi",
       "body": "«Fenerbaxche» yanvar oyida «Arsenal» markaziy himoyachisi Kristian Moskerani ijaraga olish bo‘yicha harakatlarini kuchaytirdi.\n\n22 yoshli ispaniyalik himoyachi joriy mavsumda o‘yin amaliyoti yetishmasligidan aziyat chekmoqda. Mosquera avgust oyidan buyon Premyer-ligada maydonga tushmadi va «kanonirlar»ning so‘nggi uchta chempionat bahsi qaydnomasiga ham kiritilmadi.\n\nHimoyachiga «Inter» va «Benfika» ham qiziqmoqda, biroq hozirda turk klubi uni taklif qilish ustida eng faol ishlamoqda.",
@@ -1349,6 +1341,10 @@
       {
         "short": "Jon Bruks «Chelsi» — «Aston Villa» hakamiga aylandi",
         "link": "https://t.me/premliga_uz/1047"
+      },
+      {
+        "short": "«Chelsi» Armstrongni kuzatmoqda",
+        "link": "https://t.me/premliga_uz/1048"
       }
     ]
   },
