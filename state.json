@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «O‘sish vaqti keldi»: Xabi Alonso Romeo Lavianing o‘yiniga baho berdi",
-      "short": "Alonso Lavianing o‘sishiga baho berdi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso yarimhimoyachi Romeo Lavianing so‘nggi o‘yinlarini yuqori baholadi. Ispaniyalik mutaxassis futbolchining o‘sishini e'tirof etib, endilikda u bu darajani muntazam saqlab turishi shartligini ta'kidladi.\n\nAlonsoning aytishicha, belgiyalik yarimhimoyachi himoya bilan hujumni bog‘lab, jamoaga maydon markazida zarur muvozanatni taqdim etmoqda.\n\n«U o‘yindan zavq olmoqda va o‘zini yaxshi his qilyapti. Hozir bo‘shashadigan emas, oldinga siljiydigan vaqt. Romeo buni juda yaxshi tushunadi», — dedi Alonso.",
-      "image": "https://britball.net/_nw/157/76086936.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/pora_pribavljat_khabi_alonso_ocenil_progress_romeo_lavii/2026-12-19-15710"
-    },
-    {
       "title": "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
       "short": "Elfik «Liverpul»ga muhabbati haqida gapirdi",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraolaning yordamchisi Tommi Elfik bolaligidan mersisaydliklarga muxlislik qilganini aytdi. 39 yoshli mutaxassis uchun o‘tgan yozda murabbiylar shtabiga taklif etilish bolalikdagi orzusining ro‘yobi bo‘ldi.\n\nElfik bolaligida mashhur Candy libosidagi Jon Barns va Ian Rash harakatlarini ko‘rib, shuningdek, liverpullik qo‘shnilari sabab jamoaga ko‘ngil qo‘yganini esladi.\n\n«Brayton», «Bornmut» va «Aston Villa»ning sobiq himoyachisi o‘zi bolalikdan sevgan klubida bosh murabbiyga yordam berish mas'uliyati uning uchun alohida ahamiyat kasb etishini ta'kidladi.",
@@ -1397,6 +1389,10 @@
       {
         "short": "Raytning kelajagi Ekitikega bog‘liq",
         "link": "https://t.me/premliga_uz/1059"
+      },
+      {
+        "short": "Alonso Lavianing o‘sishiga baho berdi",
+        "link": "https://t.me/premliga_uz/1060"
       }
     ]
   },
