@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Davom etishimiz kerak»: Daniel Farke «Lids»ning yirik g‘alabasidan so‘ng fikr bildirdi",
-      "short": "Farke Lidsning yirik g‘alabasiga baho berdi",
-      "body": "«Lids Yunayted» ustozi Daniel Farke «Fulxem» ustidan qozonilgan 3:0 hisobidagi g‘alabadan keyin o‘z fikrlari bilan o‘rtoqlashdi. Nemis mutaxassisi natijadan mamnunligini, ammo jamoa yanada ko‘proq vaziyatlarni golga aylantirishi kerakligini ta'kidladi.\n\n«Bu qiyin g‘alaba bo‘ldi. Yakuniy pallada sovuqqonlik yetishmadi, o‘ta qulay vaziyatlarni ko‘kka sovurdik, lekin g‘alaba munosib bo‘ldi», — dedi Farke BBC nashriga.\n\nUshbu muvaffaqiyatdan so‘ng «Lids» hisobidagi ochkolar 27 taga yetdi. Farke jamoa 40 ochko to‘plaganidan keyin ham to‘xtab qolmasligi lozimligini bildirdi.",
-      "image": "https://britball.net/_nw/157/65366390.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/nuzhno_prodolzhat_daniehl_farke_vyskazalsja_posle_krupnoj_pobedy_lidsa/2026-12-19-15728"
-    },
-    {
       "title": "🗣 Mareska «Xall» bilan 2:1 haqida: «Man Siti» 80-daqiqagacha har tomonlama mukammal o‘ynadi, ammo gol o‘tkazib yuborgach, qaltiray boshladi. Xoland ikkitadan ko‘proq gol urishi mumkin edi»",
       "short": "Mareska Xall ustidan qozonilgan g‘alaba haqida",
       "body": "«Manchester Siti» bosh murabbiyi Entso Mareska «Xall» ustidan qozonilgan 2:1 hisobidagi g‘alaba haqida fikr bildirdi.\n\n«O‘tkazib yuborilgan golgacha barcha jabhalarda o‘yinimiz mukammal edi. Gol qo‘yib yuborgach esa, biroz sarosimaga tushib qaltiray boshladik. Jarima maydonida Xoland borligini bilgan holda ko‘proq vaziyat yaratishga urinamiz. U bugun ikkita gol urdi, ammo bundan ham ko‘proq urishi mumkin edi».\n\n«Xall» «Brayton» va «shporlar»ni yenggan, «Villa» bilan durang o‘ynagan kuchli jamoa. Shu sababli dastlabki 80 daqiqadan juda mamnunman», — dedi Mareska Sky Sports efirida.",
@@ -1337,6 +1329,10 @@
       {
         "short": "APLda shanba kungi o‘yinlar natijalari",
         "link": "https://t.me/premliga_uz/1102"
+      },
+      {
+        "short": "Farke Lidsning yirik g‘alabasiga baho berdi",
+        "link": "https://t.me/premliga_uz/1103"
       }
     ]
   },
