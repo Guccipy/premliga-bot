@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mareska «Xall» bilan 2:1 haqida: «Man Siti» 80-daqiqagacha har tomonlama mukammal o‘ynadi, ammo gol o‘tkazib yuborgach, qaltiray boshladi. Xoland ikkitadan ko‘proq gol urishi mumkin edi»",
-      "short": "Mareska Xall ustidan qozonilgan g‘alaba haqida",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska «Xall» ustidan qozonilgan 2:1 hisobidagi g‘alaba haqida fikr bildirdi.\n\n«O‘tkazib yuborilgan golgacha barcha jabhalarda o‘yinimiz mukammal edi. Gol qo‘yib yuborgach esa, biroz sarosimaga tushib qaltiray boshladik. Jarima maydonida Xoland borligini bilgan holda ko‘proq vaziyat yaratishga urinamiz. U bugun ikkita gol urdi, ammo bundan ham ko‘proq urishi mumkin edi».\n\n«Xall» «Brayton» va «shporlar»ni yenggan, «Villa» bilan durang o‘ynagan kuchli jamoa. Shu sababli dastlabki 80 daqiqadan juda mamnunman», — dedi Mareska Sky Sports efirida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/983/2/share/148132_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479832-mareska-pro-21-s-xallom-man-siti-igral-idealno-vo-vsex-aspektax-do-80-.html"
-    },
-    {
       "title": "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
       "short": "Iraola Tottenxem bilan o‘yin haqida gapirdi",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL doirasida «Tottenxem» ustidan qozonilgan 2:1 hisobidagi g‘alabadan keyin fikrlarini bildirdi.\n\n«Bu yuqori saviyadagi o‘yin bo‘ldi. Bizda ajoyib bosqichlar va yaxshi imkoniyatlar yuzaga keldi, g‘alabaga mutlaqo loyiq edik. «Tottenxem» har doim xavf tug‘dira oladigan kuchli jamoa», — dedi murabbiy.\n\nIraola Kodi Gakponing o‘yiniga ham to‘xtalib o‘tdi: «U mavsumni juda yaxshi boshladi. Terma jamoada ikki bor jarohat oldi, ammo odatda imkoniyat paydo bo‘lishi bilanoq hujumni juda chiroyli yakunlaydi».",
@@ -1333,6 +1325,10 @@
       {
         "short": "Farke Lidsning yirik g‘alabasiga baho berdi",
         "link": "https://t.me/premliga_uz/1103"
+      },
+      {
+        "short": "Mareska Xall ustidan qozonilgan g‘alaba haqida",
+        "link": "https://t.me/premliga_uz/1104"
       }
     ]
   },
