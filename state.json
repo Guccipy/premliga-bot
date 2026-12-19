@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
-      "short": "Kantona tanho yashashni sinab ko'rmoqchi",
-      "body": "«Manchester Yunayted» va Fransiya terma jamoasining sobiq hujumchisi Erik Kantona bir kun kelib tanho hayot kechirishni sinab ko‘rmoqchi ekanligini tan oldi.\n\n«Mening kumirim — bu mening tog‘amning amakisi. U tog‘ cho‘qqisida, tabiat qo‘ynida, dunyodan uzilgan holda yashagan tarkidunyo qilgan odam edi. Men buni albatta sinab ko‘raman. Bu qilish mumkin bo‘lgan eng jo‘n, ammo o‘zing bilan yolg‘iz qolish nuqtai nazaridan eng qiyin narsa. Va albatta, smartfonsiz», — dedi Kantona.\n\nShuningdek, Kantona smartfonlar va ijtimoiy tarmoqlar bolalar uchun og‘ir og‘u ekanini va kattalar buning uchun mas'uliyatni yoshlar zimmasiga yuklamasliklari kerakligini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/924/9/share/5d8350_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479249-erik-kantona-moj-dvoyurodnyj-dedushka-byl-otshelnikom-zhil-na-vershine.html"
-    },
-    {
       "title": "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»",
       "short": "Shlager futbolchilar va shifokorlar haqida gapirdi",
       "body": "«Nottingem Forest» yarimhimoyachisi Ksaver Shlager futbolchilarning jamiyatdagi imtiyozli mavqeyi haqida fikr bildirdi. 29 yoshli avstriyalik futbolchining ta'kidlashicha, shifokorlar va futbolchilar mehnatini tenglashtirib bo‘lmaydi.\n\n«Futbolchi va shifokorni solishtirsa, kimning mehnati muhimroq? Shifokorniki. Ular hayotni saqlab qolishadi. Men esa hayot qutqarmayman, shunchaki to‘p ortidan yugurib, katta pul olaman. Hammaga bir xil munosabatda bo‘lish kerak, mashhurligi uchun kimdir alohida bo‘lib qolmasligi lozim», — dedi Shlager.\n\nShlager mashg‘ulotlarga velosipedda qatnaydi, xayriya aksiyalarida qatnashadi va Common Goal tashabbusi doirasida maoshining 1 foizini ijtimoiy loyihalarga o‘tkazadi.",
@@ -1413,6 +1405,10 @@
       {
         "short": "Pochettino MYuda kuniga 2 mahal mashg'ulot o'tkazmoqda",
         "link": "https://t.me/premliga_uz/1069"
+      },
+      {
+        "short": "Kantona tanho yashashni sinab ko'rmoqchi",
+        "link": "https://t.me/premliga_uz/1070"
       }
     ]
   },
