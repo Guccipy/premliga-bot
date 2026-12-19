@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📋 «Liverpul» «Tottenxem»ga qarshi o‘yin uchun boshlang‘ich tarkibni e'lon qildi",
-      "short": "«Liverpul»ning tarkibi ma'lum bo‘ldi",
-      "body": "«Liverpul» Premyer-liga doirasidagi «Tottenxem»ga qarshi uchrashuvning asosiy tarkibini aniqlab oldi. Bosh murabbiy Andoni Iraola Aleksander Isak, Florian Virts, Kodi Gakpo va Barkolani ilk daqiqalardanoq maydonga tushirishga qaror qildi.\n\nBoshlang‘ich tarkib: Alisson, Soboslai, Arauxo, Jake, Kerkez, Mak Allister, Nyoni, Virts, Gakpo, Isak, Barkola.\n\nZaxirada esa Mamardashvili, Gomes, Keza, Simikas, Munos, Frimpong, Makkonnell, Koumas va Ngumoa qoldi.\n\n«Liverpul» tur boshlanishida turnir jadvalida to‘rtinchi pog‘onani egallab turgandi.",
-      "image": "https://britball.net/_nw/157/34533000.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_objavil_startovyj_sostav_na_match_s_tottenkhehmom/2026-12-19-15724"
-    },
-    {
       "title": "⚖️ Huper Krukning Xolandga nisbatan folidan so‘ng «Man Siti» foydasiga penalti belgiladi, ammo VARdan keyin qarorini bekor qildi — Erling birinchi bo‘lib qoidani buzgan",
       "short": "«Siti» foydasiga penalti bekor qilindi",
       "body": "APL bahsida «Manchester Siti» «Xall» bilan to‘qnash keldi. Uchrashuvning 53-daqiqasida bosh hakam Saymon Huper jarima maydoniga oshirilgan to‘p paytida Matt Kruksning Erling Xolandga nisbatan fol ishlatgani uchun mehmonlar darvozasiga penalti belgiladi.\n\nBiroq VAR hakamlari Joshua Smit va Pol Xovard Huperning qaroriga qo‘shilmay, uni takroriy lavhani ko‘rishga chaqirdi.\n\nVideoni ko‘rib chiqqach, hakam qarorini bekor qildi va epizodda dastlab Xolandning o‘zi qoidabuzarlik sodir etganini bildirdi.",
@@ -1489,6 +1481,10 @@
       {
         "short": "Pochettino «MYu» bayramini bekor qildi",
         "link": "https://t.me/premliga_uz/1082"
+      },
+      {
+        "short": "«Liverpul»ning tarkibi ma'lum bo‘ldi",
+        "link": "https://t.me/premliga_uz/1083"
       }
     ]
   },
