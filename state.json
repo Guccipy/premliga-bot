@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
-      "short": "«Tottenxem» Marmushni sotib oladi",
-      "body": "Hujumchi Umar Marmush 2027 yilda to‘liq «Tottenxem» futbolchisiga aylanishi mumkin. \n\nJurnalist Fabritsio Romanoning ma'lum qilishicha, London klubi misrlik forvardni «Manchester Siti»dan 50 million funt evaziga sotib oladi. Yana 10 million funt esa bonuslar tariqasida ko‘zda tutilgan.\n\nO‘tgan yozda kelishilgan majburiy sotib olish bandining birdan-bir sharti — «Tottenxem»ning Premyer-ligadagi o‘rnini saqlab qolishidir. «Shporlar» APLda qolishni kafolatlashi bilanoq transfer rasman amalga oshiriladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/906/2/share/526879_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479062-tottenxem-vykupit-marmusha-u-man-siti-za-5010-mln-funtov-esli-ne-vylet.html"
-    },
-    {
       "title": "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda",
       "short": "«Xall»ga nisbatan tergov boshlandi",
       "body": "Angliya mustaqil futbol regulyatori (IFR) «Xall Siti»ga nisbatan tergov boshladi.\n\nBBC xabariga ko‘ra, klub o‘z uy stadioni huquqlarini garovga qo‘yib, IFR roziligisiz kredit olganlikda gumon qilinmoqda. 2025 yilda qabul qilingan qoidalar bo‘yicha, bunday bitimlarga regulyator ruxsati majburiy hisoblanadi. Qoidabuzarlik tasdiqlansa, klub jarimaga tortilishi mumkin, biroq sport sanksiyalari regulyator vakolatiga kirmaydi.\n\n«Xall» tergov bilan hamkorlik qilayotganini ma'lum qildi. Jamoa ayni damda APL turnir jadvalida 6-o‘rinda bormoqda.",
@@ -1385,6 +1377,10 @@
       {
         "short": "Evra sobiq jamoadoshi haqida hazillashdi",
         "link": "https://t.me/premliga_uz/1062"
+      },
+      {
+        "short": "«Tottenxem» Marmushni sotib oladi",
+        "link": "https://t.me/premliga_uz/1063"
       }
     ]
   },
