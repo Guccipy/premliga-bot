@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15418,
-      15419,
-      15420,
-      15417,
       15422,
       15423,
       15424,
@@ -300,7 +296,11 @@
       15725,
       15726,
       15727,
-      15728
+      15728,
+      15729,
+      15730,
+      15731,
+      15732
     ],
     "sportsru": [
       1117463164,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "❌ Entso Mareska «Manchester Siti»ning qishki transferlarini istisno qildi, ammo bitta shart qoldirdi",
-    "🗣 Maurisio Pochettino «Arsenal» bilan o‘yin oldidan «Manchester Yunayted»dagi kadrlar holati haqida gapirdi",
     "🗣 Jon Barns «Liverpul» nega yanvarda katta pul sarflamasligi kerakligini tushuntirdi",
     "📋 «Manchester Yunayted» Pochettinoning shtabiga jarohatlar profilaktikasi bo‘yicha mutaxassis taklif qildi",
     "🇮🇹 Federiko Keza «Liverpul»da o‘yin amaliyoti yetishmasligi sabab Italiyaga qaytishni ko‘rib chiqmoqda",
@@ -897,15 +895,22 @@
     "🗣 «Davom etishimiz kerak»: Daniel Farke «Lids»ning yirik g‘alabasidan so‘ng fikr bildirdi",
     "🗣 Mareska «Xall» bilan 2:1 haqida: «Man Siti» 80-daqiqagacha har tomonlama mukammal o‘ynadi, ammo gol o‘tkazib yuborgach, qaltiray boshladi. Xoland ikkitadan ko‘proq gol urishi mumkin edi»",
     "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
-    "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»"
+    "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»",
+    "🎅 «Men yaxshi Santaman»: Erling Xoland rojdestvo an'anasi haqida hazillashdi",
+    "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi"
   ],
-  "queue": [],
-  "gemini_next": 1797720006.0621712,
+  "queue": [
+    {
+      "title": "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi",
+      "short": "Arteta «Arsenal»dagi yetti yili haqida gapirdi",
+      "body": "Mikel Arteta «Arsenal» boshqaruvidagi yetti yillik davri haqida fikr bildirib, jamoani boshqarish huquqini har kuni o‘z mehnati, odamlarga bo‘lgan munosabati va natijalar bilan isbotlash lozimligini ta'kidladi. Ispaniyalik mutaxassis ushbu sanani yakshanba kuni «Emireyts»da «Manchester Yunayted»ga qarshi uchrashuvda nishonlaydi.\n\n2019 yil dekabrida klubni qabul qilib olgan Arteta jamoani yana yetakchilar safiga qaytardi. Murabbiy yetti yil muqaddam klubda bunchalik uzoq muddat qolishini tasavvur ham qilmaganini va bu lavozim ulkan mas'uliyat yuklashini aytdi.",
+      "image": "https://britball.net/_nw/157/86039413.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kazhdyj_den_nuzhno_zasluzhivat_pravo_byt_zdes_arteta_vyskazalsja_o_semi_godakh_v_arsenale/2026-12-19-15731"
+    }
+  ],
+  "gemini_next": 1797724571.5236585,
   "recent_originals": [
-    "«Лестер», «Ливерпуль» и «Тоттенхэм» добиваются компенсации от «Челси»",
-    "«Челси» направил официальный запрос по трансферу Антонио Нусы",
-    "Алан Ширер поддержал строительство нового стадиона «Ньюкасла»",
-    "Забивает столько же, сколько весь «Тоттенхэм»: почему Вангелис Павлидис нужен лондонцам",
     "Алонсо: Роджерс на правильном пути к тому, чтобы стать топ-игроком",
     "«Валенсия» намерена усилить атаку нападающим «Астон Виллы»",
     "«МЮ» обсуждает с «Аль-Насром» аренду защитника Симакана с правом выкупа за 45 млн фунтов",
@@ -1051,7 +1056,11 @@
     "Мареска про 2:1 с «Халлом»: «Ман Сити» играл идеально во всех аспектах до 80-й минуты, но начал трястись, когда пропустил. Холанд мог забить больше двух голов»",
     "Ираола про 2:1 с «Тоттенхэмом»: «Ливерпуль» создавал моменты и заслужил победу. Это был матч высокого уровня»",
     "Де Дзерби об 1:2 с «Ливерпулем»: «Несправедливо. Мы создали много моментов. Удоджи явно сбили в штрафной, в той ситуации был явный пенальти. Качество игры придает уверенности»",
-    "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»"
+    "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»",
+    "«До пропущенного мяча всё было идеально»: Мареска оценил победу «Манчестер Сити»",
+    "«Я хороший Санта»: Эрлинг Холанд пошутил о своей рождественской традиции",
+    "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
+    "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля"
   ],
   "daily": {
     "2026-12-19": [
@@ -1320,9 +1329,12 @@
       {
         "short": "De Dzerbi Liverpul bilan o‘yindagi hakamlikni tanqid…",
         "link": "https://t.me/premliga_uz/1106"
+      },
+      {
+        "short": "Xoland rojdestvo an'anasi haqida hazillashdi",
+        "link": "https://t.me/premliga_uz/1107"
       }
     ]
   },
-  "digest_sent": "2026-12-19",
-  "last_error": "2026-12-19 22:30 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+  "digest_sent": "2026-12-19"
 }
