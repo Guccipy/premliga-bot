@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15405,
-      15406,
-      15381,
-      15407,
-      15408,
-      15409,
       15410,
       15411,
       15412,
@@ -300,11 +294,15 @@
       15714,
       15687,
       15713,
-      15715
+      15715,
+      15716,
+      15717,
+      15718,
+      15719,
+      15720,
+      15721
     ],
     "sportsru": [
-      1117462773,
-      1117462782,
       1117462811,
       1117462813,
       1117462823,
@@ -602,7 +600,9 @@
       1117479168,
       1117479203,
       1117479249,
-      1117479252
+      1117479252,
+      1117479341,
+      1117479429
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚖️ Shayx Mansur «Manchester Siti»ni sotishga majbur qilinishi mumkin",
-    "🎯 «Manchester Yunayted» «Chelsi» bilan Palmer va Gyusto bo‘yicha muzokaralar boshlamoqchi",
-    "🏆 Dyokeresh Shvetsiyada yil futbolchisi sifatida «Oltin to‘p»ni qo‘lga kiritdi — terma jamoa va «Arsenal»dagi hissasi uchun",
-    "🏆 «Monako», «Frayburg», «Atalanta», «Brayton» Konferensiyalar ligasi 1/8 finaliga chiqdi, «Srvena Zvezda», «Ayaks» va «Xetafe» pley-offda o‘ynaydi. «Kayrat» musobaqadan chiqib ketdi",
-    "🏆 «Man Siti» Liga kubogi yarimfinalida «Everton» bilan, «Liverpul» esa «Kristal Pelas» bilan o‘ynaydi",
-    "🔄 Transferlar dayjesti: Xoland «Barselona»ga qiziqmoqda, «Chelsi» Nusa uchun kurashadi, Lempard esa Mauntni xohlamoqda",
-    "🟢 Xulian Alvares «Chelsi»ga ehtimoliy transferga «yashil chiroq» yoqdi",
-    "⚔️ «Manchester Siti» – «Xall»: tarkibiy yangiliklar, asosiy intrigalar, o‘yin prognozi va onlayn translyatsiya",
     "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
     "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
     "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»",
@@ -897,19 +889,76 @@
     "🗣 Arauxo «Barsa»dagi ruhiy muammolar haqida: «Bir yildan ortiq uyqu dori ichdim. Xotinim hatto dorilarni yashirardi»",
     "🏃‍♂️ Pochettino «Pelas»dan uchralgan mag‘lubiyatdan so‘ng «MYu»da kuniga ikki mahal mashg‘ulot joriy etdi: «Futbolchilarga og‘ir bo‘ldi, ammo bu jazo emas»",
     "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
-    "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»"
+    "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»",
+    "🎯 Dushan Vlaxovich «Tottenxem»ga o‘tishga rozilik berdi — londonliklar 35 mln yevrolik taklif tayyorlamoqda",
+    "💬 Eyden Xeven Pochettino bilan suhbatdan so‘ng «Manchester Yunayted»dagi o‘rni uchun kurashishga tayyor",
+    "⚖️ Antoniga «Manchester Yunayted»da o‘ynagan davrida sobiq sevgilisiga hujum qilganlik ayblovi qo‘yildi",
+    "🗣 «Uni olib qolmoqchimiz»: Andoni Iraola Rio Ngumoaning kelajagi haqida gapirdi",
+    "⚡️ Xarvi Barns dubl qayd etdi, «Nyukasl» bir kishi kam bo‘lib qolgan «Brentford»ni tor-mor etdi",
+    "⚠️ Djermeyn Pennant «Arsenal»ni Doniell Malen transferidan ogohlantirdi",
+    "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
+    "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi"
   ],
-  "queue": [],
-  "gemini_next": 1797697195.63229,
+  "queue": [
+    {
+      "title": "💬 Eyden Xeven Pochettino bilan suhbatdan so‘ng «Manchester Yunayted»dagi o‘rni uchun kurashishga tayyor",
+      "short": "Xeven «MYu»dagi o‘rni uchun kurashmoqchi",
+      "body": "«Manchester Yunayted» himoyachisi Eyden Xeven bosh murabbiy Maurisio Pochettino bilan o‘tkazilgan shaxsiy suhbatdan so‘ng asosiy tarkibdagi o‘rni uchun kurashish niyatida. 20 yoshli futbolchi yangi murabbiy unga ishonch bildirayotganini his qilmoqda.\n\nAvvalroq o‘yin amaliyoti kamligi sababli angliyalik futbolchi ijaraga ketishi mumkinligi aytilgandi. Biroq o‘tgan haftadagi muzokaralardan so‘ng vaziyat o‘zgardi va «MYu» allaqachon «Borussiya Dortmund»ning qiziqishini rad etdi.\n\nMankunianliklar yosh himoyachini olib qolmoqchi bo‘lsa-da, qishki transfer oynasida yangi markaziy himoyachi sotib olish variantini ham ko‘rib chiqmoqda.",
+      "image": "https://britball.net/_nw/157/46693875.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehjden_kheven_gotov_borotsja_za_mesto_v_manchester_junajted_posle_razgovora_s_pochettino/2026-12-19-15717"
+    },
+    {
+      "title": "⚖️ Antoniga «Manchester Yunayted»da o‘ynagan davrida sobiq sevgilisiga hujum qilganlik ayblovi qo‘yildi",
+      "short": "Antoniga sobiq sevgilisiga hujum ayblovi qo‘yildi",
+      "body": "«Manchester Yunayted»ning sobiq futbolchisi Antoniga sobiq sevgilisi Gabriela Kavallinga hujum qilgani bo‘yicha rasman ayblov qo‘yildi. Gap 2021–2023 yillar oralig‘ida Buyuk Britaniyada sodir bo‘lgan hodisalar haqida bormoqda.\n\nSan-Paulu prokuraturasi braziliyalik vingerga nisbatan ikki epizod bo‘yicha tan jarohati yetkazish ayblovini ilgari surdi. Hodisalardan biri 2023 yil yanvarida Manchesterdagi mehmonxonada, ikkinchisi esa o‘sha yilning may oyida yuz bergan deb ko‘rsatilgan.\n\nHozirda Ispaniyaning «Betis» klubida o‘ynayotgan futbolchi ustidan Braziliya qonunchiligiga ko‘ra sud jarayoni boshlanishi kutilmoqda. Ayblov e'lon qilinishi uni aybdor deb topishni anglatmaydi.",
+      "image": "https://britball.net/_nw/157/82540675.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/antoni_predjavili_obvinenija_v_napadenii_na_byvshuju_devushku_vo_vremja_vystuplenij_za_manchester_junajted/2026-12-19-15718"
+    },
+    {
+      "title": "🗣 «Uni olib qolmoqchimiz»: Andoni Iraola Rio Ngumoaning kelajagi haqida gapirdi",
+      "short": "Iraola Ngumoaning kelajagi haqida gapirdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola 18 yoshli futbolchi Rio Ngumoa klub bilan yangi uzoq muddatli shartnoma imzolashiga umid bildirdi. Mutaxassis yosh o‘yinchining o‘sishidan mamnun va u jamoada rivojlanishda davom etishiga ishonmoqda.\n\nIraola yaqinda Trey Nyoni bilan shartnoma uzaytirilganini eslatib, Ngumoa bilan ham muzokaralar xuddi shunday muvaffaqiyatli yakunlanishiga umid qilishini aytdi.\n\nShuningdek, angliyalik iqtidorli futbolchiga Myunxenning «Bavariya» klubi qiziqish bildirmoqda. Nemis klubi vaziyatni diqqat bilan kuzatmoqda va faqat shartnoma bo‘yicha kelishuv amalga oshmasa, «Liverpul»ga murojaat qilishga tayyor.",
+      "image": "https://britball.net/_nw/157/26732368.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/my_khotim_ego_ostavit_andoni_iraola_vyskazalsja_o_budushhem_rio_ngumoa/2026-12-19-15719"
+    },
+    {
+      "title": "⚡️ Xarvi Barns dubl qayd etdi, «Nyukasl» bir kishi kam bo‘lib qolgan «Brentford»ni tor-mor etdi",
+      "short": "«Nyukasl» «Brentford»ni yirik hisobda mag‘lub etdi",
+      "body": "«Nyukasl» mehmonda «Brentford» ustidan 4:1 hisobida irodali g‘alabani qo‘lga kiritdi. Mattias Yayssle shogirdlari mezonlar darvozabonining chetlatilishidan unumli foydalanib, to‘rtta gol urishga erishdi.\n\nO‘yinda hisobni «Brentford» futbolchisi Dango Uattara ochdi. Biroq ko‘p o‘tmay darvozabon Kuivin Kellexer Joelintonga ishlatgan qo‘polligi uchun qizil kartochka oldi. Shundan so‘ng Xarvi Barns jarima zarbasidan hisobni tenglashtirdi.\n\nIkkinchi bo‘limda mehmonlar ustunlikni to‘liq o‘z qo‘liga oldi. Joelinton, Xarvi Barns va Matias Fernandes-Pardo kiritgan gollar «Nyukasl»ga yirik g‘alaba keltirdi.",
+      "image": "https://britball.net/_nw/157/39322492.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kharvi_barns_oformil_dubl_njukasl_razgromil_ostavshijsja_v_menshinstve_brentford/2026-12-19-15720"
+    },
+    {
+      "title": "⚠️ Djermeyn Pennant «Arsenal»ni Doniell Malen transferidan ogohlantirdi",
+      "short": "Pennant «Arsenal»ni Malen transferidan ogohlantirdi",
+      "body": "«Arsenal»ning sobiq yarimhimoyachisi Djermeyn Pennant London klubini «Roma» hujumchisi Doniell Malenni sotib olishda ehtiyotkor bo‘lishga chaqirdi. Ekspert niderlandiyalik forvard A Seriyadagi sermaxsulligini Premyer-ligada takrorlay olishiga shubha qilmoqda.\n\n«Arsenal»ning yanvardagi asosiy maqsadi «RB Leyptsig» vingeri Antonio Nusa bo‘lib turibdi, ammo nemis jamoasi uni qishda qo‘yib yubormoqchi emas. Shu sababli «Roma»da 19 ta gol urgan Malen muqobil variant sifatida ko‘rilmoqda.\n\nPennant Malenning avval «Aston Villa»da Premyer-ligada o‘zini ko‘rsata olmaganini eslatib, APL darajasi boshqa chempionatlardan tubdan farq qilishini ta'kidladi.",
+      "image": "https://britball.net/_nw/157/90346743.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dzhermejn_pennant_predosterjog_arsenal_ot_transfera_donella_malena/2026-12-19-15721"
+    },
+    {
+      "title": "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
+      "short": "Endryus Mbappening «Brentford»ga o‘tishi haqida hazillashdi",
+      "body": "«Brentford» bosh murabbiyi Kit Endryus «Xall» ustozi Sergey Yakirovichning Fabio Karvalyo transferiga qiziqishi haqidagi savolga javob berayotib, «Real» hujumchisi Kilian Mbappe haqida hazil qildi.\n\n«Agar kimdir uchun qiziq bo‘lsa, xo‘jayinimizning sevimli futbolchisi — Mbappe. Ehtimol, uning transferi bo‘yicha ham kelishuvga erishsa bo‘lardi», — dedi Endryus.\n\nAyni paytda klublar o‘rtasidagi transfer mish-mishlari va murabbiylarning o‘zaro fikr almashishlari futbol jamoatchiligida qiziqish uyg‘otmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/934/1/share/4a85ae_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479341-trener-brentforda-endryus-mbappe-lyubimyj-igrok-nashego-vladelcza-vozm.html"
+    },
+    {
+      "title": "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi",
+      "short": "Xoland «Xall»ga gol urib seriyasini davom ettirdi",
+      "body": "«Manchester Siti» hujumchisi Erling Xoland klub va terma jamoa miqyosida joriy mavsumdagi 28-o‘yinida 26-golini urdi. U APLning 16-turidan o‘rin olgan «Xall»ga qarshi bahsda hisobni ochdi.\n\nNorvegiyalik forvard Angliya chempionatida ketma-ket 5 ta o‘yinda raqiblar darvozasini ishg‘ol qilmoqda. Bungacha u «Chelsi», «Brentford», «Lids» va «Arsenal» jamoalariga gol urgan edi.\n\nUshbu mavsumda Xoland APLda 16 ta uchrashuv o‘tkazib, o‘z hisobiga 14 ta gol yozdirib qo‘ydi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/942/9/share/ecf981_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479429-u-xolanda-26-golov-v-28-matchax-sezona-forvard-zabil-xallu-15-j-gol-v-.html"
+    }
+  ],
+  "gemini_next": 1797702061.2721446,
   "recent_originals": [
-    "Стало известно, как «Барселона» тайно купила игрока «Арсенала»",
-    "«Трабзонспор» намерен выкупить Андре Онана у «Манчестер Юнайтед»",
-    "«Ливерпуль» намерен отправить в аренду игрока, забившего 18 голов в 15 матчах",
-    "Райан Аит-Нури может покинуть «Манчестер Сити» ради трансфера в «Атлетико»",
-    "«Ливерпуль» всерьёз рассматривает трансфер Ламина Камара в январе",
-    "«Арсенал» активизировал наблюдение за 17-летним талантом «Милана»",
-    "Эрлинг Холанд стал главной трансферной целью «Барселоны» на лето 2027 года",
-    "Даже при счёте 4:0 нет спокойствия: Почему «Ливерпулю» пора обновлять оборону",
     "ПСЖ и ещё 3 клуба хотят переманить «марокканского Месси» из академии «Челси»",
     "Фабрицио Романо рассказал о проблемах Джона Стоунза в «Интере»: «Челси» может вернуть защитника в АПЛ",
     "Андони Ираола нашёл неожиданную альтернативу Александеру Исаку",
@@ -1051,7 +1100,15 @@
     "Араухо о психологических проблемах в «Барсе»: «Больше года я принимал снотворное. Жена даже прятала от меня таблетки, мы ссорились из-за этого»",
     "Почеттино ввел двухразовые тренировки в «МЮ» после поражения от «Пэлас»: «Игрокам было тяжело, они к такому не привыкли. Но это не наказание»",
     "Эрик Кантона: «Мой двоюродный дедушка был отшельником, жил на вершине горы. Я обязательно попробую. Это самое простое, что можно сделать, но самое сложное – быть наедине с собой»",
-    "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»"
+    "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»",
+    "Душан Влахович согласовал переход в «Тоттенхэм» — лондонцы готовят предложение на €35 млн",
+    "Эйден Хевен готов бороться за место в «Манчестер Юнайтед» после разговора с Почеттино",
+    "Антони предъявили обвинения в нападении на бывшую девушку во время выступлений за «Манчестер Юнайтед»",
+    "«Мы хотим его оставить»: Андони Ираола высказался о будущем Рио Нгумоа",
+    "Харви Барнс оформил дубль, «Ньюкасл» разгромил оставшийся в меньшинстве «Брентфорд»",
+    "Джермейн Пеннант предостерёг «Арсенал» от трансфера Доньелла Малена",
+    "Эндрюс об интересе «Халла» к Карвалью: «Возможно, по поводу перехода Мбаппе тоже можно было бы договориться, он любимый игрок владельца «Брентфорда»",
+    "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»"
   ],
   "daily": {
     "2026-12-18": [
@@ -1404,9 +1461,12 @@
       {
         "short": "Shlager futbolchilar va shifokorlar haqida gapirdi",
         "link": "https://t.me/premliga_uz/1071"
+      },
+      {
+        "short": "Vlaxovich «Tottenxem»ga o‘tishga rozi bo‘ldi",
+        "link": "https://t.me/premliga_uz/1072"
       }
     ]
   },
-  "digest_sent": "2026-12-18",
-  "last_error": "2026-12-19 16:09 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+  "digest_sent": "2026-12-18"
 }
