@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Fenerbaxche» «Arsenal» futbolchisini ijaraga olish harakatlarini faollashtirdi",
-      "short": "«Fenerbaxche» Moskerani ijaraga olmoqchi",
-      "body": "«Fenerbaxche» yanvar oyida «Arsenal» markaziy himoyachisi Kristian Moskerani ijaraga olish bo‘yicha harakatlarini kuchaytirdi.\n\n22 yoshli ispaniyalik himoyachi joriy mavsumda o‘yin amaliyoti yetishmasligidan aziyat chekmoqda. Mosquera avgust oyidan buyon Premyer-ligada maydonga tushmadi va «kanonirlar»ning so‘nggi uchta chempionat bahsi qaydnomasiga ham kiritilmadi.\n\nHimoyachiga «Inter» va «Benfika» ham qiziqmoqda, biroq hozirda turk klubi uni taklif qilish ustida eng faol ishlamoqda.",
-      "image": "https://britball.net/_nw/157/34564341.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fenerbakhche_aktiviziroval_popytki_arendovat_igroka_arsenala/2026-12-19-15701"
-    },
-    {
       "title": "❌ «Bayer» «Everton»ning Kristian Kofane bo‘yicha 60 mln yevrolik taklifini rad etdi",
       "short": "«Bayer» «Everton»ning 60 mlnlik taklifini rad etdi",
       "body": "Leverkuzenning «Bayer» klubi «Everton»ning hujumchi Kristian Kofane bo‘yicha umumiy qiymati 60 million yevrolik taklifini rad etdi.\n\nMersisaydliklar hujum chizig‘ini kuchaytirish uchun kamerunlik forvard evaziga 40 million yevro to‘lashga va yana 20 million yevroni bonus sifatida taqdim etishga tayyor edi.\n\nKofanening o‘zi klubini o‘zgartirishdan manfaatdor, biroq «Bayer» rahbariyatiga bu shartlar ma'qul kelmadi. Nemis klubi forvard uchun 100 million yevro talab qilgandi. Kurashga «Arsenal» ham aralashishi mumkin.",
@@ -1345,6 +1337,10 @@
       {
         "short": "«Chelsi» Armstrongni kuzatmoqda",
         "link": "https://t.me/premliga_uz/1048"
+      },
+      {
+        "short": "«Fenerbaxche» Moskerani ijaraga olmoqchi",
+        "link": "https://t.me/premliga_uz/1049"
       }
     ]
   },
