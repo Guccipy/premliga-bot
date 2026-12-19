@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
-      "short": "Donnarummaning xatosi golga olib keldi",
-      "body": "Janluidji Donnarumma yana gol bilan yakunlangan qo‘pol xatoga yo‘l qo‘ydi.\n\n«Manchester Siti» 86-daqiqagacha «Xall» ustidan 2:0 hisobida g‘alaba qozonayotgan edi. Biroq italiyalik darvozabon ikki metr narida turgan Ilyas Ansaxning yonidan to‘pni sherigiga oshirmoqchi bo‘ldi. Nemis hujumchisi to‘pni ilib ketib, posbonni aldab o‘tdi va bo‘sh darvozani aniq nishonga oldi.\n\n27 yoshli Donnarumma joriy mavsumda darvozasiga gol olib kelgan uchinchi xatoga yo‘l qo‘ydi — bu APLdagi eng yomon ko‘rsatkichdir.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/956/8/share/e8103b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479568-posle-oshibki-donnarummy-xall-zabil-man-siti-ansax-perexvatil-pas-vrat.html"
-    },
-    {
       "title": "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
       "short": "«Man Siti» ketma-ket ikkita o‘yinda yutdi",
       "body": "«Manchester Siti» so‘nggi ikki oy ichida birinchi marta ketma-ket ikki bor g‘alaba nashidasini surdi.\n\nEntso Mareska jamoasi Premyer-liganing 16-turida «Xall» ustidan 2:1 hisobida ustun keldi. 15 dekabr kuni esa Angliya liga kubogida «Bredford» tor-mor etilgan edi (5:0). Bungacha «shaharliklar» so‘nggi marta oktyabr oyi o‘rtalarida ketma-ket g‘alabalarni qayd etgan edi.\n\n«Manchester Siti» 26 dekabr kuni safarda «Nyukasl» mehmoni bo‘ladi.",
@@ -1477,6 +1469,10 @@
       {
         "short": "«Luton» darvozabonni ijaraga oldi",
         "link": "https://t.me/premliga_uz/1085"
+      },
+      {
+        "short": "Donnarummaning xatosi golga olib keldi",
+        "link": "https://t.me/premliga_uz/1086"
       }
     ]
   },
