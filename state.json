@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
-      "short": "Iraola Tottenxem bilan o‘yin haqida gapirdi",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL doirasida «Tottenxem» ustidan qozonilgan 2:1 hisobidagi g‘alabadan keyin fikrlarini bildirdi.\n\n«Bu yuqori saviyadagi o‘yin bo‘ldi. Bizda ajoyib bosqichlar va yaxshi imkoniyatlar yuzaga keldi, g‘alabaga mutlaqo loyiq edik. «Tottenxem» har doim xavf tug‘dira oladigan kuchli jamoa», — dedi murabbiy.\n\nIraola Kodi Gakponing o‘yiniga ham to‘xtalib o‘tdi: «U mavsumni juda yaxshi boshladi. Terma jamoada ikki bor jarohat oldi, ammo odatda imkoniyat paydo bo‘lishi bilanoq hujumni juda chiroyli yakunlaydi».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/989/2/share/61c949_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479892-iraola-pro-21-s-tottenxemom-liverpul-sozdaval-momenty-i-zasluzhil-pobe.html"
-    },
-    {
       "title": "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»",
       "short": "De Dzerbi Liverpul bilan o‘yindagi hakamlikni tanqid qildi",
       "body": "«Tottenxem» ustozi Roberto De Dzerbi «Liverpul»ga qarshi bahsdagi (1:2) mag‘lubiyat va hakam Kris Kavana qarorlariga munosabat bildirdi.\n\n«Adolatsiz natija, mag‘lubiyatga loyiq emasdik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida yaqqol yiqitishdi va u yerda ochiqchasiga penalti bor edi. Vaziyatni ikki bor qayta ko‘rib chiqdim, u yerda 100 foizlik penalti borligini ko‘rmaslikning iloji yo‘q», — dedi murabbiy.\n\nShuningdek, u jamoasining namoyish etgan o‘yin sifati kelgusida ishonch bag‘ishlashini va faqatgina hujumlarni yakunlashda o‘sish kerakligini aytib o‘tdi.",
@@ -1329,6 +1321,10 @@
       {
         "short": "Mareska Xall ustidan qozonilgan g‘alaba haqida",
         "link": "https://t.me/premliga_uz/1104"
+      },
+      {
+        "short": "Iraola Tottenxem bilan o‘yin haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1105"
       }
     ]
   },
