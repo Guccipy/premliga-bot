@@ -899,16 +899,7 @@
     "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
     "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»",
-      "short": "Shlager futbolchilar va shifokorlar haqida gapirdi",
-      "body": "«Nottingem Forest» yarimhimoyachisi Ksaver Shlager futbolchilarning jamiyatdagi imtiyozli mavqeyi haqida fikr bildirdi. 29 yoshli avstriyalik futbolchining ta'kidlashicha, shifokorlar va futbolchilar mehnatini tenglashtirib bo‘lmaydi.\n\n«Futbolchi va shifokorni solishtirsa, kimning mehnati muhimroq? Shifokorniki. Ular hayotni saqlab qolishadi. Men esa hayot qutqarmayman, shunchaki to‘p ortidan yugurib, katta pul olaman. Hammaga bir xil munosabatda bo‘lish kerak, mashhurligi uchun kimdir alohida bo‘lib qolmasligi lozim», — dedi Shlager.\n\nShlager mashg‘ulotlarga velosipedda qatnaydi, xayriya aksiyalarida qatnashadi va Common Goal tashabbusi doirasida maoshining 1 foizini ijtimoiy loyihalarga o‘tkazadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/925/2/share/8e0f4e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479252-xavbek-nottingema-shlager-vrachi-spasayut-zhizni-a-ya-prosto-begayu-za.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797695956.337767,
   "recent_originals": [
     "Стало известно, как «Барселона» тайно купила игрока «Арсенала»",
@@ -1409,6 +1400,10 @@
       {
         "short": "Kantona tanho yashashni sinab ko'rmoqchi",
         "link": "https://t.me/premliga_uz/1070"
+      },
+      {
+        "short": "Shlager futbolchilar va shifokorlar haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1071"
       }
     ]
   },
