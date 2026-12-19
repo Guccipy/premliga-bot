@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15379,
-      15414,
-      15415,
-      15416,
       15418,
       15419,
       15420,
@@ -300,13 +296,13 @@
       15689,
       15722,
       15723,
-      15724
+      15724,
+      15725,
+      15726,
+      15727,
+      15728
     ],
     "sportsru": [
-      1117463130,
-      1117463150,
-      1117463159,
-      1117463181,
       1117463164,
       1117463191,
       1117463211,
@@ -602,7 +598,11 @@
       1117479768,
       1117479804,
       1117479827,
-      1117479837
+      1117479837,
+      1117479832,
+      1117479892,
+      1117479924,
+      1117479948
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🌟 APL klublari uchun umid: Endrik «Real»dan ketish istagini ochiq e'lon qildi",
-    "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»",
-    "🗣 Mareska «Siti» haqida: «Birinchi kundan baxtliman, ammo mashg‘ulot o‘tkazishga imkoniyat yo‘qligi achinarli. Har ikki kunda o‘yin bo‘lsa, vaqt umuman qolmaydi»",
-    "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bu qutulib qolishning yagona yo‘li emas. «Tottenxem»da 1,5 yil bir funt ham sarflamay YECHL finaliga chiqqanmiz. Qaror qabul qilishda ishtirok etaman»",
-    "👀 Reshford «Kristal Pelas»dan uchralgan mag‘lubiyatdan so‘ng tungi klubda ko‘rindi. Pochettino «MYu» hujumchisiga jamoa qoidalarini buzmaganini aytdi",
-    "❌ «Chelsi» yanvarda yirik transferlarni rejalashtirmayapti va e'tiborini yozga qaratadi",
     "❌ Entso Mareska «Manchester Siti»ning qishki transferlarini istisno qildi, ammo bitta shart qoldirdi",
     "🗣 Maurisio Pochettino «Arsenal» bilan o‘yin oldidan «Manchester Yunayted»dagi kadrlar holati haqida gapirdi",
     "🗣 Jon Barns «Liverpul» nega yanvarda katta pul sarflamasligi kerakligini tushuntirdi",
@@ -897,19 +891,58 @@
     "🗣 Din Eshton: «Doim Jerrard, Lempard yoki Skoulzdan kim yaxshiroq deb bahslashishardi. Ammo Stiven ularga, Runi va Bekxemga qaraganda mutlaqo boshqa darajada edi, u tamoman o‘zgacha o‘yinchi bo‘lgan»",
     "📊 «Liverpul» «Tottenxem»ga qarshi so‘nggi 6 o‘yinda umumiy 16:4 hisobi bilan 5 g‘alaba va bir durang qayd etdi",
     "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
-    "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi"
+    "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi",
+    "💰 «Liverpul» Artur Avom bo‘yicha taklif tayyorlamoqda: transfer 12 mln yevroga tushishi mumkin",
+    "⚡️ Xolandning dubli «Manchester Siti»ga g‘alaba keltirdi, «Lids» «Fulxem» darvozasiga uchta to‘p kiritdi, «Bornmut» esa «Koventri» bilan ochko yo‘qotdi",
+    "🗣 «Davom etishimiz kerak»: Daniel Farke «Lids»ning yirik g‘alabasidan so‘ng fikr bildirdi",
+    "🗣 Mareska «Xall» bilan 2:1 haqida: «Man Siti» 80-daqiqagacha har tomonlama mukammal o‘ynadi, ammo gol o‘tkazib yuborgach, qaltiray boshladi. Xoland ikkitadan ko‘proq gol urishi mumkin edi»",
+    "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
+    "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»"
   ],
-  "queue": [],
-  "gemini_next": 1797716377.532328,
+  "queue": [
+    {
+      "title": "⚡️ Xolandning dubli «Manchester Siti»ga g‘alaba keltirdi, «Lids» «Fulxem» darvozasiga uchta to‘p kiritdi, «Bornmut» esa «Koventri» bilan ochko yo‘qotdi",
+      "short": "APLda shanba kungi o‘yinlar natijalari",
+      "body": "Premyer-liganing 16-turida uch uchrashuv yakunlandi. «Lids» bir kishi kam bo‘lib qolgan «Fulxem»ni 3:0 hisobida mag‘lub etdi: Kalvert-Lyuin dubl qayd etdi, yana bir gol Deniel Jeyms hisobiga yozildi.\n\n«Manchester Siti» o‘z maydonida «Xall»dan ustun keldi (2:1). Holand ikkita to‘p kiritib dublga erishdi, mehmonlardan esa Ansax javob qaytardi.\n\n«Bornmut» o‘z uyida «Koventri Siti» bilan 1:1 hisobida durang o‘ynadi. Mezbonlar Silva goli evaziga oldinga chiqqan bo‘lsa, 89-daqiqada Sakamoto muvozanatni tikladi.",
+      "image": "https://britball.net/_nw/157/90537880.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dubl_kholanda_prinjos_manchester_siti_pobedu_lids_zabil_trizhdy_fulkhehmu_a_bornmut_poterjal_ochki_s_koventri/2026-12-19-15727"
+    },
+    {
+      "title": "🗣 «Davom etishimiz kerak»: Daniel Farke «Lids»ning yirik g‘alabasidan so‘ng fikr bildirdi",
+      "short": "Farke Lidsning yirik g‘alabasiga baho berdi",
+      "body": "«Lids Yunayted» ustozi Daniel Farke «Fulxem» ustidan qozonilgan 3:0 hisobidagi g‘alabadan keyin o‘z fikrlari bilan o‘rtoqlashdi. Nemis mutaxassisi natijadan mamnunligini, ammo jamoa yanada ko‘proq vaziyatlarni golga aylantirishi kerakligini ta'kidladi.\n\n«Bu qiyin g‘alaba bo‘ldi. Yakuniy pallada sovuqqonlik yetishmadi, o‘ta qulay vaziyatlarni ko‘kka sovurdik, lekin g‘alaba munosib bo‘ldi», — dedi Farke BBC nashriga.\n\nUshbu muvaffaqiyatdan so‘ng «Lids» hisobidagi ochkolar 27 taga yetdi. Farke jamoa 40 ochko to‘plaganidan keyin ham to‘xtab qolmasligi lozimligini bildirdi.",
+      "image": "https://britball.net/_nw/157/65366390.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/nuzhno_prodolzhat_daniehl_farke_vyskazalsja_posle_krupnoj_pobedy_lidsa/2026-12-19-15728"
+    },
+    {
+      "title": "🗣 Mareska «Xall» bilan 2:1 haqida: «Man Siti» 80-daqiqagacha har tomonlama mukammal o‘ynadi, ammo gol o‘tkazib yuborgach, qaltiray boshladi. Xoland ikkitadan ko‘proq gol urishi mumkin edi»",
+      "short": "Mareska Xall ustidan qozonilgan g‘alaba haqida",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska «Xall» ustidan qozonilgan 2:1 hisobidagi g‘alaba haqida fikr bildirdi.\n\n«O‘tkazib yuborilgan golgacha barcha jabhalarda o‘yinimiz mukammal edi. Gol qo‘yib yuborgach esa, biroz sarosimaga tushib qaltiray boshladik. Jarima maydonida Xoland borligini bilgan holda ko‘proq vaziyat yaratishga urinamiz. U bugun ikkita gol urdi, ammo bundan ham ko‘proq urishi mumkin edi».\n\n«Xall» «Brayton» va «shporlar»ni yenggan, «Villa» bilan durang o‘ynagan kuchli jamoa. Shu sababli dastlabki 80 daqiqadan juda mamnunman», — dedi Mareska Sky Sports efirida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/983/2/share/148132_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479832-mareska-pro-21-s-xallom-man-siti-igral-idealno-vo-vsex-aspektax-do-80-.html"
+    },
+    {
+      "title": "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
+      "short": "Iraola Tottenxem bilan o‘yin haqida gapirdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL doirasida «Tottenxem» ustidan qozonilgan 2:1 hisobidagi g‘alabadan keyin fikrlarini bildirdi.\n\n«Bu yuqori saviyadagi o‘yin bo‘ldi. Bizda ajoyib bosqichlar va yaxshi imkoniyatlar yuzaga keldi, g‘alabaga mutlaqo loyiq edik. «Tottenxem» har doim xavf tug‘dira oladigan kuchli jamoa», — dedi murabbiy.\n\nIraola Kodi Gakponing o‘yiniga ham to‘xtalib o‘tdi: «U mavsumni juda yaxshi boshladi. Terma jamoada ikki bor jarohat oldi, ammo odatda imkoniyat paydo bo‘lishi bilanoq hujumni juda chiroyli yakunlaydi».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/989/2/share/61c949_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479892-iraola-pro-21-s-tottenxemom-liverpul-sozdaval-momenty-i-zasluzhil-pobe.html"
+    },
+    {
+      "title": "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»",
+      "short": "De Dzerbi Liverpul bilan o‘yindagi hakamlikni tanqid qildi",
+      "body": "«Tottenxem» ustozi Roberto De Dzerbi «Liverpul»ga qarshi bahsdagi (1:2) mag‘lubiyat va hakam Kris Kavana qarorlariga munosabat bildirdi.\n\n«Adolatsiz natija, mag‘lubiyatga loyiq emasdik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida yaqqol yiqitishdi va u yerda ochiqchasiga penalti bor edi. Vaziyatni ikki bor qayta ko‘rib chiqdim, u yerda 100 foizlik penalti borligini ko‘rmaslikning iloji yo‘q», — dedi murabbiy.\n\nShuningdek, u jamoasining namoyish etgan o‘yin sifati kelgusida ishonch bag‘ishlashini va faqatgina hujumlarni yakunlashda o‘sish kerakligini aytib o‘tdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/992/4/share/ce6e45_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479924-de-dzerbi-ob-12-s-liverpulem-nespravedlivo-my-sozdali-mnogo-momentov-u.html"
+    }
+  ],
+  "gemini_next": 1797718887.1122954,
   "recent_originals": [
-    "«Ньюкасл» готовит назначение Тома Бойла на руководящую должность",
-    "Янг об «МЮ»: «Думал ли Почеттино, что все будет настолько плохо? Не уверен. В январе стоит избавиться от Бруну и взять Гиббс-Уайта – может, игроки подумают: «Пора включаться»",
-    "Алонсо перед матчем с «Астон Виллой»: «Жоао Педро тренировался трижды, я настроен оптимистично. Кайседо готов, у него был ушиб. Эмега выбыл на несколько недель»",
-    "«Манчестер Юнайтед» готовит трансфер Арчи Брауна за €23 млн",
-    "«Продать его в январе»: Эшли Янг предложил МЮ неожиданную перестройку полузащиты",
-    "«Челси» получил хорошие новости перед матчем с «Астон Виллой»: Кайседо готов играть",
-    "Хаби Алонсо объяснил, почему «Челси» добился прогресса на стандартах",
-    "«Его трудно не выпускать»: Ираола высказался о прогрессе Трея Ньони",
     "«Лестер», «Ливерпуль» и «Тоттенхэм» добиваются компенсации от «Челси»",
     "«Челси» направил официальный запрос по трансферу Антонио Нусы",
     "Алан Ширер поддержал строительство нового стадиона «Ньюкасла»",
@@ -1051,7 +1084,15 @@
     "Дин Эштон: «Всегда спорили, кто лучше: Джеррард, Лэмпард или Скоулз. Но Стивен на другом уровне по сравнению с ними, с Руни, Бекхэмом, он совершенно особенный игрок»",
     "У «Ливерпуля» 5 побед c общим счетом 16:4 и ничья в 6 последних матчах с «Тоттенхэмом»",
     "«Тоттенхэм» не побеждает в АПЛ 4 матча подряд – два поражения и две ничьи",
-    "У Ираолы 14 побед за 25 матчей в «Ливерпуле». «Красные» потерпели 5 поражений под его руководством"
+    "У Ираолы 14 побед за 25 матчей в «Ливерпуле». «Красные» потерпели 5 поражений под его руководством",
+    "«Манчестер Юнайтед» рассматривает трансфер Джона Стоунза из «Интера»",
+    "«Ливерпуль» готовит предложение по Артуру Авому: трансфер может обойтись в €12 млн",
+    "Дубль Холанда принёс «Манчестер Сити» победу, «Лидс» забил трижды «Фулхэму», а «Борнмут» потерял очки с «Ковентри»",
+    "«Нужно продолжать»: Даниэль Фарке высказался после крупной победы «Лидса»",
+    "Мареска про 2:1 с «Халлом»: «Ман Сити» играл идеально во всех аспектах до 80-й минуты, но начал трястись, когда пропустил. Холанд мог забить больше двух голов»",
+    "Ираола про 2:1 с «Тоттенхэмом»: «Ливерпуль» создавал моменты и заслужил победу. Это был матч высокого уровня»",
+    "Де Дзерби об 1:2 с «Ливерпулем»: «Несправедливо. Мы создали много моментов. Удоджи явно сбили в штрафной, в той ситуации был явный пенальти. Качество игры придает уверенности»",
+    "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1296,9 +1337,12 @@
       {
         "short": "Iraola «Liverpul» bilan 25 o‘yinda 14 ta g‘alaba…",
         "link": "https://t.me/premliga_uz/1100"
+      },
+      {
+        "short": "Liverpul Avom transferiga tayyorlanmoqda",
+        "link": "https://t.me/premliga_uz/1101"
       }
     ]
   },
-  "digest_sent": "2026-12-19",
-  "last_error": "2026-12-19 21:29 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-19"
 }
