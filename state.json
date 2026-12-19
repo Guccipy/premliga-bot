@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
-      "short": "Birlashgan futbol muxlislari nimalarga qodir",
-      "body": "2016 yil fevralida «Enfild»da «Liverpul» 2:0 hisobida g‘alaba qozonayotgan paytda minglab muxlislar chiptalar 77 funtga oshirilishiga norozilik bildirib, 77-daqiqada stadionni tark etgandi. To‘rt kundan so‘ng klub egalari narxlarni muzlatishga majbur bo‘ldi. Ko‘p o‘tmay APLda mehmon muxlislar uchun narxlar yuqori chegarasi 30 funt qilib belgilandi.\n\n2021 yilda esa Yevropa Superligasiga qarshi noroziliklar sabab barcha ingliz klublari ikki kun ichida loyihani tark etdi. 2003 yilda quyi ligada moliyaviy tanglikka uchragan «Ekseter Siti»ni ham muxlislar nazorat paketini sotib olib saqlab qolgan edi.",
-      "image": "https://britball.net/_nw/157/59277564.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ot_borby_s_dorogimi_biletami_do_spasenija_futbola_na_chto_sposobny_obedinjonnye_bolelshhiki/2026-12-19-15704"
-    },
-    {
       "title": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
       "short": "APLning to‘rt klubi Uotkinsga qiziqmoqda",
       "body": "«Manchester Yunayted», «Arsenal», «Tottenxem» va «Everton» yanvarda «Al-Hilol» hujumchisi Olli Uotkinsni xarid qilish imkoniyatini muhokama qilmoqda, deb xabar beradi Daily Mail.\n\n30 yoshli ingliz futbolchisi avgustda «Aston Villa»dan 51 million funtga ko‘chib o‘tgan bo‘lsa-da, barchasi ko‘ngildagidek kechmayapti. Yaqinda uning rafiqasi Saudiya Arabistoniga qilingan raketa zarbalari sabab ikki farzandi bilan Angliyaga qaytganini bildirdi. Shuningdek, payshanba kuni u jamoadoshi Krisensio Sammervill bilan nizolashib qolgan.\n\n«Al-Hilol» 17 o‘yinda 15 gol urgan to‘purarini saqlab qolmoqchi.",
@@ -1365,6 +1357,10 @@
       {
         "short": "Romano MYuning Shlotterbek transferi haqida",
         "link": "https://t.me/premliga_uz/1053"
+      },
+      {
+        "short": "Birlashgan futbol muxlislari nimalarga qodir",
+        "link": "https://t.me/premliga_uz/1054"
       }
     ]
   },
