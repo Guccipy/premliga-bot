@@ -303,9 +303,6 @@
       15724
     ],
     "sportsru": [
-      1117462830,
-      1117462832,
-      1117462834,
       1117462841,
       1117462846,
       1117462850,
@@ -602,7 +599,10 @@
       1117479517,
       1117479566,
       1117479568,
-      1117479587
+      1117479587,
+      1117479655,
+      1117479723,
+      1117479724
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
-    "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda",
-    "📺 «Bavariya» APL telehuquqlari daromadlari bilan raqobatlasha olmaydi: Vensan Kompani Afrikaga safarni tushuntirdi",
     "🗣 Alan Smit «Manchester Yunayted»ning birorta sog‘lom futbolchisi «Arsenal» tarkibiga kirmasligini aytdi",
     "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
     "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
@@ -897,14 +894,31 @@
     "⚖️ Huper Krukning Xolandga nisbatan folidan so‘ng «Man Siti» foydasiga penalti belgiladi, ammo VARdan keyin qarorini bekor qildi — Erling birinchi bo‘lib qoidani buzgan",
     "🧤 Uilkshirning «Luton»i ikki posbonning jarohati tufayli «Uimbldon» darvozabonini bir haftaga ijaraga oldi. U transfer kuniyoq 3-divizion o‘yinida maydonga tushib, 1 ta gol o‘tkazib yubordi",
     "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
-    "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi"
+    "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
+    "📊 Xoland APLning 148 o‘yinida 150 ta samarali harakat qayd etib, Shirerning rekordini takrorladi",
+    "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
+    "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1797705774.693589,
+  "queue": [
+    {
+      "title": "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
+      "short": "MYu va Everton Stounzga qiziqmoqda",
+      "body": "«Inter» himoyachisi Jon Stounzga «Manchester Yunayted» va «Everton» qiziqish bildirmoqda, deya xabar berdi Football Italia.\n\nManbaga ko‘ra, klublar Stounz atrofidagi vaziyatni kuzatib bormoqda va yanvar oyida uning transferini amalga oshirishni ko‘rib chiqmoqda. Avvalroq «Inter» himoyachini bir qator Angliya klublariga taklif qilgani xabar qilingandi.\n\n«Neradzurri» Jonni yozda erkin agent maqomida o‘z safiga qo‘shib olgandi. Angliyalik futbolchi A Seriyaning joriy mavsumida bor-yo‘g‘i 6 ta o‘yinda maydonga tushdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/972/3/share/131185_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479723-myu-i-everton-interesuyutsya-stounzom-zashhitnik-mozhet-pokinut-inter-.html"
+    },
+    {
+      "title": "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»",
+      "short": "Mareska Donnarummani qo‘llab-quvvatladi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska «Xall»ga qarshi bahsda (2:1) navbatdagi xatoga yo‘l qo‘ygan posbon Janluidji Donnarummani himoya qildi.\n\n«Bu juda achinarli, chunki u juda yaxshi o‘ynadi. Bir nechta seyvlar qildi, hujumlarni ajoyib tarzda boshlab berdi. Hozir u ayrim xatolarga yo‘l qo‘ymoqda, ammo uni qo‘llab-quvvatlashimiz darkor — u dunyoning eng yaxshi darvozabonlaridan biri. Jiji bilan hammasi joyida. U xato qildi, biroq butun o‘yindagi harakatini baholash zarur — u ancha yaxshi to‘p surdi», — dedi murabbiy.\n\nDonnarummaning xatosidan so‘ng «Xall» «Siti» darvozasini ishg‘ol qildi. Italiyalik darvozabon bu mavsum APLda golga sabab bo‘lgan 3 ta xatoga yo‘l qo‘ydi — bu ligadagi eng yomon ko‘rsatkich.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/972/4/share/2ce356_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479724-mareska-ob-oshibke-donnarummy-v-matche-s-xallom-dzhidzhi-igral-ochen-x.html"
+    }
+  ],
+  "gemini_next": 1797710676.9226024,
   "recent_originals": [
-    "«КПР» ответили Эвра на слова о чемпионском матче «Ман Сити» в 2012-м, показав таблицу с лидирующим «МЮ» по ходу сезона: «8 очков отрыва, к слову🤷‍♂️»",
-    "Холанд в образе Санты встретился с юным фанатом «МЮ» – мальчик признался, что не любит «Сити» из-за папы 😂",
-    "«Ливерпуль» получит £670 тысяч от ФИФА, несмотря на отсутствие на клубном ЧМ",
     "Флориан Вирц возглавил АПЛ по созданным моментам и заставил критиков замолчать",
     "«Барселона» предпочла Холанда Альваресу: каталонцы определились с главной целью",
     "«Манчестер Юнайтед» откажется продавать Бруну Фернандеша даже за огромные деньги",
@@ -1051,7 +1065,10 @@
     "Хупер назначил пенальти в пользу «Ман Сити» из-за фола Крукса на Холанде, но отменил решение после ВАР – Эрлинг нарушал правила первым",
     "«Лутон» Уилкшира на неделю арендовал вратаря «Уимблдона» из-за травм двух голкиперов. В день перехода он вышел в основе на матч 3-го дивизиона и пропустил 1 гол",
     "После привоза Доннаруммы «Халл» забил «Ман Сити» – Ансах перехватил пас вратаря на краю штрафной. У итальянца 3 результативные ошибки в сезоне – больше всех в АПЛ",
-    "«Ман Сити» выиграл два матча подряд впервые с октября"
+    "«Ман Сити» выиграл два матча подряд впервые с октября",
+    "Холанд повторил рекорд Ширера, совершив 150 голевых действий в 148 играх АПЛ",
+    "«МЮ» и «Эвертон» интересуются Стоунзом. Защитник может покинуть «Интер» в январе",
+    "Мареска об ошибке Доннаруммы в матче с «Халлом»: «Джиджи играл очень хорошо, спасал и идеально начинал атаки. Нам нужно поддержать его, зная, что он один из лучших вратарей мира»"
   ],
   "daily": {
     "2026-12-18": [
@@ -1468,6 +1485,10 @@
       {
         "short": "«Man Siti» ketma-ket ikkita o‘yinda yutdi",
         "link": "https://t.me/premliga_uz/1087"
+      },
+      {
+        "short": "Xoland Shirer rekordini takrorladi",
+        "link": "https://t.me/premliga_uz/1088"
       }
     ]
   },
