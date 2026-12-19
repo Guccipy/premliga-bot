@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15392,
-      15393,
-      15394,
-      15395,
-      15396,
-      15382,
       15397,
       15398,
       15399,
@@ -300,7 +294,13 @@
       15700,
       15701,
       15702,
-      15703
+      15703,
+      15690,
+      15704,
+      15705,
+      15706,
+      15707,
+      15708
     ],
     "sportsru": [
       1117462513,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Xabi Alonso «Chelsi» standart vaziyatlarda nega o‘sishga erishganini tushuntirdi",
-    "⚖️ «Lester», «Liverpul» va «Tottenxem» «Chelsi»dan tovon puli talab qilmoqda",
-    "🎯 «Chelsi» Antonio Nusa transferi bo‘yicha rasmiy so‘rov yubordi",
-    "🗣 Alan Shirer «Nyukasl»ning yangi stadion qurish qarorini qo‘llab-quvvatladi",
-    "🎯 Butun «Tottenxem» qancha urgan bo‘lsa, shuncha gol urmoqda: Nima uchun Vangelis Pavlidis londonliklarga kerak",
     "🗣 Alonso: Rodjers top-futbolchiga aylanish uchun to‘g‘ri yo‘lda",
     "🎯 «Valensiya» «Aston Villa» hujumchisi bilan hujumni kuchaytirmoqchi",
     "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
@@ -897,17 +892,49 @@
     "🎯 «Fenerbaxche» «Arsenal» futbolchisini ijaraga olish harakatlarini faollashtirdi",
     "❌ «Bayer» «Everton»ning Kristian Kofane bo‘yicha 60 mln yevrolik taklifini rad etdi",
     "💰 «Manchester Yunayted» Doniell Malenning transfer narxini bilib oldi",
-    "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi"
+    "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi",
+    "🗣 Fabritsio Romano «Manchester Yunayted»ning Niko Shlotterbek transferi bo‘yicha imkoniyatlarini baholadi",
+    "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
+    "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
+    "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?"
   ],
-  "queue": [],
-  "gemini_next": 1797678912.5366907,
+  "queue": [
+    {
+      "title": "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
+      "short": "Birlashgan futbol muxlislari nimalarga qodir",
+      "body": "2016 yil fevralida «Enfild»da «Liverpul» 2:0 hisobida g‘alaba qozonayotgan paytda minglab muxlislar chiptalar 77 funtga oshirilishiga norozilik bildirib, 77-daqiqada stadionni tark etgandi. To‘rt kundan so‘ng klub egalari narxlarni muzlatishga majbur bo‘ldi. Ko‘p o‘tmay APLda mehmon muxlislar uchun narxlar yuqori chegarasi 30 funt qilib belgilandi.\n\n2021 yilda esa Yevropa Superligasiga qarshi noroziliklar sabab barcha ingliz klublari ikki kun ichida loyihani tark etdi. 2003 yilda quyi ligada moliyaviy tanglikka uchragan «Ekseter Siti»ni ham muxlislar nazorat paketini sotib olib saqlab qolgan edi.",
+      "image": "https://britball.net/_nw/157/59277564.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ot_borby_s_dorogimi_biletami_do_spasenija_futbola_na_chto_sposobny_obedinjonnye_bolelshhiki/2026-12-19-15704"
+    },
+    {
+      "title": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
+      "short": "APLning to‘rt klubi Uotkinsga qiziqmoqda",
+      "body": "«Manchester Yunayted», «Arsenal», «Tottenxem» va «Everton» yanvarda «Al-Hilol» hujumchisi Olli Uotkinsni xarid qilish imkoniyatini muhokama qilmoqda, deb xabar beradi Daily Mail.\n\n30 yoshli ingliz futbolchisi avgustda «Aston Villa»dan 51 million funtga ko‘chib o‘tgan bo‘lsa-da, barchasi ko‘ngildagidek kechmayapti. Yaqinda uning rafiqasi Saudiya Arabistoniga qilingan raketa zarbalari sabab ikki farzandi bilan Angliyaga qaytganini bildirdi. Shuningdek, payshanba kuni u jamoadoshi Krisensio Sammervill bilan nizolashib qolgan.\n\n«Al-Hilol» 17 o‘yinda 15 gol urgan to‘purarini saqlab qolmoqchi.",
+      "image": "https://britball.net/_nw/157/71443445.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chetyre_kluba_premer_ligi_rassmatrivajut_vozvrashhenie_olli_uotkinsa_v_angliju/2026-12-19-15706"
+    },
+    {
+      "title": "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
+      "short": "MYu muxlislari Chempionshipga tushishni istamoqda",
+      "body": "«Manchester Yunayted»ning «Kristal Pelas»dan uchralgan mag‘lubiyatidan (1:2) so‘ng, ayrim muxlislar APLdan Chempionshipga tushib ketishni orzu qila boshladi. Ular buni Gleyzerlar sulolasidan qutulishning birdan-bir yo‘li deb bilmoqda.\n\nBBC Radio 5 Live dasturida qatnashgan muxlislardan biri: «Agar quyi ligaga tushish Gleyzerlarning ketishini kafolatlasa, mayli shunday bo‘lsin. Boshqa chora ko‘rmayapman», deya fikr bildirdi. Yana boshqa bir muxlis Maurisio Pochettino yanvarda yangi futbolchilar olmasa, jamoa aniq tushib ketishini ta'kidladi.",
+      "image": "https://britball.net/_nw/157/75931591.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vylet_radi_spasenija_pochemu_nekotorye_bolelshhiki_manchester_junajted_khotjat_uvidet_svoj_klub_v_chempionshipe/2026-12-19-15707"
+    },
+    {
+      "title": "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?",
+      "short": "MYu asosi va «Arsenal» zaxirasi solishtirildi",
+      "body": "APLda so‘nggi o‘rinlardan birini egallab turgan «Manchester Yunayted» yakshanba kuni «Arsenal» mehmoni bo‘ladi. Shu munosabat bilan mankunianliklarning asosiy tarkibi londonliklarning zaxira o‘yinchilari bilan solishtirilib, ramziy jamoa tuzildi.\n\nUnga ko‘ra, darvozabon sifatida Kepa Arrisabalagadan ko‘ra Senne Lammens ma'qul ko‘rildi. Mudofaada esa Ben Uayt, Ezri Konsa, Kristian Moskera va Pyero Inkapye o‘rin oldi. Maydon markazida Martin Subimendi hamda Maylz Lyuis-Skelli tanlandi. Hatto «kanonirlar»ning zaxirasi ham ko‘p pozitsiyalarda MYu asosiy futbolchilaridan ustun baholandi.",
+      "image": "https://britball.net/_nw/157/95694083.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/osnova_manchester_junajted_protiv_rezervistov_arsenala_kto_popadjot_v_simvolicheskuju_sbornuju/2026-12-19-15708"
+    }
+  ],
+  "gemini_next": 1797683493.4222276,
   "recent_originals": [
-    "АПЛ признала ошибку VAR: «Челси» должен был получить пенальти в матче с «Ливерпулем»",
-    "Давид Райя назвал Лигу чемпионов главной целью «Арсенала»",
-    "Златан Ибрагимович и Тайсон Фьюри могут приобрести английский «Моркамб»",
-    "Матеус Кунья предстанет перед судом перед матчем «Манчестер Юнайтед» с «Арсеналом»",
-    "«Комо» рассматривает аренду Эммануэля Эмеги у «Челси»",
-    "Болельщики «Манчестер Юнайтед» усиливают протест против семьи Глейзеров",
     "Депутат Воробьев: «Не спешите с выводами о деградации российского футбола. Трагедии я не вижу. Матчи лидеров РПЛ зачастую превосходят по накалу игры лидеров из топ-5 лиг»",
     "«Бавария» рассчитывает бесплатно подписать Кая Хаверца в 2028 году",
     "«Продайте клуб»: фанаты «Манчестер Юнайтед» добрались до бизнеса дочери Глейзера",
@@ -1051,7 +1078,13 @@
     "«Байер» отклонил предложение «Эвертона» в размере 60 млн евро за Кристиана Кофане",
     "«Манчестер Юнайтед» узнал стоимость трансфера Дониелла Малена",
     "Де Дзерби не знает, останется ли Мудрик в «Тоттенхэме» до конца сезона: «Нам нужно разобраться с его травмой и физическим состоянием. Потом поговорим с ним и с «Челси»",
-    "«МЮ» получит от «Реала» более миллиона фунтов за 16-летнего Габриэла, хотя мадридцы обязаны выплатить лишь 300 тысяч. У манкунианцев также будет процент от перепродажи"
+    "«МЮ» получит от «Реала» более миллиона фунтов за 16-летнего Габриэла, хотя мадридцы обязаны выплатить лишь 300 тысяч. У манкунианцев также будет процент от перепродажи",
+    "Фабрицио Романо оценил шансы «Манчестер Юнайтед» на трансфер Нико Шлоттербека",
+    "От борьбы с дорогими билетами до спасения футбола: на что способны объединённые болельщики",
+    "Федерико Кьеза готов покинуть «Ливерпуль»: три итальянских клуба претендуют на вингера",
+    "Четыре клуба Премьер-лиги рассматривают возвращение Олли Уоткинса в Англию",
+    "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
+    "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?"
   ],
   "daily": {
     "2026-12-18": [
@@ -1328,6 +1361,10 @@
       {
         "short": "«MYu» Gabriel uchun «Real»dan 1 mln funtdan ko‘p oladi",
         "link": "https://t.me/premliga_uz/1052"
+      },
+      {
+        "short": "Romano MYuning Shlotterbek transferi haqida",
+        "link": "https://t.me/premliga_uz/1053"
       }
     ]
   },
