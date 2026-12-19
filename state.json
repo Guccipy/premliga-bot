@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Huper Krukning Xolandga nisbatan folidan so‘ng «Man Siti» foydasiga penalti belgiladi, ammo VARdan keyin qarorini bekor qildi — Erling birinchi bo‘lib qoidani buzgan",
-      "short": "«Siti» foydasiga penalti bekor qilindi",
-      "body": "APL bahsida «Manchester Siti» «Xall» bilan to‘qnash keldi. Uchrashuvning 53-daqiqasida bosh hakam Saymon Huper jarima maydoniga oshirilgan to‘p paytida Matt Kruksning Erling Xolandga nisbatan fol ishlatgani uchun mehmonlar darvozasiga penalti belgiladi.\n\nBiroq VAR hakamlari Joshua Smit va Pol Xovard Huperning qaroriga qo‘shilmay, uni takroriy lavhani ko‘rishga chaqirdi.\n\nVideoni ko‘rib chiqqach, hakam qarorini bekor qildi va epizodda dastlab Xolandning o‘zi qoidabuzarlik sodir etganini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/951/7/share/176a36_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479517-xuper-naznachil-penalti-v-polzu-man-siti-iz-za-fola-kruksa-na-xolande-.html"
-    },
-    {
       "title": "🧤 Uilkshirning «Luton»i ikki posbonning jarohati tufayli «Uimbldon» darvozabonini bir haftaga ijaraga oldi. U transfer kuniyoq 3-divizion o‘yinida maydonga tushib, 1 ta gol o‘tkazib yubordi",
       "short": "«Luton» darvozabonni ijaraga oldi",
       "body": "«Luton» Josh Kili va Jeyms Shi safdan chiqqani sababli «Uimbldon» posboni Natan Bishopni 7 kunga favqulodda ijaraga oldi. Ushbu o‘tish Angliya futbol ligasi tomonidan tasdiqlangan bo‘lib, kerak bo‘lsa yana bir haftaga uzaytirilishi mumkin.\n\nBishop aynan shartnoma imzolangan kuni «Sheffild Uensdey»ga qarshi 3-divizion uchrashuvida (1:1) «Luton»ning asosiy tarkibida maydonga tushdi.\n\nUshbu bahsda raqiblar «Luton» darvozasi tomon jami 12 bor zarba yo‘lladi, ularning 2 tasi darvoza sohasiga to‘g‘ri bordi.",
@@ -1485,6 +1477,10 @@
       {
         "short": "«Liverpul»ning tarkibi ma'lum bo‘ldi",
         "link": "https://t.me/premliga_uz/1083"
+      },
+      {
+        "short": "«Siti» foydasiga penalti bekor qilindi",
+        "link": "https://t.me/premliga_uz/1084"
       }
     ]
   },
