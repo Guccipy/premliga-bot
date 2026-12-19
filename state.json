@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⏳ «Barselona» Baldedan dekabr oxirigacha kelajagi bo‘yicha bir qarorga kelishni talab qildi",
-      "short": "Barselona Baldedan yakuniy qaror talab qildi",
-      "body": "«Barselona» himoyachi Alexandro Balde yanvar oyidagi transfer oynasida jamoani tark etmoqchi bo‘lsa, dekabr oxirigacha o‘z kelajagi bo‘yicha bir qarorga kelishini talab qildi. Hans-Diter Flik 23 yoshli futbolchiga mavsum oxirigacha ishonch bildirishga tayyor, ammo agent Xorxe Mendes kam o‘yin amaliyoti sabab variantlarni ko‘rib chiqmoqda.\n\nIspaniyalik futbolchiga «Liverpul», «Roma» va «Milan» da'vogarlik qilmoqda. Baldening o‘zi faoliyatini Angliya Premyer-ligasida davom ettirishni afzal ko‘rmoqda, bu esa mersisaydliklarga ustunlik beradi. Kataloniyaliklar to‘liq sotuvni xohlashsa, da'vogarlar xarid qilish huquqi bilan ijarani o‘rganmoqda.\n\nJoriy mavsumda Balde 9 ta o‘yinda qatnashib, faqat 2 marta asosiy tarkibda maydonga tushgan.",
-      "image": "https://britball.net/_nw/157/48644317.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/barselona_potrebovala_ot_balde_opredelitsja_s_budushhim_do_konca_dekabrja/2026-12-19-15713"
-    },
-    {
       "title": "🗣 Roberto De Dzerbi Mateus Fernandesh nega «Tottenxem»dagi o‘rnini yo‘qotganini tushuntirdi",
       "short": "De Dzerbi Fernandesh zaxirada qolganini tushuntirdi",
       "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi 85 million funtga sotib olingan yarimhimoyachi Mateus Fernandesh bilan mojarosi borligi haqidagi xabarlarni rad etdi. Mutaxassis portugaliyalik futbolchining iqtidorini yuqori baholadi va undan Rodrigo Bentankurdan o‘rganishda davom etishni so‘radi.\n\nDe Dzerbining ta'kidlashicha, Fernandesh maydondagi vazifasini yaxshiroq tushunishi kerak. Bentankur esa top-darajadagi futbolchi bo‘lgani uchun so‘nggi uchrashuvlarda asosiy tarkibda tushmoqda.\n\nFernandesh ketma-ket ikki o‘yinda maydonga tushmadi. Biroq murabbiy uning «Liverpul»ga qarshi bahsda tarkibga qaytishini istisno etmadi.",
@@ -1429,6 +1421,10 @@
       {
         "short": "Donnarumma «Man Siti»dan ketmoqchi emas",
         "link": "https://t.me/premliga_uz/1065"
+      },
+      {
+        "short": "Barselona Baldedan yakuniy qaror talab qildi",
+        "link": "https://t.me/premliga_uz/1066"
       }
     ]
   },
