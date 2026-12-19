@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15410,
-      15411,
-      15412,
-      15413,
       15379,
       15414,
       15415,
@@ -300,13 +296,13 @@
       15718,
       15719,
       15720,
-      15721
+      15721,
+      15689,
+      15722,
+      15723,
+      15724
     ],
     "sportsru": [
-      1117462811,
-      1117462813,
-      1117462823,
-      1117462828,
       1117462830,
       1117462832,
       1117462834,
@@ -602,7 +598,11 @@
       1117479249,
       1117479252,
       1117479341,
-      1117479429
+      1117479429,
+      1117479517,
+      1117479566,
+      1117479568,
+      1117479587
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Milan» qishda Estupinyan bilan xayrlashadi va «Renn» himoyachisi Nagidani ko‘rib chiqmoqda. Shuningdek, short-listda Udoji va Ait-Nuri bor",
-    "⚖️ Udojiga qurol bilan tahdid qilgan agent va yana bir erkakka tovlamachilik hamda qo‘rqitish maqsadida o‘qotar qurol mulyajini saqlash ayblovi qo‘yildi",
-    "🗣 Merino Arteta haqida: «Uning har bir ko‘rsatmasi — haqiqiy mahorat darsi, birorta ham o‘yin vaziyati tasodifga tashlab qo‘yilmagan. U tufayli tobora kuchayib boryapman»",
-    "🗣 Manuel Lokatelli «Chelsi» va «Arsenal»ning manfaatli takliflarini nega rad etganini aytdi",
-    "🎯 «Everton» Bundesligadan yirik qishki transferni amalga oshirishi mumkin",
-    "🗣 Nik Voltemade «Nyukasl»dagi mavhum kelajak fonida Italiyadagi hayoti haqida gapirdi",
-    "⚡️ 19 o‘yinda 13 ta gol: Tyerno Barri «Everton»ga 10 yillik kutilishga chek qo‘yishga yordam berdi",
-    "⚡️ Jamoaviy futbol o‘rniga 10 ta duel: APLni o‘zgartirayotgan taktik inqilob",
     "🎯 «Fulxem» «Chelsi»ning sobiq darvozaboni bo‘yicha so‘rov yubordi — u avvalroq «Sanderlend»ni rad etgandi",
     "🗣 Sakkiz ochkolik farq hukm emas: Lukas Leyva «Liverpul»ning chempionlik imkoniyatiga ishonmoqda",
     "📺 «Bavariya» APL telehuquqlari daromadlari bilan raqobatlasha olmaydi: Vensan Kompani Afrikaga safarni tushuntirdi",
@@ -897,19 +889,76 @@
     "⚡️ Xarvi Barns dubl qayd etdi, «Nyukasl» bir kishi kam bo‘lib qolgan «Brentford»ni tor-mor etdi",
     "⚠️ Djermeyn Pennant «Arsenal»ni Doniell Malen transferidan ogohlantirdi",
     "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
-    "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi"
+    "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi",
+    "🏃‍♂️ Mateus Kunya «Arsenal» bilan o‘yin oldidan mashg‘ulotlarga qaytdi",
+    "🗣 «Gap individual mahoratda emas»: Marko Palestra «Chelsi»ning jamoaviy ruhi haqida gapirdi",
+    "❌ Maurisio Pochettino «Manchester Yunayted» o‘yinchilari uchun an'anaviy bazmdan voz kechdi",
+    "📋 «Liverpul» «Tottenxem»ga qarshi o‘yin uchun boshlang‘ich tarkibni e'lon qildi",
+    "⚖️ Huper Krukning Xolandga nisbatan folidan so‘ng «Man Siti» foydasiga penalti belgiladi, ammo VARdan keyin qarorini bekor qildi — Erling birinchi bo‘lib qoidani buzgan",
+    "🧤 Uilkshirning «Luton»i ikki posbonning jarohati tufayli «Uimbldon» darvozabonini bir haftaga ijaraga oldi. U transfer kuniyoq 3-divizion o‘yinida maydonga tushib, 1 ta gol o‘tkazib yubordi",
+    "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
+    "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi"
   ],
-  "queue": [],
-  "gemini_next": 1797703201.2021134,
+  "queue": [
+    {
+      "title": "🗣 «Gap individual mahoratda emas»: Marko Palestra «Chelsi»ning jamoaviy ruhi haqida gapirdi",
+      "short": "Palestra «Chelsi»dagi ruh haqida",
+      "body": "«Chelsi» himoyachisi Marko Palestra jamoa birdamligi va ichki muhit futbolchilarning individual mahoratidan kam bo‘lmagan darajada muhim deb hisoblaydi. Uning fikricha, aynan jamoaviy ruh londonliklarga sovrinlar uchun kurashda ko‘maklashadi.\n\nDushanba kuni «Aston Villa»ga qarshi bo‘lib o‘tadigan uchrashuv oldidan italiyalik himoyachi o‘z fikrlari bilan o‘rtoqlashdi: «Men uchun eng muhimi alohida o‘yinchilarning mahorati emas, balki birdamlik va jamoaviy ruhdir».\n\nPalestra bosh murabbiy Xabi Alonsoga Angliya futboliga moslashishdagi yordami uchun minnatdorlik bildirib, uning qo‘l ostida o‘sishda davom etmoqchi ekanini ta'kidladi.",
+      "image": "https://britball.net/_nw/157/59358254.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/delo_ne_v_individualnom_masterstve_marko_palestra_vyskazalsja_o_komandnom_dukhe_chelsi/2026-12-19-15722"
+    },
+    {
+      "title": "❌ Maurisio Pochettino «Manchester Yunayted» o‘yinchilari uchun an'anaviy bazmdan voz kechdi",
+      "short": "Pochettino «MYu» bayramini bekor qildi",
+      "body": "«Manchester Yunayted» o‘yinchilar uchun Manchesterda o‘tkaziladigan an'anaviy Rojdestvo kechasidan voz kechdi. Maurisio Pochettino jamoasi bor e'tiborini Premyer-ligada qolish uchun kurashga qaratgan.\n\nKlub rahbariyati bazm uyushtirmaslikka qaror qildi. Buning o‘rniga futbolchilar Kerringtondagi mashg‘ulot bazasida birgalikda kechki ovqat tanovul qilishadi. Qolaversa, futbolchilar 27 dekabrda «Nottingem Forest»ga qarshi bo‘ladigan uchrashuv tufayli 25 dekabr kuni ham mashg‘ulotga chiqishadi.\n\n15 turdan so‘ng 11 ochko jamg‘argan «MYu» quyi pog‘onalarda bormoqda va hatto bayramga qadar so‘nggi o‘ringa tushib qolish xavfi ostida turibdi.",
+      "image": "https://britball.net/_nw/157/92917926.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/maurisio_pochettino_otkazalsja_ot_tradicionnoj_vecherinki_dlja_igrokov_manchester_junajted/2026-12-19-15723"
+    },
+    {
+      "title": "📋 «Liverpul» «Tottenxem»ga qarshi o‘yin uchun boshlang‘ich tarkibni e'lon qildi",
+      "short": "«Liverpul»ning tarkibi ma'lum bo‘ldi",
+      "body": "«Liverpul» Premyer-liga doirasidagi «Tottenxem»ga qarshi uchrashuvning asosiy tarkibini aniqlab oldi. Bosh murabbiy Andoni Iraola Aleksander Isak, Florian Virts, Kodi Gakpo va Barkolani ilk daqiqalardanoq maydonga tushirishga qaror qildi.\n\nBoshlang‘ich tarkib: Alisson, Soboslai, Arauxo, Jake, Kerkez, Mak Allister, Nyoni, Virts, Gakpo, Isak, Barkola.\n\nZaxirada esa Mamardashvili, Gomes, Keza, Simikas, Munos, Frimpong, Makkonnell, Koumas va Ngumoa qoldi.\n\n«Liverpul» tur boshlanishida turnir jadvalida to‘rtinchi pog‘onani egallab turgandi.",
+      "image": "https://britball.net/_nw/157/34533000.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_objavil_startovyj_sostav_na_match_s_tottenkhehmom/2026-12-19-15724"
+    },
+    {
+      "title": "⚖️ Huper Krukning Xolandga nisbatan folidan so‘ng «Man Siti» foydasiga penalti belgiladi, ammo VARdan keyin qarorini bekor qildi — Erling birinchi bo‘lib qoidani buzgan",
+      "short": "«Siti» foydasiga penalti bekor qilindi",
+      "body": "APL bahsida «Manchester Siti» «Xall» bilan to‘qnash keldi. Uchrashuvning 53-daqiqasida bosh hakam Saymon Huper jarima maydoniga oshirilgan to‘p paytida Matt Kruksning Erling Xolandga nisbatan fol ishlatgani uchun mehmonlar darvozasiga penalti belgiladi.\n\nBiroq VAR hakamlari Joshua Smit va Pol Xovard Huperning qaroriga qo‘shilmay, uni takroriy lavhani ko‘rishga chaqirdi.\n\nVideoni ko‘rib chiqqach, hakam qarorini bekor qildi va epizodda dastlab Xolandning o‘zi qoidabuzarlik sodir etganini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/951/7/share/176a36_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479517-xuper-naznachil-penalti-v-polzu-man-siti-iz-za-fola-kruksa-na-xolande-.html"
+    },
+    {
+      "title": "🧤 Uilkshirning «Luton»i ikki posbonning jarohati tufayli «Uimbldon» darvozabonini bir haftaga ijaraga oldi. U transfer kuniyoq 3-divizion o‘yinida maydonga tushib, 1 ta gol o‘tkazib yubordi",
+      "short": "«Luton» darvozabonni ijaraga oldi",
+      "body": "«Luton» Josh Kili va Jeyms Shi safdan chiqqani sababli «Uimbldon» posboni Natan Bishopni 7 kunga favqulodda ijaraga oldi. Ushbu o‘tish Angliya futbol ligasi tomonidan tasdiqlangan bo‘lib, kerak bo‘lsa yana bir haftaga uzaytirilishi mumkin.\n\nBishop aynan shartnoma imzolangan kuni «Sheffild Uensdey»ga qarshi 3-divizion uchrashuvida (1:1) «Luton»ning asosiy tarkibida maydonga tushdi.\n\nUshbu bahsda raqiblar «Luton» darvozasi tomon jami 12 bor zarba yo‘lladi, ularning 2 tasi darvoza sohasiga to‘g‘ri bordi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/956/6/share/4568d5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479566-luton-uilshira-na-nedelyu-arendoval-vratarya-uimbldona-iz-za-travm-dvu.html"
+    },
+    {
+      "title": "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
+      "short": "Donnarummaning xatosi golga olib keldi",
+      "body": "Janluidji Donnarumma yana gol bilan yakunlangan qo‘pol xatoga yo‘l qo‘ydi.\n\n«Manchester Siti» 86-daqiqagacha «Xall» ustidan 2:0 hisobida g‘alaba qozonayotgan edi. Biroq italiyalik darvozabon ikki metr narida turgan Ilyas Ansaxning yonidan to‘pni sherigiga oshirmoqchi bo‘ldi. Nemis hujumchisi to‘pni ilib ketib, posbonni aldab o‘tdi va bo‘sh darvozani aniq nishonga oldi.\n\n27 yoshli Donnarumma joriy mavsumda darvozasiga gol olib kelgan uchinchi xatoga yo‘l qo‘ydi — bu APLdagi eng yomon ko‘rsatkichdir.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/956/8/share/e8103b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479568-posle-oshibki-donnarummy-xall-zabil-man-siti-ansax-perexvatil-pas-vrat.html"
+    },
+    {
+      "title": "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
+      "short": "«Man Siti» ketma-ket ikkita o‘yinda yutdi",
+      "body": "«Manchester Siti» so‘nggi ikki oy ichida birinchi marta ketma-ket ikki bor g‘alaba nashidasini surdi.\n\nEntso Mareska jamoasi Premyer-liganing 16-turida «Xall» ustidan 2:1 hisobida ustun keldi. 15 dekabr kuni esa Angliya liga kubogida «Bredford» tor-mor etilgan edi (5:0). Bungacha «shaharliklar» so‘nggi marta oktyabr oyi o‘rtalarida ketma-ket g‘alabalarni qayd etgan edi.\n\n«Manchester Siti» 26 dekabr kuni safarda «Nyukasl» mehmoni bo‘ladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/958/7/share/0d619a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479587-man-siti-vyigral-dva-matcha-podryad-vpervye-s-oktyabrya.html"
+    }
+  ],
+  "gemini_next": 1797705774.693589,
   "recent_originals": [
-    "ПСЖ и ещё 3 клуба хотят переманить «марокканского Месси» из академии «Челси»",
-    "Фабрицио Романо рассказал о проблемах Джона Стоунза в «Интере»: «Челси» может вернуть защитника в АПЛ",
-    "Андони Ираола нашёл неожиданную альтернативу Александеру Исаку",
-    "Успешный старт стал ловушкой: Пол Диков объяснил завышенные ожидания от «Манчестер Сити»",
-    "Первый полуфинал за 10 лет: «Эвертон» может приблизиться к завершению 31-летней трофейной засухи",
-    "5 голов с позиции левого защитника: Удивительная трансформация Кина Льюиса-Поттера",
-    "Гивен о Шерки: «У Марески не налажена игра в обороне, но Месси выиграл ЧМ, не отрабатывая в защите. Райан может то, что не под силу большинству, играет с улыбкой»",
-    "На 84 позиции ниже «Арсенала»: Как «Флитвуд Таун» стал главной сенсацией Кубка Лиги",
     "«КПР» ответили Эвра на слова о чемпионском матче «Ман Сити» в 2012-м, показав таблицу с лидирующим «МЮ» по ходу сезона: «8 очков отрыва, к слову🤷‍♂️»",
     "Холанд в образе Санты встретился с юным фанатом «МЮ» – мальчик признался, что не любит «Сити» из-за папы 😂",
     "«Ливерпуль» получит £670 тысяч от ФИФА, несмотря на отсутствие на клубном ЧМ",
@@ -1051,7 +1100,15 @@
     "Харви Барнс оформил дубль, «Ньюкасл» разгромил оставшийся в меньшинстве «Брентфорд»",
     "Джермейн Пеннант предостерёг «Арсенал» от трансфера Доньелла Малена",
     "Эндрюс об интересе «Халла» к Карвалью: «Возможно, по поводу перехода Мбаппе тоже можно было бы договориться, он любимый игрок владельца «Брентфорда»",
-    "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»"
+    "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»",
+    "Матеус Кунья вернулся к тренировкам перед матчем с «Арсеналом»",
+    "«Дело не в индивидуальном мастерстве»: Марко Палестра высказался о командном духе «Челси»",
+    "Маурисио Почеттино отказался от традиционной вечеринки для игроков «Манчестер Юнайтед»",
+    "«Ливерпуль» объявил стартовый состав на матч с «Тоттенхэмом»",
+    "Хупер назначил пенальти в пользу «Ман Сити» из-за фола Крукса на Холанде, но отменил решение после ВАР – Эрлинг нарушал правила первым",
+    "«Лутон» Уилкшира на неделю арендовал вратаря «Уимблдона» из-за травм двух голкиперов. В день перехода он вышел в основе на матч 3-го дивизиона и пропустил 1 гол",
+    "После привоза Доннаруммы «Халл» забил «Ман Сити» – Ансах перехватил пас вратаря на краю штрафной. У итальянца 3 результативные ошибки в сезоне – больше всех в АПЛ",
+    "«Ман Сити» выиграл два матча подряд впервые с октября"
   ],
   "daily": {
     "2026-12-18": [
@@ -1436,9 +1493,12 @@
       {
         "short": "Xoland «Xall»ga gol urib seriyasini davom ettirdi",
         "link": "https://t.me/premliga_uz/1079"
+      },
+      {
+        "short": "Kunya «Arsenal» bilan o‘yinga qaytdi",
+        "link": "https://t.me/premliga_uz/1080"
       }
     ]
   },
-  "digest_sent": "2026-12-18",
-  "last_error": "2026-12-19 17:50 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-18"
 }
