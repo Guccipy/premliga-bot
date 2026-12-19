@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ Maurisio Pochettino «Manchester Yunayted» o‘yinchilari uchun an'anaviy bazmdan voz kechdi",
-      "short": "Pochettino «MYu» bayramini bekor qildi",
-      "body": "«Manchester Yunayted» o‘yinchilar uchun Manchesterda o‘tkaziladigan an'anaviy Rojdestvo kechasidan voz kechdi. Maurisio Pochettino jamoasi bor e'tiborini Premyer-ligada qolish uchun kurashga qaratgan.\n\nKlub rahbariyati bazm uyushtirmaslikka qaror qildi. Buning o‘rniga futbolchilar Kerringtondagi mashg‘ulot bazasida birgalikda kechki ovqat tanovul qilishadi. Qolaversa, futbolchilar 27 dekabrda «Nottingem Forest»ga qarshi bo‘ladigan uchrashuv tufayli 25 dekabr kuni ham mashg‘ulotga chiqishadi.\n\n15 turdan so‘ng 11 ochko jamg‘argan «MYu» quyi pog‘onalarda bormoqda va hatto bayramga qadar so‘nggi o‘ringa tushib qolish xavfi ostida turibdi.",
-      "image": "https://britball.net/_nw/157/92917926.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/maurisio_pochettino_otkazalsja_ot_tradicionnoj_vecherinki_dlja_igrokov_manchester_junajted/2026-12-19-15723"
-    },
-    {
       "title": "📋 «Liverpul» «Tottenxem»ga qarshi o‘yin uchun boshlang‘ich tarkibni e'lon qildi",
       "short": "«Liverpul»ning tarkibi ma'lum bo‘ldi",
       "body": "«Liverpul» Premyer-liga doirasidagi «Tottenxem»ga qarshi uchrashuvning asosiy tarkibini aniqlab oldi. Bosh murabbiy Andoni Iraola Aleksander Isak, Florian Virts, Kodi Gakpo va Barkolani ilk daqiqalardanoq maydonga tushirishga qaror qildi.\n\nBoshlang‘ich tarkib: Alisson, Soboslai, Arauxo, Jake, Kerkez, Mak Allister, Nyoni, Virts, Gakpo, Isak, Barkola.\n\nZaxirada esa Mamardashvili, Gomes, Keza, Simikas, Munos, Frimpong, Makkonnell, Koumas va Ngumoa qoldi.\n\n«Liverpul» tur boshlanishida turnir jadvalida to‘rtinchi pog‘onani egallab turgandi.",
@@ -1493,6 +1485,10 @@
       {
         "short": "Palestra «Chelsi»dagi ruh haqida",
         "link": "https://t.me/premliga_uz/1081"
+      },
+      {
+        "short": "Pochettino «MYu» bayramini bekor qildi",
+        "link": "https://t.me/premliga_uz/1082"
       }
     ]
   },
