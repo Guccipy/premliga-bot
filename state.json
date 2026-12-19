@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
-      "short": "Shey Leysi MYuda imkoniyat oladi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino 19 yoshli Shey Leysini birinchi jamoa o‘yinlariga jalb qilishda davom etmoqchi, biroq futbolchi hali muntazam ravishda asosiy tarkibda tushishga tayyor emas deb hisoblaydi.\n\nAmad Diallo va Markus Reshfordning past mahsuldorligi fonida «MYu» muxlislari akademiya tarbiyalanuvchisiga ko‘proq o‘yin vaqti berilishini talab qilmoqdalar. Leysi Liga kubogida «Brayton»ga gol urgan va Chempionlar ligasida «Roma»ga qarshi o‘yinda assist muallifi bo‘lgandi.\n\nPochettino yosh futbolchining iqtidorini va mashg‘ulotlardagi mehnatsevarligini yuqori baholamoqda.",
-      "image": "https://britball.net/_nw/156/38662808.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/shej_lejsi_prodolzhit_poluchat_shansy_v_pervoj_komande_manchester_junajted/2026-12-19-15684"
-    },
-    {
       "title": "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»",
       "short": "Mareska «Siti» transferlari haqida gapirdi",
       "body": "«Manchester Siti» bosh murabbiyi Entso Mareska klub atrofidagi moliyaviy qoidabuzarliklar bo‘yicha tergov ehtimoliy yangi futbolchilarning transferiga xalaqit berishi mumkinligi haqidagi savolga javob berdi.\n\nUning ta'kidlashicha, hozircha klubning o‘zida ham aniq javob yo‘q. Yozda kelgan barcha futbolchilar «Siti»da o‘ynayotganidan xursand va yanvarda taklif etilishi mumkin bo‘lgan o‘yinchilar ham jamoaga qo‘shilishdan mamnun bo‘lishadi.\n\nMareska, shuningdek, hozircha hech bir futbolchi kam o‘yin amaliyoti sababli kelasi oyda jamoani tark etish bo‘yicha murojaat qilmaganini qo‘shimcha qildi.",
@@ -1301,6 +1293,10 @@
       {
         "short": "MYu Robinsonni sotib olmoqchi",
         "link": "https://t.me/premliga_uz/1040"
+      },
+      {
+        "short": "Shey Leysi MYuda imkoniyat oladi",
+        "link": "https://t.me/premliga_uz/1041"
       }
     ]
   },
