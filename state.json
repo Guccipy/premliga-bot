@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤨 Evra «Manchester Yunayted»dagi sobiq jamoadoshining ko‘z tuzilishi haqida hazillashdi — va Teves bilan birga qah-qah urib kuldi",
-      "short": "Evra sobiq jamoadoshi haqida hazillashdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra «qizil iblislar» safidagi sobiq jamoadoshlaridan birining ko‘z tuzilishi haqida hazil qildi.\n\nFransiyalik sobiq futbolchining bu so‘zlaridan so‘ng, mankunianliklarning yana bir sobiq forvardi Karlos Teves u bilan birgalikda qah-qah urib kulib yubordi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/873/5/share/01b319_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117478735-evra-poshutil-pro-razrez-glaz-eks-partnera-po-myu-i-rassmeyalsya-vmest.html"
-    },
-    {
       "title": "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
       "short": "«Tottenxem» Marmushni sotib oladi",
       "body": "Hujumchi Umar Marmush 2027 yilda to‘liq «Tottenxem» futbolchisiga aylanishi mumkin. \n\nJurnalist Fabritsio Romanoning ma'lum qilishicha, London klubi misrlik forvardni «Manchester Siti»dan 50 million funt evaziga sotib oladi. Yana 10 million funt esa bonuslar tariqasida ko‘zda tutilgan.\n\nO‘tgan yozda kelishilgan majburiy sotib olish bandining birdan-bir sharti — «Tottenxem»ning Premyer-ligadagi o‘rnini saqlab qolishidir. «Shporlar» APLda qolishni kafolatlashi bilanoq transfer rasman amalga oshiriladi.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Elfik «Liverpul»ga muhabbati haqida gapirdi",
         "link": "https://t.me/premliga_uz/1061"
+      },
+      {
+        "short": "Evra sobiq jamoadoshi haqida hazillashdi",
+        "link": "https://t.me/premliga_uz/1062"
       }
     ]
   },
