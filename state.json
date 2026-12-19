@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ Djermeyn Pennant «Arsenal»ni Doniell Malen transferidan ogohlantirdi",
-      "short": "Pennant «Arsenal»ni Malen transferidan ogohlantirdi",
-      "body": "«Arsenal»ning sobiq yarimhimoyachisi Djermeyn Pennant London klubini «Roma» hujumchisi Doniell Malenni sotib olishda ehtiyotkor bo‘lishga chaqirdi. Ekspert niderlandiyalik forvard A Seriyadagi sermaxsulligini Premyer-ligada takrorlay olishiga shubha qilmoqda.\n\n«Arsenal»ning yanvardagi asosiy maqsadi «RB Leyptsig» vingeri Antonio Nusa bo‘lib turibdi, ammo nemis jamoasi uni qishda qo‘yib yubormoqchi emas. Shu sababli «Roma»da 19 ta gol urgan Malen muqobil variant sifatida ko‘rilmoqda.\n\nPennant Malenning avval «Aston Villa»da Premyer-ligada o‘zini ko‘rsata olmaganini eslatib, APL darajasi boshqa chempionatlardan tubdan farq qilishini ta'kidladi.",
-      "image": "https://britball.net/_nw/157/90346743.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dzhermejn_pennant_predosterjog_arsenal_ot_transfera_donella_malena/2026-12-19-15721"
-    },
-    {
       "title": "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
       "short": "Endryus Mbappening «Brentford»ga o‘tishi haqida hazillashdi",
       "body": "«Brentford» bosh murabbiyi Kit Endryus «Xall» ustozi Sergey Yakirovichning Fabio Karvalyo transferiga qiziqishi haqidagi savolga javob berayotib, «Real» hujumchisi Kilian Mbappe haqida hazil qildi.\n\n«Agar kimdir uchun qiziq bo‘lsa, xo‘jayinimizning sevimli futbolchisi — Mbappe. Ehtimol, uning transferi bo‘yicha ham kelishuvga erishsa bo‘lardi», — dedi Endryus.\n\nAyni paytda klublar o‘rtasidagi transfer mish-mishlari va murabbiylarning o‘zaro fikr almashishlari futbol jamoatchiligida qiziqish uyg‘otmoqda.",
@@ -1449,6 +1441,10 @@
       {
         "short": "«Nyukasl» «Brentford»ni yirik hisobda mag‘lub etdi",
         "link": "https://t.me/premliga_uz/1076"
+      },
+      {
+        "short": "Pennant «Arsenal»ni Malen transferidan ogohlantirdi",
+        "link": "https://t.me/premliga_uz/1077"
       }
     ]
   },
