@@ -303,7 +303,6 @@
       15635
     ],
     "sportsru": [
-      1117462290,
       1117462336,
       1117462318,
       1117462391,
@@ -602,7 +601,8 @@
       1117477434,
       1117477462,
       1117477531,
-      1117477599
+      1117477599,
+      1117478262
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚡️ Chap qanot himoyachisi pozitsiyasidan 5 ta gol: Kin Lyuis-Potterning hayratlanarli o‘zgarishi",
     "🗣 Given Sherki haqida: «Mareskada himoyaviy o‘yin yo‘lga qo‘yilmagan, ammo Messi himoyada ishlamasdan JChni yutgan. Rayan ko‘pchilikning qo‘lidan kelmaydigan ishni qila oladi, tabassum bilan o‘ynaydi»",
     "💥 «Arsenal»dan 84 pogʻona pastda: «Flitvud Taun» qanday qilib Liga kubogining bosh sensatsiyasiga aylandi",
     "🤷‍♂️ «KPR» Evraning «Man Siti»ning 2012 yildagi chempionlik o‘yini haqidagi so‘zlariga «MYu» yetakchilik qilgan jadvalni ko‘rsatib javob qaytardi: «Aytgancha, 8 ochkolik farq🤷‍♂️»",
@@ -897,12 +896,12 @@
     "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
     "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
     "👵 Yangning buvisi nevarasidan Fergyuson uni xafa qilmayaptimi deb doim so‘rardi. Ayol bu savolni har daqiqada bera boshlagach, oila unda dementsiya borligini tushundi",
-    "🗣 Tyerri Anri «Arsenal»ni Bukayo Sakaning qaytishiga shoshilmaslikka chaqirdi"
+    "🗣 Tyerri Anri «Arsenal»ni Bukayo Sakaning qaytishiga shoshilmaslikka chaqirdi",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Man Siti» «Xall»ni qabul qiladi, «Liverpul» «Tottenxem»ga qarshi, «Arsenal» yakshanba kuni «MYu» bilan o‘ynaydi"
   ],
   "queue": [],
-  "gemini_next": 1797635498.1878746,
+  "gemini_next": 1797660098.2725875,
   "recent_originals": [
-    "Мареска о Шерки: «Ман Сити» – один из лучших клубов мира, здесь нужно усердно работать каждый день. Мне нравится Райан, но никто не отличается от других»",
     "18 голов в 15 матчах: Андони Ираола обратил внимание на молодого бомбардира «Ливерпуля»",
     "Пять футболистов «Ливерпуля» рискуют пропустить полуфинал Кубка английской лиги",
     "«Сандерленд» лишился ключевых футболистов перед важнейшим матчем Кубка лиги",
@@ -1051,7 +1050,8 @@
     "Анри с голым торсом попал на обложку Men’s Health: «Хочешь стать лучше – должен быть рядом с лучшими. Здоровая конкуренция играет ключевую роль»",
     "На стадионе «Тоттенхэма» больше всего травм в топ-лигах в последние годы, арены «Арсенала», «Монако», «Наполи» –  в десятке. Самый травмоопасный чемпионат – Серия А",
     "Бабушка Янга постоянно спрашивала внука, не обижает ли его Фергюсон. Семья поняла, что у женщины деменция, когда она начала задавать вопрос каждую минуту",
-    "Тьерри Анри призвал «Арсенал» не торопиться с возвращением Букайо Сака"
+    "Тьерри Анри призвал «Арсенал» не торопиться с возвращением Букайо Сака",
+    "Чемпионат Англии. «Ман Сити» примет «Халл», «Ливерпуль» против «Тоттенхэма», «Арсенал» сыграет с «МЮ» в воскресенье"
   ],
   "daily": {
     "2026-12-18": [
@@ -1272,6 +1272,10 @@
       {
         "short": "Anri «Arsenal»ni Sakaga shoshilmaslikka chaqirdi",
         "link": "https://t.me/premliga_uz/1036"
+      },
+      {
+        "short": "APLda 16-tur uchrashuvlari bo'lib o'tadi",
+        "link": "https://t.me/premliga_uz/1037"
       }
     ]
   },
