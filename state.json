@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🧤 Uilkshirning «Luton»i ikki posbonning jarohati tufayli «Uimbldon» darvozabonini bir haftaga ijaraga oldi. U transfer kuniyoq 3-divizion o‘yinida maydonga tushib, 1 ta gol o‘tkazib yubordi",
-      "short": "«Luton» darvozabonni ijaraga oldi",
-      "body": "«Luton» Josh Kili va Jeyms Shi safdan chiqqani sababli «Uimbldon» posboni Natan Bishopni 7 kunga favqulodda ijaraga oldi. Ushbu o‘tish Angliya futbol ligasi tomonidan tasdiqlangan bo‘lib, kerak bo‘lsa yana bir haftaga uzaytirilishi mumkin.\n\nBishop aynan shartnoma imzolangan kuni «Sheffild Uensdey»ga qarshi 3-divizion uchrashuvida (1:1) «Luton»ning asosiy tarkibida maydonga tushdi.\n\nUshbu bahsda raqiblar «Luton» darvozasi tomon jami 12 bor zarba yo‘lladi, ularning 2 tasi darvoza sohasiga to‘g‘ri bordi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/956/6/share/4568d5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479566-luton-uilshira-na-nedelyu-arendoval-vratarya-uimbldona-iz-za-travm-dvu.html"
-    },
-    {
       "title": "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
       "short": "Donnarummaning xatosi golga olib keldi",
       "body": "Janluidji Donnarumma yana gol bilan yakunlangan qo‘pol xatoga yo‘l qo‘ydi.\n\n«Manchester Siti» 86-daqiqagacha «Xall» ustidan 2:0 hisobida g‘alaba qozonayotgan edi. Biroq italiyalik darvozabon ikki metr narida turgan Ilyas Ansaxning yonidan to‘pni sherigiga oshirmoqchi bo‘ldi. Nemis hujumchisi to‘pni ilib ketib, posbonni aldab o‘tdi va bo‘sh darvozani aniq nishonga oldi.\n\n27 yoshli Donnarumma joriy mavsumda darvozasiga gol olib kelgan uchinchi xatoga yo‘l qo‘ydi — bu APLdagi eng yomon ko‘rsatkichdir.",
@@ -1481,6 +1473,10 @@
       {
         "short": "«Siti» foydasiga penalti bekor qilindi",
         "link": "https://t.me/premliga_uz/1084"
+      },
+      {
+        "short": "«Luton» darvozabonni ijaraga oldi",
+        "link": "https://t.me/premliga_uz/1085"
       }
     ]
   },
