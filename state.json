@@ -303,12 +303,6 @@
       15724
     ],
     "sportsru": [
-      1117462841,
-      1117462846,
-      1117462850,
-      1117462860,
-      1117462862,
-      1117463093,
       1117463130,
       1117463150,
       1117463159,
@@ -602,7 +596,13 @@
       1117479587,
       1117479655,
       1117479723,
-      1117479724
+      1117479724,
+      1117479733,
+      1117479756,
+      1117479768,
+      1117479804,
+      1117479827,
+      1117479837
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Alan Smit «Manchester Yunayted»ning birorta sog‘lom futbolchisi «Arsenal» tarkibiga kirmasligini aytdi",
-    "🔍 «Aston Villa» Morgan Rodjers sotilishini qanday yengib o‘tdi: Unai Emeri Yoxan Manzambini kashf etmoqda",
-    "📊 Endi Robertson «Liverpul»ga qarshi o‘yinda APLning tarixiy rekordini o‘rnatishi mumkin",
-    "🌟 Ingliz futboli kelajagi: Rio Ngumoa va Luka Uilyams-Barnett «Enfild»dagi jangga tayyor",
-    "🗣 Nevill Gleyzerlar «MYu»ni sotishi mumkin deb hisoblaydi: «Klubga pul kerak, shuning uchun o‘zgarishlar yuz berishi lozim. Qarzlar va YeCHLga chiqa olmaslik fonida mablag‘ kiritishlariga ishonmayman»",
-    "✈️ Uchta shaxsiy samolyot va bor-yo‘g‘i bitta gol: «Sanderlend» Malik Fofana uchun kurashda qanday g‘olib chiqqandi",
     "🌟 APL klublari uchun umid: Endrik «Real»dan ketish istagini ochiq e'lon qildi",
     "🗣 Pochettino «MYu» haqida: «Dunyodagi 90% klublardan jozibadorroq bo‘lib qolmoqda — gap tarix va brendda. Bundan to‘g‘ri foydalanish kerak»",
     "🗣 Mareska «Siti» haqida: «Birinchi kundan baxtliman, ammo mashg‘ulot o‘tkazishga imkoniyat yo‘qligi achinarli. Har ikki kunda o‘yin bo‘lsa, vaqt umuman qolmaydi»",
@@ -897,17 +891,58 @@
     "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
     "📊 Xoland APLning 148 o‘yinida 150 ta samarali harakat qayd etib, Shirerning rekordini takrorladi",
     "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
-    "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»"
+    "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»",
+    "📉 Nabi Keyta — Teamtalk talqiniga ko‘ra APL davrida «Liverpul»ning eng yomon transferi. Balotelli — 2-o‘rinda, Nunyes — 5-o‘rinda, Barkolya — 10-o‘rinda",
+    "📉 Arbeloaning «Fulxem»i APLda ketma-ket 8 o‘yindan beri g‘alaba qozonmayapti. Bugun — «Lids» bilan 0:3",
+    "🗣 Din Eshton: «Doim Jerrard, Lempard yoki Skoulzdan kim yaxshiroq deb bahslashishardi. Ammo Stiven ularga, Runi va Bekxemga qaraganda mutlaqo boshqa darajada edi, u tamoman o‘zgacha o‘yinchi bo‘lgan»",
+    "📊 «Liverpul» «Tottenxem»ga qarshi so‘nggi 6 o‘yinda umumiy 16:4 hisobi bilan 5 g‘alaba va bir durang qayd etdi",
+    "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
+    "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi"
   ],
-  "queue": [],
-  "gemini_next": 1797710676.9226024,
+  "queue": [
+    {
+      "title": "📉 Arbeloaning «Fulxem»i APLda ketma-ket 8 o‘yindan beri g‘alaba qozonmayapti. Bugun — «Lids» bilan 0:3",
+      "short": "«Fulxem» qatorasiga 8 o‘yinda g‘alaba qozonmadi",
+      "body": "«Fulxem» Premyer-liganing navbatdagi uchrashuvida «Lids»ga yirik 0:3 hisobida imkoniyatni boy berdi.\n\nAlvaro Arbeloa shogirdlari APLda ketma-ket 8 ta o‘yindan beri g‘alaba nimaligini bilmay kelmoqda: ushbu oraliqda jamoa 3 bor mag‘lubiyatga uchrab, 5 marta durang o‘ynadi.\n\nPremyer-liganing 16 turidan so‘ng «Fulxem» hisobida 13 ochko bor va jamoa turnir jadvalida vaqtincha 16-o‘rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/975/6/share/9a84f0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479756-fulxem-arbeloa-ne-pobezhdaet-v-apl-8-matchej-podryad-segodnya-03-s-lid.html"
+    },
+    {
+      "title": "🗣 Din Eshton: «Doim Jerrard, Lempard yoki Skoulzdan kim yaxshiroq deb bahslashishardi. Ammo Stiven ularga, Runi va Bekxemga qaraganda mutlaqo boshqa darajada edi, u tamoman o‘zgacha o‘yinchi bo‘lgan»",
+      "short": "Eshton Jerrardni boshqa darajadagi o‘yinchi deb atadi",
+      "body": "Angliya terma jamoasining sobiq hujumchisi Din Eshton Stiven Jerrard o‘z davrining boshqa yulduzlaridan ancha ustun bo‘lganini ta'kidladi.\n\nUning so‘zlariga ko‘ra, Jerrard, Lempard va Skoulz o‘rtasidagi bahslarga qaramay, Stiven Runi, Bekxem va qolganlarga nisbatan mutlaqo boshqa saviyada turgan.\n\nEshton bunday futbolchi bilan birga shug‘ullanib, uni boshqalar fonida ko‘rgandagina uning haqiqiy mahorat darajasini va atrofidagilardan qanchalik ustun bo‘lganini tushunish mumkinligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/976/8/share/40a187_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479768-din-eshton-vsegda-sporili-kto-luchshe-dzherrard-lempard-ili-skoulz-no-.html"
+    },
+    {
+      "title": "📊 «Liverpul» «Tottenxem»ga qarshi so‘nggi 6 o‘yinda umumiy 16:4 hisobi bilan 5 g‘alaba va bir durang qayd etdi",
+      "short": "«Liverpul» «Tottenxem»ga deyarli 2 yildan beri yutqazmayapti",
+      "body": "«Liverpul» deyarli ikki yildan buyon «Tottenxem»ga mag‘lub bo‘lmay kelmoqda.\n\nAPLning 16-turida Andoni Iraola shogirdlari Roberto De Dzerbi jamoasini 2:1 hisobida mag‘lubiyatga uchratdi.\n\nMersisaydliklar londonliklarga so‘nggi marta 2025 yil yanvarida yutqazgandi. O‘shandan buyon ular 5 ta g‘alaba (4:0, 5:1, 2:1, 3:1 va 2:1) qayd etib, bir marta durang (1:1) o‘ynadi. Jamoalarning navbatdagi to‘qnashuvi fevral oyi oxiriga belgilangan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/980/4/share/783769_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479804-u-liverpulya-5-pobed-i-nichya-v-6-poslednix-matchax-s-tottenxemom.html"
+    },
+    {
+      "title": "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
+      "short": "«Tottenxem» APLda ketma-ket 4 o‘yinda g‘alaba qozonmadi",
+      "body": "«Tottenxem» Premyer-liga bahsida «Liverpul»ga 1:2 hisobida imkoniyatni boy berdi.\n\nBu mag‘lubiyat «shporlar» uchun APLda qatorasiga g‘alabasiz o‘tgan 4-o‘yin bo‘ldi. Bungacha londonliklar «Xall»ga yutqazgan (0:2) hamda «Arsenal» (1:1) va «Fulxem» (1:1) bilan durang o‘ynagan edi. Mavsum boshida ham klubda 5 o‘yinlik g‘alabasiz seriya kuzatilgandi.\n\nAPLning 16 turidan keyin «Tottenxem» 20 ochko to‘plagan holda turnir jadvalida vaqtincha 12-o‘rinni egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/982/7/share/c41720_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479827-tottenxem-ne-pobezhdaet-v-4-matchax-apl-podryad.html"
+    },
+    {
+      "title": "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi",
+      "short": "Iraola «Liverpul» bilan 25 o‘yinda 14 ta g‘alaba qozondi",
+      "body": "«Liverpul» APL uchrashuvida «Tottenxem» ustidan 2:1 hisobida g‘alaba qozondi.\n\nUshbu muvaffaqiyat Andoni Iraola uchun «qizillar» bosh murabbiyi sifatidagi 25 uchrashuvda 14-g‘alaba bo‘ldi. Uning qo‘l ostida mersisaydliklar shuningdek 6 marta durang qayd etib, 5 bor mag‘lubiyat alamini totib ko‘rdi.\n\nIraola yozda Arne Slot o‘rniga jamoa boshqaruviga kelgandi. 16 turdan so‘ng «Liverpul» 29 ochko bilan jadvalda vaqtincha 3-o‘rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/983/7/share/80920d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479837-u-iraoly-14-pobed-za-25-matchej-v-liverpule.html"
+    }
+  ],
+  "gemini_next": 1797715367.5343776,
   "recent_originals": [
-    "Флориан Вирц возглавил АПЛ по созданным моментам и заставил критиков замолчать",
-    "«Барселона» предпочла Холанда Альваресу: каталонцы определились с главной целью",
-    "«Манчестер Юнайтед» откажется продавать Бруну Фернандеша даже за огромные деньги",
-    "Гари О’Нил может быть уволен из «Ипсвича» после матча с «Брайтоном»",
-    "«Манчестер Юнайтед» упустил возможность подписать Калверта-Льюина за £15 млн",
-    "Отец Мак Аллистера рассказал о переговорах с «Ливерпулем» по новому контракту",
     "«Ньюкасл» готовит назначение Тома Бойла на руководящую должность",
     "Янг об «МЮ»: «Думал ли Почеттино, что все будет настолько плохо? Не уверен. В январе стоит избавиться от Бруну и взять Гиббс-Уайта – может, игроки подумают: «Пора включаться»",
     "Алонсо перед матчем с «Астон Виллой»: «Жоао Педро тренировался трижды, я настроен оптимистично. Кайседо готов, у него был ушиб. Эмега выбыл на несколько недель»",
@@ -1051,7 +1086,13 @@
     "«Ман Сити» выиграл два матча подряд впервые с октября",
     "Холанд повторил рекорд Ширера, совершив 150 голевых действий в 148 играх АПЛ",
     "«МЮ» и «Эвертон» интересуются Стоунзом. Защитник может покинуть «Интер» в январе",
-    "Мареска об ошибке Доннаруммы в матче с «Халлом»: «Джиджи играл очень хорошо, спасал и идеально начинал атаки. Нам нужно поддержать его, зная, что он один из лучших вратарей мира»"
+    "Мареска об ошибке Доннаруммы в матче с «Халлом»: «Джиджи играл очень хорошо, спасал и идеально начинал атаки. Нам нужно поддержать его, зная, что он один из лучших вратарей мира»",
+    "Наби Кейта – худший трансфер «Ливерпуля» в эпоху АПЛ по версии Teamtalk. Балотелли – 2-й, Нуньес – 5-й, Барколя – 10-й",
+    "«Фулхэм» Арбелоа не побеждает в АПЛ 8 матчей подряд. Сегодня – 0:3 с «Лидсом»",
+    "Дин Эштон: «Всегда спорили, кто лучше: Джеррард, Лэмпард или Скоулз. Но Стивен на другом уровне по сравнению с ними, с Руни, Бекхэмом, он совершенно особенный игрок»",
+    "У «Ливерпуля» 5 побед c общим счетом 16:4 и ничья в 6 последних матчах с «Тоттенхэмом»",
+    "«Тоттенхэм» не побеждает в АПЛ 4 матча подряд – два поражения и две ничьи",
+    "У Ираолы 14 побед за 25 матчей в «Ливерпуле». «Красные» потерпели 5 поражений под его руководством"
   ],
   "daily": {
     "2026-12-19": [
@@ -1272,6 +1313,10 @@
       {
         "short": "Mareska Donnarummani qo‘llab-quvvatladi",
         "link": "https://t.me/premliga_uz/1094"
+      },
+      {
+        "short": "Keyta «Liverpul»ning eng yomon transferi deb topildi",
+        "link": "https://t.me/premliga_uz/1095"
       }
     ]
   },
