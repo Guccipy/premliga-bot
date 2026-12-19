@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💬 Eyden Xeven Pochettino bilan suhbatdan so‘ng «Manchester Yunayted»dagi o‘rni uchun kurashishga tayyor",
-      "short": "Xeven «MYu»dagi o‘rni uchun kurashmoqchi",
-      "body": "«Manchester Yunayted» himoyachisi Eyden Xeven bosh murabbiy Maurisio Pochettino bilan o‘tkazilgan shaxsiy suhbatdan so‘ng asosiy tarkibdagi o‘rni uchun kurashish niyatida. 20 yoshli futbolchi yangi murabbiy unga ishonch bildirayotganini his qilmoqda.\n\nAvvalroq o‘yin amaliyoti kamligi sababli angliyalik futbolchi ijaraga ketishi mumkinligi aytilgandi. Biroq o‘tgan haftadagi muzokaralardan so‘ng vaziyat o‘zgardi va «MYu» allaqachon «Borussiya Dortmund»ning qiziqishini rad etdi.\n\nMankunianliklar yosh himoyachini olib qolmoqchi bo‘lsa-da, qishki transfer oynasida yangi markaziy himoyachi sotib olish variantini ham ko‘rib chiqmoqda.",
-      "image": "https://britball.net/_nw/157/46693875.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehjden_kheven_gotov_borotsja_za_mesto_v_manchester_junajted_posle_razgovora_s_pochettino/2026-12-19-15717"
-    },
-    {
       "title": "⚖️ Antoniga «Manchester Yunayted»da o‘ynagan davrida sobiq sevgilisiga hujum qilganlik ayblovi qo‘yildi",
       "short": "Antoniga sobiq sevgilisiga hujum ayblovi qo‘yildi",
       "body": "«Manchester Yunayted»ning sobiq futbolchisi Antoniga sobiq sevgilisi Gabriela Kavallinga hujum qilgani bo‘yicha rasman ayblov qo‘yildi. Gap 2021–2023 yillar oralig‘ida Buyuk Britaniyada sodir bo‘lgan hodisalar haqida bormoqda.\n\nSan-Paulu prokuraturasi braziliyalik vingerga nisbatan ikki epizod bo‘yicha tan jarohati yetkazish ayblovini ilgari surdi. Hodisalardan biri 2023 yil yanvarida Manchesterdagi mehmonxonada, ikkinchisi esa o‘sha yilning may oyida yuz bergan deb ko‘rsatilgan.\n\nHozirda Ispaniyaning «Betis» klubida o‘ynayotgan futbolchi ustidan Braziliya qonunchiligiga ko‘ra sud jarayoni boshlanishi kutilmoqda. Ayblov e'lon qilinishi uni aybdor deb topishni anglatmaydi.",
@@ -1465,6 +1457,10 @@
       {
         "short": "Vlaxovich «Tottenxem»ga o‘tishga rozi bo‘ldi",
         "link": "https://t.me/premliga_uz/1072"
+      },
+      {
+        "short": "Xeven «MYu»dagi o‘rni uchun kurashmoqchi",
+        "link": "https://t.me/premliga_uz/1073"
       }
     ]
   },
