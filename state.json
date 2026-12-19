@@ -900,7 +900,7 @@
     "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi"
   ],
   "queue": [],
-  "gemini_next": 1797715367.5343776,
+  "gemini_next": 1797716377.532328,
   "recent_originals": [
     "«Ньюкасл» готовит назначение Тома Бойла на руководящую должность",
     "Янг об «МЮ»: «Думал ли Почеттино, что все будет настолько плохо? Не уверен. В январе стоит избавиться от Бруну и взять Гиббс-Уайта – может, игроки подумают: «Пора включаться»",
@@ -1299,5 +1299,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-19"
+  "digest_sent": "2026-12-19",
+  "last_error": "2026-12-19 21:29 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
