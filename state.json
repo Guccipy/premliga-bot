@@ -900,7 +900,7 @@
     "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi"
   ],
   "queue": [],
-  "gemini_next": 1797702061.2721446,
+  "gemini_next": 1797703201.2021134,
   "recent_originals": [
     "ПСЖ и ещё 3 клуба хотят переманить «марокканского Месси» из академии «Челси»",
     "Фабрицио Романо рассказал о проблемах Джона Стоунза в «Интере»: «Челси» может вернуть защитника в АПЛ",
@@ -1439,5 +1439,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-18"
+  "digest_sent": "2026-12-18",
+  "last_error": "2026-12-19 17:50 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
