@@ -900,7 +900,7 @@
     "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»"
   ],
   "queue": [],
-  "gemini_next": 1797718887.1122954,
+  "gemini_next": 1797720006.0621712,
   "recent_originals": [
     "«Лестер», «Ливерпуль» и «Тоттенхэм» добиваются компенсации от «Челси»",
     "«Челси» направил официальный запрос по трансферу Антонио Нусы",
@@ -1323,5 +1323,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-19"
+  "digest_sent": "2026-12-19",
+  "last_error": "2026-12-19 22:30 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
 }
