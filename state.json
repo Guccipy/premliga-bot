@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ Antoniga «Manchester Yunayted»da o‘ynagan davrida sobiq sevgilisiga hujum qilganlik ayblovi qo‘yildi",
-      "short": "Antoniga sobiq sevgilisiga hujum ayblovi qo‘yildi",
-      "body": "«Manchester Yunayted»ning sobiq futbolchisi Antoniga sobiq sevgilisi Gabriela Kavallinga hujum qilgani bo‘yicha rasman ayblov qo‘yildi. Gap 2021–2023 yillar oralig‘ida Buyuk Britaniyada sodir bo‘lgan hodisalar haqida bormoqda.\n\nSan-Paulu prokuraturasi braziliyalik vingerga nisbatan ikki epizod bo‘yicha tan jarohati yetkazish ayblovini ilgari surdi. Hodisalardan biri 2023 yil yanvarida Manchesterdagi mehmonxonada, ikkinchisi esa o‘sha yilning may oyida yuz bergan deb ko‘rsatilgan.\n\nHozirda Ispaniyaning «Betis» klubida o‘ynayotgan futbolchi ustidan Braziliya qonunchiligiga ko‘ra sud jarayoni boshlanishi kutilmoqda. Ayblov e'lon qilinishi uni aybdor deb topishni anglatmaydi.",
-      "image": "https://britball.net/_nw/157/82540675.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/antoni_predjavili_obvinenija_v_napadenii_na_byvshuju_devushku_vo_vremja_vystuplenij_za_manchester_junajted/2026-12-19-15718"
-    },
-    {
       "title": "🗣 «Uni olib qolmoqchimiz»: Andoni Iraola Rio Ngumoaning kelajagi haqida gapirdi",
       "short": "Iraola Ngumoaning kelajagi haqida gapirdi",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola 18 yoshli futbolchi Rio Ngumoa klub bilan yangi uzoq muddatli shartnoma imzolashiga umid bildirdi. Mutaxassis yosh o‘yinchining o‘sishidan mamnun va u jamoada rivojlanishda davom etishiga ishonmoqda.\n\nIraola yaqinda Trey Nyoni bilan shartnoma uzaytirilganini eslatib, Ngumoa bilan ham muzokaralar xuddi shunday muvaffaqiyatli yakunlanishiga umid qilishini aytdi.\n\nShuningdek, angliyalik iqtidorli futbolchiga Myunxenning «Bavariya» klubi qiziqish bildirmoqda. Nemis klubi vaziyatni diqqat bilan kuzatmoqda va faqat shartnoma bo‘yicha kelishuv amalga oshmasa, «Liverpul»ga murojaat qilishga tayyor.",
@@ -1461,6 +1453,10 @@
       {
         "short": "Xeven «MYu»dagi o‘rni uchun kurashmoqchi",
         "link": "https://t.me/premliga_uz/1073"
+      },
+      {
+        "short": "Antoniga sobiq sevgilisiga hujum ayblovi qo‘yildi",
+        "link": "https://t.me/premliga_uz/1074"
       }
     ]
   },
