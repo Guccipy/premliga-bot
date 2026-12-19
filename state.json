@@ -899,16 +899,7 @@
     "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
     "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»",
-      "short": "Mareska Donnarummani qo‘llab-quvvatladi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska «Xall»ga qarshi bahsda (2:1) navbatdagi xatoga yo‘l qo‘ygan posbon Janluidji Donnarummani himoya qildi.\n\n«Bu juda achinarli, chunki u juda yaxshi o‘ynadi. Bir nechta seyvlar qildi, hujumlarni ajoyib tarzda boshlab berdi. Hozir u ayrim xatolarga yo‘l qo‘ymoqda, ammo uni qo‘llab-quvvatlashimiz darkor — u dunyoning eng yaxshi darvozabonlaridan biri. Jiji bilan hammasi joyida. U xato qildi, biroq butun o‘yindagi harakatini baholash zarur — u ancha yaxshi to‘p surdi», — dedi murabbiy.\n\nDonnarummaning xatosidan so‘ng «Xall» «Siti» darvozasini ishg‘ol qildi. Italiyalik darvozabon bu mavsum APLda golga sabab bo‘lgan 3 ta xatoga yo‘l qo‘ydi — bu ligadagi eng yomon ko‘rsatkich.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/747/972/4/share/2ce356_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117479724-mareska-ob-oshibke-donnarummy-v-matche-s-xallom-dzhidzhi-igral-ochen-x.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797710676.9226024,
   "recent_originals": [
     "Флориан Вирц возглавил АПЛ по созданным моментам и заставил критиков замолчать",
@@ -1277,6 +1268,10 @@
       {
         "short": "MYu va Everton Stounzga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1093"
+      },
+      {
+        "short": "Mareska Donnarummani qo‘llab-quvvatladi",
+        "link": "https://t.me/premliga_uz/1094"
       }
     ]
   },
