@@ -303,8 +303,6 @@
       15708
     ],
     "sportsru": [
-      1117462513,
-      1117462530,
       1117462555,
       1117462556,
       1117462600,
@@ -602,7 +600,9 @@
       1117478563,
       1117478580,
       1117478719,
-      1117478730
+      1117478730,
+      1117478926,
+      1117479010
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Alonso: Rodjers top-futbolchiga aylanish uchun to‘g‘ri yo‘lda",
     "🎯 «Valensiya» «Aston Villa» hujumchisi bilan hujumni kuchaytirmoqchi",
     "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
     "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
@@ -897,13 +896,12 @@
     "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
     "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
-    "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?"
+    "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?",
+    "💰 Klublar 2026 yilda agentlik to‘lovlariga 1,33 mlrd dollar sarfladi — bu tarixdagi ikkinchi ko‘rsatkich. Angliya klublari 374 mln bilan yetakchi"
   ],
   "queue": [],
-  "gemini_next": 1797683493.4222276,
+  "gemini_next": 1797688392.5738566,
   "recent_originals": [
-    "Депутат Воробьев: «Не спешите с выводами о деградации российского футбола. Трагедии я не вижу. Матчи лидеров РПЛ зачастую превосходят по накалу игры лидеров из топ-5 лиг»",
-    "«Бавария» рассчитывает бесплатно подписать Кая Хаверца в 2028 году",
     "«Продайте клуб»: фанаты «Манчестер Юнайтед» добрались до бизнеса дочери Глейзера",
     "«Ливерпуль» заинтересовался футболистом, которого хотел подписать «Челси»",
     "До 80 млн евро за российского полузащитника: английские гранды готовы побороться за Батракова",
@@ -1051,7 +1049,9 @@
     "Федерико Кьеза готов покинуть «Ливерпуль»: три итальянских клуба претендуют на вингера",
     "Четыре клуба Премьер-лиги рассматривают возвращение Олли Уоткинса в Англию",
     "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
-    "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?"
+    "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?",
+    "Клубы потратили 1,33 млрд долларов на агентские комиссии в 2026-м – второй результат в истории. Английские клубы лидируют с 374 млн",
+    "Кьеза решил уйти из «Ливерпуля» зимой. Итальянец сыграл лишь несколько минут в этом сезоне"
   ],
   "daily": {
     "2026-12-18": [
@@ -1348,6 +1348,10 @@
       {
         "short": "MYu asosi va «Arsenal» zaxirasi solishtirildi",
         "link": "https://t.me/premliga_uz/1057"
+      },
+      {
+        "short": "Klublar agentlarga 1,33 mlrd dollar to‘ladi",
+        "link": "https://t.me/premliga_uz/1058"
       }
     ]
   },
