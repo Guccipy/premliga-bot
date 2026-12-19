@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💰 «Manchester Yunayted» Doniell Malenning transfer narxini bilib oldi",
-      "short": "«MYu» Malenning transfer narxini bildi",
-      "body": "«Roma» «Manchester Yunayted» qiziqayotgan hujumchi Doniell Malen bo‘yicha 96 million yevro atrofidagi takliflarni ko‘rib chiqishga tayyor.\n\nNiderlandiyalik futbolchi Italiyadagi faoliyati tufayli Yevropaning eng xaridorgir forvardlaridan biriga aylandi. Rim klubi u bilan xayrlashishni istamayapti, ammo UEFA moliyaviy talablariga rioya qilish zarurati uni sotishga majbur qilishi mumkin.\n\n«MYu» yoki boshqa da'vogarlarning Malen uchun 90 million yevrodan ko‘p to‘lashi dargumon, biroq mablag‘ jalb qilish zarurati «Roma»ni talablarini qayta ko‘rib chiqishga majbur qilishi mumkin.",
-      "image": "https://britball.net/_nw/157/24322500.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_uznal_stoimost_transfera_doniella_malena/2026-12-19-15703"
-    },
-    {
       "title": "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi",
       "short": "«MYu» Gabriel uchun «Real»dan 1 mln funtdan ko‘p oladi",
       "body": "«Manchester Yunayted» 16 yoshli hujumkor yarimhimoyachi Jyey-Jyey Gabrielning «Real»ga o‘tishi uchun yirik tovon puli oladi. Klublar kelishuv shartlarini yakunlashga yaqin.\n\nFIFA qoidalariga ko‘ra, madridliklar futbolchi tarbiyasi uchun taxminan 300 ming funt to‘lashi kerak edi. Biroq «MYu» uning ketishidan norozi bo‘lgani bois, «Real» yaxshi munosabatlarni saqlash maqsadida yetti xonali to‘lovga rozi bo‘ldi. Shuningdek, mankunianliklar kelgusi sotuvdan foiz oladi.\n\nGabriel yanvarda «Real» safiga qo‘shiladi, U19 jamoasida ro‘yxatdan o‘tib, «Kastilya»da o‘ynaydi va asosiy tarkib bilan mashg‘ulot o‘tkazadi.",
@@ -1337,6 +1329,10 @@
       {
         "short": "«Bayer» «Everton»ning 60 mlnlik taklifini rad etdi",
         "link": "https://t.me/premliga_uz/1050"
+      },
+      {
+        "short": "«MYu» Malenning transfer narxini bildi",
+        "link": "https://t.me/premliga_uz/1051"
       }
     ]
   },
