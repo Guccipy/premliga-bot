@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15397,
-      15398,
-      15399,
-      15400,
       15401,
       15402,
       15403,
@@ -300,12 +296,13 @@
       15705,
       15706,
       15707,
-      15708
+      15708,
+      15711,
+      15709,
+      15710,
+      15712
     ],
     "sportsru": [
-      1117462555,
-      1117462556,
-      1117462600,
       1117462612,
       1117462662,
       1117462713,
@@ -602,7 +599,10 @@
       1117478719,
       1117478730,
       1117478926,
-      1117479010
+      1117479010,
+      1117478735,
+      1117479062,
+      1117479134
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Valensiya» «Aston Villa» hujumchisi bilan hujumni kuchaytirmoqchi",
-    "🎯 «MYu» «Al-Nasr» bilan himoyachi Simakanni 45 mln funtga sotib olish huquqi bilan ijaraga olishni muhokama qilmoqda",
-    "🗣 Kanchelskis Safonov haqida: «Eng muvaffaqiyatli rossiyalik futbolchi, yaqin 20 yilda hech kim unga yaqinlasholmaydi. Keyingi qadam — «Bavariya» yoki «Real», Angliyadagi kuchli klublar»",
-    "🎯 «Arsenal» va Nusa yanvardagi o‘tish bo‘yicha kelishib oldi. «RB Leyptsig» vingerni qishda sotmoqchi emas (Florian Plettenberg)",
-    "🗣 Evra Ronaldu «MYu»dan ketgani haqida: «Krishtianu uning oilasiga hurmatsizlik qilishganini aytdi. «U juda qari, u himoyalanmaydi». Messi qachon himoyalanganini ko‘rgansiz?»",
-    "💰 «Brayton» va «Ipsvich» Vitao uchun 16 million yevrodan taklif qildi",
     "🔒 «Nottingem Forest» yanvarda Murilyoni sotmoqchi emas",
     "⚠️ Alan Shirer «Manchester Yunayted» APLdan tushib ketishi mumkinligini aytdi",
     "⚖️ Pol Insga politsiyachiga hujum qilish va qarshilik ko‘rsatish ayblovi qo‘yildi",
@@ -897,17 +891,58 @@
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
     "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
     "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?",
-    "💰 Klublar 2026 yilda agentlik to‘lovlariga 1,33 mlrd dollar sarfladi — bu tarixdagi ikkinchi ko‘rsatkich. Angliya klublari 374 mln bilan yetakchi"
+    "💰 Klublar 2026 yilda agentlik to‘lovlariga 1,33 mlrd dollar sarfladi — bu tarixdagi ikkinchi ko‘rsatkich. Angliya klublari 374 mln bilan yetakchi",
+    "⏳ Uill Raytning «Liverpul»dagi kelajagi Ugo Ekitikening tiklanishiga bog‘liq",
+    "🗣 «O‘sish vaqti keldi»: Xabi Alonso Romeo Lavianing o‘yiniga baho berdi",
+    "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
+    "🤨 Evra «Manchester Yunayted»dagi sobiq jamoadoshining ko‘z tuzilishi haqida hazillashdi — va Teves bilan birga qah-qah urib kuldi",
+    "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
+    "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797688392.5738566,
+  "queue": [
+    {
+      "title": "🗣 «O‘sish vaqti keldi»: Xabi Alonso Romeo Lavianing o‘yiniga baho berdi",
+      "short": "Alonso Lavianing o‘sishiga baho berdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso yarimhimoyachi Romeo Lavianing so‘nggi o‘yinlarini yuqori baholadi. Ispaniyalik mutaxassis futbolchining o‘sishini e'tirof etib, endilikda u bu darajani muntazam saqlab turishi shartligini ta'kidladi.\n\nAlonsoning aytishicha, belgiyalik yarimhimoyachi himoya bilan hujumni bog‘lab, jamoaga maydon markazida zarur muvozanatni taqdim etmoqda.\n\n«U o‘yindan zavq olmoqda va o‘zini yaxshi his qilyapti. Hozir bo‘shashadigan emas, oldinga siljiydigan vaqt. Romeo buni juda yaxshi tushunadi», — dedi Alonso.",
+      "image": "https://britball.net/_nw/157/76086936.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/pora_pribavljat_khabi_alonso_ocenil_progress_romeo_lavii/2026-12-19-15710"
+    },
+    {
+      "title": "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
+      "short": "Elfik «Liverpul»ga muhabbati haqida gapirdi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraolaning yordamchisi Tommi Elfik bolaligidan mersisaydliklarga muxlislik qilganini aytdi. 39 yoshli mutaxassis uchun o‘tgan yozda murabbiylar shtabiga taklif etilish bolalikdagi orzusining ro‘yobi bo‘ldi.\n\nElfik bolaligida mashhur Candy libosidagi Jon Barns va Ian Rash harakatlarini ko‘rib, shuningdek, liverpullik qo‘shnilari sabab jamoaga ko‘ngil qo‘yganini esladi.\n\n«Brayton», «Bornmut» va «Aston Villa»ning sobiq himoyachisi o‘zi bolalikdan sevgan klubida bosh murabbiyga yordam berish mas'uliyati uning uchun alohida ahamiyat kasb etishini ta'kidladi.",
+      "image": "https://britball.net/_nw/157/25517395.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/tommi_ehlfik_rasskazal_kak_detskaja_ljubov_k_liverpulju_privela_ego_v_klub/2026-12-19-15712"
+    },
+    {
+      "title": "🤨 Evra «Manchester Yunayted»dagi sobiq jamoadoshining ko‘z tuzilishi haqida hazillashdi — va Teves bilan birga qah-qah urib kuldi",
+      "short": "Evra sobiq jamoadoshi haqida hazillashdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra «qizil iblislar» safidagi sobiq jamoadoshlaridan birining ko‘z tuzilishi haqida hazil qildi.\n\nFransiyalik sobiq futbolchining bu so‘zlaridan so‘ng, mankunianliklarning yana bir sobiq forvardi Karlos Teves u bilan birgalikda qah-qah urib kulib yubordi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/873/5/share/01b319_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117478735-evra-poshutil-pro-razrez-glaz-eks-partnera-po-myu-i-rassmeyalsya-vmest.html"
+    },
+    {
+      "title": "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
+      "short": "«Tottenxem» Marmushni sotib oladi",
+      "body": "Hujumchi Umar Marmush 2027 yilda to‘liq «Tottenxem» futbolchisiga aylanishi mumkin. \n\nJurnalist Fabritsio Romanoning ma'lum qilishicha, London klubi misrlik forvardni «Manchester Siti»dan 50 million funt evaziga sotib oladi. Yana 10 million funt esa bonuslar tariqasida ko‘zda tutilgan.\n\nO‘tgan yozda kelishilgan majburiy sotib olish bandining birdan-bir sharti — «Tottenxem»ning Premyer-ligadagi o‘rnini saqlab qolishidir. «Shporlar» APLda qolishni kafolatlashi bilanoq transfer rasman amalga oshiriladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/906/2/share/526879_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479062-tottenxem-vykupit-marmusha-u-man-siti-za-5010-mln-funtov-esli-ne-vylet.html"
+    },
+    {
+      "title": "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda",
+      "short": "«Xall»ga nisbatan tergov boshlandi",
+      "body": "Angliya mustaqil futbol regulyatori (IFR) «Xall Siti»ga nisbatan tergov boshladi.\n\nBBC xabariga ko‘ra, klub o‘z uy stadioni huquqlarini garovga qo‘yib, IFR roziligisiz kredit olganlikda gumon qilinmoqda. 2025 yilda qabul qilingan qoidalar bo‘yicha, bunday bitimlarga regulyator ruxsati majburiy hisoblanadi. Qoidabuzarlik tasdiqlansa, klub jarimaga tortilishi mumkin, biroq sport sanksiyalari regulyator vakolatiga kirmaydi.\n\n«Xall» tergov bilan hamkorlik qilayotganini ma'lum qildi. Jamoa ayni damda APL turnir jadvalida 6-o‘rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/747/913/4/share/b0f43b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117479134-v-anglii-nachali-rassledovanie-v-otnoshenii-xalla-klub-podozrevayut-v-.html"
+    }
+  ],
+  "gemini_next": 1797693159.9533746,
   "recent_originals": [
-    "«Продайте клуб»: фанаты «Манчестер Юнайтед» добрались до бизнеса дочери Глейзера",
-    "«Ливерпуль» заинтересовался футболистом, которого хотел подписать «Челси»",
-    "До 80 млн евро за российского полузащитника: английские гранды готовы побороться за Батракова",
-    "«Манчестер Юнайтед» может подписать защитника сборной Германии за 60 млн фунтов",
-    "Батраков — потенциальный лидер «Арсенала»: почему россиянин мог бы впечатлить Арсена Венгера",
-    "Руни об «МЮ»: «Игроки боятся находиться на поле – как только они ошибаются, на них смотрят все. Когда не играешь, становишься лучше вроде как»",
     "Эгбали встретился с Хаби Алонсо: будущее «Челси» обсудили за ужином",
     "«Ньюкасл» построит новый стадион стоимостью 1,3 млрд фунтов недалеко от «Сент-Джеймс Парк». Вместимость – не менее 66 тысяч мест",
     "Кунья об «МЮ» перед «Арсеналом»: «Нам нужно обрести уверенность, я хочу показать всем, на что мы способны. До нас доносится шум извне, но самое главное – настрой»",
@@ -1051,7 +1086,13 @@
     "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
     "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?",
     "Клубы потратили 1,33 млрд долларов на агентские комиссии в 2026-м – второй результат в истории. Английские клубы лидируют с 374 млн",
-    "Кьеза решил уйти из «Ливерпуля» зимой. Итальянец сыграл лишь несколько минут в этом сезоне"
+    "Кьеза решил уйти из «Ливерпуля» зимой. Итальянец сыграл лишь несколько минут в этом сезоне",
+    "Будущее Уилла Райта в «Ливерпуле» зависит от восстановления Уго Экитике",
+    "«Пора прибавлять»: Хаби Алонсо оценил прогресс Ромео Лавии",
+    "Томми Элфик рассказал, как детская любовь к «Ливерпулю» привела его в клуб",
+    "Эвра пошутил про разрез глаз экс-партнера по «Манчестер Юнайтед» – и расхохотался вместе с Тевесом 🤨",
+    "«Тоттенхэм» выкупит Мармуша у «Ман Сити» за 50+10 млн фунтов, если не вылетит из АПЛ",
+    "В Англии начали расследование в отношении «Халла». Клуб подозревают в получении кредита под залог стадиона без разрешения регулятора"
   ],
   "daily": {
     "2026-12-18": [
@@ -1352,6 +1393,10 @@
       {
         "short": "Klublar agentlarga 1,33 mlrd dollar to‘ladi",
         "link": "https://t.me/premliga_uz/1058"
+      },
+      {
+        "short": "Raytning kelajagi Ekitikega bog‘liq",
+        "link": "https://t.me/premliga_uz/1059"
       }
     ]
   },
