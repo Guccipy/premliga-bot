@@ -899,16 +899,7 @@
     "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
     "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan"
   ],
-  "queue": [
-    {
-      "title": "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan",
-      "short": "Rojdestvoda oxirgi o‘rinda bo‘lganlarning 90 foizi tushib ketgan",
-      "body": "APLda Rojdestvo bayramini so‘nggi pog‘onada kutib olgan deyarli barcha jamoalar mavsum yakunida Chempionshipga ravona bo‘lgan. «Arsenal»ga yutqazib (2:3), 11 ochko bilan 20-o‘ringa tushgan «MYu» 1936-yildan beri ilk bor Rojdestvoni autsayder sifatida kutmoqda.\n\nBayram kunida 20-o‘rinda borgan so‘nggi 11 klubning 10 tasi elitani tark etgan. APL tashkil etilgan 1992-yildan buyon faqat to‘rt jamoa saqlanib qolishni uddalagan: «Vest Bromvich» (2004), «Sanderlend» (2013), «Lester» (2014) va «Vulverxempton» (2022).",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/186/3/share/3d5914_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481863-10-iz-11-poslednix-komand-stavshix-20-mi-v-apl-na-rozhdestvo-vyleteli-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797807375.461011,
   "recent_originals": [
     "Тьерри Анри призвал «Арсенал» не торопиться с возвращением Букайо Сака",
@@ -1361,6 +1352,10 @@
       {
         "short": "Kanchelskis «MYu»ning ahvolini sharmandalik deb atadi",
         "link": "https://t.me/premliga_uz/1176"
+      },
+      {
+        "short": "Rojdestvoda oxirgi o‘rinda bo‘lganlarning 90 foizi…",
+        "link": "https://t.me/premliga_uz/1177"
       }
     ]
   },
