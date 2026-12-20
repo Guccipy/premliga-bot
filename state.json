@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
-      "short": "Pochettinoda antirekord qayd etildi",
-      "body": "«Manchester Yunayted» APL uchrashuvida «Arsenal»ga imkoniyatni boy berdi (2:3).\n\nMaurisio Pochettino mankunianliklar tarixida APLdagi dastlabki 6 ta o‘yinning 5 tasida mag‘lubiyatga uchragan birinchi murabbiyga aylandi. Uning qo‘l ostida jamoa faqat «Koventri»ni yengdi (3:1), «Liverpul», «Brentford», «Nyukasl» va «Kristal Pelas»ga imkoniyatni boy berdi.\n\nPochettino kelganidan beri o‘tkazilgan 8 ta o‘yinda «Yunayted» atigi 1 marta g‘alaba qozondi, 2 marta durang o‘ynadi va 5 bor mag‘lub bo‘ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/166/4/share/16d0c6_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481664-pochettino-pervyj-trener-myu-proigravshij-5-iz-6-matchej-apl-u-maurisi.html"
-    },
-    {
       "title": "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi",
       "short": "MYu 1936-yildan beri eng yomon o'rinda",
       "body": "«Manchester Yunayted» so‘nggi 90 yil ichida ilk bor Angliya chempionatida Rojdestvo bayramini so‘nggi pog‘onada kutib olmoqda.\n\nMaurisio Pochettino jamoasi APLning 16-turida «Arsenal»ga yutqazdi (2:3). Mankunianliklar 11 ochko jamg‘argan holda musobaqa jadvalining 20-o‘rnida bormoqda.\n\nOxirgi marta «MYu» 1936-yilda Rojdestvoni liganing autsayderi sifatida qarshi olgan edi. O‘sha mavsum yakunida klub Angliyaning yuqori divizionidan chiqib ketgan.",
@@ -1317,6 +1309,10 @@
       {
         "short": "Arsenal APLda peshqadam, MYu oxirgi",
         "link": "https://t.me/premliga_uz/1163"
+      },
+      {
+        "short": "Pochettinoda antirekord qayd etildi",
+        "link": "https://t.me/premliga_uz/1164"
       }
     ]
   },
