@@ -303,11 +303,6 @@
       15742
     ],
     "sportsru": [
-      1117463250,
-      1117463254,
-      1117463257,
-      1117463267,
-      1117463302,
       1117463326,
       1117463450,
       1117463474,
@@ -602,7 +597,12 @@
       1117480459,
       1117480776,
       1117480800,
-      1117480843
+      1117480843,
+      1117480918,
+      1117480931,
+      1117480998,
+      1117481018,
+      1117481044
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
-    "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
-    "👵 Yangning buvisi nevarasidan Fergyuson uni xafa qilmayaptimi deb doim so‘rardi. Ayol bu savolni har daqiqada bera boshlagach, oila unda dementsiya borligini tushundi",
     "🗣 Tyerri Anri «Arsenal»ni Bukayo Sakaning qaytishiga shoshilmaslikka chaqirdi",
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Man Siti» «Xall»ni qabul qiladi, «Liverpul» «Tottenxem»ga qarshi, «Arsenal» yakshanba kuni «MYu» bilan o‘ynaydi",
     "🌟 «Aston Villa»ning sobiq yarimhimoyachisi Karles Xil MLS tarixiga kirishi mumkin",
@@ -897,16 +894,31 @@
     "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi",
     "🗣 Erik Kantona: «Siyosatchilar va diktatorlar hokimiyatga kelish uchun futboldan foydalanishgan, u jamiyat hayotida muhim. Bu xalq uchun haqiqiy san'at»",
     "⚽️ APL o‘yinlar paytida to‘plar qayta-qayta damini yo‘qotgani sababli Pumaga murojaat qildi. Kompaniya sabablarni o‘rganmoqda",
-    "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»"
+    "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»",
+    "🗣 Pochettino «Arsenal» bilan o‘yin oldidan: «Asosiysi — «MYu» g‘alaba qozonishi mumkinligiga ishonish. Agar o‘yin boshlanmasidanoq taslim bo‘lsak, bormagan ma'qul»",
+    "🗣 Arteta APL haqida: «Raqobat, taktika, murabbiylar, o‘yinchilar va jamoalar darajasi bo‘yicha so‘nggi 21-22 yildagi eng yuqori saviya»",
+    "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»"
   ],
-  "queue": [],
-  "gemini_next": 1797765180.595795,
+  "queue": [
+    {
+      "title": "🗣 Arteta APL haqida: «Raqobat, taktika, murabbiylar, o‘yinchilar va jamoalar darajasi bo‘yicha so‘nggi 21-22 yildagi eng yuqori saviya»",
+      "short": "Arteta APL darajasini so‘nggi yillardagi eng yuqorisi dedi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Angliya Premyer-ligasi saviyasida hech qanday pasayish ko‘rmayotganini ta'kidladi.\n\n«Har haftada duch kelinayotgan raqobat — murabbiylar, futbolchilar, jamoalar darajasi, taktik qarorlar va bahslar davomida yuz berayotgan o‘zgarishlar haqida gapirsak, bu so‘nggi 21–22 yil ichida men ko‘rgan eng yuqori saviyadir», — dedi ispaniyalik mutaxassis.\n\nBugun londonliklar chempionatning 16-turi doirasida «Manchester Yunayted»ni qabul qiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/101/8/share/b7ad8f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481018-arteta-ob-apl-samyj-vysokij-uroven-za-poslednie-21-22-goda-po-konkuren.html"
+    },
+    {
+      "title": "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»",
+      "short": "Jo Xart Donnarummani qo‘llab-quvvatladi",
+      "body": "«Manchester Siti»ning sobiq posboni Jo Xart «Xall»ga qarshi bahsdagi (2:1) xatosidan so‘ng Janluidji Donnarummani himoya qildi. 86-daqiqada italiyalik kiper to‘p uzatishda kechikib, uni raqib hujumchisi Ilyas Ansaxga oldirib qo‘ydi va darvozasidan to‘p olib chiqdi.\n\n«Donnarumma bugungi bahsning katta qismida yaxshi o‘ynadi. O‘sha vaziyatda nima qilmoqchi bo‘lganini tushunish qiyin, uning xayolida bir lahzaga tuman paydo bo‘ldi, xolos. U muxlislardan darhol uzr so‘radi. Donnarumma — «Siti»ning asosiy darvozaboni va dunyoning eng yaxshilaridan biri bo‘lib qolmoqda», — dedi Xart.\n\nDonnarumma joriy mavsumda barcha turnirlarda golga olib kelgan 5 ta xatoga yo‘l qo‘ydi — bu APL o‘yinchilari orasida eng yomon ko‘rsatkich.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/104/4/share/e62236_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481044-xart-o-donnarumme-on-po-prezhnemu-luchshij-vratar-man-siti-i-odin-iz-l.html"
+    }
+  ],
+  "gemini_next": 1797770199.935215,
   "recent_originals": [
-    "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
-    "«Баварии» интересен Хавертц, переход может зависеть от ситуации с Мусиалой и Карлом. Трансфер на позицию форварда летом маловероятен (Флориан Плеттенберг)",
-    "Скоулз об «МЮ»: «Рэшфорду, Магуайру и Шоу стоило уйти еще 2-3 года назад. Бруну порой раздражает, но не представляю, как забивать без него»",
-    "Андерс Лимпар предрек трансфер Ясина Аяри за 100 миллионов фунтов",
-    "Шейха Мансура могут принудить к продаже «Манчестер Сити»",
     "«Манчестер Юнайтед» намерен начать переговоры с «Челси» по Палмеру и Гюсто",
     "Дьокереш получил «Золотой мяч» как футболист года в Швеции – за вклад в игру сборной и «Арсенала»",
     "Канчельскис о Глейзерах: «До чего довели «МЮ»... Идиоты просто, больные люди, гнать их в шею! Просто негодяи эти американцы»",
@@ -1051,7 +1063,12 @@
     "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»",
     "Эрик Кантона: «Политики и диктаторы использовали футбол, чтобы прийти к власти, он важен в жизни общества. Это настоящее искусство для народа»",
     "АПЛ обратилась к Puma из-за неоднократных случаев сдувания мячей во время матчей. Компания выясняет причины",
-    "Артета просыпается в 5:30 и ведет дневник: «Я записываю, что в голове, что я чувствую – это помогает настроиться на день. В 7 утра я уже на базе, а вечером часто засыпаю на фильмах»"
+    "Артета просыпается в 5:30 и ведет дневник: «Я записываю, что в голове, что я чувствую – это помогает настроиться на день. В 7 утра я уже на базе, а вечером часто засыпаю на фильмах»",
+    "Почеттино перед матчем с «Арсеналом»: «Главное – верить, что «МЮ» может победить. Если мы сдадимся еще до начала игры, лучше вообще не ехать»",
+    "Арбелоа об удалении Робинсона в матче с «Лидсом»: «Не могу говорить – знаю, к чему это приведет. Я усвоил урок: нужно сказать, что у нас лучшие судьи в мире, я всем очень доволен»",
+    "Кунья об «МЮ»: «Вылет не может не беспокоить нас, но это служит мощным стимулом. В начале сезона мы вознесли себя на пьедестал, нам не хватало скромности»",
+    "Артета об АПЛ: «Самый высокий уровень за последние 21-22 года – по конкуренции, тактике, уровне тренеров, игроков и команд»",
+    "Харт о Доннарумме: «Он по-прежнему лучший вратарь «Ман Сити» и один из лучших в мире. Думаю, у него просто случилось секундное помутнение»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1368,6 +1385,10 @@
       {
         "short": "Arteta o‘zining kun tartibi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1118"
+      },
+      {
+        "short": "Pochettino «MYu»ning g‘alabasiga ishonishga chaqirdi",
+        "link": "https://t.me/premliga_uz/1119"
       }
     ]
   },
