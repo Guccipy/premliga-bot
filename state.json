@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «Arsenal» bilan 2:3 haqida: «MYu» 2-bo‘limda amaldagi chempion ustidan ustunlik qildi. O‘yin bo‘yicha biroz yaxshiroq edik, ammo yo‘l qo‘ymaslik kerak bo‘lgan xatolar qurboni bo‘ldik»",
-      "short": "Pochettino Arsenal bilan 2:3 haqida gapirdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino «Arsenal»ga qarshi o‘yindagi mag‘lubiyatga (2:3) qaramay, jamoasining harakatlaridan mamnun bo‘lganini aytdi.\n\n«O‘yin borasida chindan ham yaxshi to‘p surdik. Ikkinchi bo‘limda amaldagi chempion «Arsenal» ustidan to‘liq ustunlik qildik. Ko‘plab ijobiy jihatlar bor edi, ammo yutqazdik. Yo‘l qo‘ymaslik kerak bo‘lgan xatolarga yo‘l qo‘ydik va bu qimmatga tushdi. Fikrimcha, o‘yin bo‘yicha «Arsenal»dan biroz yaxshiroq edik».\n\nShuningdek, murabbiy jamoada o‘ziga ishonch ko‘ringanini va shu ruhda davom etish kerakligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/170/0/share/23a7f7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481700-pochettino-o-23-s-arsenalom-myu-vo-vtorom-tajme-dominiroval-nad-chempi.html"
-    },
-    {
       "title": "🗣 Arteta «MYu» bilan 3:2 dan so‘ng: «1-bo‘limda «Arsenal» ajoyib o‘ynadi, ustunligimiz kattaroq bo‘lishi kerak edi. Darvozamizga belgilangan penalti — aqlbovar qilmas holat»",
       "short": "Arteta MYu ustidan qozonilgan g‘alaba haqida",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL doirasida «Manchester Yunayted» ustidan qozonilgan g‘alaba (3:2) haqida fikr bildirdi.\n\n«Butunlay ikki xil bo‘lim guvohi bo‘ldik. Birinchisida ajoyib o‘ynadik va ustunligimiz ancha sezilarli bo‘lishi lozim edi. Ammo bir qator qulay vaziyatlarni ko‘kka sovurdik, darvozamizga belgilangan penalti esa — aqlbovar qilmas holat», — dedi mutaxassis.\n\nArtetaning so‘zlariga ko‘ra, ikkinchi bo‘limda jamoa yuqori pressingdan chiqa olmagan, himoya uchligiga qarshi kechikkan va noxos to‘p yo‘qotishlarga yo‘l qo‘ygan. U hali ishlash kerak bo‘lgan jihatlar ko‘pligini ta'kidladi.",
@@ -1369,6 +1361,10 @@
       {
         "short": "Brunu MYuning quyi ligaga tushishiga ishonmaydi",
         "link": "https://t.me/premliga_uz/1166"
+      },
+      {
+        "short": "Pochettino Arsenal bilan 2:3 haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1167"
       }
     ]
   },
