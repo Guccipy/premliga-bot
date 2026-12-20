@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15438,
       15440,
       15441,
       15443,
@@ -300,7 +299,8 @@
       15738,
       15739,
       15740,
-      15741
+      15741,
+      15742
     ],
     "sportsru": [
       1117463191,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
     "🤝 «Arsenal» Martin Edegor bilan shartnomani uzaytirish bo‘yicha muzokaralarni boshladi",
     "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
     "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
@@ -897,12 +896,12 @@
     "🗣 Mateus Kunya «Manchester Yunayted» voqelikdan uzilib qolganini tan oldi",
     "👀 Roberto De Dzerbi Kodi Gakpo transferiga ehtimol bildirdi, ertasi kuni esa hujumchi «Tottenxem»ga dubl urdi",
     "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
-    "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor"
+    "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
+    "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi"
   ],
   "queue": [],
-  "gemini_next": 1797746750.238299,
+  "gemini_next": 1797751555.1778407,
   "recent_originals": [
-    "«Ноттингем Форест» не намерен продавать Мурильо в январе",
     "Алан Ширер предрек «Манчестер Юнайтед» вылет из АПЛ",
     "Пола Инса обвинили в нападении на полицейского и сопротивлении при задержании",
     "«Халл Сити» лишился своего главного бомбардира до конца января",
@@ -1051,7 +1050,8 @@
     "Роберто Де Дзерби допустил трансфер Коди Гакпо, а на следующий день нападающий оформил дубль против «Тоттенхэма»",
     "«Арсенал» и «Реал Мадрид» лидируют в борьбе за Виктора Фрохольдта",
     "9 месяцев без футбола: Хулиан Араухо готов покинуть «Борнмут»",
-    "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил"
+    "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил",
+    "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1352,9 +1352,12 @@
       {
         "short": "Xulian Arauxo «Bornmut»dan ketishi mumkin",
         "link": "https://t.me/premliga_uz/1114"
+      },
+      {
+        "short": "Meddison belgilanmagan penaltidan norozi",
+        "link": "https://t.me/premliga_uz/1115"
       }
     ]
   },
-  "digest_sent": "2026-12-19",
-  "last_error": "2026-12-20 05:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-19"
 }
