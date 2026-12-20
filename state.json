@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "😡 «Manchester Yunayted» muxlislari tirjaygani uchun futbolchilarni tanqid qilishdi",
-      "short": "MYu muxlislari futbolchilarni tanqid qildi",
-      "body": "«Manchester Yunayted» muxlislari jamoaning yangi jismoniy tayyorgarlik bo‘yicha murabbiyi Silviya Tuya bilan tanishuv videosida futbolchilarning kulib turganidan g‘azablanishdi. Tuya ilgari «Chelsi» va AQSh terma jamoasida Pochettino bilan birga ishlagan.\n\nKlub Karringtondagi bazadan joylagan rolikda o‘yinchilarning tabassum qilishi APLda 11 ochko bilan 19-o‘rinda borayotgan jamoa ishqibozlariga yoqmadi. Muxlislar ligada jon saqlash uchun kurashayotgan jamoa a'zolari uchun kulishga hech qanday sabab yo‘qligini ta'kidlab, g‘azabli izohlar yozishmoqda.",
-      "image": "https://britball.net/_nw/157/92037593.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fanaty_manchester_junajted_raskritikovali_igrokov_za_ulybki_na_fone_borby_za_vyzhivanie/2026-12-20-15766"
-    },
-    {
       "title": "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
       "short": "Roma Gittens transferini faollashtirdi",
       "body": "A Seriyada ketma-ket uchta mag‘lubiyatga uchragan «Roma» «Chelsi» vingeri Jeymi Gittensni sotib olish harakatlarini kuchaytirdi. Rimliklar hujum chizig‘ini kuchaytirish uchun ingliz futbolchisini keyinchalik sotib olish huquqi bilan ijaraga olmoqchi.\n\nGittens «Chelsi» bosh murabbiyi Xabi Alonsoning rejalariga kirmaydi. Yozda rimliklar uni Manu Kone transferi doirasida olmoqchi bo‘lishgandi. London klubi bu safar taklif qilingan shartlarga rozi bo‘ladimi-yo‘qmi, hozircha noma'lum.",
@@ -1449,6 +1441,10 @@
       {
         "short": "Barselona Krupi holatini kuzatmoqda",
         "link": "https://t.me/premliga_uz/1135"
+      },
+      {
+        "short": "MYu muxlislari futbolchilarni tanqid qildi",
+        "link": "https://t.me/premliga_uz/1136"
       }
     ]
   },
