@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚔️ «Chelsi» — «Aston Villa»: Alonso Emeriga qarshi va Jeksonning «Stemford Brij»ga qaytishi",
-      "short": "«Chelsi» — «Aston Villa» o‘yini anonsi",
-      "body": "Dushanba kuni «Chelsi» APL 16-turining so‘nggi bahsida «Aston Villa»ni qabul qiladi. Jamoalarni turnir jadvalida atigi bir ochko ajratib turibdi, birmingemliklar esa sentabrdan buyon chempionatda yutqazmay kelmoqda.\n\nXabi Alonso jamoasi 30 ta gol bilan APLda «Man Siti» bilan birga eng yaxshi sermahsullikni ko‘rsatmoqda, ammo himoyada 27 ta to‘p o‘tkazib yuborgan. «Chelsi» safida Jeyms, Xato, Lakrua, Gittens, Emega va Joao Pedro jarohatlangan. Emeri shogirdlari esa APLda 11 o‘yindan beri mag‘lub bo‘lmayapti.\n\nUchrashuv Toshkent vaqti bilan ertasi kuni 01:00 da boshlanadi.",
-      "image": "https://britball.net/_nw/157/25042172.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_aston_villa_alonso_protiv_ehmeri_i_vozvrashhenie_dzheksona_na_stehmford_bridzh/2026-12-20-15789"
-    },
-    {
       "title": "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
       "short": "Brunu «Arsenal»ga penaltidan gol urdi",
       "body": "«Manchester Yunayted» himoyachisi Garri Maguayr «Arsenal» bilan o‘yinda penalti ishlab oldi.\n\nAPL 16-tur uchrashuvining birinchi bo‘limiga qo‘shib berilgan vaqtda mankunianliklar himoyachisi Gabriel Magalyayes uni ikki qo‘li bilan ushlab qolganidan so‘ng jarima maydonida yiqildi. Bosh hakam Jarred Jillett «Arsenal» darvozasiga 11 metrlik jarima zarbasi belgiladi va VAR bu qarorni quvvatladi.\n\nBirinchi bo‘limga qo‘shib berilgan 4-daqiqada (49-daqiqa) Brunu Fernandesh penaltini aniq amalga oshirib, hisobdagi farqni qisqartirdi (1:2).",
@@ -1509,6 +1501,10 @@
       {
         "short": "APLda 16-tur bahslari bo‘lib o‘tdi",
         "link": "https://t.me/premliga_uz/1147"
+      },
+      {
+        "short": "«Chelsi» — «Aston Villa» o‘yini anonsi",
+        "link": "https://t.me/premliga_uz/1148"
       }
     ]
   },
