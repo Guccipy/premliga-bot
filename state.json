@@ -900,7 +900,7 @@
     "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor"
   ],
   "queue": [],
-  "gemini_next": 1797745906.2664163,
+  "gemini_next": 1797746750.238299,
   "recent_originals": [
     "«Ноттингем Форест» не намерен продавать Мурильо в январе",
     "Алан Ширер предрек «Манчестер Юнайтед» вылет из АПЛ",
@@ -1355,5 +1355,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-19"
+  "digest_sent": "2026-12-19",
+  "last_error": "2026-12-20 05:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
