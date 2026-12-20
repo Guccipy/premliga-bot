@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
-      "short": "Roma Gittens transferini faollashtirdi",
-      "body": "A Seriyada ketma-ket uchta mag‘lubiyatga uchragan «Roma» «Chelsi» vingeri Jeymi Gittensni sotib olish harakatlarini kuchaytirdi. Rimliklar hujum chizig‘ini kuchaytirish uchun ingliz futbolchisini keyinchalik sotib olish huquqi bilan ijaraga olmoqchi.\n\nGittens «Chelsi» bosh murabbiyi Xabi Alonsoning rejalariga kirmaydi. Yozda rimliklar uni Manu Kone transferi doirasida olmoqchi bo‘lishgandi. London klubi bu safar taklif qilingan shartlarga rozi bo‘ladimi-yo‘qmi, hozircha noma'lum.",
-      "image": "https://britball.net/_nw/157/05013178.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/roma_aktivizirovala_peregovory_po_transferu_dzhejmi_gittensa/2026-12-20-15767"
-    },
-    {
       "title": "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda",
       "short": "Moyes APLda 500-o'yinini o'tkazmoqda",
       "body": "«Everton» bosh murabbiyi Devid Moyes klubni APLdagi 500-uchrashuviga olib chiqdi. U 16-turda «Nottingem Forest»ga qarshi bahsda ushbu marrani zabt etdi.\n\nLiganing butun tarixi davomida bir klubda undan ko‘proq o‘yin o‘tkazgan faqat ikki murabbiy bor — Arsen Venger («Arsenal»da 828) va Aleks Fergyuson («Manchester Yunayted»da 810). Moyes «Everton»ni 2002-2013 yillarda boshqargan va 2025 yilda yana jamoaga qaytgan edi.",
@@ -1445,6 +1437,10 @@
       {
         "short": "MYu muxlislari futbolchilarni tanqid qildi",
         "link": "https://t.me/premliga_uz/1136"
+      },
+      {
+        "short": "Roma Gittens transferini faollashtirdi",
+        "link": "https://t.me/premliga_uz/1137"
       }
     ]
   },
