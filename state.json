@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
-      "short": "Arsenal APLda peshqadam, MYu oxirgi",
-      "body": "«Arsenal» Rojdestvo bayrami oldidan Angliya Premyer-ligasi musobaqa jadvalini boshqarib bormoqda. 16-turdan so‘ng «kanonirlar» hisobida 37 ochko bor.\n\nIkkinchi o‘rinni «Manchester Siti» (31 ochko), uchinchi o‘rinni esa «Brayton» (30 ochko) egallab turibdi. Kuchli beshlikdan «Liverpul» (29) va «Lids» (27) joy olgan.\n\n«Chelsi» va «Tottenxem» 23 ochkodan jamg‘argan holda tegishlicha 9 va 12-o‘rinlarda bormoqda. 11 ochkoga ega «Manchester Yunayted» esa jadvalni yakunlab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/165/8/share/cbd052_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481658-arsenal-lidiruet-v-apl-posle-16-turov-man-siti-otstaet-na-6-ochkov-bra.html"
-    },
-    {
       "title": "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
       "short": "Pochettinoda antirekord qayd etildi",
       "body": "«Manchester Yunayted» APL uchrashuvida «Arsenal»ga imkoniyatni boy berdi (2:3).\n\nMaurisio Pochettino mankunianliklar tarixida APLdagi dastlabki 6 ta o‘yinning 5 tasida mag‘lubiyatga uchragan birinchi murabbiyga aylandi. Uning qo‘l ostida jamoa faqat «Koventri»ni yengdi (3:1), «Liverpul», «Brentford», «Nyukasl» va «Kristal Pelas»ga imkoniyatni boy berdi.\n\nPochettino kelganidan beri o‘tkazilgan 8 ta o‘yinda «Yunayted» atigi 1 marta g‘alaba qozondi, 2 marta durang o‘ynadi va 5 bor mag‘lub bo‘ldi.",
@@ -1321,6 +1313,10 @@
       {
         "short": "MYu 9 ta o'yinda 1 ta g'alaba qozondi",
         "link": "https://t.me/premliga_uz/1162"
+      },
+      {
+        "short": "Arsenal APLda peshqadam, MYu oxirgi",
+        "link": "https://t.me/premliga_uz/1163"
       }
     ]
   },
