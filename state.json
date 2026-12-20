@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
-      "short": "Jordon Ayb 7-divizion klubiga o‘tdi",
-      "body": "«Liverpul» va «Bornmut»ning sobiq futbolchisi Jordon Ayb Angliyaning 7-divizionida qatnashuvchi «Chatem Taun» bilan shartnoma imzoladi. 31 yoshli vinger kelishuvdan avval yangi jamoasida to‘rt hafta davomida mashg‘ulot o‘tkazib, o‘rinbosarlar tarkibidagi bahsda o‘zini ko‘rsatdi.\n\nAyb «Liverpul» safida 58 ta o‘yinda 4 ta gol urgan, 2016 yilda esa «Bornmut» uning transferi uchun klub rekordi sanalgan 15 mln funt to‘lagandi. Biroq u o‘z salohiyatini to‘liq ocha olmadi va «Derbi», «Adanaspor», Bolgariyaning «Lokomotiv» jamoalarida o‘ynab, endi quyi ligaga yo‘l oldi.",
-      "image": "https://britball.net/_nw/157/91458659.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ot_transfera_za_15_mln_funtov_do_7_go_diviziona_byvshij_talant_liverpulja_dzhordon_ajb_nashjol_novyj_klub/2026-12-20-15753"
-    },
-    {
       "title": "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
       "short": "Xaralampos Kostulasning qissasi",
       "body": "«Brayton»ning 19 yoshli hujumchisi Xaralampos Kostulas ingliz futbolidagi qiyin moslashuv davri haqida gapirib berdi. 2025 yilda «Olimpiakos»dan 30 mln funtga sotib olingan grek forvardi avvaliga Fabian Xyurselerning talablariga moslasha olmadi va kechikishlar tufayli bir muddat tarkibdan chetlatildi.\n\nKeyinchalik uning jamoaga ko‘nikishida Jeyms Milner muhim rol o‘ynadi: tajribali yarimhimoyachi uni doim qo‘llab-quvvatlab, hatto yoga bilan shug‘ullanishga o‘rgatdi. «Olimpiakos»da afsonaviy argentinalikka o‘xshatilib «Babistuta» laqabini olgan Kostulas joriy mavsumda barcha turnirlarda 7 ta gol urdi.",
@@ -1421,6 +1413,10 @@
       {
         "short": "Trent yana «Liverpul» bilan bog‘lanmoqda",
         "link": "https://t.me/premliga_uz/1126"
+      },
+      {
+        "short": "Jordon Ayb 7-divizion klubiga o‘tdi",
+        "link": "https://t.me/premliga_uz/1127"
       }
     ]
   },
