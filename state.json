@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15477,
-      15478,
-      15479,
-      15480,
       15481,
       15482,
       15483,
@@ -300,12 +296,13 @@
       15782,
       15785,
       15786,
-      15787
+      15787,
+      15758,
+      15784,
+      15793,
+      15795
     ],
     "sportsru": [
-      1117464210,
-      1117464214,
-      1117464215,
       1117464218,
       1117464224,
       1117464228,
@@ -602,7 +599,10 @@
       1117481733,
       1117481760,
       1117481761,
-      1117481774
+      1117481774,
+      1117481837,
+      1117481845,
+      1117481863
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🏃‍♂️ Mateus Kunya «Arsenal» bilan o‘yin oldidan mashg‘ulotlarga qaytdi",
-    "🗣 «Gap individual mahoratda emas»: Marko Palestra «Chelsi»ning jamoaviy ruhi haqida gapirdi",
-    "❌ Maurisio Pochettino «Manchester Yunayted» o‘yinchilari uchun an'anaviy bazmdan voz kechdi",
-    "📋 «Liverpul» «Tottenxem»ga qarshi o‘yin uchun boshlang‘ich tarkibni e'lon qildi",
-    "⚖️ Huper Krukning Xolandga nisbatan folidan so‘ng «Man Siti» foydasiga penalti belgiladi, ammo VARdan keyin qarorini bekor qildi — Erling birinchi bo‘lib qoidani buzgan",
     "🧤 Uilkshirning «Luton»i ikki posbonning jarohati tufayli «Uimbldon» darvozabonini bir haftaga ijaraga oldi. U transfer kuniyoq 3-divizion o‘yinida maydonga tushib, 1 ta gol o‘tkazib yubordi",
     "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
     "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
@@ -897,18 +892,49 @@
     "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
     "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
     "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
-    "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti"
+    "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti",
+    "🗣 Mikel Arteta «Manchester Yunayted» APLda o‘z o‘rnini saqlab qolishiga ishonadi",
+    "🗣 Kaysedo «Aston Villa» bilan o‘yin oldidan «Chelsi» muxlislariga murojaat qildi",
+    "📉 «Ipsvich» Angliya Premer-ligasining antirekordini o‘rnatdi",
+    "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
+    "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan"
   ],
-  "queue": [],
-  "gemini_next": 1797802658.847912,
+  "queue": [
+    {
+      "title": "🗣 Kaysedo «Aston Villa» bilan o‘yin oldidan «Chelsi» muxlislariga murojaat qildi",
+      "short": "Kaysedo «Chelsi» muxlislariga murojaat qildi",
+      "body": "«Chelsi» yarimhimoyachisi Moyses Kaysedo 2026-yilning «Stemford Brij»dagi so‘nggi uy uchrashuvi oldidan muxlislarni jamoani qo‘llab-quvvatlashga chaqirdi. Ekvadorlik futbolchi yilni g‘alaba bilan yakunlash niyatida.\n\n«Bu har doim muhim, hatto mag‘lub bo‘layotganimizda ham. Eng asosiysi — muxlislar bizni qo‘llab-quvvatlashi, chunki maqsadlarga erishish uchun birga harakat qilishimiz kerak. Nafaqat g‘alabalarni nishonlash, balki og‘ir damlarda ham birga qolish lozim», — dedi Kaysedo.",
+      "image": "https://britball.net/_nw/157/23338697.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kajsedo_obratilsja_k_bolelshhikam_chelsi_pered_matchem_s_aston_villoj/2026-12-20-15784"
+    },
+    {
+      "title": "📉 «Ipsvich» Angliya Premer-ligasining antirekordini o‘rnatdi",
+      "short": "«Ipsvich» APL antirekordini o‘rnatdi",
+      "body": "«Ipsvich Taun» APLda ketma-ket quruq o‘yin o‘tkaza olmaslik bo‘yicha yangi antirekord qayd etdi. 16-turda «Brayton»dan uchralgan mag‘lubiyat (0:4) klub uchun chempionatda gol o‘tkazib yuborilgan ketma-ket 35-uchrashuv bo‘ldi.\n\nAvvalgi eng yomon ko‘rsatkich 2010/11 yilgi mavsumda ketma-ket 34 o‘yinda darvozasidan to‘p olib chiqqan «Vest Bromvich»ga tegishli edi. «Ipsvich» so‘nggi bor 2024-yil 30-dekabrda «Chelsi» ustidan qozonilgan g‘alabada (2:0) darvozasi daxlsizligini saqlab qolgandi.",
+      "image": "https://britball.net/_nw/157/42834069.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ipsvich_ustanovil_antirekord_anglijskoj_premer_ligi/2026-12-20-15793"
+    },
+    {
+      "title": "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
+      "short": "Kanchelskis «MYu»ning ahvolini sharmandalik deb atadi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis klubning APLdagi hozirgi holatini sharmandalik deb baholadi. 16-turda «Arsenal»ga mag‘lub bo‘lgan (2:3) jamoa 20-o‘ringa tushib ketdi.\n\n«MYu» Chempionshipga tushib ketadi deb o‘ylamayman. Qiyin bo‘ladi, lekin jamoa ligada qoladi. So‘nggi o‘rin — bu sharmandalik. Futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunga aslo yo‘l qo‘yilmasdi. Jamoaning hozirgi futbolchilari juda nursiz o‘ynamoqda», — dedi Kanchelskis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/183/7/share/cdb4db_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481837-kanchelskis-ob-myu-poslednee-mesto-eto-pozor-futbolisty-ne-ponimayut-z.html"
+    },
+    {
+      "title": "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan",
+      "short": "Rojdestvoda oxirgi o‘rinda bo‘lganlarning 90 foizi tushib ketgan",
+      "body": "APLda Rojdestvo bayramini so‘nggi pog‘onada kutib olgan deyarli barcha jamoalar mavsum yakunida Chempionshipga ravona bo‘lgan. «Arsenal»ga yutqazib (2:3), 11 ochko bilan 20-o‘ringa tushgan «MYu» 1936-yildan beri ilk bor Rojdestvoni autsayder sifatida kutmoqda.\n\nBayram kunida 20-o‘rinda borgan so‘nggi 11 klubning 10 tasi elitani tark etgan. APL tashkil etilgan 1992-yildan buyon faqat to‘rt jamoa saqlanib qolishni uddalagan: «Vest Bromvich» (2004), «Sanderlend» (2013), «Lester» (2014) va «Vulverxempton» (2022).",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/186/3/share/3d5914_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481863-10-iz-11-poslednix-komand-stavshix-20-mi-v-apl-na-rozhdestvo-vyleteli-.html"
+    }
+  ],
+  "gemini_next": 1797807375.461011,
   "recent_originals": [
-    "«Первым ко мне в кабинет пришёл он»: Маурисио Почеттино высказался о Рэшфорде",
-    "«Барселона», «Реал», ПСЖ или «Арсенал»: где продолжит карьеру Эрлинг Холанд?",
-    "Впервые в истории «МЮ» в тренерский штаб вошла женщина. Сильвия Туя будет отвечать за физподготовку при Почеттино",
-    "Франк зол из-за календаря «Кристал Пэлас»: «Мы проведем 14 игр за 45 дней, «Ливерпуль» и «Сити» – за 47. У нас, небольших клубов, на два дня отдыха меньше, а это настоящая катастрофа»",
-    "Анри с голым торсом попал на обложку Men’s Health: «Хочешь стать лучше – должен быть рядом с лучшими. Здоровая конкуренция играет ключевую роль»",
-    "На стадионе «Тоттенхэма» больше всего травм в топ-лигах в последние годы, арены «Арсенала», «Монако», «Наполи» –  в десятке. Самый травмоопасный чемпионат – Серия А",
-    "Бабушка Янга постоянно спрашивала внука, не обижает ли его Фергюсон. Семья поняла, что у женщины деменция, когда она начала задавать вопрос каждую минуту",
     "Тьерри Анри призвал «Арсенал» не торопиться с возвращением Букайо Сака",
     "Чемпионат Англии. «Ман Сити» примет «Халл», «Ливерпуль» против «Тоттенхэма», «Арсенал» сыграет с «МЮ» в воскресенье",
     "«Манчестер Сити» примет «Халл» в 16-м туре АПЛ. Начало матча – в 18:00",
@@ -1051,7 +1077,14 @@
     "«МЮ» – единственный клуб АПЛ без выездных побед за 16 туров",
     "Артета об 11-метровом на Магуайре: «Показал игрокам семь роликов и сказал его не трогать – было предчувствие. Если это пенальти, то в АПЛ можно ставить по два таких в каждом матче»",
     "Майка Ричардс: «Арсенал» проявил неуважение к «МЮ», решив, что при счете 2:0 можно сбавить обороты. Во 2-м тайме они легко теряли мяч. Хочется, чтобы команда играла увереннее»",
-    "«Ипсвич» уволил О’Нила после 0:4 с «Брайтоном». Команда идет 19-й в АПЛ и не побеждает 10 матчей подряд"
+    "«Ипсвич» уволил О’Нила после 0:4 с «Брайтоном». Команда идет 19-й в АПЛ и не побеждает 10 матчей подряд",
+    "Микель Артета уверен, что «Манчестер Юнайтед» сохранит место в АПЛ",
+    "Кайседо обратился к болельщикам «Челси» перед матчем с «Астон Виллой»",
+    "«Ипсвич» установил антирекорд английской Премьер-лиги",
+    "«Арсенал» обыграл «Манчестер Юнайтед» и оставил манкунианцев на последнем месте в АПЛ",
+    "Канчельскис об «МЮ»: «Последнее место – это позор, футболисты не понимают, за какой клуб играют. В наше время такого в жизни бы не допустили»",
+    "Маурисио Почеттино: «МЮ» в зоне вылета – это катастрофа, но он уже был там, когда мы пришли. Цель – не закончить в тройке худших. Мы живы, были намного лучше «Арсенала» в 2-м тайме»",
+    "10 из 11 последних команд, ставших 20-ми в АПЛ на Рождество, вылетели. С 1992-го спаслись лишь 4 клуба"
   ],
   "daily": {
     "2026-12-20": [
@@ -1336,6 +1369,10 @@
       {
         "short": "Ipsvich Gari O’Nilni iste'foga chiqardi",
         "link": "https://t.me/premliga_uz/1172"
+      },
+      {
+        "short": "Arteta MYu APLda qolishiga ishonadi",
+        "link": "https://t.me/premliga_uz/1173"
       }
     ]
   },
