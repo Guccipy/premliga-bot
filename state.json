@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
-      "short": "MYu bu mavsum safarda umuman yutmagan yagona klub",
-      "body": "«Manchester Yunayted» Angliya chempionatining joriy mavsumida safarda biror marta ham g‘alaba qozonmagan yagona klub bo‘lib turibdi.\n\nMankunianliklar mehmondagi 8 ta uchrashuvda 5 bor mag‘lubiyatga uchrab, 3 marta durang o‘ynadi. So‘nggi turda Maurisio Pochettino shogirdlari mehmonda «Arsenal»ga imkoniyatni boy berdi (2:3).\n\nAPLning 16 turidan so‘ng «MYu» hisobida 11 ochko bor va jamoa turnir jadvalini yakunlab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/173/3/share/b0e785_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481733-myu-edinstvennyj-klub-apl-bez-vyezdnyx-pobed-za-16-turov.html"
-    },
-    {
       "title": "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
       "short": "Arteta Maguayr bilan epizoddagi penaltiga e'tiroz bildirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Manchester Yunayted» bilan bahsda (3:2) Harri Maguayrning yiqilishi uchun penalti belgilanganini APL saviyasiga mos emas deb hisoblaydi. O‘yinda Gabriel jarima maydonida Maguayrni ushlab qolgandi.\n\n«Men futbolchilarga yettita videorolik ko‘rsatib, unga tegmaslikni tayinlagandim, chunki shunday bo‘lishini yuragim sezgan edi. Ushbu vaziyatni o‘n marta qayta ko‘rib chiqdim: agar bu penalti bo‘lsa, Premyer-liganing har bir bahsida ikkitadan shunaqa nuqtaga ishora qilish mumkin. Bu ligada bu aslo penalti emas», — dedi Arteta.",
@@ -1357,6 +1349,10 @@
       {
         "short": "Roy Kin MYuning mag‘lubiyatini tanqid qildi",
         "link": "https://t.me/premliga_uz/1169"
+      },
+      {
+        "short": "MYu bu mavsum safarda umuman yutmagan yagona klub",
+        "link": "https://t.me/premliga_uz/1170"
       }
     ]
   },
