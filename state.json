@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Ipsvich» Angliya Premer-ligasining antirekordini o‘rnatdi",
-      "short": "«Ipsvich» APL antirekordini o‘rnatdi",
-      "body": "«Ipsvich Taun» APLda ketma-ket quruq o‘yin o‘tkaza olmaslik bo‘yicha yangi antirekord qayd etdi. 16-turda «Brayton»dan uchralgan mag‘lubiyat (0:4) klub uchun chempionatda gol o‘tkazib yuborilgan ketma-ket 35-uchrashuv bo‘ldi.\n\nAvvalgi eng yomon ko‘rsatkich 2010/11 yilgi mavsumda ketma-ket 34 o‘yinda darvozasidan to‘p olib chiqqan «Vest Bromvich»ga tegishli edi. «Ipsvich» so‘nggi bor 2024-yil 30-dekabrda «Chelsi» ustidan qozonilgan g‘alabada (2:0) darvozasi daxlsizligini saqlab qolgandi.",
-      "image": "https://britball.net/_nw/157/42834069.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ipsvich_ustanovil_antirekord_anglijskoj_premer_ligi/2026-12-20-15793"
-    },
-    {
       "title": "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
       "short": "Kanchelskis «MYu»ning ahvolini sharmandalik deb atadi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis klubning APLdagi hozirgi holatini sharmandalik deb baholadi. 16-turda «Arsenal»ga mag‘lub bo‘lgan (2:3) jamoa 20-o‘ringa tushib ketdi.\n\n«MYu» Chempionshipga tushib ketadi deb o‘ylamayman. Qiyin bo‘ladi, lekin jamoa ligada qoladi. So‘nggi o‘rin — bu sharmandalik. Futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunga aslo yo‘l qo‘yilmasdi. Jamoaning hozirgi futbolchilari juda nursiz o‘ynamoqda», — dedi Kanchelskis.",
@@ -1369,6 +1361,10 @@
       {
         "short": "Kaysedo «Chelsi» muxlislariga murojaat qildi",
         "link": "https://t.me/premliga_uz/1174"
+      },
+      {
+        "short": "«Ipsvich» APL antirekordini o‘rnatdi",
+        "link": "https://t.me/premliga_uz/1175"
       }
     ]
   },
