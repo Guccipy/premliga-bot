@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Grin «MYu»ning «Arsenal» bilan o‘yindagi penaltisi haqida: «Agar shunday vaziyatga penalti berilsa, har bir o‘yinda 20 tadan bo‘ladi. Maguayrni qo‘llari bilan quchoqlashgandi, u esa yiqilishga qaror qildi»",
-      "short": "Grin «MYu» foydasiga penaltini tanqid qildi",
-      "body": "«Vest Xem»ning sobiq darvozaboni Robert Grin «Arsenal» — «Manchester Yunayted» uchrashuvida Gabriel Magalyayesning Garri Maguayrga nisbatan folidan so‘ng Jarred Jillett tomonidan belgilangan penaltiga munosabat bildirdi.\n\n«Birinchi bo‘limda «Yunayted» to‘liq mag‘lub bo‘layotgandi, ammo baribir chidadi. Tsolis qoidani buzib, jarima to‘pi keltirdi, undan keyin esa siz ko‘rishingiz mumkin bo‘lgan eng shubhali penaltilardan biri belgilandi. Agar bunga penalti berilsa, har bir bahsda ulardan 20 tadan bo‘ladi.\n\nAmmo raqib uni qo‘llari bilan ushlab oldi, Garri Maguayr esa yiqilishga qaror qildi», — dedi Grin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/160/3/share/7a17e9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481603-grin-o-penalti-v-polzu-myu-v-igre-s-arsenalom-esli-za-takoe-stavit-pen.html"
-    },
-    {
       "title": "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi",
       "short": "«MYu» «Arsenal» xatosidan so‘ng gol urdi",
       "body": "«Arsenal»ning himoyadagi qo‘pol xatosi «Manchester Yunayted»ning goliga olib keldi.\n\nUchrashuvning 52-daqiqasida Ezri Konsa Gabriel tomon noaniq pas berdi, u esa to‘p sari bormadi. Markus Reshford uzatmani ilib ketib, o‘ng qanotdan Brunu Fernandeshga uzatdi. Portugaliyalik yarimhimoyachi darvozabon maydonchasi chizig‘idan to‘pni darvozaga kiritib, dublini rasmiylashtirdi.\n\nEslatib o‘tamiz, birinchi bo‘lim oxirida Brunu penaltini ham aniq amalga oshirgan edi.",
@@ -1497,6 +1489,10 @@
       {
         "short": "«Arsenal»ning penaltisiz rekord seriyasi uzildi",
         "link": "https://t.me/premliga_uz/1150"
+      },
+      {
+        "short": "Grin «MYu» foydasiga penaltini tanqid qildi",
+        "link": "https://t.me/premliga_uz/1151"
       }
     ]
   },
