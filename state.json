@@ -900,7 +900,7 @@
     "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi"
   ],
   "queue": [],
-  "gemini_next": 1797738347.774155,
+  "gemini_next": 1797743134.3257854,
   "recent_originals": [
     "Алонсо: Роджерс на правильном пути к тому, чтобы стать топ-игроком",
     "«Валенсия» намерена усилить атаку нападающим «Астон Виллы»",
@@ -1332,5 +1332,5 @@
     ]
   },
   "digest_sent": "2026-12-19",
-  "last_error": "2026-12-20 02:45 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-20 04:05 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
