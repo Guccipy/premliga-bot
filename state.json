@@ -303,7 +303,6 @@
       15742
     ],
     "sportsru": [
-      1117463191,
       1117463211,
       1117463240,
       1117463250,
@@ -602,7 +601,8 @@
       1117479892,
       1117479924,
       1117479948,
-      1117480459
+      1117480459,
+      1117480776
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤝 «Arsenal» Martin Edegor bilan shartnomani uzaytirish bo‘yicha muzokaralarni boshladi",
     "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
     "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
     "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
@@ -897,12 +896,12 @@
     "👀 Roberto De Dzerbi Kodi Gakpo transferiga ehtimol bildirdi, ertasi kuni esa hujumchi «Tottenxem»ga dubl urdi",
     "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
     "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
-    "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi"
+    "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi",
+    "🗣 Erik Kantona: «Siyosatchilar va diktatorlar hokimiyatga kelish uchun futboldan foydalanishgan, u jamiyat hayotida muhim. Bu xalq uchun haqiqiy san'at»"
   ],
   "queue": [],
-  "gemini_next": 1797751555.1778407,
+  "gemini_next": 1797760266.9236312,
   "recent_originals": [
-    "Алан Ширер предрек «Манчестер Юнайтед» вылет из АПЛ",
     "Пола Инса обвинили в нападении на полицейского и сопротивлении при задержании",
     "«Халл Сити» лишился своего главного бомбардира до конца января",
     "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
@@ -1051,7 +1050,8 @@
     "«Арсенал» и «Реал Мадрид» лидируют в борьбе за Виктора Фрохольдта",
     "9 месяцев без футбола: Хулиан Араухо готов покинуть «Борнмут»",
     "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил",
-    "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»"
+    "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»",
+    "Эрик Кантона: «Политики и диктаторы использовали футбол, чтобы прийти к власти, он важен в жизни общества. Это настоящее искусство для народа»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1356,6 +1356,10 @@
       {
         "short": "Meddison belgilanmagan penaltidan norozi",
         "link": "https://t.me/premliga_uz/1115"
+      },
+      {
+        "short": "Kantona futbol va san'at haqida",
+        "link": "https://t.me/premliga_uz/1116"
       }
     ]
   },
