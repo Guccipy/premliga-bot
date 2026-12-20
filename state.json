@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇪🇸 «MYu» yanvarda Baldeni «Barsa»dan ijaraga olishi mumkin. Markaziy hujumchi roliga Uotkins, Touni va Balogun ko‘rib chiqilmoqda",
-      "short": "«MYu» Baldeni ijaraga olishi mumkin",
-      "body": "«Manchester Yunayted» yanvar oyida «Barselona» himoyachisi Alexandro Baldeni o‘z safiga qo‘shib olishi mumkin. Daily Mail bergan xabarga ko‘ra, mankunianliklar ispaniyalik futbolchini ijaraga olish imkoniyatini o‘rganmoqda. Chap qanot himoyasi uchun Devid Raum, Renatu Veyga va Entoni Robinson ham muqobil variant sifatida ko‘rilmoqda.\n\nShuningdek, klub markaziy himoyachilar Natan Kollinz, Kelvin Bassi hamda Muhammad Simakanni nishonga olgan.\n\nMarkaziy hujumchi pozitsiyasiga esa Olli Uotkins, Ayven Touni, Folarin Balogun va Jan-Filipp Mateta nomzodlari muhokama qilinmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/148/9/share/7d7572_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481489-myu-v-yanvare-mozhet-arendovat-balde-u-barsy-na-pozicziyu-czentrforvar.html"
-    },
-    {
       "title": "🗣 Nevill «MYu» haqida: «Klubga bo‘lgan qarashni o‘zgartiradigan o‘yinchiga 100 mln funt sarflagan bo‘lardim. Aytaylik, Keynni 4 yilga olish. Agar Rays mavjud bo‘lsa, uni ertagayoq xarid qilardim»",
       "short": "Nevill «MYu» transferlari haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill mankunianliklarga dunyo darajasidagi yetakchi yulduz transfer qilinishi zarur deb hisoblaydi.\n\n«Agar 100 mln funt sarflash imkoni bo‘lsa, butun klubga bo‘lgan qarashni o‘zgartiradigan bitta o‘yinchini sotib olardim. Aytaylik, Garri Keyn bilan to‘rt yillik shartnoma imzolash mumkin. Uning kiyinish xonasiga ta'siri, yetakchiligi va o‘yin darajasi bebahodir. Ha, ortiqcha to‘lashga to‘g‘ri kelardi, ammo bunday transfer vaziyatni butunlay o‘zgartirardi. Agar Deklan Rays 100 yoki 150 mln funtga mavjud bo‘lsa, uni ertagayoq olgan bo‘lardim», — dedi Nevill.",
@@ -1481,6 +1473,10 @@
       {
         "short": "Smertin Akinfeevni eng yaxshi deb atadi",
         "link": "https://t.me/premliga_uz/1142"
+      },
+      {
+        "short": "«MYu» Baldeni ijaraga olishi mumkin",
+        "link": "https://t.me/premliga_uz/1143"
       }
     ]
   },
