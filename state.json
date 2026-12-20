@@ -899,16 +899,7 @@
     "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
     "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor"
   ],
-  "queue": [
-    {
-      "title": "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
-      "short": "Xulian Arauxo «Bornmut»dan ketishi mumkin",
-      "body": "«Bornmut» himoyachisi Xulian Arauxo yanvardagi transfer oynasida Meksikaning «Monterrey» klubiga o‘tishga yaqin turibdi. Tomonlar 25 yoshli futbolchini keyinchalik sotib olish huquqi bilan yarim yillik ijaraga olish bo‘yicha muzokaralarning yakuniy bosqichida.\n\nMeksikalik futbolchi yozda Yevropada qolib, bosh murabbiy Marko Rozega o‘zini ko‘rsatmoqchi bo‘lgandi. Ammo mavsumoldi tayyorgarlik vaqtida son mushaklaridan olgan jarohati tufayli avgustda operatsiya olindi. U umumiy mashg‘ulotlarga qaytgan bo‘lsa-da, Roze uning qaydnomaga kirishi ham qiyin bo‘lishini tan oldi.\n\nArauxo 2024-yilda «Bornmut»ga o‘tgan bo‘lib, uning klub bilan shartnomasi 2029-yil yozigacha mo‘ljallangan.",
-      "image": "https://britball.net/_nw/157/21733110.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/9_mesjacev_bez_futbola_khulian_araukho_gotov_pokinut_bornmut/2026-12-20-15740"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797745906.2664163,
   "recent_originals": [
     "«Ноттингем Форест» не намерен продавать Мурильо в январе",
@@ -1357,6 +1348,10 @@
       {
         "short": "«Arsenal» va «Real» Froxoldtga da'vogar",
         "link": "https://t.me/premliga_uz/1113"
+      },
+      {
+        "short": "Xulian Arauxo «Bornmut»dan ketishi mumkin",
+        "link": "https://t.me/premliga_uz/1114"
       }
     ]
   },
