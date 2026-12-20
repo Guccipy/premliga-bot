@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta «MYu» bilan 3:2 dan so‘ng: «1-bo‘limda «Arsenal» ajoyib o‘ynadi, ustunligimiz kattaroq bo‘lishi kerak edi. Darvozamizga belgilangan penalti — aqlbovar qilmas holat»",
-      "short": "Arteta MYu ustidan qozonilgan g‘alaba haqida",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL doirasida «Manchester Yunayted» ustidan qozonilgan g‘alaba (3:2) haqida fikr bildirdi.\n\n«Butunlay ikki xil bo‘lim guvohi bo‘ldik. Birinchisida ajoyib o‘ynadik va ustunligimiz ancha sezilarli bo‘lishi lozim edi. Ammo bir qator qulay vaziyatlarni ko‘kka sovurdik, darvozamizga belgilangan penalti esa — aqlbovar qilmas holat», — dedi mutaxassis.\n\nArtetaning so‘zlariga ko‘ra, ikkinchi bo‘limda jamoa yuqori pressingdan chiqa olmagan, himoya uchligiga qarshi kechikkan va noxos to‘p yo‘qotishlarga yo‘l qo‘ygan. U hali ishlash kerak bo‘lgan jihatlar ko‘pligini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/171/2/share/3df727_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481712-arteta-posle-32-s-myu-v-pervom-tajme-arsenal-byl-velikolepen-nashe-lid.html"
-    },
-    {
       "title": "🗣 Kin «Arsenal» bilan 2:3 dan so‘ng: «Agar «MYu» biror narsada kuchli bo‘lsa, bu — mag‘lub bo‘lish yo‘llarini topishdir. Shu tarzda davom etish fikri — yo‘q, barchasi boshqacha bo‘lishi kerak»",
       "short": "Roy Kin MYuning mag‘lubiyatini tanqid qildi",
       "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Roy Kin mankunianliklarning ko‘p gol o‘tkazib yuborayotganini keskin tanqid qildi. Jamoa «Arsenal»ga yutqazib (2:3), oxirgi o‘ringa tushdi va bu mavsum barcha musobaqalarda 49 ta gol o‘tkazib, top-5 ligalarda antirekord qayd etmoqda.\n\n«Xuddi shu ruhda davom etish kerak degan gaplarga shubha bilan qarayman — yo‘q, nimadir boshqacha qilinishi kerak, siz turnir jadvalining eng tubidasiz! Birinchi gol ularga tuhfa qilindi, ikkinchisi raqib xatosidan kiritildi».\n\n«Bu jamoa biror narsada kuchli bo‘lsa, u ham bo‘lsa hamma narsa joyida bo‘lgan paytda ham mag‘lub bo‘lish yo‘lini topishdir», — dedi Kin.",
@@ -1365,6 +1357,10 @@
       {
         "short": "Pochettino Arsenal bilan 2:3 haqida gapirdi",
         "link": "https://t.me/premliga_uz/1167"
+      },
+      {
+        "short": "Arteta MYu ustidan qozonilgan g‘alaba haqida",
+        "link": "https://t.me/premliga_uz/1168"
       }
     ]
   },
