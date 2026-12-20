@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💭 «Lids» himoyachisi Muxaremovich «Barselona»da o‘ynashni orzu qilishini tan oldi",
-      "short": "Muxaremovich Barselonada o'ynamoqchi",
-      "body": "«Lids Yunayted»ning 23 yoshli markaziy himoyachisi Tarik Muxaremovich yoshligidan «Barselona»ga ishqibozlik qilishini va kataloniyaliklar safida o‘ynashni orzu qilishini aytdi. Uning so‘zlariga ko‘ra, bu ishtiyoq unga otasidan o‘tgan.\n\n«Kamp Nou»da to‘p surish men uchun orzuning ro‘yobga chiqishi bo‘lardi. Ko‘ramiz, nima bo‘lar ekan», — dedi bosniyalik futbolchi.\n\nMuxaremovich o‘tgan yozda «Sassuolo»dan 40 million yevro evaziga «Lids»ga o‘tgandi. Uning klub bilan shartnomasi 2031-yilgacha mo‘ljallangan.",
-      "image": "https://britball.net/_nw/157/84340883.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zashhitnik_lidsa_mukharemovich_priznalsja_chto_mechtaet_igrat_za_barselonu/2026-12-20-15787"
-    },
-    {
       "title": "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
       "short": "MYu 9 ta o'yinda 1 ta g'alaba qozondi",
       "body": "«Manchester Yunayted» Premyer-liganing 16-turida «Arsenal»ga mag‘lub bo‘ldi (2:3). Uchrashuv mankunianliklarning omadsiz seriyasini davom ettirdi.\n\nBarcha musobaqalardagi so‘nggi 9 ta o‘yinda «Yunayted» faqat bir marta — APLda «Koventri»ni mag‘lub etdi (3:1). Ushbu oraliqda jamoa 5 bor mag‘lubiyatga uchradi va 3 marotaba durang o‘ynadi.\n\nAPLning 16 turidan so‘ng «Manchester Yunayted» atigi 11 ochko to‘plagan holda musobaqa jadvalining eng so‘nggi pog‘onasini egallab turibdi.",
@@ -1329,6 +1321,10 @@
       {
         "short": "Arsenal Nusani sotib olmoqchi",
         "link": "https://t.me/premliga_uz/1160"
+      },
+      {
+        "short": "Muxaremovich Barselonada o'ynamoqchi",
+        "link": "https://t.me/premliga_uz/1161"
       }
     ]
   },
