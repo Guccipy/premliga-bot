@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida gaplar tarqalmoqda",
-      "short": "Trent yana «Liverpul» bilan bog‘lanmoqda",
-      "body": "Madridning «Real» klubi himoyachisi Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida ingliz matbuotida xabarlar paydo bo‘ldi. The Touchline nashriga ko‘ra, mersisaydliklar 28 yoshli himoyachining «Enfild»ga qaytish imkoniyatini bilish maqsadida uning vakillari bilan bog‘langan.\n\nBiroq bu xabar mustaqil manbalar tomonidan tasdiqlanmadi. Jurnalist Fabritsio Romano Trentning qishki transfer oynasida «Liverpul»ga qaytishi bo‘yicha hech qanday faol muzokaralar bo‘lmayotganini bildirdi. Joze Mourinyo mavsum o‘rtasida himoyachi bilan xayrlashmoqchi emas va unga ishonch bildirmoqda.",
-      "image": "https://britball.net/_nw/157/19406958.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/trenta_aleksander_arnolda_vnov_svjazyvajut_s_vozvrashheniem_v_liverpul/2026-12-20-15752"
-    },
-    {
       "title": "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
       "short": "Jordon Ayb 7-divizion klubiga o‘tdi",
       "body": "«Liverpul» va «Bornmut»ning sobiq futbolchisi Jordon Ayb Angliyaning 7-divizionida qatnashuvchi «Chatem Taun» bilan shartnoma imzoladi. 31 yoshli vinger kelishuvdan avval yangi jamoasida to‘rt hafta davomida mashg‘ulot o‘tkazib, o‘rinbosarlar tarkibidagi bahsda o‘zini ko‘rsatdi.\n\nAyb «Liverpul» safida 58 ta o‘yinda 4 ta gol urgan, 2016 yilda esa «Bornmut» uning transferi uchun klub rekordi sanalgan 15 mln funt to‘lagandi. Biroq u o‘z salohiyatini to‘liq ocha olmadi va «Derbi», «Adanaspor», Bolgariyaning «Lokomotiv» jamoalarida o‘ynab, endi quyi ligaga yo‘l oldi.",
@@ -1425,6 +1417,10 @@
       {
         "short": "«MYu» Raul Asensio transferidan voz kechdi",
         "link": "https://t.me/premliga_uz/1125"
+      },
+      {
+        "short": "Trent yana «Liverpul» bilan bog‘lanmoqda",
+        "link": "https://t.me/premliga_uz/1126"
       }
     ]
   },
