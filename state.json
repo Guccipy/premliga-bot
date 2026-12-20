@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🐺 «Roma» «Manchester Siti» himoyachisi Rayan Ait-Nuri uchun kurashga qo‘shildi",
-      "short": "Roma Ait-Nuri uchun kurashga qo'shildi",
-      "body": "«Roma» «Manchester Siti»ning 25 yoshli chap qanot himoyachisi Rayan Ait-Nurini o‘z safiga qo‘shib olmoqchi. Jazoir termasi futbolchisiga «Yuventus» ham da'vogarlik qilmoqda, «MYu» esa bu variantdan voz kechgan.\n\n«Man Siti» bosh murabbiyi Entso Mareska himoyachining ketishiga rozilik bergan. Ait-Nuri joriy mavsumda APLda birorta ham o‘yinda maydonga tushmadi va oxirgi 8 ta uchrashuv qaydnomasiga kiritilmadi. U shu haftada Liga kubogida «Bredford Siti»ga qarshi o‘yinda (5:0) gol urishga erishgandi.",
-      "image": "https://britball.net/_nw/157/61597211.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/roma_vkljuchilas_v_borbu_za_zashhitnika_manchester_siti_rajana_ait_nuri/2026-12-20-15764"
-    },
-    {
       "title": "👁 «Barselona» PSJ transferdan voz kechgani fonida Krupidan ko‘z uzmayapti",
       "short": "Barselona Krupi holatini kuzatmoqda",
       "body": "«Barselona» «Bornmut»ning 20 yoshli hujumchisi Eli Djunior Krupi atrofidagi vaziyatni kuzatishda davom etmoqda. Fransiyalik futbolchi og‘ir jarohatidan so‘ng maydonga qaytib, yana Yevropa klublari e'tiborini tortdi.\n\nOldinroq asosiy da'vogar bo‘lgan PSJ Kvaratsxeliya va Due jarohatiga qaramay, Krupi transferidan voz kechdi. Kataloniyaliklar bolalikdan «Barsa»da o‘ynashni orzu qilgan va narxi 70 mln yevroga baholanayotgan futbolchini kuzatishmoqda, ammo Flik jamoasi hujumchilari yaxshi natija ko‘rsatayotgani sababli transferga shoshilishmayapti.",
@@ -1457,6 +1449,10 @@
       {
         "short": "Arsenal muxlislari Xolandni chaqirishdi",
         "link": "https://t.me/premliga_uz/1133"
+      },
+      {
+        "short": "Roma Ait-Nuri uchun kurashga qo'shildi",
+        "link": "https://t.me/premliga_uz/1134"
       }
     ]
   },
