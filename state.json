@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kaysedo «Aston Villa» bilan o‘yin oldidan «Chelsi» muxlislariga murojaat qildi",
-      "short": "Kaysedo «Chelsi» muxlislariga murojaat qildi",
-      "body": "«Chelsi» yarimhimoyachisi Moyses Kaysedo 2026-yilning «Stemford Brij»dagi so‘nggi uy uchrashuvi oldidan muxlislarni jamoani qo‘llab-quvvatlashga chaqirdi. Ekvadorlik futbolchi yilni g‘alaba bilan yakunlash niyatida.\n\n«Bu har doim muhim, hatto mag‘lub bo‘layotganimizda ham. Eng asosiysi — muxlislar bizni qo‘llab-quvvatlashi, chunki maqsadlarga erishish uchun birga harakat qilishimiz kerak. Nafaqat g‘alabalarni nishonlash, balki og‘ir damlarda ham birga qolish lozim», — dedi Kaysedo.",
-      "image": "https://britball.net/_nw/157/23338697.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/kajsedo_obratilsja_k_bolelshhikam_chelsi_pered_matchem_s_aston_villoj/2026-12-20-15784"
-    },
-    {
       "title": "📉 «Ipsvich» Angliya Premer-ligasining antirekordini o‘rnatdi",
       "short": "«Ipsvich» APL antirekordini o‘rnatdi",
       "body": "«Ipsvich Taun» APLda ketma-ket quruq o‘yin o‘tkaza olmaslik bo‘yicha yangi antirekord qayd etdi. 16-turda «Brayton»dan uchralgan mag‘lubiyat (0:4) klub uchun chempionatda gol o‘tkazib yuborilgan ketma-ket 35-uchrashuv bo‘ldi.\n\nAvvalgi eng yomon ko‘rsatkich 2010/11 yilgi mavsumda ketma-ket 34 o‘yinda darvozasidan to‘p olib chiqqan «Vest Bromvich»ga tegishli edi. «Ipsvich» so‘nggi bor 2024-yil 30-dekabrda «Chelsi» ustidan qozonilgan g‘alabada (2:0) darvozasi daxlsizligini saqlab qolgandi.",
@@ -1373,6 +1365,10 @@
       {
         "short": "Arteta MYu APLda qolishiga ishonadi",
         "link": "https://t.me/premliga_uz/1173"
+      },
+      {
+        "short": "Kaysedo «Chelsi» muxlislariga murojaat qildi",
+        "link": "https://t.me/premliga_uz/1174"
       }
     ]
   },
