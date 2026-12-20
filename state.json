@@ -899,16 +899,7 @@
     "⚽️ Tsolis 7-daqiqada «MYu»ga gol urdi. Bu vingerning «Arsenal»dagi ilk golidir",
     "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda"
   ],
-  "queue": [
-    {
-      "title": "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda",
-      "short": "«MYu»da 1963/64 yildan beri eng yomon seriya",
-      "body": "«Manchester Yunayted» qatorasiga 19 ta o‘yinda o‘z darvozasidan to‘p olib chiqdi. Maurisio Pochettino jamoasi APL 16-turida «Arsenal»ga qarshi uchrashuvning 7-daqiqasidayoq Xristos Tsolisdan gol o‘tkazib yubordi.\n\nMankunianliklar 10 sentabr kuni Chempionlar ligasida «Sabah» mag‘lub etilgan (4:0) bahsdan beri biror marta darvozasini daxlsiz saqlay olmadi. Bu ularning butun mavsumdagi birdan-bir «quruq» o‘yini bo‘lib turibdi.\n\nKetma-ket 19 ta o‘yinda gol o‘tkazish — «MYu»ning 1963/64 yilgi mavsumdan keyingi eng yomon seriyasidir. O‘sha paytda jamoa ketma-ket 22 ta bahsda to‘p o‘tkazgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/153/7/share/877c92_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481537-myu-propustil-v-19-m-matche-podryad-eto-xudshaya-seriya-kluba-s-sezona.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797791336.1495173,
   "recent_originals": [
     "Энди Робертсон может установить исторический рекорд АПЛ в матче против «Ливерпуля»",
@@ -1469,6 +1460,10 @@
       {
         "short": "Tsolis «Arsenal»dagi ilk golini urdi",
         "link": "https://t.me/premliga_uz/1145"
+      },
+      {
+        "short": "«MYu»da 1963/64 yildan beri eng yomon seriya",
+        "link": "https://t.me/premliga_uz/1146"
       }
     ]
   },
