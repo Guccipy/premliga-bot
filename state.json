@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15473,
-      15474,
-      15475,
-      15476,
       15477,
       15478,
       15479,
@@ -300,15 +296,13 @@
       15783,
       15788,
       15789,
-      15790
+      15790,
+      15782,
+      15785,
+      15786,
+      15787
     ],
     "sportsru": [
-      1117463942,
-      1117464009,
-      1117464059,
-      1117464085,
-      1117464098,
-      1117464101,
       1117464125,
       1117464149,
       1117464154,
@@ -602,7 +596,13 @@
       1117481610,
       1117481617,
       1117481626,
-      1117481686
+      1117481686,
+      1117481637,
+      1117481644,
+      1117481646,
+      1117481658,
+      1117481664,
+      1117481674
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🧱 Janluidji Donnarumma tanqidlarga qaramay «Manchester Siti»ni tark etmoqchi emas",
-    "⏳ «Barselona» Baldedan dekabr oxirigacha kelajagi bo‘yicha bir qarorga kelishni talab qildi",
-    "🗣 Roberto De Dzerbi Mateus Fernandesh nega «Tottenxem»dagi o‘rnini yo‘qotganini tushuntirdi",
-    "🗣 Arauxo «Barsa»dagi ruhiy muammolar haqida: «Bir yildan ortiq uyqu dori ichdim. Xotinim hatto dorilarni yashirardi»",
-    "🏃‍♂️ Pochettino «Pelas»dan uchralgan mag‘lubiyatdan so‘ng «MYu»da kuniga ikki mahal mashg‘ulot joriy etdi: «Futbolchilarga og‘ir bo‘ldi, ammo bu jazo emas»",
-    "🏔 Erik Kantona: «Tog‘ cho‘qqisida tanho yashashni albatta sinab ko‘raman»",
-    "🗣 «Nottingem» yarimhimoyachisi Shlager: «Shifokorlar hayotni saqlab qolishadi, men esa shunchaki koptok ortidan yugurib, ko‘p pul olaman»",
     "🎯 Dushan Vlaxovich «Tottenxem»ga o‘tishga rozilik berdi — londonliklar 35 mln yevrolik taklif tayyorlamoqda",
     "💬 Eyden Xeven Pochettino bilan suhbatdan so‘ng «Manchester Yunayted»dagi o‘rni uchun kurashishga tayyor",
     "⚖️ Antoniga «Manchester Yunayted»da o‘ynagan davrida sobiq sevgilisiga hujum qilganlik ayblovi qo‘yildi",
@@ -897,19 +890,67 @@
     "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
     "📊 «Arsenal» darvozasiga APLdagi ketma-ket 56 ta uy uchrashuvidan buyon ilk bor penalti belgilandi. Klubning rekord seriyasi barham topdi",
     "🗣 Grin «MYu»ning «Arsenal» bilan o‘yindagi penaltisi haqida: «Agar shunday vaziyatga penalti berilsa, har bir o‘yinda 20 tadan bo‘ladi. Maguayrni qo‘llari bilan quchoqlashgandi, u esa yiqilishga qaror qildi»",
-    "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi"
+    "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi",
+    "🗣 Ruben Amorim «Manchester Yunayted»dagi faoliyati uni qanday o‘zgartirgani haqida gapirdi",
+    "🎯 «Arsenal» Antonio Nusani yanvardagi asosiy transfer maqsadi qilib belgiladi",
+    "💭 «Lids» himoyachisi Muxaremovich «Barselona»da o‘ynashni orzu qilishini tan oldi",
+    "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
+    "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
+    "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
+    "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi"
   ],
-  "queue": [],
-  "gemini_next": 1797795179.4842196,
+  "queue": [
+    {
+      "title": "🎯 «Arsenal» Antonio Nusani yanvardagi asosiy transfer maqsadi qilib belgiladi",
+      "short": "Arsenal Nusani sotib olmoqchi",
+      "body": "«Arsenal» 2027-yilning yanvar oyida «RB Leypsig» vingeri Antonio Nusani o‘z safiga qo‘shib olmoqchi. Bu haqda insayder Devid Ornshteyn USA Network efirida ma'lum qildi.\n\nOrnshteynning so‘zlariga ko‘ra, «kanonirlar» rahbariyati ushbu transfer uchun harakat qilishga tayyor. Biroq nemis klubi 2029-yilgacha shartnomasi bor futbolchini sotishni istamayapti va muzokaralar oson kechmaydi.\n\nJoriy mavsumda 21 yoshli norvegiyalik vinger «RB Leypsig» tarkibida 23 ta o‘yinda 10 ta gol urdi va 10 ta golli uzatma berdi.",
+      "image": "https://britball.net/_nw/157/27319578.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_opredelil_antonio_nusu_glavnoj_transfernoj_celju_na_janvar/2026-12-20-15786"
+    },
+    {
+      "title": "💭 «Lids» himoyachisi Muxaremovich «Barselona»da o‘ynashni orzu qilishini tan oldi",
+      "short": "Muxaremovich Barselonada o'ynamoqchi",
+      "body": "«Lids Yunayted»ning 23 yoshli markaziy himoyachisi Tarik Muxaremovich yoshligidan «Barselona»ga ishqibozlik qilishini va kataloniyaliklar safida o‘ynashni orzu qilishini aytdi. Uning so‘zlariga ko‘ra, bu ishtiyoq unga otasidan o‘tgan.\n\n«Kamp Nou»da to‘p surish men uchun orzuning ro‘yobga chiqishi bo‘lardi. Ko‘ramiz, nima bo‘lar ekan», — dedi bosniyalik futbolchi.\n\nMuxaremovich o‘tgan yozda «Sassuolo»dan 40 million yevro evaziga «Lids»ga o‘tgandi. Uning klub bilan shartnomasi 2031-yilgacha mo‘ljallangan.",
+      "image": "https://britball.net/_nw/157/84340883.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zashhitnik_lidsa_mukharemovich_priznalsja_chto_mechtaet_igrat_za_barselonu/2026-12-20-15787"
+    },
+    {
+      "title": "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
+      "short": "MYu 9 ta o'yinda 1 ta g'alaba qozondi",
+      "body": "«Manchester Yunayted» Premyer-liganing 16-turida «Arsenal»ga mag‘lub bo‘ldi (2:3). Uchrashuv mankunianliklarning omadsiz seriyasini davom ettirdi.\n\nBarcha musobaqalardagi so‘nggi 9 ta o‘yinda «Yunayted» faqat bir marta — APLda «Koventri»ni mag‘lub etdi (3:1). Ushbu oraliqda jamoa 5 bor mag‘lubiyatga uchradi va 3 marotaba durang o‘ynadi.\n\nAPLning 16 turidan so‘ng «Manchester Yunayted» atigi 11 ochko to‘plagan holda musobaqa jadvalining eng so‘nggi pog‘onasini egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/164/6/share/56aaec_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481646-myu-vyigral-1-iz-9-poslednix-matchej-vo-vsex-turnirax.html"
+    },
+    {
+      "title": "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
+      "short": "Arsenal APLda peshqadam, MYu oxirgi",
+      "body": "«Arsenal» Rojdestvo bayrami oldidan Angliya Premyer-ligasi musobaqa jadvalini boshqarib bormoqda. 16-turdan so‘ng «kanonirlar» hisobida 37 ochko bor.\n\nIkkinchi o‘rinni «Manchester Siti» (31 ochko), uchinchi o‘rinni esa «Brayton» (30 ochko) egallab turibdi. Kuchli beshlikdan «Liverpul» (29) va «Lids» (27) joy olgan.\n\n«Chelsi» va «Tottenxem» 23 ochkodan jamg‘argan holda tegishlicha 9 va 12-o‘rinlarda bormoqda. 11 ochkoga ega «Manchester Yunayted» esa jadvalni yakunlab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/165/8/share/cbd052_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481658-arsenal-lidiruet-v-apl-posle-16-turov-man-siti-otstaet-na-6-ochkov-bra.html"
+    },
+    {
+      "title": "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
+      "short": "Pochettinoda antirekord qayd etildi",
+      "body": "«Manchester Yunayted» APL uchrashuvida «Arsenal»ga imkoniyatni boy berdi (2:3).\n\nMaurisio Pochettino mankunianliklar tarixida APLdagi dastlabki 6 ta o‘yinning 5 tasida mag‘lubiyatga uchragan birinchi murabbiyga aylandi. Uning qo‘l ostida jamoa faqat «Koventri»ni yengdi (3:1), «Liverpul», «Brentford», «Nyukasl» va «Kristal Pelas»ga imkoniyatni boy berdi.\n\nPochettino kelganidan beri o‘tkazilgan 8 ta o‘yinda «Yunayted» atigi 1 marta g‘alaba qozondi, 2 marta durang o‘ynadi va 5 bor mag‘lub bo‘ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/166/4/share/16d0c6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481664-pochettino-pervyj-trener-myu-proigravshij-5-iz-6-matchej-apl-u-maurisi.html"
+    },
+    {
+      "title": "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi",
+      "short": "MYu 1936-yildan beri eng yomon o'rinda",
+      "body": "«Manchester Yunayted» so‘nggi 90 yil ichida ilk bor Angliya chempionatida Rojdestvo bayramini so‘nggi pog‘onada kutib olmoqda.\n\nMaurisio Pochettino jamoasi APLning 16-turida «Arsenal»ga yutqazdi (2:3). Mankunianliklar 11 ochko jamg‘argan holda musobaqa jadvalining 20-o‘rnida bormoqda.\n\nOxirgi marta «MYu» 1936-yilda Rojdestvoni liganing autsayderi sifatida qarshi olgan edi. O‘sha mavsum yakunida klub Angliyaning yuqori divizionidan chiqib ketgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/167/4/share/bd3eaa_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481674-myu-vstretit-rozhdestvo-na-poslednem-meste-v-apl-vpervye-s-1936-go.html"
+    }
+  ],
+  "gemini_next": 1797797945.4446397,
   "recent_originals": [
-    "Мареска о «Сити»: «Я счастлив с первого дня, но досадно, что у нас нет возможности тренироваться. Когда матчи каждые два дня, времени просто не остается»",
-    "Почеттино о зимних трансферах «МЮ»: «Это не единственный способ спастись. Мы не потратили ни фунта в «Тоттенхэме» за 1,5 года и вышли в финал ЛЧ. Я буду участвовать в принятии решений»",
-    "Рэшфорда заметили в ночном клубе после поражения от «Кристал Пэлас». Почеттино сообщил форварду «МЮ», что он не нарушил командные правила",
-    "«Челси» не планирует крупных трансферов в январе и сосредоточится на лете",
-    "Энцо Мареска исключил зимние трансферы «Манчестер Сити», но оставил одну оговорку",
-    "Маурисио Почеттино рассказал о кадровой ситуации в «Манчестер Юнайтед» перед матчем с «Арсеналом»",
-    "Джон Барнс объяснил, почему «Ливерпулю» не стоит тратить большие деньги в январе",
-    "«Манчестер Юнайтед» пригласил специалиста по профилактике травм в штаб Почеттино",
     "Федерико Кьеза рассматривает возвращение в Италию из-за нехватки игрового времени в «Ливерпуле»",
     "ПСЖ призвали рассмотреть трансфер Райана Шерки из «Манчестер Сити»",
     "Футбольный регулятор вмешался в ситуацию вокруг «Манчестер Юнайтед» на фоне протестов болельщиков",
@@ -1051,7 +1092,15 @@
     "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
     "В ворота «Арсенала» назначили пенальти впервые за 56 домашних матчей в АПЛ. Прервалась рекордная серия клуба",
     "Грин о пенальти «МЮ» в игре с «Арсеналом»: «Если за такое ставить пенальти, то в каждом матче их будет по 20 штук. Магуайра обхватили руками, и он решил упасть»",
-    "«МЮ» забил после ошибки «Арсенала». Рэшфорд перехватил мяч после неточного паса Консы и отдал ассист на Бруну"
+    "«МЮ» забил после ошибки «Арсенала». Рэшфорд перехватил мяч после неточного паса Консы и отдал ассист на Бруну",
+    "Аморим рассказал, как работа в «Манчестер Юнайтед» изменила его",
+    "Мареска рассказал о влиянии Холанда на молодых игроков «Манчестер Сити»",
+    "«Арсенал» определил Антонио Нусу главной трансферной целью на январь",
+    "Защитник «Лидса» Мухаремович признался, что мечтает играть за «Барселону»",
+    "«МЮ» выиграл 1 из 9 последних матчей во всех турнирах",
+    "«Арсенал» лидирует в АПЛ после 16 туров. «Ман Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8, «МЮ» – последний",
+    "Почеттино – первый тренер «МЮ», проигравший 5 из 6 матчей чемпионата. У Маурисио 1 победа за 8 игр в клубе",
+    "«МЮ» встретит Рождество на последнем месте в АПЛ впервые с 1936-го"
   ],
   "daily": {
     "2026-12-20": [
@@ -1280,9 +1329,12 @@
       {
         "short": "«MYu» «Arsenal» xatosidan so‘ng gol urdi",
         "link": "https://t.me/premliga_uz/1156"
+      },
+      {
+        "short": "Amorim MYudagi faoliyati haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1158"
       }
     ]
   },
-  "digest_sent": "2026-12-20",
-  "last_error": "2026-12-20 19:22 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-20"
 }
