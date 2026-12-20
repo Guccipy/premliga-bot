@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15459,
       15460,
       15461,
       15462,
@@ -300,11 +299,10 @@
       15766,
       15767,
       15768,
-      15772
+      15772,
+      15779
     ],
     "sportsru": [
-      1117463550,
-      1117463551,
       1117463567,
       1117463571,
       1117463602,
@@ -602,7 +600,9 @@
       1117481218,
       1117481251,
       1117481261,
-      1117481346
+      1117481346,
+      1117481379,
+      1117481414
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi",
     "🗣 Fabritsio Romano «Manchester Yunayted»ning Niko Shlotterbek transferi bo‘yicha imkoniyatlarini baholadi",
     "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
@@ -897,13 +896,12 @@
     "👁 «Barselona» PSJ transferdan voz kechgani fonida Krupidan ko‘z uzmayapti",
     "😡 «Manchester Yunayted» muxlislari tirjaygani uchun futbolchilarni tanqid qilishdi",
     "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
-    "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda"
+    "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda",
+    "🗣 Erik Kantona: «Hozir futbolda shunchalik ko‘p pul borki, u biznesga aylandi. Quyi divizionlar men ilgari bilgan futbolni eslatadi. Menga ruh va atmosfera yetishmayapti»"
   ],
   "queue": [],
-  "gemini_next": 1797781731.4309192,
+  "gemini_next": 1797786622.7181053,
   "recent_originals": [
-    "Ник Вольтемаде рассказал о жизни в Италии на фоне неопределённости с будущим в «Ньюкасле»",
-    "13 голов за 19 матчей: Тьерно Барри помог «Эвертону» прервать 10-летнее ожидание",
     "10 дуэлей вместо командного футбола: Тактическая революция, которая меняет АПЛ",
     "«Фулхэм» сделал запрос по бывшему вратарю «Челси», который ранее отказал «Сандерленду»",
     "Восемь очков отставания не приговор: Лукас Лейва верит в чемпионские шансы «Ливерпуля»",
@@ -1051,7 +1049,9 @@
     "«Рома» активизировала переговоры по трансферу Джейми Гиттенса",
     "«Бавария» рассчитывает переманить Рио Нгумоа из «Ливерпуля» в 2027 году",
     "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
-    "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)"
+    "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)",
+    "Кунья об «МЮ»: «Мы невероятно завершили прошлый сезон – даже шутили, что догнали бы «Арсенал» и «Сити», будь он длиннее. Многие решили, что такой уровень – норма, но последовал удар»",
+    "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1436,6 +1436,10 @@
       {
         "short": "Moyes APLda 500-o'yinini o'tkazmoqda",
         "link": "https://t.me/premliga_uz/1138"
+      },
+      {
+        "short": "Kantona zamonaviy futbol haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1139"
       }
     ]
   },
