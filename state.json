@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Tsolis 7-daqiqada «MYu»ga gol urdi. Bu vingerning «Arsenal»dagi ilk golidir",
-      "short": "Tsolis «Arsenal»dagi ilk golini urdi",
-      "body": "Xristos Tsolis «Arsenal» safidagi debyut golini nishonladi. Gretsiyalik vinger APL 16-turi doirasida «Manchester Yunayted»ga qarshi bahsning 7-daqiqasidayoq hisobni ochishga muvaffaq bo‘ldi.\n\nBu 24 yoshli futbolchining londonliklar safidagi barcha turnirlar doirasida o‘tkazgan 18-uchrashuvidir. Bungacha u 5 ta golli uzatmani o‘z hisobiga yozdirib qo‘ygandi.\n\nEslatib o‘tamiz, Tsolis o‘tgan mavsum Belgiya chempionatida «Bryugge» tarkibida 36 ta o‘yinda 17 ta gol va 23 ta assist qayd etgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/153/2/share/126268_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481532-czolis-zabil-myu-na-7-j-minute-eto-pervyj-gol-vingera-za-arsenal.html"
-    },
-    {
       "title": "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda",
       "short": "«MYu»da 1963/64 yildan beri eng yomon seriya",
       "body": "«Manchester Yunayted» qatorasiga 19 ta o‘yinda o‘z darvozasidan to‘p olib chiqdi. Maurisio Pochettino jamoasi APL 16-turida «Arsenal»ga qarshi uchrashuvning 7-daqiqasidayoq Xristos Tsolisdan gol o‘tkazib yubordi.\n\nMankunianliklar 10 sentabr kuni Chempionlar ligasida «Sabah» mag‘lub etilgan (4:0) bahsdan beri biror marta darvozasini daxlsiz saqlay olmadi. Bu ularning butun mavsumdagi birdan-bir «quruq» o‘yini bo‘lib turibdi.\n\nKetma-ket 19 ta o‘yinda gol o‘tkazish — «MYu»ning 1963/64 yilgi mavsumdan keyingi eng yomon seriyasidir. O‘sha paytda jamoa ketma-ket 22 ta bahsda to‘p o‘tkazgan.",
@@ -1473,6 +1465,10 @@
       {
         "short": "Nevill «MYu» transferlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/1144"
+      },
+      {
+        "short": "Tsolis «Arsenal»dagi ilk golini urdi",
+        "link": "https://t.me/premliga_uz/1145"
       }
     ]
   },
