@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kin «Arsenal» bilan 2:3 dan so‘ng: «Agar «MYu» biror narsada kuchli bo‘lsa, bu — mag‘lub bo‘lish yo‘llarini topishdir. Shu tarzda davom etish fikri — yo‘q, barchasi boshqacha bo‘lishi kerak»",
-      "short": "Roy Kin MYuning mag‘lubiyatini tanqid qildi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Roy Kin mankunianliklarning ko‘p gol o‘tkazib yuborayotganini keskin tanqid qildi. Jamoa «Arsenal»ga yutqazib (2:3), oxirgi o‘ringa tushdi va bu mavsum barcha musobaqalarda 49 ta gol o‘tkazib, top-5 ligalarda antirekord qayd etmoqda.\n\n«Xuddi shu ruhda davom etish kerak degan gaplarga shubha bilan qarayman — yo‘q, nimadir boshqacha qilinishi kerak, siz turnir jadvalining eng tubidasiz! Birinchi gol ularga tuhfa qilindi, ikkinchisi raqib xatosidan kiritildi».\n\n«Bu jamoa biror narsada kuchli bo‘lsa, u ham bo‘lsa hamma narsa joyida bo‘lgan paytda ham mag‘lub bo‘lish yo‘lini topishdir», — dedi Kin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/171/3/share/04c7e0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481713-kin-posle-23-s-arsenalom-esli-myu-v-chem-to-i-xorosh-tak-eto-v-naxozhd.html"
-    },
-    {
       "title": "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
       "short": "MYu bu mavsum safarda umuman yutmagan yagona klub",
       "body": "«Manchester Yunayted» Angliya chempionatining joriy mavsumida safarda biror marta ham g‘alaba qozonmagan yagona klub bo‘lib turibdi.\n\nMankunianliklar mehmondagi 8 ta uchrashuvda 5 bor mag‘lubiyatga uchrab, 3 marta durang o‘ynadi. So‘nggi turda Maurisio Pochettino shogirdlari mehmonda «Arsenal»ga imkoniyatni boy berdi (2:3).\n\nAPLning 16 turidan so‘ng «MYu» hisobida 11 ochko bor va jamoa turnir jadvalini yakunlab turibdi.",
@@ -1361,6 +1353,10 @@
       {
         "short": "Arteta MYu ustidan qozonilgan g‘alaba haqida",
         "link": "https://t.me/premliga_uz/1168"
+      },
+      {
+        "short": "Roy Kin MYuning mag‘lubiyatini tanqid qildi",
+        "link": "https://t.me/premliga_uz/1169"
       }
     ]
   },
