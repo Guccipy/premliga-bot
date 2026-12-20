@@ -1,19 +1,6 @@
 {
   "seen": {
     "britball": [
-      15460,
-      15461,
-      15462,
-      15463,
-      15464,
-      15465,
-      15466,
-      15467,
-      15468,
-      15469,
-      15470,
-      15471,
-      15472,
       15473,
       15474,
       15475,
@@ -300,15 +287,22 @@
       15767,
       15768,
       15772,
-      15779
+      15779,
+      15769,
+      15770,
+      15771,
+      15773,
+      15774,
+      15775,
+      15776,
+      15777,
+      15781,
+      15783,
+      15788,
+      15789,
+      15790
     ],
     "sportsru": [
-      1117463745,
-      1117463749,
-      1117463765,
-      1117463792,
-      1117463818,
-      1117463847,
       1117463870,
       1117463921,
       1117463937,
@@ -602,7 +596,13 @@
       1117481489,
       1117481508,
       1117481532,
-      1117481537
+      1117481537,
+      1117481567,
+      1117481570,
+      1117481593,
+      1117481598,
+      1117481603,
+      1117481610
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⏳ Uill Raytning «Liverpul»dagi kelajagi Ugo Ekitikening tiklanishiga bog‘liq",
-    "🗣 «O‘sish vaqti keldi»: Xabi Alonso Romeo Lavianing o‘yiniga baho berdi",
-    "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
-    "🤨 Evra «Manchester Yunayted»dagi sobiq jamoadoshining ko‘z tuzilishi haqida hazillashdi — va Teves bilan birga qah-qah urib kuldi",
-    "🤝 «Tottenxem» APLdan tushib ketmasa, Marmushni «Man Siti»dan 50+10 mln funtga sotib oladi",
-    "⚖️ Angliyada «Xall»ga nisbatan tergov boshlandi. Klub regulyator ruxsatisiz stadion garovi ostida kredit olganlikda gumonlanmoqda",
     "🧱 Janluidji Donnarumma tanqidlarga qaramay «Manchester Siti»ni tark etmoqchi emas",
     "⏳ «Barselona» Baldedan dekabr oxirigacha kelajagi bo‘yicha bir qarorga kelishni talab qildi",
     "🗣 Roberto De Dzerbi Mateus Fernandesh nega «Tottenxem»dagi o‘rnini yo‘qotganini tushuntirdi",
@@ -897,19 +891,58 @@
     "🇪🇸 «MYu» yanvarda Baldeni «Barsa»dan ijaraga olishi mumkin. Markaziy hujumchi roliga Uotkins, Touni va Balogun ko‘rib chiqilmoqda",
     "🗣 Nevill «MYu» haqida: «Klubga bo‘lgan qarashni o‘zgartiradigan o‘yinchiga 100 mln funt sarflagan bo‘lardim. Aytaylik, Keynni 4 yilga olish. Agar Rays mavjud bo‘lsa, uni ertagayoq xarid qilardim»",
     "⚽️ Tsolis 7-daqiqada «MYu»ga gol urdi. Bu vingerning «Arsenal»dagi ilk golidir",
-    "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda"
+    "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda",
+    "⚡️ «Brayton» «Ipsvich»ni tor-mor etdi, «Nottingem» «Everton»ni yengdi, «Sanderlend» esa 95-daqiqada mag‘lubiyatdan qutulib qoldi",
+    "⚔️ «Chelsi» — «Aston Villa»: Alonso Emeriga qarshi va Jeksonning «Stemford Brij»ga qaytishi",
+    "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
+    "📊 «Arsenal» darvozasiga APLdagi ketma-ket 56 ta uy uchrashuvidan buyon ilk bor penalti belgilandi. Klubning rekord seriyasi barham topdi",
+    "🗣 Grin «MYu»ning «Arsenal» bilan o‘yindagi penaltisi haqida: «Agar shunday vaziyatga penalti berilsa, har bir o‘yinda 20 tadan bo‘ladi. Maguayrni qo‘llari bilan quchoqlashgandi, u esa yiqilishga qaror qildi»",
+    "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi"
   ],
-  "queue": [],
-  "gemini_next": 1797791336.1495173,
+  "queue": [
+    {
+      "title": "⚔️ «Chelsi» — «Aston Villa»: Alonso Emeriga qarshi va Jeksonning «Stemford Brij»ga qaytishi",
+      "short": "«Chelsi» — «Aston Villa» o‘yini anonsi",
+      "body": "Dushanba kuni «Chelsi» APL 16-turining so‘nggi bahsida «Aston Villa»ni qabul qiladi. Jamoalarni turnir jadvalida atigi bir ochko ajratib turibdi, birmingemliklar esa sentabrdan buyon chempionatda yutqazmay kelmoqda.\n\nXabi Alonso jamoasi 30 ta gol bilan APLda «Man Siti» bilan birga eng yaxshi sermahsullikni ko‘rsatmoqda, ammo himoyada 27 ta to‘p o‘tkazib yuborgan. «Chelsi» safida Jeyms, Xato, Lakrua, Gittens, Emega va Joao Pedro jarohatlangan. Emeri shogirdlari esa APLda 11 o‘yindan beri mag‘lub bo‘lmayapti.\n\nUchrashuv Toshkent vaqti bilan ertasi kuni 01:00 da boshlanadi.",
+      "image": "https://britball.net/_nw/157/25042172.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_aston_villa_alonso_protiv_ehmeri_i_vozvrashhenie_dzheksona_na_stehmford_bridzh/2026-12-20-15789"
+    },
+    {
+      "title": "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
+      "short": "Brunu «Arsenal»ga penaltidan gol urdi",
+      "body": "«Manchester Yunayted» himoyachisi Garri Maguayr «Arsenal» bilan o‘yinda penalti ishlab oldi.\n\nAPL 16-tur uchrashuvining birinchi bo‘limiga qo‘shib berilgan vaqtda mankunianliklar himoyachisi Gabriel Magalyayes uni ikki qo‘li bilan ushlab qolganidan so‘ng jarima maydonida yiqildi. Bosh hakam Jarred Jillett «Arsenal» darvozasiga 11 metrlik jarima zarbasi belgiladi va VAR bu qarorni quvvatladi.\n\nBirinchi bo‘limga qo‘shib berilgan 4-daqiqada (49-daqiqa) Brunu Fernandesh penaltini aniq amalga oshirib, hisobdagi farqni qisqartirdi (1:2).",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/159/3/share/1018cc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481593-myu-poluchil-penalti-v-koncze-1-go-tajma-gabriel-priderzhal-maguajra-v.html"
+    },
+    {
+      "title": "📊 «Arsenal» darvozasiga APLdagi ketma-ket 56 ta uy uchrashuvidan buyon ilk bor penalti belgilandi. Klubning rekord seriyasi barham topdi",
+      "short": "«Arsenal»ning penaltisiz rekord seriyasi uzildi",
+      "body": "«Arsenal»ning APLdagi uy uchrashuvlarida penaltisiz o‘tgan rekord seriyasi barham topdi.\n\n16-tur bahsining birinchi bo‘limiga qo‘shib berilgan vaqtda hakam Jarred Jillett jarima maydoni ichida Gabriel «Manchester Yunayted» himoyachisi Garri Maguayrni ushlab qolganidan keyin «kanonirlar» darvozasiga penalti belgiladi. Bo‘limga qo‘shilgan 4-daqiqada Brunu Fernandesh nuqtadan zarba berdi — 2:1.\n\nBungacha «Arsenal» darvozasiga Angliya chempionatidagi ketma-ket 55 ta uy o‘yinida penalti belgilanmagan edi. Bu klub tarixidagi rekord seriya hisoblanardi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/159/8/share/fe964e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481598-v-vorota-arsenala-naznachili-penalti-vpervye-za-56-domashnix-matchej-v.html"
+    },
+    {
+      "title": "🗣 Grin «MYu»ning «Arsenal» bilan o‘yindagi penaltisi haqida: «Agar shunday vaziyatga penalti berilsa, har bir o‘yinda 20 tadan bo‘ladi. Maguayrni qo‘llari bilan quchoqlashgandi, u esa yiqilishga qaror qildi»",
+      "short": "Grin «MYu» foydasiga penaltini tanqid qildi",
+      "body": "«Vest Xem»ning sobiq darvozaboni Robert Grin «Arsenal» — «Manchester Yunayted» uchrashuvida Gabriel Magalyayesning Garri Maguayrga nisbatan folidan so‘ng Jarred Jillett tomonidan belgilangan penaltiga munosabat bildirdi.\n\n«Birinchi bo‘limda «Yunayted» to‘liq mag‘lub bo‘layotgandi, ammo baribir chidadi. Tsolis qoidani buzib, jarima to‘pi keltirdi, undan keyin esa siz ko‘rishingiz mumkin bo‘lgan eng shubhali penaltilardan biri belgilandi. Agar bunga penalti berilsa, har bir bahsda ulardan 20 tadan bo‘ladi.\n\nAmmo raqib uni qo‘llari bilan ushlab oldi, Garri Maguayr esa yiqilishga qaror qildi», — dedi Grin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/160/3/share/7a17e9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481603-grin-o-penalti-v-polzu-myu-v-igre-s-arsenalom-esli-za-takoe-stavit-pen.html"
+    },
+    {
+      "title": "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi",
+      "short": "«MYu» «Arsenal» xatosidan so‘ng gol urdi",
+      "body": "«Arsenal»ning himoyadagi qo‘pol xatosi «Manchester Yunayted»ning goliga olib keldi.\n\nUchrashuvning 52-daqiqasida Ezri Konsa Gabriel tomon noaniq pas berdi, u esa to‘p sari bormadi. Markus Reshford uzatmani ilib ketib, o‘ng qanotdan Brunu Fernandeshga uzatdi. Portugaliyalik yarimhimoyachi darvozabon maydonchasi chizig‘idan to‘pni darvozaga kiritib, dublini rasmiylashtirdi.\n\nEslatib o‘tamiz, birinchi bo‘lim oxirida Brunu penaltini ham aniq amalga oshirgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/161/0/share/18e735_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481610-myu-zabil-posle-oshibki-arsenala-reshford-perexvatil-myach-posle-netoc.html"
+    }
+  ],
+  "gemini_next": 1797793924.8749459,
   "recent_originals": [
-    "Энди Робертсон может установить исторический рекорд АПЛ в матче против «Ливерпуля»",
-    "Угрозы и шантаж: Дело защитника «Тоттенхэма» Дестини Удоджи дошло до суда",
-    "Будущее английского футбола: Рио Нгумоа и Лука Уильямс-Барнетт готовы к битве на «Энфилде»",
-    "Невилл считает, что Глейзеры могут продать «МЮ»: «Клубу нужны деньги, поэтому должны произойти перемены. Не верю, что они вложат средства, учитывая долги и непопадание в ЛЧ»",
-    "Фальк сообщил, что Хавертц не прочь перейти в «Баварию»: «Игрока привлекает перспектива переезда в Мюнхен, он вполне может представить себя в команде»",
-    "Три частных самолёта и всего один гол: Как «Сандерленд» выиграл борьбу за Малика Фофана",
-    "Надежда для клубов АПЛ: Эндрик публично заявил о желании уйти из «Реала»",
-    "Почеттино об «МЮ»: «Остается привлекательнее 90% клубов мира – дело в истории, бренде. Нужно правильно этим воспользоваться»",
     "Мареска о «Сити»: «Я счастлив с первого дня, но досадно, что у нас нет возможности тренироваться. Когда матчи каждые два дня, времени просто не остается»",
     "Почеттино о зимних трансферах «МЮ»: «Это не единственный способ спастись. Мы не потратили ни фунта в «Тоттенхэме» за 1,5 года и вышли в финал ЛЧ. Я буду участвовать в принятии решений»",
     "Рэшфорда заметили в ночном клубе после поражения от «Кристал Пэлас». Почеттино сообщил форварду «МЮ», что он не нарушил командные правила",
@@ -1051,7 +1084,15 @@
     "«МЮ» в январе может арендовать Бальде у «Барсы». На позицию центрфорварда рассматривают Уоткинса, Тоуни и Балогуна (Daily Mail)",
     "Невилл об «МЮ»: «Я бы потратил 100 млн фунтов на игрока, который изменит восприятие клуба. Допустим, подписать Кейна на 4 года. Если бы Райс был доступен, я бы приобрел его уже завтра»",
     "Цолис забил «МЮ» на 7-й минуте. Это первый гол вингера за «Арсенал»",
-    "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре"
+    "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре",
+    "Невилл назвал идеальный трансфер для «Манчестер Юнайтед» за 100 млн фунтов",
+    "«Брайтон» разгромил «Ипсвич», «Ноттингем» победил «Эвертон», а «Сандерленд» спасся на 95-й минуте",
+    "«Челси» — «Астон Вилла»: Алонсо против Эмери и возвращение Джексона на «Стэмфорд Бридж»",
+    "«Брайтон» разгромил «Ипсвич» и поднялся на третье место в АПЛ",
+    "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
+    "В ворота «Арсенала» назначили пенальти впервые за 56 домашних матчей в АПЛ. Прервалась рекордная серия клуба",
+    "Грин о пенальти «МЮ» в игре с «Арсеналом»: «Если за такое ставить пенальти, то в каждом матче их будет по 20 штук. Магуайра обхватили руками, и он решил упасть»",
+    "«МЮ» забил после ошибки «Арсенала». Рэшфорд перехватил мяч после неточного паса Консы и отдал ассист на Бруну"
   ],
   "daily": {
     "2026-12-19": [
@@ -1464,6 +1505,10 @@
       {
         "short": "«MYu»da 1963/64 yildan beri eng yomon seriya",
         "link": "https://t.me/premliga_uz/1146"
+      },
+      {
+        "short": "APLda 16-tur bahslari bo‘lib o‘tdi",
+        "link": "https://t.me/premliga_uz/1147"
       }
     ]
   },
