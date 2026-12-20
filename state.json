@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
-      "short": "Xaralampos Kostulasning qissasi",
-      "body": "«Brayton»ning 19 yoshli hujumchisi Xaralampos Kostulas ingliz futbolidagi qiyin moslashuv davri haqida gapirib berdi. 2025 yilda «Olimpiakos»dan 30 mln funtga sotib olingan grek forvardi avvaliga Fabian Xyurselerning talablariga moslasha olmadi va kechikishlar tufayli bir muddat tarkibdan chetlatildi.\n\nKeyinchalik uning jamoaga ko‘nikishida Jeyms Milner muhim rol o‘ynadi: tajribali yarimhimoyachi uni doim qo‘llab-quvvatlab, hatto yoga bilan shug‘ullanishga o‘rgatdi. «Olimpiakos»da afsonaviy argentinalikka o‘xshatilib «Babistuta» laqabini olgan Kostulas joriy mavsumda barcha turnirlarda 7 ta gol urdi.",
-      "image": "https://britball.net/_nw/157/54160711.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ot_disciplinarnykh_problem_do_sravnenij_s_gabriehlem_batistutoj_istorija_kharalamposa_kostulasa/2026-12-20-15754"
-    },
-    {
       "title": "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
       "short": "Kunya Pochettinoning ta'siri haqida gapirdi",
       "body": "«Manchester Yunayted» forvardi Mateus Kunya yangi bosh murabbiy Maurisio Pochettino jamoaga qanday o‘zgarishlar kiritgani haqida fikr bildirdi. Hujumchining ta'kidlashicha, murabbiy futbolchilar va shtab o‘rtasidagi masofani qisqartirishga intilmoqda hamda vaziyatni o‘nglash uchun ulkan xohishga ega.\n\nShuningdek, Kunya murabbiy jamoaga sovuqqonlik va xotirjamlik bag‘ishlaganini qayd etdi. Mankunianliklar Pochettino qo‘l ostida chempionatda faqat bitta g‘alabaga erishib, jadvalda 19-o‘rinda bormoqda. Bugun jamoa 16-turda «Arsenal»ga qarshi maydonga tushadi.",
@@ -1417,6 +1409,10 @@
       {
         "short": "Jordon Ayb 7-divizion klubiga o‘tdi",
         "link": "https://t.me/premliga_uz/1127"
+      },
+      {
+        "short": "Xaralampos Kostulasning qissasi",
+        "link": "https://t.me/premliga_uz/1128"
       }
     ]
   },
