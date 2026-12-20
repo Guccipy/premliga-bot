@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta APL haqida: «Raqobat, taktika, murabbiylar, o‘yinchilar va jamoalar darajasi bo‘yicha so‘nggi 21-22 yildagi eng yuqori saviya»",
-      "short": "Arteta APL darajasini so‘nggi yillardagi eng yuqorisi dedi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Angliya Premyer-ligasi saviyasida hech qanday pasayish ko‘rmayotganini ta'kidladi.\n\n«Har haftada duch kelinayotgan raqobat — murabbiylar, futbolchilar, jamoalar darajasi, taktik qarorlar va bahslar davomida yuz berayotgan o‘zgarishlar haqida gapirsak, bu so‘nggi 21–22 yil ichida men ko‘rgan eng yuqori saviyadir», — dedi ispaniyalik mutaxassis.\n\nBugun londonliklar chempionatning 16-turi doirasida «Manchester Yunayted»ni qabul qiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/101/8/share/b7ad8f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481018-arteta-ob-apl-samyj-vysokij-uroven-za-poslednie-21-22-goda-po-konkuren.html"
-    },
-    {
       "title": "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»",
       "short": "Jo Xart Donnarummani qo‘llab-quvvatladi",
       "body": "«Manchester Siti»ning sobiq posboni Jo Xart «Xall»ga qarshi bahsdagi (2:1) xatosidan so‘ng Janluidji Donnarummani himoya qildi. 86-daqiqada italiyalik kiper to‘p uzatishda kechikib, uni raqib hujumchisi Ilyas Ansaxga oldirib qo‘ydi va darvozasidan to‘p olib chiqdi.\n\n«Donnarumma bugungi bahsning katta qismida yaxshi o‘ynadi. O‘sha vaziyatda nima qilmoqchi bo‘lganini tushunish qiyin, uning xayolida bir lahzaga tuman paydo bo‘ldi, xolos. U muxlislardan darhol uzr so‘radi. Donnarumma — «Siti»ning asosiy darvozaboni va dunyoning eng yaxshilaridan biri bo‘lib qolmoqda», — dedi Xart.\n\nDonnarumma joriy mavsumda barcha turnirlarda golga olib kelgan 5 ta xatoga yo‘l qo‘ydi — bu APL o‘yinchilari orasida eng yomon ko‘rsatkich.",
@@ -1389,6 +1381,10 @@
       {
         "short": "Pochettino «MYu»ning g‘alabasiga ishonishga chaqirdi",
         "link": "https://t.me/premliga_uz/1119"
+      },
+      {
+        "short": "Arteta APL darajasini so‘nggi yillardagi eng yuqorisi…",
+        "link": "https://t.me/premliga_uz/1121"
       }
     ]
   },
