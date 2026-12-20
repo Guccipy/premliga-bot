@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
-      "short": "Brunu «Arsenal»ga penaltidan gol urdi",
-      "body": "«Manchester Yunayted» himoyachisi Garri Maguayr «Arsenal» bilan o‘yinda penalti ishlab oldi.\n\nAPL 16-tur uchrashuvining birinchi bo‘limiga qo‘shib berilgan vaqtda mankunianliklar himoyachisi Gabriel Magalyayes uni ikki qo‘li bilan ushlab qolganidan so‘ng jarima maydonida yiqildi. Bosh hakam Jarred Jillett «Arsenal» darvozasiga 11 metrlik jarima zarbasi belgiladi va VAR bu qarorni quvvatladi.\n\nBirinchi bo‘limga qo‘shib berilgan 4-daqiqada (49-daqiqa) Brunu Fernandesh penaltini aniq amalga oshirib, hisobdagi farqni qisqartirdi (1:2).",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/159/3/share/1018cc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481593-myu-poluchil-penalti-v-koncze-1-go-tajma-gabriel-priderzhal-maguajra-v.html"
-    },
-    {
       "title": "📊 «Arsenal» darvozasiga APLdagi ketma-ket 56 ta uy uchrashuvidan buyon ilk bor penalti belgilandi. Klubning rekord seriyasi barham topdi",
       "short": "«Arsenal»ning penaltisiz rekord seriyasi uzildi",
       "body": "«Arsenal»ning APLdagi uy uchrashuvlarida penaltisiz o‘tgan rekord seriyasi barham topdi.\n\n16-tur bahsining birinchi bo‘limiga qo‘shib berilgan vaqtda hakam Jarred Jillett jarima maydoni ichida Gabriel «Manchester Yunayted» himoyachisi Garri Maguayrni ushlab qolganidan keyin «kanonirlar» darvozasiga penalti belgiladi. Bo‘limga qo‘shilgan 4-daqiqada Brunu Fernandesh nuqtadan zarba berdi — 2:1.\n\nBungacha «Arsenal» darvozasiga Angliya chempionatidagi ketma-ket 55 ta uy o‘yinida penalti belgilanmagan edi. Bu klub tarixidagi rekord seriya hisoblanardi.",
@@ -1505,6 +1497,10 @@
       {
         "short": "«Chelsi» — «Aston Villa» o‘yini anonsi",
         "link": "https://t.me/premliga_uz/1148"
+      },
+      {
+        "short": "Brunu «Arsenal»ga penaltidan gol urdi",
+        "link": "https://t.me/premliga_uz/1149"
       }
     ]
   },
