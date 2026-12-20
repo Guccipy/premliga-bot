@@ -899,16 +899,7 @@
     "⚽️ APL o‘yinlar paytida to‘plar qayta-qayta damini yo‘qotgani sababli Pumaga murojaat qildi. Kompaniya sabablarni o‘rganmoqda",
     "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»"
   ],
-  "queue": [
-    {
-      "title": "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»",
-      "short": "Arteta o‘zining kun tartibi haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta o‘zining kun tartibi bilan bo‘lishdi. Mutaxassisning aytishicha, u har kuni budilniksiz soat 5:30 larda uyg‘onadi, zanjabil va limonli choy ichib, kundaligiga qaydlar tushiradi.\n\n«Miyamda nima borligini va nimani his qilayotganimni yozib boraman. Bu oldindagi kunga tayyorlanishga va nima qilish kerakligini yaxshiroq tushunishga yordam beradi. Uydan 6:30 da chiqib, soat 7:00 da bazada bo‘laman, 7:15 da esa yig‘ilish boshlanadi», — dedi Arteta.\n\nIspaniyalik murabbiy mashg‘ulot bazasini odatda 18:30 da tark etib, rafiqasi Lorena hamda uch o‘g‘li yoniga qaytadi. Uning hazillashishicha, kechqurun film ko‘rayotib uxlab qolgani tufayli oilasini biroz xafa qilsa-da, ertalab doim kuchga to‘la uyg‘onadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/084/3/share/85e502_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117480843-arteta-prosypaetsya-v-530-i-vedet-dnevnik-ya-zapisyvayu-chto-v-golove-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797765180.595795,
   "recent_originals": [
     "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
@@ -1373,6 +1364,10 @@
       {
         "short": "APL to‘plar tufayli Pumaga murojaat qildi",
         "link": "https://t.me/premliga_uz/1117"
+      },
+      {
+        "short": "Arteta o‘zining kun tartibi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1118"
       }
     ]
   },
