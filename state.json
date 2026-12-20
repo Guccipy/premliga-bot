@@ -899,16 +899,7 @@
     "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
     "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti"
   ],
-  "queue": [
-    {
-      "title": "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti",
-      "short": "Ipsvich Gari O’Nilni iste'foga chiqardi",
-      "body": "«Ipsvich» bosh murabbiy Gari O’Nil bilan amaldagi shartnomani bekor qilganini rasman ma'lum qildi.\n\nO’Nil jamoani iyun oyida qabul qilib olgan edi. Uning boshqaruvida klub APLning joriy mavsumida 16 turdan so‘ng 12 ochko to‘plab, turnir jadvalida 19-o‘rinni egallab turibdi. Jamoa qatorasiga 10 ta o‘yindan buyon g‘alaba nimaligini bilmay kelmoqda.\n\nBugun «traktorchilar» o‘z maydonida «Brayton»ga yirik 0:4 hisobida imkoniyatni boy berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/177/4/share/e3e2b1_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481774-ipsvich-uvolil-o-nila-posle-04-s-brajtonom-komanda-idet-19-j-v-apl-i-n.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797802658.847912,
   "recent_originals": [
     "«Первым ко мне в кабинет пришёл он»: Маурисио Почеттино высказался о Рэшфорде",
@@ -1341,6 +1332,10 @@
       {
         "short": "Arteta Maguayr bilan epizoddagi penaltiga e'tiroz…",
         "link": "https://t.me/premliga_uz/1171"
+      },
+      {
+        "short": "Ipsvich Gari O’Nilni iste'foga chiqardi",
+        "link": "https://t.me/premliga_uz/1172"
       }
     ]
   },
