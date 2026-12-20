@@ -303,9 +303,6 @@
       15754
     ],
     "sportsru": [
-      1117463450,
-      1117463474,
-      1117463526,
       1117463534,
       1117463550,
       1117463551,
@@ -602,7 +599,10 @@
       1117480998,
       1117481018,
       1117481044,
-      1117481107
+      1117481107,
+      1117481218,
+      1117481251,
+      1117481261
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»",
     "🗣 Roberto De Dzerbi Mixail Mudrikning ijarasi muddatidan oldin bekor qilinishini istisno etmadi",
     "⚖️ Jon Bruksning «Chelsi»ga qarshi o‘yinga tayinlanishi «Aston Villa» muxlislarini quvontirishi mumkin",
     "👀 «Chelsi» Deklan Raysga qiyoslanayotgan futbolchini kuzatmoqda",
@@ -897,14 +896,12 @@
     "🔄 Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida gaplar tarqalmoqda",
     "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
     "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
-    "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»"
+    "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
+    "✍️ «MYu» sobiq xavbeki Kleverli «Rusenborg» bosh murabbiyiga aylandi. Shartnoma — uch yilga"
   ],
   "queue": [],
-  "gemini_next": 1797772951.7967887,
+  "gemini_next": 1797778130.6192708,
   "recent_originals": [
-    "Трансферный дайджест: Холанд заинтересован в «Барселоне», «Челси» поборется за Нусу, а Лэмпард хочет Маунта",
-    "Хулиан Альварес дал зелёный свет возможному трансферу в «Челси»",
-    "Состоялась жеребьёвка полуфинала Кубка английской лиги",
     "«Манчестер Сити» – «Халл»: кадровые новости, главные интриги, прогноз на матч и онлайн трансляция",
     "«Челси» потерял Эмануэля Эмегу на несколько недель, Жоао Педро вернулся к тренировкам",
     "«Милан» расстанется с Эступиньяном зимой и рассматривает защитника «Ренна» Нагида. В шорт-листе также Удоджи и Аит-Нури",
@@ -1051,7 +1048,10 @@
     "Трента Александер-Арнольда вновь связывают с возвращением в «Ливерпуль»",
     "От трансфера за 15 млн фунтов до 7-го дивизиона: бывший талант «Ливерпуля» Джордон Айб нашёл новый клуб",
     "От дисциплинарных проблем до сравнений с Габриэлем Батистутой: история Харалампоса Костуласа",
-    "Кунья о Почеттино: «Он очень близок к игрокам, старается сократить дистанцию. Привнес хладнокровие и спокойствие, у него огромное желание изменить ситуацию»"
+    "Кунья о Почеттино: «Он очень близок к игрокам, старается сократить дистанцию. Привнес хладнокровие и спокойствие, у него огромное желание изменить ситуацию»",
+    "Экс-хавбек «МЮ» Клеверли возглавил «Русенборг». Контракт – на три года",
+    "Ираола о Нгумоа: «Ливерпуль» хочет сохранить его. Рио отлично себя проявляет»",
+    "Аморим о работе в «МЮ»: «Мое эго стало гораздо меньше. Теперь я просто хочу получать удовольствие от работы»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1408,6 +1408,10 @@
       {
         "short": "Kunya Pochettinoning ta'siri haqida gapirdi",
         "link": "https://t.me/premliga_uz/1129"
+      },
+      {
+        "short": "Kleverli «Rusenborg»ni boshqardi",
+        "link": "https://t.me/premliga_uz/1130"
       }
     ]
   },
