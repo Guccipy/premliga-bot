@@ -303,14 +303,6 @@
       15787
     ],
     "sportsru": [
-      1117464125,
-      1117464149,
-      1117464154,
-      1117464166,
-      1117464173,
-      1117464185,
-      1117464204,
-      1117464208,
       1117464210,
       1117464214,
       1117464215,
@@ -602,7 +594,15 @@
       1117481646,
       1117481658,
       1117481664,
-      1117481674
+      1117481674,
+      1117481693,
+      1117481700,
+      1117481712,
+      1117481713,
+      1117481733,
+      1117481760,
+      1117481761,
+      1117481774
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 Dushan Vlaxovich «Tottenxem»ga o‘tishga rozilik berdi — londonliklar 35 mln yevrolik taklif tayyorlamoqda",
-    "💬 Eyden Xeven Pochettino bilan suhbatdan so‘ng «Manchester Yunayted»dagi o‘rni uchun kurashishga tayyor",
-    "⚖️ Antoniga «Manchester Yunayted»da o‘ynagan davrida sobiq sevgilisiga hujum qilganlik ayblovi qo‘yildi",
-    "🗣 «Uni olib qolmoqchimiz»: Andoni Iraola Rio Ngumoaning kelajagi haqida gapirdi",
-    "⚡️ Xarvi Barns dubl qayd etdi, «Nyukasl» bir kishi kam bo‘lib qolgan «Brentford»ni tor-mor etdi",
-    "⚠️ Djermeyn Pennant «Arsenal»ni Doniell Malen transferidan ogohlantirdi",
-    "🗣 Endryus «Xall»ning Karvalyoga qiziqishi haqida: «Ehtimol, Mbappe transferi bo‘yicha ham kelishib olsa bo‘lar, u «Brentford» xo‘jayinining sevimli futbolchisi»",
-    "📊 Xolandda mavsumdagi 28 ta o‘yinda 26 ta gol bor. Hujumchi ketma-ket 5-o‘yinda gol urdi va APLdagi 14-golini «Xall»ga kiritdi",
     "🏃‍♂️ Mateus Kunya «Arsenal» bilan o‘yin oldidan mashg‘ulotlarga qaytdi",
     "🗣 «Gap individual mahoratda emas»: Marko Palestra «Chelsi»ning jamoaviy ruhi haqida gapirdi",
     "❌ Maurisio Pochettino «Manchester Yunayted» o‘yinchilari uchun an'anaviy bazmdan voz kechdi",
@@ -897,19 +889,76 @@
     "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
     "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
     "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
-    "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi"
+    "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi",
+    "🗣 Brunu «MYu»ning quyi ligaga tushib ketishi haqidagi savolga: «Biz bilan bunday bo‘lmaydi. Ishonchim komil, boshqa 20-o‘rinda bo‘lmaymiz. Men jamoaga ishonaman»",
+    "🗣 Pochettino «Arsenal» bilan 2:3 haqida: «MYu» 2-bo‘limda amaldagi chempion ustidan ustunlik qildi. O‘yin bo‘yicha biroz yaxshiroq edik, ammo yo‘l qo‘ymaslik kerak bo‘lgan xatolar qurboni bo‘ldik»",
+    "🗣 Arteta «MYu» bilan 3:2 dan so‘ng: «1-bo‘limda «Arsenal» ajoyib o‘ynadi, ustunligimiz kattaroq bo‘lishi kerak edi. Darvozamizga belgilangan penalti — aqlbovar qilmas holat»",
+    "🗣 Kin «Arsenal» bilan 2:3 dan so‘ng: «Agar «MYu» biror narsada kuchli bo‘lsa, bu — mag‘lub bo‘lish yo‘llarini topishdir. Shu tarzda davom etish fikri — yo‘q, barchasi boshqacha bo‘lishi kerak»",
+    "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
+    "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
+    "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
+    "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti"
   ],
-  "queue": [],
-  "gemini_next": 1797797945.4446397,
+  "queue": [
+    {
+      "title": "🗣 Pochettino «Arsenal» bilan 2:3 haqida: «MYu» 2-bo‘limda amaldagi chempion ustidan ustunlik qildi. O‘yin bo‘yicha biroz yaxshiroq edik, ammo yo‘l qo‘ymaslik kerak bo‘lgan xatolar qurboni bo‘ldik»",
+      "short": "Pochettino Arsenal bilan 2:3 haqida gapirdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino «Arsenal»ga qarshi o‘yindagi mag‘lubiyatga (2:3) qaramay, jamoasining harakatlaridan mamnun bo‘lganini aytdi.\n\n«O‘yin borasida chindan ham yaxshi to‘p surdik. Ikkinchi bo‘limda amaldagi chempion «Arsenal» ustidan to‘liq ustunlik qildik. Ko‘plab ijobiy jihatlar bor edi, ammo yutqazdik. Yo‘l qo‘ymaslik kerak bo‘lgan xatolarga yo‘l qo‘ydik va bu qimmatga tushdi. Fikrimcha, o‘yin bo‘yicha «Arsenal»dan biroz yaxshiroq edik».\n\nShuningdek, murabbiy jamoada o‘ziga ishonch ko‘ringanini va shu ruhda davom etish kerakligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/170/0/share/23a7f7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481700-pochettino-o-23-s-arsenalom-myu-vo-vtorom-tajme-dominiroval-nad-chempi.html"
+    },
+    {
+      "title": "🗣 Arteta «MYu» bilan 3:2 dan so‘ng: «1-bo‘limda «Arsenal» ajoyib o‘ynadi, ustunligimiz kattaroq bo‘lishi kerak edi. Darvozamizga belgilangan penalti — aqlbovar qilmas holat»",
+      "short": "Arteta MYu ustidan qozonilgan g‘alaba haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL doirasida «Manchester Yunayted» ustidan qozonilgan g‘alaba (3:2) haqida fikr bildirdi.\n\n«Butunlay ikki xil bo‘lim guvohi bo‘ldik. Birinchisida ajoyib o‘ynadik va ustunligimiz ancha sezilarli bo‘lishi lozim edi. Ammo bir qator qulay vaziyatlarni ko‘kka sovurdik, darvozamizga belgilangan penalti esa — aqlbovar qilmas holat», — dedi mutaxassis.\n\nArtetaning so‘zlariga ko‘ra, ikkinchi bo‘limda jamoa yuqori pressingdan chiqa olmagan, himoya uchligiga qarshi kechikkan va noxos to‘p yo‘qotishlarga yo‘l qo‘ygan. U hali ishlash kerak bo‘lgan jihatlar ko‘pligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/171/2/share/3df727_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481712-arteta-posle-32-s-myu-v-pervom-tajme-arsenal-byl-velikolepen-nashe-lid.html"
+    },
+    {
+      "title": "🗣 Kin «Arsenal» bilan 2:3 dan so‘ng: «Agar «MYu» biror narsada kuchli bo‘lsa, bu — mag‘lub bo‘lish yo‘llarini topishdir. Shu tarzda davom etish fikri — yo‘q, barchasi boshqacha bo‘lishi kerak»",
+      "short": "Roy Kin MYuning mag‘lubiyatini tanqid qildi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Roy Kin mankunianliklarning ko‘p gol o‘tkazib yuborayotganini keskin tanqid qildi. Jamoa «Arsenal»ga yutqazib (2:3), oxirgi o‘ringa tushdi va bu mavsum barcha musobaqalarda 49 ta gol o‘tkazib, top-5 ligalarda antirekord qayd etmoqda.\n\n«Xuddi shu ruhda davom etish kerak degan gaplarga shubha bilan qarayman — yo‘q, nimadir boshqacha qilinishi kerak, siz turnir jadvalining eng tubidasiz! Birinchi gol ularga tuhfa qilindi, ikkinchisi raqib xatosidan kiritildi».\n\n«Bu jamoa biror narsada kuchli bo‘lsa, u ham bo‘lsa hamma narsa joyida bo‘lgan paytda ham mag‘lub bo‘lish yo‘lini topishdir», — dedi Kin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/171/3/share/04c7e0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481713-kin-posle-23-s-arsenalom-esli-myu-v-chem-to-i-xorosh-tak-eto-v-naxozhd.html"
+    },
+    {
+      "title": "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
+      "short": "MYu bu mavsum safarda umuman yutmagan yagona klub",
+      "body": "«Manchester Yunayted» Angliya chempionatining joriy mavsumida safarda biror marta ham g‘alaba qozonmagan yagona klub bo‘lib turibdi.\n\nMankunianliklar mehmondagi 8 ta uchrashuvda 5 bor mag‘lubiyatga uchrab, 3 marta durang o‘ynadi. So‘nggi turda Maurisio Pochettino shogirdlari mehmonda «Arsenal»ga imkoniyatni boy berdi (2:3).\n\nAPLning 16 turidan so‘ng «MYu» hisobida 11 ochko bor va jamoa turnir jadvalini yakunlab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/173/3/share/b0e785_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481733-myu-edinstvennyj-klub-apl-bez-vyezdnyx-pobed-za-16-turov.html"
+    },
+    {
+      "title": "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
+      "short": "Arteta Maguayr bilan epizoddagi penaltiga e'tiroz bildirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Manchester Yunayted» bilan bahsda (3:2) Harri Maguayrning yiqilishi uchun penalti belgilanganini APL saviyasiga mos emas deb hisoblaydi. O‘yinda Gabriel jarima maydonida Maguayrni ushlab qolgandi.\n\n«Men futbolchilarga yettita videorolik ko‘rsatib, unga tegmaslikni tayinlagandim, chunki shunday bo‘lishini yuragim sezgan edi. Ushbu vaziyatni o‘n marta qayta ko‘rib chiqdim: agar bu penalti bo‘lsa, Premyer-liganing har bir bahsida ikkitadan shunaqa nuqtaga ishora qilish mumkin. Bu ligada bu aslo penalti emas», — dedi Arteta.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/176/0/share/b5ce60_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481760-arteta-ob-11-metrovom-na-maguajre-pokazal-igrokam-sem-rolikov-i-skazal.html"
+    },
+    {
+      "title": "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
+      "short": "Richards «Arsenal»ning «MYu»ga munosabatini tanqid qildi",
+      "body": "«Manchester Siti»ning sobiq himoyachisi Mayka Richards «Arsenal»ning «Manchester Yunayted» ustidan qozongan g‘alabasidan (3:2) so‘ng o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Menimcha, ular birinchi bo‘limda juda yaxshi to‘p surib, haqli ravishda 2:0 hisobida oldinga chiqib olishdi. Ammo urilgan gollardan so‘ng biroz bo‘shashish mumkin deb o‘ylab, «Manchester Yunayted»ga hurmatsizlik qilishgandek tuyuldi».\n\n«Ular sekinroq harakat qila boshladi va xatolarga yo‘l qo‘ydi. Agar tezlikni pasaytirmoqchi bo‘lsangiz, hech bo‘lmaganda to‘pni nazorat qilishingiz kerak. Ikkinchi bo‘limda esa uni juda oson boy berishdi. «Arsenal» — chempion. Jamoa yanada dadilroq o‘ynashini xohlayman», — dedi Richards.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/176/1/share/6f1d17_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481761-majka-richards-arsenal-proyavil-neuvazhenie-k-myu-reshiv-chto-pri-sche.html"
+    },
+    {
+      "title": "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti",
+      "short": "Ipsvich Gari O’Nilni iste'foga chiqardi",
+      "body": "«Ipsvich» bosh murabbiy Gari O’Nil bilan amaldagi shartnomani bekor qilganini rasman ma'lum qildi.\n\nO’Nil jamoani iyun oyida qabul qilib olgan edi. Uning boshqaruvida klub APLning joriy mavsumida 16 turdan so‘ng 12 ochko to‘plab, turnir jadvalida 19-o‘rinni egallab turibdi. Jamoa qatorasiga 10 ta o‘yindan buyon g‘alaba nimaligini bilmay kelmoqda.\n\nBugun «traktorchilar» o‘z maydonida «Brayton»ga yirik 0:4 hisobida imkoniyatni boy berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/177/4/share/e3e2b1_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481774-ipsvich-uvolil-o-nila-posle-04-s-brajtonom-komanda-idet-19-j-v-apl-i-n.html"
+    }
+  ],
+  "gemini_next": 1797802658.847912,
   "recent_originals": [
-    "Федерико Кьеза рассматривает возвращение в Италию из-за нехватки игрового времени в «Ливерпуле»",
-    "ПСЖ призвали рассмотреть трансфер Райана Шерки из «Манчестер Сити»",
-    "Футбольный регулятор вмешался в ситуацию вокруг «Манчестер Юнайтед» на фоне протестов болельщиков",
-    "Микель Артета сообщил о скором возвращении Букайо Сака к тренировкам",
-    "Артета считает, что «МЮ» не вылетит из АПЛ: «Они заслуживают гораздо большего, чем имеют сейчас. Им откровенно не везло. Уважаю клуб и Почеттино, которого хорошо знаю»",
-    "«Арсенал» начал переговоры о продлении соглашения с Мартином Эдегором",
-    "Андони Ираола объяснил, почему высокий прессинг «Тоттенхэма» может помочь «Ливерпулю»",
-    "Хаби Алонсо: «У нас достаточно игроков, чтобы бороться в Премьер-лиге и Кубке Англии»",
     "«Первым ко мне в кабинет пришёл он»: Маурисио Почеттино высказался о Рэшфорде",
     "«Барселона», «Реал», ПСЖ или «Арсенал»: где продолжит карьеру Эрлинг Холанд?",
     "Впервые в истории «МЮ» в тренерский штаб вошла женщина. Сильвия Туя будет отвечать за физподготовку при Почеттино",
@@ -1051,7 +1100,15 @@
     "«МЮ» выиграл 1 из 9 последних матчей во всех турнирах",
     "«Арсенал» лидирует в АПЛ после 16 туров. «Ман Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8, «МЮ» – последний",
     "Почеттино – первый тренер «МЮ», проигравший 5 из 6 матчей чемпионата. У Маурисио 1 победа за 8 игр в клубе",
-    "«МЮ» встретит Рождество на последнем месте в АПЛ впервые с 1936-го"
+    "«МЮ» встретит Рождество на последнем месте в АПЛ впервые с 1936-го",
+    "Бруну на вопрос о вылете «МЮ»: «С нами этого не произойдет. Уверен, мы больше не будем на 20-м месте. Я верю в команду»",
+    "Почеттино о 2:3 с «Арсеналом»: «МЮ» во 2-м тайме доминировал над чемпионом. По игре мы были чуть лучше, но поплатились за ошибки, которых не должны было допускать»",
+    "Артета после 3:2 с «МЮ»: «В 1-м тайме «Арсенал» был великолепен, наше лидерство должно было быть весомее. Пенальти в наши ворота – что-то невероятное»",
+    "Кин после 2:3 с «Арсеналом»: «Если «МЮ» в чем-то и хорош, так это в нахождении способов проигрывать. Идея продолжать в том же духе – нет, все должно быть по-другому»",
+    "«МЮ» – единственный клуб АПЛ без выездных побед за 16 туров",
+    "Артета об 11-метровом на Магуайре: «Показал игрокам семь роликов и сказал его не трогать – было предчувствие. Если это пенальти, то в АПЛ можно ставить по два таких в каждом матче»",
+    "Майка Ричардс: «Арсенал» проявил неуважение к «МЮ», решив, что при счете 2:0 можно сбавить обороты. Во 2-м тайме они легко теряли мяч. Хочется, чтобы команда играла увереннее»",
+    "«Ипсвич» уволил О’Нила после 0:4 с «Брайтоном». Команда идет 19-й в АПЛ и не побеждает 10 матчей подряд"
   ],
   "daily": {
     "2026-12-20": [
@@ -1308,6 +1365,10 @@
       {
         "short": "MYu 1936-yildan beri eng yomon o'rinda",
         "link": "https://t.me/premliga_uz/1165"
+      },
+      {
+        "short": "Brunu MYuning quyi ligaga tushishiga ishonmaydi",
+        "link": "https://t.me/premliga_uz/1166"
       }
     ]
   },
