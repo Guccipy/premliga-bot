@@ -303,8 +303,6 @@
       15742
     ],
     "sportsru": [
-      1117463211,
-      1117463240,
       1117463250,
       1117463254,
       1117463257,
@@ -602,7 +600,9 @@
       1117479924,
       1117479948,
       1117480459,
-      1117480776
+      1117480776,
+      1117480800,
+      1117480843
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
-    "😡 Frank «Kristal Pelas»ning taqvimidan g‘azabda: «Biz 45 kunda 14 ta o‘yin o‘tkazamiz, «Liverpul» va «Siti» esa 47 kunda. Biz kabi kichik klublarda dam olishga ikki kun kamroq vaqt bor, bu haqiqiy fojia»",
     "📸 Yalang‘och gavdali Anri Men’s Health muqovasida paydo bo‘ldi: «Yaxshiroq bo‘lishni istasang — eng zo‘rlar yonida bo‘lishing kerak. Sog‘lom raqobat hal qiluvchi rol o‘ynaydi»",
     "📊 So‘nggi yillarda top-ligalarda eng ko‘p jarohat «Tottenxem» stadionida qayd etildi, «Arsenal», «Monako», «Napoli» arenalari — o‘ntalikda. Eng shikast yetkazuvchi chempionat — A Seriya",
     "👵 Yangning buvisi nevarasidan Fergyuson uni xafa qilmayaptimi deb doim so‘rardi. Ayol bu savolni har daqiqada bera boshlagach, oila unda dementsiya borligini tushundi",
@@ -897,13 +895,22 @@
     "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
     "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
     "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi",
-    "🗣 Erik Kantona: «Siyosatchilar va diktatorlar hokimiyatga kelish uchun futboldan foydalanishgan, u jamiyat hayotida muhim. Bu xalq uchun haqiqiy san'at»"
+    "🗣 Erik Kantona: «Siyosatchilar va diktatorlar hokimiyatga kelish uchun futboldan foydalanishgan, u jamiyat hayotida muhim. Bu xalq uchun haqiqiy san'at»",
+    "⚽️ APL o‘yinlar paytida to‘plar qayta-qayta damini yo‘qotgani sababli Pumaga murojaat qildi. Kompaniya sabablarni o‘rganmoqda",
+    "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»"
   ],
-  "queue": [],
-  "gemini_next": 1797760266.9236312,
+  "queue": [
+    {
+      "title": "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»",
+      "short": "Arteta o‘zining kun tartibi haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta o‘zining kun tartibi bilan bo‘lishdi. Mutaxassisning aytishicha, u har kuni budilniksiz soat 5:30 larda uyg‘onadi, zanjabil va limonli choy ichib, kundaligiga qaydlar tushiradi.\n\n«Miyamda nima borligini va nimani his qilayotganimni yozib boraman. Bu oldindagi kunga tayyorlanishga va nima qilish kerakligini yaxshiroq tushunishga yordam beradi. Uydan 6:30 da chiqib, soat 7:00 da bazada bo‘laman, 7:15 da esa yig‘ilish boshlanadi», — dedi Arteta.\n\nIspaniyalik murabbiy mashg‘ulot bazasini odatda 18:30 da tark etib, rafiqasi Lorena hamda uch o‘g‘li yoniga qaytadi. Uning hazillashishicha, kechqurun film ko‘rayotib uxlab qolgani tufayli oilasini biroz xafa qilsa-da, ertalab doim kuchga to‘la uyg‘onadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/084/3/share/85e502_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117480843-arteta-prosypaetsya-v-530-i-vedet-dnevnik-ya-zapisyvayu-chto-v-golove-.html"
+    }
+  ],
+  "gemini_next": 1797765180.595795,
   "recent_originals": [
-    "Пола Инса обвинили в нападении на полицейского и сопротивлении при задержании",
-    "«Халл Сити» лишился своего главного бомбардира до конца января",
     "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
     "«Баварии» интересен Хавертц, переход может зависеть от ситуации с Мусиалой и Карлом. Трансфер на позицию форварда летом маловероятен (Флориан Плеттенберг)",
     "Скоулз об «МЮ»: «Рэшфорду, Магуайру и Шоу стоило уйти еще 2-3 года назад. Бруну порой раздражает, но не представляю, как забивать без него»",
@@ -1051,7 +1058,9 @@
     "9 месяцев без футбола: Хулиан Араухо готов покинуть «Борнмут»",
     "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил",
     "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»",
-    "Эрик Кантона: «Политики и диктаторы использовали футбол, чтобы прийти к власти, он важен в жизни общества. Это настоящее искусство для народа»"
+    "Эрик Кантона: «Политики и диктаторы использовали футбол, чтобы прийти к власти, он важен в жизни общества. Это настоящее искусство для народа»",
+    "АПЛ обратилась к Puma из-за неоднократных случаев сдувания мячей во время матчей. Компания выясняет причины",
+    "Артета просыпается в 5:30 и ведет дневник: «Я записываю, что в голове, что я чувствую – это помогает настроиться на день. В 7 утра я уже на базе, а вечером часто засыпаю на фильмах»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1360,6 +1369,10 @@
       {
         "short": "Kantona futbol va san'at haqida",
         "link": "https://t.me/premliga_uz/1116"
+      },
+      {
+        "short": "APL to‘plar tufayli Pumaga murojaat qildi",
+        "link": "https://t.me/premliga_uz/1117"
       }
     ]
   },
