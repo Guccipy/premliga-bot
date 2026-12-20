@@ -1,18 +1,6 @@
 {
   "seen": {
     "britball": [
-      15440,
-      15441,
-      15443,
-      15444,
-      15445,
-      15425,
-      15432,
-      15446,
-      15447,
-      15448,
-      15449,
-      15430,
       15435,
       15439,
       15427,
@@ -300,10 +288,21 @@
       15739,
       15740,
       15741,
-      15742
+      15742,
+      15743,
+      15744,
+      15745,
+      15746,
+      15747,
+      15749,
+      15748,
+      15750,
+      15751,
+      15752,
+      15753,
+      15754
     ],
     "sportsru": [
-      1117463326,
       1117463450,
       1117463474,
       1117463526,
@@ -602,7 +601,8 @@
       1117480931,
       1117480998,
       1117481018,
-      1117481044
+      1117481044,
+      1117481107
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Tyerri Anri «Arsenal»ni Bukayo Sakaning qaytishiga shoshilmaslikka chaqirdi",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Man Siti» «Xall»ni qabul qiladi, «Liverpul» «Tottenxem»ga qarshi, «Arsenal» yakshanba kuni «MYu» bilan o‘ynaydi",
-    "🌟 «Aston Villa»ning sobiq yarimhimoyachisi Karles Xil MLS tarixiga kirishi mumkin",
-    "🎯 Maurisio Pochettino «Manchester Yunayted»da Entoni Robinson bilan qayta birlashishi mumkin",
-    "⭐️ Shey Leysi «Manchester Yunayted»ning birinchi jamoasida imkoniyatlar olishda davom etadi",
-    "🗣 Mareska moliyaviy qoidabuzarliklar ishi fonidagi transferlar haqida: «Yanvarda keladiganlar «Siti»da o‘ynashdan xursand bo‘lishadi»",
-    "🗣 «Safonov — dunyoning eng yaxshi darvozabonlaridan biri, u Martines, Donnarumma va Simondan yaxshiroq. U ko‘proq ishonch bag‘ishlaydi va jamoa natijalariga ko‘proq ta'sir qiladi». Sobiq velopoygachi Pino Matvey haqida",
     "🗣 Amorim «MYu»dan iste'foga chiqarilganidan so‘ng «Milan»dagi ishi haqida: «Baxtliman. Faoliyatimdagi qiyin davrdan keyin buyuk klubning bir qismi ekanimni his qilish — o‘zgacha tuyg‘u»",
     "🗣 Roberto De Dzerbi Mixail Mudrikning ijarasi muddatidan oldin bekor qilinishini istisno etmadi",
     "⚖️ Jon Bruksning «Chelsi»ga qarshi o‘yinga tayinlanishi «Aston Villa» muxlislarini quvontirishi mumkin",
@@ -897,18 +890,67 @@
     "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»",
     "🗣 Pochettino «Arsenal» bilan o‘yin oldidan: «Asosiysi — «MYu» g‘alaba qozonishi mumkinligiga ishonish. Agar o‘yin boshlanmasidanoq taslim bo‘lsak, bormagan ma'qul»",
     "🗣 Arteta APL haqida: «Raqobat, taktika, murabbiylar, o‘yinchilar va jamoalar darajasi bo‘yicha so‘nggi 21-22 yildagi eng yuqori saviya»",
-    "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»"
+    "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»",
+    "❌ «Al-Nasr» Muhammad Simakanni «Manchester Yunayted»ga taklif qilingan shartlar asosida qo‘yib yuborishga tayyor emas",
+    "👀 «Everton» va «Brayton» Erling Xolandga qiyoslanayotgan hujumchi uchun kurashga kirishdi",
+    "❌ «Manchester Yunayted» himoyachining navbatdagi jarohatidan so‘ng Raul Asensioning transferi fikridan voz kechdi",
+    "🔄 Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida gaplar tarqalmoqda",
+    "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
+    "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
+    "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»"
   ],
-  "queue": [],
-  "gemini_next": 1797770199.935215,
+  "queue": [
+    {
+      "title": "👀 «Everton» va «Brayton» Erling Xolandga qiyoslanayotgan hujumchi uchun kurashga kirishdi",
+      "short": "«Everton» va «Brayton» Xolandga o‘xshash forvard uchun kurashda",
+      "body": "«Everton» va «Brayton» Norvegiyaning «Olesunn» klubi forvardi, 18 yoshli Markus Ridga qiziqish bildirmoqda. Yosh iqtidor allaqachon Erling Xolandga qiyoslanmoqda. Fussball News ma'lumotlariga ko‘ra, u yanvardayoq klubini o‘zgartirishi mumkin. Unga Dortmundning «Borussiya»si, «Benfika» va «Budyo-Glimt» ham jiddiy qiziqmoqda.\n\nBo‘yi 193 sm bo‘lgan hujumchi 2026 yilgi mavsumda Norvegiya chempionatida 17 bahsda 11 ta gol urdi (birortasi penaltidan emas) va ularning 7 tasini so‘nggi 7 ta o‘yinda kiritdi. «Olesunn» quyi ligaga tushib ketgani sababli futbolchisini taxminan 10 mln yevroga sotishga tayyor.",
+      "image": "https://britball.net/_nw/157/52961124.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehverton_i_brajton_vstupili_v_borbu_za_napadajushhego_kotorogo_sravnivajut_s_ehrlingom_kholandom/2026-12-20-15750"
+    },
+    {
+      "title": "❌ «Manchester Yunayted» himoyachining navbatdagi jarohatidan so‘ng Raul Asensioning transferi fikridan voz kechdi",
+      "short": "«MYu» Raul Asensio transferidan voz kechdi",
+      "body": "«Manchester Yunayted» Madridning «Real» klubi markaziy himoyachisi Raul Asensioning yanvardagi transferi fikridan butunlay voz kechdi. Bu haqda jurnalist Ben Fernandes Santos xabar berdi.\n\nVositachilar 23 yoshli himoyachining «Old Trafford»ga o‘tishini tashkillashtirishga harakat qilgan, mankunianliklar ham uning holatini kuzatib kelayotgan edi. Biroq 17 dekabr kuni Asensioning o‘ng oyog‘i katta boldir suyagi operatsiya qilingani sababli klub bu rejani bekor qildi. U joriy mavsumda birorta ham o‘yinda maydonga tushmagan va fevraldan oldin safga qaytishi kutilmayapti.",
+      "image": "https://britball.net/_nw/157/15939307.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_otkazalsja_ot_idei_priobretenija_raulja_asensio_posle_ocherednoj_travmy_zashhitnika/2026-12-20-15751"
+    },
+    {
+      "title": "🔄 Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida gaplar tarqalmoqda",
+      "short": "Trent yana «Liverpul» bilan bog‘lanmoqda",
+      "body": "Madridning «Real» klubi himoyachisi Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida ingliz matbuotida xabarlar paydo bo‘ldi. The Touchline nashriga ko‘ra, mersisaydliklar 28 yoshli himoyachining «Enfild»ga qaytish imkoniyatini bilish maqsadida uning vakillari bilan bog‘langan.\n\nBiroq bu xabar mustaqil manbalar tomonidan tasdiqlanmadi. Jurnalist Fabritsio Romano Trentning qishki transfer oynasida «Liverpul»ga qaytishi bo‘yicha hech qanday faol muzokaralar bo‘lmayotganini bildirdi. Joze Mourinyo mavsum o‘rtasida himoyachi bilan xayrlashmoqchi emas va unga ishonch bildirmoqda.",
+      "image": "https://britball.net/_nw/157/19406958.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/trenta_aleksander_arnolda_vnov_svjazyvajut_s_vozvrashheniem_v_liverpul/2026-12-20-15752"
+    },
+    {
+      "title": "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
+      "short": "Jordon Ayb 7-divizion klubiga o‘tdi",
+      "body": "«Liverpul» va «Bornmut»ning sobiq futbolchisi Jordon Ayb Angliyaning 7-divizionida qatnashuvchi «Chatem Taun» bilan shartnoma imzoladi. 31 yoshli vinger kelishuvdan avval yangi jamoasida to‘rt hafta davomida mashg‘ulot o‘tkazib, o‘rinbosarlar tarkibidagi bahsda o‘zini ko‘rsatdi.\n\nAyb «Liverpul» safida 58 ta o‘yinda 4 ta gol urgan, 2016 yilda esa «Bornmut» uning transferi uchun klub rekordi sanalgan 15 mln funt to‘lagandi. Biroq u o‘z salohiyatini to‘liq ocha olmadi va «Derbi», «Adanaspor», Bolgariyaning «Lokomotiv» jamoalarida o‘ynab, endi quyi ligaga yo‘l oldi.",
+      "image": "https://britball.net/_nw/157/91458659.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ot_transfera_za_15_mln_funtov_do_7_go_diviziona_byvshij_talant_liverpulja_dzhordon_ajb_nashjol_novyj_klub/2026-12-20-15753"
+    },
+    {
+      "title": "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
+      "short": "Xaralampos Kostulasning qissasi",
+      "body": "«Brayton»ning 19 yoshli hujumchisi Xaralampos Kostulas ingliz futbolidagi qiyin moslashuv davri haqida gapirib berdi. 2025 yilda «Olimpiakos»dan 30 mln funtga sotib olingan grek forvardi avvaliga Fabian Xyurselerning talablariga moslasha olmadi va kechikishlar tufayli bir muddat tarkibdan chetlatildi.\n\nKeyinchalik uning jamoaga ko‘nikishida Jeyms Milner muhim rol o‘ynadi: tajribali yarimhimoyachi uni doim qo‘llab-quvvatlab, hatto yoga bilan shug‘ullanishga o‘rgatdi. «Olimpiakos»da afsonaviy argentinalikka o‘xshatilib «Babistuta» laqabini olgan Kostulas joriy mavsumda barcha turnirlarda 7 ta gol urdi.",
+      "image": "https://britball.net/_nw/157/54160711.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ot_disciplinarnykh_problem_do_sravnenij_s_gabriehlem_batistutoj_istorija_kharalamposa_kostulasa/2026-12-20-15754"
+    },
+    {
+      "title": "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
+      "short": "Kunya Pochettinoning ta'siri haqida gapirdi",
+      "body": "«Manchester Yunayted» forvardi Mateus Kunya yangi bosh murabbiy Maurisio Pochettino jamoaga qanday o‘zgarishlar kiritgani haqida fikr bildirdi. Hujumchining ta'kidlashicha, murabbiy futbolchilar va shtab o‘rtasidagi masofani qisqartirishga intilmoqda hamda vaziyatni o‘nglash uchun ulkan xohishga ega.\n\nShuningdek, Kunya murabbiy jamoaga sovuqqonlik va xotirjamlik bag‘ishlaganini qayd etdi. Mankunianliklar Pochettino qo‘l ostida chempionatda faqat bitta g‘alabaga erishib, jadvalda 19-o‘rinda bormoqda. Bugun jamoa 16-turda «Arsenal»ga qarshi maydonga tushadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/110/7/share/b27f03_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481107-kunya-o-pochettino-on-ochen-blizok-k-igrokam-staraetsya-sokratit-dista.html"
+    }
+  ],
+  "gemini_next": 1797772951.7967887,
   "recent_originals": [
-    "«Манчестер Юнайтед» намерен начать переговоры с «Челси» по Палмеру и Гюсто",
-    "Дьокереш получил «Золотой мяч» как футболист года в Швеции – за вклад в игру сборной и «Арсенала»",
-    "Канчельскис о Глейзерах: «До чего довели «МЮ»... Идиоты просто, больные люди, гнать их в шею! Просто негодяи эти американцы»",
-    "Тренер женского «МЮ» Олид о походе на матч мужской команды в 2014-м: «Я видела игроков вблизи и вела себя как самая ярая фанатка. А теперь посмотрите, где я»",
-    "Кунья о матче с «Арсеналом»: «МЮ» уверен, что может обыграть их, это нам вполне по силам. Возможно, именно эта игра станет поворотным моментом сезона»",
-    "«Монако», «Фрайбург», «Аталанта», «Брайтон» вышли в 1/8 финала Лиги конференций, «Црвена Звезда», «Аякс» и «Хетафе» сыграют в стыках. «Кайрат» вылетел",
-    "«Ман Сити» сыграет с «Эвертоном» в полуфинале Кубка лиги, «Ливерпуль» – с «Кристал Пэлас»",
     "Трансферный дайджест: Холанд заинтересован в «Барселоне», «Челси» поборется за Нусу, а Лэмпард хочет Маунта",
     "Хулиан Альварес дал зелёный свет возможному трансферу в «Челси»",
     "Состоялась жеребьёвка полуфинала Кубка английской лиги",
@@ -1051,7 +1093,14 @@
     "Арбелоа об удалении Робинсона в матче с «Лидсом»: «Не могу говорить – знаю, к чему это приведет. Я усвоил урок: нужно сказать, что у нас лучшие судьи в мире, я всем очень доволен»",
     "Кунья об «МЮ»: «Вылет не может не беспокоить нас, но это служит мощным стимулом. В начале сезона мы вознесли себя на пьедестал, нам не хватало скромности»",
     "Артета об АПЛ: «Самый высокий уровень за последние 21-22 года – по конкуренции, тактике, уровне тренеров, игроков и команд»",
-    "Харт о Доннарумме: «Он по-прежнему лучший вратарь «Ман Сити» и один из лучших в мире. Думаю, у него просто случилось секундное помутнение»"
+    "Харт о Доннарумме: «Он по-прежнему лучший вратарь «Ман Сити» и один из лучших в мире. Думаю, у него просто случилось секундное помутнение»",
+    "«Аль-Наср» не готов отпускать Мохамеда Симакана в «Манчестер Юнайтед» на предложенных условиях",
+    "«Эвертон» и «Брайтон» вступили в борьбу за нападающего, которого сравнивают с Эрлингом Холандом",
+    "«Манчестер Юнайтед» отказался от идеи приобретения Рауля Асенсио после очередной травмы защитника",
+    "Трента Александер-Арнольда вновь связывают с возвращением в «Ливерпуль»",
+    "От трансфера за 15 млн фунтов до 7-го дивизиона: бывший талант «Ливерпуля» Джордон Айб нашёл новый клуб",
+    "От дисциплинарных проблем до сравнений с Габриэлем Батистутой: история Харалампоса Костуласа",
+    "Кунья о Почеттино: «Он очень близок к игрокам, старается сократить дистанцию. Привнес хладнокровие и спокойствие, у него огромное желание изменить ситуацию»"
   ],
   "daily": {
     "2026-12-19": [
@@ -1380,6 +1429,10 @@
       {
         "short": "Jo Xart Donnarummani qo‘llab-quvvatladi",
         "link": "https://t.me/premliga_uz/1122"
+      },
+      {
+        "short": "«Al-Nasr» Simakanni «MYu»ga qo‘yib yubormoqchi emas",
+        "link": "https://t.me/premliga_uz/1123"
       }
     ]
   },
