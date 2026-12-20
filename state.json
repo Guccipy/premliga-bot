@@ -899,16 +899,7 @@
     "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
     "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
-      "short": "Kunya Pochettinoning ta'siri haqida gapirdi",
-      "body": "«Manchester Yunayted» forvardi Mateus Kunya yangi bosh murabbiy Maurisio Pochettino jamoaga qanday o‘zgarishlar kiritgani haqida fikr bildirdi. Hujumchining ta'kidlashicha, murabbiy futbolchilar va shtab o‘rtasidagi masofani qisqartirishga intilmoqda hamda vaziyatni o‘nglash uchun ulkan xohishga ega.\n\nShuningdek, Kunya murabbiy jamoaga sovuqqonlik va xotirjamlik bag‘ishlaganini qayd etdi. Mankunianliklar Pochettino qo‘l ostida chempionatda faqat bitta g‘alabaga erishib, jadvalda 19-o‘rinda bormoqda. Bugun jamoa 16-turda «Arsenal»ga qarshi maydonga tushadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/110/7/share/b27f03_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481107-kunya-o-pochettino-on-ochen-blizok-k-igrokam-staraetsya-sokratit-dista.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797772951.7967887,
   "recent_originals": [
     "Трансферный дайджест: Холанд заинтересован в «Барселоне», «Челси» поборется за Нусу, а Лэмпард хочет Маунта",
@@ -1413,6 +1404,10 @@
       {
         "short": "Xaralampos Kostulasning qissasi",
         "link": "https://t.me/premliga_uz/1128"
+      },
+      {
+        "short": "Kunya Pochettinoning ta'siri haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1129"
       }
     ]
   },
