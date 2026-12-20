@@ -1,16 +1,6 @@
 {
   "seen": {
     "britball": [
-      15451,
-      15452,
-      15455,
-      15456,
-      15431,
-      15434,
-      15454,
-      15442,
-      15457,
-      15458,
       15459,
       15460,
       15461,
@@ -300,10 +290,19 @@
       15759,
       15760,
       15761,
-      15762
+      15762,
+      15755,
+      15756,
+      15757,
+      15763,
+      15764,
+      15765,
+      15766,
+      15767,
+      15768,
+      15772
     ],
     "sportsru": [
-      1117463534,
       1117463550,
       1117463551,
       1117463567,
@@ -602,7 +601,8 @@
       1117481107,
       1117481218,
       1117481251,
-      1117481261
+      1117481261,
+      1117481346
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Roberto De Dzerbi Mixail Mudrikning ijarasi muddatidan oldin bekor qilinishini istisno etmadi",
-    "⚖️ Jon Bruksning «Chelsi»ga qarshi o‘yinga tayinlanishi «Aston Villa» muxlislarini quvontirishi mumkin",
-    "👀 «Chelsi» Deklan Raysga qiyoslanayotgan futbolchini kuzatmoqda",
-    "🎯 «Fenerbaxche» «Arsenal» futbolchisini ijaraga olish harakatlarini faollashtirdi",
-    "❌ «Bayer» «Everton»ning Kristian Kofane bo‘yicha 60 mln yevrolik taklifini rad etdi",
-    "💰 «Manchester Yunayted» Doniell Malenning transfer narxini bilib oldi",
     "💰 «MYu» 16 yoshli Gabriel uchun «Real»dan 1 mln funtdan ortiq oladi, vaholanki madridliklar faqat 300 ming to‘lashi shart edi. Mankunianliklarda qayta sotuvdan foiz ham bo‘ladi",
     "🗣 Fabritsio Romano «Manchester Yunayted»ning Niko Shlotterbek transferi bo‘yicha imkoniyatlarini baholadi",
     "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
@@ -897,19 +891,58 @@
     "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
     "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
     "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
-    "✍️ «MYu» sobiq xavbeki Kleverli «Rusenborg» bosh murabbiyiga aylandi. Shartnoma — uch yilga"
+    "✍️ «MYu» sobiq xavbeki Kleverli «Rusenborg» bosh murabbiyiga aylandi. Shartnoma — uch yilga",
+    "🔴 «Arsenal» muxlislari Xolandni Edegorni tabriklaganidan so‘ng klubga o‘tishga chaqirishdi",
+    "🐺 «Roma» «Manchester Siti» himoyachisi Rayan Ait-Nuri uchun kurashga qo‘shildi",
+    "👁 «Barselona» PSJ transferdan voz kechgani fonida Krupidan ko‘z uzmayapti",
+    "😡 «Manchester Yunayted» muxlislari tirjaygani uchun futbolchilarni tanqid qilishdi",
+    "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
+    "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda"
   ],
-  "queue": [],
-  "gemini_next": 1797779080.0461655,
+  "queue": [
+    {
+      "title": "🐺 «Roma» «Manchester Siti» himoyachisi Rayan Ait-Nuri uchun kurashga qo‘shildi",
+      "short": "Roma Ait-Nuri uchun kurashga qo'shildi",
+      "body": "«Roma» «Manchester Siti»ning 25 yoshli chap qanot himoyachisi Rayan Ait-Nurini o‘z safiga qo‘shib olmoqchi. Jazoir termasi futbolchisiga «Yuventus» ham da'vogarlik qilmoqda, «MYu» esa bu variantdan voz kechgan.\n\n«Man Siti» bosh murabbiyi Entso Mareska himoyachining ketishiga rozilik bergan. Ait-Nuri joriy mavsumda APLda birorta ham o‘yinda maydonga tushmadi va oxirgi 8 ta uchrashuv qaydnomasiga kiritilmadi. U shu haftada Liga kubogida «Bredford Siti»ga qarshi o‘yinda (5:0) gol urishga erishgandi.",
+      "image": "https://britball.net/_nw/157/61597211.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/roma_vkljuchilas_v_borbu_za_zashhitnika_manchester_siti_rajana_ait_nuri/2026-12-20-15764"
+    },
+    {
+      "title": "👁 «Barselona» PSJ transferdan voz kechgani fonida Krupidan ko‘z uzmayapti",
+      "short": "Barselona Krupi holatini kuzatmoqda",
+      "body": "«Barselona» «Bornmut»ning 20 yoshli hujumchisi Eli Djunior Krupi atrofidagi vaziyatni kuzatishda davom etmoqda. Fransiyalik futbolchi og‘ir jarohatidan so‘ng maydonga qaytib, yana Yevropa klublari e'tiborini tortdi.\n\nOldinroq asosiy da'vogar bo‘lgan PSJ Kvaratsxeliya va Due jarohatiga qaramay, Krupi transferidan voz kechdi. Kataloniyaliklar bolalikdan «Barsa»da o‘ynashni orzu qilgan va narxi 70 mln yevroga baholanayotgan futbolchini kuzatishmoqda, ammo Flik jamoasi hujumchilari yaxshi natija ko‘rsatayotgani sababli transferga shoshilishmayapti.",
+      "image": "https://britball.net/_nw/157/36522077.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/barselona_sledit_za_krupi_na_fone_otkaza_pszh_ot_transfera/2026-12-20-15765"
+    },
+    {
+      "title": "😡 «Manchester Yunayted» muxlislari tirjaygani uchun futbolchilarni tanqid qilishdi",
+      "short": "MYu muxlislari futbolchilarni tanqid qildi",
+      "body": "«Manchester Yunayted» muxlislari jamoaning yangi jismoniy tayyorgarlik bo‘yicha murabbiyi Silviya Tuya bilan tanishuv videosida futbolchilarning kulib turganidan g‘azablanishdi. Tuya ilgari «Chelsi» va AQSh terma jamoasida Pochettino bilan birga ishlagan.\n\nKlub Karringtondagi bazadan joylagan rolikda o‘yinchilarning tabassum qilishi APLda 11 ochko bilan 19-o‘rinda borayotgan jamoa ishqibozlariga yoqmadi. Muxlislar ligada jon saqlash uchun kurashayotgan jamoa a'zolari uchun kulishga hech qanday sabab yo‘qligini ta'kidlab, g‘azabli izohlar yozishmoqda.",
+      "image": "https://britball.net/_nw/157/92037593.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fanaty_manchester_junajted_raskritikovali_igrokov_za_ulybki_na_fone_borby_za_vyzhivanie/2026-12-20-15766"
+    },
+    {
+      "title": "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
+      "short": "Roma Gittens transferini faollashtirdi",
+      "body": "A Seriyada ketma-ket uchta mag‘lubiyatga uchragan «Roma» «Chelsi» vingeri Jeymi Gittensni sotib olish harakatlarini kuchaytirdi. Rimliklar hujum chizig‘ini kuchaytirish uchun ingliz futbolchisini keyinchalik sotib olish huquqi bilan ijaraga olmoqchi.\n\nGittens «Chelsi» bosh murabbiyi Xabi Alonsoning rejalariga kirmaydi. Yozda rimliklar uni Manu Kone transferi doirasida olmoqchi bo‘lishgandi. London klubi bu safar taklif qilingan shartlarga rozi bo‘ladimi-yo‘qmi, hozircha noma'lum.",
+      "image": "https://britball.net/_nw/157/05013178.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/roma_aktivizirovala_peregovory_po_transferu_dzhejmi_gittensa/2026-12-20-15767"
+    },
+    {
+      "title": "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda",
+      "short": "Moyes APLda 500-o'yinini o'tkazmoqda",
+      "body": "«Everton» bosh murabbiyi Devid Moyes klubni APLdagi 500-uchrashuviga olib chiqdi. U 16-turda «Nottingem Forest»ga qarshi bahsda ushbu marrani zabt etdi.\n\nLiganing butun tarixi davomida bir klubda undan ko‘proq o‘yin o‘tkazgan faqat ikki murabbiy bor — Arsen Venger («Arsenal»da 828) va Aleks Fergyuson («Manchester Yunayted»da 810). Moyes «Everton»ni 2002-2013 yillarda boshqargan va 2025 yilda yana jamoaga qaytgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/134/6/share/f4d2b3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481346-mojes-provodit-500-j-match-apl-vo-glave-evertona-bolshe-tolko-u-venger.html"
+    }
+  ],
+  "gemini_next": 1797781731.4309192,
   "recent_originals": [
-    "«Манчестер Сити» – «Халл»: кадровые новости, главные интриги, прогноз на матч и онлайн трансляция",
-    "«Челси» потерял Эмануэля Эмегу на несколько недель, Жоао Педро вернулся к тренировкам",
-    "«Милан» расстанется с Эступиньяном зимой и рассматривает защитника «Ренна» Нагида. В шорт-листе также Удоджи и Аит-Нури",
-    "Угрожавшим Удоджи оружием агенту и еще одному мужчине предъявлены обвинения в шантаже и хранении муляжа огнестрела с целью запугивания",
-    "Мерино об Артете: «Каждая его установка – настоящий мастер-класс, ни один игровой момент не оставлен на волю случая. Благодаря ему я становлюсь все лучше»",
-    "Мануэль Локателли рассказал, почему отверг выгодные предложения «Челси» и «Арсенала»",
-    "«Эвертон» может совершить крупный зимний трансфер из Бундеслиги",
-    "«Арсенал» достиг соглашения с Антонио Нусой, но «РБ Лейпциг» отказывается продавать футболиста",
     "Ник Вольтемаде рассказал о жизни в Италии на фоне неопределённости с будущим в «Ньюкасле»",
     "13 голов за 19 матчей: Тьерно Барри помог «Эвертону» прервать 10-летнее ожидание",
     "10 дуэлей вместо командного футбола: Тактическая революция, которая меняет АПЛ",
@@ -1051,7 +1084,15 @@
     "Кунья о Почеттино: «Он очень близок к игрокам, старается сократить дистанцию. Привнес хладнокровие и спокойствие, у него огромное желание изменить ситуацию»",
     "Экс-хавбек «МЮ» Клеверли возглавил «Русенборг». Контракт – на три года",
     "Ираола о Нгумоа: «Ливерпуль» хочет сохранить его. Рио отлично себя проявляет»",
-    "Аморим о работе в «МЮ»: «Мое эго стало гораздо меньше. Теперь я просто хочу получать удовольствие от работы»"
+    "Аморим о работе в «МЮ»: «Мое эго стало гораздо меньше. Теперь я просто хочу получать удовольствие от работы»",
+    "Фанаты «Арсенала» призвали Холанда перейти в клуб после поздравления Эдегора",
+    "«Рома» включилась в борьбу за защитника «Манчестер Сити» Райана Аит-Нури",
+    "«Барселона» следит за Крупи на фоне отказа «ПСЖ» от трансфера",
+    "Фанаты «Манчестер Юнайтед» раскритиковали игроков за улыбки на фоне борьбы за выживание",
+    "«Рома» активизировала переговоры по трансферу Джейми Гиттенса",
+    "«Бавария» рассчитывает переманить Рио Нгумоа из «Ливерпуля» в 2027 году",
+    "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
+    "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)"
   ],
   "daily": {
     "2026-12-19": [
@@ -1412,9 +1453,12 @@
       {
         "short": "Kleverli «Rusenborg»ni boshqardi",
         "link": "https://t.me/premliga_uz/1130"
+      },
+      {
+        "short": "Arsenal muxlislari Xolandni chaqirishdi",
+        "link": "https://t.me/premliga_uz/1133"
       }
     ]
   },
-  "digest_sent": "2026-12-19",
-  "last_error": "2026-12-20 14:54 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+  "digest_sent": "2026-12-19"
 }
