@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15435,
-      15439,
-      15427,
-      15450,
       15451,
       15452,
       15455,
@@ -300,7 +296,11 @@
       15751,
       15752,
       15753,
-      15754
+      15754,
+      15759,
+      15760,
+      15761,
+      15762
     ],
     "sportsru": [
       1117463534,
@@ -900,7 +900,7 @@
     "✍️ «MYu» sobiq xavbeki Kleverli «Rusenborg» bosh murabbiyiga aylandi. Shartnoma — uch yilga"
   ],
   "queue": [],
-  "gemini_next": 1797778130.6192708,
+  "gemini_next": 1797779080.0461655,
   "recent_originals": [
     "«Манчестер Сити» – «Халл»: кадровые новости, главные интриги, прогноз на матч и онлайн трансляция",
     "«Челси» потерял Эмануэля Эмегу на несколько недель, Жоао Педро вернулся к тренировкам",
@@ -1415,5 +1415,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-19"
+  "digest_sent": "2026-12-19",
+  "last_error": "2026-12-20 14:54 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
 }
