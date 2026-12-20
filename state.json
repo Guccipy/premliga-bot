@@ -1,15 +1,6 @@
 {
   "seen": {
     "britball": [
-      15422,
-      15423,
-      15424,
-      15421,
-      15426,
-      15428,
-      15429,
-      15436,
-      15437,
       15438,
       15440,
       15441,
@@ -300,10 +291,18 @@
       15729,
       15730,
       15731,
-      15732
+      15732,
+      15733,
+      15734,
+      15735,
+      15736,
+      15737,
+      15738,
+      15739,
+      15740,
+      15741
     ],
     "sportsru": [
-      1117463164,
       1117463191,
       1117463211,
       1117463240,
@@ -602,7 +601,8 @@
       1117479832,
       1117479892,
       1117479924,
-      1117479948
+      1117479948,
+      1117480459
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Jon Barns «Liverpul» nega yanvarda katta pul sarflamasligi kerakligini tushuntirdi",
-    "📋 «Manchester Yunayted» Pochettinoning shtabiga jarohatlar profilaktikasi bo‘yicha mutaxassis taklif qildi",
-    "🇮🇹 Federiko Keza «Liverpul»da o‘yin amaliyoti yetishmasligi sabab Italiyaga qaytishni ko‘rib chiqmoqda",
-    "🗣 «PSJ»ga Rayan Sherkini «Manchester Siti»dan transfer qilishni ko‘rib chiqish tavsiya etildi",
-    "⚖️ Muxlislar noroziligi fonida futbol regulyatori «Manchester Yunayted» atrofidagi vaziyatga aralashdi",
-    "🗣 Mikel Arteta Bukayo Sakaning tez orada mashg‘ulotlarga qaytishini ma'lum qildi",
     "🗣 Arteta «MYu» APLdan tushib ketmaydi deb hisoblaydi: «Ular hozirgidan ancha ko‘prog‘iga loyiq. Omadlari mutlaqo kelmadi. Klubni va o‘zim yaxshi taniydigan Pochettinoni hurmat qilaman»",
     "🤝 «Arsenal» Martin Edegor bilan shartnomani uzaytirish bo‘yicha muzokaralarni boshladi",
     "🗣 Andoni Iraola «Tottenxem»ning yuqori pressingi nega «Liverpul»ga yordam berishi mumkinligini tushuntirdi",
@@ -897,18 +891,58 @@
     "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
     "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»",
     "🎅 «Men yaxshi Santaman»: Erling Xoland rojdestvo an'anasi haqida hazillashdi",
-    "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi"
+    "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi",
+    "🌌 «Bizda galaktikadagi eng yaxshi hakamlar»: Alvaro Arbeloa APLdagi hakamlik ustidan kuldi",
+    "🇹🇷 «Xall Siti» xo‘jayini Adjun Ilijali «Fenerbaxche» prezidentligi uchun kurashishi mumkin",
+    "🗣 Mateus Kunya «Manchester Yunayted» voqelikdan uzilib qolganini tan oldi",
+    "👀 Roberto De Dzerbi Kodi Gakpo transferiga ehtimol bildirdi, ertasi kuni esa hujumchi «Tottenxem»ga dubl urdi",
+    "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
+    "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor"
   ],
-  "queue": [],
-  "gemini_next": 1797743134.3257854,
+  "queue": [
+    {
+      "title": "🇹🇷 «Xall Siti» xo‘jayini Adjun Ilijali «Fenerbaxche» prezidentligi uchun kurashishi mumkin",
+      "short": "Ilijali «Fenerbaxche» prezidentligiga nomzod bo‘lishi mumkin",
+      "body": "«Xall Siti» egasi Adjun Ilijali kutilmaganda «Fenerbaxche» prezidentligi uchun potentsial nomzodlar qatoridan joy oldi. Turkiyalik biznesmen dastlab 2027-yilgi saylovlarda qatnashishni rejalashtirmagan edi, ammo unga ko‘rsatilayotgan qo‘llab-quvvatlov qarorini qayta ko‘rib chiqishga majbur qilishi mumkin.\n\nHozirgi prezident Aziz Yildirim bilan Ilijali o‘rtasidagi munosabatlar tarangligicha qolmoqda. Ilijali Yildirimga qarshi chiqadigan nomzodni qo‘llab-quvvatlashga tayyorligini bildirgan, biroq «Fenerbaxche» hamjamiyatining ta'sirli vakillari uni o‘z nomzodini qo‘yishga undamoqda.\n\nTurkiyalik tadbirkor hozircha rasman saylovda qatnashishini e'lon qilmagan, ammo jiddiy tanlov qarshisida turibdi.",
+      "image": "https://britball.net/_nw/157/64703677.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/vladelec_khall_siti_adzhun_ilydzhaly_mozhet_poborotsja_za_post_prezidenta_fenerbakhche/2026-12-20-15736"
+    },
+    {
+      "title": "🗣 Mateus Kunya «Manchester Yunayted» voqelikdan uzilib qolganini tan oldi",
+      "short": "Kunya «MYu» voqelikdan uzilganini aytdi",
+      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya mavsum boshida jamoa voqelikdan uzilib qolgani va o‘z imkoniyatlariga ortiqcha baho berganini tan oldi. Braziliyalik futbolchining fikricha, Premyer-ligadan tushib ketish xavfini anglash jamoa uchun qo‘shimcha motivatsiya bo‘lishi kerak.\n\n«Yil boshida biz voqelik bilan aloqani yo‘qotdik, jamoaning qayta qurilish jarayoni va intilayotgan maqsadlarimizga xolisona baho bermay qo‘ydik. O‘zimizni juda yuqori qo‘yib yubordik», — dedi Kunya ESPN Brazil nashriga bergan intervyusida.\n\nBraziliyalik hujumchi hozirgi vaziyatda jamoa har qanday raqibni mag‘lub etishga qodirligini, ammo buning uchun avvalo o‘z o‘yinini tartibga solishi kerakligini ta'kidladi.",
+      "image": "https://britball.net/_nw/157/87304402.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/mateus_kunja_priznal_chto_manchester_junajted_poterjal_svjaz_s_realnostju/2026-12-20-15737"
+    },
+    {
+      "title": "👀 Roberto De Dzerbi Kodi Gakpo transferiga ehtimol bildirdi, ertasi kuni esa hujumchi «Tottenxem»ga dubl urdi",
+      "short": "De Dzerbi Gakpo transferi haqida gapirdi",
+      "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi «Liverpul» hujumchisi Kodi Gakponing kelajakdagi transferini istisno etmadi. Qizig‘i shundaki, ushbu bayonotdan ertasi kuniyoq niderlandiyalik futbolchi londonliklar darvozasiga ikkita gol urdi.\n\n«Enfild»dagi o‘yin oldidan De Dzerbidan «shporlar»ning yozda Gakponi sotib olishga bo‘lgan muvaffaqiyatsiz urinishi haqida so‘ralgan edi. Murabbiy bo‘lajak raqib futbolchisi haqida gapirish noto‘g‘ri ekanini, ammo kelajakda nima bo‘lishini ko‘rishni aytdi.\n\nO‘yinda Gakpo 37 va 83-daqiqalarda gol urib, «Liverpul»ga 2:1 hisobida g‘alaba keltirdi va «Tottenxem»ning hujumda yuzaga kelgan muammolarini yaqqol ko‘rsatib qo‘ydi.",
+      "image": "https://britball.net/_nw/157/19320270.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/roberto_de_dzerbi_dopustil_transfer_kodi_gakpo_a_na_sledujushhij_den_napadajushhij_oformil_dubl_protiv_tottenkhehma/2026-12-20-15738"
+    },
+    {
+      "title": "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
+      "short": "«Arsenal» va «Real» Froxoldtga da'vogar",
+      "body": "«Portu» yarimhimoyachisi Viktor Froxoldtni sotib olish bo‘yicha «Arsenal» va «Real Madrid» asosiy nomzodlar hisoblanadi. 20 yoshli daniyalik futbolchining Chempionlar ligasidagi o‘yinlarini har ikkala klub skautlari bevosita kuzatib borishgan.\n\nFroxoldtga shuningdek «Chelsi», «Liverpul», «MYu», «Man Siti» va «Tottenxem» ham qiziqish bildirmoqda. Biroq dekabr oyida «Portu» futbolchi bilan shartnomani 2031-yilgacha uzaytirdi va tovon pulini 100 mln yevroga oshirdi.\n\nPortugaliya klubi mavsum o‘rtasida o‘z yetakchilaridan birini qo‘yib yubormoqchi emas. Shu sababli yanvarda transfer faqat tovon puli to‘liq to‘langan taqdirdagina amalga oshishi mumkin. «Arsenal» bu masalaga 2027-yil yozida qaytishi kutilmoqda.",
+      "image": "https://britball.net/_nw/157/14832067.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_i_real_madrid_lidirujut_v_borbe_za_viktora_frokholdta/2026-12-20-15739"
+    },
+    {
+      "title": "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
+      "short": "Xulian Arauxo «Bornmut»dan ketishi mumkin",
+      "body": "«Bornmut» himoyachisi Xulian Arauxo yanvardagi transfer oynasida Meksikaning «Monterrey» klubiga o‘tishga yaqin turibdi. Tomonlar 25 yoshli futbolchini keyinchalik sotib olish huquqi bilan yarim yillik ijaraga olish bo‘yicha muzokaralarning yakuniy bosqichida.\n\nMeksikalik futbolchi yozda Yevropada qolib, bosh murabbiy Marko Rozega o‘zini ko‘rsatmoqchi bo‘lgandi. Ammo mavsumoldi tayyorgarlik vaqtida son mushaklaridan olgan jarohati tufayli avgustda operatsiya olindi. U umumiy mashg‘ulotlarga qaytgan bo‘lsa-da, Roze uning qaydnomaga kirishi ham qiyin bo‘lishini tan oldi.\n\nArauxo 2024-yilda «Bornmut»ga o‘tgan bo‘lib, uning klub bilan shartnomasi 2029-yil yozigacha mo‘ljallangan.",
+      "image": "https://britball.net/_nw/157/21733110.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/9_mesjacev_bez_futbola_khulian_araukho_gotov_pokinut_bornmut/2026-12-20-15740"
+    }
+  ],
+  "gemini_next": 1797745906.2664163,
   "recent_originals": [
-    "Алонсо: Роджерс на правильном пути к тому, чтобы стать топ-игроком",
-    "«Валенсия» намерена усилить атаку нападающим «Астон Виллы»",
-    "«МЮ» обсуждает с «Аль-Насром» аренду защитника Симакана с правом выкупа за 45 млн фунтов",
-    "Канчельскис о Сафонове: «Самый успешный российский футболист, никто и близко не подойдет в ближайшие лет 20. Следующий шаг – «Бавария» или «Реал», сильные клубы в Англии»",
-    "«Арсенал» и Нуса договорились о переходе в январе. «РБ Лейпциг» не намерен продавать вингера зимой (Флориан Плеттенберг)",
-    "Эвра об уходе Роналду из «МЮ»: «Криштиану сказал, что к его семье проявили неуважение. «Он слишком стар, он не защищается». А где вы видели, чтобы Месси защищался?»",
-    "«Брайтон» и «Ипсвич» предложили по 16 миллионов евро за Витао",
     "«Ноттингем Форест» не намерен продавать Мурильо в январе",
     "Алан Ширер предрек «Манчестер Юнайтед» вылет из АПЛ",
     "Пола Инса обвинили в нападении на полицейского и сопротивлении при задержании",
@@ -1051,7 +1085,14 @@
     "«До пропущенного мяча всё было идеально»: Мареска оценил победу «Манчестер Сити»",
     "«Я хороший Санта»: Эрлинг Холанд пошутил о своей рождественской традиции",
     "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
-    "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля"
+    "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля",
+    "«У нас лучшие судьи в галактике»: Альваро Арбелоа высмеял судейство в АПЛ",
+    "Владелец «Халл Сити» Аджун Илыджалы может побороться за пост президента «Фенербахче»",
+    "Матеус Кунья признал, что «Манчестер Юнайтед» потерял связь с реальностью",
+    "Роберто Де Дзерби допустил трансфер Коди Гакпо, а на следующий день нападающий оформил дубль против «Тоттенхэма»",
+    "«Арсенал» и «Реал Мадрид» лидируют в борьбе за Виктора Фрохольдта",
+    "9 месяцев без футбола: Хулиан Араухо готов покинуть «Борнмут»",
+    "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил"
   ],
   "daily": {
     "2026-12-19": [
@@ -1328,9 +1369,12 @@
       {
         "short": "Arteta «Arsenal»dagi yetti yili haqida gapirdi",
         "link": "https://t.me/premliga_uz/1108"
+      },
+      {
+        "short": "Arbeloa APL hakamlari ustidan kuldi",
+        "link": "https://t.me/premliga_uz/1109"
       }
     ]
   },
-  "digest_sent": "2026-12-19",
-  "last_error": "2026-12-20 04:05 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-19"
 }
