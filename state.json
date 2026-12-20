@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
-      "short": "«Arsenal» va «Real» Froxoldtga da'vogar",
-      "body": "«Portu» yarimhimoyachisi Viktor Froxoldtni sotib olish bo‘yicha «Arsenal» va «Real Madrid» asosiy nomzodlar hisoblanadi. 20 yoshli daniyalik futbolchining Chempionlar ligasidagi o‘yinlarini har ikkala klub skautlari bevosita kuzatib borishgan.\n\nFroxoldtga shuningdek «Chelsi», «Liverpul», «MYu», «Man Siti» va «Tottenxem» ham qiziqish bildirmoqda. Biroq dekabr oyida «Portu» futbolchi bilan shartnomani 2031-yilgacha uzaytirdi va tovon pulini 100 mln yevroga oshirdi.\n\nPortugaliya klubi mavsum o‘rtasida o‘z yetakchilaridan birini qo‘yib yubormoqchi emas. Shu sababli yanvarda transfer faqat tovon puli to‘liq to‘langan taqdirdagina amalga oshishi mumkin. «Arsenal» bu masalaga 2027-yil yozida qaytishi kutilmoqda.",
-      "image": "https://britball.net/_nw/157/14832067.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_i_real_madrid_lidirujut_v_borbe_za_viktora_frokholdta/2026-12-20-15739"
-    },
-    {
       "title": "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
       "short": "Xulian Arauxo «Bornmut»dan ketishi mumkin",
       "body": "«Bornmut» himoyachisi Xulian Arauxo yanvardagi transfer oynasida Meksikaning «Monterrey» klubiga o‘tishga yaqin turibdi. Tomonlar 25 yoshli futbolchini keyinchalik sotib olish huquqi bilan yarim yillik ijaraga olish bo‘yicha muzokaralarning yakuniy bosqichida.\n\nMeksikalik futbolchi yozda Yevropada qolib, bosh murabbiy Marko Rozega o‘zini ko‘rsatmoqchi bo‘lgandi. Ammo mavsumoldi tayyorgarlik vaqtida son mushaklaridan olgan jarohati tufayli avgustda operatsiya olindi. U umumiy mashg‘ulotlarga qaytgan bo‘lsa-da, Roze uning qaydnomaga kirishi ham qiyin bo‘lishini tan oldi.\n\nArauxo 2024-yilda «Bornmut»ga o‘tgan bo‘lib, uning klub bilan shartnomasi 2029-yil yozigacha mo‘ljallangan.",
@@ -1361,6 +1353,10 @@
       {
         "short": "De Dzerbi Gakpo transferi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1112"
+      },
+      {
+        "short": "«Arsenal» va «Real» Froxoldtga da'vogar",
+        "link": "https://t.me/premliga_uz/1113"
       }
     ]
   },
