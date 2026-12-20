@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇷🇺 Smertin Akinfeevni RPL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Asosan barqarorligi, qolaversa bitta klubda o‘ynagani uchun. Arshavin — xorijda to‘p surganlar ichida birinchi raqam»",
-      "short": "Smertin Akinfeevni eng yaxshi deb atadi",
-      "body": "Rossiya terma jamoasining sobiq yarimhimoyachisi Aleksey Smertin TsSKA darvozaboni Igor Akinfeevni RPL tarixidagi eng yaxshi futbolchi deb atadi.\n\n«RPLdagi barcha o‘yinchilarni olsak, men uchun Akinfeev eng zo‘ri. Shunchaki posbon emas, aynan eng yaxshi futbolchi, chunki u bitta jamoada o‘ynagan. Ilgari «Milan»da to‘p surgan Maldini men uchun namuna bo‘lgan. Xorijda o‘ynagan rossiyaliklar ichida esa Arshavin men uchun birinchi raqam. Biroq RPLdagilar orasida uzoq yillik barqarorligi uchun Akinfeev tengsiz», — dedi Smertin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/145/7/share/102fee_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481457-aleksej-smertin-akinfeev-dlya-menya-luchshij-igrok-rpl-vo-mnogom-blago.html"
-    },
-    {
       "title": "🇪🇸 «MYu» yanvarda Baldeni «Barsa»dan ijaraga olishi mumkin. Markaziy hujumchi roliga Uotkins, Touni va Balogun ko‘rib chiqilmoqda",
       "short": "«MYu» Baldeni ijaraga olishi mumkin",
       "body": "«Manchester Yunayted» yanvar oyida «Barselona» himoyachisi Alexandro Baldeni o‘z safiga qo‘shib olishi mumkin. Daily Mail bergan xabarga ko‘ra, mankunianliklar ispaniyalik futbolchini ijaraga olish imkoniyatini o‘rganmoqda. Chap qanot himoyasi uchun Devid Raum, Renatu Veyga va Entoni Robinson ham muqobil variant sifatida ko‘rilmoqda.\n\nShuningdek, klub markaziy himoyachilar Natan Kollinz, Kelvin Bassi hamda Muhammad Simakanni nishonga olgan.\n\nMarkaziy hujumchi pozitsiyasiga esa Olli Uotkins, Ayven Touni, Folarin Balogun va Jan-Filipp Mateta nomzodlari muhokama qilinmoqda.",
@@ -1485,6 +1477,10 @@
       {
         "short": "Iraola van Deykning qaytishi haqida",
         "link": "https://t.me/premliga_uz/1141"
+      },
+      {
+        "short": "Smertin Akinfeevni eng yaxshi deb atadi",
+        "link": "https://t.me/premliga_uz/1142"
       }
     ]
   },
