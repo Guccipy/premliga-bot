@@ -303,12 +303,6 @@
       15779
     ],
     "sportsru": [
-      1117463567,
-      1117463571,
-      1117463602,
-      1117463701,
-      1117463717,
-      1117463723,
       1117463745,
       1117463749,
       1117463765,
@@ -602,7 +596,13 @@
       1117481261,
       1117481346,
       1117481379,
-      1117481414
+      1117481414,
+      1117481445,
+      1117481457,
+      1117481489,
+      1117481508,
+      1117481532,
+      1117481537
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Fabritsio Romano «Manchester Yunayted»ning Niko Shlotterbek transferi bo‘yicha imkoniyatlarini baholadi",
-    "✊ Qimmat chiptalarga qarshi kurashdan futbolni saqlab qolishgacha: birlashgan muxlislar nimalarga qodir",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premyer-liganing to‘rtta klubi Olli Uotkinsning Angliyaga qaytishini ko‘rib chiqmoqda",
-    "📉 Qutulish yo‘lidagi tushib ketish: nega ayrim «Manchester Yunayted» muxlislari jamoani Chempionshipda ko‘rmoqchi",
-    "🤔 «Manchester Yunayted» asosi «Arsenal» zaxirasiga qarshi: ramziy jamoaga kimlar kiradi?",
-    "💰 Klublar 2026 yilda agentlik to‘lovlariga 1,33 mlrd dollar sarfladi — bu tarixdagi ikkinchi ko‘rsatkich. Angliya klublari 374 mln bilan yetakchi",
     "⏳ Uill Raytning «Liverpul»dagi kelajagi Ugo Ekitikening tiklanishiga bog‘liq",
     "🗣 «O‘sish vaqti keldi»: Xabi Alonso Romeo Lavianing o‘yiniga baho berdi",
     "🗣 Tommi Elfik «Liverpul»ga bolalikdagi muhabbati uni klubga qanday olib kelganini aytib berdi",
@@ -897,17 +891,58 @@
     "😡 «Manchester Yunayted» muxlislari tirjaygani uchun futbolchilarni tanqid qilishdi",
     "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
     "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda",
-    "🗣 Erik Kantona: «Hozir futbolda shunchalik ko‘p pul borki, u biznesga aylandi. Quyi divizionlar men ilgari bilgan futbolni eslatadi. Menga ruh va atmosfera yetishmayapti»"
+    "🗣 Erik Kantona: «Hozir futbolda shunchalik ko‘p pul borki, u biznesga aylandi. Quyi divizionlar men ilgari bilgan futbolni eslatadi. Menga ruh va atmosfera yetishmayapti»",
+    "🗣 Iraola van Deyk haqida: «Unga ko‘proq dam berishga qaror qildik, u qaytishga yaqin. Arauxo «Xall» bilan o‘yinni o‘tkazib yuboradi, Virjilga umid qila olamiz degan umiddaman»",
+    "🇷🇺 Smertin Akinfeevni RPL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Asosan barqarorligi, qolaversa bitta klubda o‘ynagani uchun. Arshavin — xorijda to‘p surganlar ichida birinchi raqam»",
+    "🇪🇸 «MYu» yanvarda Baldeni «Barsa»dan ijaraga olishi mumkin. Markaziy hujumchi roliga Uotkins, Touni va Balogun ko‘rib chiqilmoqda",
+    "🗣 Nevill «MYu» haqida: «Klubga bo‘lgan qarashni o‘zgartiradigan o‘yinchiga 100 mln funt sarflagan bo‘lardim. Aytaylik, Keynni 4 yilga olish. Agar Rays mavjud bo‘lsa, uni ertagayoq xarid qilardim»",
+    "⚽️ Tsolis 7-daqiqada «MYu»ga gol urdi. Bu vingerning «Arsenal»dagi ilk golidir",
+    "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda"
   ],
-  "queue": [],
-  "gemini_next": 1797786622.7181053,
+  "queue": [
+    {
+      "title": "🇷🇺 Smertin Akinfeevni RPL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Asosan barqarorligi, qolaversa bitta klubda o‘ynagani uchun. Arshavin — xorijda to‘p surganlar ichida birinchi raqam»",
+      "short": "Smertin Akinfeevni eng yaxshi deb atadi",
+      "body": "Rossiya terma jamoasining sobiq yarimhimoyachisi Aleksey Smertin TsSKA darvozaboni Igor Akinfeevni RPL tarixidagi eng yaxshi futbolchi deb atadi.\n\n«RPLdagi barcha o‘yinchilarni olsak, men uchun Akinfeev eng zo‘ri. Shunchaki posbon emas, aynan eng yaxshi futbolchi, chunki u bitta jamoada o‘ynagan. Ilgari «Milan»da to‘p surgan Maldini men uchun namuna bo‘lgan. Xorijda o‘ynagan rossiyaliklar ichida esa Arshavin men uchun birinchi raqam. Biroq RPLdagilar orasida uzoq yillik barqarorligi uchun Akinfeev tengsiz», — dedi Smertin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/145/7/share/102fee_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481457-aleksej-smertin-akinfeev-dlya-menya-luchshij-igrok-rpl-vo-mnogom-blago.html"
+    },
+    {
+      "title": "🇪🇸 «MYu» yanvarda Baldeni «Barsa»dan ijaraga olishi mumkin. Markaziy hujumchi roliga Uotkins, Touni va Balogun ko‘rib chiqilmoqda",
+      "short": "«MYu» Baldeni ijaraga olishi mumkin",
+      "body": "«Manchester Yunayted» yanvar oyida «Barselona» himoyachisi Alexandro Baldeni o‘z safiga qo‘shib olishi mumkin. Daily Mail bergan xabarga ko‘ra, mankunianliklar ispaniyalik futbolchini ijaraga olish imkoniyatini o‘rganmoqda. Chap qanot himoyasi uchun Devid Raum, Renatu Veyga va Entoni Robinson ham muqobil variant sifatida ko‘rilmoqda.\n\nShuningdek, klub markaziy himoyachilar Natan Kollinz, Kelvin Bassi hamda Muhammad Simakanni nishonga olgan.\n\nMarkaziy hujumchi pozitsiyasiga esa Olli Uotkins, Ayven Touni, Folarin Balogun va Jan-Filipp Mateta nomzodlari muhokama qilinmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/148/9/share/7d7572_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481489-myu-v-yanvare-mozhet-arendovat-balde-u-barsy-na-pozicziyu-czentrforvar.html"
+    },
+    {
+      "title": "🗣 Nevill «MYu» haqida: «Klubga bo‘lgan qarashni o‘zgartiradigan o‘yinchiga 100 mln funt sarflagan bo‘lardim. Aytaylik, Keynni 4 yilga olish. Agar Rays mavjud bo‘lsa, uni ertagayoq xarid qilardim»",
+      "short": "Nevill «MYu» transferlari haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill mankunianliklarga dunyo darajasidagi yetakchi yulduz transfer qilinishi zarur deb hisoblaydi.\n\n«Agar 100 mln funt sarflash imkoni bo‘lsa, butun klubga bo‘lgan qarashni o‘zgartiradigan bitta o‘yinchini sotib olardim. Aytaylik, Garri Keyn bilan to‘rt yillik shartnoma imzolash mumkin. Uning kiyinish xonasiga ta'siri, yetakchiligi va o‘yin darajasi bebahodir. Ha, ortiqcha to‘lashga to‘g‘ri kelardi, ammo bunday transfer vaziyatni butunlay o‘zgartirardi. Agar Deklan Rays 100 yoki 150 mln funtga mavjud bo‘lsa, uni ertagayoq olgan bo‘lardim», — dedi Nevill.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/150/8/share/18f571_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481508-nevill-ob-myu-ya-by-potratil-100-mln-funtov-na-igroka-kotoryj-izmenit-.html"
+    },
+    {
+      "title": "⚽️ Tsolis 7-daqiqada «MYu»ga gol urdi. Bu vingerning «Arsenal»dagi ilk golidir",
+      "short": "Tsolis «Arsenal»dagi ilk golini urdi",
+      "body": "Xristos Tsolis «Arsenal» safidagi debyut golini nishonladi. Gretsiyalik vinger APL 16-turi doirasida «Manchester Yunayted»ga qarshi bahsning 7-daqiqasidayoq hisobni ochishga muvaffaq bo‘ldi.\n\nBu 24 yoshli futbolchining londonliklar safidagi barcha turnirlar doirasida o‘tkazgan 18-uchrashuvidir. Bungacha u 5 ta golli uzatmani o‘z hisobiga yozdirib qo‘ygandi.\n\nEslatib o‘tamiz, Tsolis o‘tgan mavsum Belgiya chempionatida «Bryugge» tarkibida 36 ta o‘yinda 17 ta gol va 23 ta assist qayd etgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/153/2/share/126268_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481532-czolis-zabil-myu-na-7-j-minute-eto-pervyj-gol-vingera-za-arsenal.html"
+    },
+    {
+      "title": "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda",
+      "short": "«MYu»da 1963/64 yildan beri eng yomon seriya",
+      "body": "«Manchester Yunayted» qatorasiga 19 ta o‘yinda o‘z darvozasidan to‘p olib chiqdi. Maurisio Pochettino jamoasi APL 16-turida «Arsenal»ga qarshi uchrashuvning 7-daqiqasidayoq Xristos Tsolisdan gol o‘tkazib yubordi.\n\nMankunianliklar 10 sentabr kuni Chempionlar ligasida «Sabah» mag‘lub etilgan (4:0) bahsdan beri biror marta darvozasini daxlsiz saqlay olmadi. Bu ularning butun mavsumdagi birdan-bir «quruq» o‘yini bo‘lib turibdi.\n\nKetma-ket 19 ta o‘yinda gol o‘tkazish — «MYu»ning 1963/64 yilgi mavsumdan keyingi eng yomon seriyasidir. O‘sha paytda jamoa ketma-ket 22 ta bahsda to‘p o‘tkazgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/153/7/share/877c92_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117481537-myu-propustil-v-19-m-matche-podryad-eto-xudshaya-seriya-kluba-s-sezona.html"
+    }
+  ],
+  "gemini_next": 1797791336.1495173,
   "recent_originals": [
-    "10 дуэлей вместо командного футбола: Тактическая революция, которая меняет АПЛ",
-    "«Фулхэм» сделал запрос по бывшему вратарю «Челси», который ранее отказал «Сандерленду»",
-    "Восемь очков отставания не приговор: Лукас Лейва верит в чемпионские шансы «Ливерпуля»",
-    "«Бавария» не может конкурировать с доходами от телеправ АПЛ: Венсан Компани объяснил поездку в Африку",
-    "Алан Смит считает, что ни один из здоровых футболистов «Манчестер Юнайтед» не попал бы в состав «Арсенала»",
-    "Как «Астон Вилла» пережила продажу Моргана Роджерса: Унаи Эмери раскрывает Йохана Манзамби",
     "Энди Робертсон может установить исторический рекорд АПЛ в матче против «Ливерпуля»",
     "Угрозы и шантаж: Дело защитника «Тоттенхэма» Дестини Удоджи дошло до суда",
     "Будущее английского футбола: Рио Нгумоа и Лука Уильямс-Барнетт готовы к битве на «Энфилде»",
@@ -1051,7 +1086,13 @@
     "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
     "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)",
     "Кунья об «МЮ»: «Мы невероятно завершили прошлый сезон – даже шутили, что догнали бы «Арсенал» и «Сити», будь он длиннее. Многие решили, что такой уровень – норма, но последовал удар»",
-    "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»"
+    "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»",
+    "Ираола о ван Дейке: «Мы решили дать ему больше времени на отдых, он близок к возвращению. Араухо пропустит матч с «Халлом», надеюсь, сможем рассчитывать на Вирджила»",
+    "Смертин считает Акинфеева лучшим игроком в истории РПЛ: «Во многом благодаря стабильности, причем в одном клубе. Аршавин – номер один из игравших за рубежом»",
+    "«МЮ» в январе может арендовать Бальде у «Барсы». На позицию центрфорварда рассматривают Уоткинса, Тоуни и Балогуна (Daily Mail)",
+    "Невилл об «МЮ»: «Я бы потратил 100 млн фунтов на игрока, который изменит восприятие клуба. Допустим, подписать Кейна на 4 года. Если бы Райс был доступен, я бы приобрел его уже завтра»",
+    "Цолис забил «МЮ» на 7-й минуте. Это первый гол вингера за «Арсенал»",
+    "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре"
   ],
   "daily": {
     "2026-12-19": [
@@ -1440,6 +1481,10 @@
       {
         "short": "Kantona zamonaviy futbol haqida gapirdi",
         "link": "https://t.me/premliga_uz/1139"
+      },
+      {
+        "short": "Iraola van Deykning qaytishi haqida",
+        "link": "https://t.me/premliga_uz/1141"
       }
     ]
   },
