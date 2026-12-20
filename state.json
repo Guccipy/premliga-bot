@@ -900,7 +900,7 @@
     "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan"
   ],
   "queue": [],
-  "gemini_next": 1797807375.461011,
+  "gemini_next": 1797808327.465648,
   "recent_originals": [
     "Тьерри Анри призвал «Арсенал» не торопиться с возвращением Букайо Сака",
     "Чемпионат Англии. «Ман Сити» примет «Халл», «Ливерпуль» против «Тоттенхэма», «Арсенал» сыграет с «МЮ» в воскресенье",
@@ -1359,5 +1359,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-20"
+  "digest_sent": "2026-12-20",
+  "last_error": "2026-12-20 23:02 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
