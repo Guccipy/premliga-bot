@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Everton» va «Brayton» Erling Xolandga qiyoslanayotgan hujumchi uchun kurashga kirishdi",
-      "short": "«Everton» va «Brayton» Xolandga o‘xshash forvard uchun kurashda",
-      "body": "«Everton» va «Brayton» Norvegiyaning «Olesunn» klubi forvardi, 18 yoshli Markus Ridga qiziqish bildirmoqda. Yosh iqtidor allaqachon Erling Xolandga qiyoslanmoqda. Fussball News ma'lumotlariga ko‘ra, u yanvardayoq klubini o‘zgartirishi mumkin. Unga Dortmundning «Borussiya»si, «Benfika» va «Budyo-Glimt» ham jiddiy qiziqmoqda.\n\nBo‘yi 193 sm bo‘lgan hujumchi 2026 yilgi mavsumda Norvegiya chempionatida 17 bahsda 11 ta gol urdi (birortasi penaltidan emas) va ularning 7 tasini so‘nggi 7 ta o‘yinda kiritdi. «Olesunn» quyi ligaga tushib ketgani sababli futbolchisini taxminan 10 mln yevroga sotishga tayyor.",
-      "image": "https://britball.net/_nw/157/52961124.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehverton_i_brajton_vstupili_v_borbu_za_napadajushhego_kotorogo_sravnivajut_s_ehrlingom_kholandom/2026-12-20-15750"
-    },
-    {
       "title": "❌ «Manchester Yunayted» himoyachining navbatdagi jarohatidan so‘ng Raul Asensioning transferi fikridan voz kechdi",
       "short": "«MYu» Raul Asensio transferidan voz kechdi",
       "body": "«Manchester Yunayted» Madridning «Real» klubi markaziy himoyachisi Raul Asensioning yanvardagi transferi fikridan butunlay voz kechdi. Bu haqda jurnalist Ben Fernandes Santos xabar berdi.\n\nVositachilar 23 yoshli himoyachining «Old Trafford»ga o‘tishini tashkillashtirishga harakat qilgan, mankunianliklar ham uning holatini kuzatib kelayotgan edi. Biroq 17 dekabr kuni Asensioning o‘ng oyog‘i katta boldir suyagi operatsiya qilingani sababli klub bu rejani bekor qildi. U joriy mavsumda birorta ham o‘yinda maydonga tushmagan va fevraldan oldin safga qaytishi kutilmayapti.",
@@ -1433,6 +1425,10 @@
       {
         "short": "«Al-Nasr» Simakanni «MYu»ga qo‘yib yubormoqchi emas",
         "link": "https://t.me/premliga_uz/1123"
+      },
+      {
+        "short": "«Everton» va «Brayton» Xolandga o‘xshash forvard…",
+        "link": "https://t.me/premliga_uz/1124"
       }
     ]
   },
