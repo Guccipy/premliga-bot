@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
-      "short": "MYu 9 ta o'yinda 1 ta g'alaba qozondi",
-      "body": "«Manchester Yunayted» Premyer-liganing 16-turida «Arsenal»ga mag‘lub bo‘ldi (2:3). Uchrashuv mankunianliklarning omadsiz seriyasini davom ettirdi.\n\nBarcha musobaqalardagi so‘nggi 9 ta o‘yinda «Yunayted» faqat bir marta — APLda «Koventri»ni mag‘lub etdi (3:1). Ushbu oraliqda jamoa 5 bor mag‘lubiyatga uchradi va 3 marotaba durang o‘ynadi.\n\nAPLning 16 turidan so‘ng «Manchester Yunayted» atigi 11 ochko to‘plagan holda musobaqa jadvalining eng so‘nggi pog‘onasini egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/164/6/share/56aaec_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481646-myu-vyigral-1-iz-9-poslednix-matchej-vo-vsex-turnirax.html"
-    },
-    {
       "title": "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
       "short": "Arsenal APLda peshqadam, MYu oxirgi",
       "body": "«Arsenal» Rojdestvo bayrami oldidan Angliya Premyer-ligasi musobaqa jadvalini boshqarib bormoqda. 16-turdan so‘ng «kanonirlar» hisobida 37 ochko bor.\n\nIkkinchi o‘rinni «Manchester Siti» (31 ochko), uchinchi o‘rinni esa «Brayton» (30 ochko) egallab turibdi. Kuchli beshlikdan «Liverpul» (29) va «Lids» (27) joy olgan.\n\n«Chelsi» va «Tottenxem» 23 ochkodan jamg‘argan holda tegishlicha 9 va 12-o‘rinlarda bormoqda. 11 ochkoga ega «Manchester Yunayted» esa jadvalni yakunlab turibdi.",
@@ -1325,6 +1317,10 @@
       {
         "short": "Muxaremovich Barselonada o'ynamoqchi",
         "link": "https://t.me/premliga_uz/1161"
+      },
+      {
+        "short": "MYu 9 ta o'yinda 1 ta g'alaba qozondi",
+        "link": "https://t.me/premliga_uz/1162"
       }
     ]
   },
