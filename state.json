@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇹🇷 «Xall Siti» xo‘jayini Adjun Ilijali «Fenerbaxche» prezidentligi uchun kurashishi mumkin",
-      "short": "Ilijali «Fenerbaxche» prezidentligiga nomzod bo‘lishi mumkin",
-      "body": "«Xall Siti» egasi Adjun Ilijali kutilmaganda «Fenerbaxche» prezidentligi uchun potentsial nomzodlar qatoridan joy oldi. Turkiyalik biznesmen dastlab 2027-yilgi saylovlarda qatnashishni rejalashtirmagan edi, ammo unga ko‘rsatilayotgan qo‘llab-quvvatlov qarorini qayta ko‘rib chiqishga majbur qilishi mumkin.\n\nHozirgi prezident Aziz Yildirim bilan Ilijali o‘rtasidagi munosabatlar tarangligicha qolmoqda. Ilijali Yildirimga qarshi chiqadigan nomzodni qo‘llab-quvvatlashga tayyorligini bildirgan, biroq «Fenerbaxche» hamjamiyatining ta'sirli vakillari uni o‘z nomzodini qo‘yishga undamoqda.\n\nTurkiyalik tadbirkor hozircha rasman saylovda qatnashishini e'lon qilmagan, ammo jiddiy tanlov qarshisida turibdi.",
-      "image": "https://britball.net/_nw/157/64703677.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/vladelec_khall_siti_adzhun_ilydzhaly_mozhet_poborotsja_za_post_prezidenta_fenerbakhche/2026-12-20-15736"
-    },
-    {
       "title": "🗣 Mateus Kunya «Manchester Yunayted» voqelikdan uzilib qolganini tan oldi",
       "short": "Kunya «MYu» voqelikdan uzilganini aytdi",
       "body": "«Manchester Yunayted» hujumchisi Mateus Kunya mavsum boshida jamoa voqelikdan uzilib qolgani va o‘z imkoniyatlariga ortiqcha baho berganini tan oldi. Braziliyalik futbolchining fikricha, Premyer-ligadan tushib ketish xavfini anglash jamoa uchun qo‘shimcha motivatsiya bo‘lishi kerak.\n\n«Yil boshida biz voqelik bilan aloqani yo‘qotdik, jamoaning qayta qurilish jarayoni va intilayotgan maqsadlarimizga xolisona baho bermay qo‘ydik. O‘zimizni juda yuqori qo‘yib yubordik», — dedi Kunya ESPN Brazil nashriga bergan intervyusida.\n\nBraziliyalik hujumchi hozirgi vaziyatda jamoa har qanday raqibni mag‘lub etishga qodirligini, ammo buning uchun avvalo o‘z o‘yinini tartibga solishi kerakligini ta'kidladi.",
@@ -1373,6 +1365,10 @@
       {
         "short": "Arbeloa APL hakamlari ustidan kuldi",
         "link": "https://t.me/premliga_uz/1109"
+      },
+      {
+        "short": "Ilijali «Fenerbaxche» prezidentligiga nomzod bo‘lishi…",
+        "link": "https://t.me/premliga_uz/1110"
       }
     ]
   },
