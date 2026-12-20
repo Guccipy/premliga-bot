@@ -899,16 +899,7 @@
     "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
     "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi"
   ],
-  "queue": [
-    {
-      "title": "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi",
-      "short": "MYu 1936-yildan beri eng yomon o'rinda",
-      "body": "«Manchester Yunayted» so‘nggi 90 yil ichida ilk bor Angliya chempionatida Rojdestvo bayramini so‘nggi pog‘onada kutib olmoqda.\n\nMaurisio Pochettino jamoasi APLning 16-turida «Arsenal»ga yutqazdi (2:3). Mankunianliklar 11 ochko jamg‘argan holda musobaqa jadvalining 20-o‘rnida bormoqda.\n\nOxirgi marta «MYu» 1936-yilda Rojdestvoni liganing autsayderi sifatida qarshi olgan edi. O‘sha mavsum yakunida klub Angliyaning yuqori divizionidan chiqib ketgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/167/4/share/bd3eaa_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481674-myu-vstretit-rozhdestvo-na-poslednem-meste-v-apl-vpervye-s-1936-go.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797797945.4446397,
   "recent_originals": [
     "Федерико Кьеза рассматривает возвращение в Италию из-за нехватки игрового времени в «Ливерпуле»",
@@ -1313,6 +1304,10 @@
       {
         "short": "Pochettinoda antirekord qayd etildi",
         "link": "https://t.me/premliga_uz/1164"
+      },
+      {
+        "short": "MYu 1936-yildan beri eng yomon o'rinda",
+        "link": "https://t.me/premliga_uz/1165"
       }
     ]
   },
