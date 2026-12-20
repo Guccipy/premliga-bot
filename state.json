@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Arsenal» Antonio Nusani yanvardagi asosiy transfer maqsadi qilib belgiladi",
-      "short": "Arsenal Nusani sotib olmoqchi",
-      "body": "«Arsenal» 2027-yilning yanvar oyida «RB Leypsig» vingeri Antonio Nusani o‘z safiga qo‘shib olmoqchi. Bu haqda insayder Devid Ornshteyn USA Network efirida ma'lum qildi.\n\nOrnshteynning so‘zlariga ko‘ra, «kanonirlar» rahbariyati ushbu transfer uchun harakat qilishga tayyor. Biroq nemis klubi 2029-yilgacha shartnomasi bor futbolchini sotishni istamayapti va muzokaralar oson kechmaydi.\n\nJoriy mavsumda 21 yoshli norvegiyalik vinger «RB Leypsig» tarkibida 23 ta o‘yinda 10 ta gol urdi va 10 ta golli uzatma berdi.",
-      "image": "https://britball.net/_nw/157/27319578.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_opredelil_antonio_nusu_glavnoj_transfernoj_celju_na_janvar/2026-12-20-15786"
-    },
-    {
       "title": "💭 «Lids» himoyachisi Muxaremovich «Barselona»da o‘ynashni orzu qilishini tan oldi",
       "short": "Muxaremovich Barselonada o'ynamoqchi",
       "body": "«Lids Yunayted»ning 23 yoshli markaziy himoyachisi Tarik Muxaremovich yoshligidan «Barselona»ga ishqibozlik qilishini va kataloniyaliklar safida o‘ynashni orzu qilishini aytdi. Uning so‘zlariga ko‘ra, bu ishtiyoq unga otasidan o‘tgan.\n\n«Kamp Nou»da to‘p surish men uchun orzuning ro‘yobga chiqishi bo‘lardi. Ko‘ramiz, nima bo‘lar ekan», — dedi bosniyalik futbolchi.\n\nMuxaremovich o‘tgan yozda «Sassuolo»dan 40 million yevro evaziga «Lids»ga o‘tgandi. Uning klub bilan shartnomasi 2031-yilgacha mo‘ljallangan.",
@@ -1333,6 +1325,10 @@
       {
         "short": "Amorim MYudagi faoliyati haqida gapirdi",
         "link": "https://t.me/premliga_uz/1158"
+      },
+      {
+        "short": "Arsenal Nusani sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/1160"
       }
     ]
   },
