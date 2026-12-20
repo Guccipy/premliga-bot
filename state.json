@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mateus Kunya «Manchester Yunayted» voqelikdan uzilib qolganini tan oldi",
-      "short": "Kunya «MYu» voqelikdan uzilganini aytdi",
-      "body": "«Manchester Yunayted» hujumchisi Mateus Kunya mavsum boshida jamoa voqelikdan uzilib qolgani va o‘z imkoniyatlariga ortiqcha baho berganini tan oldi. Braziliyalik futbolchining fikricha, Premyer-ligadan tushib ketish xavfini anglash jamoa uchun qo‘shimcha motivatsiya bo‘lishi kerak.\n\n«Yil boshida biz voqelik bilan aloqani yo‘qotdik, jamoaning qayta qurilish jarayoni va intilayotgan maqsadlarimizga xolisona baho bermay qo‘ydik. O‘zimizni juda yuqori qo‘yib yubordik», — dedi Kunya ESPN Brazil nashriga bergan intervyusida.\n\nBraziliyalik hujumchi hozirgi vaziyatda jamoa har qanday raqibni mag‘lub etishga qodirligini, ammo buning uchun avvalo o‘z o‘yinini tartibga solishi kerakligini ta'kidladi.",
-      "image": "https://britball.net/_nw/157/87304402.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/mateus_kunja_priznal_chto_manchester_junajted_poterjal_svjaz_s_realnostju/2026-12-20-15737"
-    },
-    {
       "title": "👀 Roberto De Dzerbi Kodi Gakpo transferiga ehtimol bildirdi, ertasi kuni esa hujumchi «Tottenxem»ga dubl urdi",
       "short": "De Dzerbi Gakpo transferi haqida gapirdi",
       "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi «Liverpul» hujumchisi Kodi Gakponing kelajakdagi transferini istisno etmadi. Qizig‘i shundaki, ushbu bayonotdan ertasi kuniyoq niderlandiyalik futbolchi londonliklar darvozasiga ikkita gol urdi.\n\n«Enfild»dagi o‘yin oldidan De Dzerbidan «shporlar»ning yozda Gakponi sotib olishga bo‘lgan muvaffaqiyatsiz urinishi haqida so‘ralgan edi. Murabbiy bo‘lajak raqib futbolchisi haqida gapirish noto‘g‘ri ekanini, ammo kelajakda nima bo‘lishini ko‘rishni aytdi.\n\nO‘yinda Gakpo 37 va 83-daqiqalarda gol urib, «Liverpul»ga 2:1 hisobida g‘alaba keltirdi va «Tottenxem»ning hujumda yuzaga kelgan muammolarini yaqqol ko‘rsatib qo‘ydi.",
@@ -1369,6 +1361,10 @@
       {
         "short": "Ilijali «Fenerbaxche» prezidentligiga nomzod bo‘lishi…",
         "link": "https://t.me/premliga_uz/1110"
+      },
+      {
+        "short": "Kunya «MYu» voqelikdan uzilganini aytdi",
+        "link": "https://t.me/premliga_uz/1111"
       }
     ]
   },
