@@ -899,16 +899,7 @@
     "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
     "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda"
   ],
-  "queue": [
-    {
-      "title": "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda",
-      "short": "Moyes APLda 500-o'yinini o'tkazmoqda",
-      "body": "«Everton» bosh murabbiyi Devid Moyes klubni APLdagi 500-uchrashuviga olib chiqdi. U 16-turda «Nottingem Forest»ga qarshi bahsda ushbu marrani zabt etdi.\n\nLiganing butun tarixi davomida bir klubda undan ko‘proq o‘yin o‘tkazgan faqat ikki murabbiy bor — Arsen Venger («Arsenal»da 828) va Aleks Fergyuson («Manchester Yunayted»da 810). Moyes «Everton»ni 2002-2013 yillarda boshqargan va 2025 yilda yana jamoaga qaytgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/134/6/share/f4d2b3_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481346-mojes-provodit-500-j-match-apl-vo-glave-evertona-bolshe-tolko-u-venger.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797781731.4309192,
   "recent_originals": [
     "Ник Вольтемаде рассказал о жизни в Италии на фоне неопределённости с будущим в «Ньюкасле»",
@@ -1441,6 +1432,10 @@
       {
         "short": "Roma Gittens transferini faollashtirdi",
         "link": "https://t.me/premliga_uz/1137"
+      },
+      {
+        "short": "Moyes APLda 500-o'yinini o'tkazmoqda",
+        "link": "https://t.me/premliga_uz/1138"
       }
     ]
   },
