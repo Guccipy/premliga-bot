@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
-      "short": "Arteta Maguayr bilan epizoddagi penaltiga e'tiroz bildirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta «Manchester Yunayted» bilan bahsda (3:2) Harri Maguayrning yiqilishi uchun penalti belgilanganini APL saviyasiga mos emas deb hisoblaydi. O‘yinda Gabriel jarima maydonida Maguayrni ushlab qolgandi.\n\n«Men futbolchilarga yettita videorolik ko‘rsatib, unga tegmaslikni tayinlagandim, chunki shunday bo‘lishini yuragim sezgan edi. Ushbu vaziyatni o‘n marta qayta ko‘rib chiqdim: agar bu penalti bo‘lsa, Premyer-liganing har bir bahsida ikkitadan shunaqa nuqtaga ishora qilish mumkin. Bu ligada bu aslo penalti emas», — dedi Arteta.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/176/0/share/b5ce60_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117481760-arteta-ob-11-metrovom-na-maguajre-pokazal-igrokam-sem-rolikov-i-skazal.html"
-    },
-    {
       "title": "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
       "short": "Richards «Arsenal»ning «MYu»ga munosabatini tanqid qildi",
       "body": "«Manchester Siti»ning sobiq himoyachisi Mayka Richards «Arsenal»ning «Manchester Yunayted» ustidan qozongan g‘alabasidan (3:2) so‘ng o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Menimcha, ular birinchi bo‘limda juda yaxshi to‘p surib, haqli ravishda 2:0 hisobida oldinga chiqib olishdi. Ammo urilgan gollardan so‘ng biroz bo‘shashish mumkin deb o‘ylab, «Manchester Yunayted»ga hurmatsizlik qilishgandek tuyuldi».\n\n«Ular sekinroq harakat qila boshladi va xatolarga yo‘l qo‘ydi. Agar tezlikni pasaytirmoqchi bo‘lsangiz, hech bo‘lmaganda to‘pni nazorat qilishingiz kerak. Ikkinchi bo‘limda esa uni juda oson boy berishdi. «Arsenal» — chempion. Jamoa yanada dadilroq o‘ynashini xohlayman», — dedi Richards.",
@@ -1353,6 +1345,10 @@
       {
         "short": "MYu bu mavsum safarda umuman yutmagan yagona klub",
         "link": "https://t.me/premliga_uz/1170"
+      },
+      {
+        "short": "Arteta Maguayr bilan epizoddagi penaltiga e'tiroz…",
+        "link": "https://t.me/premliga_uz/1171"
       }
     ]
   },
