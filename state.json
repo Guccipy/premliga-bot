@@ -899,16 +899,7 @@
     "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
     "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»",
-      "short": "Evra «MYu»ni «Teletuziklar jamoasi» deb atadi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra klubning hozirgi tarkibini keskin tanqid qildi.\n\n«Pogba o'ynagan paytda uni qanchalik tanqid qilishganini eslang. O'sha tarkib bilan hozirgisini solishtirib bo'lmaydi. U paytlarda «Siti» va «Liverpul» kabi kuchli raqiblar bilan kurashib ikkinchi bo'lishgan, Mourinyu buni faoliyatidagi eng katta yutuq deb atagan edi.\n\nBu jamoa esa — Teletuziklar jamoasi. Necha bor o'yinchilarni himoya qildim, boshqalar ularni ayblaganda rahbariyatni nishonga oldim. Ammo hozir Gleyzerlar haqida gapira olmayman, ayb futbolchilarning o'zida. Oxirgi o'rindamiz — haqiqat shu», — dedi Evra.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/338/7/share/320dc8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483387-evra-ob-myu-komanda-telepuzikov-skolko-raz-ya-zashhishhal-igrokov-no-t.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797882169.7502716,
   "recent_originals": [
     "«Тоттенхэм» выкупит Мармуша у «Ман Сити» за 50+10 млн фунтов, если не вылетит из АПЛ",
@@ -1237,6 +1228,10 @@
       {
         "short": "Kerkez tanqidchilarni bloklashi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1204"
+      },
+      {
+        "short": "Evra «MYu»ni «Teletuziklar jamoasi» deb atadi",
+        "link": "https://t.me/premliga_uz/1205"
       }
     ]
   },
