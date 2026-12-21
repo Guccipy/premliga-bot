@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
-      "short": "Giggz nomi aytilgach, muxlislar inglizlarni eslashdi",
-      "body": "Argentinalik muxlislar Rayan Giggzni inglizlarga qaratilgan hayqiriq bilan kutib olishdi.\n\n«Manchester Yunayted»ning sobiq futbolchisi Karlos Tevesning Buenos-Ayresdagi xayrlashuv o'yinida ishtirok etdi. Stadionda uning ismi e'lon qilingan paytda muxlislar «Kim sakramasa, o'sha ingliz» deya baqirishni boshlashdi.\n\nAslida esa Giggz millati bo'yicha valliyalik hisoblanadi. U Uels terma jamoasi safida 64 ta uchrashuv o'tkazgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/318/3/share/30cc84_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483183-argentinskie-fanaty-skandirovali-kto-ne-skachet-tot-anglichanin-posle-.html"
-    },
-    {
       "title": "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
       "short": "Kerkez tanqidchilarni bloklashi haqida gapirdi",
       "body": "«Liverpul» himoyachisi Milosh Kerkez ijtimoiy tarmoqlarda o'zini tanqid qilayotgan odamlarni nima sababdan bloklab qo'yishini tushuntirdi.\n\n«Ha, akkauntlarni bloklayman, shunchaki bu narsalar telefonimda bo'lishini xohlamayman. Birov siz haqingizda shunday gapirsa, yoqarmidi? Men buni ko'rishni istamayman, shuning uchun olib tashlash kerak. Barchasini ko'raman va darhol bloklayman.\n\nMen jamoaga yordam berishga bor e'tiborimni qaratganman. 23 yoshdaman va ko'p narsani yaxshilashim kerak. Ammo klub va murabbiy menga ishonadi, eng muhimi shu», — dedi Kerkez.",
@@ -1245,6 +1237,10 @@
       {
         "short": "Barns Xoland va van Nistelroyning natijasiga yetdi",
         "link": "https://t.me/premliga_uz/1202"
+      },
+      {
+        "short": "Giggz nomi aytilgach, muxlislar inglizlarni eslashdi",
+        "link": "https://t.me/premliga_uz/1203"
       }
     ]
   },
