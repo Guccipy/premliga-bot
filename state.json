@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kantona o'ng qanot vakillarining hokimiyatga kelishi haqida: «Odamlarning umidsizligidan foydalanadigan partiyalar bor — Gitler ham 1933-yilda shunday hokimiyatga kelgan. O'tmishdagi saboq — yagona ustunligimiz»",
-      "short": "Kantona Yevropadagi siyosat haqida gapirdi",
-      "body": "«Manchester Yunayted» va Fransiya milliy jamoasining sobiq forvardi Erik Kantona Yevropada o'ng qanot partiyalari kuchayib borayotganidan xavotir bildirdi.\n\nUning so'zlariga ko'ra, 1929-yildagi iqtisodiy inqiroz va aholining nochor ahvoli oqibatida Gitler hokimiyatga kelgan va Ikkinchi jahon urushi boshlangan edi. Bugungi kunda ham ayrim siyosiy kuchlar ommaning umidsizligidan foydalanmoqda.\n\nKantona hozirgi kunda insoniyatning yagona ustunligi o'tmishdagi voqealar misoli ekanini va bu xatolarni takrorlamaslik zarurligini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/243/4/share/aef6fc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117482434-kantona-o-pravyx-u-vlasti-est-partii-kotorye-polzuyutsya-otchayaniem-i.html"
-    },
-    {
       "title": "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
       "short": "Nevill MYuning Arsenal bilan o'yinini maqtadi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill «Arsenal»dan uchralgan mag'lubiyatdan (2:3) so'ng jamoa o'yinini tahlil qildi.\n\n«Birinchi bo'limda «Yunayted» vaqti-vaqti bilan sust ko'rindi, go'yo ularga xarakter yetishmayotgandek edi. O'sha paytda jamoa qanday qilib 0:3 yoki 0:4 hisobida yutqazmasligi mumkin degan savol tug'ildi.\n\nBiroq so'nggi 25 daqiqa — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Balki 5-2-3 sxemasi Maurisio Pochettinoga keyingi haftalarda yordam berar, bu taktikada jamoa o'zini ancha ishonchli his qildi», — dedi Nevill.",
@@ -1417,6 +1409,10 @@
       {
         "short": "Rayt MYuni qutqaruvchi forvardni aytdi",
         "link": "https://t.me/premliga_uz/1185"
+      },
+      {
+        "short": "Kantona Yevropadagi siyosat haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1186"
       }
     ]
   },
