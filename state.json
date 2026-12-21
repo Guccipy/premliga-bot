@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤔 Devid Moyes va «Everton»ning cheksiz azoblari: o'zgarishlar vaqti keldimi?",
-      "short": "Moyes va Evertonning muammolari",
-      "body": "Devid Moyes boshqaruvidagi «Everton» APLda antirekord o'rnatdi — mersisaydliklar shotlandiyalik murabbiy qo'l ostidagi 500 o'yinda 156-mag'lubiyatni qabul qilib olishdi. Birorta klub bitta murabbiy bilan bunchalik ko'p yutqazmagan.\n\nJamoa so'nggi 6 o'yinda g'alaba qozonmadi va xavfli hududdan bor-yo'g'i 6 ochko yuqorida bormoqda. «Nottingem Forest»ga qarshi uchrashuvdan (1:2) keyin Moyes jamoaning yagona markaziy hujumchisi Terno Barrini omma oldida tanqid qildi.\n\nEhtiyotkor taktika va qoniqarsiz natijalar fonida Moyesning kelajagi so'roq ostida qolmoqda.",
-      "image": "https://britball.net/_nw/158/65107663.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/dehvid_mojes_i_beskonechnye_stradanija_ehvertona_prishlo_li_vremja_peremen/2026-12-21-15817"
-    },
-    {
       "title": "👀 «Arsenal» va «Manchester Siti» Jivayro Ridga da'vogarlik qilmoqda",
       "short": "Arsenal va Siti Ridga qiziqmoqda",
       "body": "Daily Briefing xabariga ko'ra, «Arsenal» va «Manchester Siti» «Feyenoord»ning o'ng qanot himoyachisi Jivayro Ridni 2027-yil uchun ehtimoliy xarid sifatida ko'rib chiqmoqda.\n\n20 yoshli niderlandiyalik futbolchini «Liverpul» ham kuzatmoqda, shuningdek unga «Bavariya» va «Inter» qiziqish bildirgan. Rid ushbu mavsumda Niderlandiya chempionatida 6 ta assist qayd etdi va Chempionlar ligasida ham bitta gol urdi.\n\nO'tgan yozda «Feyenoord» «Roma» va «Nottingem Forest» takliflarini rad etgan edi. Rotterdamliklar o'z himoyachisini 50 million yevro yoki undan ko'proqqa baholamoqda.",
@@ -1429,6 +1421,10 @@
       {
         "short": "APL 16-turining asosiy mavzulari",
         "link": "https://t.me/premliga_uz/1182"
+      },
+      {
+        "short": "Moyes va Evertonning muammolari",
+        "link": "https://t.me/premliga_uz/1183"
       }
     ]
   },
