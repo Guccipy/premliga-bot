@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      15495,
-      15496,
-      15497,
-      15498,
-      15499,
-      15500,
-      15502,
       15507,
       15503,
       15504,
@@ -300,13 +293,16 @@
       15792,
       15808,
       15813,
-      15816
+      15816,
+      15797,
+      15811,
+      15814,
+      15815,
+      15817,
+      15818,
+      15819
     ],
     "sportsru": [
-      1117464238,
-      1117464245,
-      1117464264,
-      1117464273,
       1117464200,
       1117464325,
       1117464367,
@@ -602,7 +598,11 @@
       1117481902,
       1117482189,
       1117482290,
-      1117482305
+      1117482305,
+      1117482434,
+      1117482446,
+      1117482551,
+      1117482606
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 Xoland APLning 148 o‘yinida 150 ta samarali harakat qayd etib, Shirerning rekordini takrorladi",
-    "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
-    "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»",
-    "📉 Nabi Keyta — Teamtalk talqiniga ko‘ra APL davrida «Liverpul»ning eng yomon transferi. Balotelli — 2-o‘rinda, Nunyes — 5-o‘rinda, Barkolya — 10-o‘rinda",
-    "📉 Arbeloaning «Fulxem»i APLda ketma-ket 8 o‘yindan beri g‘alaba qozonmayapti. Bugun — «Lids» bilan 0:3",
-    "🗣 Din Eshton: «Doim Jerrard, Lempard yoki Skoulzdan kim yaxshiroq deb bahslashishardi. Ammo Stiven ularga, Runi va Bekxemga qaraganda mutlaqo boshqa darajada edi, u tamoman o‘zgacha o‘yinchi bo‘lgan»",
-    "📊 «Liverpul» «Tottenxem»ga qarshi so‘nggi 6 o‘yinda umumiy 16:4 hisobi bilan 5 g‘alaba va bir durang qayd etdi",
-    "📉 «Tottenxem» APLda ketma-ket 4 o‘yindan beri g‘alaba qozonmayapti — ikki mag‘lubiyat va ikki durang",
     "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi",
     "💰 «Liverpul» Artur Avom bo‘yicha taklif tayyorlamoqda: transfer 12 mln yevroga tushishi mumkin",
     "⚡️ Xolandning dubli «Manchester Siti»ga g‘alaba keltirdi, «Lids» «Fulxem» darvozasiga uchta to‘p kiritdi, «Bornmut» esa «Koventri» bilan ochko yo‘qotdi",
@@ -897,19 +889,76 @@
     "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan",
     "😈 Messi Tevesning xayrlashuv o‘yiniga keldi va YeChL finalida ikki bor mag‘lub etgan «MYu» afsonalari bilan iliq quchoqlashdi",
     "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi",
-    "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda"
+    "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda",
+    "🔍 «Manchester Yunayted» inqirozi, Donnarummaning xatolari va «Lids» orzulari: APL 16-turining besh asosiy mavzusi",
+    "🤔 Devid Moyes va «Everton»ning cheksiz azoblari: o'zgarishlar vaqti keldimi?",
+    "👀 «Arsenal» va «Manchester Siti» Jivayro Ridga da'vogarlik qilmoqda",
+    "🗣 Ian Rayt «Manchester Yunayted»ni quyi ligaga tushib ketishdan qutqarishi mumkin bo'lgan hujumchini aytdi",
+    "🗣 Kantona o'ng qanot vakillarining hokimiyatga kelishi haqida: «Odamlarning umidsizligidan foydalanadigan partiyalar bor — Gitler ham 1933-yilda shunday hokimiyatga kelgan. O'tmishdagi saboq — yagona ustunligimiz»",
+    "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
+    "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
+    "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»"
   ],
-  "queue": [],
-  "gemini_next": 1797848432.283322,
+  "queue": [
+    {
+      "title": "🤔 Devid Moyes va «Everton»ning cheksiz azoblari: o'zgarishlar vaqti keldimi?",
+      "short": "Moyes va Evertonning muammolari",
+      "body": "Devid Moyes boshqaruvidagi «Everton» APLda antirekord o'rnatdi — mersisaydliklar shotlandiyalik murabbiy qo'l ostidagi 500 o'yinda 156-mag'lubiyatni qabul qilib olishdi. Birorta klub bitta murabbiy bilan bunchalik ko'p yutqazmagan.\n\nJamoa so'nggi 6 o'yinda g'alaba qozonmadi va xavfli hududdan bor-yo'g'i 6 ochko yuqorida bormoqda. «Nottingem Forest»ga qarshi uchrashuvdan (1:2) keyin Moyes jamoaning yagona markaziy hujumchisi Terno Barrini omma oldida tanqid qildi.\n\nEhtiyotkor taktika va qoniqarsiz natijalar fonida Moyesning kelajagi so'roq ostida qolmoqda.",
+      "image": "https://britball.net/_nw/158/65107663.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/dehvid_mojes_i_beskonechnye_stradanija_ehvertona_prishlo_li_vremja_peremen/2026-12-21-15817"
+    },
+    {
+      "title": "👀 «Arsenal» va «Manchester Siti» Jivayro Ridga da'vogarlik qilmoqda",
+      "short": "Arsenal va Siti Ridga qiziqmoqda",
+      "body": "Daily Briefing xabariga ko'ra, «Arsenal» va «Manchester Siti» «Feyenoord»ning o'ng qanot himoyachisi Jivayro Ridni 2027-yil uchun ehtimoliy xarid sifatida ko'rib chiqmoqda.\n\n20 yoshli niderlandiyalik futbolchini «Liverpul» ham kuzatmoqda, shuningdek unga «Bavariya» va «Inter» qiziqish bildirgan. Rid ushbu mavsumda Niderlandiya chempionatida 6 ta assist qayd etdi va Chempionlar ligasida ham bitta gol urdi.\n\nO'tgan yozda «Feyenoord» «Roma» va «Nottingem Forest» takliflarini rad etgan edi. Rotterdamliklar o'z himoyachisini 50 million yevro yoki undan ko'proqqa baholamoqda.",
+      "image": "https://britball.net/_nw/158/32840620.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/arsenal_i_manchester_siti_pretendujut_na_dzhivajro_rida/2026-12-21-15818"
+    },
+    {
+      "title": "🗣 Ian Rayt «Manchester Yunayted»ni quyi ligaga tushib ketishdan qutqarishi mumkin bo'lgan hujumchini aytdi",
+      "short": "Rayt MYuni qutqaruvchi forvardni aytdi",
+      "body": "«Arsenal» afsonasi Ian Raytning fikricha, «Kristal Pelas» forvardi Jan-Filipp Matetaning transferi «Manchester Yunayted»ning mavsumini o'zgartirib, ularni APLdan tushib ketishdan saqlab qolishi mumkin. U Matetaning hatto xavfli hududda kurashayotgan jamoada ham muntazam gol urayotganini yuqori baholadi.\n\nBiroq «Kristal Pelas» yanvarda o'z yetakchisini sotmoqchi emas. Klub rahbariyati va bosh murabbiy Tomas Frank hujumchining APLda qolish kurashidagi hissasini har qanday transfer pulidan muhimroq deb hisoblaydi.\n\nFrank Mateta 100 foiz jamoada qolishini ta'kidlagan.",
+      "image": "https://britball.net/_nw/158/30539623.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ian_rajt_nazval_napadajushhego_sposobnogo_spasti_manchester_junajted_ot_vyleta/2026-12-21-15819"
+    },
+    {
+      "title": "🗣 Kantona o'ng qanot vakillarining hokimiyatga kelishi haqida: «Odamlarning umidsizligidan foydalanadigan partiyalar bor — Gitler ham 1933-yilda shunday hokimiyatga kelgan. O'tmishdagi saboq — yagona ustunligimiz»",
+      "short": "Kantona Yevropadagi siyosat haqida gapirdi",
+      "body": "«Manchester Yunayted» va Fransiya milliy jamoasining sobiq forvardi Erik Kantona Yevropada o'ng qanot partiyalari kuchayib borayotganidan xavotir bildirdi.\n\nUning so'zlariga ko'ra, 1929-yildagi iqtisodiy inqiroz va aholining nochor ahvoli oqibatida Gitler hokimiyatga kelgan va Ikkinchi jahon urushi boshlangan edi. Bugungi kunda ham ayrim siyosiy kuchlar ommaning umidsizligidan foydalanmoqda.\n\nKantona hozirgi kunda insoniyatning yagona ustunligi o'tmishdagi voqealar misoli ekanini va bu xatolarni takrorlamaslik zarurligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/243/4/share/aef6fc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117482434-kantona-o-pravyx-u-vlasti-est-partii-kotorye-polzuyutsya-otchayaniem-i.html"
+    },
+    {
+      "title": "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
+      "short": "Nevill MYuning Arsenal bilan o'yinini maqtadi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill «Arsenal»dan uchralgan mag'lubiyatdan (2:3) so'ng jamoa o'yinini tahlil qildi.\n\n«Birinchi bo'limda «Yunayted» vaqti-vaqti bilan sust ko'rindi, go'yo ularga xarakter yetishmayotgandek edi. O'sha paytda jamoa qanday qilib 0:3 yoki 0:4 hisobida yutqazmasligi mumkin degan savol tug'ildi.\n\nBiroq so'nggi 25 daqiqa — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Balki 5-2-3 sxemasi Maurisio Pochettinoga keyingi haftalarda yordam berar, bu taktikada jamoa o'zini ancha ishonchli his qildi», — dedi Nevill.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/244/6/share/ae1717_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117482446-nevill-pro-23-s-arsenalom-poslednie-25-minut-matcha-eto-luchshee-chto-.html"
+    },
+    {
+      "title": "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
+      "short": "Chicharito Ronalduning gollari haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq hujumchisi Xavyer Ernandes («Chicharito») Krishtianu Ronalduning 30 yoshdan keyingi sermahsulligiga e'tibor qaratdi.\n\n«Krishtianu Ronaldu 30 yoshdan keyin yanada yaxshiroq bo'ldi. U 30 yoshga qadar Portugaliya safida 52 ta gol urgan bo'lsa, 30 yoshdan keyin nechta urdi? 83 ta! \n\nShunday ekan, agar 30 dan oshgan bo'lsangiz va o'zingizni rivojlantirishga kech emasmi deb ikkilanayotgan bo'lsangiz, bilingki, u butun yoshlik davridagidan ko'proq gol urdi. Siz hali ham yaxshiroq bo'lishingiz mumkin», — deb yozdi Ernandes.\n\nBugungi kunda 41 yoshli Ronaldu faoliyatidagi 1351 ta bahsda 991 ta gol urgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/255/1/share/9fc69f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117482551-chicharito-ronaldu-zabil-52-gola-za-portugaliyu-do-30-let-a-posle-83-e.html"
+    },
+    {
+      "title": "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»",
+      "short": "Kin va Richards Reshford ustida bahslashdi",
+      "body": "Sky Sports efirida «MYu» afsonasi Roy Kin va Mayka Richards «Arsenal»ga qarshi o'yindan (2:3) so'ng Markus Reshfordning formasini muhokama qilishdi.\n\nKin hujumchining o'z imkoniyatlaridan to'liq foydalanmayotganini, o'tmishdagi yutuqlar bilan yashash kerak emasligini va hozir natija kerakligini qattiq tanqid qildi. Richards esa Reshford endigina jarohatdan qaytganini va hamma mas'uliyatni bir kishiga yuklash nohaqlik ekanini aytib, forvardni himoya qilishga urindi.\n\nBunga javoban Kin Richardsni do'stlik sababli Markusni himoya qilishda aybladi, ammo Mayka studiyada mutlaqo xolis fikr bildirayotganini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/260/6/share/f3ba26_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117482606-kin-richardsu-ob-igre-reshforda-ty-zashhishhaesh-ego-vy-priyateli-vypi.html"
+    }
+  ],
+  "gemini_next": 1797850953.1439476,
   "recent_originals": [
-    "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
-    "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
-    "«Сафонов – один из лучших вратарей мира, он лучше Мартинеса, Доннаруммы и Симона. Он внушает больше уверенности и больше влияет на результаты команды». Экс-велогонщик Пино о Матвее",
-    "Аморим о работе в «Милане» после увольнения из «МЮ»: «Счастлив. После сложного периода в карьере чувствовать себя частью великого клуба – нечто особенное»",
-    "Роберто Де Дзерби допустил досрочное прекращение аренды Михаила Мудрика",
-    "Назначение Джона Брукса на матч с «Челси» может обрадовать болельщиков «Астон Виллы»",
-    "«Челси» следит за игроком, которого сравнивают с Декланом Райсом",
-    "«Фенербахче» активизировал попытки арендовать игрока «Арсенала»",
     "«Байер» отклонил предложение «Эвертона» в размере 60 млн евро за Кристиана Кофане",
     "«Манчестер Юнайтед» узнал стоимость трансфера Дониелла Малена",
     "Де Дзерби не знает, останется ли Мудрик в «Тоттенхэме» до конца сезона: «Нам нужно разобраться с его травмой и физическим состоянием. Потом поговорим с ним и с «Челси»",
@@ -1051,7 +1100,15 @@
     "Макс Рашден вступился за Дэвида Мойеса после критики фанатов «Эвертона»",
     "«Арсенал» лидирует в АПЛ с 6-очковым отрывом на Рождество впервые с 1932 года",
     "Артета удивлен 20-м местом «МЮ»: «Им сильно не везет, могли бы набрать гораздо больше очков. Почеттино привьет уверенность и характер, и у них все будет хорошо»",
-    "«Челси» примет «Астон Виллу» в 16-м туре АПЛ. Начало матча – в 23:00"
+    "«Челси» примет «Астон Виллу» в 16-м туре АПЛ. Начало матча – в 23:00",
+    "Кризис «Манчестер Юнайтед», ошибки Доннаруммы и мечты «Лидса»: пять главных тем 16-го тура АПЛ",
+    "Дэвид Мойес и бесконечные страдания «Эвертона»: пришло ли время перемен?",
+    "«Арсенал» и «Манчестер Сити» претендуют на Дживайро Рида",
+    "Иан Райт назвал нападающего, способного спасти «Манчестер Юнайтед» от вылета",
+    "Кантона о правых у власти: «Есть партии, которые пользуются отчаянием – из-за этого Гитлер пришел к власти в 1933-м. Наличие примера в прошлом – наше единственное преимущество»",
+    "Невилл про 2:3 с «Арсеналом»: «Последние 25 минут матча – это лучшее, что я видел в исполнении «МЮ» за долгое время. Команда чувствовала себя уверенно в схеме 5-2-3»",
+    "Чичарито: «Роналду забил 52 гола за Португалию до 30 лет, а после – 83. Если вам уже за 30 и вы задаетесь вопросом, не поздно ли стать в чем-то лучше, – знайте: после 30 он забил больше»",
+    "Кин – Ричардсу об игре Рэшфорда: «Ты защищаешь его, вы приятели, выпивали на прошлой неделе, стоит что-то сказать – начинаешь обижаться». Майка ответил: «Я сохраняю объективность»"
   ],
   "daily": {
     "2026-12-20": [
@@ -1368,9 +1425,12 @@
       {
         "short": "«Arsenal» 1932-yildan beri 6 ochko farq bilan yetakchi",
         "link": "https://t.me/premliga_uz/1181"
+      },
+      {
+        "short": "APL 16-turining asosiy mavzulari",
+        "link": "https://t.me/premliga_uz/1182"
       }
     ]
   },
-  "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 10:10 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-20"
 }
