@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15503,
-      15504,
-      15505,
-      15506,
-      15508,
-      15509,
       15510,
       15511,
       15514,
@@ -300,11 +294,15 @@
       15817,
       15818,
       15819,
-      15824
+      15824,
+      15791,
+      15794,
+      15820,
+      15821,
+      15822,
+      15823
     ],
     "sportsru": [
-      1117464200,
-      1117464325,
       1117464367,
       1117464377,
       1117464387,
@@ -602,7 +600,9 @@
       1117482434,
       1117482446,
       1117482551,
-      1117482606
+      1117482606,
+      1117482780,
+      1117482803
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 Iraola boshqaruvida «Liverpul» 25 o‘yinda 14 g‘alaba qozondi. «Qizillar» uning qo‘l ostida 5 bor mag‘lub bo‘ldi",
-    "💰 «Liverpul» Artur Avom bo‘yicha taklif tayyorlamoqda: transfer 12 mln yevroga tushishi mumkin",
-    "⚡️ Xolandning dubli «Manchester Siti»ga g‘alaba keltirdi, «Lids» «Fulxem» darvozasiga uchta to‘p kiritdi, «Bornmut» esa «Koventri» bilan ochko yo‘qotdi",
-    "🗣 «Davom etishimiz kerak»: Daniel Farke «Lids»ning yirik g‘alabasidan so‘ng fikr bildirdi",
-    "🗣 Mareska «Xall» bilan 2:1 haqida: «Man Siti» 80-daqiqagacha har tomonlama mukammal o‘ynadi, ammo gol o‘tkazib yuborgach, qaltiray boshladi. Xoland ikkitadan ko‘proq gol urishi mumkin edi»",
-    "🗣 Iraola «Tottenxem» bilan 2:1 haqida: «Liverpul» vaziyatlar yaratdi va g‘alabaga loyiq edi. Bu yuqori saviyadagi o‘yin bo‘ldi»",
     "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»",
     "🎅 «Men yaxshi Santaman»: Erling Xoland rojdestvo an'anasi haqida hazillashdi",
     "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi",
@@ -897,19 +891,58 @@
     "🗣 Kantona o'ng qanot vakillarining hokimiyatga kelishi haqida: «Odamlarning umidsizligidan foydalanadigan partiyalar bor — Gitler ham 1933-yilda shunday hokimiyatga kelgan. O'tmishdagi saboq — yagona ustunligimiz»",
     "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
     "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
-    "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»"
+    "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»",
+    "🧤 Donnarumma «Manchester Siti»ni tark etib, Italiyaga qaytishi mumkin",
+    "🔄 «Manchester Yunayted» Nussair Mazrauini Archi Braunga almashtirishi mumkin",
+    "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
+    "📉 «Bornmut» «Tottenxem» bilan o‘yinga olti o‘yinlik g‘alabasiz seriya bilan yetib kelmoqda",
+    "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
+    "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi"
   ],
-  "queue": [],
-  "gemini_next": 1797854030.505498,
+  "queue": [
+    {
+      "title": "🔄 «Manchester Yunayted» Nussair Mazrauini Archi Braunga almashtirishi mumkin",
+      "short": "MYu Mazrauini Braunga almashtirishi mumkin",
+      "body": "«Manchester Yunayted» «Fenerbaxche»ning chap qanot himoyachisi Archi Braunni sotib olish variantini ko‘rib chiqmoqda. Mazkur kelishuv doirasida Nussair Mazraui Turkiya klubiga yo‘l olishi mumkin, deb xabar beradi Daily Mail.\n\nMaurisio Pochettino marokashlik himoyachining yanvarda ketishiga ruxsat berishga tayyor. 24 yoshli Braunning shartnomasida 20,4 million funt sterlinglik tovon puli bandi mavjud. Bu cheklangan transfer byudjetiga ega bo‘lgan mankunianliklar uchun qulay variant hisoblanadi.",
+      "image": "https://britball.net/_nw/158/51007503.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/manchester_junajted_mozhet_obmenjat_nussaira_mazraui_na_archi_brauna/2026-12-21-15820"
+    },
+    {
+      "title": "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
+      "short": "Mourinyu Vinisius mish-mishlariga javob berdi",
+      "body": "«Real Madrid» bosh murabbiyi Joze Mourinyu «Arsenal» bilan bog‘liq mish-mishlarga qaramay, mavsum oxirigacha Vinisius Juniorga ishonch bildirishini ma'lum qildi.\n\n«Deportivo»ga qarshi bahsda zaxirada qoldirilgan braziliyalik futbolchi haqida mutaxassis shunday dedi: «Bunday futbolchini zaxirada qoldirish nihoyatda qiyin qaror bo‘ldi. Ishonamanki, vaziyat juda og‘irlashganda, YeChL pley-offining hal qiluvchi bahslarida u biz bilan birga bo‘ladi». OAV xabarlariga ko‘ra, futbolchi o‘yin amaliyotidan norozi, ammo uning qishda emas, yozda ketish ehtimoli yuqori.",
+      "image": "https://britball.net/_nw/158/11972872.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zhoze_mourinju_otvetil_na_slukhi_o_janvarskom_transfere_vinisiusa_zhuniora_v_arsenal/2026-12-21-15822"
+    },
+    {
+      "title": "📉 «Bornmut» «Tottenxem» bilan o‘yinga olti o‘yinlik g‘alabasiz seriya bilan yetib kelmoqda",
+      "short": "Bornmut olti o'yindan beri yutolmayapti",
+      "body": "«Bornmut» 26-dekabr kuni «Tottenxem»ga qarshi bo‘lib o‘tadigan safar o‘yiniga oltita o‘yindan iborat g‘alabasiz seriya bilan yaqinlashmoqda. Shuningdek, yarimhimoyachi Aleks Skottning holati ham noaniq bo‘lib turibdi.\n\nO‘tgan shanba kuni Marko Roze jamoasi «Koventri» bilan bahsda (1:1) 89-daqiqada gol o‘tkazib yuborib, g‘alabani qo‘ldan chiqardi. Boshidan jarohat olgan Skottning maydonga tushishi so‘roq ostida. Ayni paytda «Bornmut» APLda 23 ochko bilan o‘ninchi, «Tottenxem» esa to‘rtta o‘yindan beri g‘alaba qozonmay 12-o‘rinda bormoqda.",
+      "image": "https://britball.net/_nw/158/65310040.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/bornmut_podkhodit_k_matchu_s_tottenkhehmom_s_shestimatchevoj_bezvyigryshnoj_seriej/2026-12-21-15823"
+    },
+    {
+      "title": "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
+      "short": "Luis Enrike APLda o'ynamoqchi",
+      "body": "«Zenit» vingeri Luis Enrike Braziliyaga qaytishi haqidagi xabarlarga izoh berdi va kelajakda Angliya Premer-ligasida o‘ynash istagi borligini bildirdi.\n\n«Muzokaralar bo‘ldi, ammo «Zenit»da qolishga qaror qildim. Gap oilam uchun nima yaxshiroq ekanida edi, ular shu yerda qolishni istashdi. Braziliyaga hozircha qaytish niyatim yo‘q. Chet elda ko‘p yillar to‘p surmoqchiman — bu yerda chempionatlar saviyasi yuqoriroq. Yevropada qolib, yoshim kattaroq bo‘lganda ortga qaytmoqchiman. Angliyada o‘ynashni xohlayman», — dedi futbolchi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/278/0/share/7c9654_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117482780-luis-enrike-peregovory-s-flamengo-velis-no-ya-ostalsya-v-zenite-semya-.html"
+    },
+    {
+      "title": "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
+      "short": "Tottenxem Risharlison bo'yicha kelishdi",
+      "body": "«Tottenxem» hujumchi Risharlisonning «Trabzonspor»ga transferi bo‘yicha kelishuvga erishdi. London klubi 29 yoshli braziliyalik futbolchini 12 million yevro evaziga qo‘yib yuborishga rozi bo‘ldi.\n\nBiroq futbolchining o‘zi ushbu o‘tishga hali rozilik bergani yo‘q. Turkiya klubi 10 million yevroni darhol, yana 2 million yevroni esa bonuslar sifatida to‘laydi. Bundan tashqari, «shporlar» futbolchining keyingi sotuvidan 20 foiz ulush oladi. Joriy mavsumda Risharlison APLda atigi bitta uchrashuvda maydonga tushdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/280/3/share/73597b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117482803-tottenxem-soglasoval-transfer-risharlisona-v-trabzonspor-za-102-mln-ev.html"
+    }
+  ],
+  "gemini_next": 1797856634.203839,
   "recent_originals": [
-    "«Байер» отклонил предложение «Эвертона» в размере 60 млн евро за Кристиана Кофане",
-    "«Манчестер Юнайтед» узнал стоимость трансфера Дониелла Малена",
-    "Де Дзерби не знает, останется ли Мудрик в «Тоттенхэме» до конца сезона: «Нам нужно разобраться с его травмой и физическим состоянием. Потом поговорим с ним и с «Челси»",
-    "«МЮ» получит от «Реала» более миллиона фунтов за 16-летнего Габриэла, хотя мадридцы обязаны выплатить лишь 300 тысяч. У манкунианцев также будет процент от перепродажи",
-    "Фабрицио Романо оценил шансы «Манчестер Юнайтед» на трансфер Нико Шлоттербека",
-    "От борьбы с дорогими билетами до спасения футбола: на что способны объединённые болельщики",
-    "Федерико Кьеза готов покинуть «Ливерпуль»: три итальянских клуба претендуют на вингера",
-    "Четыре клуба Премьер-лиги рассматривают возвращение Олли Уоткинса в Англию",
     "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
     "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?",
     "Клубы потратили 1,33 млрд долларов на агентские комиссии в 2026-м – второй результат в истории. Английские клубы лидируют с 374 млн",
@@ -1051,7 +1084,15 @@
     "Кантона о правых у власти: «Есть партии, которые пользуются отчаянием – из-за этого Гитлер пришел к власти в 1933-м. Наличие примера в прошлом – наше единственное преимущество»",
     "Невилл про 2:3 с «Арсеналом»: «Последние 25 минут матча – это лучшее, что я видел в исполнении «МЮ» за долгое время. Команда чувствовала себя уверенно в схеме 5-2-3»",
     "Чичарито: «Роналду забил 52 гола за Португалию до 30 лет, а после – 83. Если вам уже за 30 и вы задаетесь вопросом, не поздно ли стать в чем-то лучше, – знайте: после 30 он забил больше»",
-    "Кин – Ричардсу об игре Рэшфорда: «Ты защищаешь его, вы приятели, выпивали на прошлой неделе, стоит что-то сказать – начинаешь обижаться». Майка ответил: «Я сохраняю объективность»"
+    "Кин – Ричардсу об игре Рэшфорда: «Ты защищаешь его, вы приятели, выпивали на прошлой неделе, стоит что-то сказать – начинаешь обижаться». Майка ответил: «Я сохраняю объективность»",
+    "«Ноттингем Форест» победил «Эвертон» и продлил беспроигрышную серию до пяти матчей",
+    "Доннарумма может покинуть «Манчестер Сити» и вернуться в Италию",
+    "«Манчестер Юнайтед» может обменять Нуссаира Мазрауи на Арчи Брауна",
+    "Рождественское проклятие АПЛ: что история говорит о шансах «Манчестер Юнайтед» на спасение",
+    "Жозе Моуринью ответил на слухи о январском трансфере Винисиуса Жуниора в «Арсенал»",
+    "«Борнмут» подходит к матчу с «Тоттенхэмом» с шестиматчевой безвыигрышной серией",
+    "Луис Энрике: «Переговоры с «Фламенго» велись, но я остался в «Зените». Семья хотела остаться, для меня это хорошее место. Хочу провести за границей много лет и поиграть в АПЛ»",
+    "«Тоттенхэм» согласовал трансфер Ришарлисона в «Трабзонспор» за 10+2 млн евро. Форвард еще не дал согласие на переход"
   ],
   "daily": {
     "2026-12-20": [
@@ -1400,9 +1441,12 @@
       {
         "short": "Kin va Richards Reshford ustida bahslashdi",
         "link": "https://t.me/premliga_uz/1189"
+      },
+      {
+        "short": "Donnarumma Man Sitidan ketishi mumkin",
+        "link": "https://t.me/premliga_uz/1190"
       }
     ]
   },
-  "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 11:43 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-20"
 }
