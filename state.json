@@ -900,7 +900,7 @@
     "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi"
   ],
   "queue": [],
-  "gemini_next": 1797830922.3542562,
+  "gemini_next": 1797834648.8161511,
   "recent_originals": [
     "Превью 16-го тура АПЛ: «Арсенал» против «Манчестер Юнайтед», испытание для «Ливерпуля» и возвращение Джексона",
     "Микель Артета не верит в вылет «Манчестер Юнайтед» и предупреждает об опасности команды Почеттино",
@@ -1368,5 +1368,5 @@
     ]
   },
   "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 05:18 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-21 05:30 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
