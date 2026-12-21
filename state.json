@@ -900,7 +900,7 @@
     "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda"
   ],
   "queue": [],
-  "gemini_next": 1797843343.0434127,
+  "gemini_next": 1797844407.452456,
   "recent_originals": [
     "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
     "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
@@ -1372,5 +1372,5 @@
     ]
   },
   "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 07:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-21 09:03 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
