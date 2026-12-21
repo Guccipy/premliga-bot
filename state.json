@@ -1,9 +1,6 @@
 {
   "seen": {
     "britball": [
-      15510,
-      15511,
-      15514,
       15516,
       15517,
       15512,
@@ -300,7 +297,10 @@
       15820,
       15821,
       15822,
-      15823
+      15823,
+      15828,
+      15829,
+      15830
     ],
     "sportsru": [
       1117464367,
@@ -900,7 +900,7 @@
     "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi"
   ],
   "queue": [],
-  "gemini_next": 1797862244.860798,
+  "gemini_next": 1797863169.4459918,
   "recent_originals": [
     "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
     "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?",
@@ -1428,5 +1428,5 @@
     ]
   },
   "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 13:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-21 14:16 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
