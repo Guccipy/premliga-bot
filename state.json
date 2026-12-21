@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15522,
-      15523,
-      15524,
-      15525,
-      15526,
-      15527,
       15528,
       15529,
       15530,
@@ -300,17 +294,15 @@
       15831,
       15832,
       15833,
-      15799
+      15799,
+      15834,
+      15835,
+      15836,
+      15837,
+      15838,
+      15839
     ],
     "sportsru": [
-      1117464528,
-      1117464559,
-      1117464569,
-      1117464619,
-      1117464636,
-      1117464678,
-      1117464701,
-      1117464732,
       1117464875,
       1117464883,
       1117465276,
@@ -602,7 +594,15 @@
       1117482888,
       1117482921,
       1117482939,
-      1117483020
+      1117483020,
+      1117483030,
+      1117483047,
+      1117483100,
+      1117483151,
+      1117483183,
+      1117483221,
+      1117483258,
+      1117483387
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 De Dzerbi «Liverpul» bilan 1:2 haqida: «Nohaqlik. Ko‘plab vaziyatlar yaratdik. Udojini jarima maydonida ochiqchasiga yiqitishdi, u yerda yaqqol penalti bor edi. O‘yin sifati ishonch bag‘ishlamoqda»",
-    "🎅 «Men yaxshi Santaman»: Erling Xoland rojdestvo an'anasi haqida hazillashdi",
-    "🗣 «Bu yerda bo‘lish huquqini har kuni oqlash kerak»: Arteta «Arsenal»dagi yetti yili haqida gapirdi",
-    "🌌 «Bizda galaktikadagi eng yaxshi hakamlar»: Alvaro Arbeloa APLdagi hakamlik ustidan kuldi",
-    "🇹🇷 «Xall Siti» xo‘jayini Adjun Ilijali «Fenerbaxche» prezidentligi uchun kurashishi mumkin",
-    "🗣 Mateus Kunya «Manchester Yunayted» voqelikdan uzilib qolganini tan oldi",
-    "👀 Roberto De Dzerbi Kodi Gakpo transferiga ehtimol bildirdi, ertasi kuni esa hujumchi «Tottenxem»ga dubl urdi",
     "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
     "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
     "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi",
@@ -897,19 +890,67 @@
     "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
     "📉 «Bornmut» «Tottenxem» bilan o‘yinga olti o‘yinlik g‘alabasiz seriya bilan yetib kelmoqda",
     "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
-    "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi"
+    "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
+    "⚡️ 35 yoshli Paskal Gross APLda Rayan Giggzning natijasini takrorladi",
+    "🏥 «Sanderlend» yana 2 futbolchisini yo'qotdi: Rejis Le Bri jarohatlar haqida gapirdi",
+    "🛡 Chempionlar darajasidagi himoya: «Lids Yunayted» muvaffaqiyatining siri nimada?",
+    "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
+    "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
+    "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
+    "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»"
   ],
-  "queue": [],
-  "gemini_next": 1797879371.5097873,
+  "queue": [
+    {
+      "title": "🏥 «Sanderlend» yana 2 futbolchisini yo'qotdi: Rejis Le Bri jarohatlar haqida gapirdi",
+      "short": "Le Bri «Sanderlend»dagi jarohatlar haqida gapirdi",
+      "body": "«Sanderlend» bosh murabbiyi Rejis Le Bri «Kristal Pelas» bilan dramatik durangdan (2:2) so'ng jarohatlar haqida to'xtaldi. «Qora mushuklar» 10 nafar o'yinchisiz maydonga tushib, 0:2 hisobidan keyin Muquele va Dansoning gollari evaziga 1 ochkoni qutqarib qolishdi.\n\nBiroq safga endigina qaytgan Brayan Brobbi yana jarohat oldi. Murabbiy uning eski jarohati qaytalanganini va vaziyat baholanishini ma'lum qildi. Kris Rigg esa toliqqanligi sababli o'ynamagan.\n\nLe Brining aytishicha, Vilson Izidor va Entso Le Fe «Everton» bilan o'yinga yaqin bo'lishi mumkin. Granit Jaka esa jarohati qaytalangani sababli hali maydonga tushishga tayyor emas.",
+      "image": "https://britball.net/_nw/158/96440467.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/sanderlend_poterjal_eshhjo_2_futbolistov_rezhis_le_bri_rasskazal_o_situacii_s_travmami/2026-12-21-15837"
+    },
+    {
+      "title": "🛡 Chempionlar darajasidagi himoya: «Lids Yunayted» muvaffaqiyatining siri nimada?",
+      "short": "«Lids»ning mustahkam himoyasi siri",
+      "body": "«Lids Yunayted» so'nggi 25 yildagi eng yaxshi startini ko'rsatib, Rojdestvoni APL kuchli beshligida kutib oladi. Daniel Farke jamoasi 16 turda 27 ochko to'pladi va bor-yo'g'i 12 ta gol o'tkazib yubordi (har o'yinda o'rtacha 0,75 ta).\n\nKutilayotgan gollar (xGA) ko'rsatkichi bo'yicha «Lids»dan faqat «Arsenal» va «Manchester Siti» ustun bo'lib turibdi. Qizig'i, yorkshirliklar hududiy ustunlikka ega emas — ularning hujumkor uchlikdagi paslari ulushi 50 foizdan kam.\n\nFarke jamoasi to'psiz 5-4-1 yoki 5-3-2 ga o'tadi. Uch markaziy himoyachi tizimi va Ampadu, Tanaka, Longstaff kabi yarimhimoyachilarning mehnati raqiblarni to'xtatish bilan birga tezkor qarshi hujumlarga zamin yaratmoqda.",
+      "image": "https://britball.net/_nw/158/40135124.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/zashhita_urovnja_chempionov_v_chjom_sekret_uspekha_lids_junajted/2026-12-21-15838"
+    },
+    {
+      "title": "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
+      "short": "Barns Xoland va van Nistelroyning natijasiga yetdi",
+      "body": "«Nyukasl» vingeri Xarvi Barns ajoyib o'yin ko'rsatishda davom etmoqda. O'tgan turda u «Brentford» darvozasiga 2 ta gol urib, bitta assist berdi (4:1).\n\nNatijada Barns «Jitek Kommyuniti» stadionidagi APLning barcha 5 uchrashuvida gol urishga muvaffaq bo'ldi. Muayyan stadionda kamida 5 ta o'yin o'tkazib, 100 foizlik gol urish natijasini APLda faqat uch futbolchi qayd etgan: Rud van Nistelroy («Sent-Jeyms Park»), Jeymi Vardi («Xotorns») va Erling Xoland («Selxerst Park»).\n\nBarns joriy mavsum barcha 16 turda qatnashib, 8 ta gol va 3 ta samarali pas muallifiga aylandi. «Nyukasl» so'nggi 5 o'yinning 4 tasida g'alaba qozondi.",
+      "image": "https://britball.net/_nw/158/11563658.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/kharvi_barns_povtoril_redkoe_dostizhenie_ehrlinga_kholanda_i_ruuda_van_nistelroja/2026-12-21-15839"
+    },
+    {
+      "title": "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
+      "short": "Giggz nomi aytilgach, muxlislar inglizlarni eslashdi",
+      "body": "Argentinalik muxlislar Rayan Giggzni inglizlarga qaratilgan hayqiriq bilan kutib olishdi.\n\n«Manchester Yunayted»ning sobiq futbolchisi Karlos Tevesning Buenos-Ayresdagi xayrlashuv o'yinida ishtirok etdi. Stadionda uning ismi e'lon qilingan paytda muxlislar «Kim sakramasa, o'sha ingliz» deya baqirishni boshlashdi.\n\nAslida esa Giggz millati bo'yicha valliyalik hisoblanadi. U Uels terma jamoasi safida 64 ta uchrashuv o'tkazgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/318/3/share/30cc84_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483183-argentinskie-fanaty-skandirovali-kto-ne-skachet-tot-anglichanin-posle-.html"
+    },
+    {
+      "title": "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
+      "short": "Kerkez tanqidchilarni bloklashi haqida gapirdi",
+      "body": "«Liverpul» himoyachisi Milosh Kerkez ijtimoiy tarmoqlarda o'zini tanqid qilayotgan odamlarni nima sababdan bloklab qo'yishini tushuntirdi.\n\n«Ha, akkauntlarni bloklayman, shunchaki bu narsalar telefonimda bo'lishini xohlamayman. Birov siz haqingizda shunday gapirsa, yoqarmidi? Men buni ko'rishni istamayman, shuning uchun olib tashlash kerak. Barchasini ko'raman va darhol bloklayman.\n\nMen jamoaga yordam berishga bor e'tiborimni qaratganman. 23 yoshdaman va ko'p narsani yaxshilashim kerak. Ammo klub va murabbiy menga ishonadi, eng muhimi shu», — dedi Kerkez.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/325/8/share/376b68_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483258-kerkez-banit-kritikuyushhix-ego-lyudej-v-soczsetyax-vam-by-ponravilos-.html"
+    },
+    {
+      "title": "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»",
+      "short": "Evra «MYu»ni «Teletuziklar jamoasi» deb atadi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra klubning hozirgi tarkibini keskin tanqid qildi.\n\n«Pogba o'ynagan paytda uni qanchalik tanqid qilishganini eslang. O'sha tarkib bilan hozirgisini solishtirib bo'lmaydi. U paytlarda «Siti» va «Liverpul» kabi kuchli raqiblar bilan kurashib ikkinchi bo'lishgan, Mourinyu buni faoliyatidagi eng katta yutuq deb atagan edi.\n\nBu jamoa esa — Teletuziklar jamoasi. Necha bor o'yinchilarni himoya qildim, boshqalar ularni ayblaganda rahbariyatni nishonga oldim. Ammo hozir Gleyzerlar haqida gapira olmayman, ayb futbolchilarning o'zida. Oxirgi o'rindamiz — haqiqat shu», — dedi Evra.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/338/7/share/320dc8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483387-evra-ob-myu-komanda-telepuzikov-skolko-raz-ya-zashhishhal-igrokov-no-t.html"
+    }
+  ],
+  "gemini_next": 1797882169.7502716,
   "recent_originals": [
-    "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
-    "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?",
-    "Клубы потратили 1,33 млрд долларов на агентские комиссии в 2026-м – второй результат в истории. Английские клубы лидируют с 374 млн",
-    "Кьеза решил уйти из «Ливерпуля» зимой. Итальянец сыграл лишь несколько минут в этом сезоне",
-    "Будущее Уилла Райта в «Ливерпуле» зависит от восстановления Уго Экитике",
-    "«Пора прибавлять»: Хаби Алонсо оценил прогресс Ромео Лавии",
-    "Томми Элфик рассказал, как детская любовь к «Ливерпулю» привела его в клуб",
-    "Эвра пошутил про разрез глаз экс-партнера по «Манчестер Юнайтед» – и расхохотался вместе с Тевесом 🤨",
     "«Тоттенхэм» выкупит Мармуша у «Ман Сити» за 50+10 млн фунтов, если не вылетит из АПЛ",
     "В Англии начали расследование в отношении «Халла». Клуб подозревают в получении кредита под залог стадиона без разрешения регулятора",
     "Джанлуиджи Доннарумма не намерен покидать «Манчестер Сити», несмотря на критику",
@@ -1051,231 +1092,17 @@
     "Жозе Моуринью ответил на слухи о январском трансфере Винисиуса Жуниора в «Арсенал»",
     "«Борнмут» подходит к матчу с «Тоттенхэмом» с шестиматчевой безвыигрышной серией",
     "Луис Энрике: «Переговоры с «Фламенго» велись, но я остался в «Зените». Семья хотела остаться, для меня это хорошее место. Хочу провести за границей много лет и поиграть в АПЛ»",
-    "«Тоттенхэм» согласовал трансфер Ришарлисона в «Трабзонспор» за 10+2 млн евро. Форвард еще не дал согласие на переход"
+    "«Тоттенхэм» согласовал трансфер Ришарлисона в «Трабзонспор» за 10+2 млн евро. Форвард еще не дал согласие на переход",
+    "В 35 лет Паскаль Гросс повторил достижение Райана Гиггза в АПЛ",
+    "«Сандерленд» потерял ещё 2 футболистов: Режис Ле Бри рассказал о ситуации с травмами",
+    "Защита уровня чемпионов: В чём секрет успеха «Лидс Юнайтед»?",
+    "Харви Барнс повторил редкое достижение Эрлинга Холанда и Рууда ван Нистелроя",
+    "Аргентинские фанаты скандировали «Кто не скачет, тот англичанин» после объявления имени Гиггза на прощальном матче Тевеса. Райан – валлиец",
+    "Андрей Канчельскис: «Должны работать футбольные люди, а американцы в «МЮ» не такие. Думаю, они останутся в АПЛ, это будет для них поучительный год»",
+    "Керкез банит критикующих его людей в соцсетях: «Вам бы понравилось, если бы кто-то так о вас говорил? Мне не нужно, чтобы это было у меня в телефоне»",
+    "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»"
   ],
   "daily": {
-    "2026-12-20": [
-      {
-        "short": "MYu va Everton Stounzga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1093"
-      },
-      {
-        "short": "Mareska Donnarummani qo‘llab-quvvatladi",
-        "link": "https://t.me/premliga_uz/1094"
-      },
-      {
-        "short": "Keyta «Liverpul»ning eng yomon transferi deb topildi",
-        "link": "https://t.me/premliga_uz/1095"
-      },
-      {
-        "short": "«Fulxem» qatorasiga 8 o‘yinda g‘alaba qozonmadi",
-        "link": "https://t.me/premliga_uz/1096"
-      },
-      {
-        "short": "Eshton Jerrardni boshqa darajadagi o‘yinchi deb atadi",
-        "link": "https://t.me/premliga_uz/1097"
-      },
-      {
-        "short": "«Liverpul» «Tottenxem»ga deyarli 2 yildan beri…",
-        "link": "https://t.me/premliga_uz/1098"
-      },
-      {
-        "short": "«Tottenxem» APLda ketma-ket 4 o‘yinda g‘alaba qozonmadi",
-        "link": "https://t.me/premliga_uz/1099"
-      },
-      {
-        "short": "Iraola «Liverpul» bilan 25 o‘yinda 14 ta g‘alaba…",
-        "link": "https://t.me/premliga_uz/1100"
-      },
-      {
-        "short": "Liverpul Avom transferiga tayyorlanmoqda",
-        "link": "https://t.me/premliga_uz/1101"
-      },
-      {
-        "short": "APLda shanba kungi o‘yinlar natijalari",
-        "link": "https://t.me/premliga_uz/1102"
-      },
-      {
-        "short": "Farke Lidsning yirik g‘alabasiga baho berdi",
-        "link": "https://t.me/premliga_uz/1103"
-      },
-      {
-        "short": "Mareska Xall ustidan qozonilgan g‘alaba haqida",
-        "link": "https://t.me/premliga_uz/1104"
-      },
-      {
-        "short": "Iraola Tottenxem bilan o‘yin haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1105"
-      },
-      {
-        "short": "De Dzerbi Liverpul bilan o‘yindagi hakamlikni tanqid…",
-        "link": "https://t.me/premliga_uz/1106"
-      },
-      {
-        "short": "Xoland rojdestvo an'anasi haqida hazillashdi",
-        "link": "https://t.me/premliga_uz/1107"
-      },
-      {
-        "short": "Arteta «Arsenal»dagi yetti yili haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1108"
-      },
-      {
-        "short": "Arbeloa APL hakamlari ustidan kuldi",
-        "link": "https://t.me/premliga_uz/1109"
-      },
-      {
-        "short": "Ilijali «Fenerbaxche» prezidentligiga nomzod bo‘lishi…",
-        "link": "https://t.me/premliga_uz/1110"
-      },
-      {
-        "short": "Kunya «MYu» voqelikdan uzilganini aytdi",
-        "link": "https://t.me/premliga_uz/1111"
-      },
-      {
-        "short": "De Dzerbi Gakpo transferi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1112"
-      },
-      {
-        "short": "«Arsenal» va «Real» Froxoldtga da'vogar",
-        "link": "https://t.me/premliga_uz/1113"
-      },
-      {
-        "short": "Xulian Arauxo «Bornmut»dan ketishi mumkin",
-        "link": "https://t.me/premliga_uz/1114"
-      },
-      {
-        "short": "Meddison belgilanmagan penaltidan norozi",
-        "link": "https://t.me/premliga_uz/1115"
-      },
-      {
-        "short": "Kantona futbol va san'at haqida",
-        "link": "https://t.me/premliga_uz/1116"
-      },
-      {
-        "short": "APL to‘plar tufayli Pumaga murojaat qildi",
-        "link": "https://t.me/premliga_uz/1117"
-      },
-      {
-        "short": "Arteta o‘zining kun tartibi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1118"
-      },
-      {
-        "short": "Pochettino «MYu»ning g‘alabasiga ishonishga chaqirdi",
-        "link": "https://t.me/premliga_uz/1119"
-      },
-      {
-        "short": "Arteta APL darajasini so‘nggi yillardagi eng yuqorisi…",
-        "link": "https://t.me/premliga_uz/1121"
-      },
-      {
-        "short": "Jo Xart Donnarummani qo‘llab-quvvatladi",
-        "link": "https://t.me/premliga_uz/1122"
-      },
-      {
-        "short": "«Al-Nasr» Simakanni «MYu»ga qo‘yib yubormoqchi emas",
-        "link": "https://t.me/premliga_uz/1123"
-      },
-      {
-        "short": "«Everton» va «Brayton» Xolandga o‘xshash forvard…",
-        "link": "https://t.me/premliga_uz/1124"
-      },
-      {
-        "short": "«MYu» Raul Asensio transferidan voz kechdi",
-        "link": "https://t.me/premliga_uz/1125"
-      },
-      {
-        "short": "Trent yana «Liverpul» bilan bog‘lanmoqda",
-        "link": "https://t.me/premliga_uz/1126"
-      },
-      {
-        "short": "Jordon Ayb 7-divizion klubiga o‘tdi",
-        "link": "https://t.me/premliga_uz/1127"
-      },
-      {
-        "short": "Xaralampos Kostulasning qissasi",
-        "link": "https://t.me/premliga_uz/1128"
-      },
-      {
-        "short": "Kunya Pochettinoning ta'siri haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1129"
-      },
-      {
-        "short": "Kleverli «Rusenborg»ni boshqardi",
-        "link": "https://t.me/premliga_uz/1130"
-      },
-      {
-        "short": "Arsenal muxlislari Xolandni chaqirishdi",
-        "link": "https://t.me/premliga_uz/1133"
-      },
-      {
-        "short": "Roma Ait-Nuri uchun kurashga qo'shildi",
-        "link": "https://t.me/premliga_uz/1134"
-      },
-      {
-        "short": "Barselona Krupi holatini kuzatmoqda",
-        "link": "https://t.me/premliga_uz/1135"
-      },
-      {
-        "short": "MYu muxlislari futbolchilarni tanqid qildi",
-        "link": "https://t.me/premliga_uz/1136"
-      },
-      {
-        "short": "Roma Gittens transferini faollashtirdi",
-        "link": "https://t.me/premliga_uz/1137"
-      },
-      {
-        "short": "Moyes APLda 500-o'yinini o'tkazmoqda",
-        "link": "https://t.me/premliga_uz/1138"
-      },
-      {
-        "short": "Kantona zamonaviy futbol haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1139"
-      },
-      {
-        "short": "Iraola van Deykning qaytishi haqida",
-        "link": "https://t.me/premliga_uz/1141"
-      },
-      {
-        "short": "Smertin Akinfeevni eng yaxshi deb atadi",
-        "link": "https://t.me/premliga_uz/1142"
-      },
-      {
-        "short": "«MYu» Baldeni ijaraga olishi mumkin",
-        "link": "https://t.me/premliga_uz/1143"
-      },
-      {
-        "short": "Nevill «MYu» transferlari haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1144"
-      },
-      {
-        "short": "Tsolis «Arsenal»dagi ilk golini urdi",
-        "link": "https://t.me/premliga_uz/1145"
-      },
-      {
-        "short": "«MYu»da 1963/64 yildan beri eng yomon seriya",
-        "link": "https://t.me/premliga_uz/1146"
-      },
-      {
-        "short": "APLda 16-tur bahslari bo‘lib o‘tdi",
-        "link": "https://t.me/premliga_uz/1147"
-      },
-      {
-        "short": "«Chelsi» — «Aston Villa» o‘yini anonsi",
-        "link": "https://t.me/premliga_uz/1148"
-      },
-      {
-        "short": "Brunu «Arsenal»ga penaltidan gol urdi",
-        "link": "https://t.me/premliga_uz/1149"
-      },
-      {
-        "short": "«Arsenal»ning penaltisiz rekord seriyasi uzildi",
-        "link": "https://t.me/premliga_uz/1150"
-      },
-      {
-        "short": "Grin «MYu» foydasiga penaltini tanqid qildi",
-        "link": "https://t.me/premliga_uz/1151"
-      }
-    ],
     "2026-12-21": [
       {
         "short": "«MYu» «Arsenal» xatosidan so‘ng gol urdi",
@@ -1425,8 +1252,13 @@
         "short": "Tottenxem Risharlison bo'yicha kelishdi",
         "link": "https://t.me/premliga_uz/1195"
       }
+    ],
+    "2026-12-22": [
+      {
+        "short": "Gross APLda Giggzning natijasini takrorladi",
+        "link": "https://t.me/premliga_uz/1199"
+      }
     ]
   },
-  "digest_sent": "2026-12-21",
-  "last_error": "2026-12-21 18:46 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-21"
 }
