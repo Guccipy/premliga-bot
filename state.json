@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔄 «Manchester Yunayted» Nussair Mazrauini Archi Braunga almashtirishi mumkin",
-      "short": "MYu Mazrauini Braunga almashtirishi mumkin",
-      "body": "«Manchester Yunayted» «Fenerbaxche»ning chap qanot himoyachisi Archi Braunni sotib olish variantini ko‘rib chiqmoqda. Mazkur kelishuv doirasida Nussair Mazraui Turkiya klubiga yo‘l olishi mumkin, deb xabar beradi Daily Mail.\n\nMaurisio Pochettino marokashlik himoyachining yanvarda ketishiga ruxsat berishga tayyor. 24 yoshli Braunning shartnomasida 20,4 million funt sterlinglik tovon puli bandi mavjud. Bu cheklangan transfer byudjetiga ega bo‘lgan mankunianliklar uchun qulay variant hisoblanadi.",
-      "image": "https://britball.net/_nw/158/51007503.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/manchester_junajted_mozhet_obmenjat_nussaira_mazraui_na_archi_brauna/2026-12-21-15820"
-    },
-    {
       "title": "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
       "short": "Mourinyu Vinisius mish-mishlariga javob berdi",
       "body": "«Real Madrid» bosh murabbiyi Joze Mourinyu «Arsenal» bilan bog‘liq mish-mishlarga qaramay, mavsum oxirigacha Vinisius Juniorga ishonch bildirishini ma'lum qildi.\n\n«Deportivo»ga qarshi bahsda zaxirada qoldirilgan braziliyalik futbolchi haqida mutaxassis shunday dedi: «Bunday futbolchini zaxirada qoldirish nihoyatda qiyin qaror bo‘ldi. Ishonamanki, vaziyat juda og‘irlashganda, YeChL pley-offining hal qiluvchi bahslarida u biz bilan birga bo‘ladi». OAV xabarlariga ko‘ra, futbolchi o‘yin amaliyotidan norozi, ammo uning qishda emas, yozda ketish ehtimoli yuqori.",
@@ -1445,6 +1437,10 @@
       {
         "short": "Donnarumma Man Sitidan ketishi mumkin",
         "link": "https://t.me/premliga_uz/1190"
+      },
+      {
+        "short": "MYu Mazrauini Braunga almashtirishi mumkin",
+        "link": "https://t.me/premliga_uz/1191"
       }
     ]
   },
