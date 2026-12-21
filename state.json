@@ -899,16 +899,7 @@
     "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
     "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»",
-      "short": "Kin va Richards Reshford ustida bahslashdi",
-      "body": "Sky Sports efirida «MYu» afsonasi Roy Kin va Mayka Richards «Arsenal»ga qarshi o'yindan (2:3) so'ng Markus Reshfordning formasini muhokama qilishdi.\n\nKin hujumchining o'z imkoniyatlaridan to'liq foydalanmayotganini, o'tmishdagi yutuqlar bilan yashash kerak emasligini va hozir natija kerakligini qattiq tanqid qildi. Richards esa Reshford endigina jarohatdan qaytganini va hamma mas'uliyatni bir kishiga yuklash nohaqlik ekanini aytib, forvardni himoya qilishga urindi.\n\nBunga javoban Kin Richardsni do'stlik sababli Markusni himoya qilishda aybladi, ammo Mayka studiyada mutlaqo xolis fikr bildirayotganini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/260/6/share/f3ba26_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117482606-kin-richardsu-ob-igre-reshforda-ty-zashhishhaesh-ego-vy-priyateli-vypi.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797850953.1439476,
   "recent_originals": [
     "«Байер» отклонил предложение «Эвертона» в размере 60 млн евро за Кристиана Кофане",
@@ -1405,6 +1396,10 @@
       {
         "short": "Chicharito Ronalduning gollari haqida gapirdi",
         "link": "https://t.me/premliga_uz/1188"
+      },
+      {
+        "short": "Kin va Richards Reshford ustida bahslashdi",
+        "link": "https://t.me/premliga_uz/1189"
       }
     ]
   },
