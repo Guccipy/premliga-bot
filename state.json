@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Arsenal» va «Manchester Siti» Jivayro Ridga da'vogarlik qilmoqda",
-      "short": "Arsenal va Siti Ridga qiziqmoqda",
-      "body": "Daily Briefing xabariga ko'ra, «Arsenal» va «Manchester Siti» «Feyenoord»ning o'ng qanot himoyachisi Jivayro Ridni 2027-yil uchun ehtimoliy xarid sifatida ko'rib chiqmoqda.\n\n20 yoshli niderlandiyalik futbolchini «Liverpul» ham kuzatmoqda, shuningdek unga «Bavariya» va «Inter» qiziqish bildirgan. Rid ushbu mavsumda Niderlandiya chempionatida 6 ta assist qayd etdi va Chempionlar ligasida ham bitta gol urdi.\n\nO'tgan yozda «Feyenoord» «Roma» va «Nottingem Forest» takliflarini rad etgan edi. Rotterdamliklar o'z himoyachisini 50 million yevro yoki undan ko'proqqa baholamoqda.",
-      "image": "https://britball.net/_nw/158/32840620.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/arsenal_i_manchester_siti_pretendujut_na_dzhivajro_rida/2026-12-21-15818"
-    },
-    {
       "title": "🗣 Ian Rayt «Manchester Yunayted»ni quyi ligaga tushib ketishdan qutqarishi mumkin bo'lgan hujumchini aytdi",
       "short": "Rayt MYuni qutqaruvchi forvardni aytdi",
       "body": "«Arsenal» afsonasi Ian Raytning fikricha, «Kristal Pelas» forvardi Jan-Filipp Matetaning transferi «Manchester Yunayted»ning mavsumini o'zgartirib, ularni APLdan tushib ketishdan saqlab qolishi mumkin. U Matetaning hatto xavfli hududda kurashayotgan jamoada ham muntazam gol urayotganini yuqori baholadi.\n\nBiroq «Kristal Pelas» yanvarda o'z yetakchisini sotmoqchi emas. Klub rahbariyati va bosh murabbiy Tomas Frank hujumchining APLda qolish kurashidagi hissasini har qanday transfer pulidan muhimroq deb hisoblaydi.\n\nFrank Mateta 100 foiz jamoada qolishini ta'kidlagan.",
@@ -1425,6 +1417,10 @@
       {
         "short": "Moyes va Evertonning muammolari",
         "link": "https://t.me/premliga_uz/1183"
+      },
+      {
+        "short": "Arsenal va Siti Ridga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1184"
       }
     ]
   },
