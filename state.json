@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15507,
       15503,
       15504,
       15505,
@@ -300,7 +299,8 @@
       15815,
       15817,
       15818,
-      15819
+      15819,
+      15824
     ],
     "sportsru": [
       1117464200,
@@ -900,7 +900,7 @@
     "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»"
   ],
   "queue": [],
-  "gemini_next": 1797850953.1439476,
+  "gemini_next": 1797852100.3066056,
   "recent_originals": [
     "«Байер» отклонил предложение «Эвертона» в размере 60 млн евро за Кристиана Кофане",
     "«Манчестер Юнайтед» узнал стоимость трансфера Дониелла Малена",
@@ -1403,5 +1403,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-20"
+  "digest_sent": "2026-12-20",
+  "last_error": "2026-12-21 11:11 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
