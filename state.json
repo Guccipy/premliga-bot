@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🛡 Chempionlar darajasidagi himoya: «Lids Yunayted» muvaffaqiyatining siri nimada?",
-      "short": "«Lids»ning mustahkam himoyasi siri",
-      "body": "«Lids Yunayted» so'nggi 25 yildagi eng yaxshi startini ko'rsatib, Rojdestvoni APL kuchli beshligida kutib oladi. Daniel Farke jamoasi 16 turda 27 ochko to'pladi va bor-yo'g'i 12 ta gol o'tkazib yubordi (har o'yinda o'rtacha 0,75 ta).\n\nKutilayotgan gollar (xGA) ko'rsatkichi bo'yicha «Lids»dan faqat «Arsenal» va «Manchester Siti» ustun bo'lib turibdi. Qizig'i, yorkshirliklar hududiy ustunlikka ega emas — ularning hujumkor uchlikdagi paslari ulushi 50 foizdan kam.\n\nFarke jamoasi to'psiz 5-4-1 yoki 5-3-2 ga o'tadi. Uch markaziy himoyachi tizimi va Ampadu, Tanaka, Longstaff kabi yarimhimoyachilarning mehnati raqiblarni to'xtatish bilan birga tezkor qarshi hujumlarga zamin yaratmoqda.",
-      "image": "https://britball.net/_nw/158/40135124.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zashhita_urovnja_chempionov_v_chjom_sekret_uspekha_lids_junajted/2026-12-21-15838"
-    },
-    {
       "title": "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
       "short": "Barns Xoland va van Nistelroyning natijasiga yetdi",
       "body": "«Nyukasl» vingeri Xarvi Barns ajoyib o'yin ko'rsatishda davom etmoqda. O'tgan turda u «Brentford» darvozasiga 2 ta gol urib, bitta assist berdi (4:1).\n\nNatijada Barns «Jitek Kommyuniti» stadionidagi APLning barcha 5 uchrashuvida gol urishga muvaffaq bo'ldi. Muayyan stadionda kamida 5 ta o'yin o'tkazib, 100 foizlik gol urish natijasini APLda faqat uch futbolchi qayd etgan: Rud van Nistelroy («Sent-Jeyms Park»), Jeymi Vardi («Xotorns») va Erling Xoland («Selxerst Park»).\n\nBarns joriy mavsum barcha 16 turda qatnashib, 8 ta gol va 3 ta samarali pas muallifiga aylandi. «Nyukasl» so'nggi 5 o'yinning 4 tasida g'alaba qozondi.",
@@ -1253,6 +1245,10 @@
       {
         "short": "Le Bri «Sanderlend»dagi jarohatlar haqida gapirdi",
         "link": "https://t.me/premliga_uz/1200"
+      },
+      {
+        "short": "«Lids»ning mustahkam himoyasi siri",
+        "link": "https://t.me/premliga_uz/1201"
       }
     ]
   },
