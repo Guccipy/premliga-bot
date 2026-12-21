@@ -900,7 +900,7 @@
     "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi"
   ],
   "queue": [],
-  "gemini_next": 1797856634.203839,
+  "gemini_next": 1797857456.8468924,
   "recent_originals": [
     "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
     "Основа «Манчестер Юнайтед» против резервистов «Арсенала»: кто попадёт в символическую сборную?",
@@ -1427,5 +1427,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-20"
+  "digest_sent": "2026-12-20",
+  "last_error": "2026-12-21 12:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
