@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
-      "short": "Mourinyu Vinisius mish-mishlariga javob berdi",
-      "body": "«Real Madrid» bosh murabbiyi Joze Mourinyu «Arsenal» bilan bog‘liq mish-mishlarga qaramay, mavsum oxirigacha Vinisius Juniorga ishonch bildirishini ma'lum qildi.\n\n«Deportivo»ga qarshi bahsda zaxirada qoldirilgan braziliyalik futbolchi haqida mutaxassis shunday dedi: «Bunday futbolchini zaxirada qoldirish nihoyatda qiyin qaror bo‘ldi. Ishonamanki, vaziyat juda og‘irlashganda, YeChL pley-offining hal qiluvchi bahslarida u biz bilan birga bo‘ladi». OAV xabarlariga ko‘ra, futbolchi o‘yin amaliyotidan norozi, ammo uning qishda emas, yozda ketish ehtimoli yuqori.",
-      "image": "https://britball.net/_nw/158/11972872.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/zhoze_mourinju_otvetil_na_slukhi_o_janvarskom_transfere_vinisiusa_zhuniora_v_arsenal/2026-12-21-15822"
-    },
-    {
       "title": "📉 «Bornmut» «Tottenxem» bilan o‘yinga olti o‘yinlik g‘alabasiz seriya bilan yetib kelmoqda",
       "short": "Bornmut olti o'yindan beri yutolmayapti",
       "body": "«Bornmut» 26-dekabr kuni «Tottenxem»ga qarshi bo‘lib o‘tadigan safar o‘yiniga oltita o‘yindan iborat g‘alabasiz seriya bilan yaqinlashmoqda. Shuningdek, yarimhimoyachi Aleks Skottning holati ham noaniq bo‘lib turibdi.\n\nO‘tgan shanba kuni Marko Roze jamoasi «Koventri» bilan bahsda (1:1) 89-daqiqada gol o‘tkazib yuborib, g‘alabani qo‘ldan chiqardi. Boshidan jarohat olgan Skottning maydonga tushishi so‘roq ostida. Ayni paytda «Bornmut» APLda 23 ochko bilan o‘ninchi, «Tottenxem» esa to‘rtta o‘yindan beri g‘alaba qozonmay 12-o‘rinda bormoqda.",
@@ -1441,6 +1433,10 @@
       {
         "short": "MYu Mazrauini Braunga almashtirishi mumkin",
         "link": "https://t.me/premliga_uz/1191"
+      },
+      {
+        "short": "Mourinyu Vinisius mish-mishlariga javob berdi",
+        "link": "https://t.me/premliga_uz/1192"
       }
     ]
   },
