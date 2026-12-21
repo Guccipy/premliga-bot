@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
-      "short": "Chicharito Ronalduning gollari haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq hujumchisi Xavyer Ernandes («Chicharito») Krishtianu Ronalduning 30 yoshdan keyingi sermahsulligiga e'tibor qaratdi.\n\n«Krishtianu Ronaldu 30 yoshdan keyin yanada yaxshiroq bo'ldi. U 30 yoshga qadar Portugaliya safida 52 ta gol urgan bo'lsa, 30 yoshdan keyin nechta urdi? 83 ta! \n\nShunday ekan, agar 30 dan oshgan bo'lsangiz va o'zingizni rivojlantirishga kech emasmi deb ikkilanayotgan bo'lsangiz, bilingki, u butun yoshlik davridagidan ko'proq gol urdi. Siz hali ham yaxshiroq bo'lishingiz mumkin», — deb yozdi Ernandes.\n\nBugungi kunda 41 yoshli Ronaldu faoliyatidagi 1351 ta bahsda 991 ta gol urgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/255/1/share/9fc69f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117482551-chicharito-ronaldu-zabil-52-gola-za-portugaliyu-do-30-let-a-posle-83-e.html"
-    },
-    {
       "title": "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»",
       "short": "Kin va Richards Reshford ustida bahslashdi",
       "body": "Sky Sports efirida «MYu» afsonasi Roy Kin va Mayka Richards «Arsenal»ga qarshi o'yindan (2:3) so'ng Markus Reshfordning formasini muhokama qilishdi.\n\nKin hujumchining o'z imkoniyatlaridan to'liq foydalanmayotganini, o'tmishdagi yutuqlar bilan yashash kerak emasligini va hozir natija kerakligini qattiq tanqid qildi. Richards esa Reshford endigina jarohatdan qaytganini va hamma mas'uliyatni bir kishiga yuklash nohaqlik ekanini aytib, forvardni himoya qilishga urindi.\n\nBunga javoban Kin Richardsni do'stlik sababli Markusni himoya qilishda aybladi, ammo Mayka studiyada mutlaqo xolis fikr bildirayotganini ta'kidladi.",
@@ -1409,6 +1401,10 @@
       {
         "short": "Nevill MYuning Arsenal bilan o'yinini maqtadi",
         "link": "https://t.me/premliga_uz/1187"
+      },
+      {
+        "short": "Chicharito Ronalduning gollari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1188"
       }
     ]
   },
