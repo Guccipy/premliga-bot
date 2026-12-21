@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
-      "short": "Luis Enrike APLda o'ynamoqchi",
-      "body": "«Zenit» vingeri Luis Enrike Braziliyaga qaytishi haqidagi xabarlarga izoh berdi va kelajakda Angliya Premer-ligasida o‘ynash istagi borligini bildirdi.\n\n«Muzokaralar bo‘ldi, ammo «Zenit»da qolishga qaror qildim. Gap oilam uchun nima yaxshiroq ekanida edi, ular shu yerda qolishni istashdi. Braziliyaga hozircha qaytish niyatim yo‘q. Chet elda ko‘p yillar to‘p surmoqchiman — bu yerda chempionatlar saviyasi yuqoriroq. Yevropada qolib, yoshim kattaroq bo‘lganda ortga qaytmoqchiman. Angliyada o‘ynashni xohlayman», — dedi futbolchi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/278/0/share/7c9654_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117482780-luis-enrike-peregovory-s-flamengo-velis-no-ya-ostalsya-v-zenite-semya-.html"
-    },
-    {
       "title": "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
       "short": "Tottenxem Risharlison bo'yicha kelishdi",
       "body": "«Tottenxem» hujumchi Risharlisonning «Trabzonspor»ga transferi bo‘yicha kelishuvga erishdi. London klubi 29 yoshli braziliyalik futbolchini 12 million yevro evaziga qo‘yib yuborishga rozi bo‘ldi.\n\nBiroq futbolchining o‘zi ushbu o‘tishga hali rozilik bergani yo‘q. Turkiya klubi 10 million yevroni darhol, yana 2 million yevroni esa bonuslar sifatida to‘laydi. Bundan tashqari, «shporlar» futbolchining keyingi sotuvidan 20 foiz ulush oladi. Joriy mavsumda Risharlison APLda atigi bitta uchrashuvda maydonga tushdi.",
@@ -1433,6 +1425,10 @@
       {
         "short": "Bornmut olti o'yindan beri yutolmayapti",
         "link": "https://t.me/premliga_uz/1193"
+      },
+      {
+        "short": "Luis Enrike APLda o'ynamoqchi",
+        "link": "https://t.me/premliga_uz/1194"
       }
     ]
   },
