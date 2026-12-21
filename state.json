@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Bornmut» «Tottenxem» bilan o‘yinga olti o‘yinlik g‘alabasiz seriya bilan yetib kelmoqda",
-      "short": "Bornmut olti o'yindan beri yutolmayapti",
-      "body": "«Bornmut» 26-dekabr kuni «Tottenxem»ga qarshi bo‘lib o‘tadigan safar o‘yiniga oltita o‘yindan iborat g‘alabasiz seriya bilan yaqinlashmoqda. Shuningdek, yarimhimoyachi Aleks Skottning holati ham noaniq bo‘lib turibdi.\n\nO‘tgan shanba kuni Marko Roze jamoasi «Koventri» bilan bahsda (1:1) 89-daqiqada gol o‘tkazib yuborib, g‘alabani qo‘ldan chiqardi. Boshidan jarohat olgan Skottning maydonga tushishi so‘roq ostida. Ayni paytda «Bornmut» APLda 23 ochko bilan o‘ninchi, «Tottenxem» esa to‘rtta o‘yindan beri g‘alaba qozonmay 12-o‘rinda bormoqda.",
-      "image": "https://britball.net/_nw/158/65310040.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/bornmut_podkhodit_k_matchu_s_tottenkhehmom_s_shestimatchevoj_bezvyigryshnoj_seriej/2026-12-21-15823"
-    },
-    {
       "title": "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
       "short": "Luis Enrike APLda o'ynamoqchi",
       "body": "«Zenit» vingeri Luis Enrike Braziliyaga qaytishi haqidagi xabarlarga izoh berdi va kelajakda Angliya Premer-ligasida o‘ynash istagi borligini bildirdi.\n\n«Muzokaralar bo‘ldi, ammo «Zenit»da qolishga qaror qildim. Gap oilam uchun nima yaxshiroq ekanida edi, ular shu yerda qolishni istashdi. Braziliyaga hozircha qaytish niyatim yo‘q. Chet elda ko‘p yillar to‘p surmoqchiman — bu yerda chempionatlar saviyasi yuqoriroq. Yevropada qolib, yoshim kattaroq bo‘lganda ortga qaytmoqchiman. Angliyada o‘ynashni xohlayman», — dedi futbolchi.",
@@ -1437,6 +1429,10 @@
       {
         "short": "Mourinyu Vinisius mish-mishlariga javob berdi",
         "link": "https://t.me/premliga_uz/1192"
+      },
+      {
+        "short": "Bornmut olti o'yindan beri yutolmayapti",
+        "link": "https://t.me/premliga_uz/1193"
       }
     ]
   },
