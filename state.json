@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
-      "short": "Kerkez tanqidchilarni bloklashi haqida gapirdi",
-      "body": "«Liverpul» himoyachisi Milosh Kerkez ijtimoiy tarmoqlarda o'zini tanqid qilayotgan odamlarni nima sababdan bloklab qo'yishini tushuntirdi.\n\n«Ha, akkauntlarni bloklayman, shunchaki bu narsalar telefonimda bo'lishini xohlamayman. Birov siz haqingizda shunday gapirsa, yoqarmidi? Men buni ko'rishni istamayman, shuning uchun olib tashlash kerak. Barchasini ko'raman va darhol bloklayman.\n\nMen jamoaga yordam berishga bor e'tiborimni qaratganman. 23 yoshdaman va ko'p narsani yaxshilashim kerak. Ammo klub va murabbiy menga ishonadi, eng muhimi shu», — dedi Kerkez.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/325/8/share/376b68_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483258-kerkez-banit-kritikuyushhix-ego-lyudej-v-soczsetyax-vam-by-ponravilos-.html"
-    },
-    {
       "title": "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»",
       "short": "Evra «MYu»ni «Teletuziklar jamoasi» deb atadi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra klubning hozirgi tarkibini keskin tanqid qildi.\n\n«Pogba o'ynagan paytda uni qanchalik tanqid qilishganini eslang. O'sha tarkib bilan hozirgisini solishtirib bo'lmaydi. U paytlarda «Siti» va «Liverpul» kabi kuchli raqiblar bilan kurashib ikkinchi bo'lishgan, Mourinyu buni faoliyatidagi eng katta yutuq deb atagan edi.\n\nBu jamoa esa — Teletuziklar jamoasi. Necha bor o'yinchilarni himoya qildim, boshqalar ularni ayblaganda rahbariyatni nishonga oldim. Ammo hozir Gleyzerlar haqida gapira olmayman, ayb futbolchilarning o'zida. Oxirgi o'rindamiz — haqiqat shu», — dedi Evra.",
@@ -1241,6 +1233,10 @@
       {
         "short": "Giggz nomi aytilgach, muxlislar inglizlarni eslashdi",
         "link": "https://t.me/premliga_uz/1203"
+      },
+      {
+        "short": "Kerkez tanqidchilarni bloklashi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1204"
       }
     ]
   },
