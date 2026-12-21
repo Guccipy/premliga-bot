@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
-      "short": "Barns Xoland va van Nistelroyning natijasiga yetdi",
-      "body": "«Nyukasl» vingeri Xarvi Barns ajoyib o'yin ko'rsatishda davom etmoqda. O'tgan turda u «Brentford» darvozasiga 2 ta gol urib, bitta assist berdi (4:1).\n\nNatijada Barns «Jitek Kommyuniti» stadionidagi APLning barcha 5 uchrashuvida gol urishga muvaffaq bo'ldi. Muayyan stadionda kamida 5 ta o'yin o'tkazib, 100 foizlik gol urish natijasini APLda faqat uch futbolchi qayd etgan: Rud van Nistelroy («Sent-Jeyms Park»), Jeymi Vardi («Xotorns») va Erling Xoland («Selxerst Park»).\n\nBarns joriy mavsum barcha 16 turda qatnashib, 8 ta gol va 3 ta samarali pas muallifiga aylandi. «Nyukasl» so'nggi 5 o'yinning 4 tasida g'alaba qozondi.",
-      "image": "https://britball.net/_nw/158/11563658.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/kharvi_barns_povtoril_redkoe_dostizhenie_ehrlinga_kholanda_i_ruuda_van_nistelroja/2026-12-21-15839"
-    },
-    {
       "title": "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
       "short": "Giggz nomi aytilgach, muxlislar inglizlarni eslashdi",
       "body": "Argentinalik muxlislar Rayan Giggzni inglizlarga qaratilgan hayqiriq bilan kutib olishdi.\n\n«Manchester Yunayted»ning sobiq futbolchisi Karlos Tevesning Buenos-Ayresdagi xayrlashuv o'yinida ishtirok etdi. Stadionda uning ismi e'lon qilingan paytda muxlislar «Kim sakramasa, o'sha ingliz» deya baqirishni boshlashdi.\n\nAslida esa Giggz millati bo'yicha valliyalik hisoblanadi. U Uels terma jamoasi safida 64 ta uchrashuv o'tkazgan.",
@@ -1249,6 +1241,10 @@
       {
         "short": "«Lids»ning mustahkam himoyasi siri",
         "link": "https://t.me/premliga_uz/1201"
+      },
+      {
+        "short": "Barns Xoland va van Nistelroyning natijasiga yetdi",
+        "link": "https://t.me/premliga_uz/1202"
       }
     ]
   },
