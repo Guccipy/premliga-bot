@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
-      "short": "Nevill MYuning Arsenal bilan o'yinini maqtadi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill «Arsenal»dan uchralgan mag'lubiyatdan (2:3) so'ng jamoa o'yinini tahlil qildi.\n\n«Birinchi bo'limda «Yunayted» vaqti-vaqti bilan sust ko'rindi, go'yo ularga xarakter yetishmayotgandek edi. O'sha paytda jamoa qanday qilib 0:3 yoki 0:4 hisobida yutqazmasligi mumkin degan savol tug'ildi.\n\nBiroq so'nggi 25 daqiqa — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Balki 5-2-3 sxemasi Maurisio Pochettinoga keyingi haftalarda yordam berar, bu taktikada jamoa o'zini ancha ishonchli his qildi», — dedi Nevill.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/244/6/share/ae1717_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117482446-nevill-pro-23-s-arsenalom-poslednie-25-minut-matcha-eto-luchshee-chto-.html"
-    },
-    {
       "title": "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
       "short": "Chicharito Ronalduning gollari haqida gapirdi",
       "body": "«Manchester Yunayted»ning sobiq hujumchisi Xavyer Ernandes («Chicharito») Krishtianu Ronalduning 30 yoshdan keyingi sermahsulligiga e'tibor qaratdi.\n\n«Krishtianu Ronaldu 30 yoshdan keyin yanada yaxshiroq bo'ldi. U 30 yoshga qadar Portugaliya safida 52 ta gol urgan bo'lsa, 30 yoshdan keyin nechta urdi? 83 ta! \n\nShunday ekan, agar 30 dan oshgan bo'lsangiz va o'zingizni rivojlantirishga kech emasmi deb ikkilanayotgan bo'lsangiz, bilingki, u butun yoshlik davridagidan ko'proq gol urdi. Siz hali ham yaxshiroq bo'lishingiz mumkin», — deb yozdi Ernandes.\n\nBugungi kunda 41 yoshli Ronaldu faoliyatidagi 1351 ta bahsda 991 ta gol urgan.",
@@ -1413,6 +1405,10 @@
       {
         "short": "Kantona Yevropadagi siyosat haqida gapirdi",
         "link": "https://t.me/premliga_uz/1186"
+      },
+      {
+        "short": "Nevill MYuning Arsenal bilan o'yinini maqtadi",
+        "link": "https://t.me/premliga_uz/1187"
       }
     ]
   },
