@@ -1,13 +1,6 @@
 {
   "seen": {
     "britball": [
-      15484,
-      15485,
-      15486,
-      15487,
-      15453,
-      15488,
-      15489,
       15490,
       15491,
       15492,
@@ -300,7 +293,14 @@
       15795,
       15778,
       15796,
-      15802
+      15802,
+      15798,
+      15800,
+      15801,
+      15803,
+      15804,
+      15805,
+      15812
     ],
     "sportsru": [
       1117464238,
@@ -900,7 +900,7 @@
     "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda"
   ],
   "queue": [],
-  "gemini_next": 1797844407.452456,
+  "gemini_next": 1797845246.862772,
   "recent_originals": [
     "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
     "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
@@ -1372,5 +1372,5 @@
     ]
   },
   "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 09:03 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-21 09:17 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
