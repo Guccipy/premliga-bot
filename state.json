@@ -303,9 +303,6 @@
       15778
     ],
     "sportsru": [
-      1117464225,
-      1117464226,
-      1117464232,
       1117464238,
       1117464245,
       1117464264,
@@ -602,7 +599,10 @@
       1117481863,
       1117481884,
       1117481889,
-      1117481902
+      1117481902,
+      1117482189,
+      1117482290,
+      1117482305
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
     "📊 Xoland APLning 148 o‘yinida 150 ta samarali harakat qayd etib, Shirerning rekordini takrorladi",
     "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
     "🗣 Mareska Donnarummaning «Xall» bilan o‘yindagi xatosi haqida: «Jiji juda yaxshi o‘ynadi, qutqardi va hujumlarni ajoyib boshladi. Uni dunyoning eng yaxshi darvozabonlaridan biri deb bilgan holda qo‘llab-quvvatlashimiz kerak»",
@@ -897,14 +896,12 @@
     "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
     "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan",
     "😈 Messi Tevesning xayrlashuv o‘yiniga keldi va YeChL finalida ikki bor mag‘lub etgan «MYu» afsonalari bilan iliq quchoqlashdi",
-    "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi"
+    "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi",
+    "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda"
   ],
   "queue": [],
-  "gemini_next": 1797834648.8161511,
+  "gemini_next": 1797839690.3779566,
   "recent_originals": [
-    "Превью 16-го тура АПЛ: «Арсенал» против «Манчестер Юнайтед», испытание для «Ливерпуля» и возвращение Джексона",
-    "Микель Артета не верит в вылет «Манчестер Юнайтед» и предупреждает об опасности команды Почеттино",
-    "Маурисио Почеттино может воссоединиться с Энтони Робинсоном в «Манчестер Юнайтед»",
     "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
     "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
     "«Сафонов – один из лучших вратарей мира, он лучше Мартинеса, Доннаруммы и Симона. Он внушает больше уверенности и больше влияет на результаты команды». Экс-велогонщик Пино о Матвее",
@@ -1051,7 +1048,10 @@
     "Месси приехал на прощальный матч Тевеса и тепло обнялся с легендами «МЮ», которых дважды обыграл в финалах ЛЧ 😈",
     "Артета о победе над «МЮ»: «Матч превратился в баскетбол, этого меньше всего хочется против такой команды. Нужно отдать должное сопернику: они воспользовались ситуацией»",
     "Кин об «МЮ»: «Нельзя говорить, что все было не так уж плохо, пропустив три гола. Мы говорим о ДНК «Юнайтед», но что это значит? Хорошие партнеры по команде требовательны друг к другу»",
-    "Макс Рашден вступился за Дэвида Мойеса после критики фанатов «Эвертона»"
+    "Макс Рашден вступился за Дэвида Мойеса после критики фанатов «Эвертона»",
+    "«Арсенал» лидирует в АПЛ с 6-очковым отрывом на Рождество впервые с 1932 года",
+    "Артета удивлен 20-м местом «МЮ»: «Им сильно не везет, могли бы набрать гораздо больше очков. Почеттино привьет уверенность и характер, и у них все будет хорошо»",
+    "«Челси» примет «Астон Виллу» в 16-м туре АПЛ. Начало матча – в 23:00"
   ],
   "daily": {
     "2026-12-20": [
@@ -1364,9 +1364,12 @@
       {
         "short": "Maks Rashden Devid Moyesni himoya qildi",
         "link": "https://t.me/premliga_uz/1180"
+      },
+      {
+        "short": "«Arsenal» 1932-yildan beri 6 ochko farq bilan yetakchi",
+        "link": "https://t.me/premliga_uz/1181"
       }
     ]
   },
-  "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 05:30 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-20"
 }
