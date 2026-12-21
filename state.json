@@ -899,16 +899,7 @@
     "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
     "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi"
   ],
-  "queue": [
-    {
-      "title": "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
-      "short": "Tottenxem Risharlison bo'yicha kelishdi",
-      "body": "«Tottenxem» hujumchi Risharlisonning «Trabzonspor»ga transferi bo‘yicha kelishuvga erishdi. London klubi 29 yoshli braziliyalik futbolchini 12 million yevro evaziga qo‘yib yuborishga rozi bo‘ldi.\n\nBiroq futbolchining o‘zi ushbu o‘tishga hali rozilik bergani yo‘q. Turkiya klubi 10 million yevroni darhol, yana 2 million yevroni esa bonuslar sifatida to‘laydi. Bundan tashqari, «shporlar» futbolchining keyingi sotuvidan 20 foiz ulush oladi. Joriy mavsumda Risharlison APLda atigi bitta uchrashuvda maydonga tushdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/280/3/share/73597b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117482803-tottenxem-soglasoval-transfer-risharlisona-v-trabzonspor-za-102-mln-ev.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797856634.203839,
   "recent_originals": [
     "Вылет ради спасения: почему некоторые болельщики «Манчестер Юнайтед» хотят увидеть свой клуб в Чемпионшипе",
@@ -1429,6 +1420,10 @@
       {
         "short": "Luis Enrike APLda o'ynamoqchi",
         "link": "https://t.me/premliga_uz/1194"
+      },
+      {
+        "short": "Tottenxem Risharlison bo'yicha kelishdi",
+        "link": "https://t.me/premliga_uz/1195"
       }
     ]
   },
