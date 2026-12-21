@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15481,
       15482,
       15483,
       15484,
@@ -300,7 +299,8 @@
       15758,
       15784,
       15793,
-      15795
+      15795,
+      15778
     ],
     "sportsru": [
       1117464225,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤦‍♂️ Donnarummaning qo‘pol xatosidan so‘ng «Xall» «Man Siti»ga gol urdi — Ansax darvozabonning pasini jarima maydoni chetida to‘xtatib qoldi. Italiyalik posbonda bu mavsumda 3 ta golga olib kelgan xato bor — bu APLda hammadan ko‘p",
     "✌️ «Man Siti» oktyabrdan buyon ilk bor ketma-ket ikkita o‘yinda g‘alaba qozondi",
     "📊 Xoland APLning 148 o‘yinida 150 ta samarali harakat qayd etib, Shirerning rekordini takrorladi",
     "👀 «MYu» va «Everton» Stounzga qiziqmoqda. Himoyachi yanvarda «Inter»ni tark etishi mumkin",
@@ -897,12 +896,12 @@
     "📉 «Ipsvich» Angliya Premer-ligasining antirekordini o‘rnatdi",
     "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
     "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan",
-    "😈 Messi Tevesning xayrlashuv o‘yiniga keldi va YeChL finalida ikki bor mag‘lub etgan «MYu» afsonalari bilan iliq quchoqlashdi"
+    "😈 Messi Tevesning xayrlashuv o‘yiniga keldi va YeChL finalida ikki bor mag‘lub etgan «MYu» afsonalari bilan iliq quchoqlashdi",
+    "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi"
   ],
   "queue": [],
-  "gemini_next": 1797819669.0665755,
+  "gemini_next": 1797825055.0722108,
   "recent_originals": [
-    "Бывший полузащитник «Астон Виллы» Карлес Хиль может войти в историю МЛС",
     "Превью 16-го тура АПЛ: «Арсенал» против «Манчестер Юнайтед», испытание для «Ливерпуля» и возвращение Джексона",
     "Микель Артета не верит в вылет «Манчестер Юнайтед» и предупреждает об опасности команды Почеттино",
     "Маурисио Почеттино может воссоединиться с Энтони Робинсоном в «Манчестер Юнайтед»",
@@ -1051,7 +1050,8 @@
     "10 из 11 последних команд, ставших 20-ми в АПЛ на Рождество, вылетели. С 1992-го спаслись лишь 4 клуба",
     "Месси приехал на прощальный матч Тевеса и тепло обнялся с легендами «МЮ», которых дважды обыграл в финалах ЛЧ 😈",
     "Артета о победе над «МЮ»: «Матч превратился в баскетбол, этого меньше всего хочется против такой команды. Нужно отдать должное сопернику: они воспользовались ситуацией»",
-    "Кин об «МЮ»: «Нельзя говорить, что все было не так уж плохо, пропустив три гола. Мы говорим о ДНК «Юнайтед», но что это значит? Хорошие партнеры по команде требовательны друг к другу»"
+    "Кин об «МЮ»: «Нельзя говорить, что все было не так уж плохо, пропустив три гола. Мы говорим о ДНК «Юнайтед», но что это значит? Хорошие партнеры по команде требовательны друг к другу»",
+    "Макс Рашден вступился за Дэвида Мойеса после критики фанатов «Эвертона»"
   ],
   "daily": {
     "2026-12-20": [
@@ -1360,9 +1360,12 @@
       {
         "short": "Messi Tevesning xayrlashuv o‘yiniga keldi",
         "link": "https://t.me/premliga_uz/1178"
+      },
+      {
+        "short": "Maks Rashden Devid Moyesni himoya qildi",
+        "link": "https://t.me/premliga_uz/1180"
       }
     ]
   },
-  "digest_sent": "2026-12-20",
-  "last_error": "2026-12-21 02:11 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-20"
 }
