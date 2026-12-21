@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15482,
-      15483,
       15484,
       15485,
       15486,
@@ -300,7 +298,9 @@
       15784,
       15793,
       15795,
-      15778
+      15778,
+      15796,
+      15802
     ],
     "sportsru": [
       1117464238,
@@ -900,7 +900,7 @@
     "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda"
   ],
   "queue": [],
-  "gemini_next": 1797839690.3779566,
+  "gemini_next": 1797843343.0434127,
   "recent_originals": [
     "Шей Лейси продолжит получать шансы в первой команде «Манчестер Юнайтед»",
     "Мареска о трансферах на фоне дела о финансовых нарушениях: «Полагаю, те, кого мы пригласим в январе, будут рады стать игроками «Сити»",
@@ -1371,5 +1371,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-20"
+  "digest_sent": "2026-12-20",
+  "last_error": "2026-12-21 07:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
