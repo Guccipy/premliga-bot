@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏥 «Sanderlend» yana 2 futbolchisini yo'qotdi: Rejis Le Bri jarohatlar haqida gapirdi",
-      "short": "Le Bri «Sanderlend»dagi jarohatlar haqida gapirdi",
-      "body": "«Sanderlend» bosh murabbiyi Rejis Le Bri «Kristal Pelas» bilan dramatik durangdan (2:2) so'ng jarohatlar haqida to'xtaldi. «Qora mushuklar» 10 nafar o'yinchisiz maydonga tushib, 0:2 hisobidan keyin Muquele va Dansoning gollari evaziga 1 ochkoni qutqarib qolishdi.\n\nBiroq safga endigina qaytgan Brayan Brobbi yana jarohat oldi. Murabbiy uning eski jarohati qaytalanganini va vaziyat baholanishini ma'lum qildi. Kris Rigg esa toliqqanligi sababli o'ynamagan.\n\nLe Brining aytishicha, Vilson Izidor va Entso Le Fe «Everton» bilan o'yinga yaqin bo'lishi mumkin. Granit Jaka esa jarohati qaytalangani sababli hali maydonga tushishga tayyor emas.",
-      "image": "https://britball.net/_nw/158/96440467.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/sanderlend_poterjal_eshhjo_2_futbolistov_rezhis_le_bri_rasskazal_o_situacii_s_travmami/2026-12-21-15837"
-    },
-    {
       "title": "🛡 Chempionlar darajasidagi himoya: «Lids Yunayted» muvaffaqiyatining siri nimada?",
       "short": "«Lids»ning mustahkam himoyasi siri",
       "body": "«Lids Yunayted» so'nggi 25 yildagi eng yaxshi startini ko'rsatib, Rojdestvoni APL kuchli beshligida kutib oladi. Daniel Farke jamoasi 16 turda 27 ochko to'pladi va bor-yo'g'i 12 ta gol o'tkazib yubordi (har o'yinda o'rtacha 0,75 ta).\n\nKutilayotgan gollar (xGA) ko'rsatkichi bo'yicha «Lids»dan faqat «Arsenal» va «Manchester Siti» ustun bo'lib turibdi. Qizig'i, yorkshirliklar hududiy ustunlikka ega emas — ularning hujumkor uchlikdagi paslari ulushi 50 foizdan kam.\n\nFarke jamoasi to'psiz 5-4-1 yoki 5-3-2 ga o'tadi. Uch markaziy himoyachi tizimi va Ampadu, Tanaka, Longstaff kabi yarimhimoyachilarning mehnati raqiblarni to'xtatish bilan birga tezkor qarshi hujumlarga zamin yaratmoqda.",
@@ -1257,6 +1249,10 @@
       {
         "short": "Gross APLda Giggzning natijasini takrorladi",
         "link": "https://t.me/premliga_uz/1199"
+      },
+      {
+        "short": "Le Bri «Sanderlend»dagi jarohatlar haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1200"
       }
     ]
   },
