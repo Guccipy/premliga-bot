@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15559,
       15562,
       15560,
       15561,
@@ -300,16 +299,10 @@
       15866,
       15867,
       15849,
-      15874
+      15874,
+      15854
     ],
     "sportsru": [
-      1117465972,
-      1117465987,
-      1117465997,
-      1117466002,
-      1117466035,
-      1117466045,
-      1117466190,
       1117466321,
       1117466357,
       1117466433,
@@ -602,7 +595,14 @@
       1117483852,
       1117484599,
       1117484848,
-      1117485061
+      1117485061,
+      1117485156,
+      1117485540,
+      1117485556,
+      1117485730,
+      1117485764,
+      1117485841,
+      1117485911
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔴 «Arsenal» muxlislari Xolandni Edegorni tabriklaganidan so‘ng klubga o‘tishga chaqirishdi",
-    "🐺 «Roma» «Manchester Siti» himoyachisi Rayan Ait-Nuri uchun kurashga qo‘shildi",
-    "👁 «Barselona» PSJ transferdan voz kechgani fonida Krupidan ko‘z uzmayapti",
-    "😡 «Manchester Yunayted» muxlislari tirjaygani uchun futbolchilarni tanqid qilishdi",
-    "⚡️ «Roma» Jeymi Gittens transferi bo‘yicha muzokaralarni faollashtirdi",
-    "👔 Moyes «Everton» murabbiyi sifatida APLdagi 500-o‘yinini o‘tkazmoqda",
     "🗣 Erik Kantona: «Hozir futbolda shunchalik ko‘p pul borki, u biznesga aylandi. Quyi divizionlar men ilgari bilgan futbolni eslatadi. Menga ruh va atmosfera yetishmayapti»",
     "🗣 Iraola van Deyk haqida: «Unga ko‘proq dam berishga qaror qildik, u qaytishga yaqin. Arauxo «Xall» bilan o‘yinni o‘tkazib yuboradi, Virjilga umid qila olamiz degan umiddaman»",
     "🇷🇺 Smertin Akinfeevni RPL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Asosan barqarorligi, qolaversa bitta klubda o‘ynagani uchun. Arshavin — xorijda to‘p surganlar ichida birinchi raqam»",
@@ -897,19 +891,58 @@
     "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
     "🗣 «Yaxshi imkoniyatni qo‘ldan boy berdik»: Alonso «Chelsi» o‘yiniga baho berdi",
     "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
-    "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi"
+    "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi",
+    "🤒 Xabi Alonso Kol Palmerning «Chelsi» asosiy tarkibida yo‘qligini tushuntirdi",
+    "🗣 Evra Brunu haqida: «U ushbu «MYu» uchun o‘ta kuchli, ammo energetikasi menga yoqmaydi. Ronaldu «Yunayted» va terma jamoani tark etganining sabablaridan biri u bo‘lsa ajablanmayman»",
+    "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
+    "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
+    "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
+    "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq"
   ],
-  "queue": [],
-  "gemini_next": 1797962466.3195372,
+  "queue": [
+    {
+      "title": "🗣 Evra Brunu haqida: «U ushbu «MYu» uchun o‘ta kuchli, ammo energetikasi menga yoqmaydi. Ronaldu «Yunayted» va terma jamoani tark etganining sabablaridan biri u bo‘lsa ajablanmayman»",
+      "short": "Evra Brunu va Ronaldu haqida gapirdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra Brunu Fernandeshning sardorlik sifatlarini tanqid qildi. Evraning ta'kidlashicha, Brunu tarkib uchun juda kuchli futbolchi, ammo uning energetikasi yetakchiga mos kelmaydi.\n\nEvraning fikricha, Brunu jamoadoshlariga ishonmaydi va hammasini o‘zi qilmoqchi bo‘ladi. Shuningdek, u Ronaldu «MYu» va Portugaliya terma jamoasidan ketganiga aynan Brunu sababchi bo‘lgan bo‘lishi mumkinligini taxmin qildi. Evra sardorlik bog‘ichini Garri Maguayrga yoki yosh futbolchilarga berishni taklif qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/515/6/share/404afe_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485156-evra-o-brunu-on-slishkom-xorosh-dlya-etogo-myu-no-mne-ne-nravitsya-ego.html"
+    },
+    {
+      "title": "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
+      "short": "Morgan «Chelsi» mag'lubiyati ustidan kuldi",
+      "body": "Taniqli teleboshlovchi va «Arsenal» muxlisi Pirs Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyatini ustidan kuldi. Londondagi o‘yin Birmingem klubining 2:0 hisobidagi g‘alabasi bilan yakunlandi.\n\nMehmonlar 55-daqiqadan boshlab Joao Gomes chetlatilgani sababli bir kishi kam bo‘lib o‘ynashdi, mebonlarning ikkita goli esa ofsayd sabab bekor qilindi. Morgan bu bahsni o‘zi tomosha qilgan eng kulgili Rojdestvo komediyalaridan biri deb atadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/554/0/share/7995ad_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485540-morgan-o-porazhenii-chelsi-ot-aston-villy-odna-iz-samyx-smeshnyx-rozhd.html"
+    },
+    {
+      "title": "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
+      "short": "UEFA 4-yevrokubokni tashkil etishi mumkin",
+      "body": "Foot Mercato xabariga ko‘ra, UEFA to‘rtinchi yevrokubok musobaqasini yaratish haqida o‘ylamoqda. Ushbu masala Aleksander Cheferinning keyingi prezidentlik muddatidagi asosiy mavzulardan biriga aylanishi kutilmoqda.\n\nYangi turnirdan ko‘zlangan maqsad — hozirda yevroarenalarda uzoq vaqt mustahkamlanib qolish uchun yetarli moliyaviy va sport resurslariga ega bo‘lmagan klublarga imkoniyat berishdir. Variantlar orasida kichik mamlakatlar chempionlari turniri yoki 1999-yilda bekor qilingan Kubok egalari kubogini qayta tiklash loyihalari bor.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/573/0/share/0a3230_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485730-uefa-mozhet-sozdat-4-j-evrokubkovyj-turnir-sredi-variantov-analog-ligi.html"
+    },
+    {
+      "title": "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
+      "short": "Ellardays MYuni APLda olib qolishini aytdi",
+      "body": "«Vest Xem»ning sobiq bosh murabbiyi Sem Ellardays «Manchester Yunayted»ni APLdan chiqib ketishdan saqlab qolishiga ishonchi komilligini aytdi. Uning fikricha, jamoada buning uchun yetarlicha iqtidor bor.\n\nEllardays Maurisio Pochettinoga himoyani tartibga solishni va gol o‘tkazib yubormaslikni maslahat berdi. Shuningdek, u «MYu» futbolchilarining jismoniy holatini tanqid qilib, ular raqiblarga qaraganda kamroq yugurayotganini va ko‘pchilikning formasi APL darajasidan pastligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/584/1/share/df3e04_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485841-sem-ellardajs-ya-by-uderzhal-myu-v-apl-prosto-podtyanite-zashhitu-i-be.html"
+    },
+    {
+      "title": "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq",
+      "short": "PSJ Xvichaning ukasiga qiziqmoqda",
+      "body": "«PSJ» Tbilisining «Dinamo» klubi 16 yoshli vingeri Tornike Kvaratsxeliyani o‘z safiga qo‘shib olish poygasiga qo‘shildi. U «Napoli» yulduzi Xvicha Kvaratsxeliyaning ukasi hisoblanadi.\n\nFoot Mercato xabariga ko‘ra, Parij klubi ushbu iqtidorli gruziyalik futbolchi uchun kurashda sezilarli ustunlikka ega bo‘lishi mumkin. Avvalroq Tornike Kvaratsxeliyaga «Barselona», «Chelsi» va «Bavariya» ham qiziqish bildirayotgani haqida xabar berilgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/591/1/share/1815e0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485911-pszh-vklyuchilsya-v-borbu-za-podpisanie-16-letnego-brata-xvichi-tornik.html"
+    }
+  ],
+  "gemini_next": 1797965198.118148,
   "recent_originals": [
-    "«Ливерпуль» объявил стартовый состав на матч с «Тоттенхэмом»",
-    "Хупер назначил пенальти в пользу «Ман Сити» из-за фола Крукса на Холанде, но отменил решение после ВАР – Эрлинг нарушал правила первым",
-    "«Лутон» Уилкшира на неделю арендовал вратаря «Уимблдона» из-за травм двух голкиперов. В день перехода он вышел в основе на матч 3-го дивизиона и пропустил 1 гол",
-    "После привоза Доннаруммы «Халл» забил «Ман Сити» – Ансах перехватил пас вратаря на краю штрафной. У итальянца 3 результативные ошибки в сезоне – больше всех в АПЛ",
-    "«Ман Сити» выиграл два матча подряд впервые с октября",
-    "Холанд повторил рекорд Ширера, совершив 150 голевых действий в 148 играх АПЛ",
-    "«МЮ» и «Эвертон» интересуются Стоунзом. Защитник может покинуть «Интер» в январе",
-    "Мареска об ошибке Доннаруммы в матче с «Халлом»: «Джиджи играл очень хорошо, спасал и идеально начинал атаки. Нам нужно поддержать его, зная, что он один из лучших вратарей мира»",
     "Наби Кейта – худший трансфер «Ливерпуля» в эпоху АПЛ по версии Teamtalk. Балотелли – 2-й, Нуньес – 5-й, Барколя – 10-й",
     "«Фулхэм» Арбелоа не побеждает в АПЛ 8 матчей подряд. Сегодня – 0:3 с «Лидсом»",
     "Дин Эштон: «Всегда спорили, кто лучше: Джеррард, Лэмпард или Скоулз. Но Стивен на другом уровне по сравнению с ними, с Руни, Бекхэмом, он совершенно особенный игрок»",
@@ -1051,7 +1084,15 @@
     "«Мы упустили хорошую возможность»: Алонсо оценил игру «Челси»",
     "Алонсо о 0:2 с «Астон Виллой»: «Челси» не хватило гола, который подарил бы надежду. Мы испробовали все, чтобы отыграться, но не судьба. Забили дважды, но оба гола отменили»",
     "Холанд – лучший игрок АПЛ в данный момент по версии The Telegraph. Райс – 2-й, Гросс – 3-й, Калверт-Льюин – 4-й, Эдегор – 9-й, Виртц – 10-й, Роджерс – 18-й",
-    "«Реалу», «ПСЖ» и «МЮ» интересен Кобель. «Боруссия» хочет продлить контракт с вратарем"
+    "«Реалу», «ПСЖ» и «МЮ» интересен Кобель. «Боруссия» хочет продлить контракт с вратарем",
+    "Хаби Алонсо объяснил отсутствие Коула Палмера в стартовом составе «Челси»",
+    "Эвра о Бруну: «Он слишком хорош для этого «МЮ», но мне не нравится его энергетика. Не удивлюсь, если он был одной из причин, по которым Роналду покинул «Юнайтед» и сборную»",
+    "Морган о поражении «Челси» от «Астон Виллы»: «Одна из самых смешных рождественских комедий, которые я смотрел»",
+    "Кин о Рэшфорде в ночном клубе: «Он почти что показал средний палец «МЮ» и болельщикам. Он знал, что его сфотографируют, и это при том, что клуб сейчас внизу таблицы»",
+    "УЕФА может создать 4-й еврокубок. Среди вариантов – аналог Лиги конференций, турнир для чемпионов слабых лиг и возрождение Кубка обладателей кубков (Foot Mercato)",
+    "Кин считает, что Рэшфорд не сможет играть в АПЛ до 35 лет: «Без шансов – окажется в США или Саудовской Аравии, думаю. Все дело в его образе жизни и окружении»",
+    "Сэм Эллардайс: «Я бы удержал «МЮ» в АПЛ. Просто подтяните защиту и без проблем выберетесь из ямы. И игроки «Юнайтед» пашут меньше соперников, у слишком многих форма ниже среднего»",
+    "«ПСЖ» включился в борьбу за подписание 16-летнего брата Хвичи. Торнике Кварацхелия интересен «Барсе», «Челси» и «Баварии»"
   ],
   "daily": {
     "2026-12-21": [
@@ -1300,9 +1341,12 @@
       {
         "short": "«MYu» va «Real» Kobelga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1223"
+      },
+      {
+        "short": "Alonso Palmerning yo'qligini tushuntirdi",
+        "link": "https://t.me/premliga_uz/1224"
       }
     ]
   },
-  "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 17:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-21"
 }
