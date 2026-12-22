@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
-      "short": "The Guardian yilning eng yaxshilarini e'lon qildi",
-      "body": "Britaniyaning nufuzli The Guardian nashri 2026-yil yakunlari bo‘yicha dunyoning eng yaxshi 100 nafar futbolchisi ro‘yxatining ikkinchi qismini (41–70-o‘rinlar) e'lon qildi. Jurnalistlar, murabbiylar va sobiq o‘yinchilar ovoz bergan reytingda «Al-Nasr» hujumchisi Krishtianu Ronaldu 60-o‘rinda qayd etildi.\n\nShuningdek, ro‘yxatdan Virts (66), Saloh (64), Van Deyk (63), Haverts (57), Doku (55), Martines (54), Barkolya (51), Gordon (48), Soboslai (47) va Malen (45) kabi futbolchilar o‘rin oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/648/8/share/9eb34e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117486488-ronaldu-60-j-v-rejtinge-luchshix-igrokov-goda-ot-the-guardian-virtcz-6.html"
-    },
-    {
       "title": "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»",
       "short": "Bernardu Vinisius haqida fikr bildirdi",
       "body": "«Real» yarimhimoyachisi Bernardu Silva Vinisius Juniorning muhim bahslarda yo‘qolib qolishi borasidagi fikrlarga qo‘shilmadi.\n\n«Men odamlarning bunday gaplariga ishonmayman. Vini — katta o‘yinlar futbolchisi. «Man Siti»daligimda unga qarshi o‘yinlarda ancha azob chekkanman, u menga ko‘p muammolar tug‘dirgan. So‘nggi yillarda uni tez-tez hisobdan chiqarishdi, biroq u doimo qaytib kelib, mavsumning eng muhim lahzalarida o‘zini ko‘rsatgan. Bu mavsumda ham u biz uchun juda muhim figura bo‘ladi», — dedi Bernardu.",
@@ -1229,6 +1221,10 @@
       {
         "short": "Evra Pochettinoni himoya qildi",
         "link": "https://t.me/premliga_uz/1241"
+      },
+      {
+        "short": "The Guardian yilning eng yaxshilarini e'lon qildi",
+        "link": "https://t.me/premliga_uz/1242"
       }
     ]
   },
