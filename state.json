@@ -900,7 +900,7 @@
     "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi"
   ],
   "queue": [],
-  "gemini_next": 1797955986.0174563,
+  "gemini_next": 1797956870.3401246,
   "recent_originals": [
     "«Ливерпуль» объявил стартовый состав на матч с «Тоттенхэмом»",
     "Хупер назначил пенальти в пользу «Ман Сити» из-за фола Крукса на Холанде, но отменил решение после ВАР – Эрлинг нарушал правила первым",
@@ -1304,5 +1304,5 @@
     ]
   },
   "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 16:03 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-22 16:17 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
