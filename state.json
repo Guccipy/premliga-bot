@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15560,
       15561,
       15563,
       15564,
@@ -300,12 +299,10 @@
       15849,
       15874,
       15854,
-      15872
+      15872,
+      15807
     ],
     "sportsru": [
-      1117466870,
-      1117467019,
-      1117467073,
       1117467175,
       1117467225,
       1117467307,
@@ -602,7 +599,10 @@
       1117486054,
       1117486082,
       1117486103,
-      1117486358
+      1117486358,
+      1117486449,
+      1117486488,
+      1117486508
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚡️ «Brayton» «Ipsvich»ni tor-mor etdi, «Nottingem» «Everton»ni yengdi, «Sanderlend» esa 95-daqiqada mag‘lubiyatdan qutulib qoldi",
-    "⚔️ «Chelsi» — «Aston Villa»: Alonso Emeriga qarshi va Jeksonning «Stemford Brij»ga qaytishi",
-    "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
-    "📊 «Arsenal» darvozasiga APLdagi ketma-ket 56 ta uy uchrashuvidan buyon ilk bor penalti belgilandi. Klubning rekord seriyasi barham topdi",
     "🗣 Grin «MYu»ning «Arsenal» bilan o‘yindagi penaltisi haqida: «Agar shunday vaziyatga penalti berilsa, har bir o‘yinda 20 tadan bo‘ladi. Maguayrni qo‘llari bilan quchoqlashgandi, u esa yiqilishga qaror qildi»",
     "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi",
     "🗣 Ruben Amorim «Manchester Yunayted»dagi faoliyati uni qanday o‘zgartirgani haqida gapirdi",
@@ -897,15 +893,40 @@
     "🗣 Skoulz «MYu»ga Levandovskini ijaraga olishni taklif qildi: «MLS mavsumi faqat martda boshlanadi, Robertdan bir nechta gol siqib olish mumkin»",
     "🗣 Evra Brunu «MYu» sardori ekanidan norozi: «Muammo uning xatti-harakatida, sherigi adashganda qo‘l siltashida. U yetakchi emas. Yanvarda «Real» yoki «Barselona»ga o‘tib ketaversin»",
     "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan",
-    "🚫 Auzilio «MYu»ga rad javobini berdi va «Tottenxem» sport direktori bo‘lishga yaqin. «Inter» sobiq menejerini mankunianliklarning natijalari qoniqtirmadi"
+    "🚫 Auzilio «MYu»ga rad javobini berdi va «Tottenxem» sport direktori bo‘lishga yaqin. «Inter» sobiq menejerini mankunianliklarning natijalari qoniqtirmadi",
+    "🧤 «Chelsi» «Arsenal»ga rad javobini berganidan so‘ng Freddi Bernalni ijaraga yubordi",
+    "🗣 Evra «MYu»dagi Pochettino haqida: «Hatto Xudo yoki Iso ham hech narsani o‘zgartira olmaydi. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi»",
+    "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
+    "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»"
   ],
-  "queue": [],
-  "gemini_next": 1797979564.1535184,
+  "queue": [
+    {
+      "title": "🗣 Evra «MYu»dagi Pochettino haqida: «Hatto Xudo yoki Iso ham hech narsani o‘zgartira olmaydi. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi»",
+      "short": "Evra Pochettinoni himoya qildi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra jamoaning qoniqarsiz natijalarida bosh murabbiy Maurisio Pochettino aybdor emasligini ta'kidladi. Mankunianliklar 16 turdan so‘ng 11 ochko jamg‘argan holda turnir jadvalida so‘nggi o‘rinni egallab turibdi.\n\n«Nazarimda, hozir hatto Iso Masih yoki Xudoni olib kelgan taqdirda ham hech narsa o‘zgarmaydi. Menga Pochettino yoqadi, u ajoyib murabbiy va unga vaqt berish lozim. Yanvarda yangi qon qo‘shilar. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi. Hozir uni baholash mutlaqo imkonsiz», — dedi Evra.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/644/9/share/ecac6d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117486449-evra-o-pochettino-v-myu-dazhe-bog-ili-iisus-xristos-nichego-ne-izmenya.html"
+    },
+    {
+      "title": "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
+      "short": "The Guardian yilning eng yaxshilarini e'lon qildi",
+      "body": "Britaniyaning nufuzli The Guardian nashri 2026-yil yakunlari bo‘yicha dunyoning eng yaxshi 100 nafar futbolchisi ro‘yxatining ikkinchi qismini (41–70-o‘rinlar) e'lon qildi. Jurnalistlar, murabbiylar va sobiq o‘yinchilar ovoz bergan reytingda «Al-Nasr» hujumchisi Krishtianu Ronaldu 60-o‘rinda qayd etildi.\n\nShuningdek, ro‘yxatdan Virts (66), Saloh (64), Van Deyk (63), Haverts (57), Doku (55), Martines (54), Barkolya (51), Gordon (48), Soboslai (47) va Malen (45) kabi futbolchilar o‘rin oldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/648/8/share/9eb34e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117486488-ronaldu-60-j-v-rejtinge-luchshix-igrokov-goda-ot-the-guardian-virtcz-6.html"
+    },
+    {
+      "title": "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»",
+      "short": "Bernardu Vinisius haqida fikr bildirdi",
+      "body": "«Real» yarimhimoyachisi Bernardu Silva Vinisius Juniorning muhim bahslarda yo‘qolib qolishi borasidagi fikrlarga qo‘shilmadi.\n\n«Men odamlarning bunday gaplariga ishonmayman. Vini — katta o‘yinlar futbolchisi. «Man Siti»daligimda unga qarshi o‘yinlarda ancha azob chekkanman, u menga ko‘p muammolar tug‘dirgan. So‘nggi yillarda uni tez-tez hisobdan chiqarishdi, biroq u doimo qaytib kelib, mavsumning eng muhim lahzalarida o‘zini ko‘rsatgan. Bu mavsumda ham u biz uchun juda muhim figura bo‘ladi», — dedi Bernardu.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/650/8/share/9556d7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117486508-bernardu-o-vinisiuse-v-man-siti-ya-s-nim-namuchilsya-v-poslednie-gody-.html"
+    }
+  ],
+  "gemini_next": 1797984437.9830403,
   "recent_originals": [
-    "«Ливерпуль» готовит предложение по Артуру Авому: трансфер может обойтись в €12 млн",
-    "Дубль Холанда принёс «Манчестер Сити» победу, «Лидс» забил трижды «Фулхэму», а «Борнмут» потерял очки с «Ковентри»",
-    "«Нужно продолжать»: Даниэль Фарке высказался после крупной победы «Лидса»",
-    "Мареска про 2:1 с «Халлом»: «Ман Сити» играл идеально во всех аспектах до 80-й минуты, но начал трястись, когда пропустил. Холанд мог забить больше двух голов»",
     "Ираола про 2:1 с «Тоттенхэмом»: «Ливерпуль» создавал моменты и заслужил победу. Это был матч высокого уровня»",
     "Де Дзерби об 1:2 с «Ливерпулем»: «Несправедливо. Мы создали много моментов. Удоджи явно сбили в штрафной, в той ситуации был явный пенальти. Качество игры придает уверенности»",
     "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»",
@@ -1051,7 +1072,11 @@
     "Скоулз предложил «МЮ» арендовать Левандовского: «Сезон МЛС начинается только в марте, можно выжать из Роберта несколько голов»",
     "Эвра недоволен Бруну как капитаном «МЮ»: «Проблема в поведении, в том, как он всплескивает руками после ошибки партнера. Он не лидер. Пусть переходит в «Реал», «Барселону» в январе»",
     "Доку оштрафован на 1000 фунтов после превышения скорости его автомобилем. Вингера «Ман Сити» обвиняли в непредоставлении информации о водителе Mercedes",
-    "Аузилио отказал «МЮ» и близок к назначению спортдиректором «Тоттенхэма». Экс-менеджера «Интера» не устроили результаты манкунианцев"
+    "Аузилио отказал «МЮ» и близок к назначению спортдиректором «Тоттенхэма». Экс-менеджера «Интера» не устроили результаты манкунианцев",
+    "«Челси» отправил Фредди Бернала в аренду после отказа «Арсеналу»",
+    "Эвра о Почеттино в «МЮ»: «Даже Бог или Иисус ничего не изменят. Пора перестать обвинять и увольнять тренеров»",
+    "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
+    "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»"
   ],
   "daily": {
     "2026-12-22": [
@@ -1204,6 +1229,10 @@
       {
         "short": "Auzilio «MYu» taklifini rad etdi",
         "link": "https://t.me/premliga_uz/1239"
+      },
+      {
+        "short": "«Chelsi» Bernalni ijaraga berdi",
+        "link": "https://t.me/premliga_uz/1240"
       }
     ]
   },
