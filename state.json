@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Evra «MYu»dagi Pochettino haqida: «Hatto Xudo yoki Iso ham hech narsani o‘zgartira olmaydi. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi»",
-      "short": "Evra Pochettinoni himoya qildi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra jamoaning qoniqarsiz natijalarida bosh murabbiy Maurisio Pochettino aybdor emasligini ta'kidladi. Mankunianliklar 16 turdan so‘ng 11 ochko jamg‘argan holda turnir jadvalida so‘nggi o‘rinni egallab turibdi.\n\n«Nazarimda, hozir hatto Iso Masih yoki Xudoni olib kelgan taqdirda ham hech narsa o‘zgarmaydi. Menga Pochettino yoqadi, u ajoyib murabbiy va unga vaqt berish lozim. Yanvarda yangi qon qo‘shilar. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi. Hozir uni baholash mutlaqo imkonsiz», — dedi Evra.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/644/9/share/ecac6d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117486449-evra-o-pochettino-v-myu-dazhe-bog-ili-iisus-xristos-nichego-ne-izmenya.html"
-    },
-    {
       "title": "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
       "short": "The Guardian yilning eng yaxshilarini e'lon qildi",
       "body": "Britaniyaning nufuzli The Guardian nashri 2026-yil yakunlari bo‘yicha dunyoning eng yaxshi 100 nafar futbolchisi ro‘yxatining ikkinchi qismini (41–70-o‘rinlar) e'lon qildi. Jurnalistlar, murabbiylar va sobiq o‘yinchilar ovoz bergan reytingda «Al-Nasr» hujumchisi Krishtianu Ronaldu 60-o‘rinda qayd etildi.\n\nShuningdek, ro‘yxatdan Virts (66), Saloh (64), Van Deyk (63), Haverts (57), Doku (55), Martines (54), Barkolya (51), Gordon (48), Soboslai (47) va Malen (45) kabi futbolchilar o‘rin oldi.",
@@ -1233,6 +1225,10 @@
       {
         "short": "«Chelsi» Bernalni ijaraga berdi",
         "link": "https://t.me/premliga_uz/1240"
+      },
+      {
+        "short": "Evra Pochettinoni himoya qildi",
+        "link": "https://t.me/premliga_uz/1241"
       }
     ]
   },
