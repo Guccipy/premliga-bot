@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Evra Brunu haqida: «U ushbu «MYu» uchun o‘ta kuchli, ammo energetikasi menga yoqmaydi. Ronaldu «Yunayted» va terma jamoani tark etganining sabablaridan biri u bo‘lsa ajablanmayman»",
-      "short": "Evra Brunu va Ronaldu haqida gapirdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra Brunu Fernandeshning sardorlik sifatlarini tanqid qildi. Evraning ta'kidlashicha, Brunu tarkib uchun juda kuchli futbolchi, ammo uning energetikasi yetakchiga mos kelmaydi.\n\nEvraning fikricha, Brunu jamoadoshlariga ishonmaydi va hammasini o‘zi qilmoqchi bo‘ladi. Shuningdek, u Ronaldu «MYu» va Portugaliya terma jamoasidan ketganiga aynan Brunu sababchi bo‘lgan bo‘lishi mumkinligini taxmin qildi. Evra sardorlik bog‘ichini Garri Maguayrga yoki yosh futbolchilarga berishni taklif qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/515/6/share/404afe_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485156-evra-o-brunu-on-slishkom-xorosh-dlya-etogo-myu-no-mne-ne-nravitsya-ego.html"
-    },
-    {
       "title": "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
       "short": "Morgan «Chelsi» mag'lubiyati ustidan kuldi",
       "body": "Taniqli teleboshlovchi va «Arsenal» muxlisi Pirs Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyatini ustidan kuldi. Londondagi o‘yin Birmingem klubining 2:0 hisobidagi g‘alabasi bilan yakunlandi.\n\nMehmonlar 55-daqiqadan boshlab Joao Gomes chetlatilgani sababli bir kishi kam bo‘lib o‘ynashdi, mebonlarning ikkita goli esa ofsayd sabab bekor qilindi. Morgan bu bahsni o‘zi tomosha qilgan eng kulgili Rojdestvo komediyalaridan biri deb atadi.",
@@ -1345,6 +1337,10 @@
       {
         "short": "Alonso Palmerning yo'qligini tushuntirdi",
         "link": "https://t.me/premliga_uz/1224"
+      },
+      {
+        "short": "Evra Brunu va Ronaldu haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1225"
       }
     ]
   },
