@@ -900,7 +900,7 @@
     "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»"
   ],
   "queue": [],
-  "gemini_next": 1797903352.272575,
+  "gemini_next": 1797904302.6832411,
   "recent_originals": [
     "«Тоттенхэм» выкупит Мармуша у «Ман Сити» за 50+10 млн фунтов, если не вылетит из АПЛ",
     "В Англии начали расследование в отношении «Халла». Клуб подозревают в получении кредита под залог стадиона без разрешения регулятора",
@@ -1236,5 +1236,5 @@
     ]
   },
   "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 00:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-22 01:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
