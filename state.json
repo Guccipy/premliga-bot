@@ -899,16 +899,7 @@
     "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
     "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi"
   ],
-  "queue": [
-    {
-      "title": "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi",
-      "short": "«MYu» va «Real» Kobelga qiziqmoqda",
-      "body": "Dortmundning «Borussiya» jamoasi darvozaboni Gregor Kobel bir qancha top-klublar e'tiborini tortdi. Sky Sport xabariga ko‘ra, 29 yoshli shveytsariyalik posbonni «Real Madrid», PSJ va «Manchester Yunayted» kuzatmoqda.\n\nKobelning dortmundliklar bilan amaldagi shartnomasi 2028-yilgacha mo‘ljallangan. «Borussiya» yangi uzoq muddatli bitim imzolamoqchi, biroq muzokaralar hali boshlanmagan. Posbon va uning vakillari kelajak borasida qaror qabul qilishga shoshilmayapti. Ushbu mavsumda Gregor Bundesligada 12 ta o‘yin o‘tkazib, 9 ta gol o‘tkazib yuborgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/506/1/share/1d2ff0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485061-realu-pszh-i-myu-interesen-kobel-borussiya-xochet-prodlit-kontrakt-s-v.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797941530.2014287,
   "recent_originals": [
     "«Ливерпуль» объявил стартовый состав на матч с «Тоттенхэмом»",
@@ -1305,6 +1296,10 @@
       {
         "short": "Xoland APLning eng yaxshi futbolchisi",
         "link": "https://t.me/premliga_uz/1222"
+      },
+      {
+        "short": "«MYu» va «Real» Kobelga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1223"
       }
     ]
   },
