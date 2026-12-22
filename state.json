@@ -899,16 +899,7 @@
     "🗣 Evra Brunu «MYu» sardori ekanidan norozi: «Muammo uning xatti-harakatida, sherigi adashganda qo‘l siltashida. U yetakchi emas. Yanvarda «Real» yoki «Barselona»ga o‘tib ketaversin»",
     "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan"
   ],
-  "queue": [
-    {
-      "title": "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan",
-      "short": "Doku tezlik tufayli 1000 funt jarimaga tortildi",
-      "body": "«Manchester Siti» vingeri Jeremi Doku o‘z avtomobili ishtirokidagi yo‘l harakati qoidabuzarligi sababli jarimaga tortildi.\n\nESPN xabariga ko‘ra, belgiyalik futbolchiga tegishli Mercedes 17-fevral kuni cheklov 30 mil/soat bo‘lgan yo‘lda 37 mil/soat tezlikda harakatlangan. Katta Manchester politsiyasi Dokuni tezlikni oshirgan haydovchi shaxsini aniqlash uchun kerakli ma'lumotlarni bermaganlikda aybladi — futbolchi ro‘yxatdan o‘tgan manzilga yuborilgan bir nechta so‘rovlarga javob qaytarmagan.\n\nManchester magistratura sudi qaroriga ko‘ra, Doku 1000 funt jarima, 85 funt sud xarajatlari hamda jabrlanuvchilarga tovon jamg‘armasiga 264 funt to‘lab beradi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/610/3/share/6bf722_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117486103-doku-oshtrafovan-na-1000-funtov-posle-prevysheniya-skorosti-ego-avtomo.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797974806.4785693,
   "recent_originals": [
     "«Манчестер Юнайтед» рассматривает трансфер Джона Стоунза из «Интера»",
@@ -1205,6 +1196,10 @@
       {
         "short": "Evra Brununing sardorligini tanqid qildi",
         "link": "https://t.me/premliga_uz/1237"
+      },
+      {
+        "short": "Doku tezlik tufayli 1000 funt jarimaga tortildi",
+        "link": "https://t.me/premliga_uz/1238"
       }
     ]
   },
