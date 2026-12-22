@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
-      "short": "Nevill «Chelsi»ni tanqid qildi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi va Sky Sports eksperti Gari Nevill o‘z maydonida «Aston Villa»ga 0:2 hisobida yutqazgan «Chelsi»ni keskin tanqid qildi.\n\n«Chelsi»ga qarang. O‘yindan keyin ularning futbolchilari tushkun holda maydonda yurishibdi. Ular beqaror. Bir haftadan ikkinchisiga o‘tguncha ulardan nima kutishni mutlaqo tushunib bo‘lmaydi.\n\nUlarda yosh futbolchilar ko‘p, gohida jamoa sodda va tajribasiz ko‘rinadi. Unai Emeri esa bugun oqshom ularga haqiqiy futbol darsini o‘tib qo‘ydi», — dedi Nevill.",
-      "image": "https://britball.net/_nw/158/91520215.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ehmeri_prepodal_im_urok_gari_nevill_raskritikoval_chelsi_posle_porazhenija_ot_aston_villy/2026-12-22-15869"
-    },
-    {
       "title": "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
       "short": "«Chelsi» Alonsoni iste'foga chiqarmoqchi",
       "body": "«Chelsi» shu haftayoq Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda. London klubi rahbariyati navbatdagi muvaffaqiyatsiz natijadan so‘ng ispaniyalik mutaxassisning kelajagini qayta ko‘rib chiqishga qaror qildi.\n\nJamoaning qayd etayotgan natijalari rahbariyatda jiddiy norozilik uyg‘otgan. Ma'lumotlarga ko‘ra, londonliklar Alonsoga o‘rinbosar qidirishni boshlab yuborgan va yaqin kunlarda rasmiy qaror qabul qilinishi kutilmoqda.\n\n«Aston Villa»dan uchralgan 0:2 hisobidagi mag‘lubiyat Alonsoning «Stemford Brij»dagi noaniq kelajagini yanada oydinlashtirdi.",
@@ -1273,6 +1265,10 @@
       {
         "short": "«Aston Villa» «Chelsi»ni mag'lub etdi",
         "link": "https://t.me/premliga_uz/1207"
+      },
+      {
+        "short": "Nevill «Chelsi»ni tanqid qildi",
+        "link": "https://t.me/premliga_uz/1208"
       }
     ]
   },
