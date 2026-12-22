@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
-      "short": "«Chelsi» 1978/79 yildan beri antirekord",
-      "body": "«Chelsi» APLning dastlabki 16 turida o'z darvozasidan 29 ta gol o'tkazib yubordi. Jamoa «Aston Villa»ga qarshi uchrashuvda 0:2 hisobida imkoniyatni boy berdi — Alisson Edvard 9 va 37-daqiqalarda londonliklar darvozasini ishg'ol qildi.\n\n«Ko'klar» Angliya chempionatining ushbu bosqichida 1978/79 yilgi mavsumdan beri bunchalik ko'p gol o'tkazmagan edi. O'shanda dastlabki 16 o'yinda klub darvozasiga 34 ta to'p kiritilgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/381/0/share/6192e6_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483810-chelsi-propustil-29-golov-v-16-turax-chempionata-anglii-eto-xudshij-re.html"
-    },
-    {
       "title": "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
       "short": "«Chelsi» APLda 10-o'ringa tushib ketdi",
       "body": "«Chelsi» APL turnir jadvalida 10-o'ringa tushib ketdi. Xabi Alonso jamoasi «Aston Villa»ga 0:2 hisobida imkoniyatni boy berdi.\n\n16 turdan so'ng 23 ochko jamg'argan London klubi peshqadam «Arsenal»dan 14 ochkoga ortda bormoqda. «Ko'klar» navbatdagi bahsni 27-dekabr kuni «Koventri»ga qarshi o'tkazadi.",
@@ -1305,6 +1297,10 @@
       {
         "short": "«Koventri» va «Union» Liyenga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1216"
+      },
+      {
+        "short": "«Chelsi» 1978/79 yildan beri antirekord",
+        "link": "https://t.me/premliga_uz/1217"
       }
     ]
   },
