@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
-      "short": "«Chelsi» Alonsoni iste'foga chiqarmoqchi",
-      "body": "«Chelsi» shu haftayoq Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda. London klubi rahbariyati navbatdagi muvaffaqiyatsiz natijadan so‘ng ispaniyalik mutaxassisning kelajagini qayta ko‘rib chiqishga qaror qildi.\n\nJamoaning qayd etayotgan natijalari rahbariyatda jiddiy norozilik uyg‘otgan. Ma'lumotlarga ko‘ra, londonliklar Alonsoga o‘rinbosar qidirishni boshlab yuborgan va yaqin kunlarda rasmiy qaror qabul qilinishi kutilmoqda.\n\n«Aston Villa»dan uchralgan 0:2 hisobidagi mag‘lubiyat Alonsoning «Stemford Brij»dagi noaniq kelajagini yanada oydinlashtirdi.",
-      "image": "https://britball.net/_nw/158/98246847.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/chelsi_gotovitsja_uvolit_khabi_alonso_posle_porazhenija_ot_aston_villy/2026-12-22-15870"
-    },
-    {
       "title": "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
       "short": "«Man Siti» apellyatsiyasi ko‘rib chiqildi",
       "body": "«Manchester Siti»ning moliyaviy qoidabuzarliklar bo‘yicha apellyatsiyasini ko‘rib chiqish jarayoni yakuniga yetdi. Bu haqda klub advokati lord Devid Pannik ma'lum qildi.\n\nEslatib o‘tamiz, sentabr oyida «Manchester Siti» moliyaviy qoidalarni buzish bo‘yicha qo‘yilgan deyarli barcha bandlarda aybdor deb topilgan edi.\n\nDekabr oyi boshida esa Premer-liga mazkur ish bo‘yicha chiqarilgan to‘liq 958 sahifalik qaror matnini ommaga e'lon qilgandi.",
@@ -1269,6 +1261,10 @@
       {
         "short": "Nevill «Chelsi»ni tanqid qildi",
         "link": "https://t.me/premliga_uz/1208"
+      },
+      {
+        "short": "«Chelsi» Alonsoni iste'foga chiqarmoqchi",
+        "link": "https://t.me/premliga_uz/1209"
       }
     ]
   },
