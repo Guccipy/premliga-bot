@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
-      "short": "«Chelsi» APLda 10-o'ringa tushib ketdi",
-      "body": "«Chelsi» APL turnir jadvalida 10-o'ringa tushib ketdi. Xabi Alonso jamoasi «Aston Villa»ga 0:2 hisobida imkoniyatni boy berdi.\n\n16 turdan so'ng 23 ochko jamg'argan London klubi peshqadam «Arsenal»dan 14 ochkoga ortda bormoqda. «Ko'klar» navbatdagi bahsni 27-dekabr kuni «Koventri»ga qarshi o'tkazadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/383/0/share/35faa7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483830-chelsi-opustilsya-na-10-e-mesto-v-apl-komanda-alonso-otstaet-ot-arsena.html"
-    },
-    {
       "title": "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
       "short": "«Chelsi»ning ikki goli bekor qilindi",
       "body": "«Chelsi» APL doirasida «Aston Villa»ga qarshi o'yinda urgan ikkita to'p inobatga olinmadi.\n\n50-daqiqada Denni Uelbek bitta javob to'pini kiritgandi, ammo gol ofsayd tufayli bekor qilindi. 75-daqiqada esa mezbonlar hujumchisi Joan Pedro to'p kiritdi, biroq VAR tekshiruvidan so'ng braziliyalik futbolchi o'yindan tashqari holatda bo'lgani aniqlandi.",
@@ -1301,6 +1293,10 @@
       {
         "short": "«Chelsi» 1978/79 yildan beri antirekord",
         "link": "https://t.me/premliga_uz/1217"
+      },
+      {
+        "short": "«Chelsi» APLda 10-o'ringa tushib ketdi",
+        "link": "https://t.me/premliga_uz/1218"
       }
     ]
   },
