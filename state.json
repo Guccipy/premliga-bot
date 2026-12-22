@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
-      "short": "Ellardays MYuni APLda olib qolishini aytdi",
-      "body": "«Vest Xem»ning sobiq bosh murabbiyi Sem Ellardays «Manchester Yunayted»ni APLdan chiqib ketishdan saqlab qolishiga ishonchi komilligini aytdi. Uning fikricha, jamoada buning uchun yetarlicha iqtidor bor.\n\nEllardays Maurisio Pochettinoga himoyani tartibga solishni va gol o‘tkazib yubormaslikni maslahat berdi. Shuningdek, u «MYu» futbolchilarining jismoniy holatini tanqid qilib, ular raqiblarga qaraganda kamroq yugurayotganini va ko‘pchilikning formasi APL darajasidan pastligini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/584/1/share/df3e04_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485841-sem-ellardajs-ya-by-uderzhal-myu-v-apl-prosto-podtyanite-zashhitu-i-be.html"
-    },
-    {
       "title": "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq",
       "short": "PSJ Xvichaning ukasiga qiziqmoqda",
       "body": "«PSJ» Tbilisining «Dinamo» klubi 16 yoshli vingeri Tornike Kvaratsxeliyani o‘z safiga qo‘shib olish poygasiga qo‘shildi. U «Napoli» yulduzi Xvicha Kvaratsxeliyaning ukasi hisoblanadi.\n\nFoot Mercato xabariga ko‘ra, Parij klubi ushbu iqtidorli gruziyalik futbolchi uchun kurashda sezilarli ustunlikka ega bo‘lishi mumkin. Avvalroq Tornike Kvaratsxeliyaga «Barselona», «Chelsi» va «Bavariya» ham qiziqish bildirayotgani haqida xabar berilgan edi.",
@@ -1333,6 +1325,10 @@
       {
         "short": "UEFA 4-yevrokubokni tashkil etishi mumkin",
         "link": "https://t.me/premliga_uz/1227"
+      },
+      {
+        "short": "Ellardays MYuni APLda olib qolishini aytdi",
+        "link": "https://t.me/premliga_uz/1228"
       }
     ]
   },
