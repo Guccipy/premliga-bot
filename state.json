@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15562,
       15560,
       15561,
       15563,
@@ -300,11 +299,10 @@
       15867,
       15849,
       15874,
-      15854
+      15854,
+      15872
     ],
     "sportsru": [
-      1117466321,
-      1117466357,
       1117466433,
       1117466471,
       1117466742,
@@ -602,7 +600,9 @@
       1117485730,
       1117485764,
       1117485841,
-      1117485911
+      1117485911,
+      1117485937,
+      1117485978
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Erik Kantona: «Hozir futbolda shunchalik ko‘p pul borki, u biznesga aylandi. Quyi divizionlar men ilgari bilgan futbolni eslatadi. Menga ruh va atmosfera yetishmayapti»",
-    "🗣 Iraola van Deyk haqida: «Unga ko‘proq dam berishga qaror qildik, u qaytishga yaqin. Arauxo «Xall» bilan o‘yinni o‘tkazib yuboradi, Virjilga umid qila olamiz degan umiddaman»",
-    "🇷🇺 Smertin Akinfeevni RPL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Asosan barqarorligi, qolaversa bitta klubda o‘ynagani uchun. Arshavin — xorijda to‘p surganlar ichida birinchi raqam»",
     "🇪🇸 «MYu» yanvarda Baldeni «Barsa»dan ijaraga olishi mumkin. Markaziy hujumchi roliga Uotkins, Touni va Balogun ko‘rib chiqilmoqda",
     "🗣 Nevill «MYu» haqida: «Klubga bo‘lgan qarashni o‘zgartiradigan o‘yinchiga 100 mln funt sarflagan bo‘lardim. Aytaylik, Keynni 4 yilga olish. Agar Rays mavjud bo‘lsa, uni ertagayoq xarid qilardim»",
     "⚽️ Tsolis 7-daqiqada «MYu»ga gol urdi. Bu vingerning «Arsenal»dagi ilk golidir",
@@ -897,14 +894,31 @@
     "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
     "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
     "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
-    "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq"
+    "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq",
+    "🗣 Jeymi Karrager: «Chelsi» dominant markaziy himoyachisiz hech narsaga erisha olmaydi»",
+    "✍️ «Man Siti» va O’Rayli maoshi oshirilgan yangi uzoq muddatli shartnoma imzolaydi",
+    "🗣 Gordon «Barsa»dagi moslashuv haqida: «Har doim kechki 9 da o‘ynashga o‘rganmaganman, kofein tufayli to‘yib uxlash qiyin. Asosiy qiyinchilik — til. Hatto inglizcha gapirganda ham soddalashtirishga to‘g‘ri keladi»"
   ],
-  "queue": [],
-  "gemini_next": 1797965198.118148,
+  "queue": [
+    {
+      "title": "✍️ «Man Siti» va O’Rayli maoshi oshirilgan yangi uzoq muddatli shartnoma imzolaydi",
+      "short": "«Man Siti» O’Rayli bilan shartnomani uzaytiradi",
+      "body": "«Manchester Siti» Niko O’Rayli bilan hamkorlikni uzaytirish arafasida turibdi. Insayder Fabritsio Romanoning xabar berishicha, «shaharliklar» 21 yoshli yarimhimoyachi bilan maoshi oshirilgan yangi uzoq muddatli shartnoma bo‘yicha kelishuvga erishgan.\n\nKlubdagilar O’Raylining o‘sishidan mamnun va uni jamoaning eng iqtidorli o‘yinchilaridan biri deb hisoblashmoqda. Niko joriy mavsumda APLda 13 ta uchrashuv o‘tkazib, samarali harakat qayd etmadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/593/7/share/7c68e0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485937-man-siti-i-o-rajli-prodlyat-kontrakt-s-povysheniem-zarplaty.html"
+    },
+    {
+      "title": "🗣 Gordon «Barsa»dagi moslashuv haqida: «Har doim kechki 9 da o‘ynashga o‘rganmaganman, kofein tufayli to‘yib uxlash qiyin. Asosiy qiyinchilik — til. Hatto inglizcha gapirganda ham soddalashtirishga to‘g‘ri keladi»",
+      "short": "Gordon «Barselona»dagi qiyinchiliklar haqida gapirdi",
+      "body": "«Barselona» vingeri Entoni Gordon Ispaniyadagi moslashuv jarayoni haqida gapirdi. Uning ta'kidlashicha, kofein qabul qilishi va o‘yinlarning kechki soat to‘qqizda boshlanishi sabab tungi 2-3 gacha uxlay olmaydi hamda to‘yib uxlashga qiynaladi. Angliyada esa bunday kechki o‘yinlar kamdan-kam bo‘lgan.\n\nShuningdek, u asosiy qiyinchilik til bilan bog‘liqligini, hatto inglizcha gapirganda ham so‘zlarini soddalashtirishga to‘g‘ri kelayotganini aytdi. Gordonga ingliz tilini yaxshi biladigan Erik Garsiya va Dani Olmo ko‘maklashmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/597/8/share/a08e73_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485978-gordon-ob-adaptaczii-v-barse-ya-ne-privyk-postoyanno-igrat-v-9-vechera.html"
+    }
+  ],
+  "gemini_next": 1797969989.6557019,
   "recent_originals": [
-    "Наби Кейта – худший трансфер «Ливерпуля» в эпоху АПЛ по версии Teamtalk. Балотелли – 2-й, Нуньес – 5-й, Барколя – 10-й",
-    "«Фулхэм» Арбелоа не побеждает в АПЛ 8 матчей подряд. Сегодня – 0:3 с «Лидсом»",
-    "Дин Эштон: «Всегда спорили, кто лучше: Джеррард, Лэмпард или Скоулз. Но Стивен на другом уровне по сравнению с ними, с Руни, Бекхэмом, он совершенно особенный игрок»",
     "У «Ливерпуля» 5 побед c общим счетом 16:4 и ничья в 6 последних матчах с «Тоттенхэмом»",
     "«Тоттенхэм» не побеждает в АПЛ 4 матча подряд – два поражения и две ничьи",
     "У Ираолы 14 побед за 25 матчей в «Ливерпуле». «Красные» потерпели 5 поражений под его руководством",
@@ -1051,7 +1065,10 @@
     "УЕФА может создать 4-й еврокубок. Среди вариантов – аналог Лиги конференций, турнир для чемпионов слабых лиг и возрождение Кубка обладателей кубков (Foot Mercato)",
     "Кин считает, что Рэшфорд не сможет играть в АПЛ до 35 лет: «Без шансов – окажется в США или Саудовской Аравии, думаю. Все дело в его образе жизни и окружении»",
     "Сэм Эллардайс: «Я бы удержал «МЮ» в АПЛ. Просто подтяните защиту и без проблем выберетесь из ямы. И игроки «Юнайтед» пашут меньше соперников, у слишком многих форма ниже среднего»",
-    "«ПСЖ» включился в борьбу за подписание 16-летнего брата Хвичи. Торнике Кварацхелия интересен «Барсе», «Челси» и «Баварии»"
+    "«ПСЖ» включился в борьбу за подписание 16-летнего брата Хвичи. Торнике Кварацхелия интересен «Барсе», «Челси» и «Баварии»",
+    "Джейми Каррагер: «Челси» ничего не добьётся без доминирующего центрального защитника»",
+    "«Ман Сити» и О’Райли подпишут новый долгосрочный контракт с повышением зарплаты",
+    "Гордон об адаптации в «Барсе»: «Я не привык постоянно играть в 9 вечера, мне трудно высыпаться из-за кофеина. Главная сложность – это язык. Даже говоря по-английски, приходится упрощать»"
   ],
   "daily": {
     "2026-12-21": [
@@ -1324,6 +1341,10 @@
       {
         "short": "PSJ Xvichaning ukasiga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1229"
+      },
+      {
+        "short": "Karrager «Chelsi» muammosi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1230"
       }
     ]
   },
