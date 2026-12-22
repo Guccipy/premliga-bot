@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
-      "short": "«Chelsi»ning ikki goli bekor qilindi",
-      "body": "«Chelsi» APL doirasida «Aston Villa»ga qarshi o'yinda urgan ikkita to'p inobatga olinmadi.\n\n50-daqiqada Denni Uelbek bitta javob to'pini kiritgandi, ammo gol ofsayd tufayli bekor qilindi. 75-daqiqada esa mezbonlar hujumchisi Joan Pedro to'p kiritdi, biroq VAR tekshiruvidan so'ng braziliyalik futbolchi o'yindan tashqari holatda bo'lgani aniqlandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/383/8/share/37303e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483838-dva-gola-chelsi-v-vorota-aston-villy-otmenili-iz-za-ofsajdov.html"
-    },
-    {
       "title": "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
       "short": "Manzambi APLning eng yaxshi assistenti",
       "body": "«Aston Villa» yarimhimoyachisi Yoan Manzambi «Chelsi» bilan o'yinda (2:0) Alisson Edvardga ikkita golli pas uzatdi.\n\nMavsumning 12 uchrashuvida 7 ta golli uzatma amalga oshirgan Manzambi APL assistentlari poygasida peshqadamga aylandi. U 16 turda 6 tadan assist bergan Deklan Rays («Arsenal») va Florian Virtsni («Liverpul») ortda qoldirdi.\n\n«Aston Villa» yozda Manzambini «Frayburg»dan o'z rekordi bo'lgan 70 million yevro evaziga xarid qilgan edi.",
@@ -1297,6 +1289,10 @@
       {
         "short": "«Chelsi» APLda 10-o'ringa tushib ketdi",
         "link": "https://t.me/premliga_uz/1218"
+      },
+      {
+        "short": "«Chelsi»ning ikki goli bekor qilindi",
+        "link": "https://t.me/premliga_uz/1219"
       }
     ]
   },
