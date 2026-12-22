@@ -899,16 +899,7 @@
     "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
     "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan"
   ],
-  "queue": [
-    {
-      "title": "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
-      "short": "Manzambi APLning eng yaxshi assistenti",
-      "body": "«Aston Villa» yarimhimoyachisi Yoan Manzambi «Chelsi» bilan o'yinda (2:0) Alisson Edvardga ikkita golli pas uzatdi.\n\nMavsumning 12 uchrashuvida 7 ta golli uzatma amalga oshirgan Manzambi APL assistentlari poygasida peshqadamga aylandi. U 16 turda 6 tadan assist bergan Deklan Rays («Arsenal») va Florian Virtsni («Liverpul») ortda qoldirdi.\n\n«Aston Villa» yozda Manzambini «Frayburg»dan o'z rekordi bo'lgan 70 million yevro evaziga xarid qilgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/385/2/share/653463_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483852-manzambi-s-7-golevymi-luchshij-assistent-apl-posle-16-turov-u-virtcza-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797935676.1798463,
   "recent_originals": [
     "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»",
@@ -1293,6 +1284,10 @@
       {
         "short": "«Chelsi»ning ikki goli bekor qilindi",
         "link": "https://t.me/premliga_uz/1219"
+      },
+      {
+        "short": "Manzambi APLning eng yaxshi assistenti",
+        "link": "https://t.me/premliga_uz/1220"
       }
     ]
   },
