@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15552,
-      15553,
-      15555,
-      15556,
       15557,
       15558,
       15559,
@@ -300,13 +296,13 @@
       15860,
       15861,
       15862,
-      15863
+      15863,
+      15864,
+      15865,
+      15866,
+      15867
     ],
     "sportsru": [
-      1117465671,
-      1117465679,
-      1117465696,
-      1117465734,
       1117465822,
       1117465833,
       1117465845,
@@ -602,7 +598,11 @@
       1117483670,
       1117483684,
       1117483739,
-      1117483797
+      1117483797,
+      1117483810,
+      1117483830,
+      1117483838,
+      1117483852
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Pochettino «Arsenal» bilan o‘yin oldidan: «Asosiysi — «MYu» g‘alaba qozonishi mumkinligiga ishonish. Agar o‘yin boshlanmasidanoq taslim bo‘lsak, bormagan ma'qul»",
-    "🗣 Arteta APL haqida: «Raqobat, taktika, murabbiylar, o‘yinchilar va jamoalar darajasi bo‘yicha so‘nggi 21-22 yildagi eng yuqori saviya»",
-    "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»",
-    "❌ «Al-Nasr» Muhammad Simakanni «Manchester Yunayted»ga taklif qilingan shartlar asosida qo‘yib yuborishga tayyor emas",
-    "👀 «Everton» va «Brayton» Erling Xolandga qiyoslanayotgan hujumchi uchun kurashga kirishdi",
-    "❌ «Manchester Yunayted» himoyachining navbatdagi jarohatidan so‘ng Raul Asensioning transferi fikridan voz kechdi",
-    "🔄 Trent Aleksander-Arnold yana «Liverpul»ga qaytishi mumkinligi haqida gaplar tarqalmoqda",
-    "📉 15 mln funtlik transferdan 7-divizionga: «Liverpul»ning sobiq iqtidori Jordon Ayb yangi klub topdi",
     "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
     "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
     "✍️ «MYu» sobiq xavbeki Kleverli «Rusenborg» bosh murabbiyiga aylandi. Shartnoma — uch yilga",
@@ -897,19 +889,76 @@
     "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
     "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
     "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
-    "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi"
+    "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi",
+    "🔄 «Inter» «Arsenal» himoyachisi Kristian Moskeraga qiziqishini qayta tikladi",
+    "🗣 ««Al-Hilol»da baxtliman»: Olli Uotkins «Manchester Yunayted» qiziqishi haqidagi mish-mishlarga javob berdi",
+    "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
+    "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
+    "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
+    "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
+    "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
+    "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan"
   ],
-  "queue": [],
-  "gemini_next": 1797933006.5497093,
+  "queue": [
+    {
+      "title": "🗣 ««Al-Hilol»da baxtliman»: Olli Uotkins «Manchester Yunayted» qiziqishi haqidagi mish-mishlarga javob berdi",
+      "short": "Uotkins «MYu» qiziqishiga javob berdi",
+      "body": "Olli Uotkins «Manchester Yunayted» va «Tottenxem» qiziqishiga qaramasdan, APLga qaytish uchun «Al-Hilol»ni tark etish niyatida emasligini bildirdi.\n\nHujumchi hozirgi klubida o'zini baxtli his qilayotganini va jamoada qolishini ta'kidladi.",
+      "image": "https://britball.net/_nw/158/88357508.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ja_schastliv_v_al_khiljale_olli_uotkins_otvetil_na_slukhi_ob_interese_manchester_junajted/2026-12-22-15865"
+    },
+    {
+      "title": "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
+      "short": "«Liverpul» Gomes Mattarni kuzatmoqda",
+      "body": "«Liverpul» argentinalik yosh iqtidor egasi Jeronimo Gomes Mattarni kuzatib bormoqda.\n\n18 yoshli yarimhimoyachiga mersisaydliklardan tashqari «Brayton» va «Arsenal» klublari ham qiziqish bildirmoqda.",
+      "image": "https://britball.net/_nw/158/88725802.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_sledit_za_18_letnim_talantom_njuehlls_old_bojz_kheronimo_gomesom_mattarom/2026-12-22-15866"
+    },
+    {
+      "title": "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
+      "short": "«Koventri» va «Union» Liyenga qiziqmoqda",
+      "body": "Shvetsiya chempionatida 17 ta gol urgan «Yurgorden» hujumchisi Kristian Stryomland Liyen bir nechta klub e'tiborini tortdi.\n\nFutbolchi transferiga «Koventri» va «Union Berlin» qiziqmoqda. Shuningdek, hujumchini «Bayer», «Shalke» va yana uchta jamoa kuzatib bormoqda.",
+      "image": "https://britball.net/_nw/158/03983638.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/koventri_i_union_berlin_zainteresovany_v_transfere_kristiana_strjomlanda_liena/2026-12-22-15867"
+    },
+    {
+      "title": "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
+      "short": "«Chelsi» 1978/79 yildan beri antirekord",
+      "body": "«Chelsi» APLning dastlabki 16 turida o'z darvozasidan 29 ta gol o'tkazib yubordi. Jamoa «Aston Villa»ga qarshi uchrashuvda 0:2 hisobida imkoniyatni boy berdi — Alisson Edvard 9 va 37-daqiqalarda londonliklar darvozasini ishg'ol qildi.\n\n«Ko'klar» Angliya chempionatining ushbu bosqichida 1978/79 yilgi mavsumdan beri bunchalik ko'p gol o'tkazmagan edi. O'shanda dastlabki 16 o'yinda klub darvozasiga 34 ta to'p kiritilgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/381/0/share/6192e6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483810-chelsi-propustil-29-golov-v-16-turax-chempionata-anglii-eto-xudshij-re.html"
+    },
+    {
+      "title": "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
+      "short": "«Chelsi» APLda 10-o'ringa tushib ketdi",
+      "body": "«Chelsi» APL turnir jadvalida 10-o'ringa tushib ketdi. Xabi Alonso jamoasi «Aston Villa»ga 0:2 hisobida imkoniyatni boy berdi.\n\n16 turdan so'ng 23 ochko jamg'argan London klubi peshqadam «Arsenal»dan 14 ochkoga ortda bormoqda. «Ko'klar» navbatdagi bahsni 27-dekabr kuni «Koventri»ga qarshi o'tkazadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/383/0/share/35faa7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483830-chelsi-opustilsya-na-10-e-mesto-v-apl-komanda-alonso-otstaet-ot-arsena.html"
+    },
+    {
+      "title": "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
+      "short": "«Chelsi»ning ikki goli bekor qilindi",
+      "body": "«Chelsi» APL doirasida «Aston Villa»ga qarshi o'yinda urgan ikkita to'p inobatga olinmadi.\n\n50-daqiqada Denni Uelbek bitta javob to'pini kiritgandi, ammo gol ofsayd tufayli bekor qilindi. 75-daqiqada esa mezbonlar hujumchisi Joan Pedro to'p kiritdi, biroq VAR tekshiruvidan so'ng braziliyalik futbolchi o'yindan tashqari holatda bo'lgani aniqlandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/383/8/share/37303e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483838-dva-gola-chelsi-v-vorota-aston-villy-otmenili-iz-za-ofsajdov.html"
+    },
+    {
+      "title": "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
+      "short": "Manzambi APLning eng yaxshi assistenti",
+      "body": "«Aston Villa» yarimhimoyachisi Yoan Manzambi «Chelsi» bilan o'yinda (2:0) Alisson Edvardga ikkita golli pas uzatdi.\n\nMavsumning 12 uchrashuvida 7 ta golli uzatma amalga oshirgan Manzambi APL assistentlari poygasida peshqadamga aylandi. U 16 turda 6 tadan assist bergan Deklan Rays («Arsenal») va Florian Virtsni («Liverpul») ortda qoldirdi.\n\n«Aston Villa» yozda Manzambini «Frayburg»dan o'z rekordi bo'lgan 70 million yevro evaziga xarid qilgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/385/2/share/653463_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483852-manzambi-s-7-golevymi-luchshij-assistent-apl-posle-16-turov-u-virtcza-.html"
+    }
+  ],
+  "gemini_next": 1797935676.1798463,
   "recent_originals": [
-    "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»",
-    "Душан Влахович согласовал переход в «Тоттенхэм» — лондонцы готовят предложение на €35 млн",
-    "Эйден Хевен готов бороться за место в «Манчестер Юнайтед» после разговора с Почеттино",
-    "Антони предъявили обвинения в нападении на бывшую девушку во время выступлений за «Манчестер Юнайтед»",
-    "«Мы хотим его оставить»: Андони Ираола высказался о будущем Рио Нгумоа",
-    "Харви Барнс оформил дубль, «Ньюкасл» разгромил оставшийся в меньшинстве «Брентфорд»",
-    "Джермейн Пеннант предостерёг «Арсенал» от трансфера Доньелла Малена",
-    "Эндрюс об интересе «Халла» к Карвалью: «Возможно, по поводу перехода Мбаппе тоже можно было бы договориться, он любимый игрок владельца «Брентфорда»",
     "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»",
     "Матеус Кунья вернулся к тренировкам перед матчем с «Арсеналом»",
     "«Дело не в индивидуальном мастерстве»: Марко Палестра высказался о командном духе «Челси»",
@@ -1051,7 +1100,15 @@
     "Рассмотрение апелляции «Ман Сити» по делу 115 нарушениях завершилось, сообщил адвокат клуба Панник",
     "«Кто этот мудак из Аргентины? Кто эта жадная до денег шлюха?» Фанаты «Астон Виллы» оскорбляют и освистывают Эмилиано Мартинеса на матче с «Челси»",
     "Алиссон из «Астон Виллы» забил 6 голов в 5 последних матчах АПЛ, сегодня – дубль «Челси». У 20-летнего бразильца 8 голов в сезоне АПЛ – больше всех среди игроков до 23 лет",
-    "Хавбека «Виллы» Гомеса удалили за 2-ю желтую в матче с «Челси». Прямую красную Алиссону на 64-й отменили после ВАР"
+    "Хавбека «Виллы» Гомеса удалили за 2-ю желтую в матче с «Челси». Прямую красную Алиссону на 64-й отменили после ВАР",
+    "«Интер» возобновил интерес к защитнику «Арсенала» Кристиану Москере",
+    "«Я счастлив в «Аль-Хиляле»: Олли Уоткинс ответил на слухи об интересе «Манчестер Юнайтед»",
+    "«Ливерпуль» следит за 18-летним талантом «Ньюэллс Олд Бойз» Херонимо Гомесом Маттаром",
+    "«Ковентри» и «Унион Берлин» заинтересованы в трансфере Кристиана Стрёмланда Лиена",
+    "«Челси» пропустил 29 голов в 16 турах чемпионата Англии – это худший результат клуба с сезона-1978/79",
+    "«Челси» опустился на 10-е место в АПЛ. Команда Алонсо отстает от «Арсенала» на 14 очков после 16 туров",
+    "Два гола «Челси» в ворота «Астон Виллы» были отменены из-за офсайдов",
+    "Манзамби с 7 голевыми – лучший ассистент АПЛ после 16 туров, у Виртца и Райса по 6 результативных передач. «Астон Вилла» купила Йоана за 70 млн евро летом"
   ],
   "daily": {
     "2026-12-21": [
@@ -1256,9 +1313,12 @@
       {
         "short": "«Villa» muxlislari Martinesni haqoratladi",
         "link": "https://t.me/premliga_uz/1211"
+      },
+      {
+        "short": "«Inter» Moskeraga qiziqish bildirmoqda",
+        "link": "https://t.me/premliga_uz/1213"
       }
     ]
   },
-  "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 09:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-21"
 }
