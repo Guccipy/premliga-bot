@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ «Aston Villa» «Stemford Brij»da «Chelsi»ni mag‘lub etdi va g‘alabali seriyasini davom ettirdi",
-      "short": "«Aston Villa» «Chelsi»ni mag'lub etdi",
-      "body": "«Aston Villa» APLning 16-turida safarda «Chelsi» ustidan 2:0 hisobida muhim g‘alabaga erishdi.\n\nBirmingemliklar birinchi bo‘limdayoq qulay ustunlikni ta'minladi. Alisson 9 va 37-daqiqalarda dubl qayd etib, jamoasini oldinga olib chiqdi.\n\nIkkinchi bo‘limda mezbonlarning Uelbek (48-daqiqa) va Joan Pedro (74-daqiqa) tomonidan urilgan gollari VAR orqali ofsayd sabab bekor qilindi. 55-daqiqada birmingemliklar safida Joan Gomes qizil kartochka olib maydonni tark etgan bo‘lsa-da, «Villa» g‘alabani saqlab qoldi.",
-      "image": "https://britball.net/_nw/158/32948687.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/aston_villa_obygrala_chelsi_na_stehmford_bridzh_i_prodlila_pobednuju_seriju/2026-12-22-15868"
-    },
-    {
       "title": "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
       "short": "Nevill «Chelsi»ni tanqid qildi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi va Sky Sports eksperti Gari Nevill o‘z maydonida «Aston Villa»ga 0:2 hisobida yutqazgan «Chelsi»ni keskin tanqid qildi.\n\n«Chelsi»ga qarang. O‘yindan keyin ularning futbolchilari tushkun holda maydonda yurishibdi. Ular beqaror. Bir haftadan ikkinchisiga o‘tguncha ulardan nima kutishni mutlaqo tushunib bo‘lmaydi.\n\nUlarda yosh futbolchilar ko‘p, gohida jamoa sodda va tajribasiz ko‘rinadi. Unai Emeri esa bugun oqshom ularga haqiqiy futbol darsini o‘tib qo‘ydi», — dedi Nevill.",
@@ -1277,6 +1269,10 @@
       {
         "short": "Kiyim almashtirish xonasidagi afsonaviy hikoyalar",
         "link": "https://t.me/premliga_uz/1206"
+      },
+      {
+        "short": "«Aston Villa» «Chelsi»ni mag'lub etdi",
+        "link": "https://t.me/premliga_uz/1207"
       }
     ]
   },
