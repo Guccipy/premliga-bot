@@ -899,16 +899,7 @@
     "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
     "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi"
   ],
-  "queue": [
-    {
-      "title": "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi",
-      "short": "«Villa» muxlislari Martinesni haqoratladi",
-      "body": "«Aston Villa» muxlislari APL 16-turidan o‘rin olgan «Chelsi»ga qarshi mehmondagi o‘yinda Emiliano Martinesni haqoratlashdi.\n\nLondonliklar darvozaboni to‘pga har gal teginganida, mehmondagi muxlislar unga hushtak chalishdi. Shuningdek, ular bahs boshidanoq argentinalik darvozabon sha'niga haqoratomuz so‘zlarni baqirib kuylashdi.\n\nEslatib o‘tamiz, Martines shu yilning avgust oyida «Aston Villa»dan «Chelsi»ga 7,5 million funt evaziga transfer qilingan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/368/4/share/cc50ae_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483684-kto-etot-mudak-iz-argentiny-kto-eta-zhadnaya-do-deneg-shlyuxa-fanaty-a.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797914493.056575,
   "recent_originals": [
     "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»",
@@ -1261,6 +1252,10 @@
       {
         "short": "«Man Siti» apellyatsiyasi ko‘rib chiqildi",
         "link": "https://t.me/premliga_uz/1210"
+      },
+      {
+        "short": "«Villa» muxlislari Martinesni haqoratladi",
+        "link": "https://t.me/premliga_uz/1211"
       }
     ]
   },
