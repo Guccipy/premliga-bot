@@ -1,11 +1,6 @@
 {
   "seen": {
     "britball": [
-      15542,
-      15544,
-      15515,
-      15545,
-      15546,
       15547,
       15554,
       15548,
@@ -300,13 +295,14 @@
       15852,
       15853,
       15855,
-      15856
+      15856,
+      15851,
+      15857,
+      15868,
+      15869,
+      15870
     ],
     "sportsru": [
-      1117465363,
-      1117465374,
-      1117465516,
-      1117465638,
       1117465671,
       1117465679,
       1117465696,
@@ -602,7 +598,11 @@
       1117483512,
       1117483524,
       1117483601,
-      1117483656
+      1117483656,
+      1117483670,
+      1117483684,
+      1117483739,
+      1117483797
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Arsenal» va «Real Madrid» Viktor Froxoldt uchun kurashda yetakchilik qilmoqda",
-    "🚪 Futbolsiz 9 oy: Xulian Arauxo «Bornmut»ni tark etishga tayyor",
-    "😡 Jeyms Meddison «Liverpul»ga qarshi o‘yinda belgilanmagan penaltidan g‘azablandi",
-    "🗣 Erik Kantona: «Siyosatchilar va diktatorlar hokimiyatga kelish uchun futboldan foydalanishgan, u jamiyat hayotida muhim. Bu xalq uchun haqiqiy san'at»",
-    "⚽️ APL o‘yinlar paytida to‘plar qayta-qayta damini yo‘qotgani sababli Pumaga murojaat qildi. Kompaniya sabablarni o‘rganmoqda",
-    "⏰ Arteta 5:30 da uyg‘onadi va kundalik yuritadi: «Miyamdagilarni, his-tuyg‘ularimni yozib boraman — bu kunga moslashishga yordam beradi. Ertalab soat 7 da allaqachon bazadaman, kechqurun esa tez-tez film ko‘rayotib uxlab qolaman»",
     "🗣 Pochettino «Arsenal» bilan o‘yin oldidan: «Asosiysi — «MYu» g‘alaba qozonishi mumkinligiga ishonish. Agar o‘yin boshlanmasidanoq taslim bo‘lsak, bormagan ma'qul»",
     "🗣 Arteta APL haqida: «Raqobat, taktika, murabbiylar, o‘yinchilar va jamoalar darajasi bo‘yicha so‘nggi 21-22 yildagi eng yuqori saviya»",
     "🗣 Xart Donnarumma haqida: «U hamon «Man Siti»ning eng yaxshi darvozaboni va dunyoning eng zo‘rlaridan biri. Menimcha, uning kallasida bir lahzaga tuman paydo bo‘ldi»",
@@ -897,19 +891,58 @@
     "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
     "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
     "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
-    "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»"
+    "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»",
+    "😢 Gvardiolaning ko‘z yoshlari, Fergyusonning daholigi va Kloppning xayrlashuvi: 14 afsonaviy hikoya",
+    "⚡️ «Aston Villa» «Stemford Brij»da «Chelsi»ni mag‘lub etdi va g‘alabali seriyasini davom ettirdi",
+    "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
+    "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
+    "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
+    "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi"
   ],
-  "queue": [],
-  "gemini_next": 1797911815.185503,
+  "queue": [
+    {
+      "title": "⚡️ «Aston Villa» «Stemford Brij»da «Chelsi»ni mag‘lub etdi va g‘alabali seriyasini davom ettirdi",
+      "short": "«Aston Villa» «Chelsi»ni mag'lub etdi",
+      "body": "«Aston Villa» APLning 16-turida safarda «Chelsi» ustidan 2:0 hisobida muhim g‘alabaga erishdi.\n\nBirmingemliklar birinchi bo‘limdayoq qulay ustunlikni ta'minladi. Alisson 9 va 37-daqiqalarda dubl qayd etib, jamoasini oldinga olib chiqdi.\n\nIkkinchi bo‘limda mezbonlarning Uelbek (48-daqiqa) va Joan Pedro (74-daqiqa) tomonidan urilgan gollari VAR orqali ofsayd sabab bekor qilindi. 55-daqiqada birmingemliklar safida Joan Gomes qizil kartochka olib maydonni tark etgan bo‘lsa-da, «Villa» g‘alabani saqlab qoldi.",
+      "image": "https://britball.net/_nw/158/32948687.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/aston_villa_obygrala_chelsi_na_stehmford_bridzh_i_prodlila_pobednuju_seriju/2026-12-22-15868"
+    },
+    {
+      "title": "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
+      "short": "Nevill «Chelsi»ni tanqid qildi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi va Sky Sports eksperti Gari Nevill o‘z maydonida «Aston Villa»ga 0:2 hisobida yutqazgan «Chelsi»ni keskin tanqid qildi.\n\n«Chelsi»ga qarang. O‘yindan keyin ularning futbolchilari tushkun holda maydonda yurishibdi. Ular beqaror. Bir haftadan ikkinchisiga o‘tguncha ulardan nima kutishni mutlaqo tushunib bo‘lmaydi.\n\nUlarda yosh futbolchilar ko‘p, gohida jamoa sodda va tajribasiz ko‘rinadi. Unai Emeri esa bugun oqshom ularga haqiqiy futbol darsini o‘tib qo‘ydi», — dedi Nevill.",
+      "image": "https://britball.net/_nw/158/91520215.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/ehmeri_prepodal_im_urok_gari_nevill_raskritikoval_chelsi_posle_porazhenija_ot_aston_villy/2026-12-22-15869"
+    },
+    {
+      "title": "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
+      "short": "«Chelsi» Alonsoni iste'foga chiqarmoqchi",
+      "body": "«Chelsi» shu haftayoq Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda. London klubi rahbariyati navbatdagi muvaffaqiyatsiz natijadan so‘ng ispaniyalik mutaxassisning kelajagini qayta ko‘rib chiqishga qaror qildi.\n\nJamoaning qayd etayotgan natijalari rahbariyatda jiddiy norozilik uyg‘otgan. Ma'lumotlarga ko‘ra, londonliklar Alonsoga o‘rinbosar qidirishni boshlab yuborgan va yaqin kunlarda rasmiy qaror qabul qilinishi kutilmoqda.\n\n«Aston Villa»dan uchralgan 0:2 hisobidagi mag‘lubiyat Alonsoning «Stemford Brij»dagi noaniq kelajagini yanada oydinlashtirdi.",
+      "image": "https://britball.net/_nw/158/98246847.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/chelsi_gotovitsja_uvolit_khabi_alonso_posle_porazhenija_ot_aston_villy/2026-12-22-15870"
+    },
+    {
+      "title": "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
+      "short": "«Man Siti» apellyatsiyasi ko‘rib chiqildi",
+      "body": "«Manchester Siti»ning moliyaviy qoidabuzarliklar bo‘yicha apellyatsiyasini ko‘rib chiqish jarayoni yakuniga yetdi. Bu haqda klub advokati lord Devid Pannik ma'lum qildi.\n\nEslatib o‘tamiz, sentabr oyida «Manchester Siti» moliyaviy qoidalarni buzish bo‘yicha qo‘yilgan deyarli barcha bandlarda aybdor deb topilgan edi.\n\nDekabr oyi boshida esa Premer-liga mazkur ish bo‘yicha chiqarilgan to‘liq 958 sahifalik qaror matnini ommaga e'lon qilgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/367/0/share/88416a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483670-rassmotrenie-apellyaczii-man-siti-po-delu-115-narusheniyax-zavershilos.html"
+    },
+    {
+      "title": "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi",
+      "short": "«Villa» muxlislari Martinesni haqoratladi",
+      "body": "«Aston Villa» muxlislari APL 16-turidan o‘rin olgan «Chelsi»ga qarshi mehmondagi o‘yinda Emiliano Martinesni haqoratlashdi.\n\nLondonliklar darvozaboni to‘pga har gal teginganida, mehmondagi muxlislar unga hushtak chalishdi. Shuningdek, ular bahs boshidanoq argentinalik darvozabon sha'niga haqoratomuz so‘zlarni baqirib kuylashdi.\n\nEslatib o‘tamiz, Martines shu yilning avgust oyida «Aston Villa»dan «Chelsi»ga 7,5 million funt evaziga transfer qilingan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/368/4/share/cc50ae_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117483684-kto-etot-mudak-iz-argentiny-kto-eta-zhadnaya-do-deneg-shlyuxa-fanaty-a.html"
+    }
+  ],
+  "gemini_next": 1797914493.056575,
   "recent_originals": [
-    "«Тоттенхэм» выкупит Мармуша у «Ман Сити» за 50+10 млн фунтов, если не вылетит из АПЛ",
-    "В Англии начали расследование в отношении «Халла». Клуб подозревают в получении кредита под залог стадиона без разрешения регулятора",
-    "Джанлуиджи Доннарумма не намерен покидать «Манчестер Сити», несмотря на критику",
-    "«Барселона» потребовала от Бальде определиться с будущим до конца декабря",
-    "Роберто Де Дзерби объяснил, почему Матеус Фернандеш потерял место в составе «Тоттенхэма»",
-    "Араухо о психологических проблемах в «Барсе»: «Больше года я принимал снотворное. Жена даже прятала от меня таблетки, мы ссорились из-за этого»",
-    "Почеттино ввел двухразовые тренировки в «МЮ» после поражения от «Пэлас»: «Игрокам было тяжело, они к такому не привыкли. Но это не наказание»",
-    "Эрик Кантона: «Мой двоюродный дедушка был отшельником, жил на вершине горы. Я обязательно попробую. Это самое простое, что можно сделать, но самое сложное – быть наедине с собой»",
     "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»",
     "Душан Влахович согласовал переход в «Тоттенхэм» — лондонцы готовят предложение на €35 млн",
     "Эйден Хевен готов бороться за место в «Манчестер Юнайтед» после разговора с Почеттино",
@@ -1051,7 +1084,15 @@
     "Аргентинские фанаты скандировали «Кто не скачет, тот англичанин» после объявления имени Гиггза на прощальном матче Тевеса. Райан – валлиец",
     "Андрей Канчельскис: «Должны работать футбольные люди, а американцы в «МЮ» не такие. Думаю, они останутся в АПЛ, это будет для них поучительный год»",
     "Керкез банит критикующих его людей в соцсетях: «Вам бы понравилось, если бы кто-то так о вас говорил? Мне не нужно, чтобы это было у меня в телефоне»",
-    "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»"
+    "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»",
+    "Слёзы Гвардиолы, гениальность Фергюсона и прощание Клоппа: 14 легендарных историй",
+    "«Астон Вилла» обыграла «Челси» на «Стэмфорд Бридж» и продлила победную серию",
+    "«Эмери преподал им урок»: Гари Невилл раскритиковал «Челси» после поражения от «Астон Виллы»",
+    "«Челси» готовится уволить Хаби Алонсо после поражения от «Астон Виллы»",
+    "Рассмотрение апелляции «Ман Сити» по делу 115 нарушениях завершилось, сообщил адвокат клуба Панник",
+    "«Кто этот мудак из Аргентины? Кто эта жадная до денег шлюха?» Фанаты «Астон Виллы» оскорбляют и освистывают Эмилиано Мартинеса на матче с «Челси»",
+    "Алиссон из «Астон Виллы» забил 6 голов в 5 последних матчах АПЛ, сегодня – дубль «Челси». У 20-летнего бразильца 8 голов в сезоне АПЛ – больше всех среди игроков до 23 лет",
+    "Хавбека «Виллы» Гомеса удалили за 2-ю желтую в матче с «Челси». Прямую красную Алиссону на 64-й отменили после ВАР"
   ],
   "daily": {
     "2026-12-21": [
@@ -1232,9 +1273,12 @@
       {
         "short": "Evra «MYu»ni «Teletuziklar jamoasi» deb atadi",
         "link": "https://t.me/premliga_uz/1205"
+      },
+      {
+        "short": "Kiyim almashtirish xonasidagi afsonaviy hikoyalar",
+        "link": "https://t.me/premliga_uz/1206"
       }
     ]
   },
-  "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 02:56 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-21"
 }
