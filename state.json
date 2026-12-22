@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
-      "short": "«Liverpul» Gomes Mattarni kuzatmoqda",
-      "body": "«Liverpul» argentinalik yosh iqtidor egasi Jeronimo Gomes Mattarni kuzatib bormoqda.\n\n18 yoshli yarimhimoyachiga mersisaydliklardan tashqari «Brayton» va «Arsenal» klublari ham qiziqish bildirmoqda.",
-      "image": "https://britball.net/_nw/158/88725802.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_sledit_za_18_letnim_talantom_njuehlls_old_bojz_kheronimo_gomesom_mattarom/2026-12-22-15866"
-    },
-    {
       "title": "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
       "short": "«Koventri» va «Union» Liyenga qiziqmoqda",
       "body": "Shvetsiya chempionatida 17 ta gol urgan «Yurgorden» hujumchisi Kristian Stryomland Liyen bir nechta klub e'tiborini tortdi.\n\nFutbolchi transferiga «Koventri» va «Union Berlin» qiziqmoqda. Shuningdek, hujumchini «Bayer», «Shalke» va yana uchta jamoa kuzatib bormoqda.",
@@ -1313,6 +1305,10 @@
       {
         "short": "Uotkins «MYu» qiziqishiga javob berdi",
         "link": "https://t.me/premliga_uz/1214"
+      },
+      {
+        "short": "«Liverpul» Gomes Mattarni kuzatmoqda",
+        "link": "https://t.me/premliga_uz/1215"
       }
     ]
   },
