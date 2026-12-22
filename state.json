@@ -303,7 +303,6 @@
       15872
     ],
     "sportsru": [
-      1117466775,
       1117466870,
       1117467019,
       1117467073,
@@ -602,7 +601,8 @@
       1117485978,
       1117486054,
       1117486082,
-      1117486103
+      1117486103,
+      1117486358
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «MYu» ketma-ket 19-o‘yinda gol o‘tkazib yubordi — bu klubning 1963/64 yilgi mavsumdan beri eng yomon seriyasi. Mankunianliklarda bu mavsum bitta «quruq» o‘yin bor — sentabrda",
     "⚡️ «Brayton» «Ipsvich»ni tor-mor etdi, «Nottingem» «Everton»ni yengdi, «Sanderlend» esa 95-daqiqada mag‘lubiyatdan qutulib qoldi",
     "⚔️ «Chelsi» — «Aston Villa»: Alonso Emeriga qarshi va Jeksonning «Stemford Brij»ga qaytishi",
     "⚖️ «MYu» 1-bo‘lim oxirida penalti ishlab oldi — Gabriel «Arsenal» jarima maydonida Maguayrni ushlab qoldi. Brunu 49-daqiqada nuqtadan gol urdi",
@@ -897,12 +896,12 @@
     "🗣 Gordon «Barsa»dagi moslashuv haqida: «Har doim kechki 9 da o‘ynashga o‘rganmaganman, kofein tufayli to‘yib uxlash qiyin. Asosiy qiyinchilik — til. Hatto inglizcha gapirganda ham soddalashtirishga to‘g‘ri keladi»",
     "🗣 Skoulz «MYu»ga Levandovskini ijaraga olishni taklif qildi: «MLS mavsumi faqat martda boshlanadi, Robertdan bir nechta gol siqib olish mumkin»",
     "🗣 Evra Brunu «MYu» sardori ekanidan norozi: «Muammo uning xatti-harakatida, sherigi adashganda qo‘l siltashida. U yetakchi emas. Yanvarda «Real» yoki «Barselona»ga o‘tib ketaversin»",
-    "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan"
+    "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan",
+    "🚫 Auzilio «MYu»ga rad javobini berdi va «Tottenxem» sport direktori bo‘lishga yaqin. «Inter» sobiq menejerini mankunianliklarning natijalari qoniqtirmadi"
   ],
   "queue": [],
-  "gemini_next": 1797974806.4785693,
+  "gemini_next": 1797979564.1535184,
   "recent_originals": [
-    "«Манчестер Юнайтед» рассматривает трансфер Джона Стоунза из «Интера»",
     "«Ливерпуль» готовит предложение по Артуру Авому: трансфер может обойтись в €12 млн",
     "Дубль Холанда принёс «Манчестер Сити» победу, «Лидс» забил трижды «Фулхэму», а «Борнмут» потерял очки с «Ковентри»",
     "«Нужно продолжать»: Даниэль Фарке высказался после крупной победы «Лидса»",
@@ -1051,7 +1050,8 @@
     "Гордон об адаптации в «Барсе»: «Я не привык постоянно играть в 9 вечера, мне трудно высыпаться из-за кофеина. Главная сложность – это язык. Даже говоря по-английски, приходится упрощать»",
     "Скоулз предложил «МЮ» арендовать Левандовского: «Сезон МЛС начинается только в марте, можно выжать из Роберта несколько голов»",
     "Эвра недоволен Бруну как капитаном «МЮ»: «Проблема в поведении, в том, как он всплескивает руками после ошибки партнера. Он не лидер. Пусть переходит в «Реал», «Барселону» в январе»",
-    "Доку оштрафован на 1000 фунтов после превышения скорости его автомобилем. Вингера «Ман Сити» обвиняли в непредоставлении информации о водителе Mercedes"
+    "Доку оштрафован на 1000 фунтов после превышения скорости его автомобилем. Вингера «Ман Сити» обвиняли в непредоставлении информации о водителе Mercedes",
+    "Аузилио отказал «МЮ» и близок к назначению спортдиректором «Тоттенхэма». Экс-менеджера «Интера» не устроили результаты манкунианцев"
   ],
   "daily": {
     "2026-12-22": [
@@ -1200,6 +1200,10 @@
       {
         "short": "Doku tezlik tufayli 1000 funt jarimaga tortildi",
         "link": "https://t.me/premliga_uz/1238"
+      },
+      {
+        "short": "Auzilio «MYu» taklifini rad etdi",
+        "link": "https://t.me/premliga_uz/1239"
       }
     ]
   },
