@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
-      "short": "Xoland APLning eng yaxshi futbolchisi",
-      "body": "The Telegraph nashri APLning ayni damdagi eng yaxshi futbolchilari reytingini tuzib chiqdi. 30 nafar o‘yinchi kiritilgan ro‘yxatda «Manchester Siti» hujumchisi Erling Xoland birinchi o‘rinni egalladi.\n\nKuchli uchlikdan Deklan Rays («Arsenal») va Paskal Gross («Brayton») joy oldi. Shuningdek, Dominik Kalvert-Lyuin 4-o‘rinda, Martin Edegor 9-o‘rinda va Florian Virts 10-o‘rinda qayd etildi. Morgan Rodjers 18-o‘rinni, Ben Uayt esa reytingni yakunlab berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/484/8/share/117907_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117484848-xoland-luchshij-igrok-apl-v-dannyj-moment-po-versii-the-telegraph-rajs.html"
-    },
-    {
       "title": "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi",
       "short": "«MYu» va «Real» Kobelga qiziqmoqda",
       "body": "Dortmundning «Borussiya» jamoasi darvozaboni Gregor Kobel bir qancha top-klublar e'tiborini tortdi. Sky Sport xabariga ko‘ra, 29 yoshli shveytsariyalik posbonni «Real Madrid», PSJ va «Manchester Yunayted» kuzatmoqda.\n\nKobelning dortmundliklar bilan amaldagi shartnomasi 2028-yilgacha mo‘ljallangan. «Borussiya» yangi uzoq muddatli bitim imzolamoqchi, biroq muzokaralar hali boshlanmagan. Posbon va uning vakillari kelajak borasida qaror qabul qilishga shoshilmayapti. Ushbu mavsumda Gregor Bundesligada 12 ta o‘yin o‘tkazib, 9 ta gol o‘tkazib yuborgan.",
@@ -1309,6 +1301,10 @@
       {
         "short": "Alonso «Chelsi» o‘yini haqida",
         "link": "https://t.me/premliga_uz/1221"
+      },
+      {
+        "short": "Xoland APLning eng yaxshi futbolchisi",
+        "link": "https://t.me/premliga_uz/1222"
       }
     ]
   },
