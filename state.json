@@ -1,12 +1,6 @@
 {
   "seen": {
     "britball": [
-      15547,
-      15554,
-      15548,
-      15549,
-      15550,
-      15551,
       15552,
       15553,
       15555,
@@ -300,7 +294,13 @@
       15857,
       15868,
       15869,
-      15870
+      15870,
+      15858,
+      15859,
+      15860,
+      15861,
+      15862,
+      15863
     ],
     "sportsru": [
       1117465671,
@@ -900,7 +900,7 @@
     "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi"
   ],
   "queue": [],
-  "gemini_next": 1797922248.065508,
+  "gemini_next": 1797926145.0760355,
   "recent_originals": [
     "Хавбек «Ноттингема» Шлагер: «Врачи спасают жизни, а я просто бегаю за мячом и получаю за это много денег. Ко всем должны относиться одинаково»",
     "Душан Влахович согласовал переход в «Тоттенхэм» — лондонцы готовят предложение на €35 млн",
@@ -1260,5 +1260,5 @@
     ]
   },
   "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 05:50 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-22 06:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
