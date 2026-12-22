@@ -899,16 +899,7 @@
     "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
     "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»",
-      "short": "Bernardu Vinisius haqida fikr bildirdi",
-      "body": "«Real» yarimhimoyachisi Bernardu Silva Vinisius Juniorning muhim bahslarda yo‘qolib qolishi borasidagi fikrlarga qo‘shilmadi.\n\n«Men odamlarning bunday gaplariga ishonmayman. Vini — katta o‘yinlar futbolchisi. «Man Siti»daligimda unga qarshi o‘yinlarda ancha azob chekkanman, u menga ko‘p muammolar tug‘dirgan. So‘nggi yillarda uni tez-tez hisobdan chiqarishdi, biroq u doimo qaytib kelib, mavsumning eng muhim lahzalarida o‘zini ko‘rsatgan. Bu mavsumda ham u biz uchun juda muhim figura bo‘ladi», — dedi Bernardu.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/650/8/share/9556d7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117486508-bernardu-o-vinisiuse-v-man-siti-ya-s-nim-namuchilsya-v-poslednie-gody-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797984437.9830403,
   "recent_originals": [
     "Ираола про 2:1 с «Тоттенхэмом»: «Ливерпуль» создавал моменты и заслужил победу. Это был матч высокого уровня»",
@@ -1225,6 +1216,10 @@
       {
         "short": "The Guardian yilning eng yaxshilarini e'lon qildi",
         "link": "https://t.me/premliga_uz/1242"
+      },
+      {
+        "short": "Bernardu Vinisius haqida fikr bildirdi",
+        "link": "https://t.me/premliga_uz/1243"
       }
     ]
   },
