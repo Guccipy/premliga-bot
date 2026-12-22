@@ -899,16 +899,7 @@
     "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
     "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq"
   ],
-  "queue": [
-    {
-      "title": "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq",
-      "short": "PSJ Xvichaning ukasiga qiziqmoqda",
-      "body": "«PSJ» Tbilisining «Dinamo» klubi 16 yoshli vingeri Tornike Kvaratsxeliyani o‘z safiga qo‘shib olish poygasiga qo‘shildi. U «Napoli» yulduzi Xvicha Kvaratsxeliyaning ukasi hisoblanadi.\n\nFoot Mercato xabariga ko‘ra, Parij klubi ushbu iqtidorli gruziyalik futbolchi uchun kurashda sezilarli ustunlikka ega bo‘lishi mumkin. Avvalroq Tornike Kvaratsxeliyaga «Barselona», «Chelsi» va «Bavariya» ham qiziqish bildirayotgani haqida xabar berilgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/591/1/share/1815e0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485911-pszh-vklyuchilsya-v-borbu-za-podpisanie-16-letnego-brata-xvichi-tornik.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797965198.118148,
   "recent_originals": [
     "Наби Кейта – худший трансфер «Ливерпуля» в эпоху АПЛ по версии Teamtalk. Балотелли – 2-й, Нуньес – 5-й, Барколя – 10-й",
@@ -1329,6 +1320,10 @@
       {
         "short": "Ellardays MYuni APLda olib qolishini aytdi",
         "link": "https://t.me/premliga_uz/1228"
+      },
+      {
+        "short": "PSJ Xvichaning ukasiga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1229"
       }
     ]
   },
