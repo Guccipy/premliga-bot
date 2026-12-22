@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
-      "short": "«Koventri» va «Union» Liyenga qiziqmoqda",
-      "body": "Shvetsiya chempionatida 17 ta gol urgan «Yurgorden» hujumchisi Kristian Stryomland Liyen bir nechta klub e'tiborini tortdi.\n\nFutbolchi transferiga «Koventri» va «Union Berlin» qiziqmoqda. Shuningdek, hujumchini «Bayer», «Shalke» va yana uchta jamoa kuzatib bormoqda.",
-      "image": "https://britball.net/_nw/158/03983638.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/koventri_i_union_berlin_zainteresovany_v_transfere_kristiana_strjomlanda_liena/2026-12-22-15867"
-    },
-    {
       "title": "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
       "short": "«Chelsi» 1978/79 yildan beri antirekord",
       "body": "«Chelsi» APLning dastlabki 16 turida o'z darvozasidan 29 ta gol o'tkazib yubordi. Jamoa «Aston Villa»ga qarshi uchrashuvda 0:2 hisobida imkoniyatni boy berdi — Alisson Edvard 9 va 37-daqiqalarda londonliklar darvozasini ishg'ol qildi.\n\n«Ko'klar» Angliya chempionatining ushbu bosqichida 1978/79 yilgi mavsumdan beri bunchalik ko'p gol o'tkazmagan edi. O'shanda dastlabki 16 o'yinda klub darvozasiga 34 ta to'p kiritilgandi.",
@@ -1309,6 +1301,10 @@
       {
         "short": "«Liverpul» Gomes Mattarni kuzatmoqda",
         "link": "https://t.me/premliga_uz/1215"
+      },
+      {
+        "short": "«Koventri» va «Union» Liyenga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1216"
       }
     ]
   },
