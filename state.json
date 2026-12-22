@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15557,
       15558,
       15559,
       15562,
@@ -300,7 +299,8 @@
       15864,
       15865,
       15866,
-      15867
+      15867,
+      15849
     ],
     "sportsru": [
       1117465822,
@@ -900,7 +900,7 @@
     "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan"
   ],
   "queue": [],
-  "gemini_next": 1797935676.1798463,
+  "gemini_next": 1797936407.9652684,
   "recent_originals": [
     "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»",
     "Матеус Кунья вернулся к тренировкам перед матчем с «Арсеналом»",
@@ -1291,5 +1291,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-21"
+  "digest_sent": "2026-12-21",
+  "last_error": "2026-12-22 10:36 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
