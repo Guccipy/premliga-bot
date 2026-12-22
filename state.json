@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
-      "short": "Morgan «Chelsi» mag'lubiyati ustidan kuldi",
-      "body": "Taniqli teleboshlovchi va «Arsenal» muxlisi Pirs Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyatini ustidan kuldi. Londondagi o‘yin Birmingem klubining 2:0 hisobidagi g‘alabasi bilan yakunlandi.\n\nMehmonlar 55-daqiqadan boshlab Joao Gomes chetlatilgani sababli bir kishi kam bo‘lib o‘ynashdi, mebonlarning ikkita goli esa ofsayd sabab bekor qilindi. Morgan bu bahsni o‘zi tomosha qilgan eng kulgili Rojdestvo komediyalaridan biri deb atadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/554/0/share/7995ad_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485540-morgan-o-porazhenii-chelsi-ot-aston-villy-odna-iz-samyx-smeshnyx-rozhd.html"
-    },
-    {
       "title": "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
       "short": "UEFA 4-yevrokubokni tashkil etishi mumkin",
       "body": "Foot Mercato xabariga ko‘ra, UEFA to‘rtinchi yevrokubok musobaqasini yaratish haqida o‘ylamoqda. Ushbu masala Aleksander Cheferinning keyingi prezidentlik muddatidagi asosiy mavzulardan biriga aylanishi kutilmoqda.\n\nYangi turnirdan ko‘zlangan maqsad — hozirda yevroarenalarda uzoq vaqt mustahkamlanib qolish uchun yetarli moliyaviy va sport resurslariga ega bo‘lmagan klublarga imkoniyat berishdir. Variantlar orasida kichik mamlakatlar chempionlari turniri yoki 1999-yilda bekor qilingan Kubok egalari kubogini qayta tiklash loyihalari bor.",
@@ -1341,6 +1333,10 @@
       {
         "short": "Evra Brunu va Ronaldu haqida gapirdi",
         "link": "https://t.me/premliga_uz/1225"
+      },
+      {
+        "short": "Morgan «Chelsi» mag'lubiyati ustidan kuldi",
+        "link": "https://t.me/premliga_uz/1226"
       }
     ]
   },
