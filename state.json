@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
-      "short": "«Man Siti» apellyatsiyasi ko‘rib chiqildi",
-      "body": "«Manchester Siti»ning moliyaviy qoidabuzarliklar bo‘yicha apellyatsiyasini ko‘rib chiqish jarayoni yakuniga yetdi. Bu haqda klub advokati lord Devid Pannik ma'lum qildi.\n\nEslatib o‘tamiz, sentabr oyida «Manchester Siti» moliyaviy qoidalarni buzish bo‘yicha qo‘yilgan deyarli barcha bandlarda aybdor deb topilgan edi.\n\nDekabr oyi boshida esa Premer-liga mazkur ish bo‘yicha chiqarilgan to‘liq 958 sahifalik qaror matnini ommaga e'lon qilgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/367/0/share/88416a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117483670-rassmotrenie-apellyaczii-man-siti-po-delu-115-narusheniyax-zavershilos.html"
-    },
-    {
       "title": "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi",
       "short": "«Villa» muxlislari Martinesni haqoratladi",
       "body": "«Aston Villa» muxlislari APL 16-turidan o‘rin olgan «Chelsi»ga qarshi mehmondagi o‘yinda Emiliano Martinesni haqoratlashdi.\n\nLondonliklar darvozaboni to‘pga har gal teginganida, mehmondagi muxlislar unga hushtak chalishdi. Shuningdek, ular bahs boshidanoq argentinalik darvozabon sha'niga haqoratomuz so‘zlarni baqirib kuylashdi.\n\nEslatib o‘tamiz, Martines shu yilning avgust oyida «Aston Villa»dan «Chelsi»ga 7,5 million funt evaziga transfer qilingan edi.",
@@ -1265,6 +1257,10 @@
       {
         "short": "«Chelsi» Alonsoni iste'foga chiqarmoqchi",
         "link": "https://t.me/premliga_uz/1209"
+      },
+      {
+        "short": "«Man Siti» apellyatsiyasi ko‘rib chiqildi",
+        "link": "https://t.me/premliga_uz/1210"
       }
     ]
   },
