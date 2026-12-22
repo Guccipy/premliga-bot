@@ -899,16 +899,7 @@
     "✍️ «Man Siti» va O’Rayli maoshi oshirilgan yangi uzoq muddatli shartnoma imzolaydi",
     "🗣 Gordon «Barsa»dagi moslashuv haqida: «Har doim kechki 9 da o‘ynashga o‘rganmaganman, kofein tufayli to‘yib uxlash qiyin. Asosiy qiyinchilik — til. Hatto inglizcha gapirganda ham soddalashtirishga to‘g‘ri keladi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Gordon «Barsa»dagi moslashuv haqida: «Har doim kechki 9 da o‘ynashga o‘rganmaganman, kofein tufayli to‘yib uxlash qiyin. Asosiy qiyinchilik — til. Hatto inglizcha gapirganda ham soddalashtirishga to‘g‘ri keladi»",
-      "short": "Gordon «Barselona»dagi qiyinchiliklar haqida gapirdi",
-      "body": "«Barselona» vingeri Entoni Gordon Ispaniyadagi moslashuv jarayoni haqida gapirdi. Uning ta'kidlashicha, kofein qabul qilishi va o‘yinlarning kechki soat to‘qqizda boshlanishi sabab tungi 2-3 gacha uxlay olmaydi hamda to‘yib uxlashga qiynaladi. Angliyada esa bunday kechki o‘yinlar kamdan-kam bo‘lgan.\n\nShuningdek, u asosiy qiyinchilik til bilan bog‘liqligini, hatto inglizcha gapirganda ham so‘zlarini soddalashtirishga to‘g‘ri kelayotganini aytdi. Gordonga ingliz tilini yaxshi biladigan Erik Garsiya va Dani Olmo ko‘maklashmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/597/8/share/a08e73_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485978-gordon-ob-adaptaczii-v-barse-ya-ne-privyk-postoyanno-igrat-v-9-vechera.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1797969989.6557019,
   "recent_originals": [
     "У «Ливерпуля» 5 побед c общим счетом 16:4 и ничья в 6 последних матчах с «Тоттенхэмом»",
@@ -1193,6 +1184,10 @@
       {
         "short": "«Man Siti» O’Rayli bilan shartnomani uzaytiradi",
         "link": "https://t.me/premliga_uz/1234"
+      },
+      {
+        "short": "Gordon «Barselona»dagi qiyinchiliklar haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1235"
       }
     ]
   },
