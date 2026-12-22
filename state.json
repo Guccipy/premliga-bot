@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 ««Al-Hilol»da baxtliman»: Olli Uotkins «Manchester Yunayted» qiziqishi haqidagi mish-mishlarga javob berdi",
-      "short": "Uotkins «MYu» qiziqishiga javob berdi",
-      "body": "Olli Uotkins «Manchester Yunayted» va «Tottenxem» qiziqishiga qaramasdan, APLga qaytish uchun «Al-Hilol»ni tark etish niyatida emasligini bildirdi.\n\nHujumchi hozirgi klubida o'zini baxtli his qilayotganini va jamoada qolishini ta'kidladi.",
-      "image": "https://britball.net/_nw/158/88357508.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/ja_schastliv_v_al_khiljale_olli_uotkins_otvetil_na_slukhi_ob_interese_manchester_junajted/2026-12-22-15865"
-    },
-    {
       "title": "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
       "short": "«Liverpul» Gomes Mattarni kuzatmoqda",
       "body": "«Liverpul» argentinalik yosh iqtidor egasi Jeronimo Gomes Mattarni kuzatib bormoqda.\n\n18 yoshli yarimhimoyachiga mersisaydliklardan tashqari «Brayton» va «Arsenal» klublari ham qiziqish bildirmoqda.",
@@ -1317,6 +1309,10 @@
       {
         "short": "«Inter» Moskeraga qiziqish bildirmoqda",
         "link": "https://t.me/premliga_uz/1213"
+      },
+      {
+        "short": "Uotkins «MYu» qiziqishiga javob berdi",
+        "link": "https://t.me/premliga_uz/1214"
       }
     ]
   },
