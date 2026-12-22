@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15558,
       15559,
       15562,
       15560,
@@ -300,12 +299,10 @@
       15865,
       15866,
       15867,
-      15849
+      15849,
+      15874
     ],
     "sportsru": [
-      1117465822,
-      1117465833,
-      1117465845,
       1117465972,
       1117465987,
       1117465997,
@@ -602,7 +599,10 @@
       1117483810,
       1117483830,
       1117483838,
-      1117483852
+      1117483852,
+      1117484599,
+      1117484848,
+      1117485061
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📖 Intizomiy muammolardan Gabriel Batistutaga qiyoslanishgacha: Xaralampos Kostulasning qissasi",
-    "🗣 Kunya Pochettino haqida: «U o‘yinchilarga juda yaqin, masofani qisqartirishga harakat qiladi. Sovuqqonlik va xotirjamlik olib keldi, unda vaziyatni o‘zgartirishga ulkan xohish bor»",
-    "✍️ «MYu» sobiq xavbeki Kleverli «Rusenborg» bosh murabbiyiga aylandi. Shartnoma — uch yilga",
     "🔴 «Arsenal» muxlislari Xolandni Edegorni tabriklaganidan so‘ng klubga o‘tishga chaqirishdi",
     "🐺 «Roma» «Manchester Siti» himoyachisi Rayan Ait-Nuri uchun kurashga qo‘shildi",
     "👁 «Barselona» PSJ transferdan voz kechgani fonida Krupidan ko‘z uzmayapti",
@@ -897,15 +894,31 @@
     "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
     "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
     "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
-    "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan"
+    "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
+    "🗣 «Yaxshi imkoniyatni qo‘ldan boy berdik»: Alonso «Chelsi» o‘yiniga baho berdi",
+    "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
+    "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi"
   ],
-  "queue": [],
-  "gemini_next": 1797936407.9652684,
+  "queue": [
+    {
+      "title": "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
+      "short": "Xoland APLning eng yaxshi futbolchisi",
+      "body": "The Telegraph nashri APLning ayni damdagi eng yaxshi futbolchilari reytingini tuzib chiqdi. 30 nafar o‘yinchi kiritilgan ro‘yxatda «Manchester Siti» hujumchisi Erling Xoland birinchi o‘rinni egalladi.\n\nKuchli uchlikdan Deklan Rays («Arsenal») va Paskal Gross («Brayton») joy oldi. Shuningdek, Dominik Kalvert-Lyuin 4-o‘rinda, Martin Edegor 9-o‘rinda va Florian Virts 10-o‘rinda qayd etildi. Morgan Rodjers 18-o‘rinni, Ben Uayt esa reytingni yakunlab berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/484/8/share/117907_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117484848-xoland-luchshij-igrok-apl-v-dannyj-moment-po-versii-the-telegraph-rajs.html"
+    },
+    {
+      "title": "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi",
+      "short": "«MYu» va «Real» Kobelga qiziqmoqda",
+      "body": "Dortmundning «Borussiya» jamoasi darvozaboni Gregor Kobel bir qancha top-klublar e'tiborini tortdi. Sky Sport xabariga ko‘ra, 29 yoshli shveytsariyalik posbonni «Real Madrid», PSJ va «Manchester Yunayted» kuzatmoqda.\n\nKobelning dortmundliklar bilan amaldagi shartnomasi 2028-yilgacha mo‘ljallangan. «Borussiya» yangi uzoq muddatli bitim imzolamoqchi, biroq muzokaralar hali boshlanmagan. Posbon va uning vakillari kelajak borasida qaror qabul qilishga shoshilmayapti. Ushbu mavsumda Gregor Bundesligada 12 ta o‘yin o‘tkazib, 9 ta gol o‘tkazib yuborgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/506/1/share/1d2ff0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117485061-realu-pszh-i-myu-interesen-kobel-borussiya-xochet-prodlit-kontrakt-s-v.html"
+    }
+  ],
+  "gemini_next": 1797941530.2014287,
   "recent_originals": [
-    "У Холанда 26 голов в 28 матчах сезона за клуб и сборную. Форвард забил в 5-й игре подряд и 14-й мяч в АПЛ – «Халлу»",
-    "Матеус Кунья вернулся к тренировкам перед матчем с «Арсеналом»",
-    "«Дело не в индивидуальном мастерстве»: Марко Палестра высказался о командном духе «Челси»",
-    "Маурисио Почеттино отказался от традиционной вечеринки для игроков «Манчестер Юнайтед»",
     "«Ливерпуль» объявил стартовый состав на матч с «Тоттенхэмом»",
     "Хупер назначил пенальти в пользу «Ман Сити» из-за фола Крукса на Холанде, но отменил решение после ВАР – Эрлинг нарушал правила первым",
     "«Лутон» Уилкшира на неделю арендовал вратаря «Уимблдона» из-за травм двух голкиперов. В день перехода он вышел в основе на матч 3-го дивизиона и пропустил 1 гол",
@@ -1051,7 +1064,11 @@
     "«Челси» пропустил 29 голов в 16 турах чемпионата Англии – это худший результат клуба с сезона-1978/79",
     "«Челси» опустился на 10-е место в АПЛ. Команда Алонсо отстает от «Арсенала» на 14 очков после 16 туров",
     "Два гола «Челси» в ворота «Астон Виллы» были отменены из-за офсайдов",
-    "Манзамби с 7 голевыми – лучший ассистент АПЛ после 16 туров, у Виртца и Райса по 6 результативных передач. «Астон Вилла» купила Йоана за 70 млн евро летом"
+    "Манзамби с 7 голевыми – лучший ассистент АПЛ после 16 туров, у Виртца и Райса по 6 результативных передач. «Астон Вилла» купила Йоана за 70 млн евро летом",
+    "«Мы упустили хорошую возможность»: Алонсо оценил игру «Челси»",
+    "Алонсо о 0:2 с «Астон Виллой»: «Челси» не хватило гола, который подарил бы надежду. Мы испробовали все, чтобы отыграться, но не судьба. Забили дважды, но оба гола отменили»",
+    "Холанд – лучший игрок АПЛ в данный момент по версии The Telegraph. Райс – 2-й, Гросс – 3-й, Калверт-Льюин – 4-й, Эдегор – 9-й, Виртц – 10-й, Роджерс – 18-й",
+    "«Реалу», «ПСЖ» и «МЮ» интересен Кобель. «Боруссия» хочет продлить контракт с вратарем"
   ],
   "daily": {
     "2026-12-21": [
@@ -1288,9 +1305,12 @@
       {
         "short": "Manzambi APLning eng yaxshi assistenti",
         "link": "https://t.me/premliga_uz/1220"
+      },
+      {
+        "short": "Alonso «Chelsi» o‘yini haqida",
+        "link": "https://t.me/premliga_uz/1221"
       }
     ]
   },
-  "digest_sent": "2026-12-21",
-  "last_error": "2026-12-22 10:36 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-21"
 }
