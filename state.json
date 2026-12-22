@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
-      "short": "UEFA 4-yevrokubokni tashkil etishi mumkin",
-      "body": "Foot Mercato xabariga ko‘ra, UEFA to‘rtinchi yevrokubok musobaqasini yaratish haqida o‘ylamoqda. Ushbu masala Aleksander Cheferinning keyingi prezidentlik muddatidagi asosiy mavzulardan biriga aylanishi kutilmoqda.\n\nYangi turnirdan ko‘zlangan maqsad — hozirda yevroarenalarda uzoq vaqt mustahkamlanib qolish uchun yetarli moliyaviy va sport resurslariga ega bo‘lmagan klublarga imkoniyat berishdir. Variantlar orasida kichik mamlakatlar chempionlari turniri yoki 1999-yilda bekor qilingan Kubok egalari kubogini qayta tiklash loyihalari bor.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/573/0/share/0a3230_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117485730-uefa-mozhet-sozdat-4-j-evrokubkovyj-turnir-sredi-variantov-analog-ligi.html"
-    },
-    {
       "title": "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
       "short": "Ellardays MYuni APLda olib qolishini aytdi",
       "body": "«Vest Xem»ning sobiq bosh murabbiyi Sem Ellardays «Manchester Yunayted»ni APLdan chiqib ketishdan saqlab qolishiga ishonchi komilligini aytdi. Uning fikricha, jamoada buning uchun yetarlicha iqtidor bor.\n\nEllardays Maurisio Pochettinoga himoyani tartibga solishni va gol o‘tkazib yubormaslikni maslahat berdi. Shuningdek, u «MYu» futbolchilarining jismoniy holatini tanqid qilib, ular raqiblarga qaraganda kamroq yugurayotganini va ko‘pchilikning formasi APL darajasidan pastligini ta'kidladi.",
@@ -1337,6 +1329,10 @@
       {
         "short": "Morgan «Chelsi» mag'lubiyati ustidan kuldi",
         "link": "https://t.me/premliga_uz/1226"
+      },
+      {
+        "short": "UEFA 4-yevrokubokni tashkil etishi mumkin",
+        "link": "https://t.me/premliga_uz/1227"
       }
     ]
   },
