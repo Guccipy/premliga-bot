@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
-      "short": "«Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
-      "body": "«Liverpul» o‘z tarixida ilk bor yirik yevrokubok turnirida 80-daqiqagacha hisobda oldinda borib, yakunda mag‘lubiyatga uchradi.\n\n«Portu» esa Angliyada o‘zining tarixiy g‘alabasini qo‘lga kiritdi.",
-      "image": "https://britball.net/_nw/152/78348470.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_ustanovil_istoricheskij_antirekord_v_evrokubkakh/2026-12-10-15235"
-    },
-    {
       "title": "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»",
       "short": "Sobiq hakam Skott Maguayr penaltisi haqida gapirdi",
       "body": "APL sobiq hakami Grem Skott «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yinida (2:3) Djarred Djillet tomonidan Garri Maguayrga ishlangani uchun belgilangan penaltini baholadi. Uning aytishicha, klublar faqat uzoq va ta'siri yuqori ushlab turishlar uchungina penalti belgilanishini kutishadi.\n\nSkott Gabriel va Maguayr o‘rtasidagi vaziyat bu mezonlarga mos kelmasligini, Garri esa hakamlarni aldashga urinib yiqilganini aytdi.\n\n«Ushbu vaziyatni jonli ko‘rgan hech bir hakam penalti belgilamasdi, VAR aralashishi shart edi», — dedi Skott.",
@@ -1261,6 +1253,10 @@
       {
         "short": "Iraola «Portu» bilan o‘yindagi almashtirishlarni…",
         "link": "https://t.me/premliga_uz/1249"
+      },
+      {
+        "short": "«Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
+        "link": "https://t.me/premliga_uz/1250"
       }
     ]
   },
