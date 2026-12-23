@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
-      "short": "The Guardian reytingida Vitinya 11-o‘rinda",
-      "body": "The Guardian nashri 2026-yilning 100 nafar eng yaxshi futbolchisi reytingining 11 dan 40-o‘ringacha bo‘lgan navbatdagi qismini e'lon qildi. Jurnalistlar, murabbiylar va sobiq o‘yinchilar ovoz bergan ro‘yxatda «PSJ» yarimhimoyachisi Vitinya 11-o‘rinni egalladi, Rafinya esa kuchli o‘nlikka kira olmadi.\n\nKuchli qirqlikdan APL vakillari ham joy oldi: Deklan Rays 13, Brunu Fernandesh 31, Bukayo Saka 35, Entso Fernandes esa 37-o‘rinda qayd etildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/797/2/share/c2a2eb_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117487972-vitinya-11-j-v-rejtinge-luchshix-igrokov-goda-ot-the-guardian-rafinya-.html"
-    },
-    {
       "title": "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
       "short": "Inkapie «Arsenal» bilan yangi shartnoma tuzdi",
       "body": "«Arsenal» himoyachi Pyero Inkapie bilan yangi shartnoma imzolanganini rasman ma'lum qildi. London klubi ekuadorlik futbolchi bilan kelishuvning aniq muddatini ochiqlamadi.\n\nInsayder Ben Jeykobsning xabariga ko‘ra, Inkapie «kanonirlar» bilan 2032-yilgacha mo‘ljallangan va maoshi oshirilgan bitimga imzo chekkan. Ekuadorlik himoyachi APLning joriy mavsumida 10 ta uchrashuv o‘tkazib, 1 ta gol urdi.",
@@ -1277,6 +1269,10 @@
       {
         "short": "Rafinya Xoland bilan suhbatini ochiqladi",
         "link": "https://t.me/premliga_uz/1253"
+      },
+      {
+        "short": "The Guardian reytingida Vitinya 11-o‘rinda",
+        "link": "https://t.me/premliga_uz/1254"
       }
     ]
   },
