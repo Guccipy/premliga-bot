@@ -900,7 +900,7 @@
     "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»"
   ],
   "queue": [],
-  "gemini_next": 1798039664.420582,
+  "gemini_next": 1798040522.0957012,
   "recent_originals": [
     "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил",
     "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»",
@@ -1275,5 +1275,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-22"
+  "digest_sent": "2026-12-22",
+  "last_error": "2026-12-23 15:32 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
