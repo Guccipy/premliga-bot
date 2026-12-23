@@ -1,10 +1,6 @@
 {
   "seen": {
     "britball": [
-      15569,
-      15570,
-      15571,
-      15572,
       15573,
       15574,
       15575,
@@ -300,13 +296,13 @@
       15234,
       15235,
       15053,
-      15233
+      15233,
+      14861,
+      14902,
+      14904,
+      15024
     ],
     "sportsru": [
-      1117467711,
-      1117467722,
-      1117467742,
-      1117467754,
       1117467765,
       1117467752,
       1117467764,
@@ -602,7 +598,11 @@
       1117488149,
       1117488297,
       1117488344,
-      1117488403
+      1117488403,
+      1117488738,
+      1117488796,
+      1117488957,
+      1117489027
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
-    "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti",
-    "🗣 Mikel Arteta «Manchester Yunayted» APLda o‘z o‘rnini saqlab qolishiga ishonadi",
-    "🗣 Kaysedo «Aston Villa» bilan o‘yin oldidan «Chelsi» muxlislariga murojaat qildi",
-    "📉 «Ipsvich» Angliya Premer-ligasining antirekordini o‘rnatdi",
-    "🗣 Kanchelskis «MYu» haqida: «So‘nggi o‘rin — bu sharmandalik, futbolchilar qaysi klubda o‘ynayotganini tushunishmayapti. Bizning davrimizda bunday holatga aslo yo‘l qo‘yilmasdi»",
-    "📊 Rojdestvoni APLda 20-o‘rinda kutib olgan so‘nggi 11 jamoadan 10 tasi quyi ligaga tushib ketgan. 1992-yildan buyon faqat 4 klub omon qolgan",
-    "😈 Messi Tevesning xayrlashuv o‘yiniga keldi va YeChL finalida ikki bor mag‘lub etgan «MYu» afsonalari bilan iliq quchoqlashdi",
     "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi",
     "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda",
     "🔍 «Manchester Yunayted» inqirozi, Donnarummaning xatolari va «Lids» orzulari: APL 16-turining besh asosiy mavzusi",
@@ -897,19 +889,76 @@
     "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
     "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»",
     "🗣 Lammens «Nottingem» bilan o‘yin oldidan: «Bir nechta g‘alabadan so‘ng vaziyat keskin o‘zgarishi mumkin. «MYu» bu o‘yinga hayotimizdagi eng muhimi kabi munosabatda bo‘lishi kerak»",
-    "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»"
+    "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»",
+    "👀 Fabritsio Romano «Arsenal»ning 100 mln funtlik hujumchiga qiziqishini tasdiqladi",
+    "😡 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishidan g'azabda»",
+    "📝 «Liverpul» Aleksis Mak Allisterga yangi shartnoma taklif qildi",
+    "👀 «Napoli» yanvarda Joshua Zirkzeni sotib olish variantini ko'rib chiqmoqda — Romano",
+    "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
+    "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
+    "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
+    "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1798047134.9098074,
+  "queue": [
+    {
+      "title": "😡 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishidan g'azabda»",
+      "short": "«MYu» Gabrielning ketishidan g'azabda",
+      "body": "«Manchester Yunayted» Jey Jey Gabrielning klubdan ketishidan juda norozi.\n\nJurnalist Fabritsio Romano yosh futbolchining tez orada «Real»ga o'tishiga shubha qilmayapti.",
+      "image": "https://britball.net/_nw/149/33218645.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fabricio_romano_manchester_junajted_v_jarosti_iz_za_ukhoda_dzhej_dzhej_gabriehlja/2026-12-05-14902"
+    },
+    {
+      "title": "📝 «Liverpul» Aleksis Mak Allisterga yangi shartnoma taklif qildi",
+      "short": "«Liverpul» Mak Allisterga shartnoma taklif qildi",
+      "body": "Fabritsio Romanoning xabar berishicha, «Liverpul» yarimhimoyachi Aleksis Mak Allisterga yangi shartnoma taklif qildi.\n\nShuningdek, klubning yana bir vakili Trey Nyoni allaqachon «qizillar» bilan kelishuvini 2032-yilgacha uzaytirib bo'lgan.",
+      "image": "https://britball.net/_nw/149/97573907.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_predlozhil_novyj_kontrakt_aleksisu_mak_allisteru/2026-12-05-14904"
+    },
+    {
+      "title": "👀 «Napoli» yanvarda Joshua Zirkzeni sotib olish variantini ko'rib chiqmoqda — Romano",
+      "short": "«Napoli» Zirkzeni ko'zlamoqda",
+      "body": "Insayder Fabritsio Romano tarqatgan ma'lumotga ko'ra, Italiyaning «Napoli» klubi yanvar oyida Joshua Zirkzeni o'z safiga qo'shib olishdan manfaatdor.\n\nNeapol klubi ayni damda «Manchester Yunayted» hujumchisining atrofidagi vaziyatni diqqat bilan kuzatmoqda.",
+      "image": "https://britball.net/_nw/150/02374236.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/napoli_rassmatrivaet_vozmozhnost_podpisanija_dzhoshua_zirkze_v_janvare_romano/2026-12-07-15024"
+    },
+    {
+      "title": "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
+      "short": "«MYu» muxlislari yangi norozilik namoyishini tayyorlamoqda",
+      "body": "«Manchester Yunayted» muxlislari APL 17-turi doirasida «Nottingem Forest»ga qarshi o'yin oldidan yangi norozilik aksiyasini o'tkazmoqchi. PBLUnited muxlislar koalitsiyasi «Butunjahon yashil-oltin kuni» aksiyasini e'lon qildi.\n\nUshbu ranglar klubning 1902-yilgacha bo'lgan asosiy ranglari bo'lib, bugungi kunda egalarga qarshi norozilik ramzi hisoblanadi. Namoyishni beshta fan-guruh qo'llab-quvvatladi.\n\nMuxlislar rahbariyatdan yangi stadion qurish rejalaridan voz kechishni, muxlislar fikrini tinglashni va «Old Trafford»ni saqlab qolish hamda yaxshilash choralarini ko'rishni talab qilmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/873/8/share/5396e7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117488738-fanaty-myu-gotovyat-protest-pered-matchem-s-nottingemom-uchastniki-po-.html"
+    },
+    {
+      "title": "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
+      "short": "KMI «MYu» penalti tepishi kerak bo'lganini ma'lum qildi",
+      "body": "APLning asosiy bahsli vaziyatlar bo'yicha komissiyasi (KMI) «Kristal Pelas»ga qarshi o'yinda (1:2) «Manchester Yunayted» foydasiga penalti belgilanishi kerak edi degan xulosaga keldi. 76-daqiqada Jeyde Kanvo o'z jarima maydonchasida Patrik Dorguni yiqitgan, biroq hakam Saymon Xuper hushtak chalmagan edi.\n\nKomissiyaning besh a'zosidan uchtasi hakam xato qilgan deb ovoz berdi. Ularning fikricha, Kanvo to'pga qaramasdan Dorguning yo'lini qo'li bilan to'sgan.\n\nShu bilan birga, komissiya VAR tizimining aralashmaganini qo'llab-quvvatladi (4:1), chunki vaziyat yetarlicha yaqqol va ochiq-oydin xato deb topilmadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/879/6/share/986b1c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117488796-myu-dolzhen-byl-ispolnyat-penalti-za-fol-kanvo-na-dorgu-v-matche-s-pel.html"
+    },
+    {
+      "title": "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
+      "short": "Kanchelskis stadionlarda pivo sotish taqiqi haqida",
+      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis stadionlarda pivo sotish taqiqini bekor qilish haqidagi qonun loyihasi rad etilganiga munosabat bildirdi.\n\nUning fikricha, Angliya va Germaniyada muxlislar pivo ichishadi, ammo muammolar kuzatilmaydi. Muammo pivoda emas, shuning uchun uni asosiy aybdor qilish noto'g'ri.\n\nKanchelskis agar kimdir ichib olib bezorilik qilsa, uni bir necha oyga qamash orqali jazolash kerakligini, qonun qabul qilingan bo'lsa, unga bo'ysunish lozimligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/895/7/share/442e14_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117488957-kanchelskis-o-pive-na-stadionax-delayut-ego-glavnym-vinovnikom-sami-to.html"
+    },
+    {
+      "title": "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
+      "short": "Makilroy «MYu» futbolchilarini ogohlantirdi",
+      "body": "«Manchester Yunayted» safida 1973/74-yilgi mavsumda ikkinchi divizionga tushib ketgan sobiq hujumchi Semyuel Makilroy klubning hozirgi tarkibini tarix takrorlanishi mumkinligidan ogohlantirdi.\n\nUning ta'kidlashicha, klub qanchalik nomdor bo'lmasin, zamonaviy futbolda natija ko'rsatmasangiz, baribir quyi ligaga tushib ketasiz. Makilroy o'tgan mavsum «Tottenxem» ham ligada qolish uchun qiynalganini eslatib o'tdi.\n\nSobiq forvard agar o'yinchilar «MYu» bilan bunday voqea ro'y bermasligiga ishonib yurgan bo'lishsa, zudlik bilan aqlini yig'ib olishlari va buning oldini olish uchun hamma narsani qilishlari shartligini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/902/7/share/98c5de_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489027-vyletavshij-s-myu-makilroj-v-sezone-1973-74-ya-tozhe-dumal-chto-etogo-.html"
+    }
+  ],
+  "gemini_next": 1798051957.086018,
   "recent_originals": [
-    "АПЛ обратилась к Puma из-за неоднократных случаев сдувания мячей во время матчей. Компания выясняет причины",
-    "Артета просыпается в 5:30 и ведет дневник: «Я записываю, что в голове, что я чувствую – это помогает настроиться на день. В 7 утра я уже на базе, а вечером часто засыпаю на фильмах»",
-    "Почеттино перед матчем с «Арсеналом»: «Главное – верить, что «МЮ» может победить. Если мы сдадимся еще до начала игры, лучше вообще не ехать»",
-    "Арбелоа об удалении Робинсона в матче с «Лидсом»: «Не могу говорить – знаю, к чему это приведет. Я усвоил урок: нужно сказать, что у нас лучшие судьи в мире, я всем очень доволен»",
-    "Кунья об «МЮ»: «Вылет не может не беспокоить нас, но это служит мощным стимулом. В начале сезона мы вознесли себя на пьедестал, нам не хватало скромности»",
-    "Артета об АПЛ: «Самый высокий уровень за последние 21-22 года – по конкуренции, тактике, уровне тренеров, игроков и команд»",
-    "Харт о Доннарумме: «Он по-прежнему лучший вратарь «Ман Сити» и один из лучших в мире. Думаю, у него просто случилось секундное помутнение»",
-    "«Аль-Наср» не готов отпускать Мохамеда Симакана в «Манчестер Юнайтед» на предложенных условиях",
     "«Эвертон» и «Брайтон» вступили в борьбу за нападающего, которого сравнивают с Эрлингом Холандом",
     "«Манчестер Юнайтед» отказался от идеи приобретения Рауля Асенсио после очередной травмы защитника",
     "Трента Александер-Арнольда вновь связывают с возвращением в «Ливерпуль»",
@@ -1051,7 +1100,15 @@
     "Пеп – Клоппу: «Я до сих пор на тебя зол из-за миллионов часов в попытках разгадать твой план на игру. Но восхищаюсь тобой. Ты должен пригласить меня на ужин – может, я узнаю, в чем твой секрет»",
     "Клопп о Гвардиоле: «Самый влиятельный тренер современности. Он изменил футбол и многих вдохновил. Я получал величайшее удовольствие, думая, как обыграть «Сити»",
     "Ламменс перед игрой с «Ноттингемом»: «После пары побед ситуация может сильно измениться. «МЮ» должен относится к матчу так, будто он самый важный в нашей жизни»",
-    "Мареска о Доннарумме против «Халла»: «Люди могут считать, что он не годится для моих идей, но это его первая такая ошибка. Такое случается – мы не требуем от вратарей невозможного»"
+    "Мареска о Доннарумме против «Халла»: «Люди могут считать, что он не годится для моих идей, но это его первая такая ошибка. Такое случается – мы не требуем от вратарей невозможного»",
+    "Фабрицио Романо подтвердил интерес «Арсенала» к форварду за £100 млн",
+    "Фабрицио Романо: «Манчестер Юнайтед» в ярости из-за ухода Джей Джей Габриэля»",
+    "«Ливерпуль» предложил новый контракт Алексису Мак Аллистеру",
+    "«Наполи» рассматривает возможность подписания Джошуа Зиркзе в январе — Романо",
+    "Фанаты «МЮ» готовят протест перед матчем с «Ноттингемом». Участники по всему миру будут показывать зелено-золотые плакаты",
+    "«МЮ» должен был исполнять пенальти  в матче с «Пэлас» за фол Канво на Доргу, решила комиссия KMI",
+    "Канчельскис о пиве на стадионах: «Делают его главным виновником – сами-то пьют, наверное. Если болельщики буянить после употребления начнут, стоит сажать их на месяц, два, три, может»",
+    "Вылетавший с «МЮ» Макилрой: «В сезоне-1973/74 я тоже думал, что этого не случится. Сейчас вновь думаю: «С «Юнайтед» этого не произойдет». Но если так считают игроки, им пора взяться за ум»"
   ],
   "daily": {
     "2026-12-22": [
@@ -1280,6 +1337,10 @@
       {
         "short": "Maresca Donnarummani himoya qildi",
         "link": "https://t.me/premliga_uz/1258"
+      },
+      {
+        "short": "«Arsenal» Krupiga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1259"
       }
     ]
   },
