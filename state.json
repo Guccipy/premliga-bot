@@ -900,7 +900,7 @@
     "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan"
   ],
   "queue": [],
-  "gemini_next": 1798024517.6413577,
+  "gemini_next": 1798025399.167427,
   "recent_originals": [
     "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
     "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля",
@@ -1244,5 +1244,5 @@
     ]
   },
   "digest_sent": "2026-12-22",
-  "last_error": "2026-12-23 11:05 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-23 11:19 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
