@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
-      "short": "KMI «MYu» penalti tepishi kerak bo'lganini ma'lum qildi",
-      "body": "APLning asosiy bahsli vaziyatlar bo'yicha komissiyasi (KMI) «Kristal Pelas»ga qarshi o'yinda (1:2) «Manchester Yunayted» foydasiga penalti belgilanishi kerak edi degan xulosaga keldi. 76-daqiqada Jeyde Kanvo o'z jarima maydonchasida Patrik Dorguni yiqitgan, biroq hakam Saymon Xuper hushtak chalmagan edi.\n\nKomissiyaning besh a'zosidan uchtasi hakam xato qilgan deb ovoz berdi. Ularning fikricha, Kanvo to'pga qaramasdan Dorguning yo'lini qo'li bilan to'sgan.\n\nShu bilan birga, komissiya VAR tizimining aralashmaganini qo'llab-quvvatladi (4:1), chunki vaziyat yetarlicha yaqqol va ochiq-oydin xato deb topilmadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/879/6/share/986b1c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117488796-myu-dolzhen-byl-ispolnyat-penalti-za-fol-kanvo-na-dorgu-v-matche-s-pel.html"
-    },
-    {
       "title": "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
       "short": "Kanchelskis stadionlarda pivo sotish taqiqi haqida",
       "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis stadionlarda pivo sotish taqiqini bekor qilish haqidagi qonun loyihasi rad etilganiga munosabat bildirdi.\n\nUning fikricha, Angliya va Germaniyada muxlislar pivo ichishadi, ammo muammolar kuzatilmaydi. Muammo pivoda emas, shuning uchun uni asosiy aybdor qilish noto'g'ri.\n\nKanchelskis agar kimdir ichib olib bezorilik qilsa, uni bir necha oyga qamash orqali jazolash kerakligini, qonun qabul qilingan bo'lsa, unga bo'ysunish lozimligini ta'kidladi.",
@@ -1325,6 +1317,10 @@
       {
         "short": "«MYu» muxlislari yangi norozilik namoyishini…",
         "link": "https://t.me/premliga_uz/1263"
+      },
+      {
+        "short": "KMI «MYu» penalti tepishi kerak bo'lganini ma'lum qildi",
+        "link": "https://t.me/premliga_uz/1264"
       }
     ]
   },
