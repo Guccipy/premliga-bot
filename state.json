@@ -900,7 +900,7 @@
     "🎄 «Bu mening Rojdestvom»: Unai Emeri «Chelsi» ustidan qozonilgan g‘alabani baholadi"
   ],
   "queue": [],
-  "gemini_next": 1798017826.9420424,
+  "gemini_next": 1798018675.9524212,
   "recent_originals": [
     "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»",
     "«До пропущенного мяча всё было идеально»: Мареска оценил победу «Манчестер Сити»",
@@ -1232,5 +1232,5 @@
     ]
   },
   "digest_sent": "2026-12-22",
-  "last_error": "2026-12-23 09:13 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-23 09:27 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
