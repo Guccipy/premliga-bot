@@ -899,16 +899,7 @@
     "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
     "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi"
   ],
-  "queue": [
-    {
-      "title": "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
-      "short": "Inkapie «Arsenal» bilan yangi shartnoma tuzdi",
-      "body": "«Arsenal» himoyachi Pyero Inkapie bilan yangi shartnoma imzolanganini rasman ma'lum qildi. London klubi ekuadorlik futbolchi bilan kelishuvning aniq muddatini ochiqlamadi.\n\nInsayder Ben Jeykobsning xabariga ko‘ra, Inkapie «kanonirlar» bilan 2032-yilgacha mo‘ljallangan va maoshi oshirilgan bitimga imzo chekkan. Ekuadorlik himoyachi APLning joriy mavsumida 10 ta uchrashuv o‘tkazib, 1 ta gol urdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/799/9/share/181988_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117487999-inkapie-prodlil-kontrakt-s-arsenalom.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798034811.870534,
   "recent_originals": [
     "9 месяцев без футбола: Хулиан Араухо готов покинуть «Борнмут»",
@@ -1273,6 +1264,10 @@
       {
         "short": "The Guardian reytingida Vitinya 11-o‘rinda",
         "link": "https://t.me/premliga_uz/1254"
+      },
+      {
+        "short": "Inkapie «Arsenal» bilan yangi shartnoma tuzdi",
+        "link": "https://t.me/premliga_uz/1255"
       }
     ]
   },
