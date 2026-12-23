@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15564,
       15565,
       15566,
       15568,
@@ -300,11 +299,10 @@
       15872,
       15807,
       15871,
-      15873
+      15873,
+      15506
     ],
     "sportsru": [
-      1117467175,
-      1117467225,
       1117467307,
       1117467356,
       1117467419,
@@ -602,7 +600,9 @@
       1117486358,
       1117486449,
       1117486488,
-      1117486508
+      1117486508,
+      1117487045,
+      1117487392
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Ruben Amorim «Manchester Yunayted»dagi faoliyati uni qanday o‘zgartirgani haqida gapirdi",
-    "🎯 «Arsenal» Antonio Nusani yanvardagi asosiy transfer maqsadi qilib belgiladi",
-    "💭 «Lids» himoyachisi Muxaremovich «Barselona»da o‘ynashni orzu qilishini tan oldi",
     "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
     "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
     "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
@@ -897,14 +894,31 @@
     "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
     "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»",
     "🗣 Jon Makginn «Aston Villa» g‘alabasidan so‘ng Joau Gomesning chetlatilishini tanqid qildi",
-    "🎄 «Bu mening Rojdestvom»: Unai Emeri «Chelsi» ustidan qozonilgan g‘alabani baholadi"
+    "🎄 «Bu mening Rojdestvom»: Unai Emeri «Chelsi» ustidan qozonilgan g‘alabani baholadi",
+    "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq bo‘ladi?",
+    "❌ «Aston Villa» Garnachoni «Chelsi»dan sotib olishni istamayapti. Vinger APL mavsumida bor-yo‘g‘i 34 daqiqa o‘ynadi",
+    "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan"
   ],
-  "queue": [],
-  "gemini_next": 1798018675.9524212,
+  "queue": [
+    {
+      "title": "❌ «Aston Villa» Garnachoni «Chelsi»dan sotib olishni istamayapti. Vinger APL mavsumida bor-yo‘g‘i 34 daqiqa o‘ynadi",
+      "short": "Aston Villa Garnachoni sotib olmoqchi emas",
+      "body": "«Aston Villa» 22 yoshli vinger Alexandro Garnachoni «Chelsi»dan sotib olish niyatida emas. Birmingemliklar yozda argentinalik futbolchini ma'lum o‘yinlar soniga yetgach, 42,5 million funtga majburiy sotib olish sharti bilan ijaraga olgandi.\n\nManbalarga ko‘ra, bu chegara 10 tadan kam o‘yinni tashkil etadi. Garnacho hozircha 7 uchrashuvda maydonga tushgan. Shartnomada ijarni muddatidan oldin bekor qilish bandi mavjud emas.\n\n«Aston Villa» yanvar oyidayoq futbolchi bilan xayrlashishni rejalashtirmoqda va «Chelsi» bilan kelishuvga tayyor bo‘lgan xorijiy klublarni faol ravishda qidirmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/704/5/share/c95a84_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117487045-aston-villa-ne-xochet-vykupat-garnacho-u-chelsi-vinger-provel-34-minut.html"
+    },
+    {
+      "title": "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan",
+      "short": "Palmerning uyi o'yin vaqtida tunab ketildi",
+      "body": "APL doirasida «Aston Villa»ga qarshi kechgan bahs (0:2) vaqtida «Chelsi» yarimhimoyachisi Koul Palmerning uyi o‘g‘irlab ketildi.\n\nO‘g‘irlik sodir bo‘lgan daqiqalarda futbolchining sevgilisi Oliviya Xolder uy ichida bo‘lgan. U jarohat olmagan va qimmatbaho buyumlar yo‘qolganini ochiq eshikni ko‘rganidan so‘ng, ancha kechroq payqagan.\n\nUshbu noxush hodisadan so‘ng, Palmer o‘zining 4,5 million funt sterlingga baholangan uyida xavfsizlik choralarini kuchaytirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/739/2/share/41971a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117487392-dom-palmera-ograbili-vo-vremya-matcha-s-aston-villoj-devushka-poluzash.html"
+    }
+  ],
+  "gemini_next": 1798023362.4792254,
   "recent_originals": [
-    "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»",
-    "«До пропущенного мяча всё было идеально»: Мареска оценил победу «Манчестер Сити»",
-    "«Я хороший Санта»: Эрлинг Холанд пошутил о своей рождественской традиции",
     "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
     "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля",
     "«У нас лучшие судьи в галактике»: Альваро Арбелоа высмеял судейство в АПЛ",
@@ -1051,7 +1065,10 @@
     "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
     "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»",
     "Джон Макгинн раскритиковал удаление Жоау Гомеша после победы «Астон Виллы»",
-    "«Это моё Рождество»: Унаи Эмери оценил победу над «Челси»"
+    "«Это моё Рождество»: Унаи Эмери оценил победу над «Челси»",
+    "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
+    "«Астон Вилла» не хочет выкупать Гарначо у «Челси». Вингер провел 34 минуты в сезоне АПЛ",
+    "Дом Палмера ограбили во время матча с «Астон Виллой». Девушка полузащитника «Челси» находилась внутри и заметила кражу позднее (The Sun)"
   ],
   "daily": {
     "2026-12-22": [
@@ -1228,9 +1245,12 @@
       {
         "short": "Emeri «Chelsi» ustidan g‘alabani baholadi",
         "link": "https://t.me/premliga_uz/1245"
+      },
+      {
+        "short": "Barselona va Arsenal YeChL pley-offida",
+        "link": "https://t.me/premliga_uz/1246"
       }
     ]
   },
-  "digest_sent": "2026-12-22",
-  "last_error": "2026-12-23 09:27 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-22"
 }
