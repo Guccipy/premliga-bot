@@ -899,16 +899,7 @@
     "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
     "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi"
   ],
-  "queue": [
-    {
-      "title": "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi",
-      "short": "Joui Barton ozodlikka chiqarilmadi",
-      "body": "«Manchester Siti»ning sobiq futbolchisi Joui Barton yana rad javobini olganidan so'ng Rojdestvoni ham hibsda o'tkazadigan bo'ldi.\n\nBarton Mersisayddagi Huyton and Prescot golf-klubi yonidagi mushtlashuvda tan jarohati yetkazishda gumonlanib, mart oyida qo'lga olingan edi. Uning garov evaziga ozodlikka chiqish arizasi avval ikki bor rad etilgandi.\n\nBBC xabariga ko'ra, Liverpul qirollik sudi Bartonning iltimosnomasini yana rad etdi. Uning ishi bo'yicha sud eshituvi 2027-yil 8-martga belgilangan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/976/2/share/4d3776_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489762-bartonu-v-tretij-raz-otkazali-v-osvobozhdenii-pod-zalog-eks-futbolist-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798060852.5251057,
   "recent_originals": [
     "Экс-хавбек «МЮ» Клеверли возглавил «Русенборг». Контракт – на три года",
@@ -1217,6 +1208,10 @@
       {
         "short": "Mareska o'yinchilardan telefonni chetga surishni…",
         "link": "https://t.me/premliga_uz/1274"
+      },
+      {
+        "short": "Joui Barton ozodlikka chiqarilmadi",
+        "link": "https://t.me/premliga_uz/1275"
       }
     ]
   },
