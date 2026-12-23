@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
-      "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Bukayo Sakaning maydonga qaytishini tezlashtirmoqchi emasligini aytdi. Son jarohatidan tiklanayotgan vinger oxirgi marta 21-oktyabr kuni o'ynagan edi. BBC ma'lumotiga ko'ra, uning umumiy guruhga qo'shilishi yaqin kunlarda kutilmoqda.\n\n«Uning qaytishiga shoshilmaymiz. To'liq sog'lom ekaniga ishonch hosil qilishni va xavflarni minimallashtirishni xohlaymiz. Jarohatdan so'ng retsidiv xavfi doim bor, ammo buning oldini olish uchun hamma narsani qilyapmiz. U biz uchun kalit o'yinchi, Bukayoni juda sog'inyapmiz», — dedi Arteta.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/026/6/share/0b5b03_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117490266-arteta-o-vozvrashhenii-saka-ne-budem-toropitsya-xotim-minimizirovat-ly.html"
-    },
-    {
       "title": "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14",
       "short": "Santos APLda mavsumning eng yomon transferi deb topildi",
       "body": "Daily Mail nashri joriy mavsumda APLdagi eng yomon transferlar reytingini tuzib chiqdi. Ro'yxatda birinchi o'rinni «Chelsi»dan «Manchester Yunayted»ga 50 mln funt evaziga o'tgan Andrey Santos egalladi.\n\nAntireytingning ikkinchi pog'onasidan PSJdan «Liverpul»ga 123 millionga o'tgan Bredli Barkolya joy oldi. Kuchli beshlikka shuningdek Alaji Bamba («Monako»dan «Nyukasl»ga, 34 mln), Alexandro Garnacho («Chelsi»dan «Aston Villa»ga, 43 mln) va Malik Fofana («Lion»dan «Sanderlend»ga, 30 mln) kiritildi. Emiliamo Martines 6-o'rinda, Enso Fernandes esa 14-o'rinda qayd etildi.",
@@ -1253,6 +1245,10 @@
       {
         "short": "Xeven yanvarda «MYu»ni tark etadi",
         "link": "https://t.me/premliga_uz/1281"
+      },
+      {
+        "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1282"
       }
     ]
   },
