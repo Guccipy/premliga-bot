@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15575,
       15576,
       15577,
       15578,
@@ -300,12 +299,10 @@
       14904,
       15024,
       14818,
-      14656
+      14656,
+      14600
     ],
     "sportsru": [
-      1117467799,
-      1117467804,
-      1117467810,
       1117467814,
       1117467827,
       1117467869,
@@ -602,7 +599,10 @@
       1117489279,
       1117489442,
       1117489452,
-      1117489762
+      1117489762,
+      1117489847,
+      1117490035,
+      1117490086
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kantona o'ng qanot vakillarining hokimiyatga kelishi haqida: «Odamlarning umidsizligidan foydalanadigan partiyalar bor — Gitler ham 1933-yilda shunday hokimiyatga kelgan. O'tmishdagi saboq — yagona ustunligimiz»",
-    "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
-    "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
-    "🗣 Kin Reshfordning o'yini haqida Richardsga: «Uni himoya qilyapsan, chunki do'stsan, o'tgan haftada birga ichgansizlar, bitta gap aytilsa — xafa bo'lishni boshlaysan». Mayka esa javob berdi: «Men xolis bo'lib qolaman»",
     "🧤 Donnarumma «Manchester Siti»ni tark etib, Italiyaga qaytishi mumkin",
     "🔄 «Manchester Yunayted» Nussair Mazrauini Archi Braunga almashtirishi mumkin",
     "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
@@ -897,15 +893,40 @@
     "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
     "🏆 Ronaldu 30 yoshgacha 17 ta, 30 yoshdan keyin esa 18 ta sovrin yutdi",
     "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
-    "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi"
+    "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi",
+    "🎯 Fabregas «Chelsi» hujumchisini sotib olishga qiziqmoqda",
+    "👀 «MYu», «Milan» va «Yuventus» Balogun bilan qiziqmoqda. «Monako» hujumchini sotmoqchi",
+    "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
+    "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»"
   ],
-  "queue": [],
-  "gemini_next": 1798061764.5864418,
+  "queue": [
+    {
+      "title": "👀 «MYu», «Milan» va «Yuventus» Balogun bilan qiziqmoqda. «Monako» hujumchini sotmoqchi",
+      "short": "«MYu» va Italiya klublari Balogun bilan qiziqmoqda",
+      "body": "Folarin Balogun yaqin haftalarda «Monako»ni tark etishi mumkin. Monakolilar 25 yoshli hujumchini sotishni o'zlari uchun ustuvor vazifa deb hisoblamoqda va AQSh terma jamoasi futbolchisining o'zi ham klubini o'zgartirishga tayyor.\n\nHujumchiga «Milan», «Yuventus» hamda «Manchester Yunayted» jamoalari qiziqish bildirmoqda. Balogun ushbu mavsumda Liga 1 da 10 ta o'yinda maydonga tushib, 4 ta gol urishga erishgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/984/7/share/14b5d4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489847-balogun-interesen-myu-milanu-i-yuventusu.html"
+    },
+    {
+      "title": "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
+      "short": "Cheferin 2026-yil yakunlari haqida gapirdi",
+      "body": "UEFA prezidenti Aleksander Cheferin Yevropa futboli uchun yil yakunlarini sarhisob qildi. Uning ta'kidlashicha, o'tib borayotgan yil yevropalik futbol oilasining kuchi va birligini yana bir bor namoyish etdi.\n\nCheferin 55 ta milliy assotsiatsiya va o'yinning barcha darajalaridagi futbolchilar, murabbiylar hamda xodimlarning mehnatini yuqori baholadi. Shuningdek, u 2027-yilda Yevropa futboli poydevorini mustahkamlash va yangi imkoniyatlar yaratish ishlari davom ettirilishini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/003/5/share/2204d3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117490035-glava-uefa-cheferin-ob-itogax-2026-go-etot-god-vnov-pokazal-silu-i-edi.html"
+    },
+    {
+      "title": "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»",
+      "short": "Lammens Pochettinoning mashg'ulotlari haqida",
+      "body": "«Manchester Yunayted» darvozaboni Senne Lammens Maurisio Pochettino bosh murabbiy etib tayinlanganidan so'ng mashg'ulotlar shiddati oshgani uni hayratda qoldirganini aytdi. Uning ta'kidlashicha, endi jamoa ba'zan kuniga ikki mahal shug'ullanmoqda.\n\nLammensning so'zlariga ko'ra, ilgari trenajer zalidagi ish ko'proq individual bo'lib, har kim o'zi mos ko'rgan mashqni bajarardi. Hozir esa yondashuv jamoaviy bo'lib, talablar keskin oshgan. Dastlabki haftalar qiyin kechgan bo'lsa-da, futbolchilar yangi rejimga ko'nikishmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/008/6/share/0ada41_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117490086-lammens-o-prixode-pochettino-vmesto-kerrika-ranshe-v-zale-kazhdyj-dela.html"
+    }
+  ],
+  "gemini_next": 1798066573.6143122,
   "recent_originals": [
-    "Экс-хавбек «МЮ» Клеверли возглавил «Русенборг». Контракт – на три года",
-    "Ираола о Нгумоа: «Ливерпуль» хочет сохранить его. Рио отлично себя проявляет»",
-    "Аморим о работе в «МЮ»: «Мое эго стало гораздо меньше. Теперь я просто хочу получать удовольствие от работы»",
-    "Фанаты «Арсенала» призвали Холанда перейти в клуб после поздравления Эдегора",
     "«Рома» включилась в борьбу за защитника «Манчестер Сити» Райана Аит-Нури",
     "«Барселона» следит за Крупи на фоне отказа «ПСЖ» от трансфера",
     "Фанаты «Манчестер Юнайтед» раскритиковали игроков за улыбки на фоне борьбы за выживание",
@@ -1051,7 +1072,11 @@
     "Фанатка «Арсенала» сделала предложение парню на «Эмирейтс» – спустя 5 лет он вышел из френдзоны 💍❤️",
     "Роналду выиграл 17 трофеев до 30-летия и 18 – после",
     "Мареска просил игроков «Ман Сити» не пользоваться телефонами на рождественском обеде: «Это создает атмосферу семьи. Когда вы строите новую команду, важна не только тактика»",
-    "Бартону в третий раз отказали в освобождении под залог. Экс-футболист предстанет перед судом 8 марта по делу о драке возле гольф-клуба"
+    "Бартону в третий раз отказали в освобождении под залог. Экс-футболист предстанет перед судом 8 марта по делу о драке возле гольф-клуба",
+    "Фабрегас заинтересован в подписании нападающего «Челси»",
+    "«МЮ», «Милану» и «Ювентусу» интересен Балогун. «Монако» хочет продать форварда",
+    "Глава УЕФА Чеферин об итогах 2026-го: «Этот год вновь показал силу и единство футбольной семьи. В 2027-м мы продолжим укреплять основы европейского футбола»",
+    "Ламменс о приходе Почеттино вместо Кэррика: «Раньше в зале каждый делал то, что считал нужным, а сейчас это коллективная работа. Рост требований стал для меня настоящим шоком»"
   ],
   "daily": {
     "2026-12-23": [
@@ -1212,9 +1237,12 @@
       {
         "short": "Joui Barton ozodlikka chiqarilmadi",
         "link": "https://t.me/premliga_uz/1275"
+      },
+      {
+        "short": "Fabregas «Chelsi» hujumchisiga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1276"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-23 21:26 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
