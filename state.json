@@ -900,7 +900,7 @@
     "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»"
   ],
   "queue": [],
-  "gemini_next": 1798066573.6143122,
+  "gemini_next": 1798067610.1263309,
   "recent_originals": [
     "«Рома» включилась в борьбу за защитника «Манчестер Сити» Райана Аит-Нури",
     "«Барселона» следит за Крупи на фоне отказа «ПСЖ» от трансфера",
@@ -1231,5 +1231,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-23"
+  "digest_sent": "2026-12-23",
+  "last_error": "2026-12-23 23:03 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
