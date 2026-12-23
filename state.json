@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «MYu», «Milan» va «Yuventus» Balogun bilan qiziqmoqda. «Monako» hujumchini sotmoqchi",
-      "short": "«MYu» va Italiya klublari Balogun bilan qiziqmoqda",
-      "body": "Folarin Balogun yaqin haftalarda «Monako»ni tark etishi mumkin. Monakolilar 25 yoshli hujumchini sotishni o'zlari uchun ustuvor vazifa deb hisoblamoqda va AQSh terma jamoasi futbolchisining o'zi ham klubini o'zgartirishga tayyor.\n\nHujumchiga «Milan», «Yuventus» hamda «Manchester Yunayted» jamoalari qiziqish bildirmoqda. Balogun ushbu mavsumda Liga 1 da 10 ta o'yinda maydonga tushib, 4 ta gol urishga erishgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/984/7/share/14b5d4_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489847-balogun-interesen-myu-milanu-i-yuventusu.html"
-    },
-    {
       "title": "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
       "short": "Cheferin 2026-yil yakunlari haqida gapirdi",
       "body": "UEFA prezidenti Aleksander Cheferin Yevropa futboli uchun yil yakunlarini sarhisob qildi. Uning ta'kidlashicha, o'tib borayotgan yil yevropalik futbol oilasining kuchi va birligini yana bir bor namoyish etdi.\n\nCheferin 55 ta milliy assotsiatsiya va o'yinning barcha darajalaridagi futbolchilar, murabbiylar hamda xodimlarning mehnatini yuqori baholadi. Shuningdek, u 2027-yilda Yevropa futboli poydevorini mustahkamlash va yangi imkoniyatlar yaratish ishlari davom ettirilishini ta'kidladi.",
@@ -1241,6 +1233,10 @@
       {
         "short": "Fabregas «Chelsi» hujumchisiga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1276"
+      },
+      {
+        "short": "«MYu» va Italiya klublari Balogun bilan qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1277"
       }
     ]
   },
