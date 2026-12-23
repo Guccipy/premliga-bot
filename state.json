@@ -900,7 +900,7 @@
     "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»"
   ],
   "queue": [],
-  "gemini_next": 1798051957.086018,
+  "gemini_next": 1798056058.935313,
   "recent_originals": [
     "«Эвертон» и «Брайтон» вступили в борьбу за нападающего, которого сравнивают с Эрлингом Холандом",
     "«Манчестер Юнайтед» отказался от идеи приобретения Рауля Асенсио после очередной травмы защитника",
@@ -1315,5 +1315,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-23"
+  "digest_sent": "2026-12-23",
+  "last_error": "2026-12-23 19:00 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
