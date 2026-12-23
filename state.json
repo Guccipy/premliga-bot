@@ -899,16 +899,7 @@
     "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
     "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»",
-      "short": "Lammens Pochettinoning mashg'ulotlari haqida",
-      "body": "«Manchester Yunayted» darvozaboni Senne Lammens Maurisio Pochettino bosh murabbiy etib tayinlanganidan so'ng mashg'ulotlar shiddati oshgani uni hayratda qoldirganini aytdi. Uning ta'kidlashicha, endi jamoa ba'zan kuniga ikki mahal shug'ullanmoqda.\n\nLammensning so'zlariga ko'ra, ilgari trenajer zalidagi ish ko'proq individual bo'lib, har kim o'zi mos ko'rgan mashqni bajarardi. Hozir esa yondashuv jamoaviy bo'lib, talablar keskin oshgan. Dastlabki haftalar qiyin kechgan bo'lsa-da, futbolchilar yangi rejimga ko'nikishmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/008/6/share/0ada41_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117490086-lammens-o-prixode-pochettino-vmesto-kerrika-ranshe-v-zale-kazhdyj-dela.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798066573.6143122,
   "recent_originals": [
     "«Рома» включилась в борьбу за защитника «Манчестер Сити» Райана Аит-Нури",
@@ -1233,6 +1224,10 @@
       {
         "short": "Cheferin 2026-yil yakunlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/1278"
+      },
+      {
+        "short": "Lammens Pochettinoning mashg'ulotlari haqida",
+        "link": "https://t.me/premliga_uz/1279"
       }
     ]
   },
