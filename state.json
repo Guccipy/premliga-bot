@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📝 «Liverpul» Aleksis Mak Allisterga yangi shartnoma taklif qildi",
-      "short": "«Liverpul» Mak Allisterga shartnoma taklif qildi",
-      "body": "Fabritsio Romanoning xabar berishicha, «Liverpul» yarimhimoyachi Aleksis Mak Allisterga yangi shartnoma taklif qildi.\n\nShuningdek, klubning yana bir vakili Trey Nyoni allaqachon «qizillar» bilan kelishuvini 2032-yilgacha uzaytirib bo'lgan.",
-      "image": "https://britball.net/_nw/149/97573907.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/liverpul_predlozhil_novyj_kontrakt_aleksisu_mak_allisteru/2026-12-05-14904"
-    },
-    {
       "title": "👀 «Napoli» yanvarda Joshua Zirkzeni sotib olish variantini ko'rib chiqmoqda — Romano",
       "short": "«Napoli» Zirkzeni ko'zlamoqda",
       "body": "Insayder Fabritsio Romano tarqatgan ma'lumotga ko'ra, Italiyaning «Napoli» klubi yanvar oyida Joshua Zirkzeni o'z safiga qo'shib olishdan manfaatdor.\n\nNeapol klubi ayni damda «Manchester Yunayted» hujumchisining atrofidagi vaziyatni diqqat bilan kuzatmoqda.",
@@ -1337,6 +1329,10 @@
       {
         "short": "«MYu» Gabrielning ketishidan g'azabda",
         "link": "https://t.me/premliga_uz/1260"
+      },
+      {
+        "short": "«Liverpul» Mak Allisterga shartnoma taklif qildi",
+        "link": "https://t.me/premliga_uz/1261"
       }
     ]
   },
