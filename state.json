@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Rafinya Erling Xoland bilan shaxsiy suhbati tafsilotlarini oshkor qildi",
-      "short": "Rafinya Xoland bilan suhbatini ochiqladi",
-      "body": "Braziliyalik hujumchi Rafinya Chempionlar ligasi doirasidagi bahsdan so‘ng «Manchester Siti» forvardi Erling Xoland bilan bo‘lib o‘tgan shaxsiy suhbati tafsilotlarini oshkor qildi.\n\nShuningdek, futbolchi kelajakda norvegiyalik to‘purar bilan bitta jamoada to‘p surish imkoniyati va ehtimoli haqida ham fikr bildirdi.",
-      "image": "https://britball.net/_nw/152/02078921.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/rafinja_raskryl_soderzhanie_lichnogo_razgovora_s_ehrlingom_kholandom/2026-12-10-15233"
-    },
-    {
       "title": "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
       "short": "The Guardian reytingida Vitinya 11-o‘rinda",
       "body": "The Guardian nashri 2026-yilning 100 nafar eng yaxshi futbolchisi reytingining 11 dan 40-o‘ringacha bo‘lgan navbatdagi qismini e'lon qildi. Jurnalistlar, murabbiylar va sobiq o‘yinchilar ovoz bergan ro‘yxatda «PSJ» yarimhimoyachisi Vitinya 11-o‘rinni egalladi, Rafinya esa kuchli o‘nlikka kira olmadi.\n\nKuchli qirqlikdan APL vakillari ham joy oldi: Deklan Rays 13, Brunu Fernandesh 31, Bukayo Saka 35, Entso Fernandes esa 37-o‘rinda qayd etildi.",
@@ -1281,6 +1273,10 @@
       {
         "short": "Romano Estevaoning holati haqida gapirdi",
         "link": "https://t.me/premliga_uz/1252"
+      },
+      {
+        "short": "Rafinya Xoland bilan suhbatini ochiqladi",
+        "link": "https://t.me/premliga_uz/1253"
       }
     ]
   },
