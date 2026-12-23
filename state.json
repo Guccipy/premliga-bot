@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Fabritsio Romano: Eyden Xeven yanvarda «Manchester Yunayted»ni tark etadi",
-      "short": "Xeven yanvarda «MYu»ni tark etadi",
-      "body": "Mashhur insayder Fabritsio Romano «Manchester Yunayted» himoyachisi Eyden Xevenning qishki transfer oynasida jamoani tark etishi kutilayotgani haqida xabar berdi.\n\nManbaga ko'ra, futbolchi ko'proq o'yin amaliyotiga ega bo'lishni istamoqda va shu sababli klubini o'zgartirishga qaror qilgan.",
-      "image": "https://britball.net/_nw/145/08623883.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fabricio_romano_ehjden_khehven_pokinet_manchester_junajted_v_janvare/2026-11-28-14542"
-    },
-    {
       "title": "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
       "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta Bukayo Sakaning maydonga qaytishini tezlashtirmoqchi emasligini aytdi. Son jarohatidan tiklanayotgan vinger oxirgi marta 21-oktyabr kuni o'ynagan edi. BBC ma'lumotiga ko'ra, uning umumiy guruhga qo'shilishi yaqin kunlarda kutilmoqda.\n\n«Uning qaytishiga shoshilmaymiz. To'liq sog'lom ekaniga ishonch hosil qilishni va xavflarni minimallashtirishni xohlaymiz. Jarohatdan so'ng retsidiv xavfi doim bor, ammo buning oldini olish uchun hamma narsani qilyapmiz. U biz uchun kalit o'yinchi, Bukayoni juda sog'inyapmiz», — dedi Arteta.",
@@ -1257,6 +1249,10 @@
       {
         "short": "Romano Gabrielning «Real»ga o'tishini e'lon qildi",
         "link": "https://t.me/premliga_uz/1280"
+      },
+      {
+        "short": "Xeven yanvarda «MYu»ni tark etadi",
+        "link": "https://t.me/premliga_uz/1281"
       }
     ]
   },
