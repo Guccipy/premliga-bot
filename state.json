@@ -303,9 +303,6 @@
       15233
     ],
     "sportsru": [
-      1117467549,
-      1117467574,
-      1117467675,
       1117467711,
       1117467722,
       1117467742,
@@ -602,7 +599,10 @@
       1117487805,
       1117487972,
       1117487999,
-      1117488149
+      1117488149,
+      1117488297,
+      1117488344,
+      1117488403
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
-    "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
     "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
     "🚪 «Ipsvich» «Brayton»dan uchralgan 0:4 hisobidagi mag‘lubiyatdan so‘ng O’Nilni iste'foga chiqardi. Jamoa APLda 19-o‘rinda va ketma-ket 10 o‘yindan beri g‘alaba qozonmayapti",
     "🗣 Mikel Arteta «Manchester Yunayted» APLda o‘z o‘rnini saqlab qolishiga ishonadi",
@@ -897,14 +895,22 @@
     "🗣 Rafinya Erling Xoland bilan shaxsiy suhbati tafsilotlarini oshkor qildi",
     "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
     "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
-    "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»"
+    "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»",
+    "🗣 Lammens «Nottingem» bilan o‘yin oldidan: «Bir nechta g‘alabadan so‘ng vaziyat keskin o‘zgarishi mumkin. «MYu» bu o‘yinga hayotimizdagi eng muhimi kabi munosabatda bo‘lishi kerak»",
+    "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»"
   ],
-  "queue": [],
-  "gemini_next": 1798042485.3056853,
+  "queue": [
+    {
+      "title": "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»",
+      "short": "Maresca Donnarummani himoya qildi",
+      "body": "«Man Siti» bosh murabbiyi Entso Maresca «Xall»ga qarshi kechgan uchrashuvda (2:1) yo‘l qo‘yilgan xatoga qaramay, Djanluidji Donnarummaning o‘yinidan qoniqayotganini bildirdi. O‘yinning 86-daqiqasida darvozabon to‘pni oshirishda ushlanib qolib, raqibga berib qo‘ydi va gol o‘tkazib yubordi.\n\nMarescaning ta'kidlashicha, bu Donnarummaning joriy mavsumdagi birinchi shunday xatosidir. Murabbiy darvozabonlardan imkonsiz narsani talab qilmasliklarini va xatolar futbolning bir qismi ekanini aytdi.\n\nShuningdek, u jamoada Xeronimo Rulji kabi munosib raqobat borligini va «Siti» Donnarummaning kelajakda yanada yaxshiroq o‘ynashiga ishonishini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/840/3/share/625ca0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117488403-mareska-ob-oshibke-donnarummy-protiv-xalla-lyudi-mogut-schitat-chto-on.html"
+    }
+  ],
+  "gemini_next": 1798047134.9098074,
   "recent_originals": [
-    "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил",
-    "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»",
-    "Эрик Кантона: «Политики и диктаторы использовали футбол, чтобы прийти к власти, он важен в жизни общества. Это настоящее искусство для народа»",
     "АПЛ обратилась к Puma из-за неоднократных случаев сдувания мячей во время матчей. Компания выясняет причины",
     "Артета просыпается в 5:30 и ведет дневник: «Я записываю, что в голове, что я чувствую – это помогает настроиться на день. В 7 утра я уже на базе, а вечером часто засыпаю на фильмах»",
     "Почеттино перед матчем с «Арсеналом»: «Главное – верить, что «МЮ» может победить. Если мы сдадимся еще до начала игры, лучше вообще не ехать»",
@@ -1051,7 +1057,10 @@
     "Рафинья раскрыл содержание личного разговора с Эрлингом Холандом",
     "Витинья – 11-й в рейтинге лучших игроков года от The Guardian. Рафинья – 12-й, Райс – 13-й, Кубарси – 16-й, Винисиус – 24-й, Бруну – 31-й, Вальверде – 39-й",
     "Инкапиэ продлил контракт с «Арсеналом» до 2032-го. Зарплата защитника выросла",
-    "Пеп – Клоппу: «Я до сих пор на тебя зол из-за миллионов часов в попытках разгадать твой план на игру. Но восхищаюсь тобой. Ты должен пригласить меня на ужин – может, я узнаю, в чем твой секрет»"
+    "Пеп – Клоппу: «Я до сих пор на тебя зол из-за миллионов часов в попытках разгадать твой план на игру. Но восхищаюсь тобой. Ты должен пригласить меня на ужин – может, я узнаю, в чем твой секрет»",
+    "Клопп о Гвардиоле: «Самый влиятельный тренер современности. Он изменил футбол и многих вдохновил. Я получал величайшее удовольствие, думая, как обыграть «Сити»",
+    "Ламменс перед игрой с «Ноттингемом»: «После пары побед ситуация может сильно измениться. «МЮ» должен относится к матчу так, будто он самый важный в нашей жизни»",
+    "Мареска о Доннарумме против «Халла»: «Люди могут считать, что он не годится для моих идей, но это его первая такая ошибка. Такое случается – мы не требуем от вратарей невозможного»"
   ],
   "daily": {
     "2026-12-22": [
@@ -1272,9 +1281,12 @@
       {
         "short": "Pep Kloppga: «Sendan hali ham jahlim chiqqan»",
         "link": "https://t.me/premliga_uz/1256"
+      },
+      {
+        "short": "Lammens «Nottingem» bilan o‘yin haqida",
+        "link": "https://t.me/premliga_uz/1257"
       }
     ]
   },
-  "digest_sent": "2026-12-22",
-  "last_error": "2026-12-23 16:04 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-22"
 }
