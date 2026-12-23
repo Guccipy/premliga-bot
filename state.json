@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Ronaldu 30 yoshgacha 17 ta, 30 yoshdan keyin esa 18 ta sovrin yutdi",
-      "short": "Ronaldu 30 yoshdan keyin ko'proq sovrin yutgan",
-      "body": "Krishtianu Ronaldu 30 yoshga to'lganidan so'ng, faoliyatining avvalgi davriga qaraganda ko'proq sovrin yutishga erishdi.\n\nForvard «Al-Nasr» safida Saudiya Arabistoni Superkubogida g'olib chiqdi. Bu uning faoliyatidagi 35-sovrin bo'ldi.\n\nRonaldu 30 yoshini 2015-yil fevralida nishonlagan. O'sha kunga qadar uning hisobida 17 ta sovrin bor edi, keyin esa u yana 18 ta titulga ega chiqdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/944/2/share/90750c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489442-ronaldu-vyigral-bolshe-trofeev-posle-30-letiya-chem-do.html"
-    },
-    {
       "title": "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
       "short": "Mareska o'yinchilardan telefonni chetga surishni so'radi",
       "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Rojdestvo tushligida o'yinchilardan smartfonlardan foydalanmaslikni so'radi. Tadbir klub mashg'ulotlar bazasida futbolchilar va ularning oilalari ishtirokida o'tdi.\n\n«Yangi jamoa qurganda faqat taktika emas, to'g'ri muhit yaratish ham muhim. O'yinchilarning aksariyati bir-birini yaqindan tanimaydi. Ularga jamoadoshlarining oilalari bilan tanishish, ikki soatga telefonlarni chetga surib, muloqot qilish foydali bo'ladi», — dedi Mareska.",
@@ -1225,6 +1217,10 @@
       {
         "short": "Arsenal muxlisasi stadionda taklif bildirdi",
         "link": "https://t.me/premliga_uz/1272"
+      },
+      {
+        "short": "Ronaldu 30 yoshdan keyin ko'proq sovrin yutgan",
+        "link": "https://t.me/premliga_uz/1273"
       }
     ]
   },
