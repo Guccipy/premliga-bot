@@ -899,16 +899,7 @@
     "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
     "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14"
   ],
-  "queue": [
-    {
-      "title": "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14",
-      "short": "Santos APLda mavsumning eng yomon transferi deb topildi",
-      "body": "Daily Mail nashri joriy mavsumda APLdagi eng yomon transferlar reytingini tuzib chiqdi. Ro'yxatda birinchi o'rinni «Chelsi»dan «Manchester Yunayted»ga 50 mln funt evaziga o'tgan Andrey Santos egalladi.\n\nAntireytingning ikkinchi pog'onasidan PSJdan «Liverpul»ga 123 millionga o'tgan Bredli Barkolya joy oldi. Kuchli beshlikka shuningdek Alaji Bamba («Monako»dan «Nyukasl»ga, 34 mln), Alexandro Garnacho («Chelsi»dan «Aston Villa»ga, 43 mln) va Malik Fofana («Lion»dan «Sanderlend»ga, 30 mln) kiritildi. Emiliamo Martines 6-o'rinda, Enso Fernandes esa 14-o'rinda qayd etildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/032/1/share/312473_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117490321-andrej-santos-xudshij-transfer-v-apl-po-versii-daily-mail-barkolya-2-j.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798073276.499659,
   "recent_originals": [
     "«Бавария» рассчитывает переманить Рио Нгумоа из «Ливерпуля» в 2027 году",
@@ -1249,6 +1240,10 @@
       {
         "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1282"
+      },
+      {
+        "short": "Santos APLda mavsumning eng yomon transferi deb topildi",
+        "link": "https://t.me/premliga_uz/1283"
       }
     ]
   },
