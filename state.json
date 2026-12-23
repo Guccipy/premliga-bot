@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15576,
-      15577,
       15578,
       15579,
       15580,
@@ -300,11 +298,11 @@
       15024,
       14818,
       14656,
-      14600
+      14600,
+      14523,
+      14542
     ],
     "sportsru": [
-      1117467814,
-      1117467827,
       1117467869,
       1117467896,
       1117467995,
@@ -602,7 +600,9 @@
       1117489762,
       1117489847,
       1117490035,
-      1117490086
+      1117490086,
+      1117490266,
+      1117490321
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🧤 Donnarumma «Manchester Siti»ni tark etib, Italiyaga qaytishi mumkin",
-    "🔄 «Manchester Yunayted» Nussair Mazrauini Archi Braunga almashtirishi mumkin",
-    "🗣 Joze Mourinyu Vinisius Juniorning yanvarda «Arsenal»ga transferi haqidagi mish-mishlarga javob berdi",
-    "📉 «Bornmut» «Tottenxem» bilan o‘yinga olti o‘yinlik g‘alabasiz seriya bilan yetib kelmoqda",
     "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
     "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
     "⚡️ 35 yoshli Paskal Gross APLda Rayan Giggzning natijasini takrorladi",
@@ -897,15 +893,40 @@
     "🎯 Fabregas «Chelsi» hujumchisini sotib olishga qiziqmoqda",
     "👀 «MYu», «Milan» va «Yuventus» Balogun bilan qiziqmoqda. «Monako» hujumchini sotmoqchi",
     "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
-    "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»"
+    "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»",
+    "⚡️ «Here we go» yaqin: Romano Gabrielning «Real»ga transferini e'lon qildi",
+    "🗣 Fabritsio Romano: Eyden Xeven yanvarda «Manchester Yunayted»ni tark etadi",
+    "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
+    "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14"
   ],
-  "queue": [],
-  "gemini_next": 1798068387.0974426,
+  "queue": [
+    {
+      "title": "🗣 Fabritsio Romano: Eyden Xeven yanvarda «Manchester Yunayted»ni tark etadi",
+      "short": "Xeven yanvarda «MYu»ni tark etadi",
+      "body": "Mashhur insayder Fabritsio Romano «Manchester Yunayted» himoyachisi Eyden Xevenning qishki transfer oynasida jamoani tark etishi kutilayotgani haqida xabar berdi.\n\nManbaga ko'ra, futbolchi ko'proq o'yin amaliyotiga ega bo'lishni istamoqda va shu sababli klubini o'zgartirishga qaror qilgan.",
+      "image": "https://britball.net/_nw/145/08623883.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/fabricio_romano_ehjden_khehven_pokinet_manchester_junajted_v_janvare/2026-11-28-14542"
+    },
+    {
+      "title": "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
+      "short": "Arteta Sakaning safga qaytishi haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta Bukayo Sakaning maydonga qaytishini tezlashtirmoqchi emasligini aytdi. Son jarohatidan tiklanayotgan vinger oxirgi marta 21-oktyabr kuni o'ynagan edi. BBC ma'lumotiga ko'ra, uning umumiy guruhga qo'shilishi yaqin kunlarda kutilmoqda.\n\n«Uning qaytishiga shoshilmaymiz. To'liq sog'lom ekaniga ishonch hosil qilishni va xavflarni minimallashtirishni xohlaymiz. Jarohatdan so'ng retsidiv xavfi doim bor, ammo buning oldini olish uchun hamma narsani qilyapmiz. U biz uchun kalit o'yinchi, Bukayoni juda sog'inyapmiz», — dedi Arteta.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/026/6/share/0b5b03_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117490266-arteta-o-vozvrashhenii-saka-ne-budem-toropitsya-xotim-minimizirovat-ly.html"
+    },
+    {
+      "title": "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14",
+      "short": "Santos APLda mavsumning eng yomon transferi deb topildi",
+      "body": "Daily Mail nashri joriy mavsumda APLdagi eng yomon transferlar reytingini tuzib chiqdi. Ro'yxatda birinchi o'rinni «Chelsi»dan «Manchester Yunayted»ga 50 mln funt evaziga o'tgan Andrey Santos egalladi.\n\nAntireytingning ikkinchi pog'onasidan PSJdan «Liverpul»ga 123 millionga o'tgan Bredli Barkolya joy oldi. Kuchli beshlikka shuningdek Alaji Bamba («Monako»dan «Nyukasl»ga, 34 mln), Alexandro Garnacho («Chelsi»dan «Aston Villa»ga, 43 mln) va Malik Fofana («Lion»dan «Sanderlend»ga, 30 mln) kiritildi. Emiliamo Martines 6-o'rinda, Enso Fernandes esa 14-o'rinda qayd etildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/032/1/share/312473_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117490321-andrej-santos-xudshij-transfer-v-apl-po-versii-daily-mail-barkolya-2-j.html"
+    }
+  ],
+  "gemini_next": 1798073276.499659,
   "recent_originals": [
-    "«Рома» включилась в борьбу за защитника «Манчестер Сити» Райана Аит-Нури",
-    "«Барселона» следит за Крупи на фоне отказа «ПСЖ» от трансфера",
-    "Фанаты «Манчестер Юнайтед» раскритиковали игроков за улыбки на фоне борьбы за выживание",
-    "«Рома» активизировала переговоры по трансферу Джейми Гиттенса",
     "«Бавария» рассчитывает переманить Рио Нгумоа из «Ливерпуля» в 2027 году",
     "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
     "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)",
@@ -1051,7 +1072,11 @@
     "Фабрегас заинтересован в подписании нападающего «Челси»",
     "«МЮ», «Милану» и «Ювентусу» интересен Балогун. «Монако» хочет продать форварда",
     "Глава УЕФА Чеферин об итогах 2026-го: «Этот год вновь показал силу и единство футбольной семьи. В 2027-м мы продолжим укреплять основы европейского футбола»",
-    "Ламменс о приходе Почеттино вместо Кэррика: «Раньше в зале каждый делал то, что считал нужным, а сейчас это коллективная работа. Рост требований стал для меня настоящим шоком»"
+    "Ламменс о приходе Почеттино вместо Кэррика: «Раньше в зале каждый делал то, что считал нужным, а сейчас это коллективная работа. Рост требований стал для меня настоящим шоком»",
+    "«Here we go» близко: Романо анонсировал трансфер Габриэля в «Реал»",
+    "Фабрицио Романо: Эйден Хэвен покинет «Манчестер Юнайтед» в январе",
+    "Артета о возвращении Сака: «Не будем торопиться – хотим минимизировать любые риски. Букайо – особенный игрок, нам очень его не хватает»",
+    "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й"
   ],
   "daily": {
     "2026-12-23": [
@@ -1228,9 +1253,12 @@
       {
         "short": "Lammens Pochettinoning mashg'ulotlari haqida",
         "link": "https://t.me/premliga_uz/1279"
+      },
+      {
+        "short": "Romano Gabrielning «Real»ga o'tishini e'lon qildi",
+        "link": "https://t.me/premliga_uz/1280"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-23 23:16 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
