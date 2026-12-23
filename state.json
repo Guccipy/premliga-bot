@@ -303,7 +303,6 @@
       15233
     ],
     "sportsru": [
-      1117467497,
       1117467549,
       1117467574,
       1117467675,
@@ -602,7 +601,8 @@
       1117487392,
       1117487805,
       1117487972,
-      1117487999
+      1117487999,
+      1117488149
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kin «Arsenal» bilan 2:3 dan so‘ng: «Agar «MYu» biror narsada kuchli bo‘lsa, bu — mag‘lub bo‘lish yo‘llarini topishdir. Shu tarzda davom etish fikri — yo‘q, barchasi boshqacha bo‘lishi kerak»",
     "📉 «MYu» — 16 tur davomida safarda g‘alaba qozonmagan APLning yagona klubi",
     "🗣 Arteta Maguayrga nisbatan penalti haqida: «O‘yinchilarga yettita video ko‘rsatib, unga tegmaslikni aytgandim — yuragim sezgan edi. Agar bu penalti bo‘lsa, APLda har bir o‘yinda ikkitadan shunday belgilash mumkin»",
     "🗣 Mayka Richards: «Arsenal» 2:0 hisobida bo‘shashish mumkin deb o‘ylab, «MYu»ga hurmatsizlik qildi. 2-bo‘limda ular to‘pni osongina yo‘qotishdi. Jamoaning dadilroq o‘ynashini istardim»",
@@ -897,12 +896,12 @@
     "📝 «Chelsi» Estevao uchun yangi shartnoma tayyorlamoqdami? Fabritsio Romano vaziyatga oydinlik kiritdi",
     "🗣 Rafinya Erling Xoland bilan shaxsiy suhbati tafsilotlarini oshkor qildi",
     "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
-    "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi"
+    "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
+    "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»"
   ],
   "queue": [],
-  "gemini_next": 1798034811.870534,
+  "gemini_next": 1798039664.420582,
   "recent_originals": [
-    "9 месяцев без футбола: Хулиан Араухо готов покинуть «Борнмут»",
     "В отношении «Халла» начато официальное расследование из-за возможного нарушения финансовых правил",
     "Джеймс Мэддисон возмутился неназначенным пенальти в матче против «Ливерпуля»",
     "Эрик Кантона: «Политики и диктаторы использовали футбол, чтобы прийти к власти, он важен в жизни общества. Это настоящее искусство для народа»",
@@ -1051,7 +1050,8 @@
     "«Челси» готовит новый контракт для Эстевао? Фабрицио Романо прояснил ситуацию",
     "Рафинья раскрыл содержание личного разговора с Эрлингом Холандом",
     "Витинья – 11-й в рейтинге лучших игроков года от The Guardian. Рафинья – 12-й, Райс – 13-й, Кубарси – 16-й, Винисиус – 24-й, Бруну – 31-й, Вальверде – 39-й",
-    "Инкапиэ продлил контракт с «Арсеналом» до 2032-го. Зарплата защитника выросла"
+    "Инкапиэ продлил контракт с «Арсеналом» до 2032-го. Зарплата защитника выросла",
+    "Пеп – Клоппу: «Я до сих пор на тебя зол из-за миллионов часов в попытках разгадать твой план на игру. Но восхищаюсь тобой. Ты должен пригласить меня на ужин – может, я узнаю, в чем твой секрет»"
   ],
   "daily": {
     "2026-12-22": [
@@ -1268,6 +1268,10 @@
       {
         "short": "Inkapie «Arsenal» bilan yangi shartnoma tuzdi",
         "link": "https://t.me/premliga_uz/1255"
+      },
+      {
+        "short": "Pep Kloppga: «Sendan hali ham jahlim chiqqan»",
+        "link": "https://t.me/premliga_uz/1256"
       }
     ]
   },
