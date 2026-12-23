@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15573,
-      15574,
       15575,
       15576,
       15577,
@@ -300,14 +298,11 @@
       14861,
       14902,
       14904,
-      15024
+      15024,
+      14818,
+      14656
     ],
     "sportsru": [
-      1117467765,
-      1117467752,
-      1117467764,
-      1117467768,
-      1117467790,
       1117467799,
       1117467804,
       1117467810,
@@ -602,7 +597,12 @@
       1117488738,
       1117488796,
       1117488957,
-      1117489027
+      1117489027,
+      1117489099,
+      1117489279,
+      1117489442,
+      1117489452,
+      1117489762
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎙 Maks Rashden «Everton» muxlislarining tanqididan so‘ng Devid Moyesni himoya qildi",
-    "📊 «Arsenal» 1932-yildan beri ilk bor APLda 6 ochkolik farq bilan peshqadamlik qilmoqda",
-    "🔍 «Manchester Yunayted» inqirozi, Donnarummaning xatolari va «Lids» orzulari: APL 16-turining besh asosiy mavzusi",
-    "🤔 Devid Moyes va «Everton»ning cheksiz azoblari: o'zgarishlar vaqti keldimi?",
-    "👀 «Arsenal» va «Manchester Siti» Jivayro Ridga da'vogarlik qilmoqda",
-    "🗣 Ian Rayt «Manchester Yunayted»ni quyi ligaga tushib ketishdan qutqarishi mumkin bo'lgan hujumchini aytdi",
     "🗣 Kantona o'ng qanot vakillarining hokimiyatga kelishi haqida: «Odamlarning umidsizligidan foydalanadigan partiyalar bor — Gitler ham 1933-yilda shunday hokimiyatga kelgan. O'tmishdagi saboq — yagona ustunligimiz»",
     "🗣 Nevill «Arsenal» bilan 2:3 haqida: «Uchrashuvning so'nggi 25 daqiqasi — uzoq vaqt ichida «MYu» ijrosida ko'rgan eng yaxshi o'yinim bo'ldi. Jamoa 5-2-3 sxemasida o'ziga ishondi»",
     "🗣 Chicharito: «Ronaldu 30 yoshgacha Portugaliya uchun 52 ta gol urgan, undan keyin esa — 83 ta. Agar yoshingiz 30 dan oshgan bo'lsa va nimadadir yaxshiroq bo'lish kech emasmi deb o'ylasangiz, bilingki, u 30 dan keyin ko'proq gol urdi»",
@@ -897,17 +891,58 @@
     "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
     "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
     "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
-    "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»"
+    "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
+    "⚡️ Risharlison «Manchester Yunayted»ga taklif qilindi: «Tottenxem» hujumchini qishda qo'yib yuborishga tayyor — Romano",
+    "🗣 Karlush Keyrush: «2004-yilda Ronalduning o'ziga agar xohlasa, dunyoda tengsiz, futbolning Maykl Jordani bo'lishi mumkinligini aytganman. Ertalab soat 7 da u eshigimni qoqdi: «Men tayyorman»",
+    "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
+    "🏆 Ronaldu 30 yoshgacha 17 ta, 30 yoshdan keyin esa 18 ta sovrin yutdi",
+    "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
+    "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi"
   ],
-  "queue": [],
-  "gemini_next": 1798056058.935313,
+  "queue": [
+    {
+      "title": "🗣 Karlush Keyrush: «2004-yilda Ronalduning o'ziga agar xohlasa, dunyoda tengsiz, futbolning Maykl Jordani bo'lishi mumkinligini aytganman. Ertalab soat 7 da u eshigimni qoqdi: «Men tayyorman»",
+      "short": "Keyrush Ronalduni qanday ruhlantirganini esladi",
+      "body": "«MYu» bosh murabbiyining sobiq yordamchisi Karlush Keyrush Krishtianu Ronaldu bilan ishlagan davrini xotirladi.\n\n«2004-yilda «Yunayted»ga qaytgach, Ronalduni xonamga chaqirdim va agar xohlasa, dunyoning eng yaxshi o'yinchisi, futbolning Maykl Jordani bo'la olishini aytdim. «Ertaga boshlaymiz, faqat vaqtimni behuda sarflama», dedim».\n\nErtasi kuni soat ertalab yetti bo'lmasdan Krishtianu xonam eshigini taqillatdi: «Men ishlashga tayyorman». O'sha mavsumda u liganing eng yaxshi yosh futbolchisiga aylandi», — dedi murabbiy.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/909/9/share/7ce8cc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489099-karlush-kejrush-skazal-ronaldu-v-2004-m-chto-on-mozhet-stat-luchshim-v.html"
+    },
+    {
+      "title": "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
+      "short": "Arsenal muxlisasi stadionda taklif bildirdi",
+      "body": "«Arsenal» muxlisasi bo'lgan qiz «Emireyts» stadionida o'z yigitiga turmush qurish taklifini bildirdi.\n\nNatijada oradan 5 yil o'tib, yigit nihoyat frendzonadan chiqishga muvaffaq bo'ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/927/9/share/1e7b7b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489279-fanatka-arsenala-sdelala-predlozhenie-parnyu-na-emirejts-spustya-5-let.html"
+    },
+    {
+      "title": "🏆 Ronaldu 30 yoshgacha 17 ta, 30 yoshdan keyin esa 18 ta sovrin yutdi",
+      "short": "Ronaldu 30 yoshdan keyin ko'proq sovrin yutgan",
+      "body": "Krishtianu Ronaldu 30 yoshga to'lganidan so'ng, faoliyatining avvalgi davriga qaraganda ko'proq sovrin yutishga erishdi.\n\nForvard «Al-Nasr» safida Saudiya Arabistoni Superkubogida g'olib chiqdi. Bu uning faoliyatidagi 35-sovrin bo'ldi.\n\nRonaldu 30 yoshini 2015-yil fevralida nishonlagan. O'sha kunga qadar uning hisobida 17 ta sovrin bor edi, keyin esa u yana 18 ta titulga ega chiqdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/944/2/share/90750c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489442-ronaldu-vyigral-bolshe-trofeev-posle-30-letiya-chem-do.html"
+    },
+    {
+      "title": "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
+      "short": "Mareska o'yinchilardan telefonni chetga surishni so'radi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Rojdestvo tushligida o'yinchilardan smartfonlardan foydalanmaslikni so'radi. Tadbir klub mashg'ulotlar bazasida futbolchilar va ularning oilalari ishtirokida o'tdi.\n\n«Yangi jamoa qurganda faqat taktika emas, to'g'ri muhit yaratish ham muhim. O'yinchilarning aksariyati bir-birini yaqindan tanimaydi. Ularga jamoadoshlarining oilalari bilan tanishish, ikki soatga telefonlarni chetga surib, muloqot qilish foydali bo'ladi», — dedi Mareska.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/945/2/share/e45b26_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489452-mareska-prosil-igrokov-man-siti-ne-polzovatsya-telefonami-na-rozhdestv.html"
+    },
+    {
+      "title": "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi",
+      "short": "Joui Barton ozodlikka chiqarilmadi",
+      "body": "«Manchester Siti»ning sobiq futbolchisi Joui Barton yana rad javobini olganidan so'ng Rojdestvoni ham hibsda o'tkazadigan bo'ldi.\n\nBarton Mersisayddagi Huyton and Prescot golf-klubi yonidagi mushtlashuvda tan jarohati yetkazishda gumonlanib, mart oyida qo'lga olingan edi. Uning garov evaziga ozodlikka chiqish arizasi avval ikki bor rad etilgandi.\n\nBBC xabariga ko'ra, Liverpul qirollik sudi Bartonning iltimosnomasini yana rad etdi. Uning ishi bo'yicha sud eshituvi 2027-yil 8-martga belgilangan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/976/2/share/4d3776_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117489762-bartonu-v-tretij-raz-otkazali-v-osvobozhdenii-pod-zalog-eks-futbolist-.html"
+    }
+  ],
+  "gemini_next": 1798060852.5251057,
   "recent_originals": [
-    "«Эвертон» и «Брайтон» вступили в борьбу за нападающего, которого сравнивают с Эрлингом Холандом",
-    "«Манчестер Юнайтед» отказался от идеи приобретения Рауля Асенсио после очередной травмы защитника",
-    "Трента Александер-Арнольда вновь связывают с возвращением в «Ливерпуль»",
-    "От трансфера за 15 млн фунтов до 7-го дивизиона: бывший талант «Ливерпуля» Джордон Айб нашёл новый клуб",
-    "От дисциплинарных проблем до сравнений с Габриэлем Батистутой: история Харалампоса Костуласа",
-    "Кунья о Почеттино: «Он очень близок к игрокам, старается сократить дистанцию. Привнес хладнокровие и спокойствие, у него огромное желание изменить ситуацию»",
     "Экс-хавбек «МЮ» Клеверли возглавил «Русенборг». Контракт – на три года",
     "Ираола о Нгумоа: «Ливерпуль» хочет сохранить его. Рио отлично себя проявляет»",
     "Аморим о работе в «МЮ»: «Мое эго стало гораздо меньше. Теперь я просто хочу получать удовольствие от работы»",
@@ -1051,135 +1086,15 @@
     "Фанаты «МЮ» готовят протест перед матчем с «Ноттингемом». Участники по всему миру будут показывать зелено-золотые плакаты",
     "«МЮ» должен был исполнять пенальти  в матче с «Пэлас» за фол Канво на Доргу, решила комиссия KMI",
     "Канчельскис о пиве на стадионах: «Делают его главным виновником – сами-то пьют, наверное. Если болельщики буянить после употребления начнут, стоит сажать их на месяц, два, три, может»",
-    "Вылетавший с «МЮ» Макилрой: «В сезоне-1973/74 я тоже думал, что этого не случится. Сейчас вновь думаю: «С «Юнайтед» этого не произойдет». Но если так считают игроки, им пора взяться за ум»"
+    "Вылетавший с «МЮ» Макилрой: «В сезоне-1973/74 я тоже думал, что этого не случится. Сейчас вновь думаю: «С «Юнайтед» этого не произойдет». Но если так считают игроки, им пора взяться за ум»",
+    "Ришарлисон предложен «Манчестер Юнайтед»: «Тоттенхэм» готов отпустить нападающего зимой — Романо",
+    "Карлуш Кейруш: «Сказал Роналду в 2004-м, что он может стать лучшим в мире, футбольным Майклом Джорданом, если хочет – начинаем завтра. В 7 утра он постучал в дверь: «Я готов»",
+    "Фанатка «Арсенала» сделала предложение парню на «Эмирейтс» – спустя 5 лет он вышел из френдзоны 💍❤️",
+    "Роналду выиграл 17 трофеев до 30-летия и 18 – после",
+    "Мареска просил игроков «Ман Сити» не пользоваться телефонами на рождественском обеде: «Это создает атмосферу семьи. Когда вы строите новую команду, важна не только тактика»",
+    "Бартону в третий раз отказали в освобождении под залог. Экс-футболист предстанет перед судом 8 марта по делу о драке возле гольф-клуба"
   ],
   "daily": {
-    "2026-12-22": [
-      {
-        "short": "Gross APLda Giggzning natijasini takrorladi",
-        "link": "https://t.me/premliga_uz/1199"
-      },
-      {
-        "short": "Le Bri «Sanderlend»dagi jarohatlar haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1200"
-      },
-      {
-        "short": "«Lids»ning mustahkam himoyasi siri",
-        "link": "https://t.me/premliga_uz/1201"
-      },
-      {
-        "short": "Barns Xoland va van Nistelroyning natijasiga yetdi",
-        "link": "https://t.me/premliga_uz/1202"
-      },
-      {
-        "short": "Giggz nomi aytilgach, muxlislar inglizlarni eslashdi",
-        "link": "https://t.me/premliga_uz/1203"
-      },
-      {
-        "short": "Kerkez tanqidchilarni bloklashi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1204"
-      },
-      {
-        "short": "Evra «MYu»ni «Teletuziklar jamoasi» deb atadi",
-        "link": "https://t.me/premliga_uz/1205"
-      },
-      {
-        "short": "Kiyim almashtirish xonasidagi afsonaviy hikoyalar",
-        "link": "https://t.me/premliga_uz/1206"
-      },
-      {
-        "short": "«Aston Villa» «Chelsi»ni mag'lub etdi",
-        "link": "https://t.me/premliga_uz/1207"
-      },
-      {
-        "short": "Nevill «Chelsi»ni tanqid qildi",
-        "link": "https://t.me/premliga_uz/1208"
-      },
-      {
-        "short": "«Chelsi» Alonsoni iste'foga chiqarmoqchi",
-        "link": "https://t.me/premliga_uz/1209"
-      },
-      {
-        "short": "«Man Siti» apellyatsiyasi ko‘rib chiqildi",
-        "link": "https://t.me/premliga_uz/1210"
-      },
-      {
-        "short": "«Villa» muxlislari Martinesni haqoratladi",
-        "link": "https://t.me/premliga_uz/1211"
-      },
-      {
-        "short": "«Inter» Moskeraga qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/1213"
-      },
-      {
-        "short": "Uotkins «MYu» qiziqishiga javob berdi",
-        "link": "https://t.me/premliga_uz/1214"
-      },
-      {
-        "short": "«Liverpul» Gomes Mattarni kuzatmoqda",
-        "link": "https://t.me/premliga_uz/1215"
-      },
-      {
-        "short": "«Koventri» va «Union» Liyenga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1216"
-      },
-      {
-        "short": "«Chelsi» 1978/79 yildan beri antirekord",
-        "link": "https://t.me/premliga_uz/1217"
-      },
-      {
-        "short": "«Chelsi» APLda 10-o'ringa tushib ketdi",
-        "link": "https://t.me/premliga_uz/1218"
-      },
-      {
-        "short": "«Chelsi»ning ikki goli bekor qilindi",
-        "link": "https://t.me/premliga_uz/1219"
-      },
-      {
-        "short": "Manzambi APLning eng yaxshi assistenti",
-        "link": "https://t.me/premliga_uz/1220"
-      },
-      {
-        "short": "Alonso «Chelsi» o‘yini haqida",
-        "link": "https://t.me/premliga_uz/1221"
-      },
-      {
-        "short": "Xoland APLning eng yaxshi futbolchisi",
-        "link": "https://t.me/premliga_uz/1222"
-      },
-      {
-        "short": "«MYu» va «Real» Kobelga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1223"
-      },
-      {
-        "short": "Alonso Palmerning yo'qligini tushuntirdi",
-        "link": "https://t.me/premliga_uz/1224"
-      },
-      {
-        "short": "Evra Brunu va Ronaldu haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1225"
-      },
-      {
-        "short": "Morgan «Chelsi» mag'lubiyati ustidan kuldi",
-        "link": "https://t.me/premliga_uz/1226"
-      },
-      {
-        "short": "UEFA 4-yevrokubokni tashkil etishi mumkin",
-        "link": "https://t.me/premliga_uz/1227"
-      },
-      {
-        "short": "Ellardays MYuni APLda olib qolishini aytdi",
-        "link": "https://t.me/premliga_uz/1228"
-      },
-      {
-        "short": "PSJ Xvichaning ukasiga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1229"
-      },
-      {
-        "short": "Karrager «Chelsi» muammosi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1230"
-      }
-    ],
     "2026-12-23": [
       {
         "short": "«Man Siti» O’Rayli bilan shartnomani uzaytiradi",
@@ -1313,8 +1228,13 @@
         "short": "Makilroy «MYu» futbolchilarini ogohlantirdi",
         "link": "https://t.me/premliga_uz/1266"
       }
+    ],
+    "2026-12-24": [
+      {
+        "short": "Risharlison MYuga taklif qilindi",
+        "link": "https://t.me/premliga_uz/1270"
+      }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-23 19:00 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
