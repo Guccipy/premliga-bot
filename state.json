@@ -899,16 +899,7 @@
     "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
     "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
-      "short": "Makilroy «MYu» futbolchilarini ogohlantirdi",
-      "body": "«Manchester Yunayted» safida 1973/74-yilgi mavsumda ikkinchi divizionga tushib ketgan sobiq hujumchi Semyuel Makilroy klubning hozirgi tarkibini tarix takrorlanishi mumkinligidan ogohlantirdi.\n\nUning ta'kidlashicha, klub qanchalik nomdor bo'lmasin, zamonaviy futbolda natija ko'rsatmasangiz, baribir quyi ligaga tushib ketasiz. Makilroy o'tgan mavsum «Tottenxem» ham ligada qolish uchun qiynalganini eslatib o'tdi.\n\nSobiq forvard agar o'yinchilar «MYu» bilan bunday voqea ro'y bermasligiga ishonib yurgan bo'lishsa, zudlik bilan aqlini yig'ib olishlari va buning oldini olish uchun hamma narsani qilishlari shartligini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/902/7/share/98c5de_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489027-vyletavshij-s-myu-makilroj-v-sezone-1973-74-ya-tozhe-dumal-chto-etogo-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798051957.086018,
   "recent_originals": [
     "«Эвертон» и «Брайтон» вступили в борьбу за нападающего, которого сравнивают с Эрлингом Холандом",
@@ -1317,6 +1308,10 @@
       {
         "short": "Kanchelskis stadionlarda pivo sotish taqiqi haqida",
         "link": "https://t.me/premliga_uz/1265"
+      },
+      {
+        "short": "Makilroy «MYu» futbolchilarini ogohlantirdi",
+        "link": "https://t.me/premliga_uz/1266"
       }
     ]
   },
