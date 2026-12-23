@@ -900,7 +900,7 @@
     "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan"
   ],
   "queue": [],
-  "gemini_next": 1798023362.4792254,
+  "gemini_next": 1798024517.6413577,
   "recent_originals": [
     "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
     "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля",
@@ -1243,5 +1243,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-22"
+  "digest_sent": "2026-12-22",
+  "last_error": "2026-12-23 11:05 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
