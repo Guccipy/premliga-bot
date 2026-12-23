@@ -1,8 +1,6 @@
 {
   "seen": {
     "britball": [
-      15565,
-      15566,
       15568,
       15567,
       15569,
@@ -300,10 +298,11 @@
       15807,
       15871,
       15873,
-      15506
+      15506,
+      15234,
+      15235
     ],
     "sportsru": [
-      1117467307,
       1117467356,
       1117467419,
       1117467497,
@@ -602,7 +601,8 @@
       1117486488,
       1117486508,
       1117487045,
-      1117487392
+      1117487392,
+      1117487805
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «MYu» barcha musobaqalardagi so‘nggi 9 ta o‘yinning faqat 1 tasida g‘alaba qozondi",
-    "📊 «Arsenal» 16-turdan so‘ng APLda peshqadamlik qilmoqda, «MYu» esa so‘nggi o‘rinda",
-    "📉 Pochettino — «MYu»da chempionatdagi dastlabki 6 o‘yinning 5 tasida mag‘lub bo‘lgan ilk murabbiy",
     "📉 «MYu» 1936-yildan beri ilk bor APLda Rojdestvoni so‘nggi o‘rinda kutib oladi",
     "🗣 Brunu «MYu»ning quyi ligaga tushib ketishi haqidagi savolga: «Biz bilan bunday bo‘lmaydi. Ishonchim komil, boshqa 20-o‘rinda bo‘lmaymiz. Men jamoaga ishonaman»",
     "🗣 Pochettino «Arsenal» bilan 2:3 haqida: «MYu» 2-bo‘limda amaldagi chempion ustidan ustunlik qildi. O‘yin bo‘yicha biroz yaxshiroq edik, ammo yo‘l qo‘ymaslik kerak bo‘lgan xatolar qurboni bo‘ldik»",
@@ -897,14 +894,31 @@
     "🎄 «Bu mening Rojdestvom»: Unai Emeri «Chelsi» ustidan qozonilgan g‘alabani baholadi",
     "⚔️ «Barselona» «Arsenal»ga qarshi: Chempionlar ligasi pley-offida kim kuchliroq bo‘ladi?",
     "❌ «Aston Villa» Garnachoni «Chelsi»dan sotib olishni istamayapti. Vinger APL mavsumida bor-yo‘g‘i 34 daqiqa o‘ynadi",
-    "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan"
+    "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan",
+    "🎙 Andoni Iraola «Portu»ga mag‘lub bo‘lingan o‘yindagi bahsli almashtirishlarni tushuntirdi",
+    "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
+    "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»"
   ],
-  "queue": [],
-  "gemini_next": 1798025399.167427,
+  "queue": [
+    {
+      "title": "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
+      "short": "«Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
+      "body": "«Liverpul» o‘z tarixida ilk bor yirik yevrokubok turnirida 80-daqiqagacha hisobda oldinda borib, yakunda mag‘lubiyatga uchradi.\n\n«Portu» esa Angliyada o‘zining tarixiy g‘alabasini qo‘lga kiritdi.",
+      "image": "https://britball.net/_nw/152/78348470.webp",
+      "source": "Britball.net",
+      "url": "https://britball.net/news/liverpul_ustanovil_istoricheskij_antirekord_v_evrokubkakh/2026-12-10-15235"
+    },
+    {
+      "title": "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»",
+      "short": "Sobiq hakam Skott Maguayr penaltisi haqida gapirdi",
+      "body": "APL sobiq hakami Grem Skott «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yinida (2:3) Djarred Djillet tomonidan Garri Maguayrga ishlangani uchun belgilangan penaltini baholadi. Uning aytishicha, klublar faqat uzoq va ta'siri yuqori ushlab turishlar uchungina penalti belgilanishini kutishadi.\n\nSkott Gabriel va Maguayr o‘rtasidagi vaziyat bu mezonlarga mos kelmasligini, Garri esa hakamlarni aldashga urinib yiqilganini aytdi.\n\n«Ushbu vaziyatni jonli ko‘rgan hech bir hakam penalti belgilamasdi, VAR aralashishi shart edi», — dedi Skott.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/748/780/5/share/737b65_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117487805-eks-arbitr-apl-skott-kluby-soobshhili-pro-ref-chto-ozhidayut-penalti-t.html"
+    }
+  ],
+  "gemini_next": 1798030104.898113,
   "recent_originals": [
-    "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
-    "«Энцо и Йошко нашли меня»: Эрлинг Холанд рассказал о взаимодействии с партнёрами после дубля",
-    "«У нас лучшие судьи в галактике»: Альваро Арбелоа высмеял судейство в АПЛ",
     "Владелец «Халл Сити» Аджун Илыджалы может побороться за пост президента «Фенербахче»",
     "Матеус Кунья признал, что «Манчестер Юнайтед» потерял связь с реальностью",
     "Роберто Де Дзерби допустил трансфер Коди Гакпо, а на следующий день нападающий оформил дубль против «Тоттенхэма»",
@@ -1051,7 +1065,10 @@
     "«Это моё Рождество»: Унаи Эмери оценил победу над «Челси»",
     "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
     "«Астон Вилла» не хочет выкупать Гарначо у «Челси». Вингер провел 34 минуты в сезоне АПЛ",
-    "Дом Палмера ограбили во время матча с «Астон Виллой». Девушка полузащитника «Челси» находилась внутри и заметила кражу позднее (The Sun)"
+    "Дом Палмера ограбили во время матча с «Астон Виллой». Девушка полузащитника «Челси» находилась внутри и заметила кражу позднее (The Sun)",
+    "Андони Ираола объяснил спорные замены в проигранном матче с «Порту»",
+    "«Ливерпуль» установил исторический антирекорд в еврокубках",
+    "Экс-арбитр АПЛ Скотт: «Клубы ожидают пенальти только за продолжительные удерживания. Борьба Магуайра и Габриэла не соответствует этому, Харри падал, явно пытаясь обмануть судей»"
   ],
   "daily": {
     "2026-12-22": [
@@ -1240,9 +1257,12 @@
       {
         "short": "Palmerning uyi o'yin vaqtida tunab ketildi",
         "link": "https://t.me/premliga_uz/1248"
+      },
+      {
+        "short": "Iraola «Portu» bilan o‘yindagi almashtirishlarni…",
+        "link": "https://t.me/premliga_uz/1249"
       }
     ]
   },
-  "digest_sent": "2026-12-22",
-  "last_error": "2026-12-23 11:19 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-22"
 }
