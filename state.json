@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
-      "short": "«MYu» muxlislari yangi norozilik namoyishini tayyorlamoqda",
-      "body": "«Manchester Yunayted» muxlislari APL 17-turi doirasida «Nottingem Forest»ga qarshi o'yin oldidan yangi norozilik aksiyasini o'tkazmoqchi. PBLUnited muxlislar koalitsiyasi «Butunjahon yashil-oltin kuni» aksiyasini e'lon qildi.\n\nUshbu ranglar klubning 1902-yilgacha bo'lgan asosiy ranglari bo'lib, bugungi kunda egalarga qarshi norozilik ramzi hisoblanadi. Namoyishni beshta fan-guruh qo'llab-quvvatladi.\n\nMuxlislar rahbariyatdan yangi stadion qurish rejalaridan voz kechishni, muxlislar fikrini tinglashni va «Old Trafford»ni saqlab qolish hamda yaxshilash choralarini ko'rishni talab qilmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/873/8/share/5396e7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117488738-fanaty-myu-gotovyat-protest-pered-matchem-s-nottingemom-uchastniki-po-.html"
-    },
-    {
       "title": "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
       "short": "KMI «MYu» penalti tepishi kerak bo'lganini ma'lum qildi",
       "body": "APLning asosiy bahsli vaziyatlar bo'yicha komissiyasi (KMI) «Kristal Pelas»ga qarshi o'yinda (1:2) «Manchester Yunayted» foydasiga penalti belgilanishi kerak edi degan xulosaga keldi. 76-daqiqada Jeyde Kanvo o'z jarima maydonchasida Patrik Dorguni yiqitgan, biroq hakam Saymon Xuper hushtak chalmagan edi.\n\nKomissiyaning besh a'zosidan uchtasi hakam xato qilgan deb ovoz berdi. Ularning fikricha, Kanvo to'pga qaramasdan Dorguning yo'lini qo'li bilan to'sgan.\n\nShu bilan birga, komissiya VAR tizimining aralashmaganini qo'llab-quvvatladi (4:1), chunki vaziyat yetarlicha yaqqol va ochiq-oydin xato deb topilmadi.",
@@ -1329,6 +1321,10 @@
       {
         "short": "«Napoli» Zirkzeni ko'zlamoqda",
         "link": "https://t.me/premliga_uz/1262"
+      },
+      {
+        "short": "«MYu» muxlislari yangi norozilik namoyishini…",
+        "link": "https://t.me/premliga_uz/1263"
       }
     ]
   },
