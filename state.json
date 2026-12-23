@@ -899,16 +899,7 @@
     "❌ «Aston Villa» Garnachoni «Chelsi»dan sotib olishni istamayapti. Vinger APL mavsumida bor-yo‘g‘i 34 daqiqa o‘ynadi",
     "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan"
   ],
-  "queue": [
-    {
-      "title": "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan",
-      "short": "Palmerning uyi o'yin vaqtida tunab ketildi",
-      "body": "APL doirasida «Aston Villa»ga qarshi kechgan bahs (0:2) vaqtida «Chelsi» yarimhimoyachisi Koul Palmerning uyi o‘g‘irlab ketildi.\n\nO‘g‘irlik sodir bo‘lgan daqiqalarda futbolchining sevgilisi Oliviya Xolder uy ichida bo‘lgan. U jarohat olmagan va qimmatbaho buyumlar yo‘qolganini ochiq eshikni ko‘rganidan so‘ng, ancha kechroq payqagan.\n\nUshbu noxush hodisadan so‘ng, Palmer o‘zining 4,5 million funt sterlingga baholangan uyida xavfsizlik choralarini kuchaytirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/739/2/share/41971a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117487392-dom-palmera-ograbili-vo-vremya-matcha-s-aston-villoj-devushka-poluzash.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798023362.4792254,
   "recent_originals": [
     "«Каждый день нужно заслуживать право быть здесь»: Артета высказался о семи годах в «Арсенале»",
@@ -1245,6 +1236,10 @@
       {
         "short": "Aston Villa Garnachoni sotib olmoqchi emas",
         "link": "https://t.me/premliga_uz/1247"
+      },
+      {
+        "short": "Palmerning uyi o'yin vaqtida tunab ketildi",
+        "link": "https://t.me/premliga_uz/1248"
       }
     ]
   },
