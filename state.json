@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "😡 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishidan g'azabda»",
-      "short": "«MYu» Gabrielning ketishidan g'azabda",
-      "body": "«Manchester Yunayted» Jey Jey Gabrielning klubdan ketishidan juda norozi.\n\nJurnalist Fabritsio Romano yosh futbolchining tez orada «Real»ga o'tishiga shubha qilmayapti.",
-      "image": "https://britball.net/_nw/149/33218645.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/fabricio_romano_manchester_junajted_v_jarosti_iz_za_ukhoda_dzhej_dzhej_gabriehlja/2026-12-05-14902"
-    },
-    {
       "title": "📝 «Liverpul» Aleksis Mak Allisterga yangi shartnoma taklif qildi",
       "short": "«Liverpul» Mak Allisterga shartnoma taklif qildi",
       "body": "Fabritsio Romanoning xabar berishicha, «Liverpul» yarimhimoyachi Aleksis Mak Allisterga yangi shartnoma taklif qildi.\n\nShuningdek, klubning yana bir vakili Trey Nyoni allaqachon «qizillar» bilan kelishuvini 2032-yilgacha uzaytirib bo'lgan.",
@@ -1341,6 +1333,10 @@
       {
         "short": "«Arsenal» Krupiga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1259"
+      },
+      {
+        "short": "«MYu» Gabrielning ketishidan g'azabda",
+        "link": "https://t.me/premliga_uz/1260"
       }
     ]
   },
