@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Karlush Keyrush: «2004-yilda Ronalduning o'ziga agar xohlasa, dunyoda tengsiz, futbolning Maykl Jordani bo'lishi mumkinligini aytganman. Ertalab soat 7 da u eshigimni qoqdi: «Men tayyorman»",
-      "short": "Keyrush Ronalduni qanday ruhlantirganini esladi",
-      "body": "«MYu» bosh murabbiyining sobiq yordamchisi Karlush Keyrush Krishtianu Ronaldu bilan ishlagan davrini xotirladi.\n\n«2004-yilda «Yunayted»ga qaytgach, Ronalduni xonamga chaqirdim va agar xohlasa, dunyoning eng yaxshi o'yinchisi, futbolning Maykl Jordani bo'la olishini aytdim. «Ertaga boshlaymiz, faqat vaqtimni behuda sarflama», dedim».\n\nErtasi kuni soat ertalab yetti bo'lmasdan Krishtianu xonam eshigini taqillatdi: «Men ishlashga tayyorman». O'sha mavsumda u liganing eng yaxshi yosh futbolchisiga aylandi», — dedi murabbiy.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/909/9/share/7ce8cc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489099-karlush-kejrush-skazal-ronaldu-v-2004-m-chto-on-mozhet-stat-luchshim-v.html"
-    },
-    {
       "title": "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
       "short": "Arsenal muxlisasi stadionda taklif bildirdi",
       "body": "«Arsenal» muxlisasi bo'lgan qiz «Emireyts» stadionida o'z yigitiga turmush qurish taklifini bildirdi.\n\nNatijada oradan 5 yil o'tib, yigit nihoyat frendzonadan chiqishga muvaffaq bo'ldi.",
@@ -1233,6 +1225,10 @@
       {
         "short": "Risharlison MYuga taklif qilindi",
         "link": "https://t.me/premliga_uz/1270"
+      },
+      {
+        "short": "Keyrush Ronalduni qanday ruhlantirganini esladi",
+        "link": "https://t.me/premliga_uz/1271"
       }
     ]
   },
