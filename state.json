@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15561,
       15563,
       15564,
       15565,
@@ -300,7 +299,8 @@
       15874,
       15854,
       15872,
-      15807
+      15807,
+      15871
     ],
     "sportsru": [
       1117467175,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Grin «MYu»ning «Arsenal» bilan o‘yindagi penaltisi haqida: «Agar shunday vaziyatga penalti berilsa, har bir o‘yinda 20 tadan bo‘ladi. Maguayrni qo‘llari bilan quchoqlashgandi, u esa yiqilishga qaror qildi»",
     "⚽️ «MYu» «Arsenal»ning xatosidan so‘ng gol urdi. Reshford Konsaning noaniq pasidan keyin to‘pni egallab oldi va Brunuga assist berdi",
     "🗣 Ruben Amorim «Manchester Yunayted»dagi faoliyati uni qanday o‘zgartirgani haqida gapirdi",
     "🎯 «Arsenal» Antonio Nusani yanvardagi asosiy transfer maqsadi qilib belgiladi",
@@ -897,12 +896,12 @@
     "🧤 «Chelsi» «Arsenal»ga rad javobini berganidan so‘ng Freddi Bernalni ijaraga yubordi",
     "🗣 Evra «MYu»dagi Pochettino haqida: «Hatto Xudo yoki Iso ham hech narsani o‘zgartira olmaydi. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi»",
     "📊 Ronaldu The Guardian talqini bo‘yicha yilning eng yaxshi futbolchilari reytingida 60-o‘rinda. Virts — 66, Saloh — 64, Barkolya — 51, Gordon — 48, Malen — 45, Diomande — 44",
-    "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»"
+    "🗣 Bernardu Vinisius haqida: ««Man Siti»da u bilan ancha qiynalganman. So‘nggi yillarda Vinini ko‘p hisobdan chiqarishdi, ammo u doim qaytib kelardi»",
+    "🗣 Jon Makginn «Aston Villa» g‘alabasidan so‘ng Joau Gomesning chetlatilishini tanqid qildi"
   ],
   "queue": [],
-  "gemini_next": 1797984437.9830403,
+  "gemini_next": 1797990388.4511263,
   "recent_originals": [
-    "Ираола про 2:1 с «Тоттенхэмом»: «Ливерпуль» создавал моменты и заслужил победу. Это был матч высокого уровня»",
     "Де Дзерби об 1:2 с «Ливерпулем»: «Несправедливо. Мы создали много моментов. Удоджи явно сбили в штрафной, в той ситуации был явный пенальти. Качество игры придает уверенности»",
     "Мэддисон о судействе в матче с «Ливерпулем»: «Тяжело принять пропущенный гол, когда за две минуты до этого мы должны были бить пенальти. В игре «Тоттенхэма» было много хорошего»",
     "«До пропущенного мяча всё было идеально»: Мареска оценил победу «Манчестер Сити»",
@@ -1051,7 +1050,8 @@
     "«Челси» отправил Фредди Бернала в аренду после отказа «Арсеналу»",
     "Эвра о Почеттино в «МЮ»: «Даже Бог или Иисус ничего не изменят. Пора перестать обвинять и увольнять тренеров»",
     "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
-    "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»"
+    "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»",
+    "Джон Макгинн раскритиковал удаление Жоау Гомеша после победы «Астон Виллы»"
   ],
   "daily": {
     "2026-12-22": [
@@ -1220,6 +1220,10 @@
       {
         "short": "Bernardu Vinisius haqida fikr bildirdi",
         "link": "https://t.me/premliga_uz/1243"
+      },
+      {
+        "short": "Makginn Gomesning chetlatilishini tanqid qildi",
+        "link": "https://t.me/premliga_uz/1244"
       }
     ]
   },
