@@ -899,16 +899,7 @@
     "🗣 Lammens «Nottingem» bilan o‘yin oldidan: «Bir nechta g‘alabadan so‘ng vaziyat keskin o‘zgarishi mumkin. «MYu» bu o‘yinga hayotimizdagi eng muhimi kabi munosabatda bo‘lishi kerak»",
     "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»",
-      "short": "Maresca Donnarummani himoya qildi",
-      "body": "«Man Siti» bosh murabbiyi Entso Maresca «Xall»ga qarshi kechgan uchrashuvda (2:1) yo‘l qo‘yilgan xatoga qaramay, Djanluidji Donnarummaning o‘yinidan qoniqayotganini bildirdi. O‘yinning 86-daqiqasida darvozabon to‘pni oshirishda ushlanib qolib, raqibga berib qo‘ydi va gol o‘tkazib yubordi.\n\nMarescaning ta'kidlashicha, bu Donnarummaning joriy mavsumdagi birinchi shunday xatosidir. Murabbiy darvozabonlardan imkonsiz narsani talab qilmasliklarini va xatolar futbolning bir qismi ekanini aytdi.\n\nShuningdek, u jamoada Xeronimo Rulji kabi munosib raqobat borligini va «Siti» Donnarummaning kelajakda yanada yaxshiroq o‘ynashiga ishonishini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/840/3/share/625ca0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117488403-mareska-ob-oshibke-donnarummy-protiv-xalla-lyudi-mogut-schitat-chto-on.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798047134.9098074,
   "recent_originals": [
     "АПЛ обратилась к Puma из-за неоднократных случаев сдувания мячей во время матчей. Компания выясняет причины",
@@ -1285,6 +1276,10 @@
       {
         "short": "Lammens «Nottingem» bilan o‘yin haqida",
         "link": "https://t.me/premliga_uz/1257"
+      },
+      {
+        "short": "Maresca Donnarummani himoya qildi",
+        "link": "https://t.me/premliga_uz/1258"
       }
     ]
   },
