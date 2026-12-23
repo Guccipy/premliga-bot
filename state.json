@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Napoli» yanvarda Joshua Zirkzeni sotib olish variantini ko'rib chiqmoqda — Romano",
-      "short": "«Napoli» Zirkzeni ko'zlamoqda",
-      "body": "Insayder Fabritsio Romano tarqatgan ma'lumotga ko'ra, Italiyaning «Napoli» klubi yanvar oyida Joshua Zirkzeni o'z safiga qo'shib olishdan manfaatdor.\n\nNeapol klubi ayni damda «Manchester Yunayted» hujumchisining atrofidagi vaziyatni diqqat bilan kuzatmoqda.",
-      "image": "https://britball.net/_nw/150/02374236.webp",
-      "source": "Britball.net",
-      "url": "https://britball.net/news/napoli_rassmatrivaet_vozmozhnost_podpisanija_dzhoshua_zirkze_v_janvare_romano/2026-12-07-15024"
-    },
-    {
       "title": "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
       "short": "«MYu» muxlislari yangi norozilik namoyishini tayyorlamoqda",
       "body": "«Manchester Yunayted» muxlislari APL 17-turi doirasida «Nottingem Forest»ga qarshi o'yin oldidan yangi norozilik aksiyasini o'tkazmoqchi. PBLUnited muxlislar koalitsiyasi «Butunjahon yashil-oltin kuni» aksiyasini e'lon qildi.\n\nUshbu ranglar klubning 1902-yilgacha bo'lgan asosiy ranglari bo'lib, bugungi kunda egalarga qarshi norozilik ramzi hisoblanadi. Namoyishni beshta fan-guruh qo'llab-quvvatladi.\n\nMuxlislar rahbariyatdan yangi stadion qurish rejalaridan voz kechishni, muxlislar fikrini tinglashni va «Old Trafford»ni saqlab qolish hamda yaxshilash choralarini ko'rishni talab qilmoqda.",
@@ -1333,6 +1325,10 @@
       {
         "short": "«Liverpul» Mak Allisterga shartnoma taklif qildi",
         "link": "https://t.me/premliga_uz/1261"
+      },
+      {
+        "short": "«Napoli» Zirkzeni ko'zlamoqda",
+        "link": "https://t.me/premliga_uz/1262"
       }
     ]
   },
