@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
-      "short": "Arsenal muxlisasi stadionda taklif bildirdi",
-      "body": "«Arsenal» muxlisasi bo'lgan qiz «Emireyts» stadionida o'z yigitiga turmush qurish taklifini bildirdi.\n\nNatijada oradan 5 yil o'tib, yigit nihoyat frendzonadan chiqishga muvaffaq bo'ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/927/9/share/1e7b7b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489279-fanatka-arsenala-sdelala-predlozhenie-parnyu-na-emirejts-spustya-5-let.html"
-    },
-    {
       "title": "🏆 Ronaldu 30 yoshgacha 17 ta, 30 yoshdan keyin esa 18 ta sovrin yutdi",
       "short": "Ronaldu 30 yoshdan keyin ko'proq sovrin yutgan",
       "body": "Krishtianu Ronaldu 30 yoshga to'lganidan so'ng, faoliyatining avvalgi davriga qaraganda ko'proq sovrin yutishga erishdi.\n\nForvard «Al-Nasr» safida Saudiya Arabistoni Superkubogida g'olib chiqdi. Bu uning faoliyatidagi 35-sovrin bo'ldi.\n\nRonaldu 30 yoshini 2015-yil fevralida nishonlagan. O'sha kunga qadar uning hisobida 17 ta sovrin bor edi, keyin esa u yana 18 ta titulga ega chiqdi.",
@@ -1229,6 +1221,10 @@
       {
         "short": "Keyrush Ronalduni qanday ruhlantirganini esladi",
         "link": "https://t.me/premliga_uz/1271"
+      },
+      {
+        "short": "Arsenal muxlisasi stadionda taklif bildirdi",
+        "link": "https://t.me/premliga_uz/1272"
       }
     ]
   },
