@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
-      "short": "Cheferin 2026-yil yakunlari haqida gapirdi",
-      "body": "UEFA prezidenti Aleksander Cheferin Yevropa futboli uchun yil yakunlarini sarhisob qildi. Uning ta'kidlashicha, o'tib borayotgan yil yevropalik futbol oilasining kuchi va birligini yana bir bor namoyish etdi.\n\nCheferin 55 ta milliy assotsiatsiya va o'yinning barcha darajalaridagi futbolchilar, murabbiylar hamda xodimlarning mehnatini yuqori baholadi. Shuningdek, u 2027-yilda Yevropa futboli poydevorini mustahkamlash va yangi imkoniyatlar yaratish ishlari davom ettirilishini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/003/5/share/2204d3_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117490035-glava-uefa-cheferin-ob-itogax-2026-go-etot-god-vnov-pokazal-silu-i-edi.html"
-    },
-    {
       "title": "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»",
       "short": "Lammens Pochettinoning mashg'ulotlari haqida",
       "body": "«Manchester Yunayted» darvozaboni Senne Lammens Maurisio Pochettino bosh murabbiy etib tayinlanganidan so'ng mashg'ulotlar shiddati oshgani uni hayratda qoldirganini aytdi. Uning ta'kidlashicha, endi jamoa ba'zan kuniga ikki mahal shug'ullanmoqda.\n\nLammensning so'zlariga ko'ra, ilgari trenajer zalidagi ish ko'proq individual bo'lib, har kim o'zi mos ko'rgan mashqni bajarardi. Hozir esa yondashuv jamoaviy bo'lib, talablar keskin oshgan. Dastlabki haftalar qiyin kechgan bo'lsa-da, futbolchilar yangi rejimga ko'nikishmoqda.",
@@ -1237,6 +1229,10 @@
       {
         "short": "«MYu» va Italiya klublari Balogun bilan qiziqmoqda",
         "link": "https://t.me/premliga_uz/1277"
+      },
+      {
+        "short": "Cheferin 2026-yil yakunlari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1278"
       }
     ]
   },
