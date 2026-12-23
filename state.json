@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «Aston Villa» Garnachoni «Chelsi»dan sotib olishni istamayapti. Vinger APL mavsumida bor-yo‘g‘i 34 daqiqa o‘ynadi",
-      "short": "Aston Villa Garnachoni sotib olmoqchi emas",
-      "body": "«Aston Villa» 22 yoshli vinger Alexandro Garnachoni «Chelsi»dan sotib olish niyatida emas. Birmingemliklar yozda argentinalik futbolchini ma'lum o‘yinlar soniga yetgach, 42,5 million funtga majburiy sotib olish sharti bilan ijaraga olgandi.\n\nManbalarga ko‘ra, bu chegara 10 tadan kam o‘yinni tashkil etadi. Garnacho hozircha 7 uchrashuvda maydonga tushgan. Shartnomada ijarni muddatidan oldin bekor qilish bandi mavjud emas.\n\n«Aston Villa» yanvar oyidayoq futbolchi bilan xayrlashishni rejalashtirmoqda va «Chelsi» bilan kelishuvga tayyor bo‘lgan xorijiy klublarni faol ravishda qidirmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/704/5/share/c95a84_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117487045-aston-villa-ne-xochet-vykupat-garnacho-u-chelsi-vinger-provel-34-minut.html"
-    },
-    {
       "title": "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan",
       "short": "Palmerning uyi o'yin vaqtida tunab ketildi",
       "body": "APL doirasida «Aston Villa»ga qarshi kechgan bahs (0:2) vaqtida «Chelsi» yarimhimoyachisi Koul Palmerning uyi o‘g‘irlab ketildi.\n\nO‘g‘irlik sodir bo‘lgan daqiqalarda futbolchining sevgilisi Oliviya Xolder uy ichida bo‘lgan. U jarohat olmagan va qimmatbaho buyumlar yo‘qolganini ochiq eshikni ko‘rganidan so‘ng, ancha kechroq payqagan.\n\nUshbu noxush hodisadan so‘ng, Palmer o‘zining 4,5 million funt sterlingga baholangan uyida xavfsizlik choralarini kuchaytirdi.",
@@ -1249,6 +1241,10 @@
       {
         "short": "Barselona va Arsenal YeChL pley-offida",
         "link": "https://t.me/premliga_uz/1246"
+      },
+      {
+        "short": "Aston Villa Garnachoni sotib olmoqchi emas",
+        "link": "https://t.me/premliga_uz/1247"
       }
     ]
   },
