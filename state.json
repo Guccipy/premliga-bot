@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
-      "short": "Mareska o'yinchilardan telefonni chetga surishni so'radi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska Rojdestvo tushligida o'yinchilardan smartfonlardan foydalanmaslikni so'radi. Tadbir klub mashg'ulotlar bazasida futbolchilar va ularning oilalari ishtirokida o'tdi.\n\n«Yangi jamoa qurganda faqat taktika emas, to'g'ri muhit yaratish ham muhim. O'yinchilarning aksariyati bir-birini yaqindan tanimaydi. Ularga jamoadoshlarining oilalari bilan tanishish, ikki soatga telefonlarni chetga surib, muloqot qilish foydali bo'ladi», — dedi Mareska.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/945/2/share/e45b26_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117489452-mareska-prosil-igrokov-man-siti-ne-polzovatsya-telefonami-na-rozhdestv.html"
-    },
-    {
       "title": "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi",
       "short": "Joui Barton ozodlikka chiqarilmadi",
       "body": "«Manchester Siti»ning sobiq futbolchisi Joui Barton yana rad javobini olganidan so'ng Rojdestvoni ham hibsda o'tkazadigan bo'ldi.\n\nBarton Mersisayddagi Huyton and Prescot golf-klubi yonidagi mushtlashuvda tan jarohati yetkazishda gumonlanib, mart oyida qo'lga olingan edi. Uning garov evaziga ozodlikka chiqish arizasi avval ikki bor rad etilgandi.\n\nBBC xabariga ko'ra, Liverpul qirollik sudi Bartonning iltimosnomasini yana rad etdi. Uning ishi bo'yicha sud eshituvi 2027-yil 8-martga belgilangan.",
@@ -1221,6 +1213,10 @@
       {
         "short": "Ronaldu 30 yoshdan keyin ko'proq sovrin yutgan",
         "link": "https://t.me/premliga_uz/1273"
+      },
+      {
+        "short": "Mareska o'yinchilardan telefonni chetga surishni…",
+        "link": "https://t.me/premliga_uz/1274"
       }
     ]
   },
