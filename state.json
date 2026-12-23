@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
-      "short": "Kanchelskis stadionlarda pivo sotish taqiqi haqida",
-      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis stadionlarda pivo sotish taqiqini bekor qilish haqidagi qonun loyihasi rad etilganiga munosabat bildirdi.\n\nUning fikricha, Angliya va Germaniyada muxlislar pivo ichishadi, ammo muammolar kuzatilmaydi. Muammo pivoda emas, shuning uchun uni asosiy aybdor qilish noto'g'ri.\n\nKanchelskis agar kimdir ichib olib bezorilik qilsa, uni bir necha oyga qamash orqali jazolash kerakligini, qonun qabul qilingan bo'lsa, unga bo'ysunish lozimligini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/895/7/share/442e14_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117488957-kanchelskis-o-pive-na-stadionax-delayut-ego-glavnym-vinovnikom-sami-to.html"
-    },
-    {
       "title": "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
       "short": "Makilroy «MYu» futbolchilarini ogohlantirdi",
       "body": "«Manchester Yunayted» safida 1973/74-yilgi mavsumda ikkinchi divizionga tushib ketgan sobiq hujumchi Semyuel Makilroy klubning hozirgi tarkibini tarix takrorlanishi mumkinligidan ogohlantirdi.\n\nUning ta'kidlashicha, klub qanchalik nomdor bo'lmasin, zamonaviy futbolda natija ko'rsatmasangiz, baribir quyi ligaga tushib ketasiz. Makilroy o'tgan mavsum «Tottenxem» ham ligada qolish uchun qiynalganini eslatib o'tdi.\n\nSobiq forvard agar o'yinchilar «MYu» bilan bunday voqea ro'y bermasligiga ishonib yurgan bo'lishsa, zudlik bilan aqlini yig'ib olishlari va buning oldini olish uchun hamma narsani qilishlari shartligini bildirdi.",
@@ -1321,6 +1313,10 @@
       {
         "short": "KMI «MYu» penalti tepishi kerak bo'lganini ma'lum qildi",
         "link": "https://t.me/premliga_uz/1264"
+      },
+      {
+        "short": "Kanchelskis stadionlarda pivo sotish taqiqi haqida",
+        "link": "https://t.me/premliga_uz/1265"
       }
     ]
   },
