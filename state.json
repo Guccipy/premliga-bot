@@ -899,16 +899,7 @@
     "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
     "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»"
   ],
-  "queue": [
-    {
-      "title": "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»",
-      "short": "Sobiq hakam Skott Maguayr penaltisi haqida gapirdi",
-      "body": "APL sobiq hakami Grem Skott «Manchester Yunayted»ning «Arsenal»ga qarshi o‘yinida (2:3) Djarred Djillet tomonidan Garri Maguayrga ishlangani uchun belgilangan penaltini baholadi. Uning aytishicha, klublar faqat uzoq va ta'siri yuqori ushlab turishlar uchungina penalti belgilanishini kutishadi.\n\nSkott Gabriel va Maguayr o‘rtasidagi vaziyat bu mezonlarga mos kelmasligini, Garri esa hakamlarni aldashga urinib yiqilganini aytdi.\n\n«Ushbu vaziyatni jonli ko‘rgan hech bir hakam penalti belgilamasdi, VAR aralashishi shart edi», — dedi Skott.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/748/780/5/share/737b65_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117487805-eks-arbitr-apl-skott-kluby-soobshhili-pro-ref-chto-ozhidayut-penalti-t.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798030104.898113,
   "recent_originals": [
     "Владелец «Халл Сити» Аджун Илыджалы может побороться за пост президента «Фенербахче»",
@@ -1257,6 +1248,10 @@
       {
         "short": "«Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
         "link": "https://t.me/premliga_uz/1250"
+      },
+      {
+        "short": "Sobiq hakam Skott Maguayr penaltisi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1251"
       }
     ]
   },
