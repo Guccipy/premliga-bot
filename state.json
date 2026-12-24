@@ -303,7 +303,6 @@
       14542
     ],
     "sportsru": [
-      1117467869,
       1117467896,
       1117467995,
       1117468090,
@@ -602,7 +601,8 @@
       1117490035,
       1117490086,
       1117490266,
-      1117490321
+      1117490321,
+      1117491599
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Luis Enrike: «Flamengo» bilan muzokaralar bo‘ldi, ammo men «Zenit»da qoldim. Oilam qolishni istadi, men uchun bu yaxshi joy. Chet elda ko‘p yillar o‘ynashni va APLda to‘p surishni xohlayman»",
     "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
     "⚡️ 35 yoshli Paskal Gross APLda Rayan Giggzning natijasini takrorladi",
     "🏥 «Sanderlend» yana 2 futbolchisini yo'qotdi: Rejis Le Bri jarohatlar haqida gapirdi",
@@ -897,12 +896,12 @@
     "⚡️ «Here we go» yaqin: Romano Gabrielning «Real»ga transferini e'lon qildi",
     "🗣 Fabritsio Romano: Eyden Xeven yanvarda «Manchester Yunayted»ni tark etadi",
     "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
-    "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14"
+    "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14",
+    "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda"
   ],
   "queue": [],
-  "gemini_next": 1798083050.847714,
+  "gemini_next": 1798087668.2267194,
   "recent_originals": [
-    "«Бавария» рассчитывает переманить Рио Нгумоа из «Ливерпуля» в 2027 году",
     "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
     "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)",
     "Кунья об «МЮ»: «Мы невероятно завершили прошлый сезон – даже шутили, что догнали бы «Арсенал» и «Сити», будь он длиннее. Многие решили, что такой уровень – норма, но последовал удар»",
@@ -1051,7 +1050,8 @@
     "«Here we go» близко: Романо анонсировал трансфер Габриэля в «Реал»",
     "Фабрицио Романо: Эйден Хэвен покинет «Манчестер Юнайтед» в январе",
     "Артета о возвращении Сака: «Не будем торопиться – хотим минимизировать любые риски. Букайо – особенный игрок, нам очень его не хватает»",
-    "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й"
+    "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й",
+    "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей"
   ],
   "daily": {
     "2026-12-23": [
@@ -1244,9 +1244,12 @@
       {
         "short": "Santos APLda mavsumning eng yomon transferi deb topildi",
         "link": "https://t.me/premliga_uz/1283"
+      },
+      {
+        "short": "Dank «Brayton» bilan shartnomasini uzaytirdi",
+        "link": "https://t.me/premliga_uz/1284"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 03:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
