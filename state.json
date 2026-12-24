@@ -900,7 +900,7 @@
     "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14"
   ],
   "queue": [],
-  "gemini_next": 1798073276.499659,
+  "gemini_next": 1798083050.847714,
   "recent_originals": [
     "«Бавария» рассчитывает переманить Рио Нгумоа из «Ливерпуля» в 2027 году",
     "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
@@ -1247,5 +1247,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-23"
+  "digest_sent": "2026-12-23",
+  "last_error": "2026-12-24 03:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
