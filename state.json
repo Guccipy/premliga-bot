@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pol Merson: ««Nottingem» va «Sanderlend» bilan o‘yinlar — «MYu» uchun so‘nggi 20 yildagi eng muhimlaridan biri. Agar jamoa 4 ochko ololmasa, APLdan chiqib ketish xavfi jiddiy tus oladi»",
-      "short": "Merson «MYu»ning bo‘lajak o‘yinlari haqida",
-      "body": "«Arsenal»ning sobiq futbolchisi Pol Merson «Manchester Yunayted»ning joriy ahvoli haqida fikr bildirdi. Maurisio Pochettino jamoasi 16 ta o‘yindan so‘ng 11 ochko bilan APL jadvalida 20-o‘rinni egallab turibdi.\n\n«Men «Yunayted»ning quyi ligaga tushib ketishiga ishonmayman. Ammo «Nottingem Forest» va «Sanderlend»ga qarshi bo‘lajak ikkita uy uchrashuvi — «MYu» uchun oxirgi 20 yildan ortiq vaqtdagi eng muhim o‘yinlardandir. Agar ular ushbu bahslarda kamida 4 ochko jamg‘ara olishmasa, liga bilan xayrlashish xavfi juda jiddiy tus oladi», — dedi Merson.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/267/9/share/cbada8_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117492679-pol-merson-matchi-s-nottingemom-i-sanderlendom-odni-iz-samyx-vazhnyx-d.html"
-    },
-    {
       "title": "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»",
       "short": "Bulykin Rossiyaning OFKga o‘tishi haqida",
       "body": "Rossiya terma jamoasining sobiq futbolchisi Dmitriy Bulykin mamlakatning Osiyo futbol konfederatsiyasiga (OFK) o‘tishi mumkinligi borasidagi gap-so‘zlarga qarshi chiqdi. Avvalroq Rossiya sport vaziri Mixail Degtyaryov Osiyoga o‘tish yo‘l xaritasi haqida o‘ylab ko‘rish vaqti kelganini ta'kidlagan edi.\n\n«Osiyoga o‘tish shaxsan men uchun tushunarsiz. U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydigan jamoalar topiladi. Osiyoda futbol saviyasi va pullar boshqacha — UEFAda qolib, kutishimiz kerak. Bizni xalqaro maydonga qaytarishlariga ishonishni istayman», — dedi Bulykin.",
@@ -1281,6 +1273,10 @@
       {
         "short": "Alonso «Chelsi»ning 10-o‘rni haqida gapirdi",
         "link": "https://t.me/premliga_uz/1290"
+      },
+      {
+        "short": "Merson «MYu»ning bo‘lajak o‘yinlari haqida",
+        "link": "https://t.me/premliga_uz/1291"
       }
     ]
   },
