@@ -900,7 +900,7 @@
     "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda"
   ],
   "queue": [],
-  "gemini_next": 1798092351.6197271,
+  "gemini_next": 1798096242.9227364,
   "recent_originals": [
     "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
     "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)",
@@ -1252,5 +1252,5 @@
     ]
   },
   "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 05:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-24 06:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
