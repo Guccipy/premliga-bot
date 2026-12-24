@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
-      "short": "Kanchelskis: MYu Safonovga munosib emas",
-      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis Matvey Safonov «PSJ» afsonasiga aylanishi mumkinligini aytdi.\n\n«Bir yoki ikki yil oldin Safonovni «MYu»da tasavvur qilish mumkin edi, ammo hozir emas — jamoa oxirgi o‘rinda bormoqda. Hozir «MYu» Safonovga munosib emas. Matvey — ajoyib darvozabon, dunyoning eng yaxshilaridan biri. U hali ko‘plab sovrinlar va g‘alabalarga erishadi.\n\nU PSJ afsonasi bo‘lishi mumkin, ammo biror narsani o‘zgartirmoqchi bo‘lsa, har qanday eshik ochiq bo‘ladi. Har qanday top-klubda o‘ynab keta olishiga ishonchim komil», — dedi Kanchelskis.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/383/9/share/31fd45_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117493839-andrej-kanchelskis-safonov-mozhet-stat-legendoj-pszh-god-ili-dva-nazad.html"
-    },
-    {
       "title": "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
       "short": "«Roma» Dorguni ijaraga olmoqchi",
       "body": "«Roma» «Manchester Yunayted» himoyachisi Patrik Dorguni o‘z safiga qo‘shib olmoqchi. Jurnalist Ben Jeykobsning ma'lumotlariga ko‘ra, rimliklar uchun eng ma'qul variant — futbolchini keyinchalik sotib olish huquqi bilan ijaraga olishdir. «MYu» esa qishki transfer oynasida yangi himoyachi bilan shartnoma imzolashni rejalashtirmoqda.\n\nShuningdek, «Roma» «Leypsig» futbolchisi David Raumga ham qiziqish bildirmoqda. Ushbu o‘yinchiga «Yunayted» ham da'vogarlik qilmoqda. «Leypsig» esa o‘z navbatida futbolchi bilan shartnomani uzaytirmoqchi.",
@@ -1305,6 +1297,10 @@
       {
         "short": "«Chelsi» Penders bilan bitimni uzaytirdi",
         "link": "https://t.me/premliga_uz/1297"
+      },
+      {
+        "short": "Kanchelskis: MYu Safonovga munosib emas",
+        "link": "https://t.me/premliga_uz/1298"
       }
     ]
   },
