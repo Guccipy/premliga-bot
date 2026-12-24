@@ -303,7 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468542,
       1117468556,
       1117468638,
       1117468747,
@@ -602,7 +601,8 @@
       1117493870,
       1117494276,
       1117494473,
-      1117495039
+      1117495039,
+      1117495597
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 ««Al-Hilol»da baxtliman»: Olli Uotkins «Manchester Yunayted» qiziqishi haqidagi mish-mishlarga javob berdi",
     "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
     "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
     "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
@@ -897,12 +896,12 @@
     "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
     "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bosimga berilmaydigan va undan rohatlanadigan jangchilar kerak. Agar kimidir sotib olsak, ular o‘zini shu yerda va hozir ko‘rsatishi kerak»",
     "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»",
-    "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti"
+    "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti",
+    "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi"
   ],
   "queue": [],
-  "gemini_next": 1798132738.2595212,
+  "gemini_next": 1798137736.7550426,
   "recent_originals": [
-    "В ворота «Арсенала» назначили пенальти впервые за 56 домашних матчей в АПЛ. Прервалась рекордная серия клуба",
     "Грин о пенальти «МЮ» в игре с «Арсеналом»: «Если за такое ставить пенальти, то в каждом матче их будет по 20 штук. Магуайра обхватили руками, и он решил упасть»",
     "«МЮ» забил после ошибки «Арсенала». Рэшфорд перехватил мяч после неточного паса Консы и отдал ассист на Бруну",
     "Аморим рассказал, как работа в «Манчестер Юнайтед» изменила его",
@@ -1051,7 +1050,8 @@
     "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)",
     "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
     "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»",
-    "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)"
+    "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
+    "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой"
   ],
   "daily": {
     "2026-12-23": [
@@ -1308,6 +1308,10 @@
       {
         "short": "«Dinamo» Danilo uchun 19 mln yevro taklif qildi",
         "link": "https://t.me/premliga_uz/1302"
+      },
+      {
+        "short": "Elliott «Valensiya»dagi ijarasini to‘xtatmoqchi",
+        "link": "https://t.me/premliga_uz/1303"
       }
     ]
   },
