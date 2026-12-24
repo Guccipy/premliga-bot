@@ -899,16 +899,7 @@
     "🏆 Keyn — The Guardian talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi. Yamal — 2-o‘rinda, Mbappe — 3, Xoland — 4, Xvicha — 8, Messi — 9",
     "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)",
-      "short": "«Arsenal» Vinisiusga yana qiziqmoqda",
-      "body": "«Arsenal» yanvarda Vinisius Juniorni o‘z safiga qo‘shib olish uchun yangi urinishni amalga oshirishi mumkin. Manbaga ko‘ra, londonliklar hamon «Real» vingeriga qiziqmoqda, ammo klubning asosiy maqsadi «Leypsig»dan Antonio Nusa bo‘lib qolmoqda. Madridliklar esa Vinisius bo‘yicha takliflarni, jumladan ijarani ham ko‘rib chiqishga tayyor.\n\nBraziliyalik joriy La Liga mavsumida 14 ta o‘yinda 3 ta gol urib, 3 ta assist bergan. Futbolchining yaqinlari uni klubni tark etishga ko‘ndirishga urinmoqda, Vinisius esa qolishni istasa-da, jamoada o‘z mavqei o‘zgarganini tushunmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/340/2/share/d633c6_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117493402-arsenal-mozhet-vnov-popytatsya-podpisat-vinisiusa-v-yanvare-real-otkry.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798115491.430785,
   "recent_originals": [
     "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре",
@@ -1289,6 +1280,10 @@
       {
         "short": "Keyn The Guardian talqinida yil futbolchisi",
         "link": "https://t.me/premliga_uz/1294"
+      },
+      {
+        "short": "«Arsenal» Vinisiusga yana qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1295"
       }
     ]
   },
