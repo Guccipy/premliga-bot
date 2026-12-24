@@ -900,7 +900,7 @@
     "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)"
   ],
   "queue": [],
-  "gemini_next": 1798115491.430785,
+  "gemini_next": 1798116714.8907523,
   "recent_originals": [
     "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре",
     "Невилл назвал идеальный трансфер для «Манчестер Юнайтед» за 100 млн фунтов",
@@ -1287,5 +1287,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-23"
+  "digest_sent": "2026-12-23",
+  "last_error": "2026-12-24 12:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
