@@ -900,7 +900,7 @@
     "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»"
   ],
   "queue": [],
-  "gemini_next": 1798126455.9716759,
+  "gemini_next": 1798127449.2505991,
   "recent_originals": [
     "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
     "В ворота «Арсенала» назначили пенальти впервые за 56 домашних матчей в АПЛ. Прервалась рекордная серия клуба",
@@ -1307,5 +1307,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-23"
+  "digest_sent": "2026-12-23",
+  "last_error": "2026-12-24 15:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
