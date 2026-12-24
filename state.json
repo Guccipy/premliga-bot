@@ -303,7 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468747,
       1117468885,
       1117468894,
       1117468907,
@@ -602,7 +601,8 @@
       1117495039,
       1117495597,
       1117495859,
-      1117495895
+      1117495895,
+      1117496865
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
     "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
     "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
     "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
@@ -897,12 +896,12 @@
     "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti",
     "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi",
     "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
-    "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi"
+    "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
+    "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»"
   ],
   "queue": [],
-  "gemini_next": 1798150841.1722412,
+  "gemini_next": 1798155359.0255952,
   "recent_originals": [
-    "Аморим рассказал, как работа в «Манчестер Юнайтед» изменила его",
     "Мареска рассказал о влиянии Холанда на молодых игроков «Манчестер Сити»",
     "«Арсенал» определил Антонио Нусу главной трансферной целью на январь",
     "Защитник «Лидса» Мухаремович признался, что мечтает играть за «Барселону»",
@@ -1051,143 +1050,10 @@
     "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
     "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой",
     "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
-    "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания"
+    "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания",
+    "Дзюба об интересе «Тоттенхэма»: «Зенит» обрубил сразу, Медведев и Миллер сказали: «Ты с ума сошел». С «Вест Хэмом» Дюков и Семак дали добро, меня после ЧМ могли забрать за 15-20 млн евро»"
   ],
   "daily": {
-    "2026-12-23": [
-      {
-        "short": "«Man Siti» O’Rayli bilan shartnomani uzaytiradi",
-        "link": "https://t.me/premliga_uz/1234"
-      },
-      {
-        "short": "Gordon «Barselona»dagi qiyinchiliklar haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1235"
-      },
-      {
-        "short": "Skoulz «MYu»ga Levandovskini ijaraga olishni taklif…",
-        "link": "https://t.me/premliga_uz/1236"
-      },
-      {
-        "short": "Evra Brununing sardorligini tanqid qildi",
-        "link": "https://t.me/premliga_uz/1237"
-      },
-      {
-        "short": "Doku tezlik tufayli 1000 funt jarimaga tortildi",
-        "link": "https://t.me/premliga_uz/1238"
-      },
-      {
-        "short": "Auzilio «MYu» taklifini rad etdi",
-        "link": "https://t.me/premliga_uz/1239"
-      },
-      {
-        "short": "«Chelsi» Bernalni ijaraga berdi",
-        "link": "https://t.me/premliga_uz/1240"
-      },
-      {
-        "short": "Evra Pochettinoni himoya qildi",
-        "link": "https://t.me/premliga_uz/1241"
-      },
-      {
-        "short": "The Guardian yilning eng yaxshilarini e'lon qildi",
-        "link": "https://t.me/premliga_uz/1242"
-      },
-      {
-        "short": "Bernardu Vinisius haqida fikr bildirdi",
-        "link": "https://t.me/premliga_uz/1243"
-      },
-      {
-        "short": "Makginn Gomesning chetlatilishini tanqid qildi",
-        "link": "https://t.me/premliga_uz/1244"
-      },
-      {
-        "short": "Emeri «Chelsi» ustidan g‘alabani baholadi",
-        "link": "https://t.me/premliga_uz/1245"
-      },
-      {
-        "short": "Barselona va Arsenal YeChL pley-offida",
-        "link": "https://t.me/premliga_uz/1246"
-      },
-      {
-        "short": "Aston Villa Garnachoni sotib olmoqchi emas",
-        "link": "https://t.me/premliga_uz/1247"
-      },
-      {
-        "short": "Palmerning uyi o'yin vaqtida tunab ketildi",
-        "link": "https://t.me/premliga_uz/1248"
-      },
-      {
-        "short": "Iraola «Portu» bilan o‘yindagi almashtirishlarni…",
-        "link": "https://t.me/premliga_uz/1249"
-      },
-      {
-        "short": "«Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
-        "link": "https://t.me/premliga_uz/1250"
-      },
-      {
-        "short": "Sobiq hakam Skott Maguayr penaltisi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1251"
-      },
-      {
-        "short": "Romano Estevaoning holati haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1252"
-      },
-      {
-        "short": "Rafinya Xoland bilan suhbatini ochiqladi",
-        "link": "https://t.me/premliga_uz/1253"
-      },
-      {
-        "short": "The Guardian reytingida Vitinya 11-o‘rinda",
-        "link": "https://t.me/premliga_uz/1254"
-      },
-      {
-        "short": "Inkapie «Arsenal» bilan yangi shartnoma tuzdi",
-        "link": "https://t.me/premliga_uz/1255"
-      },
-      {
-        "short": "Pep Kloppga: «Sendan hali ham jahlim chiqqan»",
-        "link": "https://t.me/premliga_uz/1256"
-      },
-      {
-        "short": "Lammens «Nottingem» bilan o‘yin haqida",
-        "link": "https://t.me/premliga_uz/1257"
-      },
-      {
-        "short": "Maresca Donnarummani himoya qildi",
-        "link": "https://t.me/premliga_uz/1258"
-      },
-      {
-        "short": "«Arsenal» Krupiga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1259"
-      },
-      {
-        "short": "«MYu» Gabrielning ketishidan g'azabda",
-        "link": "https://t.me/premliga_uz/1260"
-      },
-      {
-        "short": "«Liverpul» Mak Allisterga shartnoma taklif qildi",
-        "link": "https://t.me/premliga_uz/1261"
-      },
-      {
-        "short": "«Napoli» Zirkzeni ko'zlamoqda",
-        "link": "https://t.me/premliga_uz/1262"
-      },
-      {
-        "short": "«MYu» muxlislari yangi norozilik namoyishini…",
-        "link": "https://t.me/premliga_uz/1263"
-      },
-      {
-        "short": "KMI «MYu» penalti tepishi kerak bo'lganini ma'lum qildi",
-        "link": "https://t.me/premliga_uz/1264"
-      },
-      {
-        "short": "Kanchelskis stadionlarda pivo sotish taqiqi haqida",
-        "link": "https://t.me/premliga_uz/1265"
-      },
-      {
-        "short": "Makilroy «MYu» futbolchilarini ogohlantirdi",
-        "link": "https://t.me/premliga_uz/1266"
-      }
-    ],
     "2026-12-24": [
       {
         "short": "Risharlison MYuga taklif qilindi",
@@ -1321,8 +1187,13 @@
         "short": "Robinyo bayramlar uchun qamoqdan vaqtincha chiqdi",
         "link": "https://t.me/premliga_uz/1305"
       }
+    ],
+    "2026-12-25": [
+      {
+        "short": "Dzyuba «Tottenxem» va «Vest Xem» qiziqishi haqida",
+        "link": "https://t.me/premliga_uz/1309"
+      }
     ]
   },
-  "digest_sent": "2026-12-24",
-  "last_error": "2026-12-24 21:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-24"
 }
