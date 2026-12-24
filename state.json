@@ -899,16 +899,7 @@
     "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bosimga berilmaydigan va undan rohatlanadigan jangchilar kerak. Agar kimidir sotib olsak, ular o‘zini shu yerda va hozir ko‘rsatishi kerak»",
     "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»",
-      "short": "Merson Vinisiusning «Arsenal»ga o‘tishi haqida",
-      "body": "«Arsenal»ning sobiq futbolchisi Pol Merson Vinisius Juniorning transferi «kanonirlar»ga Chempionlar ligasini yutish imkonini berishini ta'kidladi.\n\nUning fikricha, Vinisiusning kelishi nafaqat «Arsenal», balki butun APL uchun haqiqiy xit bo‘ladi. Merson ligada jahon miqyosidagi yulduzlar kamligini, zudlik bilan faqat Erling Xolandni eslay olishini va Vinisius u bilan bir safda tura olishini aytdi.\n\nSobiq o‘yinchi braziliyalik futbolchi «Arsenal»ni yangi darajaga olib chiqa oladigan X-faktorga aylanishiga ishonch bildirdi hamda uni «Emireyts»da va Premer-ligada ko‘rishni istashini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/447/3/share/c53a9e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117494473-merson-o-vinisiuse-i-arsenale-v-apl-ne-tak-mnogo-mirovyx-zvezd-mogu-s-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798126455.9716759,
   "recent_originals": [
     "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
@@ -1309,6 +1300,10 @@
       {
         "short": "Pochettino «MYu»ning transferlari haqida gapirdi",
         "link": "https://t.me/premliga_uz/1300"
+      },
+      {
+        "short": "Merson Vinisiusning «Arsenal»ga o‘tishi haqida",
+        "link": "https://t.me/premliga_uz/1301"
       }
     ]
   },
