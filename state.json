@@ -899,16 +899,7 @@
     "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
     "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»"
   ],
-  "queue": [
-    {
-      "title": "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»",
-      "short": "Klopp 20 kg vazn tashlaganini aytdi",
-      "body": "Germaniya terma jamoasining 59 yoshli bosh murabbiyi Yurgen Klopp o‘zining jismoniy holati haqidagi savolga javob berdi. Mutaxassis «Liverpul»dan ketganidan so‘ng muntazam mashg‘ulotlarni boshlaganini va buni «so‘nggi zarba» deb ataganini ta'kidladi.\n\nKlopp haftasiga kamida besh kun fitnes bilan shug‘ullanib, kuch va stabilizatsiya mashqlarini bajarmoqda. Oqibatda u «Liverpul»dagi davrga nisbatan qariyb 20 kilogramm vazn tashlagan.\n\n«Dortmund» va «Liverpul» oralig‘ida u tennis evaziga 16 kg ozgan edi, ammo keyinchalik yana vazn yig‘ib olgandi. Klopp rafiqasi Ulla va kotibasi o‘shanda nega buni aytishmaganiga hayron bo‘lganini eslab o‘tdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/239/4/share/fd9345_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117492394-klopp-o-forme-posle-uxoda-iz-liverpulya-nachal-trenirovatsya-i-sbrosil.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798101121.4715087,
   "recent_originals": [
     "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»",
@@ -1265,6 +1256,10 @@
       {
         "short": "«Sporting» Suaresni «Everton»ga sotmadi",
         "link": "https://t.me/premliga_uz/1286"
+      },
+      {
+        "short": "Klopp 20 kg vazn tashlaganini aytdi",
+        "link": "https://t.me/premliga_uz/1287"
       }
     ]
   },
