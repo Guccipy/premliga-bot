@@ -900,7 +900,7 @@
     "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi"
   ],
   "queue": [],
-  "gemini_next": 1798142455.9244232,
+  "gemini_next": 1798150841.1722412,
   "recent_originals": [
     "Аморим рассказал, как работа в «Манчестер Юнайтед» изменила его",
     "Мареска рассказал о влиянии Холанда на молодых игроков «Манчестер Сити»",
@@ -1323,5 +1323,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-24"
+  "digest_sent": "2026-12-24",
+  "last_error": "2026-12-24 21:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
