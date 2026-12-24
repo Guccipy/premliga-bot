@@ -303,8 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468556,
-      1117468638,
       1117468747,
       1117468885,
       1117468894,
@@ -602,7 +600,9 @@
       1117494276,
       1117494473,
       1117495039,
-      1117495597
+      1117495597,
+      1117495859,
+      1117495895
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
-    "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
     "📉 «Chelsi» Angliya chempionatining 16 turida 29 ta gol o‘tkazib yubordi — bu klubning 1978/79 yilgi mavsumdan beri eng yomon natijasi",
     "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
     "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
@@ -897,13 +895,22 @@
     "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bosimga berilmaydigan va undan rohatlanadigan jangchilar kerak. Agar kimidir sotib olsak, ular o‘zini shu yerda va hozir ko‘rsatishi kerak»",
     "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»",
     "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti",
-    "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi"
+    "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi",
+    "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
+    "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi"
   ],
-  "queue": [],
-  "gemini_next": 1798137736.7550426,
+  "queue": [
+    {
+      "title": "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
+      "short": "Robinyo bayramlar uchun qamoqdan vaqtincha chiqdi",
+      "body": "«Real», «Manchester Siti» va «Milan» sobiq hujumchisi Robinyo vaqtincha ozodlikka chiqarildi. Sud unga yarim ochiq tartibdagi jazoni o‘tash rejimiga o‘tishga ruxsat bergan.\n\n2024-yilda guruh bo‘lib zo‘rlash jinoyati uchun 9 yilga qamalgan braziliyalik sobiq futbolchi 23-dekabrdan 6-yanvargacha bayramlarni ozodlikda nishonlaydi.\n\nBiroq qoidalar juda qat'iy: u shaharni tark eta olmaydi, 19:00 dan 06:00 gacha uyida bo‘lishi shart. Shuningdek, unga spirtli ichimliklar, tungi klublar, barlar va qimorxonalarga borish qat'iyan taqiqlangan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/589/5/share/cb5289_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117495895-robino-osvobodili-iz-tyurmy-na-rozhdestvo-i-novyj-god-eks-futbolist-pe.html"
+    }
+  ],
+  "gemini_next": 1798142455.9244232,
   "recent_originals": [
-    "Грин о пенальти «МЮ» в игре с «Арсеналом»: «Если за такое ставить пенальти, то в каждом матче их будет по 20 штук. Магуайра обхватили руками, и он решил упасть»",
-    "«МЮ» забил после ошибки «Арсенала». Рэшфорд перехватил мяч после неточного паса Консы и отдал ассист на Бруну",
     "Аморим рассказал, как работа в «Манчестер Юнайтед» изменила его",
     "Мареска рассказал о влиянии Холанда на молодых игроков «Манчестер Сити»",
     "«Арсенал» определил Антонио Нусу главной трансферной целью на январь",
@@ -1051,7 +1058,9 @@
     "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
     "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»",
     "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
-    "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой"
+    "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой",
+    "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
+    "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания"
   ],
   "daily": {
     "2026-12-23": [
@@ -1312,6 +1321,10 @@
       {
         "short": "Elliott «Valensiya»dagi ijarasini to‘xtatmoqchi",
         "link": "https://t.me/premliga_uz/1303"
+      },
+      {
+        "short": "Barton qamoqxonada bir kishilik kameraga tushdi",
+        "link": "https://t.me/premliga_uz/1304"
       }
     ]
   },
