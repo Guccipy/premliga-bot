@@ -899,16 +899,7 @@
     "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
     "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)"
   ],
-  "queue": [
-    {
-      "title": "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
-      "short": "«Roma» Dorguni ijaraga olmoqchi",
-      "body": "«Roma» «Manchester Yunayted» himoyachisi Patrik Dorguni o‘z safiga qo‘shib olmoqchi. Jurnalist Ben Jeykobsning ma'lumotlariga ko‘ra, rimliklar uchun eng ma'qul variant — futbolchini keyinchalik sotib olish huquqi bilan ijaraga olishdir. «MYu» esa qishki transfer oynasida yangi himoyachi bilan shartnoma imzolashni rejalashtirmoqda.\n\nShuningdek, «Roma» «Leypsig» futbolchisi David Raumga ham qiziqish bildirmoqda. Ushbu o‘yinchiga «Yunayted» ham da'vogarlik qilmoqda. «Leypsig» esa o‘z navbatida futbolchi bilan shartnomani uzaytirmoqchi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/387/0/share/fd8acc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117493870-roma-xochet-arendovat-dorgu-u-myu-s-pravom-vykupa.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798121463.9955668,
   "recent_originals": [
     "«Челси» — «Астон Вилла»: Алонсо против Эмери и возвращение Джексона на «Стэмфорд Бридж»",
@@ -1301,6 +1292,10 @@
       {
         "short": "Kanchelskis: MYu Safonovga munosib emas",
         "link": "https://t.me/premliga_uz/1298"
+      },
+      {
+        "short": "«Roma» Dorguni ijaraga olmoqchi",
+        "link": "https://t.me/premliga_uz/1299"
       }
     ]
   },
