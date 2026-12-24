@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15579,
       15580,
       15581,
       15582,
@@ -300,11 +299,10 @@
       14600,
       14523,
       14542,
-      14475
+      14475,
+      14431
     ],
     "sportsru": [
-      1117468236,
-      1117468269,
       1117468284,
       1117468310,
       1117468336,
@@ -602,7 +600,9 @@
       1117492394,
       1117492581,
       1117492679,
-      1117493145
+      1117493145,
+      1117493296,
+      1117493402
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
-    "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»",
-    "😢 Gvardiolaning ko‘z yoshlari, Fergyusonning daholigi va Kloppning xayrlashuvi: 14 afsonaviy hikoya",
     "⚡️ «Aston Villa» «Stemford Brij»da «Chelsi»ni mag‘lub etdi va g‘alabali seriyasini davom ettirdi",
     "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
     "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
@@ -897,14 +894,31 @@
     "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»",
     "🎙 Alonso «Chelsi»ning 10-o‘rni haqida: «Hamma loyiq bo‘lganini oladi. Jadvalda zichlik yuqori, barchasi o‘zgarishi mumkin. Biz murakkab ko‘rinmagan vaziyatlarda gol o‘tkazib yuboryapmiz»",
     "🗣 Pol Merson: ««Nottingem» va «Sanderlend» bilan o‘yinlar — «MYu» uchun so‘nggi 20 yildagi eng muhimlaridan biri. Agar jamoa 4 ochko ololmasa, APLdan chiqib ketish xavfi jiddiy tus oladi»",
-    "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»"
+    "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»",
+    "🚪 Van Deyk «Liverpul»dan ketish ehtimolini tan oldi: uni «Chelsi»ga sotib olish taklif qilindi",
+    "🏆 Keyn — The Guardian talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi. Yamal — 2-o‘rinda, Mbappe — 3, Xoland — 4, Xvicha — 8, Messi — 9",
+    "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)"
   ],
-  "queue": [],
-  "gemini_next": 1798110710.3319242,
+  "queue": [
+    {
+      "title": "🏆 Keyn — The Guardian talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi. Yamal — 2-o‘rinda, Mbappe — 3, Xoland — 4, Xvicha — 8, Messi — 9",
+      "short": "Keyn The Guardian talqinida yil futbolchisi",
+      "body": "Harri Keyn The Guardian nashri talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi deb topildi. Britaniya gazetasi an'anaga muvofiq yilning 100 nafar eng yaxshi futbolchisi ro‘yxatini yakunladi.\n\nKuchli o‘nlik quyidagicha ko‘rinish oldi:\n1. Harri Keyn («Bavariya»)\n2. Lamin Yamal («Barselona»)\n3. Kilian Mbappe («Real»)\n4. Erling Xoland («Manchester Siti»)\n5. Maykl Olise («Bavariya»)\n6. Jud Bellinghem («Real»)\n7. Rodri («Barselona»)\n8. Xvicha Kvaratsxeliya («PSJ»)\n9. Lionel Messi («Inter Mayami»)\n10. Usmon Dembele («PSJ»).",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/329/6/share/4e3718_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117493296-kejn-luchshij-futbolist-2026-goda-po-versii-the-guardian-yamal-2-j-mba.html"
+    },
+    {
+      "title": "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)",
+      "short": "«Arsenal» Vinisiusga yana qiziqmoqda",
+      "body": "«Arsenal» yanvarda Vinisius Juniorni o‘z safiga qo‘shib olish uchun yangi urinishni amalga oshirishi mumkin. Manbaga ko‘ra, londonliklar hamon «Real» vingeriga qiziqmoqda, ammo klubning asosiy maqsadi «Leypsig»dan Antonio Nusa bo‘lib qolmoqda. Madridliklar esa Vinisius bo‘yicha takliflarni, jumladan ijarani ham ko‘rib chiqishga tayyor.\n\nBraziliyalik joriy La Liga mavsumida 14 ta o‘yinda 3 ta gol urib, 3 ta assist bergan. Futbolchining yaqinlari uni klubni tark etishga ko‘ndirishga urinmoqda, Vinisius esa qolishni istasa-da, jamoada o‘z mavqei o‘zgarganini tushunmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/340/2/share/d633c6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117493402-arsenal-mozhet-vnov-popytatsya-podpisat-vinisiusa-v-yanvare-real-otkry.html"
+    }
+  ],
+  "gemini_next": 1798115491.430785,
   "recent_originals": [
-    "«МЮ» в январе может арендовать Бальде у «Барсы». На позицию центрфорварда рассматривают Уоткинса, Тоуни и Балогуна (Daily Mail)",
-    "Невилл об «МЮ»: «Я бы потратил 100 млн фунтов на игрока, который изменит восприятие клуба. Допустим, подписать Кейна на 4 года. Если бы Райс был доступен, я бы приобрел его уже завтра»",
-    "Цолис забил «МЮ» на 7-й минуте. Это первый гол вингера за «Арсенал»",
     "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре",
     "Невилл назвал идеальный трансфер для «Манчестер Юнайтед» за 100 млн фунтов",
     "«Брайтон» разгромил «Ипсвич», «Ноттингем» победил «Эвертон», а «Сандерленд» спасся на 95-й минуте",
@@ -1051,7 +1065,10 @@
     "Клопп о форме: «После ухода из «Ливерпуля» начал тренироваться и сбросил 20 кг – невероятно! Назвал это «последним рывком» – хотелось увидеть, как изменится тело, если приложить усилия»",
     "Алонсо о 10-м месте «Челси»: «Все получают то, чего заслуживают. В таблице высокая плотность, все может измениться. Мы пропускаем в эпизодах, которые не выглядят сложными»",
     "Пол Мерсон: «Матчи с «Ноттингемом» и «Сандерлендом» – одни из самых важных для «МЮ» за 20 лет. Возникнут серьезные опасения вылета из АПЛ, если команда не наберет 4 очка»",
-    "Булыкин о России в АФК: «Там тоже будут проблемы, найдутс те, кто с нами играть не захочет. Там другой уровень, другие деньги – нужно остаться в УЕФА и подождать»"
+    "Булыкин о России в АФК: «Там тоже будут проблемы, найдутс те, кто с нами играть не захочет. Там другой уровень, другие деньги – нужно остаться в УЕФА и подождать»",
+    "Ван Дейк допустил уход из «Ливерпуля»: его предложили подписать «Челси»",
+    "Кейн – лучший футболист 2026 года по версии The Guardian. Ямаль – 2-й, Мбаппе – 3-й, Холанд – 4-й, Хвича – 8-й, Месси – 9-й",
+    "«Арсенал» может вновь попытаться подписать Винисиуса в январе. «Реал» открыт к предложениям (Sky Sports)"
   ],
   "daily": {
     "2026-12-23": [
@@ -1272,6 +1289,10 @@
       {
         "short": "Bulykin Rossiyaning OFKga o‘tishi haqida",
         "link": "https://t.me/premliga_uz/1292"
+      },
+      {
+        "short": "Van Deyk «Liverpul»dan ketishi mumkin",
+        "link": "https://t.me/premliga_uz/1293"
       }
     ]
   },
