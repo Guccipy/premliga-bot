@@ -303,9 +303,6 @@
       14475
     ],
     "sportsru": [
-      1117468090,
-      1117468056,
-      1117468151,
       1117468236,
       1117468269,
       1117468284,
@@ -602,7 +599,10 @@
       1117490321,
       1117491599,
       1117492126,
-      1117492394
+      1117492394,
+      1117492581,
+      1117492679,
+      1117493145
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🛡 Chempionlar darajasidagi himoya: «Lids Yunayted» muvaffaqiyatining siri nimada?",
-    "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
-    "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
     "🚫 Kerkez ijtimoiy tarmoqlarda o'zini tanqid qiluvchilarni bloklaydi: «Birov siz haqingizda shunday gapirsa, yoqarmidi? Bu narsalar telefonimda bo'lishi shart emas»",
     "🗣 Evra «MYu» haqida: «Teletuziklar jamoasi. Futbolchilarni necha bor himoya qildim? Ammo endi Gleyzerlar haqida gapira olmayman, klub so'nggi o'rinda — ayb o'yinchilarda»",
     "😢 Gvardiolaning ko‘z yoshlari, Fergyusonning daholigi va Kloppning xayrlashuvi: 14 afsonaviy hikoya",
@@ -897,14 +894,31 @@
     "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda",
     "🔴 «Liverpul» Iraoladan mamnun: klub murabbiy bilan bo‘lajak transferlarni muhokama qilmoqda",
     "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
-    "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»"
+    "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»",
+    "🎙 Alonso «Chelsi»ning 10-o‘rni haqida: «Hamma loyiq bo‘lganini oladi. Jadvalda zichlik yuqori, barchasi o‘zgarishi mumkin. Biz murakkab ko‘rinmagan vaziyatlarda gol o‘tkazib yuboryapmiz»",
+    "🗣 Pol Merson: ««Nottingem» va «Sanderlend» bilan o‘yinlar — «MYu» uchun so‘nggi 20 yildagi eng muhimlaridan biri. Agar jamoa 4 ochko ololmasa, APLdan chiqib ketish xavfi jiddiy tus oladi»",
+    "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1798105862.1919434,
+  "queue": [
+    {
+      "title": "🗣 Pol Merson: ««Nottingem» va «Sanderlend» bilan o‘yinlar — «MYu» uchun so‘nggi 20 yildagi eng muhimlaridan biri. Agar jamoa 4 ochko ololmasa, APLdan chiqib ketish xavfi jiddiy tus oladi»",
+      "short": "Merson «MYu»ning bo‘lajak o‘yinlari haqida",
+      "body": "«Arsenal»ning sobiq futbolchisi Pol Merson «Manchester Yunayted»ning joriy ahvoli haqida fikr bildirdi. Maurisio Pochettino jamoasi 16 ta o‘yindan so‘ng 11 ochko bilan APL jadvalida 20-o‘rinni egallab turibdi.\n\n«Men «Yunayted»ning quyi ligaga tushib ketishiga ishonmayman. Ammo «Nottingem Forest» va «Sanderlend»ga qarshi bo‘lajak ikkita uy uchrashuvi — «MYu» uchun oxirgi 20 yildan ortiq vaqtdagi eng muhim o‘yinlardandir. Agar ular ushbu bahslarda kamida 4 ochko jamg‘ara olishmasa, liga bilan xayrlashish xavfi juda jiddiy tus oladi», — dedi Merson.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/267/9/share/cbada8_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117492679-pol-merson-matchi-s-nottingemom-i-sanderlendom-odni-iz-samyx-vazhnyx-d.html"
+    },
+    {
+      "title": "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»",
+      "short": "Bulykin Rossiyaning OFKga o‘tishi haqida",
+      "body": "Rossiya terma jamoasining sobiq futbolchisi Dmitriy Bulykin mamlakatning Osiyo futbol konfederatsiyasiga (OFK) o‘tishi mumkinligi borasidagi gap-so‘zlarga qarshi chiqdi. Avvalroq Rossiya sport vaziri Mixail Degtyaryov Osiyoga o‘tish yo‘l xaritasi haqida o‘ylab ko‘rish vaqti kelganini ta'kidlagan edi.\n\n«Osiyoga o‘tish shaxsan men uchun tushunarsiz. U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydigan jamoalar topiladi. Osiyoda futbol saviyasi va pullar boshqacha — UEFAda qolib, kutishimiz kerak. Bizni xalqaro maydonga qaytarishlariga ishonishni istayman», — dedi Bulykin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/314/5/share/4148ef_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117493145-bulykin-o-rossii-v-afk-tam-tozhe-budut-problemy-najduts-te-kto-s-nami-.html"
+    }
+  ],
+  "gemini_next": 1798110710.3319242,
   "recent_originals": [
-    "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»",
-    "Ираола о ван Дейке: «Мы решили дать ему больше времени на отдых, он близок к возвращению. Араухо пропустит матч с «Халлом», надеюсь, сможем рассчитывать на Вирджила»",
-    "Смертин считает Акинфеева лучшим игроком в истории РПЛ: «Во многом благодаря стабильности, причем в одном клубе. Аршавин – номер один из игравших за рубежом»",
     "«МЮ» в январе может арендовать Бальде у «Барсы». На позицию центрфорварда рассматривают Уоткинса, Тоуни и Балогуна (Daily Mail)",
     "Невилл об «МЮ»: «Я бы потратил 100 млн фунтов на игрока, который изменит восприятие клуба. Допустим, подписать Кейна на 4 года. Если бы Райс был доступен, я бы приобрел его уже завтра»",
     "Цолис забил «МЮ» на 7-й минуте. Это первый гол вингера за «Арсенал»",
@@ -1051,7 +1065,10 @@
     "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей",
     "«Ливерпуль» доволен Ираолой: клуб уже обсуждает с тренером будущие трансферы",
     "«Спортинг» не продал лучшего бомбардира команды Луиса Суареса в «Эвертон» за 45 млн евро. У него 9 голов в 15 матчах лиги Португалии",
-    "Клопп о форме: «После ухода из «Ливерпуля» начал тренироваться и сбросил 20 кг – невероятно! Назвал это «последним рывком» – хотелось увидеть, как изменится тело, если приложить усилия»"
+    "Клопп о форме: «После ухода из «Ливерпуля» начал тренироваться и сбросил 20 кг – невероятно! Назвал это «последним рывком» – хотелось увидеть, как изменится тело, если приложить усилия»",
+    "Алонсо о 10-м месте «Челси»: «Все получают то, чего заслуживают. В таблице высокая плотность, все может измениться. Мы пропускаем в эпизодах, которые не выглядят сложными»",
+    "Пол Мерсон: «Матчи с «Ноттингемом» и «Сандерлендом» – одни из самых важных для «МЮ» за 20 лет. Возникнут серьезные опасения вылета из АПЛ, если команда не наберет 4 очка»",
+    "Булыкин о России в АФК: «Там тоже будут проблемы, найдутс те, кто с нами играть не захочет. Там другой уровень, другие деньги – нужно остаться в УЕФА и подождать»"
   ],
   "daily": {
     "2026-12-23": [
@@ -1260,9 +1277,12 @@
       {
         "short": "Klopp 20 kg vazn tashlaganini aytdi",
         "link": "https://t.me/premliga_uz/1287"
+      },
+      {
+        "short": "Alonso «Chelsi»ning 10-o‘rni haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1290"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 09:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
