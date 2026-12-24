@@ -900,7 +900,7 @@
     "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»"
   ],
   "queue": [],
-  "gemini_next": 1798105040.916053,
+  "gemini_next": 1798105862.1919434,
   "recent_originals": [
     "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»",
     "Ираола о ван Дейке: «Мы решили дать ему больше времени на отдых, он близок к возвращению. Араухо пропустит матч с «Халлом», надеюсь, сможем рассчитывать на Вирджила»",
@@ -1264,5 +1264,5 @@
     ]
   },
   "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 09:27 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-24 09:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
