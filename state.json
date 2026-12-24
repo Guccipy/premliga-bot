@@ -899,16 +899,7 @@
     "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
     "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi"
   ],
-  "queue": [
-    {
-      "title": "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
-      "short": "Robinyo bayramlar uchun qamoqdan vaqtincha chiqdi",
-      "body": "«Real», «Manchester Siti» va «Milan» sobiq hujumchisi Robinyo vaqtincha ozodlikka chiqarildi. Sud unga yarim ochiq tartibdagi jazoni o‘tash rejimiga o‘tishga ruxsat bergan.\n\n2024-yilda guruh bo‘lib zo‘rlash jinoyati uchun 9 yilga qamalgan braziliyalik sobiq futbolchi 23-dekabrdan 6-yanvargacha bayramlarni ozodlikda nishonlaydi.\n\nBiroq qoidalar juda qat'iy: u shaharni tark eta olmaydi, 19:00 dan 06:00 gacha uyida bo‘lishi shart. Shuningdek, unga spirtli ichimliklar, tungi klublar, barlar va qimorxonalarga borish qat'iyan taqiqlangan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/589/5/share/cb5289_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117495895-robino-osvobodili-iz-tyurmy-na-rozhdestvo-i-novyj-god-eks-futbolist-pe.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798142455.9244232,
   "recent_originals": [
     "Аморим рассказал, как работа в «Манчестер Юнайтед» изменила его",
@@ -1325,6 +1316,10 @@
       {
         "short": "Barton qamoqxonada bir kishilik kameraga tushdi",
         "link": "https://t.me/premliga_uz/1304"
+      },
+      {
+        "short": "Robinyo bayramlar uchun qamoqdan vaqtincha chiqdi",
+        "link": "https://t.me/premliga_uz/1305"
       }
     ]
   },
