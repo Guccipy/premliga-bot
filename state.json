@@ -303,10 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468284,
-      1117468310,
-      1117468336,
-      1117468376,
       1117468419,
       1117468464,
       1117468498,
@@ -602,7 +598,11 @@
       1117492679,
       1117493145,
       1117493296,
-      1117493402
+      1117493402,
+      1117494036,
+      1117493773,
+      1117493839,
+      1117493870
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚡️ «Aston Villa» «Stemford Brij»da «Chelsi»ni mag‘lub etdi va g‘alabali seriyasini davom ettirdi",
-    "🗣 «Emeri ularga dars berdi»: Gari Nevill «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng «Chelsi»ni tanqid qildi",
-    "🚪 «Chelsi» «Aston Villa»dan uchralgan mag‘lubiyatdan so‘ng Xabi Alonsoni iste'foga chiqarishga tayyorlanmoqda",
     "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
     "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi",
     "🔄 «Inter» «Arsenal» himoyachisi Kristian Moskeraga qiziqishini qayta tikladi",
@@ -897,14 +894,31 @@
     "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»",
     "🚪 Van Deyk «Liverpul»dan ketish ehtimolini tan oldi: uni «Chelsi»ga sotib olish taklif qilindi",
     "🏆 Keyn — The Guardian talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi. Yamal — 2-o‘rinda, Mbappe — 3, Xoland — 4, Xvicha — 8, Messi — 9",
-    "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)"
+    "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)",
+    "✍️ «Chelsi» darvozabon Penders bilan shartnomani 2033-yilgacha uzaytirdi",
+    "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
+    "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)"
   ],
-  "queue": [],
-  "gemini_next": 1798116714.8907523,
+  "queue": [
+    {
+      "title": "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
+      "short": "Kanchelskis: MYu Safonovga munosib emas",
+      "body": "«Manchester Yunayted»ning sobiq futbolchisi Andrey Kanchelskis Matvey Safonov «PSJ» afsonasiga aylanishi mumkinligini aytdi.\n\n«Bir yoki ikki yil oldin Safonovni «MYu»da tasavvur qilish mumkin edi, ammo hozir emas — jamoa oxirgi o‘rinda bormoqda. Hozir «MYu» Safonovga munosib emas. Matvey — ajoyib darvozabon, dunyoning eng yaxshilaridan biri. U hali ko‘plab sovrinlar va g‘alabalarga erishadi.\n\nU PSJ afsonasi bo‘lishi mumkin, ammo biror narsani o‘zgartirmoqchi bo‘lsa, har qanday eshik ochiq bo‘ladi. Har qanday top-klubda o‘ynab keta olishiga ishonchim komil», — dedi Kanchelskis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/383/9/share/31fd45_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117493839-andrej-kanchelskis-safonov-mozhet-stat-legendoj-pszh-god-ili-dva-nazad.html"
+    },
+    {
+      "title": "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
+      "short": "«Roma» Dorguni ijaraga olmoqchi",
+      "body": "«Roma» «Manchester Yunayted» himoyachisi Patrik Dorguni o‘z safiga qo‘shib olmoqchi. Jurnalist Ben Jeykobsning ma'lumotlariga ko‘ra, rimliklar uchun eng ma'qul variant — futbolchini keyinchalik sotib olish huquqi bilan ijaraga olishdir. «MYu» esa qishki transfer oynasida yangi himoyachi bilan shartnoma imzolashni rejalashtirmoqda.\n\nShuningdek, «Roma» «Leypsig» futbolchisi David Raumga ham qiziqish bildirmoqda. Ushbu o‘yinchiga «Yunayted» ham da'vogarlik qilmoqda. «Leypsig» esa o‘z navbatida futbolchi bilan shartnomani uzaytirmoqchi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/387/0/share/fd8acc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117493870-roma-xochet-arendovat-dorgu-u-myu-s-pravom-vykupa.html"
+    }
+  ],
+  "gemini_next": 1798121463.9955668,
   "recent_originals": [
-    "«МЮ» пропустил в 19-м матче подряд – это худшая серия клуба с сезона-1963/64. У манкунианцев одна сухая игра в этом сезоне – в сентябре",
-    "Невилл назвал идеальный трансфер для «Манчестер Юнайтед» за 100 млн фунтов",
-    "«Брайтон» разгромил «Ипсвич», «Ноттингем» победил «Эвертон», а «Сандерленд» спасся на 95-й минуте",
     "«Челси» — «Астон Вилла»: Алонсо против Эмери и возвращение Джексона на «Стэмфорд Бридж»",
     "«Брайтон» разгромил «Ипсвич» и поднялся на третье место в АПЛ",
     "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
@@ -1051,7 +1065,10 @@
     "Булыкин о России в АФК: «Там тоже будут проблемы, найдутс те, кто с нами играть не захочет. Там другой уровень, другие деньги – нужно остаться в УЕФА и подождать»",
     "Ван Дейк допустил уход из «Ливерпуля»: его предложили подписать «Челси»",
     "Кейн – лучший футболист 2026 года по версии The Guardian. Ямаль – 2-й, Мбаппе – 3-й, Холанд – 4-й, Хвича – 8-й, Месси – 9-й",
-    "«Арсенал» может вновь попытаться подписать Винисиуса в январе. «Реал» открыт к предложениям (Sky Sports)"
+    "«Арсенал» может вновь попытаться подписать Винисиуса в январе. «Реал» открыт к предложениям (Sky Sports)",
+    "«Челси» продлил контракт с вратарем Пендерсом до 2033 года",
+    "Андрей Канчельскис: «Сафонов может стать легендой «ПСЖ». Год или два назад можно было представить Матвея в «МЮ», но сейчас они его недостойны»",
+    "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)"
   ],
   "daily": {
     "2026-12-23": [
@@ -1284,9 +1301,12 @@
       {
         "short": "«Arsenal» Vinisiusga yana qiziqmoqda",
         "link": "https://t.me/premliga_uz/1295"
+      },
+      {
+        "short": "«Chelsi» Penders bilan bitimni uzaytirdi",
+        "link": "https://t.me/premliga_uz/1297"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 12:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
