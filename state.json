@@ -303,8 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468419,
-      1117468464,
       1117468498,
       1117468542,
       1117468556,
@@ -602,7 +600,9 @@
       1117494036,
       1117493773,
       1117493839,
-      1117493870
+      1117493870,
+      1117494276,
+      1117494473
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚖️ «Man Siti»ning 115 ta qoidabuzarlik bo‘yicha apellyatsiyasi ko‘rib chiqilishi yakunlandi, deb ma'lum qildi klub advokati Pannik",
-    "🤬 «Kim bu Argentinadan kelgan ahmoq? Pullarga o‘ch bu kimsa kim?» «Aston Villa» muxlislari «Chelsi» bilan o‘yinda Emiliano Martinesni haqoratlab, hushtakbozlik qilishdi",
     "🔄 «Inter» «Arsenal» himoyachisi Kristian Moskeraga qiziqishini qayta tikladi",
     "🗣 ««Al-Hilol»da baxtliman»: Olli Uotkins «Manchester Yunayted» qiziqishi haqidagi mish-mishlarga javob berdi",
     "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
@@ -897,13 +895,22 @@
     "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)",
     "✍️ «Chelsi» darvozabon Penders bilan shartnomani 2033-yilgacha uzaytirdi",
     "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
-    "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)"
+    "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
+    "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bosimga berilmaydigan va undan rohatlanadigan jangchilar kerak. Agar kimidir sotib olsak, ular o‘zini shu yerda va hozir ko‘rsatishi kerak»",
+    "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»"
   ],
-  "queue": [],
-  "gemini_next": 1798121463.9955668,
+  "queue": [
+    {
+      "title": "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»",
+      "short": "Merson Vinisiusning «Arsenal»ga o‘tishi haqida",
+      "body": "«Arsenal»ning sobiq futbolchisi Pol Merson Vinisius Juniorning transferi «kanonirlar»ga Chempionlar ligasini yutish imkonini berishini ta'kidladi.\n\nUning fikricha, Vinisiusning kelishi nafaqat «Arsenal», balki butun APL uchun haqiqiy xit bo‘ladi. Merson ligada jahon miqyosidagi yulduzlar kamligini, zudlik bilan faqat Erling Xolandni eslay olishini va Vinisius u bilan bir safda tura olishini aytdi.\n\nSobiq o‘yinchi braziliyalik futbolchi «Arsenal»ni yangi darajaga olib chiqa oladigan X-faktorga aylanishiga ishonch bildirdi hamda uni «Emireyts»da va Premer-ligada ko‘rishni istashini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/447/3/share/c53a9e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117494473-merson-o-vinisiuse-i-arsenale-v-apl-ne-tak-mnogo-mirovyx-zvezd-mogu-s-.html"
+    }
+  ],
+  "gemini_next": 1798126455.9716759,
   "recent_originals": [
-    "«Челси» — «Астон Вилла»: Алонсо против Эмери и возвращение Джексона на «Стэмфорд Бридж»",
-    "«Брайтон» разгромил «Ипсвич» и поднялся на третье место в АПЛ",
     "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
     "В ворота «Арсенала» назначили пенальти впервые за 56 домашних матчей в АПЛ. Прервалась рекордная серия клуба",
     "Грин о пенальти «МЮ» в игре с «Арсеналом»: «Если за такое ставить пенальти, то в каждом матче их будет по 20 штук. Магуайра обхватили руками, и он решил упасть»",
@@ -1051,7 +1058,9 @@
     "«Арсенал» может вновь попытаться подписать Винисиуса в январе. «Реал» открыт к предложениям (Sky Sports)",
     "«Челси» продлил контракт с вратарем Пендерсом до 2033 года",
     "Андрей Канчельскис: «Сафонов может стать легендой «ПСЖ». Год или два назад можно было представить Матвея в «МЮ», но сейчас они его недостойны»",
-    "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)"
+    "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)",
+    "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
+    "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»"
   ],
   "daily": {
     "2026-12-23": [
@@ -1296,6 +1305,10 @@
       {
         "short": "«Roma» Dorguni ijaraga olmoqchi",
         "link": "https://t.me/premliga_uz/1299"
+      },
+      {
+        "short": "Pochettino «MYu»ning transferlari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1300"
       }
     ]
   },
