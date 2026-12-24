@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15578,
       15579,
       15580,
       15581,
@@ -300,11 +299,10 @@
       14656,
       14600,
       14523,
-      14542
+      14542,
+      14475
     ],
     "sportsru": [
-      1117467896,
-      1117467995,
       1117468090,
       1117468056,
       1117468151,
@@ -602,7 +600,9 @@
       1117490086,
       1117490266,
       1117490321,
-      1117491599
+      1117491599,
+      1117492126,
+      1117492394
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤝 «Tottenxem» Risharlisonning «Trabzonspor»ga 10+2 mln yevroga transferini kelishib oldi. Hujumchi o‘tishga hali rozilik bermadi",
-    "⚡️ 35 yoshli Paskal Gross APLda Rayan Giggzning natijasini takrorladi",
-    "🏥 «Sanderlend» yana 2 futbolchisini yo'qotdi: Rejis Le Bri jarohatlar haqida gapirdi",
     "🛡 Chempionlar darajasidagi himoya: «Lids Yunayted» muvaffaqiyatining siri nimada?",
     "⚡️ Xarvi Barns Erling Xoland va Rud van Nistelroyning noyob natijasini takrorladi",
     "🇦🇷 Argentinalik muxlislar Tevesning xayrlashuv o'yinida Giggz nomi aytilgach, «Kim sakramasa, o'sha ingliz» deb hayqirishdi. Rayan — valliyalik",
@@ -897,14 +894,31 @@
     "🗣 Fabritsio Romano: Eyden Xeven yanvarda «Manchester Yunayted»ni tark etadi",
     "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
     "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14",
-    "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda"
+    "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda",
+    "🔴 «Liverpul» Iraoladan mamnun: klub murabbiy bilan bo‘lajak transferlarni muhokama qilmoqda",
+    "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
+    "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»"
   ],
-  "queue": [],
-  "gemini_next": 1798096242.9227364,
+  "queue": [
+    {
+      "title": "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
+      "short": "«Sporting» Suaresni «Everton»ga sotmadi",
+      "body": "«Sporting» «Everton»ning Luis Suares bo‘yicha taklifini rad etdi. Record ma'lumotlariga ko‘ra, Portugaliya klubi 29 yoshli hujumchini 45 million yevroga sotishdan bosh tortgan.\n\nKlub rahbariyati kolumbiyalik futbolchini qishki transfer oynasida sotmoqchi emas. Jamoaning asosiy maqsadi — kamida ushbu mavsum oxirigacha hujumchini saqlab qolish.\n\nSuares 15 ta o‘yinda 9 ta gol urib, «Sporting»ning eng yaxshi to‘purari va Portugaliya chempionatining ikkinchi eng yaxshi to‘purari bo‘lib turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/212/6/share/a87fbe_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117492126-sporting-ne-prodal-luchshego-bombardira-luisa-suaresa-v-everton-za-45-.html"
+    },
+    {
+      "title": "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»",
+      "short": "Klopp 20 kg vazn tashlaganini aytdi",
+      "body": "Germaniya terma jamoasining 59 yoshli bosh murabbiyi Yurgen Klopp o‘zining jismoniy holati haqidagi savolga javob berdi. Mutaxassis «Liverpul»dan ketganidan so‘ng muntazam mashg‘ulotlarni boshlaganini va buni «so‘nggi zarba» deb ataganini ta'kidladi.\n\nKlopp haftasiga kamida besh kun fitnes bilan shug‘ullanib, kuch va stabilizatsiya mashqlarini bajarmoqda. Oqibatda u «Liverpul»dagi davrga nisbatan qariyb 20 kilogramm vazn tashlagan.\n\n«Dortmund» va «Liverpul» oralig‘ida u tennis evaziga 16 kg ozgan edi, ammo keyinchalik yana vazn yig‘ib olgandi. Klopp rafiqasi Ulla va kotibasi o‘shanda nega buni aytishmaganiga hayron bo‘lganini eslab o‘tdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/239/4/share/fd9345_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117492394-klopp-o-forme-posle-uxoda-iz-liverpulya-nachal-trenirovatsya-i-sbrosil.html"
+    }
+  ],
+  "gemini_next": 1798101121.4715087,
   "recent_originals": [
-    "«Челси» может подписать Харрисона Армстронга в январе при одном условии",
-    "Мойес проводит 500-й матч АПЛ во главе «Эвертона». Больше игр в одном клубе только у Венгера (828) и Фергюсона (810)",
-    "Кунья об «МЮ»: «Мы невероятно завершили прошлый сезон – даже шутили, что догнали бы «Арсенал» и «Сити», будь он длиннее. Многие решили, что такой уровень – норма, но последовал удар»",
     "Эрик Кантона: «Сейчас в футболе столько денег, что он превратился в бизнес. Низшие дивизионы напоминают тот футбол, который я знал раньше. Мне не хватает души и атмосферы»",
     "Ираола о ван Дейке: «Мы решили дать ему больше времени на отдых, он близок к возвращению. Араухо пропустит матч с «Халлом», надеюсь, сможем рассчитывать на Вирджила»",
     "Смертин считает Акинфеева лучшим игроком в истории РПЛ: «Во многом благодаря стабильности, причем в одном клубе. Аршавин – номер один из игравших за рубежом»",
@@ -1051,7 +1065,10 @@
     "Фабрицио Романо: Эйден Хэвен покинет «Манчестер Юнайтед» в январе",
     "Артета о возвращении Сака: «Не будем торопиться – хотим минимизировать любые риски. Букайо – особенный игрок, нам очень его не хватает»",
     "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й",
-    "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей"
+    "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей",
+    "«Ливерпуль» доволен Ираолой: клуб уже обсуждает с тренером будущие трансферы",
+    "«Спортинг» не продал лучшего бомбардира команды Луиса Суареса в «Эвертон» за 45 млн евро. У него 9 голов в 15 матчах лиги Португалии",
+    "Клопп о форме: «После ухода из «Ливерпуля» начал тренироваться и сбросил 20 кг – невероятно! Назвал это «последним рывком» – хотелось увидеть, как изменится тело, если приложить усилия»"
   ],
   "daily": {
     "2026-12-23": [
@@ -1248,9 +1265,12 @@
       {
         "short": "Dank «Brayton» bilan shartnomasini uzaytirdi",
         "link": "https://t.me/premliga_uz/1284"
+      },
+      {
+        "short": "«Liverpul» Iraola bilan transferlarni muhokama qilmoqda",
+        "link": "https://t.me/premliga_uz/1285"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 06:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
