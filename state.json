@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
-      "short": "«Sporting» Suaresni «Everton»ga sotmadi",
-      "body": "«Sporting» «Everton»ning Luis Suares bo‘yicha taklifini rad etdi. Record ma'lumotlariga ko‘ra, Portugaliya klubi 29 yoshli hujumchini 45 million yevroga sotishdan bosh tortgan.\n\nKlub rahbariyati kolumbiyalik futbolchini qishki transfer oynasida sotmoqchi emas. Jamoaning asosiy maqsadi — kamida ushbu mavsum oxirigacha hujumchini saqlab qolish.\n\nSuares 15 ta o‘yinda 9 ta gol urib, «Sporting»ning eng yaxshi to‘purari va Portugaliya chempionatining ikkinchi eng yaxshi to‘purari bo‘lib turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/212/6/share/a87fbe_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117492126-sporting-ne-prodal-luchshego-bombardira-luisa-suaresa-v-everton-za-45-.html"
-    },
-    {
       "title": "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»",
       "short": "Klopp 20 kg vazn tashlaganini aytdi",
       "body": "Germaniya terma jamoasining 59 yoshli bosh murabbiyi Yurgen Klopp o‘zining jismoniy holati haqidagi savolga javob berdi. Mutaxassis «Liverpul»dan ketganidan so‘ng muntazam mashg‘ulotlarni boshlaganini va buni «so‘nggi zarba» deb ataganini ta'kidladi.\n\nKlopp haftasiga kamida besh kun fitnes bilan shug‘ullanib, kuch va stabilizatsiya mashqlarini bajarmoqda. Oqibatda u «Liverpul»dagi davrga nisbatan qariyb 20 kilogramm vazn tashlagan.\n\n«Dortmund» va «Liverpul» oralig‘ida u tennis evaziga 16 kg ozgan edi, ammo keyinchalik yana vazn yig‘ib olgandi. Klopp rafiqasi Ulla va kotibasi o‘shanda nega buni aytishmaganiga hayron bo‘lganini eslab o‘tdi.",
@@ -1269,6 +1261,10 @@
       {
         "short": "«Liverpul» Iraola bilan transferlarni muhokama qilmoqda",
         "link": "https://t.me/premliga_uz/1285"
+      },
+      {
+        "short": "«Sporting» Suaresni «Everton»ga sotmadi",
+        "link": "https://t.me/premliga_uz/1286"
       }
     ]
   },
