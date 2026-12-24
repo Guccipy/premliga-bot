@@ -899,16 +899,7 @@
     "🗣 Pol Merson: ««Nottingem» va «Sanderlend» bilan o‘yinlar — «MYu» uchun so‘nggi 20 yildagi eng muhimlaridan biri. Agar jamoa 4 ochko ololmasa, APLdan chiqib ketish xavfi jiddiy tus oladi»",
     "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»",
-      "short": "Bulykin Rossiyaning OFKga o‘tishi haqida",
-      "body": "Rossiya terma jamoasining sobiq futbolchisi Dmitriy Bulykin mamlakatning Osiyo futbol konfederatsiyasiga (OFK) o‘tishi mumkinligi borasidagi gap-so‘zlarga qarshi chiqdi. Avvalroq Rossiya sport vaziri Mixail Degtyaryov Osiyoga o‘tish yo‘l xaritasi haqida o‘ylab ko‘rish vaqti kelganini ta'kidlagan edi.\n\n«Osiyoga o‘tish shaxsan men uchun tushunarsiz. U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydigan jamoalar topiladi. Osiyoda futbol saviyasi va pullar boshqacha — UEFAda qolib, kutishimiz kerak. Bizni xalqaro maydonga qaytarishlariga ishonishni istayman», — dedi Bulykin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/749/314/5/share/4148ef_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117493145-bulykin-o-rossii-v-afk-tam-tozhe-budut-problemy-najduts-te-kto-s-nami-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798110710.3319242,
   "recent_originals": [
     "«МЮ» в январе может арендовать Бальде у «Барсы». На позицию центрфорварда рассматривают Уоткинса, Тоуни и Балогуна (Daily Mail)",
@@ -1277,6 +1268,10 @@
       {
         "short": "Merson «MYu»ning bo‘lajak o‘yinlari haqida",
         "link": "https://t.me/premliga_uz/1291"
+      },
+      {
+        "short": "Bulykin Rossiyaning OFKga o‘tishi haqida",
+        "link": "https://t.me/premliga_uz/1292"
       }
     ]
   },
