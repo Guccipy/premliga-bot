@@ -303,7 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468498,
       1117468542,
       1117468556,
       1117468638,
@@ -602,7 +601,8 @@
       1117493839,
       1117493870,
       1117494276,
-      1117494473
+      1117494473,
+      1117495039
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔄 «Inter» «Arsenal» himoyachisi Kristian Moskeraga qiziqishini qayta tikladi",
     "🗣 ««Al-Hilol»da baxtliman»: Olli Uotkins «Manchester Yunayted» qiziqishi haqidagi mish-mishlarga javob berdi",
     "👀 «Liverpul» «Nyuells Old Boyz»ning 18 yoshli iqtidori Jeronimo Gomes Mattarni kuzatmoqda",
     "👀 «Koventri» va «Union Berlin» Kristian Stryomland Liyen transferiga qiziqmoqda",
@@ -897,12 +896,12 @@
     "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
     "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
     "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bosimga berilmaydigan va undan rohatlanadigan jangchilar kerak. Agar kimidir sotib olsak, ular o‘zini shu yerda va hozir ko‘rsatishi kerak»",
-    "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»"
+    "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»",
+    "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti"
   ],
   "queue": [],
-  "gemini_next": 1798127449.2505991,
+  "gemini_next": 1798132738.2595212,
   "recent_originals": [
-    "«МЮ» получил пенальти в конце 1-го тайма – Габриэл придержал Магуайра в штрафной «Арсенала». Бруну забил с точки на 49-й",
     "В ворота «Арсенала» назначили пенальти впервые за 56 домашних матчей в АПЛ. Прервалась рекордная серия клуба",
     "Грин о пенальти «МЮ» в игре с «Арсеналом»: «Если за такое ставить пенальти, то в каждом матче их будет по 20 штук. Магуайра обхватили руками, и он решил упасть»",
     "«МЮ» забил после ошибки «Арсенала». Рэшфорд перехватил мяч после неточного паса Консы и отдал ассист на Бруну",
@@ -1051,7 +1050,8 @@
     "Андрей Канчельскис: «Сафонов может стать легендой «ПСЖ». Год или два назад можно было представить Матвея в «МЮ», но сейчас они его недостойны»",
     "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)",
     "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
-    "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»"
+    "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»",
+    "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)"
   ],
   "daily": {
     "2026-12-23": [
@@ -1304,9 +1304,12 @@
       {
         "short": "Merson Vinisiusning «Arsenal»ga o‘tishi haqida",
         "link": "https://t.me/premliga_uz/1301"
+      },
+      {
+        "short": "«Dinamo» Danilo uchun 19 mln yevro taklif qildi",
+        "link": "https://t.me/premliga_uz/1302"
       }
     ]
   },
-  "digest_sent": "2026-12-23",
-  "last_error": "2026-12-24 15:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-23"
 }
