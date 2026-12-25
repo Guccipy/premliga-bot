@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117469049,
       1117469079,
       1117469102,
       1117469161,
@@ -602,7 +601,8 @@
       1117501103,
       1117501186,
       1117501367,
-      1117501544
+      1117501544,
+      1117501683
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
     "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
     "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
     "🇫🇷 PSJ Xvichaning 16 yoshli ukasini sotib olish uchun kurashga qo‘shildi. Tornike Kvaratsxeliya «Barsa», «Chelsi» va «Bavariya»ga ham qiziq",
@@ -897,12 +896,12 @@
     "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
     "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi",
     "📊 Trafford — Daily Mail talqini bo‘yicha APLda mavsumning eng yaxshi transferi. Arauxoning «Barsa»dan «Liverpul»ga ijarasi — 5-o‘rinda, Andersonning «Man Siti»ga 116 mln funtlik o‘tishi — 7-o‘rinda",
-    "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»"
+    "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»",
+    "📊 «MYu» xG bo‘yicha kam gol urishda Yevropada 4-o‘rinda, «Liverpul» — 6-o‘rinda, «Tottenxem» — 9-o‘rinda. Kuchli o‘nlikka APLning 7 klubi kirdi"
   ],
   "queue": [],
-  "gemini_next": 1798213319.4665036,
+  "gemini_next": 1798218216.8167408,
   "recent_originals": [
-    "Артета после 3:2 с «МЮ»: «В 1-м тайме «Арсенал» был великолепен, наше лидерство должно было быть весомее. Пенальти в наши ворота – что-то невероятное»",
     "Кин после 2:3 с «Арсеналом»: «Если «МЮ» в чем-то и хорош, так это в нахождении способов проигрывать. Идея продолжать в том же духе – нет, все должно быть по-другому»",
     "«МЮ» – единственный клуб АПЛ без выездных побед за 16 туров",
     "Артета об 11-метровом на Магуайре: «Показал игрокам семь роликов и сказал его не трогать – было предчувствие. Если это пенальти, то в АПЛ можно ставить по два таких в каждом матче»",
@@ -1051,7 +1050,8 @@
     "«Барколя нужно время, и «Ливерпуль» получит отдачу от инвестиций. Виртц уже играет гораздо лучше – остальным игрокам надо подтянуться до его уровня». Экс-хавбек «красных» Хатчинсон о клубе",
     "Фердинанд опросил легенд футбола, верят ли они в вылет «МЮ» из АПЛ – Эвра удивил ответом 🤯",
     "Траффорд – лучший трансфер сезона в АПЛ по версии Daily Mail. Аренда Араухо из «Барсы» в «Ливерпуль» – 5-я, Андерсон в «Ман Сити» за 116 млн фунтов – 7-й",
-    "Азар считает, что был не хуже Роналду по игровым качествам: «Мне не в чем было ему завидовать. Чего я не мог, так это забивать по три гола за матч»"
+    "Азар считает, что был не хуже Роналду по игровым качествам: «Мне не в чем было ему завидовать. Чего я не мог, так это забивать по три гола за матч»",
+    "«МЮ» – 4-й в топ-5 лиг Европы по недобору голов относительно xG, «Ливерпуль» – 6-й, «Тоттенхэм» – 9-й. В топ-10 вошли 7 клубов АПЛ"
   ],
   "daily": {
     "2026-12-24": [
@@ -1224,6 +1224,10 @@
       {
         "short": "Azar o‘zini Ronaldudan yomon bo‘lmagan deb hisoblaydi",
         "link": "https://t.me/premliga_uz/1318"
+      },
+      {
+        "short": "APLning 7 klubi xG antirekordida",
+        "link": "https://t.me/premliga_uz/1319"
       }
     ]
   },
