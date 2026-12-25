@@ -899,16 +899,7 @@
     "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
     "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi"
   ],
-  "queue": [
-    {
-      "title": "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi",
-      "short": "Ferdinand afsonalar bilan MYu haqida so‘rov o‘tkazdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Rio Ferdinand futbol afsonalari o‘rtasida so‘rovnoma o‘tkazdi. U sobiq yulduzlardan «qizil iblislar»ning joriy mavsum yakunida Angliya Premyer-ligasidan tushib ketish ehtimoliga ishonish-ishonmasliklarini so‘ragan.\n\nFerdinandning so‘rovida ishtirok etgan afsonalar orasida Patris Evra o‘zining kutilmagan va hayratlanarli javobi bilan barchani taajjubda qoldirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/118/6/share/6accd3_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117501186-ferdinand-oprosil-legend-futbola-veryat-li-oni-v-vylet-myu-iz-apl-evra.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798208343.2473543,
   "recent_originals": [
     "Бруну на вопрос о вылете «МЮ»: «С нами этого не произойдет. Уверен, мы больше не будем на 20-м месте. Я верю в команду»",
@@ -1221,6 +1212,10 @@
       {
         "short": "Xatchinson Barkolya va Virts haqida gapirdi",
         "link": "https://t.me/premliga_uz/1315"
+      },
+      {
+        "short": "Ferdinand afsonalar bilan MYu haqida so‘rov o‘tkazdi",
+        "link": "https://t.me/premliga_uz/1316"
       }
     ]
   },
