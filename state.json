@@ -900,7 +900,7 @@
     "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»"
   ],
   "queue": [],
-  "gemini_next": 1798185044.159061,
+  "gemini_next": 1798188947.9675958,
   "recent_originals": [
     "Защитник «Лидса» Мухаремович признался, что мечтает играть за «Барселону»",
     "«МЮ» выиграл 1 из 9 последних матчей во всех турнирах",
@@ -1200,5 +1200,5 @@
     ]
   },
   "digest_sent": "2026-12-24",
-  "last_error": "2026-12-25 07:40 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-25 07:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
