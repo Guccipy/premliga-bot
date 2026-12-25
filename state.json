@@ -899,16 +899,7 @@
     "🧤 Van der Sar 2008-yilgi YeCHL finalidagi penaltilar seriyasi haqida: «Mening seyvim, o‘yin tugaydi, sovrin «MYu»da, barcha futbolchilar men tomonga yugurmoqda, atrofda muxlislar, Fergyuson oq plashda… Shu 3-4 soniya — eng ajoyib tuyg‘ular»",
     "🗣 Artyom Dzyuba: «Xalk Vinisiusdan milliard marta kuchliroq. U mast holda bir o‘zi butun RPLni aldab o‘tadi. Vinisius — piar-mashina, qanday qilib u 180 mln turishi mumkin? Agenti biror reptiloidmi? Trampmi?»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Artyom Dzyuba: «Xalk Vinisiusdan milliard marta kuchliroq. U mast holda bir o‘zi butun RPLni aldab o‘tadi. Vinisius — piar-mashina, qanday qilib u 180 mln turishi mumkin? Agenti biror reptiloidmi? Trampmi?»",
-      "short": "Dzyuba Xalk va Vinisiusni taqqosladi",
-      "body": "Rossiyalik hujumchi Artyom Dzyuba Nobel Arustamyanga bergan intervyusida sobiq jamoadoshi Xalkni «Real» yulduzi Vinisius Junior bilan solishtirdi.\n\n«Xalk Vinisiusdan milliard marta kuchliroq! Vinisius — shunchaki qandaydir piar-mashina. Agenti qanaqadir o‘zga sayyoralikmi, reptiloidmi yoki Trampmi, bilmayman. Qanday qilib u 180 million turishi mumkin?\n\nXalk esa daho. U hatto mast holda ham butun RPLni bir o‘zi aldab o‘tadi va dunyoning istalgan klubida bemalol o‘ynab ketardi. Bizning chempionat uchun uning narxi 160 millionga teng», — deya fikr bildirdi Dzyuba.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/219/9/share/0e34e2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117502199-dzyuba-xalk-v-milliard-raz-silnee-vinisiusa-on-pyanyj-obygraet-vsyu-rp.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798222917.8376887,
   "recent_originals": [
     "Артета об 11-метровом на Магуайре: «Показал игрокам семь роликов и сказал его не трогать – было предчувствие. Если это пенальти, то в АПЛ можно ставить по два таких в каждом матче»",
@@ -1241,6 +1232,10 @@
       {
         "short": "Van der Sar YeCHL-2008 finalini yodga oldi",
         "link": "https://t.me/premliga_uz/1320"
+      },
+      {
+        "short": "Dzyuba Xalk va Vinisiusni taqqosladi",
+        "link": "https://t.me/premliga_uz/1321"
       }
     ]
   },
