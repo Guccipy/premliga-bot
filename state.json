@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117469245,
       1117469257,
       1117469298,
       1117469350,
@@ -602,7 +601,8 @@
       1117502199,
       1117502422,
       1117502701,
-      1117502969
+      1117502969,
+      1117503691
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Gordon «Barsa»dagi moslashuv haqida: «Har doim kechki 9 da o‘ynashga o‘rganmaganman, kofein tufayli to‘yib uxlash qiyin. Asosiy qiyinchilik — til. Hatto inglizcha gapirganda ham soddalashtirishga to‘g‘ri keladi»",
     "🗣 Skoulz «MYu»ga Levandovskini ijaraga olishni taklif qildi: «MLS mavsumi faqat martda boshlanadi, Robertdan bir nechta gol siqib olish mumkin»",
     "🗣 Evra Brunu «MYu» sardori ekanidan norozi: «Muammo uning xatti-harakatida, sherigi adashganda qo‘l siltashida. U yetakchi emas. Yanvarda «Real» yoki «Barselona»ga o‘tib ketaversin»",
     "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan",
@@ -897,12 +896,12 @@
     "🗣 Artyom Dzyuba: «Xalk Vinisiusdan milliard marta kuchliroq. U mast holda bir o‘zi butun RPLni aldab o‘tadi. Vinisius — piar-mashina, qanday qilib u 180 mln turishi mumkin? Agenti biror reptiloidmi? Trampmi?»",
     "👋 Shou yozda «MYu»ni tark etadi. Klub 31 yoshli himoyachiga bu mavsumda tayanmoqda, biroq shartnoma yakunlangach qo‘yib yubormoqchi",
     "❌ «MYu» Nunyesga qiziqmayapti, dedi Romano: «Bu ma'lumotlar qayerdan olinayotganini bilmayman. Uning yanvardagi transferi ehtimoldan yiroq»",
-    "👀 «Yuventus» Dorgu bo‘yicha so‘rov yubordi. «MYu» Patrikni ijaraga berishga tayyor emas"
+    "👀 «Yuventus» Dorgu bo‘yicha so‘rov yubordi. «MYu» Patrikni ijaraga berishga tayyor emas",
+    "🗣 UEFA «Galatasaroy» muxlislarining falastinparvar bannerlari sabab tekshiruv boshladi, dedi klub prezidenti: «Gap siyosatda emas, gumanitar masalada. Chekinishimizni kutmang»"
   ],
   "queue": [],
-  "gemini_next": 1798232628.491208,
+  "gemini_next": 1798238866.9825535,
   "recent_originals": [
-    "Микель Артета уверен, что «Манчестер Юнайтед» сохранит место в АПЛ",
     "Кайседо обратился к болельщикам «Челси» перед матчем с «Астон Виллой»",
     "«Ипсвич» установил антирекорд английской Премьер-лиги",
     "«Арсенал» обыграл «Манчестер Юнайтед» и оставил манкунианцев на последнем месте в АПЛ",
@@ -1051,7 +1050,8 @@
     "Артем Дзюба: «Халк в миллиард раз сильнее Винисиуса. Он пьяный обыграет всю РПЛ один. Винисиус – пиар-машина, как он может 180 млн стоить? У него агент – рептилоид какой-то? Трамп?»",
     "Шоу покинет «МЮ» летом. Клуб рассчитывает на 31-летнего защитника в этом сезоне, но планирует отпустить его по окончании контракта (Фабрицио Романо)",
     "«МЮ» не интересуется Нуньесом, заявил Романо: «Не знаю, откуда берется эта информация. Его переход в январе маловероятен»",
-    "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду"
+    "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду",
+    "УЕФА начал расследование из-за пропалестинских баннеров фанатов «Галатасарая», заявил президент клуба: «Речь не о политике, а о гуманитарном вопросе. Не ждите, что мы отступим»"
   ],
   "daily": {
     "2026-12-25": [
@@ -1116,6 +1116,10 @@
       {
         "short": "«Yuventus» Dorgu bo‘yicha so‘rov yubordi",
         "link": "https://t.me/premliga_uz/1325"
+      },
+      {
+        "short": "UEFA «Galatasaroy» bo‘yicha tekshiruv boshladi",
+        "link": "https://t.me/premliga_uz/1326"
       }
     ]
   },
