@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117469008,
-      1117469017,
       1117469049,
       1117469079,
       1117469102,
@@ -602,7 +600,9 @@
       1117499396,
       1117501042,
       1117501103,
-      1117501186
+      1117501186,
+      1117501367,
+      1117501544
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🤒 Xabi Alonso Kol Palmerning «Chelsi» asosiy tarkibida yo‘qligini tushuntirdi",
-    "🗣 Evra Brunu haqida: «U ushbu «MYu» uchun o‘ta kuchli, ammo energetikasi menga yoqmaydi. Ronaldu «Yunayted» va terma jamoani tark etganining sabablaridan biri u bo‘lsa ajablanmayman»",
     "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
     "🏆 UEFA 4-yevrokubokni tashkil etishi mumkin. Variantlar orasida — Konferensiyalar ligasi analogi, kuchsiz ligalar chempionlari turniri va Kubok egalari kubogining qayta tiklanishi",
     "🗣 Sem Ellardays: «Men «MYu»ni APLda olib qolgan bo‘lardim. Shunchaki himoyani tartibga soling va muammosiz chuqurlikdan chiqib ketasiz. «Yunayted» futbolchilari raqiblardan kamroq mehnat qilishmoqda, juda ko‘plarning formasi o‘rtachadan past»",
@@ -897,13 +895,22 @@
     "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
     "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan",
     "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
-    "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi"
+    "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi",
+    "📊 Trafford — Daily Mail talqini bo‘yicha APLda mavsumning eng yaxshi transferi. Arauxoning «Barsa»dan «Liverpul»ga ijarasi — 5-o‘rinda, Andersonning «Man Siti»ga 116 mln funtlik o‘tishi — 7-o‘rinda",
+    "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»"
   ],
-  "queue": [],
-  "gemini_next": 1798208343.2473543,
+  "queue": [
+    {
+      "title": "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»",
+      "short": "Azar o‘zini Ronaldudan yomon bo‘lmagan deb hisoblaydi",
+      "body": "«Chelsi» va «Real»ning sobiq yarimhimoyachisi Eden Azar o‘yin sifatlari bo‘yicha Krishtianu Ronaldudan qolishmaganini ma'lum qildi. U faqat statistika borasidagina portugaliyalik yulduz bilan bir qatorda tura olmasligini tan oldi.\n\n«Agarda faqat statistikani olsak, men u bilan bir stolda o‘tira olmayman. Krishtianu tez orada 1000 ta gol uradi, men esa butun faoliyatim davomida 200 ta gol urganmanmi-yo‘qmi, bilmayman. Ammo futbol mahorati borasida — muayyan bir vaqtda ha», — dedi belgiyalik futbolchi.\n\nAzar o‘zini Ronaldudan ustun deb hisoblamasligini, lekin futbol sifatlari borasida unga hasad qiladigan yeri bo‘lmaganini ta'kidladi: «Maydonda u qilgan hamma narsani bajara olardim. Men qila olmagan narsa — har o‘yinda uchta gol urish edi».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/750/154/4/share/afc67b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117501544-azar-schitaet-chto-byl-ne-xuzhe-ronaldu-po-igrovym-kachestvam-mne-ne-v.html"
+    }
+  ],
+  "gemini_next": 1798213319.4665036,
   "recent_originals": [
-    "Бруну на вопрос о вылете «МЮ»: «С нами этого не произойдет. Уверен, мы больше не будем на 20-м месте. Я верю в команду»",
-    "Почеттино о 2:3 с «Арсеналом»: «МЮ» во 2-м тайме доминировал над чемпионом. По игре мы были чуть лучше, но поплатились за ошибки, которых не должны было допускать»",
     "Артета после 3:2 с «МЮ»: «В 1-м тайме «Арсенал» был великолепен, наше лидерство должно было быть весомее. Пенальти в наши ворота – что-то невероятное»",
     "Кин после 2:3 с «Арсеналом»: «Если «МЮ» в чем-то и хорош, так это в нахождении способов проигрывать. Идея продолжать в том же духе – нет, все должно быть по-другому»",
     "«МЮ» – единственный клуб АПЛ без выездных побед за 16 туров",
@@ -1051,7 +1058,9 @@
     "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
     "Ван Дейк может пропустить матч с «Халлом» из-за травмы, Собослаи и Муньос – из-за болезни. Араухо дисквалифицирован",
     "«Барколя нужно время, и «Ливерпуль» получит отдачу от инвестиций. Виртц уже играет гораздо лучше – остальным игрокам надо подтянуться до его уровня». Экс-хавбек «красных» Хатчинсон о клубе",
-    "Фердинанд опросил легенд футбола, верят ли они в вылет «МЮ» из АПЛ – Эвра удивил ответом 🤯"
+    "Фердинанд опросил легенд футбола, верят ли они в вылет «МЮ» из АПЛ – Эвра удивил ответом 🤯",
+    "Траффорд – лучший трансфер сезона в АПЛ по версии Daily Mail. Аренда Араухо из «Барсы» в «Ливерпуль» – 5-я, Андерсон в «Ман Сити» за 116 млн фунтов – 7-й",
+    "Азар считает, что был не хуже Роналду по игровым качествам: «Мне не в чем было ему завидовать. Чего я не мог, так это забивать по три гола за матч»"
   ],
   "daily": {
     "2026-12-24": [
@@ -1216,6 +1225,10 @@
       {
         "short": "Ferdinand afsonalar bilan MYu haqida so‘rov o‘tkazdi",
         "link": "https://t.me/premliga_uz/1316"
+      },
+      {
+        "short": "Trafford APLda mavsumning eng yaxshi transferi",
+        "link": "https://t.me/premliga_uz/1317"
       }
     ]
   },
