@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117468964,
-      1117468971,
       1117469008,
       1117469017,
       1117469049,
@@ -602,7 +600,9 @@
       1117497926,
       1117499107,
       1117499396,
-      1117501042
+      1117501042,
+      1117501103,
+      1117501186
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
-    "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi",
     "🤒 Xabi Alonso Kol Palmerning «Chelsi» asosiy tarkibida yo‘qligini tushuntirdi",
     "🗣 Evra Brunu haqida: «U ushbu «MYu» uchun o‘ta kuchli, ammo energetikasi menga yoqmaydi. Ronaldu «Yunayted» va terma jamoani tark etganining sabablaridan biri u bo‘lsa ajablanmayman»",
     "🤣 Morgan «Chelsi»ning «Aston Villa»dan uchralgan mag‘lubiyati haqida: «Men ko‘rgan eng kulgili Rojdestvo komediyalaridan biri»",
@@ -897,13 +895,22 @@
     "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»",
     "📝 Romano: «Manchester Yunayted» Pochettino so‘roviga ko‘ra yanvarda 2-3 ta transferni rejalashtirmoqda",
     "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
-    "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan"
+    "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan",
+    "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
+    "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi"
   ],
-  "queue": [],
-  "gemini_next": 1798194972.5134072,
+  "queue": [
+    {
+      "title": "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi",
+      "short": "Ferdinand afsonalar bilan MYu haqida so‘rov o‘tkazdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Rio Ferdinand futbol afsonalari o‘rtasida so‘rovnoma o‘tkazdi. U sobiq yulduzlardan «qizil iblislar»ning joriy mavsum yakunida Angliya Premyer-ligasidan tushib ketish ehtimoliga ishonish-ishonmasliklarini so‘ragan.\n\nFerdinandning so‘rovida ishtirok etgan afsonalar orasida Patris Evra o‘zining kutilmagan va hayratlanarli javobi bilan barchani taajjubda qoldirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/750/118/6/share/6accd3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117501186-ferdinand-oprosil-legend-futbola-veryat-li-oni-v-vylet-myu-iz-apl-evra.html"
+    }
+  ],
+  "gemini_next": 1798208343.2473543,
   "recent_originals": [
-    "Почеттино – первый тренер «МЮ», проигравший 5 из 6 матчей чемпионата. У Маурисио 1 победа за 8 игр в клубе",
-    "«МЮ» встретит Рождество на последнем месте в АПЛ впервые с 1936-го",
     "Бруну на вопрос о вылете «МЮ»: «С нами этого не произойдет. Уверен, мы больше не будем на 20-м месте. Я верю в команду»",
     "Почеттино о 2:3 с «Арсеналом»: «МЮ» во 2-м тайме доминировал над чемпионом. По игре мы были чуть лучше, но поплатились за ошибки, которых не должны было допускать»",
     "Артета после 3:2 с «МЮ»: «В 1-м тайме «Арсенал» был великолепен, наше лидерство должно было быть весомее. Пенальти в наши ворота – что-то невероятное»",
@@ -1051,7 +1058,9 @@
     "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»",
     "Романо: «Манчестер Юнайтед» планирует два-три январских трансфера по запросу Почеттино",
     "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
-    "Ван Дейк может пропустить матч с «Халлом» из-за травмы, Собослаи и Муньос – из-за болезни. Араухо дисквалифицирован"
+    "Ван Дейк может пропустить матч с «Халлом» из-за травмы, Собослаи и Муньос – из-за болезни. Араухо дисквалифицирован",
+    "«Барколя нужно время, и «Ливерпуль» получит отдачу от инвестиций. Виртц уже играет гораздо лучше – остальным игрокам надо подтянуться до его уровня». Экс-хавбек «красных» Хатчинсон о клубе",
+    "Фердинанд опросил легенд футбола, верят ли они в вылет «МЮ» из АПЛ – Эвра удивил ответом 🤯"
   ],
   "daily": {
     "2026-12-24": [
@@ -1208,6 +1217,10 @@
       {
         "short": "Van Deyk «Xall» bilan o‘ynay olmasligi mumkin",
         "link": "https://t.me/premliga_uz/1314"
+      },
+      {
+        "short": "Xatchinson Barkolya va Virts haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1315"
       }
     ]
   },
