@@ -303,7 +303,6 @@
       14431
     ],
     "sportsru": [
-      1117468894,
       1117468907,
       1117468912,
       1117468924,
@@ -602,7 +601,8 @@
       1117495859,
       1117495895,
       1117496865,
-      1117496956
+      1117496956,
+      1117497926
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📉 «Chelsi» APLda 10-o‘ringa tushib ketdi. Alonso jamoasi 16 turdan so‘ng «Arsenal»dan 14 ochko ortda qolmoqda",
     "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
     "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
     "🗣 «Yaxshi imkoniyatni qo‘ldan boy berdik»: Alonso «Chelsi» o‘yiniga baho berdi",
@@ -897,12 +896,12 @@
     "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi",
     "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
     "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
-    "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»"
+    "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»",
+    "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»"
   ],
   "queue": [],
-  "gemini_next": 1798168245.4958956,
+  "gemini_next": 1798173137.6943483,
   "recent_originals": [
-    "«Арсенал» определил Антонио Нусу главной трансферной целью на январь",
     "Защитник «Лидса» Мухаремович признался, что мечтает играть за «Барселону»",
     "«МЮ» выиграл 1 из 9 последних матчей во всех турнирах",
     "«Арсенал» лидирует в АПЛ после 16 туров. «Ман Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8, «МЮ» – последний",
@@ -1051,7 +1050,8 @@
     "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
     "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания",
     "Дзюба об интересе «Тоттенхэма»: «Зенит» обрубил сразу, Медведев и Миллер сказали: «Ты с ума сошел». С «Вест Хэмом» Дюков и Семак дали добро, меня после ЧМ могли забрать за 15-20 млн евро»",
-    "Зиркзе интересен «Наполи» и «Комо». «МЮ» может отдать форварда в аренду зимой"
+    "Зиркзе интересен «Наполи» и «Комо». «МЮ» может отдать форварда в аренду зимой",
+    "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»"
   ],
   "daily": {
     "2026-12-24": [
@@ -1192,9 +1192,12 @@
       {
         "short": "Dzyuba «Tottenxem» va «Vest Xem» qiziqishi haqida",
         "link": "https://t.me/premliga_uz/1309"
+      },
+      {
+        "short": "Alonso g'alaba va mag'lubiyatlar haqida",
+        "link": "https://t.me/premliga_uz/1310"
       }
     ]
   },
-  "digest_sent": "2026-12-24",
-  "last_error": "2026-12-25 02:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-24"
 }
