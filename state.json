@@ -900,7 +900,7 @@
     "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»"
   ],
   "queue": [],
-  "gemini_next": 1798160253.2439656,
+  "gemini_next": 1798168245.4958956,
   "recent_originals": [
     "«Арсенал» определил Антонио Нусу главной трансферной целью на январь",
     "Защитник «Лидса» Мухаремович признался, что мечтает играть за «Барселону»",
@@ -1195,5 +1195,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-24"
+  "digest_sent": "2026-12-24",
+  "last_error": "2026-12-25 02:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
