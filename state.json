@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117469257,
       1117469298,
       1117469350,
       1117469357,
@@ -602,7 +601,8 @@
       1117502422,
       1117502701,
       1117502969,
-      1117503691
+      1117503691,
+      1117503792
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Skoulz «MYu»ga Levandovskini ijaraga olishni taklif qildi: «MLS mavsumi faqat martda boshlanadi, Robertdan bir nechta gol siqib olish mumkin»",
     "🗣 Evra Brunu «MYu» sardori ekanidan norozi: «Muammo uning xatti-harakatida, sherigi adashganda qo‘l siltashida. U yetakchi emas. Yanvarda «Real» yoki «Barselona»ga o‘tib ketaversin»",
     "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan",
     "🚫 Auzilio «MYu»ga rad javobini berdi va «Tottenxem» sport direktori bo‘lishga yaqin. «Inter» sobiq menejerini mankunianliklarning natijalari qoniqtirmadi",
@@ -897,12 +896,12 @@
     "👋 Shou yozda «MYu»ni tark etadi. Klub 31 yoshli himoyachiga bu mavsumda tayanmoqda, biroq shartnoma yakunlangach qo‘yib yubormoqchi",
     "❌ «MYu» Nunyesga qiziqmayapti, dedi Romano: «Bu ma'lumotlar qayerdan olinayotganini bilmayman. Uning yanvardagi transferi ehtimoldan yiroq»",
     "👀 «Yuventus» Dorgu bo‘yicha so‘rov yubordi. «MYu» Patrikni ijaraga berishga tayyor emas",
-    "🗣 UEFA «Galatasaroy» muxlislarining falastinparvar bannerlari sabab tekshiruv boshladi, dedi klub prezidenti: «Gap siyosatda emas, gumanitar masalada. Chekinishimizni kutmang»"
+    "🗣 UEFA «Galatasaroy» muxlislarining falastinparvar bannerlari sabab tekshiruv boshladi, dedi klub prezidenti: «Gap siyosatda emas, gumanitar masalada. Chekinishimizni kutmang»",
+    "💻 Opta superkompyuteri talqiniga ko‘ra «Barsa» YeCHL favoritidir. «Real» — 2-o‘rinda, «PSJ» — 3, «Arsenal» va «Man Siti» kuchli beshlikda"
   ],
   "queue": [],
-  "gemini_next": 1798238866.9825535,
+  "gemini_next": 1798243557.131218,
   "recent_originals": [
-    "Кайседо обратился к болельщикам «Челси» перед матчем с «Астон Виллой»",
     "«Ипсвич» установил антирекорд английской Премьер-лиги",
     "«Арсенал» обыграл «Манчестер Юнайтед» и оставил манкунианцев на последнем месте в АПЛ",
     "Канчельскис об «МЮ»: «Последнее место – это позор, футболисты не понимают, за какой клуб играют. В наше время такого в жизни бы не допустили»",
@@ -1051,7 +1050,8 @@
     "Шоу покинет «МЮ» летом. Клуб рассчитывает на 31-летнего защитника в этом сезоне, но планирует отпустить его по окончании контракта (Фабрицио Романо)",
     "«МЮ» не интересуется Нуньесом, заявил Романо: «Не знаю, откуда берется эта информация. Его переход в январе маловероятен»",
     "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду",
-    "УЕФА начал расследование из-за пропалестинских баннеров фанатов «Галатасарая», заявил президент клуба: «Речь не о политике, а о гуманитарном вопросе. Не ждите, что мы отступим»"
+    "УЕФА начал расследование из-за пропалестинских баннеров фанатов «Галатасарая», заявил президент клуба: «Речь не о политике, а о гуманитарном вопросе. Не ждите, что мы отступим»",
+    "«Барса» – фаворит ЛЧ по версии суперкомпьютера Opta. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» и «Манчестер Сити» – в топ-5"
   ],
   "daily": {
     "2026-12-25": [
@@ -1120,6 +1120,10 @@
       {
         "short": "UEFA «Galatasaroy» bo‘yicha tekshiruv boshladi",
         "link": "https://t.me/premliga_uz/1326"
+      },
+      {
+        "short": "Opta YeCHL favoritlarini e'lon qildi",
+        "link": "https://t.me/premliga_uz/1327"
       }
     ]
   },
