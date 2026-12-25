@@ -899,16 +899,7 @@
     "👋 Shou yozda «MYu»ni tark etadi. Klub 31 yoshli himoyachiga bu mavsumda tayanmoqda, biroq shartnoma yakunlangach qo‘yib yubormoqchi",
     "❌ «MYu» Nunyesga qiziqmayapti, dedi Romano: «Bu ma'lumotlar qayerdan olinayotganini bilmayman. Uning yanvardagi transferi ehtimoldan yiroq»"
   ],
-  "queue": [
-    {
-      "title": "❌ «MYu» Nunyesga qiziqmayapti, dedi Romano: «Bu ma'lumotlar qayerdan olinayotganini bilmayman. Uning yanvardagi transferi ehtimoldan yiroq»",
-      "short": "«MYu» Nunyesga qiziqmayapti — Romano",
-      "body": "«Al-Hilol» hujumchisi Darvin Nunyes «Manchester Yunayted»ning qiziqishlari doirasiga kirmaydi. Insayder Fabritsio Romano ehtimoliy transfer haqidagi mish-mishlarni rad etdi.\n\n«Bu ma'lumotlar qayerdan olinayotganini tushunmayapman. Nunyes «Liverpul»dagi faoliyati orqali Angliya chempionatini yaxshi biladi. U Pochettino ta'kidlaganidek jangchi, biroq hozir, manbalarimga ko‘ra, yanvarda har qanday transfer amalga oshishi ehtimoldan ancha yiroq», — dedi Romano.\n\nNunyes Saudiya Arabistoni chempionatining joriy mavsumida 14 ta uchrashuvda 7 ta gol urdi va 2 ta golli uzatmani amalga oshirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/270/1/share/777880_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117502701-myu-rassmatrival-nunesa-dlya-usileniya-ataki-romano-oproverg-vozmozhny.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798227672.0928528,
   "recent_originals": [
     "«Ипсвич» уволил О’Нила после 0:4 с «Брайтоном». Команда идет 19-й в АПЛ и не побеждает 10 матчей подряд",
@@ -1249,6 +1240,10 @@
       {
         "short": "Shou yozda «MYu»dan ketadi",
         "link": "https://t.me/premliga_uz/1322"
+      },
+      {
+        "short": "«MYu» Nunyesga qiziqmayapti — Romano",
+        "link": "https://t.me/premliga_uz/1323"
       }
     ]
   },
