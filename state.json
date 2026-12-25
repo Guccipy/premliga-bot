@@ -1,7 +1,6 @@
 {
   "seen": {
     "britball": [
-      15580,
       15581,
       15582,
       15583,
@@ -300,11 +299,10 @@
       14523,
       14542,
       14475,
-      14431
+      14431,
+      14346
     ],
     "sportsru": [
-      1117468907,
-      1117468912,
       1117468924,
       1117468964,
       1117468971,
@@ -602,7 +600,9 @@
       1117495895,
       1117496865,
       1117496956,
-      1117497926
+      1117497926,
+      1117499107,
+      1117499396
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "❌ «Chelsi»ning «Aston Villa» darvozasiga urgan ikkita goli ofsayd tufayli bekor qilindi",
-    "🅰️ Manzambi 7 ta assist bilan 16-turdan so‘ng APLning eng yaxshi assistenti, Virts va Raysda 6 tadan uzatma bor. «Aston Villa» Yoanni yozda 70 mln yevroga sotib olgan",
-    "🗣 «Yaxshi imkoniyatni qo‘ldan boy berdik»: Alonso «Chelsi» o‘yiniga baho berdi",
     "🔝 Xoland The Telegraph talqini bo‘yicha ayni damda APLning eng yaxshi o‘yinchisi. Rays — 2-o‘rin, Gross — 3-o‘rin, Kalvert-Lyuin — 4-o‘rin, Edegor — 9-o‘rin, Virts — 10-o‘rin, Rodjers — 18-o‘rin",
     "👀 «Real», PSJ va «MYu» Kobelga qiziqmoqda. «Borussiya» darvozabon bilan shartnomani uzaytirmoqchi",
     "🤒 Xabi Alonso Kol Palmerning «Chelsi» asosiy tarkibida yo‘qligini tushuntirdi",
@@ -897,14 +894,31 @@
     "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
     "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
     "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»",
-    "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»"
+    "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»",
+    "📝 Romano: «Manchester Yunayted» Pochettino so‘roviga ko‘ra yanvarda 2-3 ta transferni rejalashtirmoqda",
+    "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
+    "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan"
   ],
-  "queue": [],
-  "gemini_next": 1798190176.9886293,
+  "queue": [
+    {
+      "title": "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
+      "short": "«Man Siti» Xolms Juniorni sotib oladi",
+      "body": "«Manchester Siti» mavsum yakunlangach, «Jirona» himoyachisi Xolms Juniorning transfer huquqini sotib oladi.\n\n«Shaharliklar» futbolchi 18 yoshga to‘ladigan avgust oyi boshida uning shartnomasidagi 10 million yevro miqdoridagi tovon pulini to‘lashadi. Junior keyingi mavsumda ijara asosida Kataloniya klubida qolishi kutilmoqda. Har ikki jamoa ham City Football Group xoldingi tarkibiga kiradi.\n\nIspaniya U17 terma jamoasi sardori bo‘lgan Junior yaqinda jahon vitse-chempioni bo‘ldi. U joriy mavsumda Segundaning 10 ta o‘yinida bitta gol urgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/910/7/share/f5992d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117499107-man-siti-kupit-xolmsa-dzhuniora-za-10-mln-evro-letom-i-ostavit-v-zhiro.html"
+    },
+    {
+      "title": "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan",
+      "short": "Van Deyk «Xall» bilan o‘ynay olmasligi mumkin",
+      "body": "«Liverpul»ning to‘rt futbolchisi APL 17-turidan o‘rin olgan «Xall»ga qarshi shanba kungi bahsni o‘tkazib yuborishi mumkin.\n\nHimoyachi Ronald Arauxo diskvalifikatsiya tufayli maydonga tushmaydi. Tizzasidagi jarohat sabab ketma-ket to‘rtta o‘yinni o‘tkazib yuborgan Virdjil van Deyk bu hafta ikkita mashg‘ulotda qatnashmadi. Viktor Munyos va Dominik Soboslai esa kasallik tufayli safdan chiqishi mumkin.\n\nXochsimon pay jarohatidan forig‘ bo‘lgan Jovanni Leoni esa «Xall» yoki 30-dekabr kungi «Aston Villa» bilan bahsda safga qaytishga tayyor. Rayan Gravenberx ham tovon jarohatidan tiklanmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/749/939/6/share/436463_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117499396-van-dejk-mozhet-propustit-match-s-xallom-iz-za-travmy-soboslai-i-munos.html"
+    }
+  ],
+  "gemini_next": 1798194972.5134072,
   "recent_originals": [
-    "Защитник «Лидса» Мухаремович признался, что мечтает играть за «Барселону»",
-    "«МЮ» выиграл 1 из 9 последних матчей во всех турнирах",
-    "«Арсенал» лидирует в АПЛ после 16 туров. «Ман Сити» отстает на 6 очков, «Брайтон» – на 7, «Ливерпуль» – на 8, «МЮ» – последний",
     "Почеттино – первый тренер «МЮ», проигравший 5 из 6 матчей чемпионата. У Маурисио 1 победа за 8 игр в клубе",
     "«МЮ» встретит Рождество на последнем месте в АПЛ впервые с 1936-го",
     "Бруну на вопрос о вылете «МЮ»: «С нами этого не произойдет. Уверен, мы больше не будем на 20-м месте. Я верю в команду»",
@@ -1051,7 +1065,10 @@
     "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания",
     "Дзюба об интересе «Тоттенхэма»: «Зенит» обрубил сразу, Медведев и Миллер сказали: «Ты с ума сошел». С «Вест Хэмом» Дюков и Семак дали добро, меня после ЧМ могли забрать за 15-20 млн евро»",
     "Зиркзе интересен «Наполи» и «Комо». «МЮ» может отдать форварда в аренду зимой",
-    "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»"
+    "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»",
+    "Романо: «Манчестер Юнайтед» планирует два-три январских трансфера по запросу Почеттино",
+    "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
+    "Ван Дейк может пропустить матч с «Халлом» из-за травмы, Собослаи и Муньос – из-за болезни. Араухо дисквалифицирован"
   ],
   "daily": {
     "2026-12-24": [
@@ -1196,9 +1213,12 @@
       {
         "short": "Alonso g'alaba va mag'lubiyatlar haqida",
         "link": "https://t.me/premliga_uz/1310"
+      },
+      {
+        "short": "MYu yanvarda 2-3 ta transfer rejalashtirmoqda",
+        "link": "https://t.me/premliga_uz/1312"
       }
     ]
   },
-  "digest_sent": "2026-12-24",
-  "last_error": "2026-12-25 09:06 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-24"
 }
