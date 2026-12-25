@@ -899,16 +899,7 @@
     "📊 Trafford — Daily Mail talqini bo‘yicha APLda mavsumning eng yaxshi transferi. Arauxoning «Barsa»dan «Liverpul»ga ijarasi — 5-o‘rinda, Andersonning «Man Siti»ga 116 mln funtlik o‘tishi — 7-o‘rinda",
     "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»",
-      "short": "Azar o‘zini Ronaldudan yomon bo‘lmagan deb hisoblaydi",
-      "body": "«Chelsi» va «Real»ning sobiq yarimhimoyachisi Eden Azar o‘yin sifatlari bo‘yicha Krishtianu Ronaldudan qolishmaganini ma'lum qildi. U faqat statistika borasidagina portugaliyalik yulduz bilan bir qatorda tura olmasligini tan oldi.\n\n«Agarda faqat statistikani olsak, men u bilan bir stolda o‘tira olmayman. Krishtianu tez orada 1000 ta gol uradi, men esa butun faoliyatim davomida 200 ta gol urganmanmi-yo‘qmi, bilmayman. Ammo futbol mahorati borasida — muayyan bir vaqtda ha», — dedi belgiyalik futbolchi.\n\nAzar o‘zini Ronaldudan ustun deb hisoblamasligini, lekin futbol sifatlari borasida unga hasad qiladigan yeri bo‘lmaganini ta'kidladi: «Maydonda u qilgan hamma narsani bajara olardim. Men qila olmagan narsa — har o‘yinda uchta gol urish edi».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/154/4/share/afc67b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117501544-azar-schitaet-chto-byl-ne-xuzhe-ronaldu-po-igrovym-kachestvam-mne-ne-v.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798213319.4665036,
   "recent_originals": [
     "Артета после 3:2 с «МЮ»: «В 1-м тайме «Арсенал» был великолепен, наше лидерство должно было быть весомее. Пенальти в наши ворота – что-то невероятное»",
@@ -1229,6 +1220,10 @@
       {
         "short": "Trafford APLda mavsumning eng yaxshi transferi",
         "link": "https://t.me/premliga_uz/1317"
+      },
+      {
+        "short": "Azar o‘zini Ronaldudan yomon bo‘lmagan deb hisoblaydi",
+        "link": "https://t.me/premliga_uz/1318"
       }
     ]
   },
