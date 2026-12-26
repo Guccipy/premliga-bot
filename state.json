@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Liverpul»da APLning so‘nggi 4 ta o‘yinida 1 ta g‘alaba bor. «Qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti",
-      "short": "«Liverpul» APLda mehmonda g‘alaba qozonolmayapti",
-      "body": "«Liverpul» APL o‘yinida «Xall» bilan durang o‘ynadi (1:1). Chempionatdagi so‘nggi 4 ta uchrashuvda merisaydliklar bor-yo‘g‘i bitta g‘alabaga erishishdi.\n\nUshbu ketma-ketlikda jamoa «Chelsi»ga imkoniyatni boy berdi (0:3), «Lids» bilan durang o‘ynadi (0:0) va «Tottenxem» ustidan g‘alaba qozondi (2:1). Qolaversa, «qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olishmayapti.\n\n«Liverpul»ning mehmondagi so‘nggi g‘alabasi 8-noyabr kuni «Kristal Pelas»ga qarshi o‘yinda (3:1) qayd etilgandi. Hozirda jamoa 17 turdan so‘ng 30 ochko to‘plab, jadvalda 4-o‘rinni egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/071/9/share/51d3ae_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117510719-u-liverpulya-1-pobeda-v-4-poslednix-matchax-apl-v-gostyax-krasnye-ne-p.html"
-    },
-    {
       "title": "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»",
       "short": "De Dzerbi Marmushning o‘yinidan norozi",
       "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi jamoa hujumchisi Omar Marmushning o‘yinini tanqid qildi. Misrlik futbolchi APLning 17-turidan o‘rin olgan «Bornmut»ga qarshi o‘yinda (1:0) maydonga tushmadi.\n\nDe Dzerbining ta'kidlashicha, Marmush yaxshi inson va yuqori saviyadagi futbolchi, ammo hozirda uning o‘yini «Tottenxem» darajasi uchun yetarli emas. Murabbiy o‘tgan haftada «Liverpul»ga qarshi bahsda u bundan ham ko‘prog‘iga qodirligini his qilganini va unga yordam berishi kerakligini aytdi.\n\nDe Dzerbining so‘zlariga ko‘ra, ba'zida murabbiy futbolchilarni bag‘riga bosib o‘pishi, ba'zan esa devorga tirab, bu klub darajasi uchun kam ekanini tushuntirishi lozim. Eslatib o‘tamiz, Marmush «Man Siti»dan 50+10 million funt sterling evaziga majburiy sotib olish sharti bilan ijaraga olingan.",
@@ -1157,6 +1149,10 @@
       {
         "short": "«Bavariya» Reshford bo‘yicha so‘rov yubordi",
         "link": "https://t.me/premliga_uz/1349"
+      },
+      {
+        "short": "«Liverpul» APLda mehmonda g‘alaba qozonolmayapti",
+        "link": "https://t.me/premliga_uz/1350"
       }
     ]
   },
