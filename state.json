@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117470348,
-      1117470408,
-      1117470428,
       1117470430,
       1117470455,
       1117470468,
@@ -602,7 +599,10 @@
       1117509528,
       1117509575,
       1117509672,
-      1117509903
+      1117509903,
+      1117509940,
+      1117510010,
+      1117510318
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»",
-    "📝 «Chelsi» Estevao uchun yangi shartnoma tayyorlamoqdami? Fabritsio Romano vaziyatga oydinlik kiritdi",
-    "🗣 Rafinya Erling Xoland bilan shaxsiy suhbati tafsilotlarini oshkor qildi",
     "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
     "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
     "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»",
@@ -897,14 +894,31 @@
     "🗣 Smertin Beylning tezligi haqida: «Uni quvib yetishning iloji yo‘q. U Smolov bilan shunday qilganida, darhol APLdagi o‘zimni esladim. Fedya qanday qilib yugurmasligi mumkin edi? Yevroda buning iloji yo‘q»",
     "🗣 Pochettino «Nottingem»ga qarshi o‘yin oldidan: «G‘alaba qozonishimiz shart. «MYu» rejasi — raqib maydonida ustunlik qilish va ularga tezkor hujum berishmaslik. O‘yinni nazorat qilishga harakat qilamiz»",
     "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
-    "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10"
+    "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10",
+    "📉 Arbeloaning «Fulxem»i ketma-ket 10 ta o‘yindan beri g‘alaba qozonmayapti — bugun «Brayton»ga qarshi 0:4. Jamoa xavfli hududga tushib ketishi mumkin",
+    "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
+    "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan"
   ],
-  "queue": [],
-  "gemini_next": 1798309270.2127626,
+  "queue": [
+    {
+      "title": "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
+      "short": "Tottenxem 5 ta o'yindan so'ng ilk bor yutdi",
+      "body": "«Tottenxem» g‘alabasiz seriyasiga chek qo‘ydi. Roberto De Dzerbi shogirdlari APLning 17-turida «Bornmut» ustidan 1:0 hisobida g‘alaba qozondi.\n\nBungacha jamoa «Fulxem» (1:1) va «Arsenal» (1:1) bilan durang o‘ynagan, «Xall» (0:2) hamda «Liverpul»ga (1:2) mag‘lub bo‘lgandi.\n\n«Shporlar» 23 ochko to‘plagan holda turnir jadvalida 11-o‘rinda bormoqda. Jamoa 29-dekabr kuni «Brayton»ni qabul qiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/001/0/share/87c561_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117510010-tottenxem-vyigral-vpervye-za-5-matchej-komanda-de-dzerbi-na-11-m-meste.html"
+    },
+    {
+      "title": "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
+      "short": "Zabarniy eng qimmat ukrainalik futbolchi",
+      "body": "Ilya Zabarniy Transfermarkt talqini bo‘yicha ukrainalik futbolchilar orasida eng yuqori bozor bahosiga ega. «PSJ» himoyachisi 45 million yevroga baholanmoqda.\n\nUndan keyingi o‘rinlarni «Brentford» yarimhimoyachisi Yegor Yarmolyuk (35 mln yevro) va «Everton» himoyachisi Vitaliy Mikolenko (27 mln yevro) egallagan. Georgiy Sudakov («Benfika») esa 25 million yevro bilan to‘rtinchi o‘rinda.\n\nMixail Mudrik («Tottenxem»), Andrey Lunin («Real»), Viktor Sigankov («Ayaks») va Artyom Dovbik («Bolonya») 10 million yevro narx bilan 9-14-o‘rinlarni bo‘lishib turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/031/8/share/a39eaf_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117510318-zabarnyj-za-45-mln-evro-samyj-dorogoj-ukrainskij-igrok-na-transfermark.html"
+    }
+  ],
+  "gemini_next": 1798313840.6834667,
   "recent_originals": [
-    "Кантона о правых у власти: «Есть партии, которые пользуются отчаянием – из-за этого Гитлер пришел к власти в 1933-м. Наличие примера в прошлом – наше единственное преимущество»",
-    "Невилл про 2:3 с «Арсеналом»: «Последние 25 минут матча – это лучшее, что я видел в исполнении «МЮ» за долгое время. Команда чувствовала себя уверенно в схеме 5-2-3»",
-    "Чичарито: «Роналду забил 52 гола за Португалию до 30 лет, а после – 83. Если вам уже за 30 и вы задаетесь вопросом, не поздно ли стать в чем-то лучше, – знайте: после 30 он забил больше»",
     "Кин – Ричардсу об игре Рэшфорда: «Ты защищаешь его, вы приятели, выпивали на прошлой неделе, стоит что-то сказать – начинаешь обижаться». Майка ответил: «Я сохраняю объективность»",
     "«Ноттингем Форест» победил «Эвертон» и продлил беспроигрышную серию до пяти матчей",
     "Доннарумма может покинуть «Манчестер Сити» и вернуться в Италию",
@@ -1051,7 +1065,10 @@
     "Смертин о скорости Бэйла: «Догнать невозможно. Когда он такое провернул со Смоловым, сразу себя в АПЛ вспомнил. Ну как Федя мог не побежать? На Евро такое невозможно»",
     "Почеттино перед «Ноттингемом»: «Мы обязаны побеждать. План «МЮ» – доминировать на чужой половине поля и не позволять сопернику быстро атаковать. Постараемся контролировать игру»",
     "«Ливерпулю» интересен Бальде, защитник «Барсы» открыт к переходу. Каталонцы готовы продать игрока или отдать в аренду, в ближайшие дни начнутся переговоры (Санти Ауна)",
-    "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й"
+    "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й",
+    "«Фулхэм» Арбелоа не побеждает 10 матчей подряд – сегодня 0:4 с «Брайтоном». Команда может опуститься в зону вылета",
+    "«Тоттенхэм» выиграл впервые за 5 матчей. Команда Де Дзерби на 11-м месте в АПЛ",
+    "Забарный за 45 млн евро – самый дорогой украинский игрок по версии Transfermarkt, Ярмолюк стоит 35 млн, Судаков – 25 млн, Мудрик, Лунин, Цыганков, Довбик – по 10 млн"
   ],
   "daily": {
     "2026-12-25": [
@@ -1180,6 +1197,10 @@
       {
         "short": "«Man Siti» eng qimmat tarkibga ega",
         "link": "https://t.me/premliga_uz/1343"
+      },
+      {
+        "short": "Fulxem 10 o'yindan beri g'alaba qozonmayapti",
+        "link": "https://t.me/premliga_uz/1344"
       }
     ]
   },
