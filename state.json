@@ -303,11 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117470430,
-      1117470455,
-      1117470468,
-      1117470535,
-      1117470596,
       1117470665,
       1117470681,
       1117470692,
@@ -602,7 +597,12 @@
       1117509903,
       1117509940,
       1117510010,
-      1117510318
+      1117510318,
+      1117510565,
+      1117510414,
+      1117510570,
+      1117510719,
+      1117510785
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 Vitinya The Guardian talqini bo‘yicha yilning eng yaxshi o‘yinchilari reytingida 11-o‘rinda. Rafinya — 12, Rays — 13, Kubarsi — 16, Vinisius — 24, Brunu — 31, Valverde — 39",
-    "✍️ Inkapie «Arsenal» bilan shartnomasini 2032-yilgacha uzaytirdi. Himoyachining maoshi oshdi",
-    "🗣 Pep Kloppga: «O‘yin rejangni topish uchun sarflangan millionlab soat sabab hali ham jahlim chiqqan. Ammo senga qoyil qolaman»",
     "🗣 Lammens «Nottingem» bilan o‘yin oldidan: «Bir nechta g‘alabadan so‘ng vaziyat keskin o‘zgarishi mumkin. «MYu» bu o‘yinga hayotimizdagi eng muhimi kabi munosabatda bo‘lishi kerak»",
     "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»",
     "👀 Fabritsio Romano «Arsenal»ning 100 mln funtlik hujumchiga qiziqishini tasdiqladi",
@@ -897,15 +894,31 @@
     "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10",
     "📉 Arbeloaning «Fulxem»i ketma-ket 10 ta o‘yindan beri g‘alaba qozonmayapti — bugun «Brayton»ga qarshi 0:4. Jamoa xavfli hududga tushib ketishi mumkin",
     "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
-    "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan"
+    "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
+    "🎯 «Bavariya» Reshford bo‘yicha so‘rov yubordi. «MYu» hujumchisi myunxenliklarning yanvar oyidagi short-listida",
+    "📊 «Liverpul»da APLning so‘nggi 4 ta o‘yinida 1 ta g‘alaba bor. «Qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti",
+    "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1798313840.6834667,
+  "queue": [
+    {
+      "title": "📊 «Liverpul»da APLning so‘nggi 4 ta o‘yinida 1 ta g‘alaba bor. «Qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti",
+      "short": "«Liverpul» APLda mehmonda g‘alaba qozonolmayapti",
+      "body": "«Liverpul» APL o‘yinida «Xall» bilan durang o‘ynadi (1:1). Chempionatdagi so‘nggi 4 ta uchrashuvda merisaydliklar bor-yo‘g‘i bitta g‘alabaga erishishdi.\n\nUshbu ketma-ketlikda jamoa «Chelsi»ga imkoniyatni boy berdi (0:3), «Lids» bilan durang o‘ynadi (0:0) va «Tottenxem» ustidan g‘alaba qozondi (2:1). Qolaversa, «qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olishmayapti.\n\n«Liverpul»ning mehmondagi so‘nggi g‘alabasi 8-noyabr kuni «Kristal Pelas»ga qarshi o‘yinda (3:1) qayd etilgandi. Hozirda jamoa 17 turdan so‘ng 30 ochko to‘plab, jadvalda 4-o‘rinni egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/071/9/share/51d3ae_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117510719-u-liverpulya-1-pobeda-v-4-poslednix-matchax-apl-v-gostyax-krasnye-ne-p.html"
+    },
+    {
+      "title": "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»",
+      "short": "De Dzerbi Marmushning o‘yinidan norozi",
+      "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi jamoa hujumchisi Omar Marmushning o‘yinini tanqid qildi. Misrlik futbolchi APLning 17-turidan o‘rin olgan «Bornmut»ga qarshi o‘yinda (1:0) maydonga tushmadi.\n\nDe Dzerbining ta'kidlashicha, Marmush yaxshi inson va yuqori saviyadagi futbolchi, ammo hozirda uning o‘yini «Tottenxem» darajasi uchun yetarli emas. Murabbiy o‘tgan haftada «Liverpul»ga qarshi bahsda u bundan ham ko‘prog‘iga qodirligini his qilganini va unga yordam berishi kerakligini aytdi.\n\nDe Dzerbining so‘zlariga ko‘ra, ba'zida murabbiy futbolchilarni bag‘riga bosib o‘pishi, ba'zan esa devorga tirab, bu klub darajasi uchun kam ekanini tushuntirishi lozim. Eslatib o‘tamiz, Marmush «Man Siti»dan 50+10 million funt sterling evaziga majburiy sotib olish sharti bilan ijaraga olingan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/078/5/share/de1561_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117510785-de-dzerbi-raskritikoval-marmusha-to-chto-on-pokazyvaet-nedostatochno-d.html"
+    }
+  ],
+  "gemini_next": 1798318643.9269755,
   "recent_originals": [
-    "Кин – Ричардсу об игре Рэшфорда: «Ты защищаешь его, вы приятели, выпивали на прошлой неделе, стоит что-то сказать – начинаешь обижаться». Майка ответил: «Я сохраняю объективность»",
-    "«Ноттингем Форест» победил «Эвертон» и продлил беспроигрышную серию до пяти матчей",
-    "Доннарумма может покинуть «Манчестер Сити» и вернуться в Италию",
-    "«Манчестер Юнайтед» может обменять Нуссаира Мазрауи на Арчи Брауна",
     "Рождественское проклятие АПЛ: что история говорит о шансах «Манчестер Юнайтед» на спасение",
     "Жозе Моуринью ответил на слухи о январском трансфере Винисиуса Жуниора в «Арсенал»",
     "«Борнмут» подходит к матчу с «Тоттенхэмом» с шестиматчевой безвыигрышной серией",
@@ -1051,67 +1064,13 @@
     "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й",
     "«Фулхэм» Арбелоа не побеждает 10 матчей подряд – сегодня 0:4 с «Брайтоном». Команда может опуститься в зону вылета",
     "«Тоттенхэм» выиграл впервые за 5 матчей. Команда Де Дзерби на 11-м месте в АПЛ",
-    "Забарный за 45 млн евро – самый дорогой украинский игрок по версии Transfermarkt, Ярмолюк стоит 35 млн, Судаков – 25 млн, Мудрик, Лунин, Цыганков, Довбик – по 10 млн"
+    "Забарный за 45 млн евро – самый дорогой украинский игрок по версии Transfermarkt, Ярмолюк стоит 35 млн, Судаков – 25 млн, Мудрик, Лунин, Цыганков, Довбик – по 10 млн",
+    "«Бавария» сделала запрос по Рэшфорду. Форвард «МЮ» – в шорт-листе мюнхенцев на январское окно",
+    "«Реал» и «Арсенал» опровергли переговоры по Винисиусу, но посредники связались с лондонцами по поводу возможной аренды вингера в январе (TEAMtalk)",
+    "У «Ливерпуля» 1 победа в 4 последних матчах АПЛ. В гостях «красные» не побеждают в 3 играх кряду – с ноября",
+    "Де Дзерби раскритиковал Мармуша: «То, что он показывает, недостаточно для уровня «Тоттенхэма». Иногда тренер должен обнимать и целовать игроков, а иногда – прижать к стене»"
   ],
   "daily": {
-    "2026-12-25": [
-      {
-        "short": "Dzyuba «Tottenxem» va «Vest Xem» qiziqishi haqida",
-        "link": "https://t.me/premliga_uz/1309"
-      },
-      {
-        "short": "Alonso g'alaba va mag'lubiyatlar haqida",
-        "link": "https://t.me/premliga_uz/1310"
-      },
-      {
-        "short": "MYu yanvarda 2-3 ta transfer rejalashtirmoqda",
-        "link": "https://t.me/premliga_uz/1312"
-      },
-      {
-        "short": "«Man Siti» Xolms Juniorni sotib oladi",
-        "link": "https://t.me/premliga_uz/1313"
-      },
-      {
-        "short": "Van Deyk «Xall» bilan o‘ynay olmasligi mumkin",
-        "link": "https://t.me/premliga_uz/1314"
-      },
-      {
-        "short": "Xatchinson Barkolya va Virts haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1315"
-      },
-      {
-        "short": "Ferdinand afsonalar bilan MYu haqida so‘rov o‘tkazdi",
-        "link": "https://t.me/premliga_uz/1316"
-      },
-      {
-        "short": "Trafford APLda mavsumning eng yaxshi transferi",
-        "link": "https://t.me/premliga_uz/1317"
-      },
-      {
-        "short": "Azar o‘zini Ronaldudan yomon bo‘lmagan deb hisoblaydi",
-        "link": "https://t.me/premliga_uz/1318"
-      },
-      {
-        "short": "APLning 7 klubi xG antirekordida",
-        "link": "https://t.me/premliga_uz/1319"
-      },
-      {
-        "short": "Van der Sar YeCHL-2008 finalini yodga oldi",
-        "link": "https://t.me/premliga_uz/1320"
-      },
-      {
-        "short": "Dzyuba Xalk va Vinisiusni taqqosladi",
-        "link": "https://t.me/premliga_uz/1321"
-      },
-      {
-        "short": "Shou yozda «MYu»dan ketadi",
-        "link": "https://t.me/premliga_uz/1322"
-      },
-      {
-        "short": "«MYu» Nunyesga qiziqmayapti — Romano",
-        "link": "https://t.me/premliga_uz/1323"
-      }
-    ],
     "2026-12-26": [
       {
         "short": "«Yuventus» Dorgu bo‘yicha so‘rov yubordi",
@@ -1192,6 +1151,12 @@
       {
         "short": "Zabarniy eng qimmat ukrainalik futbolchi",
         "link": "https://t.me/premliga_uz/1346"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "short": "«Bavariya» Reshford bo‘yicha so‘rov yubordi",
+        "link": "https://t.me/premliga_uz/1349"
       }
     ]
   },
