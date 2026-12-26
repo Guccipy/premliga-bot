@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117469992,
-      1117470150,
-      1117470219,
-      1117470316,
       1117470348,
       1117470408,
       1117470428,
@@ -602,7 +598,11 @@
       1117508929,
       1117509130,
       1117509265,
-      1117509353
+      1117509353,
+      1117509528,
+      1117509575,
+      1117509672,
+      1117509903
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "❌ «Aston Villa» Garnachoni «Chelsi»dan sotib olishni istamayapti. Vinger APL mavsumida bor-yo‘g‘i 34 daqiqa o‘ynadi",
-    "🚨 «Aston Villa» bilan o‘yin vaqtida Palmerning uyi tunab ketildi. «Chelsi» yarimhimoyachisining sevgilisi uyda bo‘lgan va o‘g‘irlikni keyinroq sezgan",
-    "🎙 Andoni Iraola «Portu»ga mag‘lub bo‘lingan o‘yindagi bahsli almashtirishlarni tushuntirdi",
-    "📉 «Liverpul» yevrokuboklarda tarixiy antirekord o‘rnatdi",
     "🗣 APL sobiq hakami Skott: «Klublar faqat uzoq ushlab turishlar uchun penalti kutishadi. Maguayr va Gabriel kurashi bunga mos emas, Garri hakamlarni aldashga urinib yiqilgan»",
     "📝 «Chelsi» Estevao uchun yangi shartnoma tayyorlamoqdami? Fabritsio Romano vaziyatga oydinlik kiritdi",
     "🗣 Rafinya Erling Xoland bilan shaxsiy suhbati tafsilotlarini oshkor qildi",
@@ -897,15 +893,40 @@
     "🗣 Virts «Liverpul»dagi debyut mavsumidagi tanqidlar haqida: «Bu meni unchalik tashvishlantirmadi. O‘z o‘yinimga hammadan ko‘ra o‘zim eng yaxshi baho bera olaman. Hozir gol urmasang va assist bermasang, demak yomon o‘ynabsan»",
     "⚽️ Jekson APL joriy mavsumidagi 10-golini urdi — faqat Xolandda ko‘proq (15). «Aston Villa» chempionatda ketma-ket 13 ta o‘yindan beri mag‘lub bo‘lmayapti",
     "🗣 Smertin 2003-yilda jarrohlik amaliyotidan so‘ng Uelsga qarshi pley-offga tayyorgarlik haqida: «Ertalab yugurish mashqlari, boshida hatto qonli suyuqlik oqardi — jarohat hali bitmagandi. Kechqurun — suzish havzasida, murabbiy men bilan birga tushardi»",
-    "😳 «Arsenal» muxlisi Anri haykali bilan Rojdestvo kechki ovqatini uyushtirdi — uni bezatdi va hatto ovqatidan ulashdi"
+    "😳 «Arsenal» muxlisi Anri haykali bilan Rojdestvo kechki ovqatini uyushtirdi — uni bezatdi va hatto ovqatidan ulashdi",
+    "🗣 Smertin Beylning tezligi haqida: «Uni quvib yetishning iloji yo‘q. U Smolov bilan shunday qilganida, darhol APLdagi o‘zimni esladim. Fedya qanday qilib yugurmasligi mumkin edi? Yevroda buning iloji yo‘q»",
+    "🗣 Pochettino «Nottingem»ga qarshi o‘yin oldidan: «G‘alaba qozonishimiz shart. «MYu» rejasi — raqib maydonida ustunlik qilish va ularga tezkor hujum berishmaslik. O‘yinni nazorat qilishga harakat qilamiz»",
+    "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
+    "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10"
   ],
-  "queue": [],
-  "gemini_next": 1798304317.903517,
+  "queue": [
+    {
+      "title": "🗣 Pochettino «Nottingem»ga qarshi o‘yin oldidan: «G‘alaba qozonishimiz shart. «MYu» rejasi — raqib maydonida ustunlik qilish va ularga tezkor hujum berishmaslik. O‘yinni nazorat qilishga harakat qilamiz»",
+      "short": "Pochettino «Nottingem» bilan o‘yin haqida",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL doirasidagi «Nottingem Forest»ga qarshi o‘yin oldidan o‘z fikrlari bilan o‘rtoqlashdi. Jamoalar ertaga Toshkent vaqti bilan 21:30 da to‘qnash kelishadi.\n\nPochettinoning ta'kidlashicha, «MYu» ushbu bahsda albatta g‘alaba qozonishi shart. Murabbiyning rejasi raqib maydonida ustunlik qilish, to‘pga ko‘proq egalik qilish va «Nottingem»ning tezkor qarshi hujumlariga yo‘l qo‘ymaslikdan iborat. APLning 16 turidan so‘ng «MYu» 11 ochko bilan 20-o‘rinni egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/750/957/5/share/7c487f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117509575-pochettino-pered-igroj-s-nottingemom-plan-myu-dominirovat-na-chuzhoj-p.html"
+    },
+    {
+      "title": "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
+      "short": "«Liverpul» Baldega qiziqish bildirmoqda",
+      "body": "Jurnalist Santi Auna xabariga ko‘ra, «Barselona»ning chap qanot himoyachisi Alexandro Balde «Liverpul»ga o‘tish variantini ko‘rib chiqishga tayyor. Mersisaydliklar avvalroq 23 yoshli futbolchiga qiziqish bildirgan edi.\n\nYaqin kunlarda futbolchining agenti Xorxe Mendes har ikkala klub bilan muzokaralar o‘tkazishi kutilmoqda. «Barselona» Baldeni sotishga yoki keyinchalik sotib olish majburiyati bilan ijaraga berishga tayyor. Ushbu mavsumda Balde La Ligada 4 ta o‘yinda 1 ta assist qayd etgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/750/967/2/share/330de7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117509672-balde-otkryt-k-perexodu-v-liverpul-barsa-gotova-prodat-zashhitnika-v-b.html"
+    },
+    {
+      "title": "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10",
+      "short": "«Man Siti» eng qimmat tarkibga ega",
+      "body": "Transfermarkt portali dunyo futbol klublarining eng qimmat tarkiblari reytingini yangiladi. Ro‘yxatni 1,49 milliard yevro qiymat bilan «Manchester Siti» boshqarib bormoqda. Kuchli yigirmalikka APLning 11 ta vakili kirdi.\n\nReytingda 2-o‘rinni «Real Madrid» (1,47 mlrd €), 3-o‘rinni «PSJ» (1,38 mlrd €) va 4-o‘rinni «Barselona» (1,35 mlrd €) egalladi. APL klublaridan «Arsenal» 5-o‘rinda (1,33 mlrd €), «Liverpul» 6-o‘rinda (1,15 mlrd €), «Chelsi» 7-o‘rinda (1,14 mlrd €), «Tottenxem» 9-o‘rinda (842 mln €) va «MYu» 10-o‘rinda (805 mln €) joylashdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/750/990/3/share/046aac_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117509903-u-man-siti-samyj-dorogoj-sostav-v-mire-po-versii-transfermarkt-real-2-.html"
+    }
+  ],
+  "gemini_next": 1798309270.2127626,
   "recent_originals": [
-    "Кризис «Манчестер Юнайтед», ошибки Доннаруммы и мечты «Лидса»: пять главных тем 16-го тура АПЛ",
-    "Дэвид Мойес и бесконечные страдания «Эвертона»: пришло ли время перемен?",
-    "«Арсенал» и «Манчестер Сити» претендуют на Дживайро Рида",
-    "Иан Райт назвал нападающего, способного спасти «Манчестер Юнайтед» от вылета",
     "Кантона о правых у власти: «Есть партии, которые пользуются отчаянием – из-за этого Гитлер пришел к власти в 1933-м. Наличие примера в прошлом – наше единственное преимущество»",
     "Невилл про 2:3 с «Арсеналом»: «Последние 25 минут матча – это лучшее, что я видел в исполнении «МЮ» за долгое время. Команда чувствовала себя уверенно в схеме 5-2-3»",
     "Чичарито: «Роналду забил 52 гола за Португалию до 30 лет, а после – 83. Если вам уже за 30 и вы задаетесь вопросом, не поздно ли стать в чем-то лучше, – знайте: после 30 он забил больше»",
@@ -1051,7 +1072,11 @@
     "Виртц о критике в дебютном сезоне в «Ливерпуле»: «Меня это не особо волновало. Я лучше всех могу оценить свою игру. Сейчас, если ты не забил и не отдал ассист, значит, сыграл плохо»",
     "Джексон забил 10-й гол в сезоне АПЛ – больше только у Холанда (15). «Астон Вилла» не проигрывает 13 матчей подряд в чемпионате",
     "Смертин о подготовке к стыкам с Уэльсом в 2003-м после операции: «Утром беговые упражнения, поначалу даже сукровица текла – рана еще не зажила. Вечером – в бассейне, тренер со мной залезал»",
-    "Фанат «Арсенала» устроил рождественский ужин с памятником Анри – украсил и даже поделился с ним порцией еды 😳"
+    "Фанат «Арсенала» устроил рождественский ужин с памятником Анри – украсил и даже поделился с ним порцией еды 😳",
+    "Смертин о скорости Бэйла: «Догнать невозможно. Когда он такое провернул со Смоловым, сразу себя в АПЛ вспомнил. Ну как Федя мог не побежать? На Евро такое невозможно»",
+    "Почеттино перед «Ноттингемом»: «Мы обязаны побеждать. План «МЮ» – доминировать на чужой половине поля и не позволять сопернику быстро атаковать. Постараемся контролировать игру»",
+    "«Ливерпулю» интересен Бальде, защитник «Барсы» открыт к переходу. Каталонцы готовы продать игрока или отдать в аренду, в ближайшие дни начнутся переговоры (Санти Ауна)",
+    "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й"
   ],
   "daily": {
     "2026-12-25": [
@@ -1164,6 +1189,10 @@
       {
         "short": "Muxlis Anri haykali bilan ovqatlandi",
         "link": "https://t.me/premliga_uz/1338"
+      },
+      {
+        "short": "Smertin Beylning tezligi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1339"
       }
     ]
   },
