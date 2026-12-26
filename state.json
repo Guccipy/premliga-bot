@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
-      "short": "«Liverpul» Baldega qiziqish bildirmoqda",
-      "body": "Jurnalist Santi Auna xabariga ko‘ra, «Barselona»ning chap qanot himoyachisi Alexandro Balde «Liverpul»ga o‘tish variantini ko‘rib chiqishga tayyor. Mersisaydliklar avvalroq 23 yoshli futbolchiga qiziqish bildirgan edi.\n\nYaqin kunlarda futbolchining agenti Xorxe Mendes har ikkala klub bilan muzokaralar o‘tkazishi kutilmoqda. «Barselona» Baldeni sotishga yoki keyinchalik sotib olish majburiyati bilan ijaraga berishga tayyor. Ushbu mavsumda Balde La Ligada 4 ta o‘yinda 1 ta assist qayd etgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/967/2/share/330de7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117509672-balde-otkryt-k-perexodu-v-liverpul-barsa-gotova-prodat-zashhitnika-v-b.html"
-    },
-    {
       "title": "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10",
       "short": "«Man Siti» eng qimmat tarkibga ega",
       "body": "Transfermarkt portali dunyo futbol klublarining eng qimmat tarkiblari reytingini yangiladi. Ro‘yxatni 1,49 milliard yevro qiymat bilan «Manchester Siti» boshqarib bormoqda. Kuchli yigirmalikka APLning 11 ta vakili kirdi.\n\nReytingda 2-o‘rinni «Real Madrid» (1,47 mlrd €), 3-o‘rinni «PSJ» (1,38 mlrd €) va 4-o‘rinni «Barselona» (1,35 mlrd €) egalladi. APL klublaridan «Arsenal» 5-o‘rinda (1,33 mlrd €), «Liverpul» 6-o‘rinda (1,15 mlrd €), «Chelsi» 7-o‘rinda (1,14 mlrd €), «Tottenxem» 9-o‘rinda (842 mln €) va «MYu» 10-o‘rinda (805 mln €) joylashdi.",
@@ -1189,6 +1181,10 @@
       {
         "short": "Pochettino «Nottingem» bilan o‘yin haqida",
         "link": "https://t.me/premliga_uz/1341"
+      },
+      {
+        "short": "«Liverpul» Baldega qiziqish bildirmoqda",
+        "link": "https://t.me/premliga_uz/1342"
       }
     ]
   },
