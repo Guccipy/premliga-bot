@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117470665,
-      1117470681,
-      1117470692,
-      1117471147,
       1117471182,
       1117471307,
       1117471352,
@@ -602,7 +598,11 @@
       1117510414,
       1117510570,
       1117510719,
-      1117510785
+      1117510785,
+      1117510779,
+      1117510872,
+      1117511049,
+      1117511160
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Lammens «Nottingem» bilan o‘yin oldidan: «Bir nechta g‘alabadan so‘ng vaziyat keskin o‘zgarishi mumkin. «MYu» bu o‘yinga hayotimizdagi eng muhimi kabi munosabatda bo‘lishi kerak»",
-    "🗣 Maresca Donnarummaning «Xall»ga qarshi o‘yini haqida: «Odamlar u mening g‘oyalarimga mos kelmaydi deb o‘ylashi mumkin, ammo bu uning birinchi bunday xatosi. Shunday bo‘lib turadi — biz darvozabonlardan imkonsiz narsani talab qilmaymiz»",
-    "👀 Fabritsio Romano «Arsenal»ning 100 mln funtlik hujumchiga qiziqishini tasdiqladi",
-    "😡 Fabritsio Romano: «Manchester Yunayted» Jey Jey Gabrielning ketishidan g'azabda»",
     "📝 «Liverpul» Aleksis Mak Allisterga yangi shartnoma taklif qildi",
     "👀 «Napoli» yanvarda Joshua Zirkzeni sotib olish variantini ko'rib chiqmoqda — Romano",
     "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
@@ -897,15 +893,40 @@
     "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
     "🎯 «Bavariya» Reshford bo‘yicha so‘rov yubordi. «MYu» hujumchisi myunxenliklarning yanvar oyidagi short-listida",
     "📊 «Liverpul»da APLning so‘nggi 4 ta o‘yinida 1 ta g‘alaba bor. «Qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti",
-    "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»"
+    "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»",
+    "📊 «Liverpul» 2026-yilda o‘yinlarining 48 foizida g‘alaba qozondi — bu 2017-yildan beridagi eng yomon natija",
+    "📉 Isakda barcha musobaqalardagi so‘nggi 7 ta o‘yinda 0+0. Shved APLdagi dastlabki 9 o‘yinda 7 ta gol urgandi",
+    "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
+    "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»"
   ],
-  "queue": [],
-  "gemini_next": 1798318643.9269755,
+  "queue": [
+    {
+      "title": "📉 Isakda barcha musobaqalardagi so‘nggi 7 ta o‘yinda 0+0. Shved APLdagi dastlabki 9 o‘yinda 7 ta gol urgandi",
+      "short": "Isak so‘nggi 7 o‘yinda gol urolmadi",
+      "body": "«Liverpul» hujumchisi Aleksander Isak APLning «Xall»ga qarshi uchrashuvida (1:1) gol ura olmadi. Bu shved futbolchisining barcha musobaqalarda raqiblar darvozasini ishg‘ol eta olmagan ketma-ket 7-o‘yini bo‘ldi. U ushbu oraliqda assist ham qayd etmadi.\n\nIsak so‘nggi bor YeCHLda «Bryugge»ga (3:0), APLda esa «Kristal Pelas»ga (3:1) qarshi o‘yinda gol urgan edi.\n\nJoriy APL mavsumida Isak 16 ta o‘yinda 7 ta gol urishga erishgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/087/2/share/e810ad_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117510872-isak-ne-zabivaet-7-matchej-vo-vsex-turnirax-shved-zabil-7-golov-v-perv.html"
+    },
+    {
+      "title": "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
+      "short": "Xaland APLda ketma-ket 6-o‘yinda gol urdi",
+      "body": "«Manchester Siti» hujumchisi Erling Xaland joriy mavsumda klub va terma jamoa miqyosidagi 29 ta o‘yinda 28 ta gol urishga erishdi. Norvegiyalik hujumchi «Nyukasl»ga qarshi bahsda o‘z hisobiga gol yozdirib qo‘ydi.\n\nErling Angliya chempionatida ketma-ket 6-o‘yinda raqiblar darvozasini ishg‘ol etmoqda. Bunga qadar u «Chelsi» (3:3), «Brentford» (1:1), «Lids» (2:0), «Arsenal» (2:2) va «Xall»ga (2:1, dubl) gollar urgandi.\n\nJoriy APL mavsumida Xaland 17 ta o‘yinda 16 ta gol urdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/104/9/share/f4c55c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117511049-u-xolanda-28-golov-v-29-matchax-sezona-za-klub-i-sbornuyu-forvard-zabi.html"
+    },
+    {
+      "title": "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»",
+      "short": "Iraola «Xall» bilan o‘yindagi hakamlikni tanqid qildi",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 17-turida «Xall Siti» bilan durangdan (1:1) so‘ng hakam Darren Inglendning qarorlarini tanqid qildi. Murabbiyning ta'kidlashicha, raqib gol urishidan oldin Jo Gomesga nisbatan aniq qoidabuzarlik bo‘lgan.\n\nIraolaning so‘zlariga ko‘ra, hakam dastlab o‘yinni to‘xtatib, keyin sarosimada Gomesni maydon tashqarisida bir daqiqa kutishga majbur qilgan. Bu holat raqib gol urgan vaziyatda himoyada muammo tug‘dirgan.\n\n«Ularning goliga qadar biz juda yaxshi o‘ynayotgandik. Birinchi bo‘limda ko‘plab vaziyatlar yaratdik. Biroq hisob 1:1 bo‘lgach, raqib o‘ziga bo‘lgan ishonchni oshirib oldi», — dedi Iraola.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/116/0/share/c43f1c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117511160-iraola-ob-11-sudya-dopustil-kuchu-oshibok-pered-golom-xalla-byl-ochevi.html"
+    }
+  ],
+  "gemini_next": 1798323518.1195145,
   "recent_originals": [
-    "Рождественское проклятие АПЛ: что история говорит о шансах «Манчестер Юнайтед» на спасение",
-    "Жозе Моуринью ответил на слухи о январском трансфере Винисиуса Жуниора в «Арсенал»",
-    "«Борнмут» подходит к матчу с «Тоттенхэмом» с шестиматчевой безвыигрышной серией",
-    "Луис Энрике: «Переговоры с «Фламенго» велись, но я остался в «Зените». Семья хотела остаться, для меня это хорошее место. Хочу провести за границей много лет и поиграть в АПЛ»",
     "«Тоттенхэм» согласовал трансфер Ришарлисона в «Трабзонспор» за 10+2 млн евро. Форвард еще не дал согласие на переход",
     "В 35 лет Паскаль Гросс повторил достижение Райана Гиггза в АПЛ",
     "«Сандерленд» потерял ещё 2 футболистов: Режис Ле Бри рассказал о ситуации с травмами",
@@ -1051,7 +1072,11 @@
     "«Бавария» сделала запрос по Рэшфорду. Форвард «МЮ» – в шорт-листе мюнхенцев на январское окно",
     "«Реал» и «Арсенал» опровергли переговоры по Винисиусу, но посредники связались с лондонцами по поводу возможной аренды вингера в январе (TEAMtalk)",
     "У «Ливерпуля» 1 победа в 4 последних матчах АПЛ. В гостях «красные» не побеждают в 3 играх кряду – с ноября",
-    "Де Дзерби раскритиковал Мармуша: «То, что он показывает, недостаточно для уровня «Тоттенхэма». Иногда тренер должен обнимать и целовать игроков, а иногда – прижать к стене»"
+    "Де Дзерби раскритиковал Мармуша: «То, что он показывает, недостаточно для уровня «Тоттенхэма». Иногда тренер должен обнимать и целовать игроков, а иногда – прижать к стене»",
+    "«Ливерпуль» выиграл 48% матчей в 2026 году – это худший результат с 2017-го",
+    "У Исака 0+0 в 7 последних матчах во всех турнирах и в АПЛ. У шведа было 7 голов в первых 9 играх сезона АПЛ",
+    "У Холанда 28 голов в 29 матчах сезона за клуб и сборную. Форвард забил в 6-й игре подряд и 16-й мяч в АПЛ – в ворота «Ньюкасла»",
+    "Ираола об 1:1: «Судья допустил кучу ошибок перед голом «Халла», был очевидный фол на Гомесе. Арбитр запаниковал и убрал его с поля на минуту. До их гола «Ливерпуль» играл очень хорошо»"
   ],
   "daily": {
     "2026-12-26": [
@@ -1148,6 +1173,10 @@
       {
         "short": "De Dzerbi Marmushning o‘yinidan norozi",
         "link": "https://t.me/premliga_uz/1351"
+      },
+      {
+        "short": "«Liverpul» 2026-yilda eng yomon natija qayd etdi",
+        "link": "https://t.me/premliga_uz/1352"
       }
     ]
   },
