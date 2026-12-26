@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
-      "short": "Xaland APLda ketma-ket 6-o‘yinda gol urdi",
-      "body": "«Manchester Siti» hujumchisi Erling Xaland joriy mavsumda klub va terma jamoa miqyosidagi 29 ta o‘yinda 28 ta gol urishga erishdi. Norvegiyalik hujumchi «Nyukasl»ga qarshi bahsda o‘z hisobiga gol yozdirib qo‘ydi.\n\nErling Angliya chempionatida ketma-ket 6-o‘yinda raqiblar darvozasini ishg‘ol etmoqda. Bunga qadar u «Chelsi» (3:3), «Brentford» (1:1), «Lids» (2:0), «Arsenal» (2:2) va «Xall»ga (2:1, dubl) gollar urgandi.\n\nJoriy APL mavsumida Xaland 17 ta o‘yinda 16 ta gol urdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/104/9/share/f4c55c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117511049-u-xolanda-28-golov-v-29-matchax-sezona-za-klub-i-sbornuyu-forvard-zabi.html"
-    },
-    {
       "title": "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»",
       "short": "Iraola «Xall» bilan o‘yindagi hakamlikni tanqid qildi",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 17-turida «Xall Siti» bilan durangdan (1:1) so‘ng hakam Darren Inglendning qarorlarini tanqid qildi. Murabbiyning ta'kidlashicha, raqib gol urishidan oldin Jo Gomesga nisbatan aniq qoidabuzarlik bo‘lgan.\n\nIraolaning so‘zlariga ko‘ra, hakam dastlab o‘yinni to‘xtatib, keyin sarosimada Gomesni maydon tashqarisida bir daqiqa kutishga majbur qilgan. Bu holat raqib gol urgan vaziyatda himoyada muammo tug‘dirgan.\n\n«Ularning goliga qadar biz juda yaxshi o‘ynayotgandik. Birinchi bo‘limda ko‘plab vaziyatlar yaratdik. Biroq hisob 1:1 bo‘lgach, raqib o‘ziga bo‘lgan ishonchni oshirib oldi», — dedi Iraola.",
@@ -1173,6 +1165,10 @@
       {
         "short": "Isak so‘nggi 7 o‘yinda gol urolmadi",
         "link": "https://t.me/premliga_uz/1353"
+      },
+      {
+        "short": "Xaland APLda ketma-ket 6-o‘yinda gol urdi",
+        "link": "https://t.me/premliga_uz/1354"
       }
     ]
   },
