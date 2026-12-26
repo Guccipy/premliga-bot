@@ -900,7 +900,7 @@
     "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»"
   ],
   "queue": [],
-  "gemini_next": 1798323518.1195145,
+  "gemini_next": 1798324651.2650642,
   "recent_originals": [
     "«Тоттенхэм» согласовал трансфер Ришарлисона в «Трабзонспор» за 10+2 млн евро. Форвард еще не дал согласие на переход",
     "В 35 лет Паскаль Гросс повторил достижение Райана Гиггза в АПЛ",
@@ -1167,5 +1167,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-26"
+  "digest_sent": "2026-12-26",
+  "last_error": "2026-12-26 22:27 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
