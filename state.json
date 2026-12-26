@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Isakda barcha musobaqalardagi so‘nggi 7 ta o‘yinda 0+0. Shved APLdagi dastlabki 9 o‘yinda 7 ta gol urgandi",
-      "short": "Isak so‘nggi 7 o‘yinda gol urolmadi",
-      "body": "«Liverpul» hujumchisi Aleksander Isak APLning «Xall»ga qarshi uchrashuvida (1:1) gol ura olmadi. Bu shved futbolchisining barcha musobaqalarda raqiblar darvozasini ishg‘ol eta olmagan ketma-ket 7-o‘yini bo‘ldi. U ushbu oraliqda assist ham qayd etmadi.\n\nIsak so‘nggi bor YeCHLda «Bryugge»ga (3:0), APLda esa «Kristal Pelas»ga (3:1) qarshi o‘yinda gol urgan edi.\n\nJoriy APL mavsumida Isak 16 ta o‘yinda 7 ta gol urishga erishgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/087/2/share/e810ad_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117510872-isak-ne-zabivaet-7-matchej-vo-vsex-turnirax-shved-zabil-7-golov-v-perv.html"
-    },
-    {
       "title": "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
       "short": "Xaland APLda ketma-ket 6-o‘yinda gol urdi",
       "body": "«Manchester Siti» hujumchisi Erling Xaland joriy mavsumda klub va terma jamoa miqyosidagi 29 ta o‘yinda 28 ta gol urishga erishdi. Norvegiyalik hujumchi «Nyukasl»ga qarshi bahsda o‘z hisobiga gol yozdirib qo‘ydi.\n\nErling Angliya chempionatida ketma-ket 6-o‘yinda raqiblar darvozasini ishg‘ol etmoqda. Bunga qadar u «Chelsi» (3:3), «Brentford» (1:1), «Lids» (2:0), «Arsenal» (2:2) va «Xall»ga (2:1, dubl) gollar urgandi.\n\nJoriy APL mavsumida Xaland 17 ta o‘yinda 16 ta gol urdi.",
@@ -1177,6 +1169,10 @@
       {
         "short": "«Liverpul» 2026-yilda eng yomon natija qayd etdi",
         "link": "https://t.me/premliga_uz/1352"
+      },
+      {
+        "short": "Isak so‘nggi 7 o‘yinda gol urolmadi",
+        "link": "https://t.me/premliga_uz/1353"
       }
     ]
   },
