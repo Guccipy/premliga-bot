@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «Nottingem»ga qarshi o‘yin oldidan: «G‘alaba qozonishimiz shart. «MYu» rejasi — raqib maydonida ustunlik qilish va ularga tezkor hujum berishmaslik. O‘yinni nazorat qilishga harakat qilamiz»",
-      "short": "Pochettino «Nottingem» bilan o‘yin haqida",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL doirasidagi «Nottingem Forest»ga qarshi o‘yin oldidan o‘z fikrlari bilan o‘rtoqlashdi. Jamoalar ertaga Toshkent vaqti bilan 21:30 da to‘qnash kelishadi.\n\nPochettinoning ta'kidlashicha, «MYu» ushbu bahsda albatta g‘alaba qozonishi shart. Murabbiyning rejasi raqib maydonida ustunlik qilish, to‘pga ko‘proq egalik qilish va «Nottingem»ning tezkor qarshi hujumlariga yo‘l qo‘ymaslikdan iborat. APLning 16 turidan so‘ng «MYu» 11 ochko bilan 20-o‘rinni egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/957/5/share/7c487f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117509575-pochettino-pered-igroj-s-nottingemom-plan-myu-dominirovat-na-chuzhoj-p.html"
-    },
-    {
       "title": "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
       "short": "«Liverpul» Baldega qiziqish bildirmoqda",
       "body": "Jurnalist Santi Auna xabariga ko‘ra, «Barselona»ning chap qanot himoyachisi Alexandro Balde «Liverpul»ga o‘tish variantini ko‘rib chiqishga tayyor. Mersisaydliklar avvalroq 23 yoshli futbolchiga qiziqish bildirgan edi.\n\nYaqin kunlarda futbolchining agenti Xorxe Mendes har ikkala klub bilan muzokaralar o‘tkazishi kutilmoqda. «Barselona» Baldeni sotishga yoki keyinchalik sotib olish majburiyati bilan ijaraga berishga tayyor. Ushbu mavsumda Balde La Ligada 4 ta o‘yinda 1 ta assist qayd etgan.",
@@ -1193,6 +1185,10 @@
       {
         "short": "Smertin Beylning tezligi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1339"
+      },
+      {
+        "short": "Pochettino «Nottingem» bilan o‘yin haqida",
+        "link": "https://t.me/premliga_uz/1341"
       }
     ]
   },
