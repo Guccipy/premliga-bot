@@ -900,7 +900,7 @@
     "💼 «Liverpul» «Betis» sport direktori Faxardoni texnik direktor lavozimiga taklif qilmoqchi"
   ],
   "queue": [],
-  "gemini_next": 1798258098.4456296,
+  "gemini_next": 1798264536.5145218,
   "recent_originals": [
     "«Арсенал» обыграл «Манчестер Юнайтед» и оставил манкунианцев на последнем месте в АПЛ",
     "Канчельскис об «МЮ»: «Последнее место – это позор, футболисты не понимают, за какой клуб играют. В наше время такого в жизни бы не допустили»",
@@ -1131,5 +1131,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-25"
+  "digest_sent": "2026-12-25",
+  "last_error": "2026-12-26 05:45 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
 }
