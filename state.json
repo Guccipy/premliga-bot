@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Smertin 2003-yilda jarrohlik amaliyotidan so‘ng Uelsga qarshi pley-offga tayyorgarlik haqida: «Ertalab yugurish mashqlari, boshida hatto qonli suyuqlik oqardi — jarohat hali bitmagandi. Kechqurun — suzish havzasida, murabbiy men bilan birga tushardi»",
-      "short": "Smertin Uelsga qarshi o‘yinga tayyorgarlikni esladi",
-      "body": "«Chelsi» va «Portsmut» sobiq yarimhimoyachisi Aleksey Smertin Yevro-2004 saralashida Uelsga qarshi o‘yinlar oldidan tizzasidagi menisk operatsiyasidan so‘ng qanday tiklanganini esladi.\n\nU «Portsmut»da liverpullik jismoniy tayyorgarlik murabbiyi bilan kuniga ikki mahal shug‘ullangan. «Ertalab yugurish mashqlari, tepalikka yugurish. Boshida hatto yara hali bitmagani uchun qonli suyuqlik oqardi. Kechqurun esa suzish havzasida ishladik, murabbiy ham men bilan birga tushardi», — deydi Smertin. Operatsiya pley-offning birinchi o‘yiniga 25 kun qolganida o‘tkazilgan va u safga qaytishga ulgurgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/926/5/share/a2c83e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117509265-smertin-o-podgotovke-k-stykam-s-uelsom-v-2003-m-posle-operaczii-trener.html"
-    },
-    {
       "title": "😳 «Arsenal» muxlisi Anri haykali bilan Rojdestvo kechki ovqatini uyushtirdi — uni bezatdi va hatto ovqatidan ulashdi",
       "short": "Muxlis Anri haykali bilan ovqatlandi",
       "body": "«Arsenal» muxlisi Rojdestvo bayrami munosabati bilan klub afsonasi Tyerri Anrining haykali yonida noodatiy kechki ovqat tashkil qildi. U haykalni bayramona bezatib, uning poyiga yegulik qo‘ydi va hatto o‘z porsiyasi bilan bo‘lishdi.\n\nUshbu qiziqarli voqea aks etgan tasvirlar ijtimoiy tarmoqlarda tezda ommalashib, futbol ishqibozlari o‘rtasida keng muhokamalarga sabab bo‘ldi.",
@@ -1173,6 +1165,10 @@
       {
         "short": "Jekson APLda 10-golini urdi",
         "link": "https://t.me/premliga_uz/1336"
+      },
+      {
+        "short": "Smertin Uelsga qarshi o‘yinga tayyorgarlikni esladi",
+        "link": "https://t.me/premliga_uz/1337"
       }
     ]
   },
