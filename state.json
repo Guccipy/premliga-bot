@@ -899,16 +899,7 @@
     "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
     "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10"
   ],
-  "queue": [
-    {
-      "title": "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10",
-      "short": "«Man Siti» eng qimmat tarkibga ega",
-      "body": "Transfermarkt portali dunyo futbol klublarining eng qimmat tarkiblari reytingini yangiladi. Ro‘yxatni 1,49 milliard yevro qiymat bilan «Manchester Siti» boshqarib bormoqda. Kuchli yigirmalikka APLning 11 ta vakili kirdi.\n\nReytingda 2-o‘rinni «Real Madrid» (1,47 mlrd €), 3-o‘rinni «PSJ» (1,38 mlrd €) va 4-o‘rinni «Barselona» (1,35 mlrd €) egalladi. APL klublaridan «Arsenal» 5-o‘rinda (1,33 mlrd €), «Liverpul» 6-o‘rinda (1,15 mlrd €), «Chelsi» 7-o‘rinda (1,14 mlrd €), «Tottenxem» 9-o‘rinda (842 mln €) va «MYu» 10-o‘rinda (805 mln €) joylashdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/990/3/share/046aac_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117509903-u-man-siti-samyj-dorogoj-sostav-v-mire-po-versii-transfermarkt-real-2-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798309270.2127626,
   "recent_originals": [
     "Кантона о правых у власти: «Есть партии, которые пользуются отчаянием – из-за этого Гитлер пришел к власти в 1933-м. Наличие примера в прошлом – наше единственное преимущество»",
@@ -1185,6 +1176,10 @@
       {
         "short": "«Liverpul» Baldega qiziqish bildirmoqda",
         "link": "https://t.me/premliga_uz/1342"
+      },
+      {
+        "short": "«Man Siti» eng qimmat tarkibga ega",
+        "link": "https://t.me/premliga_uz/1343"
       }
     ]
   },
