@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471182,
-      1117471307,
       1117471352,
       1117471416,
       1117471467,
@@ -602,7 +600,9 @@
       1117510779,
       1117510872,
       1117511049,
-      1117511160
+      1117511160,
+      1117511184,
+      1117511491
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📝 «Liverpul» Aleksis Mak Allisterga yangi shartnoma taklif qildi",
-    "👀 «Napoli» yanvarda Joshua Zirkzeni sotib olish variantini ko'rib chiqmoqda — Romano",
     "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
     "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
     "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
@@ -897,13 +895,22 @@
     "📊 «Liverpul» 2026-yilda o‘yinlarining 48 foizida g‘alaba qozondi — bu 2017-yildan beridagi eng yomon natija",
     "📉 Isakda barcha musobaqalardagi so‘nggi 7 ta o‘yinda 0+0. Shved APLdagi dastlabki 9 o‘yinda 7 ta gol urgandi",
     "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
-    "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»"
+    "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»",
+    "🧤 Donnarumma ketma-ket 2-o'yinda xatoga yo'l qo'ydi. Darvozabon to'pni Merfiga oshirib yubordi va «Nyukasl» yarimhimoyachisi «Man Siti»ga parashut uslubida gol urdi",
+    "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi"
   ],
-  "queue": [],
-  "gemini_next": 1798324651.2650642,
+  "queue": [
+    {
+      "title": "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi",
+      "short": "Man Siti ketma-ket 3-g'alabaga erishdi",
+      "body": "«Manchester Siti» APL uchrashuvida «Nyukasl»ni 2:1 hisobida mag'lub etdi. Entso Mareska jamoasi uchun bu barcha musobaqalardagi ketma-ket uchinchisi g'alaba bo'ldi — bungacha ular Liga kubogida «Bredford»ni (5:0) va chempionatda «Xall»ni (2:1) taslim etgandi.\n\n«Shaharliklar» Angliya chempionatida ketma-ket 7 ta o'yindan beri mag'lubiyat nimaligini bilmay kelmoqda (4 ta durang va 3 ta g'alaba).\n\nAPLning 17 turidan so'ng «Man Siti» 34 ochko jamg'arib, turnir jadvalida 2-o'rinni egallab turibdi. Zaxira o'yiniga ega «Arsenal» 37 ochko bilan peshqadam, «Brayton» (33) 3-o'rinda, «Xall» bilan durang o'ynagan «Liverpul» (30) esa kuchli to'rtlikni yakunlab bermoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/149/1/share/63877b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117511491-man-siti-oderzhal-3-yu-pobedu-podryad-gorozhane-7-matchej-ne-proigryva.html"
+    }
+  ],
+  "gemini_next": 1798329643.7043092,
   "recent_originals": [
-    "«Тоттенхэм» согласовал трансфер Ришарлисона в «Трабзонспор» за 10+2 млн евро. Форвард еще не дал согласие на переход",
-    "В 35 лет Паскаль Гросс повторил достижение Райана Гиггза в АПЛ",
     "«Сандерленд» потерял ещё 2 футболистов: Режис Ле Бри рассказал о ситуации с травмами",
     "Защита уровня чемпионов: В чём секрет успеха «Лидс Юнайтед»?",
     "Харви Барнс повторил редкое достижение Эрлинга Холанда и Рууда ван Нистелроя",
@@ -1051,7 +1058,9 @@
     "«Ливерпуль» выиграл 48% матчей в 2026 году – это худший результат с 2017-го",
     "У Исака 0+0 в 7 последних матчах во всех турнирах и в АПЛ. У шведа было 7 голов в первых 9 играх сезона АПЛ",
     "У Холанда 28 голов в 29 матчах сезона за клуб и сборную. Форвард забил в 6-й игре подряд и 16-й мяч в АПЛ – в ворота «Ньюкасла»",
-    "Ираола об 1:1: «Судья допустил кучу ошибок перед голом «Халла», был очевидный фол на Гомесе. Арбитр запаниковал и убрал его с поля на минуту. До их гола «Ливерпуль» играл очень хорошо»"
+    "Ираола об 1:1: «Судья допустил кучу ошибок перед голом «Халла», был очевидный фол на Гомесе. Арбитр запаниковал и убрал его с поля на минуту. До их гола «Ливерпуль» играл очень хорошо»",
+    "Доннарумма ошибся в 2-м матче подряд. Вратарь выбросил мяч на Мерфи, и хавбек «Ньюкасла» парашютом забил «Ман Сити»",
+    "«Ман Сити» одержал 3-ю победу подряд. «Горожане» 7 матчей не проигрывают в АПЛ и на 4 очка оторвались от «Ливерпуля»"
   ],
   "daily": {
     "2026-12-26": [
@@ -1164,9 +1173,12 @@
       {
         "short": "Iraola «Xall» bilan o‘yindagi hakamlikni tanqid qildi",
         "link": "https://t.me/premliga_uz/1355"
+      },
+      {
+        "short": "Donnarumma ketma-ket 2-o'yinda xato qildi",
+        "link": "https://t.me/premliga_uz/1357"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-26 22:27 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-26"
 }
