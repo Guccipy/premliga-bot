@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117469350,
       1117469357,
       1117469374,
       1117469388,
@@ -602,7 +601,8 @@
       1117502969,
       1117503691,
       1117503792,
-      1117505368
+      1117505368,
+      1117506148
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚗 Doku avtomobili tezlikni oshirgani uchun 1000 funt jarimaga tortildi. «Man Siti» vingeri Mercedes haydovchisi haqida ma'lumot bermaganlikda ayblangan",
     "🚫 Auzilio «MYu»ga rad javobini berdi va «Tottenxem» sport direktori bo‘lishga yaqin. «Inter» sobiq menejerini mankunianliklarning natijalari qoniqtirmadi",
     "🧤 «Chelsi» «Arsenal»ga rad javobini berganidan so‘ng Freddi Bernalni ijaraga yubordi",
     "🗣 Evra «MYu»dagi Pochettino haqida: «Hatto Xudo yoki Iso ham hech narsani o‘zgartira olmaydi. Murabbiylarni ayblash va ishdan bo‘shatishni to‘xtatish vaqti keldi»",
@@ -897,12 +896,12 @@
     "👀 «Yuventus» Dorgu bo‘yicha so‘rov yubordi. «MYu» Patrikni ijaraga berishga tayyor emas",
     "🗣 UEFA «Galatasaroy» muxlislarining falastinparvar bannerlari sabab tekshiruv boshladi, dedi klub prezidenti: «Gap siyosatda emas, gumanitar masalada. Chekinishimizni kutmang»",
     "💻 Opta superkompyuteri talqiniga ko‘ra «Barsa» YeCHL favoritidir. «Real» — 2-o‘rinda, «PSJ» — 3, «Arsenal» va «Man Siti» kuchli beshlikda",
-    "💼 «Liverpul» «Betis» sport direktori Faxardoni texnik direktor lavozimiga taklif qilmoqchi"
+    "💼 «Liverpul» «Betis» sport direktori Faxardoni texnik direktor lavozimiga taklif qilmoqchi",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Liverpul» «Xall» mehmoni bo‘ladi, «Man Siti» «Nyukasl»ga qarshi"
   ],
   "queue": [],
-  "gemini_next": 1798264536.5145218,
+  "gemini_next": 1798269696.072926,
   "recent_originals": [
-    "«Арсенал» обыграл «Манчестер Юнайтед» и оставил манкунианцев на последнем месте в АПЛ",
     "Канчельскис об «МЮ»: «Последнее место – это позор, футболисты не понимают, за какой клуб играют. В наше время такого в жизни бы не допустили»",
     "Маурисио Почеттино: «МЮ» в зоне вылета – это катастрофа, но он уже был там, когда мы пришли. Цель – не закончить в тройке худших. Мы живы, были намного лучше «Арсенала» в 2-м тайме»",
     "10 из 11 последних команд, ставших 20-ми в АПЛ на Рождество, вылетели. С 1992-го спаслись лишь 4 клуба",
@@ -1051,7 +1050,8 @@
     "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду",
     "УЕФА начал расследование из-за пропалестинских баннеров фанатов «Галатасарая», заявил президент клуба: «Речь не о политике, а о гуманитарном вопросе. Не ждите, что мы отступим»",
     "«Барса» – фаворит ЛЧ по версии суперкомпьютера Opta. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» и «Манчестер Сити» – в топ-5",
-    "«Ливерпуль» хочет пригласить спортдиректора «Бетиса» Фахардо на пост технического директора"
+    "«Ливерпуль» хочет пригласить спортдиректора «Бетиса» Фахардо на пост технического директора",
+    "Чемпионат Англии. «Ливерпуль» в гостях у «Халла», «Ман Сити» против «Ньюкасла»"
   ],
   "daily": {
     "2026-12-25": [
@@ -1128,9 +1128,12 @@
       {
         "short": "Liverpul Faxardoni taklif qilmoqchi",
         "link": "https://t.me/premliga_uz/1328"
+      },
+      {
+        "short": "APL 17-tur uchrashuvlari taqvimi",
+        "link": "https://t.me/premliga_uz/1330"
       }
     ]
   },
-  "digest_sent": "2026-12-25",
-  "last_error": "2026-12-26 05:45 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+  "digest_sent": "2026-12-25"
 }
