@@ -899,16 +899,7 @@
     "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
     "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan"
   ],
-  "queue": [
-    {
-      "title": "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
-      "short": "Zabarniy eng qimmat ukrainalik futbolchi",
-      "body": "Ilya Zabarniy Transfermarkt talqini bo‘yicha ukrainalik futbolchilar orasida eng yuqori bozor bahosiga ega. «PSJ» himoyachisi 45 million yevroga baholanmoqda.\n\nUndan keyingi o‘rinlarni «Brentford» yarimhimoyachisi Yegor Yarmolyuk (35 mln yevro) va «Everton» himoyachisi Vitaliy Mikolenko (27 mln yevro) egallagan. Georgiy Sudakov («Benfika») esa 25 million yevro bilan to‘rtinchi o‘rinda.\n\nMixail Mudrik («Tottenxem»), Andrey Lunin («Real»), Viktor Sigankov («Ayaks») va Artyom Dovbik («Bolonya») 10 million yevro narx bilan 9-14-o‘rinlarni bo‘lishib turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/031/8/share/a39eaf_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117510318-zabarnyj-za-45-mln-evro-samyj-dorogoj-ukrainskij-igrok-na-transfermark.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798313840.6834667,
   "recent_originals": [
     "Кин – Ричардсу об игре Рэшфорда: «Ты защищаешь его, вы приятели, выпивали на прошлой неделе, стоит что-то сказать – начинаешь обижаться». Майка ответил: «Я сохраняю объективность»",
@@ -1197,6 +1188,10 @@
       {
         "short": "Tottenxem 5 ta o'yindan so'ng ilk bor yutdi",
         "link": "https://t.me/premliga_uz/1345"
+      },
+      {
+        "short": "Zabarniy eng qimmat ukrainalik futbolchi",
+        "link": "https://t.me/premliga_uz/1346"
       }
     ]
   },
