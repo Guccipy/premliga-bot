@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🇹🇷 «Beshiktosh» «Man Siti»dan Fodenni ijaraga olish variantini ko‘rib chiqmoqda (Sözcü)",
-      "short": "Beshiktosh Fodenni ijaraga olmoqchi",
-      "body": "«Beshiktosh» «Manchester Siti» yarimhimoyachisi Fil Fodenni qishki transfer oynasidagi maqsadlari ro‘yxatiga kiritdi.\n\n26 yoshli ingliz futbolchisining transfer narxi yuqori bo‘lgani sababli, Istanbul klubi uni ijaraga olish variantini o‘rganmoqda. Shuningdek, «Beshiktosh» Fodenga muqobil sifatida «Tottenxem»dan Muhammad Kudus va «Arsenal»dan Noni Madueke nomzodlarini ham ko‘rib chiqmoqda.\n\nFoden joriy mavsumda «Manchester Siti» safida barcha turnirlarda 18 ta o‘yinda maydonga tushib, 4 ta gol urdi va 4 ta golli uzatma yetkazib berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/787/4/share/ef7784_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117507874-beshiktash-rassmatrivaet-arendu-fodena-u-man-siti-szc.html"
-    },
-    {
       "title": "🚫 Buyuk Britaniyada mahalliy litsenziyasiz bukmekerlarga 2027-yil avgustidan sport klublariga homiylik qilish taqiqlanadi. Bu «Chelsi», «Everton», «Aston Villa» va boshqa APL jamoalariga daxldor",
       "short": "Britaniyada noqonuniy bukmekerlar taqiqlanadi",
       "body": "Buyuk Britaniya hukumati britancha litsenziyaga ega bo‘lmagan bukmekerlik kompaniyalarining sport klublari bilan homiylik shartnomalari imzolashini taqiqlaydi. Taqiq 2027-yil avgustida — 2027/28-yilgi mavsum boshlanishidan oldin kuchga kiradi va amaldagi shartnomalar uchun hech qanday istisno berilmaydi.\n\nCheklovlar homiylik va jismoniy reklamaning barcha turlariga, jumladan futbolkalar, reklama shitlari va arena nomlari huquqini sotishga taalluqli bo‘ladi. Qoidani buzish jinoiy javobgarlikka olib keladi.\n\nHozirda litsenziyasiz bukmekerlar bilan hamkorlik qilayotgan APL klublari orasida «Everton», «Chelsi», «Aston Villa», «Ipsvich», «Kristal Pelas» va «Sanderlend» bor.",
@@ -1153,6 +1145,10 @@
       {
         "short": "Arsenal hujum chizig'ini kuchaytirmoqchi",
         "link": "https://t.me/premliga_uz/1331"
+      },
+      {
+        "short": "Beshiktosh Fodenni ijaraga olmoqchi",
+        "link": "https://t.me/premliga_uz/1332"
       }
     ]
   },
