@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
-      "short": "Tottenxem 5 ta o'yindan so'ng ilk bor yutdi",
-      "body": "«Tottenxem» g‘alabasiz seriyasiga chek qo‘ydi. Roberto De Dzerbi shogirdlari APLning 17-turida «Bornmut» ustidan 1:0 hisobida g‘alaba qozondi.\n\nBungacha jamoa «Fulxem» (1:1) va «Arsenal» (1:1) bilan durang o‘ynagan, «Xall» (0:2) hamda «Liverpul»ga (1:2) mag‘lub bo‘lgandi.\n\n«Shporlar» 23 ochko to‘plagan holda turnir jadvalida 11-o‘rinda bormoqda. Jamoa 29-dekabr kuni «Brayton»ni qabul qiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/001/0/share/87c561_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117510010-tottenxem-vyigral-vpervye-za-5-matchej-komanda-de-dzerbi-na-11-m-meste.html"
-    },
-    {
       "title": "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
       "short": "Zabarniy eng qimmat ukrainalik futbolchi",
       "body": "Ilya Zabarniy Transfermarkt talqini bo‘yicha ukrainalik futbolchilar orasida eng yuqori bozor bahosiga ega. «PSJ» himoyachisi 45 million yevroga baholanmoqda.\n\nUndan keyingi o‘rinlarni «Brentford» yarimhimoyachisi Yegor Yarmolyuk (35 mln yevro) va «Everton» himoyachisi Vitaliy Mikolenko (27 mln yevro) egallagan. Georgiy Sudakov («Benfika») esa 25 million yevro bilan to‘rtinchi o‘rinda.\n\nMixail Mudrik («Tottenxem»), Andrey Lunin («Real»), Viktor Sigankov («Ayaks») va Artyom Dovbik («Bolonya») 10 million yevro narx bilan 9-14-o‘rinlarni bo‘lishib turibdi.",
@@ -1201,6 +1193,10 @@
       {
         "short": "Fulxem 10 o'yindan beri g'alaba qozonmayapti",
         "link": "https://t.me/premliga_uz/1344"
+      },
+      {
+        "short": "Tottenxem 5 ta o'yindan so'ng ilk bor yutdi",
+        "link": "https://t.me/premliga_uz/1345"
       }
     ]
   },
