@@ -899,16 +899,7 @@
     "🗣 Smertin 2003-yilda jarrohlik amaliyotidan so‘ng Uelsga qarshi pley-offga tayyorgarlik haqida: «Ertalab yugurish mashqlari, boshida hatto qonli suyuqlik oqardi — jarohat hali bitmagandi. Kechqurun — suzish havzasida, murabbiy men bilan birga tushardi»",
     "😳 «Arsenal» muxlisi Anri haykali bilan Rojdestvo kechki ovqatini uyushtirdi — uni bezatdi va hatto ovqatidan ulashdi"
   ],
-  "queue": [
-    {
-      "title": "😳 «Arsenal» muxlisi Anri haykali bilan Rojdestvo kechki ovqatini uyushtirdi — uni bezatdi va hatto ovqatidan ulashdi",
-      "short": "Muxlis Anri haykali bilan ovqatlandi",
-      "body": "«Arsenal» muxlisi Rojdestvo bayrami munosabati bilan klub afsonasi Tyerri Anrining haykali yonida noodatiy kechki ovqat tashkil qildi. U haykalni bayramona bezatib, uning poyiga yegulik qo‘ydi va hatto o‘z porsiyasi bilan bo‘lishdi.\n\nUshbu qiziqarli voqea aks etgan tasvirlar ijtimoiy tarmoqlarda tezda ommalashib, futbol ishqibozlari o‘rtasida keng muhokamalarga sabab bo‘ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/750/935/3/share/1f1a96_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117509353-fanat-ustroil-rozhdestvenskij-uzhin-s-pamyatnikom-anri-u-stadiona-arse.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798304317.903517,
   "recent_originals": [
     "Кризис «Манчестер Юнайтед», ошибки Доннаруммы и мечты «Лидса»: пять главных тем 16-го тура АПЛ",
@@ -1169,6 +1160,10 @@
       {
         "short": "Smertin Uelsga qarshi o‘yinga tayyorgarlikni esladi",
         "link": "https://t.me/premliga_uz/1337"
+      },
+      {
+        "short": "Muxlis Anri haykali bilan ovqatlandi",
+        "link": "https://t.me/premliga_uz/1338"
       }
     ]
   },
