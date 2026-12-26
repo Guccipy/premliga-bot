@@ -899,16 +899,7 @@
     "📊 «Liverpul»da APLning so‘nggi 4 ta o‘yinida 1 ta g‘alaba bor. «Qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti",
     "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»",
-      "short": "De Dzerbi Marmushning o‘yinidan norozi",
-      "body": "«Tottenxem» bosh murabbiyi Roberto De Dzerbi jamoa hujumchisi Omar Marmushning o‘yinini tanqid qildi. Misrlik futbolchi APLning 17-turidan o‘rin olgan «Bornmut»ga qarshi o‘yinda (1:0) maydonga tushmadi.\n\nDe Dzerbining ta'kidlashicha, Marmush yaxshi inson va yuqori saviyadagi futbolchi, ammo hozirda uning o‘yini «Tottenxem» darajasi uchun yetarli emas. Murabbiy o‘tgan haftada «Liverpul»ga qarshi bahsda u bundan ham ko‘prog‘iga qodirligini his qilganini va unga yordam berishi kerakligini aytdi.\n\nDe Dzerbining so‘zlariga ko‘ra, ba'zida murabbiy futbolchilarni bag‘riga bosib o‘pishi, ba'zan esa devorga tirab, bu klub darajasi uchun kam ekanini tushuntirishi lozim. Eslatib o‘tamiz, Marmush «Man Siti»dan 50+10 million funt sterling evaziga majburiy sotib olish sharti bilan ijaraga olingan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/078/5/share/de1561_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117510785-de-dzerbi-raskritikoval-marmusha-to-chto-on-pokazyvaet-nedostatochno-d.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798318643.9269755,
   "recent_originals": [
     "Рождественское проклятие АПЛ: что история говорит о шансах «Манчестер Юнайтед» на спасение",
@@ -1153,6 +1144,10 @@
       {
         "short": "«Liverpul» APLda mehmonda g‘alaba qozonolmayapti",
         "link": "https://t.me/premliga_uz/1350"
+      },
+      {
+        "short": "De Dzerbi Marmushning o‘yinidan norozi",
+        "link": "https://t.me/premliga_uz/1351"
       }
     ]
   },
