@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471801,
-      1117471911,
-      1117471934,
       1117471938,
       1117471947,
       1117471975,
@@ -602,7 +599,10 @@
       1117514895,
       1117514987,
       1117515706,
-      1117516176
+      1117516176,
+      1117516270,
+      1117516307,
+      1117516439
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
-    "⚖️ Bartonga uchinchi bor garov evaziga ozodlikka chiqish rad etildi. Sobiq futbolchi golf-klub yonidagi mushtlashuv ishi bo'yicha 8-mart kuni sud oldida javob beradi",
-    "🎯 Fabregas «Chelsi» hujumchisini sotib olishga qiziqmoqda",
     "👀 «MYu», «Milan» va «Yuventus» Balogun bilan qiziqmoqda. «Monako» hujumchini sotmoqchi",
     "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
     "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»",
@@ -897,14 +894,31 @@
     "👀 «Inter» 2027-yil yozida Donnarumma transferi imkoniyatini o‘rganmoqda. Bitim «Man Siti»ga qarshi ehtimoliy sanksiyalarga bog‘liq",
     "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»",
     "🗣 Alisson Isakning APLdagi golsiz 7 ta o‘yini haqida: «Barcha top-futbolchilar shunday davrlarni boshdan kechiradi. «Liverpul» unga ko‘proq golli vaziyatlar yaratib berishi kerak»",
-    "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)"
+    "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)",
+    "🛡 «MYu» qishda mudofaaning chap qanotini kuchaytirmoqchi. Klub «Renn»ning 40 mln yevroga baholanayotgan 21 yoshli himoyachisi Nagidaga qiziqmoqda",
+    "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
+    "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda"
   ],
-  "queue": [],
-  "gemini_next": 1798385758.873771,
+  "queue": [
+    {
+      "title": "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
+      "short": "Arbeloa «Fulxem»dan bo‘shatilishi mumkin",
+      "body": "Alvaro Arbeloa «Fulxem» bosh murabbiyi lavozimidan ozod etilishi xavfi ostida turibdi. talkSPORT ma'lumotlariga ko‘ra, ispaniyalik mutaxassisning pozitsiyasi xavf ostida, murabbiy kelajagi bo‘yicha yakuniy qarorni klub egasi Shaxid Xan qabul qiladi.\n\nKlub ichidagi vaziyat aniq bir yo‘nalishning yo‘qligi sifatida ta'riflanmoqda. Bundan tashqari, jamoaning bir nechta futbolchilari joriy mavsumda yuz berayotgan voqealardan norozi.\n\nChorshanba, 30-dekabr kuni «Fulxem» APL doirasida «Arsenal»ni qabul qiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/630/7/share/6797c4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117516307-arbeloa-mogut-uvolit-iz-fulxema-situacziyu-v-klube-opisyvayut-kak-otsu.html"
+    },
+    {
+      "title": "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda",
+      "short": "«MYu» «Old Trafford»ga 4,5 soat oldin keldi",
+      "body": "«Manchester Yunayted» APL doirasidagi «Nottingem Forest»ga qarshi uy uchrashuviga tayyorgarlik tartibini o‘zgartirdi.\n\nFutbolchilar Karringtondagi mashg‘ulot bazasida an'anaviy yig‘ilish o‘rniga uchrashuv boshlanishidan taxminan 4,5 soat oldin mustaqil ravishda «Old Trafford»ga yetib kelishgan. Ushbu qaror ishqibozlarning norozilik namoyishlari takrorlanishidan xavfsirash sababli qabul qilindi.\n\nEslatib o‘tamiz, 5-dekabr kuni «MYu» fanatlari bazadan klub avtobusining chiqishini to‘sib qo‘yishgan, natijada «Koventri» bilan o‘yinning boshlanishi 95 daqiqaga kechikkan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/643/9/share/641053_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117516439-igroki-myu-pribyli-na-old-trafford-za-4-5-chasa-do-matcha-s-nottingemo.html"
+    }
+  ],
+  "gemini_next": 1798390593.7177603,
   "recent_originals": [
-    "«Челси» готовится уволить Хаби Алонсо после поражения от «Астон Виллы»",
-    "Рассмотрение апелляции «Ман Сити» по делу 115 нарушениях завершилось, сообщил адвокат клуба Панник",
-    "«Кто этот мудак из Аргентины? Кто эта жадная до денег шлюха?» Фанаты «Астон Виллы» оскорбляют и освистывают Эмилиано Мартинеса на матче с «Челси»",
     "Алиссон из «Астон Виллы» забил 6 голов в 5 последних матчах АПЛ, сегодня – дубль «Челси». У 20-летнего бразильца 8 голов в сезоне АПЛ – больше всех среди игроков до 23 лет",
     "Хавбека «Виллы» Гомеса удалили за 2-ю желтую в матче с «Челси». Прямую красную Алиссону на 64-й отменили после ВАР",
     "«Интер» возобновил интерес к защитнику «Арсенала» Кристиану Москере",
@@ -1051,7 +1065,10 @@
     "«Интер» изучает возможность трансфера Доннаруммы летом 2027-го. Сделка зависит от возможных санкций в отношении «Ман Сити»",
     "Лэмпард поддержал Алонсо: «Хаби – очень умный футбольный человек, проделавший выдающуюся работу в «Байере». Такой великий клуб, как «Челси», всегда найдет способ вернуться на вершину»",
     "Алиссон о 7 матчах Исака без голов в АПЛ: «Все топ-игроки переживают такие периоды. «Ливерпуль» должен создавать для него больше голевых моментов»",
-    "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)"
+    "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)",
+    "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
+    "Арбелоа могут уволить из «Фулхэма». Ситуацию в клубе описывают как отсутствие четкого курса, несколько игроков недовольны (talkSPORT)",
+    "«МЮ» прибыл на «Олд Траффорд» за 4,5 часа до матча с «Ноттингемом». Клуб опасается повторения протестов болельщиков"
   ],
   "daily": {
     "2026-12-26": [
@@ -1204,9 +1221,12 @@
       {
         "short": "Tottenxem Gakponi sotib olmoqchi",
         "link": "https://t.me/premliga_uz/1371"
+      },
+      {
+        "short": "«MYu» Nagidaga qiziqish bildirmoqda",
+        "link": "https://t.me/premliga_uz/1372"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 15:25 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-26"
 }
