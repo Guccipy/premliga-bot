@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471676,
-      1117471697,
       1117471709,
       1117471764,
       1117471801,
@@ -602,7 +600,9 @@
       1117514176,
       1117513864,
       1117513946,
-      1117514419
+      1117514419,
+      1117514895,
+      1117514987
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚡️ Risharlison «Manchester Yunayted»ga taklif qilindi: «Tottenxem» hujumchini qishda qo'yib yuborishga tayyor — Romano",
-    "🗣 Karlush Keyrush: «2004-yilda Ronalduning o'ziga agar xohlasa, dunyoda tengsiz, futbolning Maykl Jordani bo'lishi mumkinligini aytganman. Ertalab soat 7 da u eshigimni qoqdi: «Men tayyorman»",
     "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
     "🏆 Ronaldu 30 yoshgacha 17 ta, 30 yoshdan keyin esa 18 ta sovrin yutdi",
     "📱 Mareska «Man Siti» futbolchilaridan Rojdestvo tushligida telefonlardan foydalanmaslikni so'radi: «Bu oilaviy muhit yaratadi. Yangi jamoa tuzayotganda faqat taktika muhim emas»",
@@ -897,13 +895,22 @@
     "🗣 Maresca Donnarummaning xatolari haqida: «Unga dam berish haqida o'ylab ko'rish kerak — bunday behuda gollarni o'tkazib yuborishda davom eta olmaymiz»",
     "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»",
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Manchester Yunayted» APL 17-turida «Nottingem Forest»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
-    "🗣 Pochettino «MYu»ning jon saqlash kurashi haqida: ««Espanyol» bilan so‘nggi 10 o‘yindan 8 tasida yutib, 10-o‘rinni olgandik. Xotirjamlikni saqlash va ko‘p ishlash kerak. Hozir gap tirik qolish haqida bormoqda»"
+    "🗣 Pochettino «MYu»ning jon saqlash kurashi haqida: ««Espanyol» bilan so‘nggi 10 o‘yindan 8 tasida yutib, 10-o‘rinni olgandik. Xotirjamlikni saqlash va ko‘p ishlash kerak. Hozir gap tirik qolish haqida bormoqda»",
+    "👀 «Inter» 2027-yil yozida Donnarumma transferi imkoniyatini o‘rganmoqda. Bitim «Man Siti»ga qarshi ehtimoliy sanksiyalarga bog‘liq",
+    "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»"
   ],
-  "queue": [],
-  "gemini_next": 1798372063.2880685,
+  "queue": [
+    {
+      "title": "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»",
+      "short": "Lempard Alonsoni qo‘llab-quvvatladi",
+      "body": "«Chelsi»ning sobiq ustozi Frenk Lempard beqaror natijalar fonida Xabi Alonsoni qo‘llab-quvvatladi. Hozirda «Koventri»ni boshqarayotgan mutaxassis o‘zaro o‘yin oldidan fikr bildirdi.\n\n«Faqat natijalarga qarasak, jamoaga barqarorlik yetishmayapti. Yangi klubga kelganda qanday qiyinchiliklarga duch kelinishini yaxshi tushunaman. Xabi Alonso «Bayer»da tengsiz ishlarni amalga oshirdi va buni «Chelsi»ga ham ko‘chira oladi deb o‘ylayman».\n\nLempard «Arsenal»ning to‘g‘ri boshqaruv orqali ilgarilaganini misol qilib ko‘rsatdi: «Futbolda hamma narsa ideal bo‘lmaydigan davrlar uchraydi. Biroq «Chelsi»dek buyuk klub har doim qaytish yo‘lini topa oladi».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/498/7/share/cf3068_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117514987-lempard-podderzhal-alonso-xabi-ochen-umnyj-futbolnyj-chelovek-prodelav.html"
+    }
+  ],
+  "gemini_next": 1798376924.6232483,
   "recent_originals": [
-    "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»",
-    "Слёзы Гвардиолы, гениальность Фергюсона и прощание Клоппа: 14 легендарных историй",
     "«Астон Вилла» обыграла «Челси» на «Стэмфорд Бридж» и продлила победную серию",
     "«Эмери преподал им урок»: Гари Невилл раскритиковал «Челси» после поражения от «Астон Виллы»",
     "«Челси» готовится уволить Хаби Алонсо после поражения от «Астон Виллы»",
@@ -1051,7 +1058,9 @@
     "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»",
     "Маурисио Почеттино: «Не думаю о следующем сезоне, думаю о настоящем. Было бы идеально, если бы новички обладали качествами, полезными как сейчас, так и в перспективе»",
     "«Манчестер Юнайтед» примет «Ноттингем Форест» в 17-м туре АПЛ. Начало матча – в 19:30",
-    "Почеттино о борьбе «МЮ» за выживание: «С «Эспаньолом» мы выиграли 8 из 10 последних матчей и финишировали 10-ми. Нужно сохранять спокойствие и много работать. Сейчас речь идет о выживании»"
+    "Почеттино о борьбе «МЮ» за выживание: «С «Эспаньолом» мы выиграли 8 из 10 последних матчей и финишировали 10-ми. Нужно сохранять спокойствие и много работать. Сейчас речь идет о выживании»",
+    "«Интер» изучает возможность трансфера Доннаруммы летом 2027-го. Сделка зависит от возможных санкций в отношении «Ман Сити»",
+    "Лэмпард поддержал Алонсо: «Хаби – очень умный футбольный человек, проделавший выдающуюся работу в «Байере». Такой великий клуб, как «Челси», всегда найдет способ вернуться на вершину»"
   ],
   "daily": {
     "2026-12-26": [
@@ -1188,9 +1197,12 @@
       {
         "short": "Pochettino MYuning jon saqlash kurashi haqida",
         "link": "https://t.me/premliga_uz/1364"
+      },
+      {
+        "short": "«Inter» Donnarummani nishonga oldi",
+        "link": "https://t.me/premliga_uz/1367"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 11:37 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-26"
 }
