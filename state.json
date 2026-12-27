@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🅰️ Brunuda 2026-yilda APLda 19 ta golli uzatma bor. Bir yilda faqat Ozilda ko‘proq bo‘lgan — 2015-yilda 20 ta",
-      "short": "Brunuda APLda 2026-yilda 19 ta assist bor",
-      "body": "«Manchester Yunayted» yarimhimoyachisi Bruno Fernandesh bir kalendar yilida APLda assistentlik bo‘yicha Mesut Ozilning rekordini yangilashi mumkin. Portugaliyalik futbolchi 17-turda «Nottingem Forest»ga qarshi o‘yinda (2:0) Markus Reshfordga golli uzatma berdi.\n\nBu Brununing 2026-yil boshidan beri Premer-ligadagi 19-golli uzatmasi bo‘ldi. U ushbu ko‘rsatkich bo‘yicha Tyerri Anriga (2003-yilda 19 assist) yetib oldi. APL rekordi esa Mesut Ozilga tegishli — u 2015-yilda 20 ta golli pas bergan.\n\n«MYu» 2026-yildagi so‘nggi o‘yinini 30-dekabr kuni 18-tur doirasida «Sanderlend»ga qarshi o‘tkazadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/766/0/share/9707d5_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517660-u-brunu-19-golevyx-v-apl-v-2026-m-bolshe-za-kalendarnyj-god-v-lige-byl.html"
-    },
-    {
       "title": "📊 Bruno APLda Reshfordga 15-golli uzatmasini berdi — bu «MYu» rekordi. Giggsda Kolga 14 ta pas bor edi",
       "short": "Bruno Reshfordga assistlar bo‘yicha «MYu» rekordchisi",
       "body": "Bruno Fernandesh va Markus Reshford «Manchester Yunayted» rekordini o‘rnatishdi. Portugaliyalik yarimhimoyachi Angliya chempionatining 17-turida «Nottingem Forest»ga qarshi o‘yinda (2:0) ingliz hujumchisiga golli pas berdi.\n\nBu Brununing APL doirasida Reshfordga bergan 15-natijali uzatmasi bo‘ldi va bu klub rekordi hisoblanadi. Avvalroq bu boradagi eng yaxshi ko‘rsatkich Rayan Giggsga tegishli edi — u Endi Kolga 14 ta golli pas uzatgan.",
@@ -1217,6 +1209,10 @@
       {
         "short": "MYu mavsumda ilk bor quruq o‘yin o‘tkazdi",
         "link": "https://t.me/premliga_uz/1384"
+      },
+      {
+        "short": "Brunuda APLda 2026-yilda 19 ta assist bor",
+        "link": "https://t.me/premliga_uz/1385"
       }
     ]
   },
