@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 Dyokereshda joriy mavsum APLning 13 ta o‘yinida birorta ham gol yo‘q",
-      "short": "Dyokeresh APLda 13 o'yindan beri gol urmayapti",
-      "body": "«Arsenal» hujumchisi Viktor Dyokeresh joriy mavsum boshidan beri APLda hali birorta ham gol ura olgani yo‘q.\n\nShved futbolchisi 17-turdan o‘rin olgan «Kristal Pelas»ga qarshi o‘yinda (1:1) 86-daqiqada zaxiradan maydonga tushdi, biroq natijaga ta'sir ko‘rsata olmadi. APLning joriy mavsumida u 13 ta o‘yinda maydonga tushib, faqat bitta golli uzatmani amalga oshirgan.\n\nShu bilan birga, hujumchi «Arsenal» safida Liga kubogida «Flitvud»ga (1:1, pen. 3:5) va Chempionlar ligasining 6 o‘yinida 3 ta gol urgan. Shvetsiya terma jamoasi tarkibida esa u 6 ta bahsda 6 marotaba raqiblar darvozasini ishg‘ol qilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/841/0/share/476c70_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117518410-u-dokeresha-net-golov-za-arsenal-v-apl-v-13-matchax-sezona-forvard-zab.html"
-    },
-    {
       "title": "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
       "short": "Frank Xavertsning goli bekor bo'lmaganidan hayron",
       "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank «Arsenal»ning goli bekor qilinishi kerak edi deb hisoblaydi. APL 17-tur uchrashuvi 1:1 hisobidagi durang bilan yakunlandi.\n\n71-daqiqada Kay Xaverts hisobni ochdi. Gol to‘pning qo‘lga tegishi ehtimoli bo‘yicha VAR tekshiruvidan so‘ng inobatga olindi. Frank jamoasining o‘yinidan mamnunligini ta'kidladi: «Amaldagi chempion va peshqadamga qarshi ajoyib o‘yin o‘tkazdik. Birinchi bo‘lim yaxshi, ikkinchisi esa ajoyib bo‘ldi».\n\nBiroq u hakamlar qaroridan norozi bo‘ldi: «VAR nega golni bekor qilmaganini tushunmayman. Bu birinchi marta yuz bermayapti. Bu oson ish emasligini bilaman, lekin men uchun hammasi aniq».",
@@ -1237,6 +1229,10 @@
       {
         "short": "Morgan Arsenal hujumini kuchaytirishni so'radi",
         "link": "https://t.me/premliga_uz/1395"
+      },
+      {
+        "short": "Dyokeresh APLda 13 o'yindan beri gol urmayapti",
+        "link": "https://t.me/premliga_uz/1396"
       }
     ]
   },
