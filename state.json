@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117472728,
-      1117472766,
-      1117472811,
       1117472898,
       1117473133,
       1117473148,
@@ -602,7 +599,10 @@
       1117516918,
       1117517093,
       1117517168,
-      1117517234
+      1117517234,
+      1117517370,
+      1117517379,
+      1117517592
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»"
   ],
   "queue": [],
-  "gemini_next": 1798400160.2056663,
+  "gemini_next": 1798401069.3357718,
   "recent_originals": [
     "Два гола «Челси» в ворота «Астон Виллы» были отменены из-за офсайдов",
     "Манзамби с 7 голевыми – лучший ассистент АПЛ после 16 туров, у Виртца и Райса по 6 результативных передач. «Астон Вилла» купила Йоана за 70 млн евро летом",
@@ -1248,5 +1248,5 @@
     ]
   },
   "digest_sent": "2026-12-27",
-  "last_error": "2026-12-27 19:26 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-27 19:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
