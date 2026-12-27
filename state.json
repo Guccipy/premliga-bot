@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
-      "short": "«MYu» Kelli bilan qiziqmoqda",
-      "body": "«Manchester Yunayted» «Yuventus» himoyachisi Lloyd Kellini sotib olishi mumkin. Manbalarga ko‘ra, mankunianliklar qishki transfer oynasida mudofaa chizig‘ini kuchaytirish maqsadida 28 yoshli ingliz futbolchisiga qiziqish bildirmoqda.\n\n«MYu» bosh murabbiyi Maurisio Pochettino APLda o‘ynash tajribasiga ega bo‘lgan futbolchini o‘z jamoasida ko‘rishni afzal bilmoqda. Kelli «Yuventus»ga o‘tgunga qadar «Bornmut» va «Nyukasl» sharafini himoya qilgan.\n\n«Yuventus» Kelli bo‘yicha takliflarni ko‘rib chiqishga tayyor va himoyachini 30 million yevro evaziga qo‘yib yuborishga rozi. Ushbu mavsumda u turinliklar safida barcha musobaqalarda 13 ta o‘yinda maydonga tushgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/716/8/share/d8226f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517168-myu-interesen-kelli-yuve-gotov-prodat-zashhitnika-za-30-mln-evro-the-t.html"
-    },
-    {
       "title": "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
       "short": "Alonso Fofana va muxlislar haqida",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso himoyachi Uesli Fofanaga o‘zini hushtakbozlik qilayotgan muxlislardan uzr so‘rashni maslahat berdi. Noyabr oyida fransiyalik futbolchi bergan intervyusida jarohat paytida ham shunchaki kelib jilmayib pul olish mumkinligini aytgani uchun ishqibozlar g‘azabiga uchragandi.\n\n«O‘ylashimcha, u o‘z tuyg‘ularini tushuntirib berishi kerak. Qilgan xatolari uchun mas'uliyatni zimmaga olib, uzr so‘rashga harakat qilishi lozim. Har doim hammasini noldan boshlash imkoniyati mavjud.\n\nBizga eng yaxshi sport formasidagi Ues kerak — umid qilamizki, u shu darajaga qaytadi va bu hozirgi murakkab vaziyatni yumshatishga yordam beradi», — dedi Alonso «Koventri» ustidan qozonilgan g‘alabadan (3:1) so‘ng.",
@@ -1253,6 +1245,10 @@
       {
         "short": "Olich Rossiyaning chetlatilishi haqida",
         "link": "https://t.me/premliga_uz/1379"
+      },
+      {
+        "short": "«MYu» Kelli bilan qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1380"
       }
     ]
   },
