@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
-      "short": "Flik Baldening ketishini taqiqladi",
-      "body": "«Barselona»ning chap qanot himoyachisi Aleks Balde yetarlicha o‘yin amaliyotiga ega bo‘lmayotganiga qaramay, yanvarda jamoani tark eta olmaydi. 23 yoshli ispaniyalik futbolchi ushbu mavsumda La Ligada bor-yo‘q 4 ta o‘yinda maydonga tushgan va qishki transfer oynasida klubini almashtirmoqchi edi.\n\nBiroq «ko‘k-anorranglilar» bosh murabbiyi Xans-Diter Flik futbolchining ijaraga berilishi yoki sotilishini taqiqlashni talab qildi hamda prezident Xoan Laporta uni qo‘llab-quvvatladi. Bu haqda futbolchining o‘ziga ma'lum qilingan.\n\nHozirda Balde oxirgi vaqtlarda jamoada muhimroq rol o‘ynay boshlagani sababli o‘ziga bo‘lgan ishonchni qaytarmoqda. Oldinroq unga «Liverpul», «MYu», «Yuventus» va «Roma» qiziqayotgani xabar qilingandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/680/7/share/3f55cc_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117516807-flik-zablokiroval-uxod-balde-v-yanvare-zashhitnik-ostaetsya-v-barse-mu.html"
-    },
-    {
       "title": "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
       "short": "Alonso «Koventri» bilan o'yindan so'ng",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 17-turida «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng jamoa o‘yinidan qoniqish hosil qilganini bildirdi.\n\n«Ishonchli harakat qildik deb o‘ylayman. G‘alabaga loyiq edik va Rojdestvodan keyingi ilk uchrashuvni yaxshi o‘tkazdik. Joao Pedro — alohida futbolchi, u dunyoning eng yaxshi hujumchilaridan biri. Ikki oylik tanaffusdan so‘ng birdaniga uchta hal qiluvchi gol urgani ajoyib. U kutilganidan ham yaxshiroq o‘ynadi», — dedi Alonso.\n\nShuningdek, murabbiy Pedro jarohat olganini aytdi: «U tizzasida og‘riq his qildi, shuning uchun kutishimiz kerak. Keyingi o‘yingacha bir necha kun bor, hozircha yangi ma'lumot yo‘q».",
@@ -1265,6 +1257,10 @@
       {
         "short": "Joao Pedro «Koventri» bilan o'yinda xet-trik qildi",
         "link": "https://t.me/premliga_uz/1376"
+      },
+      {
+        "short": "Flik Baldening ketishini taqiqladi",
+        "link": "https://t.me/premliga_uz/1377"
       }
     ]
   },
