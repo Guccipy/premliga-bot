@@ -303,15 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117472898,
-      1117473133,
-      1117473148,
-      1117473363,
-      1117473380,
-      1117473421,
-      1117473653,
-      1117474165,
-      1117474428,
       1117474478,
       1117474633,
       1117474745,
@@ -602,7 +593,16 @@
       1117517234,
       1117517370,
       1117517379,
-      1117517592
+      1117517592,
+      1117517596,
+      1117517633,
+      1117517660,
+      1117517706,
+      1117517744,
+      1117517767,
+      1117517793,
+      1117517873,
+      1117517961
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda",
-    "🔴 «Liverpul» Iraoladan mamnun: klub murabbiy bilan bo‘lajak transferlarni muhokama qilmoqda",
-    "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
-    "🏋️ Klopp formasi haqida: ««Liverpul»dan ketgach mashg‘ulotlarni boshladim va 20 kg vazn tashladim — aqlbovar qilmaydi! Buni «so‘nggi zarba» deb atadim — harakat qilinsa, tana qanday o‘zgarishini ko‘rmoqchi edim»",
-    "🎙 Alonso «Chelsi»ning 10-o‘rni haqida: «Hamma loyiq bo‘lganini oladi. Jadvalda zichlik yuqori, barchasi o‘zgarishi mumkin. Biz murakkab ko‘rinmagan vaziyatlarda gol o‘tkazib yuboryapmiz»",
-    "🗣 Pol Merson: ««Nottingem» va «Sanderlend» bilan o‘yinlar — «MYu» uchun so‘nggi 20 yildagi eng muhimlaridan biri. Agar jamoa 4 ochko ololmasa, APLdan chiqib ketish xavfi jiddiy tus oladi»",
-    "🗣 Bulykin Rossiyaning OFKga o‘tishi haqida: «U yerda ham muammolar bo‘ladi, biz bilan o‘ynashni istamaydiganlar topiladi. U yerda boshqa saviya, boshqa pullar — UEFAda qolish va kutish kerak»",
     "🚪 Van Deyk «Liverpul»dan ketish ehtimolini tan oldi: uni «Chelsi»ga sotib olish taklif qilindi",
     "🏆 Keyn — The Guardian talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi. Yamal — 2-o‘rinda, Mbappe — 3, Xoland — 4, Xvicha — 8, Messi — 9",
     "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)",
@@ -897,19 +890,67 @@
     "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
     "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
     "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
-    "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»"
+    "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
+    "🧤 «MYu» chempionatda ilk bor quruq o‘yin o‘tkazdi va buni Angliya top-4 divizionidagi 92 klub orasida eng oxirgi bo‘lib bajardi. Lammens 17 o‘yinda 35 ta gol o‘tkazib yubordi",
+    "🅰️ Brunuda 2026-yilda APLda 19 ta golli uzatma bor. Bir yilda faqat Ozilda ko‘proq bo‘lgan — 2015-yilda 20 ta",
+    "📊 Bruno APLda Reshfordga 15-golli uzatmasini berdi — bu «MYu» rekordi. Giggsda Kolga 14 ta pas bor edi",
+    "🗣 Maguayr «Nottingem» bilan 2:0 haqida: «Bu ham «MYu», ham muxlislar uchun qiyin davr edi. Ularni Rojdestvoda xursand qildik»",
+    "🗣 Pochettino «Nottingem» bilan 2:0 haqida: «MYu» ishonchli o‘yin ko‘rsatdi, eng muhimi — hamjihatlik. Ammo birgina g‘alaba yetarli emas»",
+    "🗣 Roy Kin: «Reshford «MYu» uchun qahramonga aylanishi mumkin. U mas'uliyatdan qochib yurgan edi»",
+    "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»"
   ],
-  "queue": [],
-  "gemini_next": 1798401069.3357718,
+  "queue": [
+    {
+      "title": "🅰️ Brunuda 2026-yilda APLda 19 ta golli uzatma bor. Bir yilda faqat Ozilda ko‘proq bo‘lgan — 2015-yilda 20 ta",
+      "short": "Brunuda APLda 2026-yilda 19 ta assist bor",
+      "body": "«Manchester Yunayted» yarimhimoyachisi Bruno Fernandesh bir kalendar yilida APLda assistentlik bo‘yicha Mesut Ozilning rekordini yangilashi mumkin. Portugaliyalik futbolchi 17-turda «Nottingem Forest»ga qarshi o‘yinda (2:0) Markus Reshfordga golli uzatma berdi.\n\nBu Brununing 2026-yil boshidan beri Premer-ligadagi 19-golli uzatmasi bo‘ldi. U ushbu ko‘rsatkich bo‘yicha Tyerri Anriga (2003-yilda 19 assist) yetib oldi. APL rekordi esa Mesut Ozilga tegishli — u 2015-yilda 20 ta golli pas bergan.\n\n«MYu» 2026-yildagi so‘nggi o‘yinini 30-dekabr kuni 18-tur doirasida «Sanderlend»ga qarshi o‘tkazadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/766/0/share/9707d5_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517660-u-brunu-19-golevyx-v-apl-v-2026-m-bolshe-za-kalendarnyj-god-v-lige-byl.html"
+    },
+    {
+      "title": "📊 Bruno APLda Reshfordga 15-golli uzatmasini berdi — bu «MYu» rekordi. Giggsda Kolga 14 ta pas bor edi",
+      "short": "Bruno Reshfordga assistlar bo‘yicha «MYu» rekordchisi",
+      "body": "Bruno Fernandesh va Markus Reshford «Manchester Yunayted» rekordini o‘rnatishdi. Portugaliyalik yarimhimoyachi Angliya chempionatining 17-turida «Nottingem Forest»ga qarshi o‘yinda (2:0) ingliz hujumchisiga golli pas berdi.\n\nBu Brununing APL doirasida Reshfordga bergan 15-natijali uzatmasi bo‘ldi va bu klub rekordi hisoblanadi. Avvalroq bu boradagi eng yaxshi ko‘rsatkich Rayan Giggsga tegishli edi — u Endi Kolga 14 ta golli pas uzatgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/770/6/share/dfc1b2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517706-brunu-sdelal-15-j-assist-na-reshforda-v-apl-eto-rekord-myu-u-giggza-by.html"
+    },
+    {
+      "title": "🗣 Maguayr «Nottingem» bilan 2:0 haqida: «Bu ham «MYu», ham muxlislar uchun qiyin davr edi. Ularni Rojdestvoda xursand qildik»",
+      "short": "Maguayr «Nottingem» ustidan g‘alaba haqida",
+      "body": "«Manchester Yunayted» himoyachisi Xarri Maguayr APL 17-turida «Nottingem Forest» ustidan qozonilgan g‘alabadan (2:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi.\n\n«Yaxshi o‘yin ko‘rsatib, natijaga erishsak, «Old Trafford» har doim biz tarafda bo‘lishini bilamiz. Bu biz uchun ham, ishqibozlar uchun ham qiyin davr edi. Ularni Rojdestvo bayramida xursand qila olganimizdan xursandmiz. Mayda xatolar sabab juda ko‘p gol o‘tkazib yuborayotgandik. Imkoniyatlar bo‘lsa, gol ura olishimizni bilardik», — dedi ingliz futbolchisi Sky Sports’ga bergan intervyusida.\n\nMaguayrning qo‘shimcha qilishicha, jamoa birinchi bo‘limda raqibga hech narsa yaratishga imkon bermagan va munosib tarzda ishonchli g‘alabaga erishgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/776/7/share/43929b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517767-maguajr-pro-20-s-nottingemom-eto-byl-slozhnyj-period-kak-dlya-myu-tak-.html"
+    },
+    {
+      "title": "🗣 Pochettino «Nottingem» bilan 2:0 haqida: «MYu» ishonchli o‘yin ko‘rsatdi, eng muhimi — hamjihatlik. Ammo birgina g‘alaba yetarli emas»",
+      "short": "Pochettino «Nottingem» bilan 2:0 haqida",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL 17-turida «Nottingem Forest» mag‘lub etilgach (2:0) o‘z fikrlarini bildirdi.\n\n«Muhim g‘alaba. Eng asosiysi — ishonch va kayfiyatni qaytarish. Bugun yaxshi o‘yin ko‘rsatdik, lekin jamoa o‘sishi kerak. Birgina g‘alaba yetarli emas. Ishlashda va tiklanishda davom etish lozim, chunki chorshanba kuni bizni yana bir muhim o‘yin kutmoqda. Bu g‘alaba to‘g‘ri yo‘lda ekanimizga bo‘lgan ishonchni mustahkamladi», — dedi Pochettino.\n\nMurabbiy, shuningdek, eng muhim narsa jamoaviy hamjihatlik va ruh ekanini, usiz g‘alaba qozonish qiyinligini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/779/3/share/f16072_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517793-pochettino-o-20-s-nottingemom-myu-pokazal-ochen-uverennuyu-igru-glavno.html"
+    },
+    {
+      "title": "🗣 Roy Kin: «Reshford «MYu» uchun qahramonga aylanishi mumkin. U mas'uliyatdan qochib yurgan edi»",
+      "short": "Roy Kin Reshfordning o‘yini haqida",
+      "body": "«Manchester Yunayted»ning sobiq kapitani Roy Kin APL 17-turida «Nottingem Forest»ga qarshi o‘yinda (2:0) gol urgan Markus Reshfordning o‘yinini baholadi. 29 yoshli hujumchi uchun bu gol «MYu» tarkibidagi so altida ikki yil ichidagi birinchisi bo‘ldi.\n\n«Reshfordda «Yunayted» uchun qahramonga aylanish uchun ajoyib imkoniyat bor. Jon saqlash uchun kurashda bunday o‘yinchi juda qo‘l keladi — u mavsum oxirigacha 7-8 ta gol urishi mumkin. Albatta, bunday shartnoma bilan u ancha ko‘prog‘ini ko‘rsatishi kerak, u mas'uliyatdan qochib yurgan edi», — dedi Kin.\n\nSobiq futbolchining ta'kidlashicha, yetakchi o‘yinchi maqomi zimmasiga mas'uliyat yuklaydi va Markus endi buni kelgusi o‘yinlarda ham isbotlashi shart.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/787/3/share/ad4377_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517873-roj-kin-reshford-mozhet-stat-geroem-dlya-myu-zabit-7-8-golov-do-koncza.html"
+    },
+    {
+      "title": "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»",
+      "short": "Glasner «MYu»dan uchralgan mag‘lubiyat haqida",
+      "body": "«Nottingem Forest» bosh murabbiyi Oliver Glasner APL 17-turida «Manchester Yunayted»dan uchralgan mag‘lubiyat (0:2) uchun mas'uliyatni o‘z zimmasiga oldi.\n\n«Juda xafaman va hafsalam pir bo‘ldi, ayniqsa o‘zimdan, chunki tanaffusdan so‘ng burchak zarbalaridan ikkita gol o‘tkazib yubordik. Vaziyatni uddalay olmadim. Bu bizning eng yaxshi o‘yinimiz bo‘lmadi, tanaffusdan keyin darhol ikkita burchak zarbasidan gol o‘tkazib yuborish o o‘yinni qiyinlashtirdi va biz vaziyatni o‘nglay olmadik», — dedi Glasner.\n\nMurabbiy, shuningdek, burchak zarbalari paytida to‘g‘ri joylashuvni topa olmagani uchun o‘zini aybladi va mag‘lubiyat tufayli o‘zidan nafratlanishini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/796/1/share/76a8a2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517961-glasner-posle-02-s-myu-nenavizhe-sebu-za-to-chto-my-proigrali-nottinge.html"
+    }
+  ],
+  "gemini_next": 1798405910.6342945,
   "recent_originals": [
-    "Два гола «Челси» в ворота «Астон Виллы» были отменены из-за офсайдов",
-    "Манзамби с 7 голевыми – лучший ассистент АПЛ после 16 туров, у Виртца и Райса по 6 результативных передач. «Астон Вилла» купила Йоана за 70 млн евро летом",
-    "«Мы упустили хорошую возможность»: Алонсо оценил игру «Челси»",
-    "Алонсо о 0:2 с «Астон Виллой»: «Челси» не хватило гола, который подарил бы надежду. Мы испробовали все, чтобы отыграться, но не судьба. Забили дважды, но оба гола отменили»",
-    "Холанд – лучший игрок АПЛ в данный момент по версии The Telegraph. Райс – 2-й, Гросс – 3-й, Калверт-Льюин – 4-й, Эдегор – 9-й, Виртц – 10-й, Роджерс – 18-й",
-    "«Реалу», «ПСЖ» и «МЮ» интересен Кобель. «Боруссия» хочет продлить контракт с вратарем",
-    "Хаби Алонсо объяснил отсутствие Коула Палмера в стартовом составе «Челси»",
-    "Эвра о Бруну: «Он слишком хорош для этого «МЮ», но мне не нравится его энергетика. Не удивлюсь, если он был одной из причин, по которым Роналду покинул «Юнайтед» и сборную»",
     "Морган о поражении «Челси» от «Астон Виллы»: «Одна из самых смешных рождественских комедий, которые я смотрел»",
     "Кин о Рэшфорде в ночном клубе: «Он почти что показал средний палец «МЮ» и болельщикам. Он знал, что его сфотографируют, и это при том, что клуб сейчас внизу таблицы»",
     "УЕФА может создать 4-й еврокубок. Среди вариантов – аналог Лиги конференций, турнир для чемпионов слабых лиг и возрождение Кубка обладателей кубков (Foot Mercato)",
@@ -1051,91 +1092,17 @@
     "Алонсо после 3:1 с «Ковентри»: «Челси» сыграл уверенно и заслужил победу. Вижу, что команда набирает форму – двигаемся дальше»",
     "Олич об отстранении России: «Мое мнение вряд ли что-то изменит. Надеюсь, что ситуация нормализуется и все будет как раньше, когда все занимались спортом, а не политикой»",
     "«МЮ» интересен Келли. «Ювентус» готов продать защитника за 30 млн евро",
-    "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»"
+    "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»",
+    "«МЮ» провел первый сухой матч в чемпионате и сделал это последним среди 92 команд топ-4 дивизионов Англии в сезоне. Ламменс пропустил 35 голов за 17 игр",
+    "У Бруну 19 голевых пасов в АПЛ в 2026-м. Больше за год было лишь у Озила – 20 в 2015-м",
+    "Бруну сделал 15-й ассист Рэшфорду в АПЛ – это рекорд «МЮ». У Гиггза было 14 пасов Коулу",
+    "Жоао Педро забивает или ассистирует в АПЛ в среднем каждые 56 минут. У форварда «Челси» лучший показатель в истории лиги среди отыгравших 500+ минут за сезон",
+    "Магуайр про 2:0 с «Ноттингемом»: «Это был сложный период как для «МЮ», так и для болельщиков. Мы порадовали их на Рождество»",
+    "Почеттино о 2:0 с «Ноттингемом»: «МЮ» показал очень уверенную игру, главное – сплоченность. Но одной победы недостаточно, команда должна прибавлять»",
+    "Рой Кин: «Рэшфорд может стать героем для «МЮ», забить 7-8 голов до конца сезона. С его контрактом он должен показывать гораздо больше – Маркус уклонялся от ответственности»",
+    "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»"
   ],
   "daily": {
-    "2026-12-26": [
-      {
-        "short": "«Yuventus» Dorgu bo‘yicha so‘rov yubordi",
-        "link": "https://t.me/premliga_uz/1325"
-      },
-      {
-        "short": "UEFA «Galatasaroy» bo‘yicha tekshiruv boshladi",
-        "link": "https://t.me/premliga_uz/1326"
-      },
-      {
-        "short": "Opta YeCHL favoritlarini e'lon qildi",
-        "link": "https://t.me/premliga_uz/1327"
-      },
-      {
-        "short": "Liverpul Faxardoni taklif qilmoqchi",
-        "link": "https://t.me/premliga_uz/1328"
-      },
-      {
-        "short": "APL 17-tur uchrashuvlari taqvimi",
-        "link": "https://t.me/premliga_uz/1330"
-      },
-      {
-        "short": "Arsenal hujum chizig'ini kuchaytirmoqchi",
-        "link": "https://t.me/premliga_uz/1331"
-      },
-      {
-        "short": "Beshiktosh Fodenni ijaraga olmoqchi",
-        "link": "https://t.me/premliga_uz/1332"
-      },
-      {
-        "short": "Britaniyada noqonuniy bukmekerlar taqiqlanadi",
-        "link": "https://t.me/premliga_uz/1333"
-      },
-      {
-        "short": "Barri o'z maqsadlari uchun ChatGPT'dan foydalanadi",
-        "link": "https://t.me/premliga_uz/1334"
-      },
-      {
-        "short": "Virts «Liverpul»dagi tanqidlar haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1335"
-      },
-      {
-        "short": "Jekson APLda 10-golini urdi",
-        "link": "https://t.me/premliga_uz/1336"
-      },
-      {
-        "short": "Smertin Uelsga qarshi o‘yinga tayyorgarlikni esladi",
-        "link": "https://t.me/premliga_uz/1337"
-      },
-      {
-        "short": "Muxlis Anri haykali bilan ovqatlandi",
-        "link": "https://t.me/premliga_uz/1338"
-      },
-      {
-        "short": "Smertin Beylning tezligi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1339"
-      },
-      {
-        "short": "Pochettino «Nottingem» bilan o‘yin haqida",
-        "link": "https://t.me/premliga_uz/1341"
-      },
-      {
-        "short": "«Liverpul» Baldega qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/1342"
-      },
-      {
-        "short": "«Man Siti» eng qimmat tarkibga ega",
-        "link": "https://t.me/premliga_uz/1343"
-      },
-      {
-        "short": "Fulxem 10 o'yindan beri g'alaba qozonmayapti",
-        "link": "https://t.me/premliga_uz/1344"
-      },
-      {
-        "short": "Tottenxem 5 ta o'yindan so'ng ilk bor yutdi",
-        "link": "https://t.me/premliga_uz/1345"
-      },
-      {
-        "short": "Zabarniy eng qimmat ukrainalik futbolchi",
-        "link": "https://t.me/premliga_uz/1346"
-      }
-    ],
     "2026-12-27": [
       {
         "short": "«Bavariya» Reshford bo‘yicha so‘rov yubordi",
@@ -1245,8 +1212,13 @@
         "short": "Alonso Fofana va muxlislar haqida",
         "link": "https://t.me/premliga_uz/1381"
       }
+    ],
+    "2026-12-28": [
+      {
+        "short": "MYu mavsumda ilk bor quruq o‘yin o‘tkazdi",
+        "link": "https://t.me/premliga_uz/1384"
+      }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-27 19:41 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-27"
 }
