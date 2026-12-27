@@ -899,16 +899,7 @@
     "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
     "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»",
-      "short": "Arteta Kristal Pelas bilan durang haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 17-turida «Kristal Pelas» bilan durangdan so‘ng (1:1) jamoasi g‘alaba uchun yetarlicha harakat qilmadi deb hisoblaydi.\n\n«Biz 3-4 ta aniq golli vaziyat yaratdik, Xavertsda ikkinchi golni urish uchun ikkita ajoyib imkoniyat bor edi. Lekin urolmadik. 1:0 hisobida ustunlik qilayotganda standartlar va qarshi hujumlarga yo‘l qo‘ymaslik kerak edi. Ortiqcha fol ishlatdik, autdan to‘p kiritishda xato qildik va raqibga umid bag‘ishladik», — dedi Arteta.\n\nU shuningdek: «Odatda 1:0 hisobida ustunlik qilganda natijani ushlab qolardik, bugun esa ularga bitta imkoniyat berib qo‘ydik. Uch ochko olmoqchi bo‘lsangiz, yaxshiroq himoyalanishingiz kerak», — deb qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/849/0/share/21c0e3_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117518490-arteta-pro-11-s-pelas-arsenal-sdelal-nedostatochno-dlya-pobedy-nuzhno-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798413473.0600007,
   "recent_originals": [
     "Гордон об адаптации в «Барсе»: «Я не привык постоянно играть в 9 вечера, мне трудно высыпаться из-за кофеина. Главная сложность – это язык. Даже говоря по-английски, приходится упрощать»",
@@ -1229,6 +1220,10 @@
       {
         "short": "Frank Xavertsning goli bekor bo'lmaganidan hayron",
         "link": "https://t.me/premliga_uz/1397"
+      },
+      {
+        "short": "Arteta Kristal Pelas bilan durang haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1398"
       }
     ]
   },
