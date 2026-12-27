@@ -900,7 +900,7 @@
     "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)"
   ],
   "queue": [],
-  "gemini_next": 1798384778.6516788,
+  "gemini_next": 1798385758.873771,
   "recent_originals": [
     "«Челси» готовится уволить Хаби Алонсо после поражения от «Астон Виллы»",
     "Рассмотрение апелляции «Ман Сити» по делу 115 нарушениях завершилось, сообщил адвокат клуба Панник",
@@ -1207,5 +1207,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-26"
+  "digest_sent": "2026-12-26",
+  "last_error": "2026-12-27 15:25 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
