@@ -899,16 +899,7 @@
     "🗣 Roy Kin: «Reshford «MYu» uchun qahramonga aylanishi mumkin. U mas'uliyatdan qochib yurgan edi»",
     "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»",
-      "short": "Glasner «MYu»dan uchralgan mag‘lubiyat haqida",
-      "body": "«Nottingem Forest» bosh murabbiyi Oliver Glasner APL 17-turida «Manchester Yunayted»dan uchralgan mag‘lubiyat (0:2) uchun mas'uliyatni o‘z zimmasiga oldi.\n\n«Juda xafaman va hafsalam pir bo‘ldi, ayniqsa o‘zimdan, chunki tanaffusdan so‘ng burchak zarbalaridan ikkita gol o‘tkazib yubordik. Vaziyatni uddalay olmadim. Bu bizning eng yaxshi o‘yinimiz bo‘lmadi, tanaffusdan keyin darhol ikkita burchak zarbasidan gol o‘tkazib yuborish o o‘yinni qiyinlashtirdi va biz vaziyatni o‘nglay olmadik», — dedi Glasner.\n\nMurabbiy, shuningdek, burchak zarbalari paytida to‘g‘ri joylashuvni topa olmagani uchun o‘zini aybladi va mag‘lubiyat tufayli o‘zidan nafratlanishini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/796/1/share/76a8a2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517961-glasner-posle-02-s-myu-nenavizhe-sebu-za-to-chto-my-proigrali-nottinge.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798405910.6342945,
   "recent_originals": [
     "Морган о поражении «Челси» от «Астон Виллы»: «Одна из самых смешных рождественских комедий, которые я смотрел»",
@@ -1197,6 +1188,10 @@
       {
         "short": "Roy Kin Reshfordning o‘yini haqida",
         "link": "https://t.me/premliga_uz/1389"
+      },
+      {
+        "short": "Glasner «MYu»dan uchralgan mag‘lubiyat haqida",
+        "link": "https://t.me/premliga_uz/1390"
       }
     ]
   },
