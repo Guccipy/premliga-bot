@@ -899,16 +899,7 @@
     "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
     "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda"
   ],
-  "queue": [
-    {
-      "title": "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda",
-      "short": "«MYu» «Old Trafford»ga 4,5 soat oldin keldi",
-      "body": "«Manchester Yunayted» APL doirasidagi «Nottingem Forest»ga qarshi uy uchrashuviga tayyorgarlik tartibini o‘zgartirdi.\n\nFutbolchilar Karringtondagi mashg‘ulot bazasida an'anaviy yig‘ilish o‘rniga uchrashuv boshlanishidan taxminan 4,5 soat oldin mustaqil ravishda «Old Trafford»ga yetib kelishgan. Ushbu qaror ishqibozlarning norozilik namoyishlari takrorlanishidan xavfsirash sababli qabul qilindi.\n\nEslatib o‘tamiz, 5-dekabr kuni «MYu» fanatlari bazadan klub avtobusining chiqishini to‘sib qo‘yishgan, natijada «Koventri» bilan o‘yinning boshlanishi 95 daqiqaga kechikkan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/643/9/share/641053_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117516439-igroki-myu-pribyli-na-old-trafford-za-4-5-chasa-do-matcha-s-nottingemo.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798390593.7177603,
   "recent_originals": [
     "Алиссон из «Астон Виллы» забил 6 голов в 5 последних матчах АПЛ, сегодня – дубль «Челси». У 20-летнего бразильца 8 голов в сезоне АПЛ – больше всех среди игроков до 23 лет",
@@ -1221,6 +1212,10 @@
       {
         "short": "Arbeloa «Fulxem»dan bo‘shatilishi mumkin",
         "link": "https://t.me/premliga_uz/1373"
+      },
+      {
+        "short": "«MYu» «Old Trafford»ga 4,5 soat oldin keldi",
+        "link": "https://t.me/premliga_uz/1374"
       }
     ]
   },
