@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Roy Kin: «Reshford «MYu» uchun qahramonga aylanishi mumkin. U mas'uliyatdan qochib yurgan edi»",
-      "short": "Roy Kin Reshfordning o‘yini haqida",
-      "body": "«Manchester Yunayted»ning sobiq kapitani Roy Kin APL 17-turida «Nottingem Forest»ga qarshi o‘yinda (2:0) gol urgan Markus Reshfordning o‘yinini baholadi. 29 yoshli hujumchi uchun bu gol «MYu» tarkibidagi so altida ikki yil ichidagi birinchisi bo‘ldi.\n\n«Reshfordda «Yunayted» uchun qahramonga aylanish uchun ajoyib imkoniyat bor. Jon saqlash uchun kurashda bunday o‘yinchi juda qo‘l keladi — u mavsum oxirigacha 7-8 ta gol urishi mumkin. Albatta, bunday shartnoma bilan u ancha ko‘prog‘ini ko‘rsatishi kerak, u mas'uliyatdan qochib yurgan edi», — dedi Kin.\n\nSobiq futbolchining ta'kidlashicha, yetakchi o‘yinchi maqomi zimmasiga mas'uliyat yuklaydi va Markus endi buni kelgusi o‘yinlarda ham isbotlashi shart.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/787/3/share/ad4377_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517873-roj-kin-reshford-mozhet-stat-geroem-dlya-myu-zabit-7-8-golov-do-koncza.html"
-    },
-    {
       "title": "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»",
       "short": "Glasner «MYu»dan uchralgan mag‘lubiyat haqida",
       "body": "«Nottingem Forest» bosh murabbiyi Oliver Glasner APL 17-turida «Manchester Yunayted»dan uchralgan mag‘lubiyat (0:2) uchun mas'uliyatni o‘z zimmasiga oldi.\n\n«Juda xafaman va hafsalam pir bo‘ldi, ayniqsa o‘zimdan, chunki tanaffusdan so‘ng burchak zarbalaridan ikkita gol o‘tkazib yubordik. Vaziyatni uddalay olmadim. Bu bizning eng yaxshi o‘yinimiz bo‘lmadi, tanaffusdan keyin darhol ikkita burchak zarbasidan gol o‘tkazib yuborish o o‘yinni qiyinlashtirdi va biz vaziyatni o‘nglay olmadik», — dedi Glasner.\n\nMurabbiy, shuningdek, burchak zarbalari paytida to‘g‘ri joylashuvni topa olmagani uchun o‘zini aybladi va mag‘lubiyat tufayli o‘zidan nafratlanishini bildirdi.",
@@ -1201,6 +1193,10 @@
       {
         "short": "Pochettino «Nottingem» bilan 2:0 haqida",
         "link": "https://t.me/premliga_uz/1388"
+      },
+      {
+        "short": "Roy Kin Reshfordning o‘yini haqida",
+        "link": "https://t.me/premliga_uz/1389"
       }
     ]
   },
