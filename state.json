@@ -899,16 +899,7 @@
     "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
     "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
-      "short": "Alonso Fofana va muxlislar haqida",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso himoyachi Uesli Fofanaga o‘zini hushtakbozlik qilayotgan muxlislardan uzr so‘rashni maslahat berdi. Noyabr oyida fransiyalik futbolchi bergan intervyusida jarohat paytida ham shunchaki kelib jilmayib pul olish mumkinligini aytgani uchun ishqibozlar g‘azabiga uchragandi.\n\n«O‘ylashimcha, u o‘z tuyg‘ularini tushuntirib berishi kerak. Qilgan xatolari uchun mas'uliyatni zimmaga olib, uzr so‘rashga harakat qilishi lozim. Har doim hammasini noldan boshlash imkoniyati mavjud.\n\nBizga eng yaxshi sport formasidagi Ues kerak — umid qilamizki, u shu darajaga qaytadi va bu hozirgi murakkab vaziyatni yumshatishga yordam beradi», — dedi Alonso «Koventri» ustidan qozonilgan g‘alabadan (3:1) so‘ng.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/723/4/share/ed7741_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517234-alonso-o-fofana-i-sviste-fanatov-chelsi-emu-nuzhno-obyasnitsya-izvinit.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798399343.809088,
   "recent_originals": [
     "Два гола «Челси» в ворота «Астон Виллы» были отменены из-за офсайдов",
@@ -1249,6 +1240,10 @@
       {
         "short": "«MYu» Kelli bilan qiziqmoqda",
         "link": "https://t.me/premliga_uz/1380"
+      },
+      {
+        "short": "Alonso Fofana va muxlislar haqida",
+        "link": "https://t.me/premliga_uz/1381"
       }
     ]
   },
