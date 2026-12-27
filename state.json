@@ -900,7 +900,7 @@
     "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»"
   ],
   "queue": [],
-  "gemini_next": 1798413473.0600007,
+  "gemini_next": 1798417242.898632,
   "recent_originals": [
     "Гордон об адаптации в «Барсе»: «Я не привык постоянно играть в 9 вечера, мне трудно высыпаться из-за кофеина. Главная сложность – это язык. Даже говоря по-английски, приходится упрощать»",
     "Скоулз предложил «МЮ» арендовать Левандовского: «Сезон МЛС начинается только в марте, можно выжать из Роберта несколько голов»",
@@ -1227,5 +1227,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-27"
+  "digest_sent": "2026-12-27",
+  "last_error": "2026-12-27 23:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
