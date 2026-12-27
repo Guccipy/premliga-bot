@@ -303,16 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117474745,
-      1117474818,
-      1117474886,
-      1117474887,
-      1117474904,
-      1117474901,
-      1117474956,
-      1117474979,
-      1117475121,
-      1117475257,
       1117475265,
       1117475314,
       1117475342,
@@ -602,7 +592,17 @@
       1117517873,
       1117517961,
       1117518031,
-      1117518047
+      1117518047,
+      1117518089,
+      1117518175,
+      1117518223,
+      1117518306,
+      1117518330,
+      1117518365,
+      1117518368,
+      1117518410,
+      1117518475,
+      1117518490
     ],
     "championat": [
       6718334,
@@ -818,14 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚪 Van Deyk «Liverpul»dan ketish ehtimolini tan oldi: uni «Chelsi»ga sotib olish taklif qilindi",
-    "🏆 Keyn — The Guardian talqini bo‘yicha 2026-yilning eng yaxshi futbolchisi. Yamal — 2-o‘rinda, Mbappe — 3, Xoland — 4, Xvicha — 8, Messi — 9",
-    "🎯 «Arsenal» yanvarda yana Vinisiusni sotib olishga urinib ko‘rishi mumkin. «Real» takliflar uchun ochiq (Sky Sports)",
-    "✍️ «Chelsi» darvozabon Penders bilan shartnomani 2033-yilgacha uzaytirdi",
-    "🗣 Andrey Kanchelskis: «Safonov PSJ afsonasiga aylanishi mumkin. Bir-ikki yil avval Matveyni «MYu»da tasavvur qilish mumkin edi, ammo hozir ular unga munosib emas»",
-    "👀 «Roma» Dorguni «MYu»dan sotib olish huquqi bilan ijaraga olmoqchi (Ben Jeykobs)",
-    "🗣 Pochettino «MYu»ning qishki transferlari haqida: «Bosimga berilmaydigan va undan rohatlanadigan jangchilar kerak. Agar kimidir sotib olsak, ular o‘zini shu yerda va hozir ko‘rsatishi kerak»",
-    "🗣 Merson Vinisius va «Arsenal» haqida: «APLda jahon darajasidagi yulduzlar ko‘p emas — darhol faqat Xolandni aytishim mumkin. U jamoani yangi saviyaga olib chiqadigan X-faktor bo‘lishi mumkin»",
     "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti",
     "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi",
     "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
@@ -897,19 +889,76 @@
     "🗣 Maguayr «Nottingem» bilan 2:0 haqida: «Bu ham «MYu», ham muxlislar uchun qiyin davr edi. Ularni Rojdestvoda xursand qildik»",
     "🗣 Pochettino «Nottingem» bilan 2:0 haqida: «MYu» ishonchli o‘yin ko‘rsatdi, eng muhimi — hamjihatlik. Ammo birgina g‘alaba yetarli emas»",
     "🗣 Roy Kin: «Reshford «MYu» uchun qahramonga aylanishi mumkin. U mas'uliyatdan qochib yurgan edi»",
-    "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»"
+    "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»",
+    "📉 «Arsenal» 2022-yil bahoridan beri ilk bor ketma-ket 9 ta o‘yinda gol o‘tkazib yubordi",
+    "📈 «MYu» ikki oy ichida ilk bor xavfli hududdan chiqdi va 17-turdan so‘ng 17-o‘rinda bormoqda",
+    "📉 «Arsenal» so‘nggi 9 ta o‘yinda bor-yo‘g‘i 2 ta g‘alabaga erishdi",
+    "📊 «Arsenal» 17-turdan so‘ng APLda peshqadamlik qilmoqda, «Man Siti» 4 ochkoga ortda qolmoqda, «MYu» 17-o‘ringa ko‘tarildi",
+    "🗣 Morgan «Pelas» bilan 1:1 haqida: «Dahshat. «Arsenal», bunday o‘yin bilan chempion bo‘la olmaymiz. Yanvarda hujumga yangi futbolchilar juda zarur»",
+    "📉 Dyokereshda joriy mavsum APLning 13 ta o‘yinida birorta ham gol yo‘q",
+    "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
+    "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1798408552.600214,
+  "queue": [
+    {
+      "title": "📈 «MYu» ikki oy ichida ilk bor xavfli hududdan chiqdi va 17-turdan so‘ng 17-o‘rinda bormoqda",
+      "short": "MYu 2 oyda ilk bor xavfli hududdan chiqdi",
+      "body": "«Manchester Yunayted» APLda deyarli ikki oy ichida birinchi marta quyi ligaga tushib ketish hududini tark etdi. Manchesterliklar 17-turda «Nottingem Forest»ni 2:0 hisobida mag‘lub etib, 14 ochko bilan turnir jadvalining 17-o‘rniga ko‘tarildi.\n\n«Kristal Pelas» «Arsenal» bilan durang o‘ynagach (1:1), 13 ochko bilan 19-o‘ringa tushib ketdi.\n\n«Yunayted» so‘nggi bor 9-turdan keyin (31-oktyabrdan 2-noyabrgacha) quyi uchlikdan tashqarida bo‘lgandi. O‘shanda Maykl Kerrik boshqaruvidagi jamoa «Chelsi»ga yutqazib (0:2), 17-o‘rinda edi. Kerrik o‘rniga bir turdan so‘ng Maurisio Pochettino keldi. 16-tur yakuniga ko‘ra esa «MYu» so‘nggi, 20-o‘rinni egallab turgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/830/6/share/ca5c25_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518306-myu-vybralsya-iz-zony-vyleta-vpervye-za-dva-mesyacza-i-idet-17-m-posle.html"
+    },
+    {
+      "title": "📉 «Arsenal» so‘nggi 9 ta o‘yinda bor-yo‘g‘i 2 ta g‘alabaga erishdi",
+      "short": "Arsenal so'nggi 9 o'yinda 2 marta yutdi",
+      "body": "«Arsenal» so‘nggi to‘qqizta uchrashuvda bor-yo‘g‘i ikkita g‘alabani qo‘lga kiritdi. Mikel Arteta shogirdlari APL 17-turida «Kristal Pelas» bilan durang o‘ynadi (1:1).\n\nBungacha londonliklar ketma-ket ikkita o‘yinda «Bornmut» (4:1) va «Manchester Yunayted» (3:2) ustidan zafar quchgan edi. Undan oldin esa «Arsenal» barcha musobaqalarda ketma-ket 6 ta o‘yinda g‘alaba qozona olmagandi — 5 ta durang va YeCHLda «Real»dan mag‘lubiyat (2:4).\n\n«Kanonirlar» 2026-yilning so‘nggi uchrashuvini chorshanba kuni, 30-dekabrda «Fulxem»ga qarshi o‘tkazadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/833/0/share/b84126_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518330-u-arsenala-2-pobedy-v-9-poslednix-matchax.html"
+    },
+    {
+      "title": "📊 «Arsenal» 17-turdan so‘ng APLda peshqadamlik qilmoqda, «Man Siti» 4 ochkoga ortda qolmoqda, «MYu» 17-o‘ringa ko‘tarildi",
+      "short": "Arsenal 17-turdan so'ng APLda peshqadam",
+      "body": "APLda 17-tur uchrashuvlaridan so‘ng «Arsenal»ning ta'qibchilari bilan farqi qisqardi. Shunga qaramay, «kanonirlar» 38 ochko jamg‘argan holda turnir jadvalida peshqadamlikni saqlab turibdi.\n\nIkkinchi o‘rinni «Manchester Siti» (34 ochko), uchinchi o‘rinni esa «Brayton» (33 ochko) egallab turibdi. Kuchli beshlikdan «Liverpul» (30 ochko) va «Aston Villa» (28 ochko) joy olgan.\n\n«Chelsi» 26 ochko bilan 8-o‘rinda borayotgan bo‘lsa, «Tottenxem» 23 ochko to‘plab 11-pog‘onani egallab turibdi. «Manchester Yunayted» esa xavfli hududni tark etib, 14 ochko bilan 17-o‘ringa ko‘tarildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/836/5/share/11bf60_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518365-arsenal-lidiruet-v-apl-posle-17-go-tura-man-siti-otstaet-na-4-ochka-br.html"
+    },
+    {
+      "title": "🗣 Morgan «Pelas» bilan 1:1 haqida: «Dahshat. «Arsenal», bunday o‘yin bilan chempion bo‘la olmaymiz. Yanvarda hujumga yangi futbolchilar juda zarur»",
+      "short": "Morgan Arsenal hujumini kuchaytirishni so'radi",
+      "body": "Teleboshlovchi va «Arsenal» muxlisi Pirs Morgan APL 17-turida «Kristal Pelas» bilan o‘yindagi ochko yo‘qotilishidan (1:1) so‘ng o‘z hafsalasi pir bo‘lganini bildirdi. «Kanonirlar» 38 ochko to‘plab, jadvalda «Man Siti»dan 4 ochko oldinda bormoqda.\n\n«La'nat bo‘lsin! Bu dahshat edi. «Arsenal», bunday o‘yin bilan chempionatda g‘olib chiqa olmaymiz. Yanvar oyidagi transfer oynasida hujum chizig‘ini kuchaytirishga juda muhtojmiz», — deb yozdi Morgan.\n\nU shuningdek: «Tezkor xabar! «MYu» g‘alaba qozondi. Bu Rojdestvo mo‘jizasi!» — deya qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/836/8/share/de8d5e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518368-morgan-pro-11-s-pelas-otstoj-arsenal-tak-my-ne-vyigraem-chempionat-v-y.html"
+    },
+    {
+      "title": "📉 Dyokereshda joriy mavsum APLning 13 ta o‘yinida birorta ham gol yo‘q",
+      "short": "Dyokeresh APLda 13 o'yindan beri gol urmayapti",
+      "body": "«Arsenal» hujumchisi Viktor Dyokeresh joriy mavsum boshidan beri APLda hali birorta ham gol ura olgani yo‘q.\n\nShved futbolchisi 17-turdan o‘rin olgan «Kristal Pelas»ga qarshi o‘yinda (1:1) 86-daqiqada zaxiradan maydonga tushdi, biroq natijaga ta'sir ko‘rsata olmadi. APLning joriy mavsumida u 13 ta o‘yinda maydonga tushib, faqat bitta golli uzatmani amalga oshirgan.\n\nShu bilan birga, hujumchi «Arsenal» safida Liga kubogida «Flitvud»ga (1:1, pen. 3:5) va Chempionlar ligasining 6 o‘yinida 3 ta gol urgan. Shvetsiya terma jamoasi tarkibida esa u 6 ta bahsda 6 marotaba raqiblar darvozasini ishg‘ol qilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/841/0/share/476c70_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518410-u-dokeresha-net-golov-za-arsenal-v-apl-v-13-matchax-sezona-forvard-zab.html"
+    },
+    {
+      "title": "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
+      "short": "Frank Xavertsning goli bekor bo'lmaganidan hayron",
+      "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank «Arsenal»ning goli bekor qilinishi kerak edi deb hisoblaydi. APL 17-tur uchrashuvi 1:1 hisobidagi durang bilan yakunlandi.\n\n71-daqiqada Kay Xaverts hisobni ochdi. Gol to‘pning qo‘lga tegishi ehtimoli bo‘yicha VAR tekshiruvidan so‘ng inobatga olindi. Frank jamoasining o‘yinidan mamnunligini ta'kidladi: «Amaldagi chempion va peshqadamga qarshi ajoyib o‘yin o‘tkazdik. Birinchi bo‘lim yaxshi, ikkinchisi esa ajoyib bo‘ldi».\n\nBiroq u hakamlar qaroridan norozi bo‘ldi: «VAR nega golni bekor qilmaganini tushunmayman. Bu birinchi marta yuz bermayapti. Bu oson ish emasligini bilaman, lekin men uchun hammasi aniq».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/847/5/share/ffc45f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518475-trener-pelas-frank-o-gole-xavertcza-ne-ponimayu-pochemu-var-ego-ne-otm.html"
+    },
+    {
+      "title": "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»",
+      "short": "Arteta Kristal Pelas bilan durang haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 17-turida «Kristal Pelas» bilan durangdan so‘ng (1:1) jamoasi g‘alaba uchun yetarlicha harakat qilmadi deb hisoblaydi.\n\n«Biz 3-4 ta aniq golli vaziyat yaratdik, Xavertsda ikkinchi golni urish uchun ikkita ajoyib imkoniyat bor edi. Lekin urolmadik. 1:0 hisobida ustunlik qilayotganda standartlar va qarshi hujumlarga yo‘l qo‘ymaslik kerak edi. Ortiqcha fol ishlatdik, autdan to‘p kiritishda xato qildik va raqibga umid bag‘ishladik», — dedi Arteta.\n\nU shuningdek: «Odatda 1:0 hisobida ustunlik qilganda natijani ushlab qolardik, bugun esa ularga bitta imkoniyat berib qo‘ydik. Uch ochko olmoqchi bo‘lsangiz, yaxshiroq himoyalanishingiz kerak», — deb qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/849/0/share/21c0e3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117518490-arteta-pro-11-s-pelas-arsenal-sdelal-nedostatochno-dlya-pobedy-nuzhno-.html"
+    }
+  ],
+  "gemini_next": 1798413473.0600007,
   "recent_originals": [
-    "Морган о поражении «Челси» от «Астон Виллы»: «Одна из самых смешных рождественских комедий, которые я смотрел»",
-    "Кин о Рэшфорде в ночном клубе: «Он почти что показал средний палец «МЮ» и болельщикам. Он знал, что его сфотографируют, и это при том, что клуб сейчас внизу таблицы»",
-    "УЕФА может создать 4-й еврокубок. Среди вариантов – аналог Лиги конференций, турнир для чемпионов слабых лиг и возрождение Кубка обладателей кубков (Foot Mercato)",
-    "Кин считает, что Рэшфорд не сможет играть в АПЛ до 35 лет: «Без шансов – окажется в США или Саудовской Аравии, думаю. Все дело в его образе жизни и окружении»",
-    "Сэм Эллардайс: «Я бы удержал «МЮ» в АПЛ. Просто подтяните защиту и без проблем выберетесь из ямы. И игроки «Юнайтед» пашут меньше соперников, у слишком многих форма ниже среднего»",
-    "«ПСЖ» включился в борьбу за подписание 16-летнего брата Хвичи. Торнике Кварацхелия интересен «Барсе», «Челси» и «Баварии»",
-    "Джейми Каррагер: «Челси» ничего не добьётся без доминирующего центрального защитника»",
-    "«Ман Сити» и О’Райли подпишут новый долгосрочный контракт с повышением зарплаты",
     "Гордон об адаптации в «Барсе»: «Я не привык постоянно играть в 9 вечера, мне трудно высыпаться из-за кофеина. Главная сложность – это язык. Даже говоря по-английски, приходится упрощать»",
     "Скоулз предложил «МЮ» арендовать Левандовского: «Сезон МЛС начинается только в марте, можно выжать из Роберта несколько голов»",
     "Эвра недоволен Бруну как капитаном «МЮ»: «Проблема в поведении, в том, как он всплескивает руками после ошибки партнера. Он не лидер. Пусть переходит в «Реал», «Барселону» в январе»",
@@ -1051,7 +1100,15 @@
     "Магуайр про 2:0 с «Ноттингемом»: «Это был сложный период как для «МЮ», так и для болельщиков. Мы порадовали их на Рождество»",
     "Почеттино о 2:0 с «Ноттингемом»: «МЮ» показал очень уверенную игру, главное – сплоченность. Но одной победы недостаточно, команда должна прибавлять»",
     "Рой Кин: «Рэшфорд может стать героем для «МЮ», забить 7-8 голов до конца сезона. С его контрактом он должен показывать гораздо больше – Маркус уклонялся от ответственности»",
-    "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»"
+    "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»",
+    "«Арсенал» пропустил в 9 матчах подряд впервые с весны 2022-го",
+    "«МЮ» выбрался из зоны вылета впервые за два месяца и идет 17-м после 17 туров",
+    "У «Арсенала» 2 победы в 9 последних матчах",
+    "«Арсенал» лидирует в АПЛ после 17-го тура. «Ман Сити» отстает на 4 очка, «Брайтон» – на 5, «Ливерпуль» – на 8, «МЮ» поднялся на 17-е место",
+    "Морган про 1:1 с «Пэлас»: «Отстой. «Арсенал», так мы не выиграем чемпионат. В январе очень нужно подкрепление в атаку»",
+    "У Дьокереша нет голов в АПЛ в 13 матчах сезона. Форвард забивал за «Арсенал» в ЛЧ и в Кубке лиги, у него 6 голов в 6 матчах за Швецию",
+    "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
+    "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»"
   ],
   "daily": {
     "2026-12-27": [
@@ -1192,9 +1249,12 @@
       {
         "short": "Glasner «MYu»dan uchralgan mag‘lubiyat haqida",
         "link": "https://t.me/premliga_uz/1390"
+      },
+      {
+        "short": "Arsenal 2022-yildan beri 9 o'yinda gol o'tkazdi",
+        "link": "https://t.me/premliga_uz/1391"
       }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-27 21:45 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-27"
 }
