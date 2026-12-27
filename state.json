@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «Arsenal» 17-turdan so‘ng APLda peshqadamlik qilmoqda, «Man Siti» 4 ochkoga ortda qolmoqda, «MYu» 17-o‘ringa ko‘tarildi",
-      "short": "Arsenal 17-turdan so'ng APLda peshqadam",
-      "body": "APLda 17-tur uchrashuvlaridan so‘ng «Arsenal»ning ta'qibchilari bilan farqi qisqardi. Shunga qaramay, «kanonirlar» 38 ochko jamg‘argan holda turnir jadvalida peshqadamlikni saqlab turibdi.\n\nIkkinchi o‘rinni «Manchester Siti» (34 ochko), uchinchi o‘rinni esa «Brayton» (33 ochko) egallab turibdi. Kuchli beshlikdan «Liverpul» (30 ochko) va «Aston Villa» (28 ochko) joy olgan.\n\n«Chelsi» 26 ochko bilan 8-o‘rinda borayotgan bo‘lsa, «Tottenxem» 23 ochko to‘plab 11-pog‘onani egallab turibdi. «Manchester Yunayted» esa xavfli hududni tark etib, 14 ochko bilan 17-o‘ringa ko‘tarildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/836/5/share/11bf60_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117518365-arsenal-lidiruet-v-apl-posle-17-go-tura-man-siti-otstaet-na-4-ochka-br.html"
-    },
-    {
       "title": "🗣 Morgan «Pelas» bilan 1:1 haqida: «Dahshat. «Arsenal», bunday o‘yin bilan chempion bo‘la olmaymiz. Yanvarda hujumga yangi futbolchilar juda zarur»",
       "short": "Morgan Arsenal hujumini kuchaytirishni so'radi",
       "body": "Teleboshlovchi va «Arsenal» muxlisi Pirs Morgan APL 17-turida «Kristal Pelas» bilan o‘yindagi ochko yo‘qotilishidan (1:1) so‘ng o‘z hafsalasi pir bo‘lganini bildirdi. «Kanonirlar» 38 ochko to‘plab, jadvalda «Man Siti»dan 4 ochko oldinda bormoqda.\n\n«La'nat bo‘lsin! Bu dahshat edi. «Arsenal», bunday o‘yin bilan chempionatda g‘olib chiqa olmaymiz. Yanvar oyidagi transfer oynasida hujum chizig‘ini kuchaytirishga juda muhtojmiz», — deb yozdi Morgan.\n\nU shuningdek: «Tezkor xabar! «MYu» g‘alaba qozondi. Bu Rojdestvo mo‘jizasi!» — deya qo‘shimcha qildi.",
@@ -1245,6 +1237,10 @@
       {
         "short": "Arsenal so'nggi 9 o'yinda 2 marta yutdi",
         "link": "https://t.me/premliga_uz/1393"
+      },
+      {
+        "short": "Arsenal 17-turdan so'ng APLda peshqadam",
+        "link": "https://t.me/premliga_uz/1394"
       }
     ]
   },
