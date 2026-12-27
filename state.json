@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
-      "short": "Olich Rossiyaning chetlatilishi haqida",
-      "body": "SSKAning sobiq murabbiyi Ivitsa Olich Rossiya jamoalarining Yevrokuboklardan chetlatilishi va Yevroittifoq sanksiyalari haqida fikr bildirdi.\n\n«Mening fikrim nimanidir o‘zgartirishi dushvor. Nizolar tezroq tugab, hammasi avvalgidek bo‘lishiga umid qilaman. Albatta, Rossiya jamoalarini xalqaro turnirlarda ko‘rishni istardim. Rossiyada ajoyib infratuzilma va iqtidorli futbolchilar ko‘p. Umid qilamanki, vaziyat izga tushadi va rossiyalik futbolchilar Yevropaga qaytadi», — dedi Olich.\n\nOlich, shuningdek, sobiq jamoadoshlari haqida esladi: Semak PSJdan taklif olganida darhol rozilik berishni maslahat berganini, Jirkov esa «Chelsi»ga o‘tishni umuman xohlamaganini, faqat klubga kelgan katta taklifdan so‘ng Londonga yuborilganini ta'kidladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/709/3/share/78386a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517093-olich-ob-otstranenii-rossii-moe-mnenie-vryad-li-chto-to-izmenit-nadeyu.html"
-    },
-    {
       "title": "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
       "short": "«MYu» Kelli bilan qiziqmoqda",
       "body": "«Manchester Yunayted» «Yuventus» himoyachisi Lloyd Kellini sotib olishi mumkin. Manbalarga ko‘ra, mankunianliklar qishki transfer oynasida mudofaa chizig‘ini kuchaytirish maqsadida 28 yoshli ingliz futbolchisiga qiziqish bildirmoqda.\n\n«MYu» bosh murabbiyi Maurisio Pochettino APLda o‘ynash tajribasiga ega bo‘lgan futbolchini o‘z jamoasida ko‘rishni afzal bilmoqda. Kelli «Yuventus»ga o‘tgunga qadar «Bornmut» va «Nyukasl» sharafini himoya qilgan.\n\n«Yuventus» Kelli bo‘yicha takliflarni ko‘rib chiqishga tayyor va himoyachini 30 million yevro evaziga qo‘yib yuborishga rozi. Ushbu mavsumda u turinliklar safida barcha musobaqalarda 13 ta o‘yinda maydonga tushgan.",
@@ -1257,6 +1249,10 @@
       {
         "short": "Alonso «Koventri» bilan o'yindan so'ng",
         "link": "https://t.me/premliga_uz/1378"
+      },
+      {
+        "short": "Olich Rossiyaning chetlatilishi haqida",
+        "link": "https://t.me/premliga_uz/1379"
       }
     ]
   },
