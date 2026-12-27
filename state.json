@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Joao Pedro «Koventri»ga qarshi o‘yinda xet-trik qayd etdi. Hujumchi jarohatidan so‘ng ilk bor «Chelsi» asosiy tarkibida maydonga tushdi",
-      "short": "Joao Pedro «Koventri» bilan o'yinda xet-trik qildi",
-      "body": "«Chelsi» hujumchisi Joao Pedro APL 17-turidan o‘rin olgan «Koventri»ga qarshi bahsda uchta gol urdi. Braziliyalik futbolchi 7, 56 va 62-daqiqalarda raqib darvozasini ishg‘ol qildi hamda uchinchi goldan so‘ng kameraga qarab «Men qaytdim!» deb hayqirdi.\n\n25 yoshli forvard 17-oktyabrdan 21-dekabrgacha jarohati sababli maydonga tusha olmagandi. Bugungi uchrashuv uning safga qaytganidan so‘ng ilk bor asosiy tarkibda maydonga tushishi bo‘ldi.\n\nJoriy mavsumda braziliyalik futbolchi barcha musobaqalarda 9 ta o‘yinda qatnashib, 8 ta gol urdi va 3 ta golli uzatmani amalga oshirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/661/3/share/74a310_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117516613-u-zhoao-pedro-xet-trik-v-matche-s-koventri-forvard-vyshel-v-starte-che.html"
-    },
-    {
       "title": "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
       "short": "Flik Baldening ketishini taqiqladi",
       "body": "«Barselona»ning chap qanot himoyachisi Aleks Balde yetarlicha o‘yin amaliyotiga ega bo‘lmayotganiga qaramay, yanvarda jamoani tark eta olmaydi. 23 yoshli ispaniyalik futbolchi ushbu mavsumda La Ligada bor-yo‘q 4 ta o‘yinda maydonga tushgan va qishki transfer oynasida klubini almashtirmoqchi edi.\n\nBiroq «ko‘k-anorranglilar» bosh murabbiyi Xans-Diter Flik futbolchining ijaraga berilishi yoki sotilishini taqiqlashni talab qildi hamda prezident Xoan Laporta uni qo‘llab-quvvatladi. Bu haqda futbolchining o‘ziga ma'lum qilingan.\n\nHozirda Balde oxirgi vaqtlarda jamoada muhimroq rol o‘ynay boshlagani sababli o‘ziga bo‘lgan ishonchni qaytarmoqda. Oldinroq unga «Liverpul», «MYu», «Yuventus» va «Roma» qiziqayotgani xabar qilingandi.",
@@ -1269,6 +1261,10 @@
       {
         "short": "Arteta o'yinni nazorat qilish haqida",
         "link": "https://t.me/premliga_uz/1375"
+      },
+      {
+        "short": "Joao Pedro «Koventri» bilan o'yinda xet-trik qildi",
+        "link": "https://t.me/premliga_uz/1376"
       }
     ]
   },
