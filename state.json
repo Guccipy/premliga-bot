@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471609,
-      1117471623,
-      1117471677,
       1117471742,
       1117471676,
       1117471697,
@@ -602,7 +599,10 @@
       1117511247,
       1117512392,
       1117513146,
-      1117513487
+      1117513487,
+      1117514176,
+      1117513864,
+      1117513946
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
     "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
     "⚡️ Risharlison «Manchester Yunayted»ga taklif qilindi: «Tottenxem» hujumchini qishda qo'yib yuborishga tayyor — Romano",
     "🗣 Karlush Keyrush: «2004-yilda Ronalduning o'ziga agar xohlasa, dunyoda tengsiz, futbolning Maykl Jordani bo'lishi mumkinligini aytganman. Ertalab soat 7 da u eshigimni qoqdi: «Men tayyorman»",
@@ -897,13 +896,12 @@
     "🧤 Donnarumma ketma-ket 2-o'yinda xatoga yo'l qo'ydi. Darvozabon to'pni Merfiga oshirib yubordi va «Nyukasl» yarimhimoyachisi «Man Siti»ga parashut uslubida gol urdi",
     "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi",
     "🗣 Maresca Donnarummaning xatolari haqida: «Unga dam berish haqida o'ylab ko'rish kerak — bunday behuda gollarni o'tkazib yuborishda davom eta olmaymiz»",
-    "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»"
+    "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Manchester Yunayted» APL 17-turida «Nottingem Forest»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi"
   ],
   "queue": [],
-  "gemini_next": 1798359039.9623916,
+  "gemini_next": 1798364088.1414735,
   "recent_originals": [
-    "Аргентинские фанаты скандировали «Кто не скачет, тот англичанин» после объявления имени Гиггза на прощальном матче Тевеса. Райан – валлиец",
-    "Андрей Канчельскис: «Должны работать футбольные люди, а американцы в «МЮ» не такие. Думаю, они останутся в АПЛ, это будет для них поучительный год»",
     "Керкез банит критикующих его людей в соцсетях: «Вам бы понравилось, если бы кто-то так о вас говорил? Мне не нужно, чтобы это было у меня в телефоне»",
     "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»",
     "Слёзы Гвардиолы, гениальность Фергюсона и прощание Клоппа: 14 легендарных историй",
@@ -1051,7 +1049,9 @@
     "«Ман Сити» одержал 3-ю победу подряд. «Горожане» 7 матчей не проигрывают в АПЛ и на 4 очка оторвались от «Ливерпуля»",
     "У Доннаруммы 40 результативных ошибок за карьеру. В этом сезоне АПЛ их 4 – больше всех",
     "Мареска об ошибках Доннаруммы: «Стоит подумать, чтобы дать ему отдохнуть — не можем продолжать пропускать такие нелепые голы»",
-    "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»"
+    "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»",
+    "Маурисио Почеттино: «Не думаю о следующем сезоне, думаю о настоящем. Было бы идеально, если бы новички обладали качествами, полезными как сейчас, так и в перспективе»",
+    "«Манчестер Юнайтед» примет «Ноттингем Форест» в 17-м туре АПЛ. Начало матча – в 19:30"
   ],
   "daily": {
     "2026-12-26": [
@@ -1180,9 +1180,12 @@
       {
         "short": "Pochettino Rojdestvoni qanday o'tkazdi",
         "link": "https://t.me/premliga_uz/1361"
+      },
+      {
+        "short": "MYu APL 17-turida Nottingemni qabul qiladi",
+        "link": "https://t.me/premliga_uz/1362"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 07:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-26"
 }
