@@ -899,16 +899,7 @@
     "👀 «Inter» 2027-yil yozida Donnarumma transferi imkoniyatini o‘rganmoqda. Bitim «Man Siti»ga qarshi ehtimoliy sanksiyalarga bog‘liq",
     "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»",
-      "short": "Lempard Alonsoni qo‘llab-quvvatladi",
-      "body": "«Chelsi»ning sobiq ustozi Frenk Lempard beqaror natijalar fonida Xabi Alonsoni qo‘llab-quvvatladi. Hozirda «Koventri»ni boshqarayotgan mutaxassis o‘zaro o‘yin oldidan fikr bildirdi.\n\n«Faqat natijalarga qarasak, jamoaga barqarorlik yetishmayapti. Yangi klubga kelganda qanday qiyinchiliklarga duch kelinishini yaxshi tushunaman. Xabi Alonso «Bayer»da tengsiz ishlarni amalga oshirdi va buni «Chelsi»ga ham ko‘chira oladi deb o‘ylayman».\n\nLempard «Arsenal»ning to‘g‘ri boshqaruv orqali ilgarilaganini misol qilib ko‘rsatdi: «Futbolda hamma narsa ideal bo‘lmaydigan davrlar uchraydi. Biroq «Chelsi»dek buyuk klub har doim qaytish yo‘lini topa oladi».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/498/7/share/cf3068_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117514987-lempard-podderzhal-alonso-xabi-ochen-umnyj-futbolnyj-chelovek-prodelav.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798376924.6232483,
   "recent_originals": [
     "«Астон Вилла» обыграла «Челси» на «Стэмфорд Бридж» и продлила победную серию",
@@ -1201,6 +1192,10 @@
       {
         "short": "«Inter» Donnarummani nishonga oldi",
         "link": "https://t.me/premliga_uz/1367"
+      },
+      {
+        "short": "Lempard Alonsoni qo‘llab-quvvatladi",
+        "link": "https://t.me/premliga_uz/1368"
       }
     ]
   },
