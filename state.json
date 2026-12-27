@@ -900,7 +900,7 @@
     "🗣 Pochettino «MYu»ning jon saqlash kurashi haqida: ««Espanyol» bilan so‘nggi 10 o‘yindan 8 tasida yutib, 10-o‘rinni olgandik. Xotirjamlikni saqlash va ko‘p ishlash kerak. Hozir gap tirik qolish haqida bormoqda»"
   ],
   "queue": [],
-  "gemini_next": 1798370417.4184287,
+  "gemini_next": 1798371311.9666612,
   "recent_originals": [
     "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»",
     "Слёзы Гвардиолы, гениальность Фергюсона и прощание Клоппа: 14 легендарных историй",
@@ -1191,5 +1191,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-26"
+  "digest_sent": "2026-12-26",
+  "last_error": "2026-12-27 11:25 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
