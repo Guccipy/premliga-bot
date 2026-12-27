@@ -900,7 +900,7 @@
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Manchester Yunayted» APL 17-turida «Nottingem Forest»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi"
   ],
   "queue": [],
-  "gemini_next": 1798364088.1414735,
+  "gemini_next": 1798365414.3912961,
   "recent_originals": [
     "Керкез банит критикующих его людей в соцсетях: «Вам бы понравилось, если бы кто-то так о вас говорил? Мне не нужно, чтобы это было у меня в телефоне»",
     "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»",
@@ -1187,5 +1187,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-26"
+  "digest_sent": "2026-12-26",
+  "last_error": "2026-12-27 09:46 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
