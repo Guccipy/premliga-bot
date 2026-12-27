@@ -900,7 +900,7 @@
     "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»"
   ],
   "queue": [],
-  "gemini_next": 1798378061.005487,
+  "gemini_next": 1798379026.6416075,
   "recent_originals": [
     "«Астон Вилла» обыграла «Челси» на «Стэмфорд Бридж» и продлила победную серию",
     "«Эмери преподал им урок»: Гари Невилл раскритиковал «Челси» после поражения от «Астон Виллы»",
@@ -1200,5 +1200,5 @@
     ]
   },
   "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 13:17 UTC | gemini-3.5-flash: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+  "last_error": "2026-12-27 13:33 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
