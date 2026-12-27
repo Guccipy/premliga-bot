@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471352,
-      1117471416,
-      1117471467,
       1117471538,
       1117471609,
       1117471623,
@@ -602,7 +599,10 @@
       1117511049,
       1117511160,
       1117511184,
-      1117511491
+      1117511491,
+      1117511247,
+      1117512392,
+      1117513146
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🪧 «MYu» muxlislari «Nottingem»ga qarshi o'yin oldidan norozilik namoyishini tayyorlamoqda. Butun dunyodagi ishtirokchilar yashil-oltin plakatlarni ko'rsatishadi",
-    "⚖️ KMI komissiyasi qaroriga ko'ra, «MYu» «Peles» bilan bahsda Kanvoning Dorguga nisbatan qoidabuzarligi uchun penalti tepishi kerak edi",
     "🗣 Kanchelskis stadionlardagi pivo haqida: «Uni bosh aybdor qilishmoqda — o'zlari ham ichishsa kerak. Agar muxlislar ichgach bezorilik qilishsa, ularni bir, ikki, ehtimol uch oyga qamash kerak»",
     "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
     "⚡️ Risharlison «Manchester Yunayted»ga taklif qilindi: «Tottenxem» hujumchini qishda qo'yib yuborishga tayyor — Romano",
@@ -897,14 +895,22 @@
     "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
     "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»",
     "🧤 Donnarumma ketma-ket 2-o'yinda xatoga yo'l qo'ydi. Darvozabon to'pni Merfiga oshirib yubordi va «Nyukasl» yarimhimoyachisi «Man Siti»ga parashut uslubida gol urdi",
-    "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi"
+    "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi",
+    "🗣 Maresca Donnarummaning xatolari haqida: «Unga dam berish haqida o'ylab ko'rish kerak — bunday behuda gollarni o'tkazib yuborishda davom eta olmaymiz»",
+    "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»"
   ],
-  "queue": [],
-  "gemini_next": 1798347340.3044803,
+  "queue": [
+    {
+      "title": "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»",
+      "short": "Pochettino Rojdestvoni qanday o'tkazdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Rojdestvoni qanday o'tkazganini so'zlab berdi. Murabbiy bayram juda zerikarli o'tganini, u spirtli ichimlik ichmaganini va bayramona tushlik tashkil etmaganini aytdi. Oilasining bir qismi Argentinada, bir qismi Ispaniyada bo'lgani sababli u yaqin do'stlari davrasida bo'lgan.\n\nPochettinoning ta'kidlashicha, bunday daqiqalarda ham ishdan to'liq uzilishning iloji bo'lmagan va xayoli baribir jamoada qolgan. Murabbiy ertaga «Nottingem Forest» ustidan g'alaba qozonishsa, ichishini aytib o'tdi. 16 ta o'yindan so'ng «MYu» APL musobaqa jadvalida oxirgi o'rinda bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/314/6/share/c095b9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117513146-pochettino-o-tom-kak-otprazdnoval-rozhdestvo-ochen-skuchno-ya-ne-pil-n.html"
+    }
+  ],
+  "gemini_next": 1798352193.7417803,
   "recent_originals": [
-    "«Сандерленд» потерял ещё 2 футболистов: Режис Ле Бри рассказал о ситуации с травмами",
-    "Защита уровня чемпионов: В чём секрет успеха «Лидс Юнайтед»?",
-    "Харви Барнс повторил редкое достижение Эрлинга Холанда и Рууда ван Нистелроя",
     "Аргентинские фанаты скандировали «Кто не скачет, тот англичанин» после объявления имени Гиггза на прощальном матче Тевеса. Райан – валлиец",
     "Андрей Канчельскис: «Должны работать футбольные люди, а американцы в «МЮ» не такие. Думаю, они останутся в АПЛ, это будет для них поучительный год»",
     "Керкез банит критикующих его людей в соцсетях: «Вам бы понравилось, если бы кто-то так о вас говорил? Мне не нужно, чтобы это было у меня в телефоне»",
@@ -1051,7 +1057,10 @@
     "У Холанда 28 голов в 29 матчах сезона за клуб и сборную. Форвард забил в 6-й игре подряд и 16-й мяч в АПЛ – в ворота «Ньюкасла»",
     "Ираола об 1:1: «Судья допустил кучу ошибок перед голом «Халла», был очевидный фол на Гомесе. Арбитр запаниковал и убрал его с поля на минуту. До их гола «Ливерпуль» играл очень хорошо»",
     "Доннарумма ошибся в 2-м матче подряд. Вратарь выбросил мяч на Мерфи, и хавбек «Ньюкасла» парашютом забил «Ман Сити»",
-    "«Ман Сити» одержал 3-ю победу подряд. «Горожане» 7 матчей не проигрывают в АПЛ и на 4 очка оторвались от «Ливерпуля»"
+    "«Ман Сити» одержал 3-ю победу подряд. «Горожане» 7 матчей не проигрывают в АПЛ и на 4 очка оторвались от «Ливерпуля»",
+    "У Доннаруммы 40 результативных ошибок за карьеру. В этом сезоне АПЛ их 4 – больше всех",
+    "Мареска об ошибках Доннаруммы: «Стоит подумать, чтобы дать ему отдохнуть — не можем продолжать пропускать такие нелепые голы»",
+    "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»"
   ],
   "daily": {
     "2026-12-26": [
@@ -1172,9 +1181,12 @@
       {
         "short": "Man Siti ketma-ket 3-g'alabaga erishdi",
         "link": "https://t.me/premliga_uz/1359"
+      },
+      {
+        "short": "Maresca Donnarummaga dam berish haqida",
+        "link": "https://t.me/premliga_uz/1360"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 03:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-26"
 }
