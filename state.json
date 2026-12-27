@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📉 «Arsenal» so‘nggi 9 ta o‘yinda bor-yo‘g‘i 2 ta g‘alabaga erishdi",
-      "short": "Arsenal so'nggi 9 o'yinda 2 marta yutdi",
-      "body": "«Arsenal» so‘nggi to‘qqizta uchrashuvda bor-yo‘g‘i ikkita g‘alabani qo‘lga kiritdi. Mikel Arteta shogirdlari APL 17-turida «Kristal Pelas» bilan durang o‘ynadi (1:1).\n\nBungacha londonliklar ketma-ket ikkita o‘yinda «Bornmut» (4:1) va «Manchester Yunayted» (3:2) ustidan zafar quchgan edi. Undan oldin esa «Arsenal» barcha musobaqalarda ketma-ket 6 ta o‘yinda g‘alaba qozona olmagandi — 5 ta durang va YeCHLda «Real»dan mag‘lubiyat (2:4).\n\n«Kanonirlar» 2026-yilning so‘nggi uchrashuvini chorshanba kuni, 30-dekabrda «Fulxem»ga qarshi o‘tkazadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/833/0/share/b84126_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117518330-u-arsenala-2-pobedy-v-9-poslednix-matchax.html"
-    },
-    {
       "title": "📊 «Arsenal» 17-turdan so‘ng APLda peshqadamlik qilmoqda, «Man Siti» 4 ochkoga ortda qolmoqda, «MYu» 17-o‘ringa ko‘tarildi",
       "short": "Arsenal 17-turdan so'ng APLda peshqadam",
       "body": "APLda 17-tur uchrashuvlaridan so‘ng «Arsenal»ning ta'qibchilari bilan farqi qisqardi. Shunga qaramay, «kanonirlar» 38 ochko jamg‘argan holda turnir jadvalida peshqadamlikni saqlab turibdi.\n\nIkkinchi o‘rinni «Manchester Siti» (34 ochko), uchinchi o‘rinni esa «Brayton» (33 ochko) egallab turibdi. Kuchli beshlikdan «Liverpul» (30 ochko) va «Aston Villa» (28 ochko) joy olgan.\n\n«Chelsi» 26 ochko bilan 8-o‘rinda borayotgan bo‘lsa, «Tottenxem» 23 ochko to‘plab 11-pog‘onani egallab turibdi. «Manchester Yunayted» esa xavfli hududni tark etib, 14 ochko bilan 17-o‘ringa ko‘tarildi.",
@@ -1249,6 +1241,10 @@
       {
         "short": "MYu 2 oyda ilk bor xavfli hududdan chiqdi",
         "link": "https://t.me/premliga_uz/1392"
+      },
+      {
+        "short": "Arsenal so'nggi 9 o'yinda 2 marta yutdi",
+        "link": "https://t.me/premliga_uz/1393"
       }
     ]
   },
