@@ -899,16 +899,7 @@
     "🗣 Maresca Donnarummaning xatolari haqida: «Unga dam berish haqida o'ylab ko'rish kerak — bunday behuda gollarni o'tkazib yuborishda davom eta olmaymiz»",
     "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»",
-      "short": "Pochettino Rojdestvoni qanday o'tkazdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino Rojdestvoni qanday o'tkazganini so'zlab berdi. Murabbiy bayram juda zerikarli o'tganini, u spirtli ichimlik ichmaganini va bayramona tushlik tashkil etmaganini aytdi. Oilasining bir qismi Argentinada, bir qismi Ispaniyada bo'lgani sababli u yaqin do'stlari davrasida bo'lgan.\n\nPochettinoning ta'kidlashicha, bunday daqiqalarda ham ishdan to'liq uzilishning iloji bo'lmagan va xayoli baribir jamoada qolgan. Murabbiy ertaga «Nottingem Forest» ustidan g'alaba qozonishsa, ichishini aytib o'tdi. 16 ta o'yindan so'ng «MYu» APL musobaqa jadvalida oxirgi o'rinda bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/314/6/share/c095b9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117513146-pochettino-o-tom-kak-otprazdnoval-rozhdestvo-ochen-skuchno-ya-ne-pil-n.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798352193.7417803,
   "recent_originals": [
     "Аргентинские фанаты скандировали «Кто не скачет, тот англичанин» после объявления имени Гиггза на прощальном матче Тевеса. Райан – валлиец",
@@ -1185,6 +1176,10 @@
       {
         "short": "Maresca Donnarummaga dam berish haqida",
         "link": "https://t.me/premliga_uz/1360"
+      },
+      {
+        "short": "Pochettino Rojdestvoni qanday o'tkazdi",
+        "link": "https://t.me/premliga_uz/1361"
       }
     ]
   },
