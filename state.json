@@ -899,16 +899,7 @@
     "🗣 Alisson Isakning APLdagi golsiz 7 ta o‘yini haqida: «Barcha top-futbolchilar shunday davrlarni boshdan kechiradi. «Liverpul» unga ko‘proq golli vaziyatlar yaratib berishi kerak»",
     "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)",
-      "short": "Tottenxem Gakponi sotib olmoqchi",
-      "body": "«Tottenxem» «Liverpul» hujumchisi Kodi Gakponi o‘z safiga qo‘shib olmoqchi. Foot Mercato xabariga ko‘ra, London klubi Roberto De Dzerbi uchun qanot hujumchilarini qidirmoqda va niderlandiyalik futbolchini qishki transfer oynasidayoq xarid qilishni ko‘rib chiqmoqda.\n\nBiroq bitim murakkab kechishi kutilmoqda, chunki 27 yoshli hujumchining «Liverpul» bilan amaldagi shartnomasi 2030-yilgacha mo‘ljallangan. Rad javobi berilgan taqdirda, «Tottenxem» kelasi yozda uning nomzodiga qaytishni rejalashtirmoqda.\n\nUshbu mavsumda Gakpo barcha musobaqalardagi 16 ta o‘yinda 5 ta gol urdi va 6 ta golli uzatma berdi. 19-dekabr kuni u aynan «Tottenxem»ga qarshi bahsda dubl rasmiylashtirib, jamoasiga g‘alaba keltirgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/617/6/share/0b126d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117516176-tottenxem-xochet-podpisat-gakpo-zimoj-nedelyu-nazad-forvard-liverpulya.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798384778.6516788,
   "recent_originals": [
     "«Челси» готовится уволить Хаби Алонсо после поражения от «Астон Виллы»",
@@ -1209,6 +1200,10 @@
       {
         "short": "Alisson Isakning golsiz seriyasi haqida",
         "link": "https://t.me/premliga_uz/1370"
+      },
+      {
+        "short": "Tottenxem Gakponi sotib olmoqchi",
+        "link": "https://t.me/premliga_uz/1371"
       }
     ]
   },
