@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
-      "short": "Alonso «Koventri» bilan o'yindan so'ng",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 17-turida «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng jamoa o‘yinidan qoniqish hosil qilganini bildirdi.\n\n«Ishonchli harakat qildik deb o‘ylayman. G‘alabaga loyiq edik va Rojdestvodan keyingi ilk uchrashuvni yaxshi o‘tkazdik. Joao Pedro — alohida futbolchi, u dunyoning eng yaxshi hujumchilaridan biri. Ikki oylik tanaffusdan so‘ng birdaniga uchta hal qiluvchi gol urgani ajoyib. U kutilganidan ham yaxshiroq o‘ynadi», — dedi Alonso.\n\nShuningdek, murabbiy Pedro jarohat olganini aytdi: «U tizzasida og‘riq his qildi, shuning uchun kutishimiz kerak. Keyingi o‘yingacha bir necha kun bor, hozircha yangi ma'lumot yo‘q».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/691/8/share/86edae_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117516918-alonso-posle-31-s-koventri-chelsi-sygral-uverenno-i-zasluzhil-pobedu-v.html"
-    },
-    {
       "title": "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
       "short": "Olich Rossiyaning chetlatilishi haqida",
       "body": "SSKAning sobiq murabbiyi Ivitsa Olich Rossiya jamoalarining Yevrokuboklardan chetlatilishi va Yevroittifoq sanksiyalari haqida fikr bildirdi.\n\n«Mening fikrim nimanidir o‘zgartirishi dushvor. Nizolar tezroq tugab, hammasi avvalgidek bo‘lishiga umid qilaman. Albatta, Rossiya jamoalarini xalqaro turnirlarda ko‘rishni istardim. Rossiyada ajoyib infratuzilma va iqtidorli futbolchilar ko‘p. Umid qilamanki, vaziyat izga tushadi va rossiyalik futbolchilar Yevropaga qaytadi», — dedi Olich.\n\nOlich, shuningdek, sobiq jamoadoshlari haqida esladi: Semak PSJdan taklif olganida darhol rozilik berishni maslahat berganini, Jirkov esa «Chelsi»ga o‘tishni umuman xohlamaganini, faqat klubga kelgan katta taklifdan so‘ng Londonga yuborilganini ta'kidladi.",
@@ -1261,6 +1253,10 @@
       {
         "short": "Flik Baldening ketishini taqiqladi",
         "link": "https://t.me/premliga_uz/1377"
+      },
+      {
+        "short": "Alonso «Koventri» bilan o'yindan so'ng",
+        "link": "https://t.me/premliga_uz/1378"
       }
     ]
   },
