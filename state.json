@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Maguayr «Nottingem» bilan 2:0 haqida: «Bu ham «MYu», ham muxlislar uchun qiyin davr edi. Ularni Rojdestvoda xursand qildik»",
-      "short": "Maguayr «Nottingem» ustidan g‘alaba haqida",
-      "body": "«Manchester Yunayted» himoyachisi Xarri Maguayr APL 17-turida «Nottingem Forest» ustidan qozonilgan g‘alabadan (2:0) so‘ng o‘z taassurotlari bilan o‘rtoqlashdi.\n\n«Yaxshi o‘yin ko‘rsatib, natijaga erishsak, «Old Trafford» har doim biz tarafda bo‘lishini bilamiz. Bu biz uchun ham, ishqibozlar uchun ham qiyin davr edi. Ularni Rojdestvo bayramida xursand qila olganimizdan xursandmiz. Mayda xatolar sabab juda ko‘p gol o‘tkazib yuborayotgandik. Imkoniyatlar bo‘lsa, gol ura olishimizni bilardik», — dedi ingliz futbolchisi Sky Sports’ga bergan intervyusida.\n\nMaguayrning qo‘shimcha qilishicha, jamoa birinchi bo‘limda raqibga hech narsa yaratishga imkon bermagan va munosib tarzda ishonchli g‘alabaga erishgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/776/7/share/43929b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117517767-maguajr-pro-20-s-nottingemom-eto-byl-slozhnyj-period-kak-dlya-myu-tak-.html"
-    },
-    {
       "title": "🗣 Pochettino «Nottingem» bilan 2:0 haqida: «MYu» ishonchli o‘yin ko‘rsatdi, eng muhimi — hamjihatlik. Ammo birgina g‘alaba yetarli emas»",
       "short": "Pochettino «Nottingem» bilan 2:0 haqida",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL 17-turida «Nottingem Forest» mag‘lub etilgach (2:0) o‘z fikrlarini bildirdi.\n\n«Muhim g‘alaba. Eng asosiysi — ishonch va kayfiyatni qaytarish. Bugun yaxshi o‘yin ko‘rsatdik, lekin jamoa o‘sishi kerak. Birgina g‘alaba yetarli emas. Ishlashda va tiklanishda davom etish lozim, chunki chorshanba kuni bizni yana bir muhim o‘yin kutmoqda. Bu g‘alaba to‘g‘ri yo‘lda ekanimizga bo‘lgan ishonchni mustahkamladi», — dedi Pochettino.\n\nMurabbiy, shuningdek, eng muhim narsa jamoaviy hamjihatlik va ruh ekanini, usiz g‘alaba qozonish qiyinligini ta'kidladi.",
@@ -1209,6 +1201,10 @@
       {
         "short": "Bruno Reshfordga assistlar bo‘yicha «MYu» rekordchisi",
         "link": "https://t.me/premliga_uz/1386"
+      },
+      {
+        "short": "Maguayr «Nottingem» ustidan g‘alaba haqida",
+        "link": "https://t.me/premliga_uz/1387"
       }
     ]
   },
