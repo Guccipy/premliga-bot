@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
-      "short": "Arbeloa «Fulxem»dan bo‘shatilishi mumkin",
-      "body": "Alvaro Arbeloa «Fulxem» bosh murabbiyi lavozimidan ozod etilishi xavfi ostida turibdi. talkSPORT ma'lumotlariga ko‘ra, ispaniyalik mutaxassisning pozitsiyasi xavf ostida, murabbiy kelajagi bo‘yicha yakuniy qarorni klub egasi Shaxid Xan qabul qiladi.\n\nKlub ichidagi vaziyat aniq bir yo‘nalishning yo‘qligi sifatida ta'riflanmoqda. Bundan tashqari, jamoaning bir nechta futbolchilari joriy mavsumda yuz berayotgan voqealardan norozi.\n\nChorshanba, 30-dekabr kuni «Fulxem» APL doirasida «Arsenal»ni qabul qiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/630/7/share/6797c4_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117516307-arbeloa-mogut-uvolit-iz-fulxema-situacziyu-v-klube-opisyvayut-kak-otsu.html"
-    },
-    {
       "title": "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda",
       "short": "«MYu» «Old Trafford»ga 4,5 soat oldin keldi",
       "body": "«Manchester Yunayted» APL doirasidagi «Nottingem Forest»ga qarshi uy uchrashuviga tayyorgarlik tartibini o‘zgartirdi.\n\nFutbolchilar Karringtondagi mashg‘ulot bazasida an'anaviy yig‘ilish o‘rniga uchrashuv boshlanishidan taxminan 4,5 soat oldin mustaqil ravishda «Old Trafford»ga yetib kelishgan. Ushbu qaror ishqibozlarning norozilik namoyishlari takrorlanishidan xavfsirash sababli qabul qilindi.\n\nEslatib o‘tamiz, 5-dekabr kuni «MYu» fanatlari bazadan klub avtobusining chiqishini to‘sib qo‘yishgan, natijada «Koventri» bilan o‘yinning boshlanishi 95 daqiqaga kechikkan edi.",
@@ -1225,6 +1217,10 @@
       {
         "short": "«MYu» Nagidaga qiziqish bildirmoqda",
         "link": "https://t.me/premliga_uz/1372"
+      },
+      {
+        "short": "Arbeloa «Fulxem»dan bo‘shatilishi mumkin",
+        "link": "https://t.me/premliga_uz/1373"
       }
     ]
   },
