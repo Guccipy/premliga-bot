@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117474633,
       1117474745,
       1117474818,
       1117474886,
@@ -602,7 +601,8 @@
       1117517793,
       1117517873,
       1117517961,
-      1117518031
+      1117518031,
+      1117518047
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "🗣 Glasner «MYu»dan uchralgan 0:2 hisobidagi mag‘lubiyatdan so‘ng: «Mag‘lub bo‘lganimiz uchun o‘zimdan nafratlanaman»"
   ],
   "queue": [],
-  "gemini_next": 1798407664.1425157,
+  "gemini_next": 1798408552.600214,
   "recent_originals": [
     "Морган о поражении «Челси» от «Астон Виллы»: «Одна из самых смешных рождественских комедий, которые я смотрел»",
     "Кин о Рэшфорде в ночном клубе: «Он почти что показал средний палец «МЮ» и болельщикам. Он знал, что его сфотографируют, и это при том, что клуб сейчас внизу таблицы»",
@@ -1196,5 +1196,5 @@
     ]
   },
   "digest_sent": "2026-12-27",
-  "last_error": "2026-12-27 21:31 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-27 21:45 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
