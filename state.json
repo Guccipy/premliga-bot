@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
-      "short": "Frank Xavertsning goli bekor bo'lmaganidan hayron",
-      "body": "«Kristal Pelas» bosh murabbiyi Tomas Frank «Arsenal»ning goli bekor qilinishi kerak edi deb hisoblaydi. APL 17-tur uchrashuvi 1:1 hisobidagi durang bilan yakunlandi.\n\n71-daqiqada Kay Xaverts hisobni ochdi. Gol to‘pning qo‘lga tegishi ehtimoli bo‘yicha VAR tekshiruvidan so‘ng inobatga olindi. Frank jamoasining o‘yinidan mamnunligini ta'kidladi: «Amaldagi chempion va peshqadamga qarshi ajoyib o‘yin o‘tkazdik. Birinchi bo‘lim yaxshi, ikkinchisi esa ajoyib bo‘ldi».\n\nBiroq u hakamlar qaroridan norozi bo‘ldi: «VAR nega golni bekor qilmaganini tushunmayman. Bu birinchi marta yuz bermayapti. Bu oson ish emasligini bilaman, lekin men uchun hammasi aniq».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/847/5/share/ffc45f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117518475-trener-pelas-frank-o-gole-xavertcza-ne-ponimayu-pochemu-var-ego-ne-otm.html"
-    },
-    {
       "title": "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»",
       "short": "Arteta Kristal Pelas bilan durang haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 17-turida «Kristal Pelas» bilan durangdan so‘ng (1:1) jamoasi g‘alaba uchun yetarlicha harakat qilmadi deb hisoblaydi.\n\n«Biz 3-4 ta aniq golli vaziyat yaratdik, Xavertsda ikkinchi golni urish uchun ikkita ajoyib imkoniyat bor edi. Lekin urolmadik. 1:0 hisobida ustunlik qilayotganda standartlar va qarshi hujumlarga yo‘l qo‘ymaslik kerak edi. Ortiqcha fol ishlatdik, autdan to‘p kiritishda xato qildik va raqibga umid bag‘ishladik», — dedi Arteta.\n\nU shuningdek: «Odatda 1:0 hisobida ustunlik qilganda natijani ushlab qolardik, bugun esa ularga bitta imkoniyat berib qo‘ydik. Uch ochko olmoqchi bo‘lsangiz, yaxshiroq himoyalanishingiz kerak», — deb qo‘shimcha qildi.",
@@ -1233,6 +1225,10 @@
       {
         "short": "Dyokeresh APLda 13 o'yindan beri gol urmayapti",
         "link": "https://t.me/premliga_uz/1396"
+      },
+      {
+        "short": "Frank Xavertsning goli bekor bo'lmaganidan hayron",
+        "link": "https://t.me/premliga_uz/1397"
       }
     ]
   },
