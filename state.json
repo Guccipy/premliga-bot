@@ -900,7 +900,7 @@
     "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi"
   ],
   "queue": [],
-  "gemini_next": 1798329643.7043092,
+  "gemini_next": 1798330409.5517979,
   "recent_originals": [
     "«Сандерленд» потерял ещё 2 футболистов: Режис Ле Бри рассказал о ситуации с травмами",
     "Защита уровня чемпионов: В чём секрет успеха «Лидс Юнайтед»?",
@@ -1175,5 +1175,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-26"
+  "digest_sent": "2026-12-26",
+  "last_error": "2026-12-27 00:03 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
