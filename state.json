@@ -303,14 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471947,
-      1117471975,
-      1117471982,
-      1117472347,
-      1117472473,
-      1117472417,
-      1117472509,
-      1117472675,
       1117472728,
       1117472766,
       1117472811,
@@ -602,7 +594,15 @@
       1117516270,
       1117516307,
       1117516439,
-      1117516669
+      1117516669,
+      1117516603,
+      1117516613,
+      1117516776,
+      1117516807,
+      1117516918,
+      1117517093,
+      1117517168,
+      1117517234
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «MYu», «Milan» va «Yuventus» Balogun bilan qiziqmoqda. «Monako» hujumchini sotmoqchi",
-    "🗣 UEFA rahbari Cheferin 2026-yil yakunlari haqida: «Bu yil futbol oilasining kuchi va birligini yana bir bor ko'rsatdi. 2027-yilda Yevropa futboli poydevorini mustahkamlashda davom etamiz»",
-    "🗣 Lammens Kerrik o'rniga Pochettino kelishi haqida: «Ilgari zalda har kim o'ziga kerak deb bilganini qilardi, hozir esa bu jamoaviy ish. Talablarning oshishi men uchun haqiqiy shok bo'ldi»",
-    "⚡️ «Here we go» yaqin: Romano Gabrielning «Real»ga transferini e'lon qildi",
-    "🗣 Fabritsio Romano: Eyden Xeven yanvarda «Manchester Yunayted»ni tark etadi",
-    "🗣 Arteta Sakaning qaytishi haqida: «Shoshilmaymiz — barcha xavflarni minimallashtirishni istaymiz. Bukayo — o'zgacha o'yinchi, uni juda sog'inyapmiz»",
-    "📊 Andrey Santos — Daily Mail talqini bo'yicha APLda mavsumning eng yomon transferi. Barkolya — 2-o'rinda, Garnacho — 4, Emi Martines — 6, Enso — 14",
     "✍️ «Brayton» va 35 yoshli Dank shartnomani 2028-yilgacha uzaytirdi. Himoyachi 2010-yildan beri klubda o'ynamoqda va o'yinlar soni bo'yicha tarixdagi 2-o'rinda bormoqda",
     "🔴 «Liverpul» Iraoladan mamnun: klub murabbiy bilan bo‘lajak transferlarni muhokama qilmoqda",
     "❌ «Sporting» jamoaning eng yaxshi to‘purari Luis Suaresni «Everton»ga 45 mln yevroga sotmadi. Unda Portugaliya ligasining 15 ta o‘yinida 9 ta gol bor",
@@ -897,19 +890,67 @@
     "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)",
     "🛡 «MYu» qishda mudofaaning chap qanotini kuchaytirmoqchi. Klub «Renn»ning 40 mln yevroga baholanayotgan 21 yoshli himoyachisi Nagidaga qiziqmoqda",
     "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
-    "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda"
+    "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda",
+    "🗣 Arteta «Kristal Pelas»ga qarshi o‘yin oldidan: «G‘alaba qozonishimizni bilsam, 3:2 hisobini afzal ko‘rardim. Ammo gol o‘tkazmasdan uchta to‘p kiritishni va o‘yinni to‘liq nazorat qilishni xohlayman»",
+    "⚽️ Joao Pedro «Koventri»ga qarshi o‘yinda xet-trik qayd etdi. Hujumchi jarohatidan so‘ng ilk bor «Chelsi» asosiy tarkibida maydonga tushdi",
+    "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
+    "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
+    "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
+    "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
+    "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1798394465.2355266,
+  "queue": [
+    {
+      "title": "⚽️ Joao Pedro «Koventri»ga qarshi o‘yinda xet-trik qayd etdi. Hujumchi jarohatidan so‘ng ilk bor «Chelsi» asosiy tarkibida maydonga tushdi",
+      "short": "Joao Pedro «Koventri» bilan o'yinda xet-trik qildi",
+      "body": "«Chelsi» hujumchisi Joao Pedro APL 17-turidan o‘rin olgan «Koventri»ga qarshi bahsda uchta gol urdi. Braziliyalik futbolchi 7, 56 va 62-daqiqalarda raqib darvozasini ishg‘ol qildi hamda uchinchi goldan so‘ng kameraga qarab «Men qaytdim!» deb hayqirdi.\n\n25 yoshli forvard 17-oktyabrdan 21-dekabrgacha jarohati sababli maydonga tusha olmagandi. Bugungi uchrashuv uning safga qaytganidan so‘ng ilk bor asosiy tarkibda maydonga tushishi bo‘ldi.\n\nJoriy mavsumda braziliyalik futbolchi barcha musobaqalarda 9 ta o‘yinda qatnashib, 8 ta gol urdi va 3 ta golli uzatmani amalga oshirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/661/3/share/74a310_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117516613-u-zhoao-pedro-xet-trik-v-matche-s-koventri-forvard-vyshel-v-starte-che.html"
+    },
+    {
+      "title": "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
+      "short": "Flik Baldening ketishini taqiqladi",
+      "body": "«Barselona»ning chap qanot himoyachisi Aleks Balde yetarlicha o‘yin amaliyotiga ega bo‘lmayotganiga qaramay, yanvarda jamoani tark eta olmaydi. 23 yoshli ispaniyalik futbolchi ushbu mavsumda La Ligada bor-yo‘q 4 ta o‘yinda maydonga tushgan va qishki transfer oynasida klubini almashtirmoqchi edi.\n\nBiroq «ko‘k-anorranglilar» bosh murabbiyi Xans-Diter Flik futbolchining ijaraga berilishi yoki sotilishini taqiqlashni talab qildi hamda prezident Xoan Laporta uni qo‘llab-quvvatladi. Bu haqda futbolchining o‘ziga ma'lum qilingan.\n\nHozirda Balde oxirgi vaqtlarda jamoada muhimroq rol o‘ynay boshlagani sababli o‘ziga bo‘lgan ishonchni qaytarmoqda. Oldinroq unga «Liverpul», «MYu», «Yuventus» va «Roma» qiziqayotgani xabar qilingandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/680/7/share/3f55cc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117516807-flik-zablokiroval-uxod-balde-v-yanvare-zashhitnik-ostaetsya-v-barse-mu.html"
+    },
+    {
+      "title": "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
+      "short": "Alonso «Koventri» bilan o'yindan so'ng",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APL 17-turida «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng jamoa o‘yinidan qoniqish hosil qilganini bildirdi.\n\n«Ishonchli harakat qildik deb o‘ylayman. G‘alabaga loyiq edik va Rojdestvodan keyingi ilk uchrashuvni yaxshi o‘tkazdik. Joao Pedro — alohida futbolchi, u dunyoning eng yaxshi hujumchilaridan biri. Ikki oylik tanaffusdan so‘ng birdaniga uchta hal qiluvchi gol urgani ajoyib. U kutilganidan ham yaxshiroq o‘ynadi», — dedi Alonso.\n\nShuningdek, murabbiy Pedro jarohat olganini aytdi: «U tizzasida og‘riq his qildi, shuning uchun kutishimiz kerak. Keyingi o‘yingacha bir necha kun bor, hozircha yangi ma'lumot yo‘q».",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/691/8/share/86edae_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117516918-alonso-posle-31-s-koventri-chelsi-sygral-uverenno-i-zasluzhil-pobedu-v.html"
+    },
+    {
+      "title": "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
+      "short": "Olich Rossiyaning chetlatilishi haqida",
+      "body": "SSKAning sobiq murabbiyi Ivitsa Olich Rossiya jamoalarining Yevrokuboklardan chetlatilishi va Yevroittifoq sanksiyalari haqida fikr bildirdi.\n\n«Mening fikrim nimanidir o‘zgartirishi dushvor. Nizolar tezroq tugab, hammasi avvalgidek bo‘lishiga umid qilaman. Albatta, Rossiya jamoalarini xalqaro turnirlarda ko‘rishni istardim. Rossiyada ajoyib infratuzilma va iqtidorli futbolchilar ko‘p. Umid qilamanki, vaziyat izga tushadi va rossiyalik futbolchilar Yevropaga qaytadi», — dedi Olich.\n\nOlich, shuningdek, sobiq jamoadoshlari haqida esladi: Semak PSJdan taklif olganida darhol rozilik berishni maslahat berganini, Jirkov esa «Chelsi»ga o‘tishni umuman xohlamaganini, faqat klubga kelgan katta taklifdan so‘ng Londonga yuborilganini ta'kidladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/709/3/share/78386a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517093-olich-ob-otstranenii-rossii-moe-mnenie-vryad-li-chto-to-izmenit-nadeyu.html"
+    },
+    {
+      "title": "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
+      "short": "«MYu» Kelli bilan qiziqmoqda",
+      "body": "«Manchester Yunayted» «Yuventus» himoyachisi Lloyd Kellini sotib olishi mumkin. Manbalarga ko‘ra, mankunianliklar qishki transfer oynasida mudofaa chizig‘ini kuchaytirish maqsadida 28 yoshli ingliz futbolchisiga qiziqish bildirmoqda.\n\n«MYu» bosh murabbiyi Maurisio Pochettino APLda o‘ynash tajribasiga ega bo‘lgan futbolchini o‘z jamoasida ko‘rishni afzal bilmoqda. Kelli «Yuventus»ga o‘tgunga qadar «Bornmut» va «Nyukasl» sharafini himoya qilgan.\n\n«Yuventus» Kelli bo‘yicha takliflarni ko‘rib chiqishga tayyor va himoyachini 30 million yevro evaziga qo‘yib yuborishga rozi. Ushbu mavsumda u turinliklar safida barcha musobaqalarda 13 ta o‘yinda maydonga tushgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/716/8/share/d8226f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517168-myu-interesen-kelli-yuve-gotov-prodat-zashhitnika-za-30-mln-evro-the-t.html"
+    },
+    {
+      "title": "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
+      "short": "Alonso Fofana va muxlislar haqida",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso himoyachi Uesli Fofanaga o‘zini hushtakbozlik qilayotgan muxlislardan uzr so‘rashni maslahat berdi. Noyabr oyida fransiyalik futbolchi bergan intervyusida jarohat paytida ham shunchaki kelib jilmayib pul olish mumkinligini aytgani uchun ishqibozlar g‘azabiga uchragandi.\n\n«O‘ylashimcha, u o‘z tuyg‘ularini tushuntirib berishi kerak. Qilgan xatolari uchun mas'uliyatni zimmaga olib, uzr so‘rashga harakat qilishi lozim. Har doim hammasini noldan boshlash imkoniyati mavjud.\n\nBizga eng yaxshi sport formasidagi Ues kerak — umid qilamizki, u shu darajaga qaytadi va bu hozirgi murakkab vaziyatni yumshatishga yordam beradi», — dedi Alonso «Koventri» ustidan qozonilgan g‘alabadan (3:1) so‘ng.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/751/723/4/share/ed7741_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117517234-alonso-o-fofana-i-sviste-fanatov-chelsi-emu-nuzhno-obyasnitsya-izvinit.html"
+    }
+  ],
+  "gemini_next": 1798399343.809088,
   "recent_originals": [
-    "Алиссон из «Астон Виллы» забил 6 голов в 5 последних матчах АПЛ, сегодня – дубль «Челси». У 20-летнего бразильца 8 голов в сезоне АПЛ – больше всех среди игроков до 23 лет",
-    "Хавбека «Виллы» Гомеса удалили за 2-ю желтую в матче с «Челси». Прямую красную Алиссону на 64-й отменили после ВАР",
-    "«Интер» возобновил интерес к защитнику «Арсенала» Кристиану Москере",
-    "«Я счастлив в «Аль-Хиляле»: Олли Уоткинс ответил на слухи об интересе «Манчестер Юнайтед»",
-    "«Ливерпуль» следит за 18-летним талантом «Ньюэллс Олд Бойз» Херонимо Гомесом Маттаром",
-    "«Ковентри» и «Унион Берлин» заинтересованы в трансфере Кристиана Стрёмланда Лиена",
-    "«Челси» пропустил 29 голов в 16 турах чемпионата Англии – это худший результат клуба с сезона-1978/79",
-    "«Челси» опустился на 10-е место в АПЛ. Команда Алонсо отстает от «Арсенала» на 14 очков после 16 туров",
     "Два гола «Челси» в ворота «Астон Виллы» были отменены из-за офсайдов",
     "Манзамби с 7 голевыми – лучший ассистент АПЛ после 16 туров, у Виртца и Райса по 6 результативных передач. «Астон Вилла» купила Йоана за 70 млн евро летом",
     "«Мы упустили хорошую возможность»: Алонсо оценил игру «Челси»",
@@ -1051,7 +1092,15 @@
     "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)",
     "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
     "Арбелоа могут уволить из «Фулхэма». Ситуацию в клубе описывают как отсутствие четкого курса, несколько игроков недовольны (talkSPORT)",
-    "«МЮ» прибыл на «Олд Траффорд» за 4,5 часа до матча с «Ноттингемом». Клуб опасается повторения протестов болельщиков"
+    "«МЮ» прибыл на «Олд Траффорд» за 4,5 часа до матча с «Ноттингемом». Клуб опасается повторения протестов болельщиков",
+    "Артета перед «Кристал Пэлас»: «Предпочел бы счет 3:2, если бы знал, что победим. Но хочется забить три гола, не пропустив ни одного, и полностью контролировать игру»",
+    "У Жоао Педро хет-трик в матче с «Ковентри». Форвард вышел в старте «Челси» впервые после травмы",
+    "«Челси» выиграл впервые за 3 матча. У «Ковентри» Лэмпарда 3 поражения и ничья",
+    "Флик заблокировал уход Бальде в январе. Защитник остается в «Барсе» (Mundo Deportivo)",
+    "Алонсо после 3:1 с «Ковентри»: «Челси» сыграл уверенно и заслужил победу. Вижу, что команда набирает форму – двигаемся дальше»",
+    "Олич об отстранении России: «Мое мнение вряд ли что-то изменит. Надеюсь, что ситуация нормализуется и все будет как раньше, когда все занимались спортом, а не политикой»",
+    "«МЮ» интересен Келли. «Ювентус» готов продать защитника за 30 млн евро",
+    "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»"
   ],
   "daily": {
     "2026-12-26": [
@@ -1216,9 +1265,12 @@
       {
         "short": "«MYu» «Old Trafford»ga 4,5 soat oldin keldi",
         "link": "https://t.me/premliga_uz/1374"
+      },
+      {
+        "short": "Arteta o'yinni nazorat qilish haqida",
+        "link": "https://t.me/premliga_uz/1375"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 17:01 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-26"
 }
