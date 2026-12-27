@@ -900,7 +900,7 @@
     "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»"
   ],
   "queue": [],
-  "gemini_next": 1798352193.7417803,
+  "gemini_next": 1798354975.8180456,
   "recent_originals": [
     "Аргентинские фанаты скандировали «Кто не скачет, тот англичанин» после объявления имени Гиггза на прощальном матче Тевеса. Райан – валлиец",
     "Андрей Канчельскис: «Должны работать футбольные люди, а американцы в «МЮ» не такие. Думаю, они останутся в АПЛ, это будет для них поучительный год»",
@@ -1183,5 +1183,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-26"
+  "digest_sent": "2026-12-26",
+  "last_error": "2026-12-27 06:52 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
