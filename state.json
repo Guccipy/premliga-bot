@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📈 «MYu» ikki oy ichida ilk bor xavfli hududdan chiqdi va 17-turdan so‘ng 17-o‘rinda bormoqda",
-      "short": "MYu 2 oyda ilk bor xavfli hududdan chiqdi",
-      "body": "«Manchester Yunayted» APLda deyarli ikki oy ichida birinchi marta quyi ligaga tushib ketish hududini tark etdi. Manchesterliklar 17-turda «Nottingem Forest»ni 2:0 hisobida mag‘lub etib, 14 ochko bilan turnir jadvalining 17-o‘rniga ko‘tarildi.\n\n«Kristal Pelas» «Arsenal» bilan durang o‘ynagach (1:1), 13 ochko bilan 19-o‘ringa tushib ketdi.\n\n«Yunayted» so‘nggi bor 9-turdan keyin (31-oktyabrdan 2-noyabrgacha) quyi uchlikdan tashqarida bo‘lgandi. O‘shanda Maykl Kerrik boshqaruvidagi jamoa «Chelsi»ga yutqazib (0:2), 17-o‘rinda edi. Kerrik o‘rniga bir turdan so‘ng Maurisio Pochettino keldi. 16-tur yakuniga ko‘ra esa «MYu» so‘nggi, 20-o‘rinni egallab turgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/751/830/6/share/ca5c25_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117518306-myu-vybralsya-iz-zony-vyleta-vpervye-za-dva-mesyacza-i-idet-17-m-posle.html"
-    },
-    {
       "title": "📉 «Arsenal» so‘nggi 9 ta o‘yinda bor-yo‘g‘i 2 ta g‘alabaga erishdi",
       "short": "Arsenal so'nggi 9 o'yinda 2 marta yutdi",
       "body": "«Arsenal» so‘nggi to‘qqizta uchrashuvda bor-yo‘g‘i ikkita g‘alabani qo‘lga kiritdi. Mikel Arteta shogirdlari APL 17-turida «Kristal Pelas» bilan durang o‘ynadi (1:1).\n\nBungacha londonliklar ketma-ket ikkita o‘yinda «Bornmut» (4:1) va «Manchester Yunayted» (3:2) ustidan zafar quchgan edi. Undan oldin esa «Arsenal» barcha musobaqalarda ketma-ket 6 ta o‘yinda g‘alaba qozona olmagandi — 5 ta durang va YeCHLda «Real»dan mag‘lubiyat (2:4).\n\n«Kanonirlar» 2026-yilning so‘nggi uchrashuvini chorshanba kuni, 30-dekabrda «Fulxem»ga qarshi o‘tkazadi.",
@@ -1253,6 +1245,10 @@
       {
         "short": "Arsenal 2022-yildan beri 9 o'yinda gol o'tkazdi",
         "link": "https://t.me/premliga_uz/1391"
+      },
+      {
+        "short": "MYu 2 oyda ilk bor xavfli hududdan chiqdi",
+        "link": "https://t.me/premliga_uz/1392"
       }
     ]
   },
