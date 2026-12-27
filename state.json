@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117471742,
       1117471676,
       1117471697,
       1117471709,
@@ -602,7 +601,8 @@
       1117513487,
       1117514176,
       1117513864,
-      1117513946
+      1117513946,
+      1117514419
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «MYu» bilan quyi ligaga tushib ketgan Makilroy: «1973/74-yilgi mavsumda men ham bu ro'y bermaydi deb o'ylagandim. Hozir yana shunday o'ylayapman: «Yunayted» bilan bu sodir bo'lmaydi». Ammo futbolchilar ham shunday deb o'ylashsa, aqlini yig'ib olishlari kerak»",
     "⚡️ Risharlison «Manchester Yunayted»ga taklif qilindi: «Tottenxem» hujumchini qishda qo'yib yuborishga tayyor — Romano",
     "🗣 Karlush Keyrush: «2004-yilda Ronalduning o'ziga agar xohlasa, dunyoda tengsiz, futbolning Maykl Jordani bo'lishi mumkinligini aytganman. Ertalab soat 7 da u eshigimni qoqdi: «Men tayyorman»",
     "💍 «Arsenal» muxlisasi «Emireyts»da sevgilisiga turmushga chiqishni taklif qildi — 5 yildan so'ng yigit frendzonadan chiqdi",
@@ -897,12 +896,12 @@
     "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi",
     "🗣 Maresca Donnarummaning xatolari haqida: «Unga dam berish haqida o'ylab ko'rish kerak — bunday behuda gollarni o'tkazib yuborishda davom eta olmaymiz»",
     "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Manchester Yunayted» APL 17-turida «Nottingem Forest»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi"
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Manchester Yunayted» APL 17-turida «Nottingem Forest»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
+    "🗣 Pochettino «MYu»ning jon saqlash kurashi haqida: ««Espanyol» bilan so‘nggi 10 o‘yindan 8 tasida yutib, 10-o‘rinni olgandik. Xotirjamlikni saqlash va ko‘p ishlash kerak. Hozir gap tirik qolish haqida bormoqda»"
   ],
   "queue": [],
-  "gemini_next": 1798365414.3912961,
+  "gemini_next": 1798370417.4184287,
   "recent_originals": [
-    "Керкез банит критикующих его людей в соцсетях: «Вам бы понравилось, если бы кто-то так о вас говорил? Мне не нужно, чтобы это было у меня в телефоне»",
     "Эвра об «МЮ»: «Команда Телепузиков. Сколько раз я защищал игроков? Но теперь я не могу говорить о Глейзерах, клуб на последнем месте – дело в футболистах»",
     "Слёзы Гвардиолы, гениальность Фергюсона и прощание Клоппа: 14 легендарных историй",
     "«Астон Вилла» обыграла «Челси» на «Стэмфорд Бридж» и продлила победную серию",
@@ -1051,7 +1050,8 @@
     "Мареска об ошибках Доннаруммы: «Стоит подумать, чтобы дать ему отдохнуть — не можем продолжать пропускать такие нелепые голы»",
     "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»",
     "Маурисио Почеттино: «Не думаю о следующем сезоне, думаю о настоящем. Было бы идеально, если бы новички обладали качествами, полезными как сейчас, так и в перспективе»",
-    "«Манчестер Юнайтед» примет «Ноттингем Форест» в 17-м туре АПЛ. Начало матча – в 19:30"
+    "«Манчестер Юнайтед» примет «Ноттингем Форест» в 17-м туре АПЛ. Начало матча – в 19:30",
+    "Почеттино о борьбе «МЮ» за выживание: «С «Эспаньолом» мы выиграли 8 из 10 последних матчей и финишировали 10-ми. Нужно сохранять спокойствие и много работать. Сейчас речь идет о выживании»"
   ],
   "daily": {
     "2026-12-26": [
@@ -1184,9 +1184,12 @@
       {
         "short": "MYu APL 17-turida Nottingemni qabul qiladi",
         "link": "https://t.me/premliga_uz/1362"
+      },
+      {
+        "short": "Pochettino MYuning jon saqlash kurashi haqida",
+        "link": "https://t.me/premliga_uz/1364"
       }
     ]
   },
-  "digest_sent": "2026-12-26",
-  "last_error": "2026-12-27 09:46 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-26"
 }
