@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117476857,
-      1117476946,
-      1117476976,
-      1117477163,
       1117477315,
       1117477434,
       1117477462,
@@ -602,7 +598,11 @@
       1117522265,
       1117522613,
       1117522850,
-      1117523150
+      1117523150,
+      1117523367,
+      1117523673,
+      1117523750,
+      1117523832
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
-    "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi",
-    "📊 Trafford — Daily Mail talqini bo‘yicha APLda mavsumning eng yaxshi transferi. Arauxoning «Barsa»dan «Liverpul»ga ijarasi — 5-o‘rinda, Andersonning «Man Siti»ga 116 mln funtlik o‘tishi — 7-o‘rinda",
-    "🗣 Azar o‘yin sifatlari bo‘yicha Ronaldudan yomon bo‘lmagan deb hisoblaydi: «Unga hasad qiladigan hech narsam yo‘q edi. Men qila olmagan narsa — har o‘yinda uchta gol urish»",
     "📊 «MYu» xG bo‘yicha kam gol urishda Yevropada 4-o‘rinda, «Liverpul» — 6-o‘rinda, «Tottenxem» — 9-o‘rinda. Kuchli o‘nlikka APLning 7 klubi kirdi",
     "🧤 Van der Sar 2008-yilgi YeCHL finalidagi penaltilar seriyasi haqida: «Mening seyvim, o‘yin tugaydi, sovrin «MYu»da, barcha futbolchilar men tomonga yugurmoqda, atrofda muxlislar, Fergyuson oq plashda… Shu 3-4 soniya — eng ajoyib tuyg‘ular»",
     "🗣 Artyom Dzyuba: «Xalk Vinisiusdan milliard marta kuchliroq. U mast holda bir o‘zi butun RPLni aldab o‘tadi. Vinisius — piar-mashina, qanday qilib u 180 mln turishi mumkin? Agenti biror reptiloidmi? Trampmi?»",
@@ -897,15 +893,40 @@
     "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»",
     "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi",
     "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
-    "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»"
+    "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
+    "🏆 Yamal — Goal talqiniga ko‘ra 2027-yilgi «Oltin to‘p»ning bosh favoriti. Mbappe — 2, Rafinya — 3, Olise — 5, Xoland — 7, Gyuler — 10-o‘rinda",
+    "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
+    "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
+    "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor"
   ],
-  "queue": [],
-  "gemini_next": 1798479692.4456677,
+  "queue": [
+    {
+      "title": "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
+      "short": "Semenyo Rodri va jamoadoshlari haqida",
+      "body": "«Manchester Siti» vingeri Antuan Semenyo klubning sobiq yarimhimoyachisi Rodrining maydonni ko‘rish qobiliyatidan hayratda qolganini aytdi.\n\n«Ilk mashg‘ulotimdagi to‘pni saqlash bo‘yicha mashqda Bernardu Silva, Rodri, Fil Foden qatnashgandi... Ulardan to‘pni olib qo‘yishning umuman iloji yo‘q edi.\n\nTo‘pni olib: «To‘p menga kelishini ham istamayman. Bu yigitlar nimalarga qodirligini ko‘rishni xohlayman», deb o‘ylardim. Ular to‘pni yo‘qotmasdi. Rodri butun maydonni ko‘radi — xuddi ensasida ham ko‘zi bordek. U hatto qaramasdan ham uzatma berish imkonini topa oladi», — dedi Semenyo.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/367/3/share/e0fdba_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523673-semeno-o-rodri-on-vidit-vse-pole-u-nego-glaza-na-zatylke-mozhet-najti-.html"
+    },
+    {
+      "title": "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
+      "short": "Enrike — Globe Soccer eng yaxshi murabbiyi",
+      "body": "«PSJ» bosh murabbiyi Luis Enrike ketma-ket ikkinchi bor Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb e'tirof etildi.\n\nParijliklar ketma-ket ikkinchi marta Chempionlar ligasida g‘alaba qozonishdi. Shuningdek, 2026-yilda Enrike jamoasi bilan Fransiya chempionati, UEFA Superkubogi va Qit'alararo kubokda zafar quchdi.\n\nIspaniyalik mutaxassis Mikel Arteta («Arsenal»), Kristian Kivu («Inter»), Unai Emeri («Aston Villa»), Sesk Fabregas («Komo»), Xansi Flik («Barselona»), Pere Romeu, Vensan Kompani, Luis de la Fuente va Lionel Skalonini ortda qoldirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/375/0/share/db944c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523750-enrike-luchshij-trener-goda-na-globe-soccer-awards-vtoroj-raz-podryad.html"
+    },
+    {
+      "title": "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor",
+      "short": "«PSJ» Globe Soccer’da yil klubi bo‘ldi",
+      "body": "«PSJ» Globe Soccer Awards tantanali marosimida yilning eng yaxshi klubi deb topildi. Parijliklar ketma-ket ikkinchi bor ushbu sovringa loyiq ko‘rildi.\n\n2026-yilda «PSJ» Fransiya chempionati, Fransiya Superkubogi, Chempionlar ligasi, UEFA Superkubogi va FIFA Qit'alararo kubogida zafar quchdi. Sovringa «Al-Ahli», «Arsenal», «Aston Villa», «Barselona», «Bavariya», «Flamengo» va «Inter» ham da'vogarlik qilgandi.\n\nShuningdek, Jorje Mendesh 14-marta eng yaxshi agent, Nosir Al-Xelayfiy eng yaxshi prezident, «Arsenal» vakili Andrea Berta esa eng yaxshi sport direktori bo‘ldi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/383/2/share/cb1d6a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523832-pszh-klub-goda-po-versii-globe-soccer-awards-mendesh-priznan-luchshim-.html"
+    }
+  ],
+  "gemini_next": 1798484546.9623437,
   "recent_originals": [
-    "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
-    "«Астон Вилла» не хочет выкупать Гарначо у «Челси». Вингер провел 34 минуты в сезоне АПЛ",
-    "Дом Палмера ограбили во время матча с «Астон Виллой». Девушка полузащитника «Челси» находилась внутри и заметила кражу позднее (The Sun)",
-    "Андони Ираола объяснил спорные замены в проигранном матче с «Порту»",
     "«Ливерпуль» установил исторический антирекорд в еврокубках",
     "Экс-арбитр АПЛ Скотт: «Клубы ожидают пенальти только за продолжительные удерживания. Борьба Магуайра и Габриэла не соответствует этому, Харри падал, явно пытаясь обмануть судей»",
     "«Челси» готовит новый контракт для Эстевао? Фабрицио Романо прояснил ситуацию",
@@ -1051,7 +1072,11 @@
     "Корберан ведет продвинутые переговоры с «Ипсвичем». На экс-тренера «Валенсии» претендовал ЦСКА",
     "«МЮ» хочет избавиться от Рэшфорда из-за высокой зарплаты. Почеттино надеется сохранить форварда (Daily Mail)",
     "Невилл о падении Маунта в матче с «Ноттингемом»: «Он упал от легкого толчка Диоманде? Это просто позор. Если кто-то падает, держась за лицо, когда толкнули в грудь – давайте показывать красную»",
-    "Артета о поражении в финале ЛЧ: «Главная боль в моей тренерской карьере, особенно из-за возможности выиграть ее первым. Все лето я очень тяжело это переживал»"
+    "Артета о поражении в финале ЛЧ: «Главная боль в моей тренерской карьере, особенно из-за возможности выиграть ее первым. Все лето я очень тяжело это переживал»",
+    "Ямаль – главный фаворит «Золотого мяча»-2027 по версии Goal. Мбаппе – 2-й, Рафинья – 3-й, Олисе – 5-й, Холанд – 7-й, Гюлер – 10-й",
+    "Семеньо о Родри: «У него, Бернарду и Фодена невозможно отобрать мяч. Родри видит все поле – у него глаза на затылке»",
+    "Энрике – лучший тренер года на Globe Soccer Awards второй раз подряд",
+    "«ПСЖ» – клуб года на Globe Soccer Awards. Мендеш признан лучшим агентом, Аль-Хелайфи – лучшим президентом, Берта из «Арсенала» – лучшим директором"
   ],
   "daily": {
     "2026-12-27": [
@@ -1260,9 +1285,12 @@
       {
         "short": "Arteta YeCHL finalida yutqazgani haqida",
         "link": "https://t.me/premliga_uz/1410"
+      },
+      {
+        "short": "Yamal — 2027-yilgi «Oltin to‘p» favoriti",
+        "link": "https://t.me/premliga_uz/1411"
       }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-28 17:31 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-27"
 }
