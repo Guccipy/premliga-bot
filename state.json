@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117476379,
       1117476469,
       1117476528,
       1117476828,
@@ -602,7 +601,8 @@
       1117520391,
       1117520994,
       1117521662,
-      1117521810
+      1117521810,
+      1117522265
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📝 Romano: «Manchester Yunayted» Pochettino so‘roviga ko‘ra yanvarda 2-3 ta transferni rejalashtirmoqda",
     "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
     "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan",
     "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
@@ -897,12 +896,12 @@
     "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
     "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
     "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda",
-    "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»"
+    "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»",
+    "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi"
   ],
   "queue": [],
-  "gemini_next": 1798462014.6878304,
+  "gemini_next": 1798467145.8704886,
   "recent_originals": [
-    "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
     "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»",
     "Джон Макгинн раскритиковал удаление Жоау Гомеша после победы «Астон Виллы»",
     "«Это моё Рождество»: Унаи Эмери оценил победу над «Челси»",
@@ -1051,7 +1050,8 @@
     "Дзенга о словах Марески о том, что Доннарумме нужен отдых: «Такие вещи обсуждаются внутри команды, в раздевалке»",
     "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду",
     "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе",
-    "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»"
+    "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»",
+    "Корберан ведет продвинутые переговоры с «Ипсвичем». На экс-тренера «Валенсии» претендовал ЦСКА"
   ],
   "daily": {
     "2026-12-27": [
@@ -1248,6 +1248,10 @@
       {
         "short": "Nevill Reshford va «Bavariya» haqida gapirdi",
         "link": "https://t.me/premliga_uz/1407"
+      },
+      {
+        "short": "Korberan «Ipsvich»ni boshqarishi mumkin",
+        "link": "https://t.me/premliga_uz/1408"
       }
     ]
   },
