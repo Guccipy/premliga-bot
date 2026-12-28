@@ -900,7 +900,7 @@
     "🗣 Roy Kin: «Arsenal» bo‘shashdi, keragidan ortiq o‘ziga ishonib yubordi. Raqibni oxirigacha taslim etish kerak, ular esa «Pelas»ga, undan oldin «MYu»ga umid bag‘ishladi"
   ],
   "queue": [],
-  "gemini_next": 1798430209.1580212,
+  "gemini_next": 1798434057.0761535,
   "recent_originals": [
     "Эвра недоволен Бруну как капитаном «МЮ»: «Проблема в поведении, в том, как он всплескивает руками после ошибки партнера. Он не лидер. Пусть переходит в «Реал», «Барселону» в январе»",
     "Доку оштрафован на 1000 фунтов после превышения скорости его автомобилем. Вингера «Ман Сити» обвиняли в непредоставлении информации о водителе Mercedes",
@@ -1232,5 +1232,5 @@
     ]
   },
   "digest_sent": "2026-12-27",
-  "last_error": "2026-12-28 03:46 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-28 04:00 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
