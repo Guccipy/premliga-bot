@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117476528,
-      1117476828,
       1117476857,
       1117476946,
       1117476976,
@@ -602,7 +600,9 @@
       1117521662,
       1117521810,
       1117522265,
-      1117522613
+      1117522613,
+      1117522850,
+      1117523150
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
-    "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan",
     "🗣 «Barkolya uchun vaqt kerak, shunda «Liverpul» investitsiyalar samarasini ko‘radi. Virts esa ancha yaxshiroq o‘ynamoqda — qolganlar uning darajasiga yetib olishi lozim» — Xatchinson",
     "🤯 Ferdinand afsonalardan «MYu»ning APLdan tushib ketishiga ishonish-ishonmasligini so‘radi — Evra javobi bilan hayron qoldirdi",
     "📊 Trafford — Daily Mail talqini bo‘yicha APLda mavsumning eng yaxshi transferi. Arauxoning «Barsa»dan «Liverpul»ga ijarasi — 5-o‘rinda, Andersonning «Man Siti»ga 116 mln funtlik o‘tishi — 7-o‘rinda",
@@ -897,13 +895,22 @@
     "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
     "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda",
     "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»",
-    "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi"
+    "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi",
+    "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
+    "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»"
   ],
-  "queue": [],
-  "gemini_next": 1798472993.6793134,
+  "queue": [
+    {
+      "title": "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
+      "short": "Arteta YeCHL finalida yutqazgani haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta 2025/26-yilgi Yevropa Chempionlar ligasi finalida «PSJ»dan uchralgan mag‘lubiyatni (1:1, penaltilar bo‘yicha 3:4) murabbiylik faoliyatidagi eng og‘riqli voqea deb atadi. U klubga ilk YeCHL kubogini taqdim etish imkoniyati qo‘ldan boy berilganidan afsusda.\n\n«Bu mag‘lubiyat klub va har birimiz uchun nima anglatishini bilardim, shuning uchun butun yoz davomida buni juda og‘ir boshdan kechirdim. Londondagi paradga borishga kayfiyat yo‘q edi, ammo muxlislarning qo‘llab-quvvatlovi energiyamizni o‘zgartirdi», — dedi Arteta.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/315/0/share/0e9b7c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523150-arteta-o-porazhenii-v-finale-lch-glavnaya-bol-v-moej-trenerskoj-karere.html"
+    }
+  ],
+  "gemini_next": 1798477875.151744,
   "recent_originals": [
-    "Джон Макгинн раскритиковал удаление Жоау Гомеша после победы «Астон Виллы»",
-    "«Это моё Рождество»: Унаи Эмери оценил победу над «Челси»",
     "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
     "«Астон Вилла» не хочет выкупать Гарначо у «Челси». Вингер провел 34 минуты в сезоне АПЛ",
     "Дом Палмера ограбили во время матча с «Астон Виллой». Девушка полузащитника «Челси» находилась внутри и заметила кражу позднее (The Sun)",
@@ -1051,7 +1058,9 @@
     "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе",
     "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»",
     "Корберан ведет продвинутые переговоры с «Ипсвичем». На экс-тренера «Валенсии» претендовал ЦСКА",
-    "«МЮ» хочет избавиться от Рэшфорда из-за высокой зарплаты. Почеттино надеется сохранить форварда (Daily Mail)"
+    "«МЮ» хочет избавиться от Рэшфорда из-за высокой зарплаты. Почеттино надеется сохранить форварда (Daily Mail)",
+    "Невилл о падении Маунта в матче с «Ноттингемом»: «Он упал от легкого толчка Диоманде? Это просто позор. Если кто-то падает, держась за лицо, когда толкнули в грудь – давайте показывать красную»",
+    "Артета о поражении в финале ЛЧ: «Главная боль в моей тренерской карьере, особенно из-за возможности выиграть ее первым. Все лето я очень тяжело это переживал»"
   ],
   "daily": {
     "2026-12-27": [
@@ -1252,9 +1261,12 @@
       {
         "short": "Korberan «Ipsvich»ni boshqarishi mumkin",
         "link": "https://t.me/premliga_uz/1408"
+      },
+      {
+        "short": "Nevill Mauntning simulyatsiyasini tanqid qildi",
+        "link": "https://t.me/premliga_uz/1409"
       }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-28 15:39 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-27"
 }
