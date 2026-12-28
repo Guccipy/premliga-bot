@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
-      "short": "Zenga Mareskaning so'zlarini tanqid qildi",
-      "body": "Italiya terma jamoasining sobiq darvozaboni Valter Zenga «Man Siti» ustozi Entso Mareskaning Janluiji Donnarummaga dam berish haqidagi fikrlariga munosabat bildirdi.\n\n«Hujumchi bir-ikkita penaltidan ura olmasa, unga e'tiroz bildirilmaydi. Darvozabonlarga esa munosabat mutlaqo boshqacha. Donnarumma bir vaziyatda so‘nggi himoyachi sifatida xatoga yo‘l qo‘ydi, boshqasida esa omadi kelmadi — darvozaga qaytayotib jamoadoshi bilan to‘qnashib ketdi.\n\nRotatsiya menga hech qachon yoqmagan. Mareska aytgan gaplarni men aslo ommaga gapirmagan bo‘lardim. Bunday narsalar kiyinish xonasida hal etiladi», — dedi Zenga.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/039/1/share/2fe299_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117520391-dzenga-o-slovax-mareski-o-tom-chto-donnarumme-nuzhen-otdyx-takie-veshh.html"
-    },
-    {
       "title": "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
       "short": "«Bornmut» Arauxoni ijaraga berdi",
       "body": "Meksikaning «Monterrey» klubi «Bornmut» himoyachisi Xulian Arauxo o‘tganini e'lon qildi. Angliya klubi 25 yoshli meksikalik futbolchini mavsum oxirigacha ijaraga berdi.\n\nArauxo avgust oyida «Bornmut»ning mavsumoldi yig‘inida sonidan jarohat olib, jarrohlik amaliyotini o‘tagan va shundan buyon biror marta ham jamoa qaydnomasiga kiritilmagan edi.\n\n«Barselona»ning sobiq o‘yinchisi o‘tgan mavsumning ikkinchi qismini «Seltik» safida ijara asosida o‘tkazgan edi.",
@@ -1249,6 +1241,10 @@
       {
         "short": "APL Xavertsning bahsli goli haqida",
         "link": "https://t.me/premliga_uz/1400"
+      },
+      {
+        "short": "Zenga Mareskaning so'zlarini tanqid qildi",
+        "link": "https://t.me/premliga_uz/1402"
       }
     ]
   },
