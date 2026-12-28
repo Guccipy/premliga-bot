@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Kubarsi — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi yosh futbolchisi. «Barsa» himoyachisi Diomande, Gyuler, Karl va O'Raylini ortda qoldirdi",
-      "short": "Kubarsi yilning eng yaxshi yosh futbolchisi",
-      "body": "«Barselona» himoyachisi Pau Kubarsi Dubayda Globe Soccer Awards sovrinini qo‘lga kiritdi. Ispaniya milliy jamoasining 19 yoshli futbolchisi yilning eng yaxshi yosh o‘yinchisi deb topildi.\n\n2026-yil yakunlari bo‘yicha sovrin short-listiga Yan Diomande, Karlos Espi, Arda Gyuler (barchasi — «Real»), Lennart Karl («Bavariya»), Viktor Froxoldt («Portu»), Niko O'Rayli («Manchester Siti») va Yoan Manzambi («Aston Villa») kiritilgandi.\n\nO‘tgan yili bu sovrinni «PSJ» vingeri Dezire Due qo‘lga kiritgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/393/1/share/dc30ad_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523931-kubarsi-luchshij-molodoj-igrok-goda-ot-globe-soccer-awards-zashhitnik-.html"
-    },
-    {
       "title": "🧤 Rayya Safonovni ortda qoldirib, Globe Soccer Awards talqinida yil darvozaboni bo‘ldi. Mbappe eng yaxshi hujumchi, Vitinya — yarimhimoyachi, Hakimi — himoyachi",
       "short": "Rayya yil darvozaboni deb topildi",
       "body": "«Arsenal» posboni David Rayya Globe Soccer Awards marosimida yil darvozaboni deb topildi. Sovringa Safonov, Kurtua, Garsiya, Martines va Simon ham da'vogarlik qilgandi.\n\n«PSJ» a'zosi Ashraf Hakimi eng yaxshi himoyachi sovrinini oldi (Kubarsi, Kukurelya, Magalyanes, Mendesh va Pachoni ortda qoldirdi). Parijliklar vakili Vitinya esa eng yaxshi yarimhimoyachi bo‘ldi.\n\n«Real» forvardi Kilian Mbappe eng yaxshi hujumchi deb tan olindi. Bu nominatsiyada Dembele, Xoland, Keyn, Kvarasxeliya, Messi, Olise, Rafinya, Vinisius va Yamal ham bor edi.",
@@ -1217,6 +1209,10 @@
       {
         "short": "Eng ko‘p chetlatilganlar grafikasi chiqdi",
         "link": "https://t.me/premliga_uz/1418"
+      },
+      {
+        "short": "Kubarsi yilning eng yaxshi yosh futbolchisi",
+        "link": "https://t.me/premliga_uz/1419"
       }
     ]
   },
