@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117478309,
       1117478496,
       1117478563,
       1117478580,
@@ -602,7 +601,8 @@
       1117523944,
       1117523961,
       1117524017,
-      1117524050
+      1117524050,
+      1117524396
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💻 Opta superkompyuteri talqiniga ko‘ra «Barsa» YeCHL favoritidir. «Real» — 2-o‘rinda, «PSJ» — 3, «Arsenal» va «Man Siti» kuchli beshlikda",
     "💼 «Liverpul» «Betis» sport direktori Faxardoni texnik direktor lavozimiga taklif qilmoqchi",
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Liverpul» «Xall» mehmoni bo‘ladi, «Man Siti» «Nyukasl»ga qarshi",
     "🎯 «Arsenal» Martinelli sotuvidan so‘ng hujumni kuchaytirmoqchi. Ro‘yxatda — «Espanyol»dan Fernandes va 100 mln yevrodan qimmatroqqa tushadigan Nusa bor",
@@ -897,12 +896,12 @@
     "🧤 Rayya Safonovni ortda qoldirib, Globe Soccer Awards talqinida yil darvozaboni bo‘ldi. Mbappe eng yaxshi hujumchi, Vitinya — yarimhimoyachi, Hakimi — himoyachi",
     "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
     "🏆 Ronaldu Globe Soccer Awards talqinida «Eng buyuk» sovrinini qo‘lga kiritdi. Mukofotda Krishtianuning faoliyatidagi gollari soniga mos 992 ta billur bor",
-    "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi"
+    "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi",
+    "💼 «MYu» qishda tarkibni kuchaytirish imkonini bersa, Dialloni sotishga tayyor bo‘ladi. Klub futbolchining ijarasini ko‘rib chiqmayapti (BBC)"
   ],
   "queue": [],
-  "gemini_next": 1798489360.8819008,
+  "gemini_next": 1798494149.0260205,
   "recent_originals": [
-    "Клопп о Гвардиоле: «Самый влиятельный тренер современности. Он изменил футбол и многих вдохновил. Я получал величайшее удовольствие, думая, как обыграть «Сити»",
     "Ламменс перед игрой с «Ноттингемом»: «После пары побед ситуация может сильно измениться. «МЮ» должен относится к матчу так, будто он самый важный в нашей жизни»",
     "Мареска о Доннарумме против «Халла»: «Люди могут считать, что он не годится для моих идей, но это его первая такая ошибка. Такое случается – мы не требуем от вратарей невозможного»",
     "Фабрицио Романо подтвердил интерес «Арсенала» к форварду за £100 млн",
@@ -1051,7 +1050,8 @@
     "Райя опередил Сафонова и стал вратарем года на Globe Soccer Awards. Мбаппе признан лучшим нападающим, Витинья – полузащитником, Хакими – защитником",
     "Мбаппе – лучший футболист года от Globe Soccer Awards, Ямаль – самый ценный игрок. Килиану приз вручил Роналду",
     "Роналду получил приз «Величайший» от Globe Soccer Awards. На награде 992 кристалла – по числу голов в карьере Криштиану",
-    "«Аль-Ахли» Каир – лучший клуб в истории по версии болельщиков на Globe Soccer Awards. Египетский клуб обошел «Барсу», «Реал», «Милан» и «Баварию» в онлайн-голосовании"
+    "«Аль-Ахли» Каир – лучший клуб в истории по версии болельщиков на Globe Soccer Awards. Египетский клуб обошел «Барсу», «Реал», «Милан» и «Баварию» в онлайн-голосовании",
+    "«МЮ» будет открыт к продаже Диалло, если это позволит усилить состав зимой. Клуб не рассматривает аренду игрока (BBC)"
   ],
   "daily": {
     "2026-12-28": [
@@ -1196,6 +1196,10 @@
       {
         "short": "«Al-Ahli» tarixdagi eng yaxshi klub deb topildi",
         "link": "https://t.me/premliga_uz/1423"
+      },
+      {
+        "short": "MYu Dialloni ijaraga bermay, sotishga tayyor",
+        "link": "https://t.me/premliga_uz/1424"
       }
     ]
   },
