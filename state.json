@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117476317,
       1117476379,
       1117476469,
       1117476528,
@@ -602,7 +601,8 @@
       1117520081,
       1117520391,
       1117520994,
-      1117521662
+      1117521662,
+      1117521810
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»",
     "📝 Romano: «Manchester Yunayted» Pochettino so‘roviga ko‘ra yanvarda 2-3 ta transferni rejalashtirmoqda",
     "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
     "🏥 Van Deyk jarohat sabab «Xall» bilan o‘yinni o‘tkazib yuborishi mumkin, Soboslai va Munyos — kasallik tufayli. Arauxo diskvalifikatsiya qilingan",
@@ -897,12 +896,12 @@
     "🗣 APL Xavertsning «Pelas»ga urgan goli haqida: «Qo‘l bilan o‘yin bo‘yicha ishonchli dalillar yo‘q. Futbolchi ofsaydda emas edi»",
     "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
     "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
-    "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda"
+    "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda",
+    "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»"
   ],
   "queue": [],
-  "gemini_next": 1798457241.6030867,
+  "gemini_next": 1798462014.6878304,
   "recent_originals": [
-    "Эвра о Почеттино в «МЮ»: «Даже Бог или Иисус ничего не изменят. Пора перестать обвинять и увольнять тренеров»",
     "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
     "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»",
     "Джон Макгинн раскритиковал удаление Жоау Гомеша после победы «Астон Виллы»",
@@ -1051,7 +1050,8 @@
     "АПЛ о голе Хавертца «Пэлас»: «Нет убедительных доказательств игры рукой. Игрок не был в офсайде»",
     "Дзенга о словах Марески о том, что Доннарумме нужен отдых: «Такие вещи обсуждаются внутри команды, в раздевалке»",
     "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду",
-    "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе"
+    "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе",
+    "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»"
   ],
   "daily": {
     "2026-12-27": [
@@ -1244,9 +1244,12 @@
       {
         "short": "«PSJ», «Milan» va «Atletiko» Amadga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1405"
+      },
+      {
+        "short": "Nevill Reshford va «Bavariya» haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1407"
       }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-28 11:17 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-27"
 }
