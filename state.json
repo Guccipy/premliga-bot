@@ -899,16 +899,7 @@
     "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
     "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi"
   ],
-  "queue": [
-    {
-      "title": "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
-      "short": "«Bornmut» Arauxoni ijaraga berdi",
-      "body": "Meksikaning «Monterrey» klubi «Bornmut» himoyachisi Xulian Arauxo o‘tganini e'lon qildi. Angliya klubi 25 yoshli meksikalik futbolchini mavsum oxirigacha ijaraga berdi.\n\nArauxo avgust oyida «Bornmut»ning mavsumoldi yig‘inida sonidan jarohat olib, jarrohlik amaliyotini o‘tagan va shundan buyon biror marta ham jamoa qaydnomasiga kiritilmagan edi.\n\n«Barselona»ning sobiq o‘yinchisi o‘tgan mavsumning ikkinchi qismini «Seltik» safida ijara asosida o‘tkazgan edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/099/4/share/6abd40_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117520994-bornmut-otdal-zashhitnika-xuliana-arauxo-monterreyu-v-arendu.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798450885.7266173,
   "recent_originals": [
     "«Челси» отправил Фредди Бернала в аренду после отказа «Арсеналу»",
@@ -1245,6 +1236,10 @@
       {
         "short": "Zenga Mareskaning so'zlarini tanqid qildi",
         "link": "https://t.me/premliga_uz/1402"
+      },
+      {
+        "short": "«Bornmut» Arauxoni ijaraga berdi",
+        "link": "https://t.me/premliga_uz/1404"
       }
     ]
   },
