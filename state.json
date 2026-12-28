@@ -899,16 +899,7 @@
     "💰 «Everton» «Espanyol» to'purari Fernandes uchun 35 mln yevro tovon pulini to'lashga tayyor",
     "⚡️ Sherki Mareska bilan munosabatlari yomonlashgani sababli qishda «Man Siti»dan ketish haqida o'ylamoqda (L’Equipe)"
   ],
-  "queue": [
-    {
-      "title": "⚡️ Sherki Mareska bilan munosabatlari yomonlashgani sababli qishda «Man Siti»dan ketish haqida o'ylamoqda (L’Equipe)",
-      "short": "Sherki qishda «Man Siti»dan ketishi mumkin",
-      "body": "«Manchester Siti» yarimhimoyachisi Rayan Sherki klubni tark etish haqida o'ylay boshladi, deya xabar beradi L’Equipe. Futbolchi allaqachon yanvar oyidagi transfer variantlarini istisno qilmayapti.\n\nBunga bosh murabbiy Entso Mareska bilan munosabatlarning yomonlashgani sabab bo'ldi. Sherki o'ziga asosiy tarkib kafolatlanmagani va murabbiyning ishonchi pasayib borayotganini tushunmoqda. U 26-dekabr kuni «Nyukasl»ga qarshi bahsda (2:1) startga kiritilmagach, ketish haqida jiddiy o'ylay boshlagan.\n\n23 yoshli fransuzning «shaharliklar» bilan shartnomasi 2030-yilgacha amal qiladi. U joriy APL mavsumida 14 o'yinda 5 ta gol urib, 2 ta assist qayd etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/498/6/share/f4db68_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117524986-sherki-zadumyvaetsya-ob-uxode-iz-man-siti-zimoj-iz-za-uxudsheniya-otno.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798498930.85913,
   "recent_originals": [
     "Фабрицио Романо подтвердил интерес «Арсенала» к форварду за £100 млн",
@@ -1213,6 +1204,10 @@
       {
         "short": "«Everton» Fernandes uchun 35 mln yevro to'lamoqchi",
         "link": "https://t.me/premliga_uz/1425"
+      },
+      {
+        "short": "Sherki qishda «Man Siti»dan ketishi mumkin",
+        "link": "https://t.me/premliga_uz/1426"
       }
     ]
   },
