@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
-      "short": "Semenyo Rodri va jamoadoshlari haqida",
-      "body": "«Manchester Siti» vingeri Antuan Semenyo klubning sobiq yarimhimoyachisi Rodrining maydonni ko‘rish qobiliyatidan hayratda qolganini aytdi.\n\n«Ilk mashg‘ulotimdagi to‘pni saqlash bo‘yicha mashqda Bernardu Silva, Rodri, Fil Foden qatnashgandi... Ulardan to‘pni olib qo‘yishning umuman iloji yo‘q edi.\n\nTo‘pni olib: «To‘p menga kelishini ham istamayman. Bu yigitlar nimalarga qodirligini ko‘rishni xohlayman», deb o‘ylardim. Ular to‘pni yo‘qotmasdi. Rodri butun maydonni ko‘radi — xuddi ensasida ham ko‘zi bordek. U hatto qaramasdan ham uzatma berish imkonini topa oladi», — dedi Semenyo.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/367/3/share/e0fdba_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523673-semeno-o-rodri-on-vidit-vse-pole-u-nego-glaza-na-zatylke-mozhet-najti-.html"
-    },
-    {
       "title": "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
       "short": "Enrike — Globe Soccer eng yaxshi murabbiyi",
       "body": "«PSJ» bosh murabbiyi Luis Enrike ketma-ket ikkinchi bor Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb e'tirof etildi.\n\nParijliklar ketma-ket ikkinchi marta Chempionlar ligasida g‘alaba qozonishdi. Shuningdek, 2026-yilda Enrike jamoasi bilan Fransiya chempionati, UEFA Superkubogi va Qit'alararo kubokda zafar quchdi.\n\nIspaniyalik mutaxassis Mikel Arteta («Arsenal»), Kristian Kivu («Inter»), Unai Emeri («Aston Villa»), Sesk Fabregas («Komo»), Xansi Flik («Barselona»), Pere Romeu, Vensan Kompani, Luis de la Fuente va Lionel Skalonini ortda qoldirdi.",
@@ -1289,6 +1281,10 @@
       {
         "short": "Yamal — 2027-yilgi «Oltin to‘p» favoriti",
         "link": "https://t.me/premliga_uz/1411"
+      },
+      {
+        "short": "Semenyo Rodri va jamoadoshlari haqida",
+        "link": "https://t.me/premliga_uz/1412"
       }
     ]
   },
