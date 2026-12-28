@@ -900,7 +900,7 @@
     "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»"
   ],
   "queue": [],
-  "gemini_next": 1798477875.151744,
+  "gemini_next": 1798478882.347331,
   "recent_originals": [
     "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
     "«Астон Вилла» не хочет выкупать Гарначо у «Челси». Вингер провел 34 минуты в сезоне АПЛ",
@@ -1263,5 +1263,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-27"
+  "digest_sent": "2026-12-27",
+  "last_error": "2026-12-28 17:18 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
