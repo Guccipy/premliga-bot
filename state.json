@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🧤 Rayya Safonovni ortda qoldirib, Globe Soccer Awards talqinida yil darvozaboni bo‘ldi. Mbappe eng yaxshi hujumchi, Vitinya — yarimhimoyachi, Hakimi — himoyachi",
-      "short": "Rayya yil darvozaboni deb topildi",
-      "body": "«Arsenal» posboni David Rayya Globe Soccer Awards marosimida yil darvozaboni deb topildi. Sovringa Safonov, Kurtua, Garsiya, Martines va Simon ham da'vogarlik qilgandi.\n\n«PSJ» a'zosi Ashraf Hakimi eng yaxshi himoyachi sovrinini oldi (Kubarsi, Kukurelya, Magalyanes, Mendesh va Pachoni ortda qoldirdi). Parijliklar vakili Vitinya esa eng yaxshi yarimhimoyachi bo‘ldi.\n\n«Real» forvardi Kilian Mbappe eng yaxshi hujumchi deb tan olindi. Bu nominatsiyada Dembele, Xoland, Keyn, Kvarasxeliya, Messi, Olise, Rafinya, Vinisius va Yamal ham bor edi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/394/4/share/ee1d05_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523944-rajya-vratar-goda-na-globe-soccer-awards-xakimi-priznan-luchshim-zashh.html"
-    },
-    {
       "title": "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
       "short": "Mbappe — yil futbolchisi",
       "body": "«Real» hujumchisi Kilian Mbappe Globe Soccer Awards talqiniga ko‘ra yilning eng yaxshi futbolchisi deb topildi. Dubaydagi tantanali marosimda fransiyalik futbolchiga ushbu sovrinni «Al-Nasr» forvardi Krishtianu Ronaldu topshirdi.\n\nMbappe kurashda Dembele, Hakimi, Kvarasxeliya, Vitinya, Bellingem, Kubarsi, Yamal, Rodri, Saka, Xoland, Keyn, Olise va Messini ortda qoldirdi.\n\nShuningdek, «Barselona» vingeri Lamin Yamal 2025/26-yilgi mavsumning eng qimmatli futbolchisi (MVP) sovrini bilan taqdirlandi.",
@@ -1213,6 +1205,10 @@
       {
         "short": "Kubarsi yilning eng yaxshi yosh futbolchisi",
         "link": "https://t.me/premliga_uz/1419"
+      },
+      {
+        "short": "Rayya yil darvozaboni deb topildi",
+        "link": "https://t.me/premliga_uz/1420"
       }
     ]
   },
