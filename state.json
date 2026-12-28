@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117478496,
-      1117478563,
       1117478580,
       1117478719,
       1117478730,
@@ -602,7 +600,9 @@
       1117523961,
       1117524017,
       1117524050,
-      1117524396
+      1117524396,
+      1117524775,
+      1117524986
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💼 «Liverpul» «Betis» sport direktori Faxardoni texnik direktor lavozimiga taklif qilmoqchi",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Liverpul» «Xall» mehmoni bo‘ladi, «Man Siti» «Nyukasl»ga qarshi",
     "🎯 «Arsenal» Martinelli sotuvidan so‘ng hujumni kuchaytirmoqchi. Ro‘yxatda — «Espanyol»dan Fernandes va 100 mln yevrodan qimmatroqqa tushadigan Nusa bor",
     "🇹🇷 «Beshiktosh» «Man Siti»dan Fodenni ijaraga olish variantini ko‘rib chiqmoqda (Sözcü)",
     "🚫 Buyuk Britaniyada mahalliy litsenziyasiz bukmekerlarga 2027-yil avgustidan sport klublariga homiylik qilish taqiqlanadi. Bu «Chelsi», «Everton», «Aston Villa» va boshqa APL jamoalariga daxldor",
@@ -897,13 +895,22 @@
     "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
     "🏆 Ronaldu Globe Soccer Awards talqinida «Eng buyuk» sovrinini qo‘lga kiritdi. Mukofotda Krishtianuning faoliyatidagi gollari soniga mos 992 ta billur bor",
     "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi",
-    "💼 «MYu» qishda tarkibni kuchaytirish imkonini bersa, Dialloni sotishga tayyor bo‘ladi. Klub futbolchining ijarasini ko‘rib chiqmayapti (BBC)"
+    "💼 «MYu» qishda tarkibni kuchaytirish imkonini bersa, Dialloni sotishga tayyor bo‘ladi. Klub futbolchining ijarasini ko‘rib chiqmayapti (BBC)",
+    "💰 «Everton» «Espanyol» to'purari Fernandes uchun 35 mln yevro tovon pulini to'lashga tayyor",
+    "⚡️ Sherki Mareska bilan munosabatlari yomonlashgani sababli qishda «Man Siti»dan ketish haqida o'ylamoqda (L’Equipe)"
   ],
-  "queue": [],
-  "gemini_next": 1798494149.0260205,
+  "queue": [
+    {
+      "title": "⚡️ Sherki Mareska bilan munosabatlari yomonlashgani sababli qishda «Man Siti»dan ketish haqida o'ylamoqda (L’Equipe)",
+      "short": "Sherki qishda «Man Siti»dan ketishi mumkin",
+      "body": "«Manchester Siti» yarimhimoyachisi Rayan Sherki klubni tark etish haqida o'ylay boshladi, deya xabar beradi L’Equipe. Futbolchi allaqachon yanvar oyidagi transfer variantlarini istisno qilmayapti.\n\nBunga bosh murabbiy Entso Mareska bilan munosabatlarning yomonlashgani sabab bo'ldi. Sherki o'ziga asosiy tarkib kafolatlanmagani va murabbiyning ishonchi pasayib borayotganini tushunmoqda. U 26-dekabr kuni «Nyukasl»ga qarshi bahsda (2:1) startga kiritilmagach, ketish haqida jiddiy o'ylay boshlagan.\n\n23 yoshli fransuzning «shaharliklar» bilan shartnomasi 2030-yilgacha amal qiladi. U joriy APL mavsumida 14 o'yinda 5 ta gol urib, 2 ta assist qayd etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/498/6/share/f4db68_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117524986-sherki-zadumyvaetsya-ob-uxode-iz-man-siti-zimoj-iz-za-uxudsheniya-otno.html"
+    }
+  ],
+  "gemini_next": 1798498930.85913,
   "recent_originals": [
-    "Ламменс перед игрой с «Ноттингемом»: «После пары побед ситуация может сильно измениться. «МЮ» должен относится к матчу так, будто он самый важный в нашей жизни»",
-    "Мареска о Доннарумме против «Халла»: «Люди могут считать, что он не годится для моих идей, но это его первая такая ошибка. Такое случается – мы не требуем от вратарей невозможного»",
     "Фабрицио Романо подтвердил интерес «Арсенала» к форварду за £100 млн",
     "Фабрицио Романо: «Манчестер Юнайтед» в ярости из-за ухода Джей Джей Габриэля»",
     "«Ливерпуль» предложил новый контракт Алексису Мак Аллистеру",
@@ -1051,7 +1058,9 @@
     "Мбаппе – лучший футболист года от Globe Soccer Awards, Ямаль – самый ценный игрок. Килиану приз вручил Роналду",
     "Роналду получил приз «Величайший» от Globe Soccer Awards. На награде 992 кристалла – по числу голов в карьере Криштиану",
     "«Аль-Ахли» Каир – лучший клуб в истории по версии болельщиков на Globe Soccer Awards. Египетский клуб обошел «Барсу», «Реал», «Милан» и «Баварию» в онлайн-голосовании",
-    "«МЮ» будет открыт к продаже Диалло, если это позволит усилить состав зимой. Клуб не рассматривает аренду игрока (BBC)"
+    "«МЮ» будет открыт к продаже Диалло, если это позволит усилить состав зимой. Клуб не рассматривает аренду игрока (BBC)",
+    "«Эвертон» готов выплатить 35 млн евро отступных за лучшего бомбардира «Эспаньола» Фернандеса",
+    "Шерки стал задумываться об уходе из «Ман Сити» зимой из-за ухудшения отношений с Мареской (L’Equipe)"
   ],
   "daily": {
     "2026-12-28": [
@@ -1200,6 +1209,10 @@
       {
         "short": "MYu Dialloni ijaraga bermay, sotishga tayyor",
         "link": "https://t.me/premliga_uz/1424"
+      },
+      {
+        "short": "«Everton» Fernandes uchun 35 mln yevro to'lamoqchi",
+        "link": "https://t.me/premliga_uz/1425"
       }
     ]
   },
