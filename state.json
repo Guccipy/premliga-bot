@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🟥 2010-yildan buyon eng ko‘p chetlatilgan futbolchilar grafikasi paydo bo‘ldi. Katta farq bilan yetakchi kimligini topa olasizmi?",
-      "short": "Eng ko‘p chetlatilganlar grafikasi chiqdi",
-      "body": "2010-yildan buyon eng ko‘p qizil kartochka olgan futbolchilar bo‘yicha statistika aks etgan grafika taqdim etildi.\n\nUshbu ro‘yxatda yetakchi futbolchi boshqa ta'qibchilaridan ancha katta farq bilan peshqadamlik qilmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/391/3/share/d32d38_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523913-poyavilas-infografika-igrokov-s-naibolshim-kolichestvom-udalenij-s-201.html"
-    },
-    {
       "title": "🏆 Kubarsi — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi yosh futbolchisi. «Barsa» himoyachisi Diomande, Gyuler, Karl va O'Raylini ortda qoldirdi",
       "short": "Kubarsi yilning eng yaxshi yosh futbolchisi",
       "body": "«Barselona» himoyachisi Pau Kubarsi Dubayda Globe Soccer Awards sovrinini qo‘lga kiritdi. Ispaniya milliy jamoasining 19 yoshli futbolchisi yilning eng yaxshi yosh o‘yinchisi deb topildi.\n\n2026-yil yakunlari bo‘yicha sovrin short-listiga Yan Diomande, Karlos Espi, Arda Gyuler (barchasi — «Real»), Lennart Karl («Bavariya»), Viktor Froxoldt («Portu»), Niko O'Rayli («Manchester Siti») va Yoan Manzambi («Aston Villa») kiritilgandi.\n\nO‘tgan yili bu sovrinni «PSJ» vingeri Dezire Due qo‘lga kiritgan edi.",
@@ -1221,6 +1213,10 @@
       {
         "short": "Mendesh Ronaldu haqida fikr bildirdi",
         "link": "https://t.me/premliga_uz/1417"
+      },
+      {
+        "short": "Eng ko‘p chetlatilganlar grafikasi chiqdi",
+        "link": "https://t.me/premliga_uz/1418"
       }
     ]
   },
