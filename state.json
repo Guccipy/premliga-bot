@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
-      "short": "Enrike — Globe Soccer eng yaxshi murabbiyi",
-      "body": "«PSJ» bosh murabbiyi Luis Enrike ketma-ket ikkinchi bor Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb e'tirof etildi.\n\nParijliklar ketma-ket ikkinchi marta Chempionlar ligasida g‘alaba qozonishdi. Shuningdek, 2026-yilda Enrike jamoasi bilan Fransiya chempionati, UEFA Superkubogi va Qit'alararo kubokda zafar quchdi.\n\nIspaniyalik mutaxassis Mikel Arteta («Arsenal»), Kristian Kivu («Inter»), Unai Emeri («Aston Villa»), Sesk Fabregas («Komo»), Xansi Flik («Barselona»), Pere Romeu, Vensan Kompani, Luis de la Fuente va Lionel Skalonini ortda qoldirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/375/0/share/db944c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523750-enrike-luchshij-trener-goda-na-globe-soccer-awards-vtoroj-raz-podryad.html"
-    },
-    {
       "title": "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor",
       "short": "«PSJ» Globe Soccer’da yil klubi bo‘ldi",
       "body": "«PSJ» Globe Soccer Awards tantanali marosimida yilning eng yaxshi klubi deb topildi. Parijliklar ketma-ket ikkinchi bor ushbu sovringa loyiq ko‘rildi.\n\n2026-yilda «PSJ» Fransiya chempionati, Fransiya Superkubogi, Chempionlar ligasi, UEFA Superkubogi va FIFA Qit'alararo kubogida zafar quchdi. Sovringa «Al-Ahli», «Arsenal», «Aston Villa», «Barselona», «Bavariya», «Flamengo» va «Inter» ham da'vogarlik qilgandi.\n\nShuningdek, Jorje Mendesh 14-marta eng yaxshi agent, Nosir Al-Xelayfiy eng yaxshi prezident, «Arsenal» vakili Andrea Berta esa eng yaxshi sport direktori bo‘ldi.",
@@ -1285,6 +1277,10 @@
       {
         "short": "Semenyo Rodri va jamoadoshlari haqida",
         "link": "https://t.me/premliga_uz/1412"
+      },
+      {
+        "short": "Enrike — Globe Soccer eng yaxshi murabbiyi",
+        "link": "https://t.me/premliga_uz/1413"
       }
     ]
   },
