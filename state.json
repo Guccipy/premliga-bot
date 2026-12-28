@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
-      "short": "Mbappe — yil futbolchisi",
-      "body": "«Real» hujumchisi Kilian Mbappe Globe Soccer Awards talqiniga ko‘ra yilning eng yaxshi futbolchisi deb topildi. Dubaydagi tantanali marosimda fransiyalik futbolchiga ushbu sovrinni «Al-Nasr» forvardi Krishtianu Ronaldu topshirdi.\n\nMbappe kurashda Dembele, Hakimi, Kvarasxeliya, Vitinya, Bellingem, Kubarsi, Yamal, Rodri, Saka, Xoland, Keyn, Olise va Messini ortda qoldirdi.\n\nShuningdek, «Barselona» vingeri Lamin Yamal 2025/26-yilgi mavsumning eng qimmatli futbolchisi (MVP) sovrini bilan taqdirlandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/396/1/share/b26698_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523961-mbappe-luchshij-futbolist-goda-ot-globe-soccer-awards-yamal-samyj-czen.html"
-    },
-    {
       "title": "🏆 Ronaldu Globe Soccer Awards talqinida «Eng buyuk» sovrinini qo‘lga kiritdi. Mukofotda Krishtianuning faoliyatidagi gollari soniga mos 992 ta billur bor",
       "short": "Ronaldu «Eng buyuk» sovrinini oldi",
       "body": "«Al-Nasr» hujumchisi Krishtianu Ronaldu Globe Soccer Awards talqiniga ko‘ra tarixdagi eng yaxshi futbolchi deb topildi. 41 yoshli portugaliyalik yulduz Dubaydagi tantanali kechada «The Greatest» («Eng buyuk») sovrinini qabul qilib oldi.\n\nRonalduning kubogiga uning butun faoliyati davomida urgan gollari soniga teng 992 ta billur qadalgan. Boshlovchilar «Sporting», «MYu», «Real» va «Yuventus»ning sobiq futbolchisi o‘zining 1000-golini kiritganida unga yana 8 ta billur qo‘shib berishga va'da qilishdi.",
@@ -1209,6 +1201,10 @@
       {
         "short": "Rayya yil darvozaboni deb topildi",
         "link": "https://t.me/premliga_uz/1420"
+      },
+      {
+        "short": "Mbappe — yil futbolchisi",
+        "link": "https://t.me/premliga_uz/1421"
       }
     ]
   },
