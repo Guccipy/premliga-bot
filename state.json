@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117475265,
-      1117475314,
       1117475342,
       1117475501,
       1117475757,
@@ -602,7 +600,9 @@
       1117518368,
       1117518410,
       1117518475,
-      1117518490
+      1117518490,
+      1117518561,
+      1117518567
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "💰 «Dinamo» Danilo uchun 19 mln yevro taklif qildi. «Botafogo» yarimhimoyachisi Rossiyaga o‘tishni istamayapti",
     "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi",
     "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
     "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
@@ -897,13 +896,12 @@
     "🗣 Morgan «Pelas» bilan 1:1 haqida: «Dahshat. «Arsenal», bunday o‘yin bilan chempion bo‘la olmaymiz. Yanvarda hujumga yangi futbolchilar juda zarur»",
     "📉 Dyokereshda joriy mavsum APLning 13 ta o‘yinida birorta ham gol yo‘q",
     "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
-    "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»"
+    "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»",
+    "🗣 Roy Kin: «Arsenal» bo‘shashdi, keragidan ortiq o‘ziga ishonib yubordi. Raqibni oxirigacha taslim etish kerak, ular esa «Pelas»ga, undan oldin «MYu»ga umid bag‘ishladi"
   ],
   "queue": [],
-  "gemini_next": 1798417242.898632,
+  "gemini_next": 1798422081.4027514,
   "recent_originals": [
-    "Гордон об адаптации в «Барсе»: «Я не привык постоянно играть в 9 вечера, мне трудно высыпаться из-за кофеина. Главная сложность – это язык. Даже говоря по-английски, приходится упрощать»",
-    "Скоулз предложил «МЮ» арендовать Левандовского: «Сезон МЛС начинается только в марте, можно выжать из Роберта несколько голов»",
     "Эвра недоволен Бруну как капитаном «МЮ»: «Проблема в поведении, в том, как он всплескивает руками после ошибки партнера. Он не лидер. Пусть переходит в «Реал», «Барселону» в январе»",
     "Доку оштрафован на 1000 фунтов после превышения скорости его автомобилем. Вингера «Ман Сити» обвиняли в непредоставлении информации о водителе Mercedes",
     "Аузилио отказал «МЮ» и близок к назначению спортдиректором «Тоттенхэма». Экс-менеджера «Интера» не устроили результаты манкунианцев",
@@ -1051,7 +1049,9 @@
     "Морган про 1:1 с «Пэлас»: «Отстой. «Арсенал», так мы не выиграем чемпионат. В январе очень нужно подкрепление в атаку»",
     "У Дьокереша нет голов в АПЛ в 13 матчах сезона. Форвард забивал за «Арсенал» в ЛЧ и в Кубке лиги, у него 6 голов в 6 матчах за Швецию",
     "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
-    "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»"
+    "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»",
+    "Почеттино о праздновании после 2:0 с «Ноттингемом»: «МЮ» страдал, игроки заслуживали большего. Мы должны сохранить это чувство до конца сезона»",
+    "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»"
   ],
   "daily": {
     "2026-12-27": [
@@ -1224,9 +1224,12 @@
       {
         "short": "Arteta Kristal Pelas bilan durang haqida gapirdi",
         "link": "https://t.me/premliga_uz/1398"
+      },
+      {
+        "short": "Roy Kin «Arsenal»ning ortiqcha ishonchi haqida",
+        "link": "https://t.me/premliga_uz/1399"
       }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-27 23:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-27"
 }
