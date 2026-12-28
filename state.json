@@ -899,16 +899,7 @@
     "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
     "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
-      "short": "Arteta YeCHL finalida yutqazgani haqida",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta 2025/26-yilgi Yevropa Chempionlar ligasi finalida «PSJ»dan uchralgan mag‘lubiyatni (1:1, penaltilar bo‘yicha 3:4) murabbiylik faoliyatidagi eng og‘riqli voqea deb atadi. U klubga ilk YeCHL kubogini taqdim etish imkoniyati qo‘ldan boy berilganidan afsusda.\n\n«Bu mag‘lubiyat klub va har birimiz uchun nima anglatishini bilardim, shuning uchun butun yoz davomida buni juda og‘ir boshdan kechirdim. Londondagi paradga borishga kayfiyat yo‘q edi, ammo muxlislarning qo‘llab-quvvatlovi energiyamizni o‘zgartirdi», — dedi Arteta.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/315/0/share/0e9b7c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523150-arteta-o-porazhenii-v-finale-lch-glavnaya-bol-v-moej-trenerskoj-karere.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798477875.151744,
   "recent_originals": [
     "«Барселона» против «Арсенала»: кто окажется сильнее в плей-офф Лиги чемпионов?",
@@ -1265,6 +1256,10 @@
       {
         "short": "Nevill Mauntning simulyatsiyasini tanqid qildi",
         "link": "https://t.me/premliga_uz/1409"
+      },
+      {
+        "short": "Arteta YeCHL finalida yutqazgani haqida",
+        "link": "https://t.me/premliga_uz/1410"
       }
     ]
   },
