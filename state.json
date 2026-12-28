@@ -900,7 +900,7 @@
     "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda"
   ],
   "queue": [],
-  "gemini_next": 1798456322.1131032,
+  "gemini_next": 1798457241.6030867,
   "recent_originals": [
     "Эвра о Почеттино в «МЮ»: «Даже Бог или Иисус ничего не изменят. Пора перестать обвинять и увольнять тренеров»",
     "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
@@ -1247,5 +1247,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-27"
+  "digest_sent": "2026-12-27",
+  "last_error": "2026-12-28 11:17 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
