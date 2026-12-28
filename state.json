@@ -303,13 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117477315,
-      1117477434,
-      1117477462,
-      1117477531,
-      1117477599,
-      1117478262,
-      1117478376,
       1117478309,
       1117478496,
       1117478563,
@@ -602,7 +595,14 @@
       1117523367,
       1117523673,
       1117523750,
-      1117523832
+      1117523832,
+      1117523876,
+      1117523913,
+      1117523931,
+      1117523944,
+      1117523961,
+      1117524017,
+      1117524050
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 «MYu» xG bo‘yicha kam gol urishda Yevropada 4-o‘rinda, «Liverpul» — 6-o‘rinda, «Tottenxem» — 9-o‘rinda. Kuchli o‘nlikka APLning 7 klubi kirdi",
-    "🧤 Van der Sar 2008-yilgi YeCHL finalidagi penaltilar seriyasi haqida: «Mening seyvim, o‘yin tugaydi, sovrin «MYu»da, barcha futbolchilar men tomonga yugurmoqda, atrofda muxlislar, Fergyuson oq plashda… Shu 3-4 soniya — eng ajoyib tuyg‘ular»",
-    "🗣 Artyom Dzyuba: «Xalk Vinisiusdan milliard marta kuchliroq. U mast holda bir o‘zi butun RPLni aldab o‘tadi. Vinisius — piar-mashina, qanday qilib u 180 mln turishi mumkin? Agenti biror reptiloidmi? Trampmi?»",
-    "👋 Shou yozda «MYu»ni tark etadi. Klub 31 yoshli himoyachiga bu mavsumda tayanmoqda, biroq shartnoma yakunlangach qo‘yib yubormoqchi",
-    "❌ «MYu» Nunyesga qiziqmayapti, dedi Romano: «Bu ma'lumotlar qayerdan olinayotganini bilmayman. Uning yanvardagi transferi ehtimoldan yiroq»",
-    "👀 «Yuventus» Dorgu bo‘yicha so‘rov yubordi. «MYu» Patrikni ijaraga berishga tayyor emas",
-    "🗣 UEFA «Galatasaroy» muxlislarining falastinparvar bannerlari sabab tekshiruv boshladi, dedi klub prezidenti: «Gap siyosatda emas, gumanitar masalada. Chekinishimizni kutmang»",
     "💻 Opta superkompyuteri talqiniga ko‘ra «Barsa» YeCHL favoritidir. «Real» — 2-o‘rinda, «PSJ» — 3, «Arsenal» va «Man Siti» kuchli beshlikda",
     "💼 «Liverpul» «Betis» sport direktori Faxardoni texnik direktor lavozimiga taklif qilmoqchi",
     "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angliya chempionati. «Liverpul» «Xall» mehmoni bo‘ladi, «Man Siti» «Nyukasl»ga qarshi",
@@ -897,18 +890,67 @@
     "🏆 Yamal — Goal talqiniga ko‘ra 2027-yilgi «Oltin to‘p»ning bosh favoriti. Mbappe — 2, Rafinya — 3, Olise — 5, Xoland — 7, Gyuler — 10-o‘rinda",
     "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
     "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
-    "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor"
+    "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor",
+    "🗣 Jorj Mendesh: «Ronaldu — butun tarixning eng yaxshi futbolchisi. U o‘zi o‘ynagan barcha mamlakatlarda eng zo‘ri bo‘lgan. 15 yoshida daho edi»",
+    "🟥 2010-yildan buyon eng ko‘p chetlatilgan futbolchilar grafikasi paydo bo‘ldi. Katta farq bilan yetakchi kimligini topa olasizmi?",
+    "🏆 Kubarsi — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi yosh futbolchisi. «Barsa» himoyachisi Diomande, Gyuler, Karl va O'Raylini ortda qoldirdi",
+    "🧤 Rayya Safonovni ortda qoldirib, Globe Soccer Awards talqinida yil darvozaboni bo‘ldi. Mbappe eng yaxshi hujumchi, Vitinya — yarimhimoyachi, Hakimi — himoyachi",
+    "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
+    "🏆 Ronaldu Globe Soccer Awards talqinida «Eng buyuk» sovrinini qo‘lga kiritdi. Mukofotda Krishtianuning faoliyatidagi gollari soniga mos 992 ta billur bor",
+    "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi"
   ],
-  "queue": [],
-  "gemini_next": 1798484546.9623437,
+  "queue": [
+    {
+      "title": "🟥 2010-yildan buyon eng ko‘p chetlatilgan futbolchilar grafikasi paydo bo‘ldi. Katta farq bilan yetakchi kimligini topa olasizmi?",
+      "short": "Eng ko‘p chetlatilganlar grafikasi chiqdi",
+      "body": "2010-yildan buyon eng ko‘p qizil kartochka olgan futbolchilar bo‘yicha statistika aks etgan grafika taqdim etildi.\n\nUshbu ro‘yxatda yetakchi futbolchi boshqa ta'qibchilaridan ancha katta farq bilan peshqadamlik qilmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/391/3/share/d32d38_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523913-poyavilas-infografika-igrokov-s-naibolshim-kolichestvom-udalenij-s-201.html"
+    },
+    {
+      "title": "🏆 Kubarsi — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi yosh futbolchisi. «Barsa» himoyachisi Diomande, Gyuler, Karl va O'Raylini ortda qoldirdi",
+      "short": "Kubarsi yilning eng yaxshi yosh futbolchisi",
+      "body": "«Barselona» himoyachisi Pau Kubarsi Dubayda Globe Soccer Awards sovrinini qo‘lga kiritdi. Ispaniya milliy jamoasining 19 yoshli futbolchisi yilning eng yaxshi yosh o‘yinchisi deb topildi.\n\n2026-yil yakunlari bo‘yicha sovrin short-listiga Yan Diomande, Karlos Espi, Arda Gyuler (barchasi — «Real»), Lennart Karl («Bavariya»), Viktor Froxoldt («Portu»), Niko O'Rayli («Manchester Siti») va Yoan Manzambi («Aston Villa») kiritilgandi.\n\nO‘tgan yili bu sovrinni «PSJ» vingeri Dezire Due qo‘lga kiritgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/393/1/share/dc30ad_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523931-kubarsi-luchshij-molodoj-igrok-goda-ot-globe-soccer-awards-zashhitnik-.html"
+    },
+    {
+      "title": "🧤 Rayya Safonovni ortda qoldirib, Globe Soccer Awards talqinida yil darvozaboni bo‘ldi. Mbappe eng yaxshi hujumchi, Vitinya — yarimhimoyachi, Hakimi — himoyachi",
+      "short": "Rayya yil darvozaboni deb topildi",
+      "body": "«Arsenal» posboni David Rayya Globe Soccer Awards marosimida yil darvozaboni deb topildi. Sovringa Safonov, Kurtua, Garsiya, Martines va Simon ham da'vogarlik qilgandi.\n\n«PSJ» a'zosi Ashraf Hakimi eng yaxshi himoyachi sovrinini oldi (Kubarsi, Kukurelya, Magalyanes, Mendesh va Pachoni ortda qoldirdi). Parijliklar vakili Vitinya esa eng yaxshi yarimhimoyachi bo‘ldi.\n\n«Real» forvardi Kilian Mbappe eng yaxshi hujumchi deb tan olindi. Bu nominatsiyada Dembele, Xoland, Keyn, Kvarasxeliya, Messi, Olise, Rafinya, Vinisius va Yamal ham bor edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/394/4/share/ee1d05_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523944-rajya-vratar-goda-na-globe-soccer-awards-xakimi-priznan-luchshim-zashh.html"
+    },
+    {
+      "title": "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
+      "short": "Mbappe — yil futbolchisi",
+      "body": "«Real» hujumchisi Kilian Mbappe Globe Soccer Awards talqiniga ko‘ra yilning eng yaxshi futbolchisi deb topildi. Dubaydagi tantanali marosimda fransiyalik futbolchiga ushbu sovrinni «Al-Nasr» forvardi Krishtianu Ronaldu topshirdi.\n\nMbappe kurashda Dembele, Hakimi, Kvarasxeliya, Vitinya, Bellingem, Kubarsi, Yamal, Rodri, Saka, Xoland, Keyn, Olise va Messini ortda qoldirdi.\n\nShuningdek, «Barselona» vingeri Lamin Yamal 2025/26-yilgi mavsumning eng qimmatli futbolchisi (MVP) sovrini bilan taqdirlandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/396/1/share/b26698_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117523961-mbappe-luchshij-futbolist-goda-ot-globe-soccer-awards-yamal-samyj-czen.html"
+    },
+    {
+      "title": "🏆 Ronaldu Globe Soccer Awards talqinida «Eng buyuk» sovrinini qo‘lga kiritdi. Mukofotda Krishtianuning faoliyatidagi gollari soniga mos 992 ta billur bor",
+      "short": "Ronaldu «Eng buyuk» sovrinini oldi",
+      "body": "«Al-Nasr» hujumchisi Krishtianu Ronaldu Globe Soccer Awards talqiniga ko‘ra tarixdagi eng yaxshi futbolchi deb topildi. 41 yoshli portugaliyalik yulduz Dubaydagi tantanali kechada «The Greatest» («Eng buyuk») sovrinini qabul qilib oldi.\n\nRonalduning kubogiga uning butun faoliyati davomida urgan gollari soniga teng 992 ta billur qadalgan. Boshlovchilar «Sporting», «MYu», «Real» va «Yuventus»ning sobiq futbolchisi o‘zining 1000-golini kiritganida unga yana 8 ta billur qo‘shib berishga va'da qilishdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/401/7/share/717d62_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117524017-ronaldu-poluchil-priz-velichajshij-ot-globe-soccer-awards-na-nagrade-9.html"
+    },
+    {
+      "title": "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi",
+      "short": "«Al-Ahli» tarixdagi eng yaxshi klub deb topildi",
+      "body": "Qohiraning «Al-Ahli» jamoasi Globe Soccer Awards talqini bo‘yicha muxlislar ovoz berishida tarixdagi eng yaxshi klub deb tan olindi. O‘tkazilgan onlayn ovoz berishda 2,5 million kishi qatnashdi.\n\nMisr klubi yakunda «Milan», «Ayaks», «Barselona», «Bavariya», «Boka Xuniors», «Seltik», «Flamengo», «Inter», «Yuventus», «Liverpul», «Manchester Yunayted», «Penyarol», «Real», «River Pleyt» va «Benfika» kabi jamoalardan ko‘proq ovoz to‘plashga erishdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/405/0/share/7f9fa6_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117524050-al-axli-kair-luchshij-klub-v-istorii-po-versii-bolelshhikov-na-globe-s.html"
+    }
+  ],
+  "gemini_next": 1798489360.8819008,
   "recent_originals": [
-    "«Ливерпуль» установил исторический антирекорд в еврокубках",
-    "Экс-арбитр АПЛ Скотт: «Клубы ожидают пенальти только за продолжительные удерживания. Борьба Магуайра и Габриэла не соответствует этому, Харри падал, явно пытаясь обмануть судей»",
-    "«Челси» готовит новый контракт для Эстевао? Фабрицио Романо прояснил ситуацию",
-    "Рафинья раскрыл содержание личного разговора с Эрлингом Холандом",
-    "Витинья – 11-й в рейтинге лучших игроков года от The Guardian. Рафинья – 12-й, Райс – 13-й, Кубарси – 16-й, Винисиус – 24-й, Бруну – 31-й, Вальверде – 39-й",
-    "Инкапиэ продлил контракт с «Арсеналом» до 2032-го. Зарплата защитника выросла",
-    "Пеп – Клоппу: «Я до сих пор на тебя зол из-за миллионов часов в попытках разгадать твой план на игру. Но восхищаюсь тобой. Ты должен пригласить меня на ужин – может, я узнаю, в чем твой секрет»",
     "Клопп о Гвардиоле: «Самый влиятельный тренер современности. Он изменил футбол и многих вдохновил. Я получал величайшее удовольствие, думая, как обыграть «Сити»",
     "Ламменс перед игрой с «Ноттингемом»: «После пары побед ситуация может сильно измениться. «МЮ» должен относится к матчу так, будто он самый важный в нашей жизни»",
     "Мареска о Доннарумме против «Халла»: «Люди могут считать, что он не годится для моих идей, но это его первая такая ошибка. Такое случается – мы не требуем от вратарей невозможного»",
@@ -1051,119 +1093,16 @@
     "Ямаль – главный фаворит «Золотого мяча»-2027 по версии Goal. Мбаппе – 2-й, Рафинья – 3-й, Олисе – 5-й, Холанд – 7-й, Гюлер – 10-й",
     "Семеньо о Родри: «У него, Бернарду и Фодена невозможно отобрать мяч. Родри видит все поле – у него глаза на затылке»",
     "Энрике – лучший тренер года на Globe Soccer Awards второй раз подряд",
-    "«ПСЖ» – клуб года на Globe Soccer Awards. Мендеш признан лучшим агентом, Аль-Хелайфи – лучшим президентом, Берта из «Арсенала» – лучшим директором"
+    "«ПСЖ» – клуб года на Globe Soccer Awards. Мендеш признан лучшим агентом, Аль-Хелайфи – лучшим президентом, Берта из «Арсенала» – лучшим директором",
+    "Жорже Мендеш: «Роналду – лучший футболист за всю историю. Он был лучшим во всех странах, где играл. Он был гением в 15 лет»",
+    "Появилась графика игроков с наибольшим количеством удалений с 2010 года. Угадаете, кто лидер с отрывом? 🟥",
+    "Кубарси – лучший молодой игрок года от Globe Soccer Awards. Защитник «Барсы» обошел Диоманде, Гюлера, Карла, О’Райли",
+    "Райя опередил Сафонова и стал вратарем года на Globe Soccer Awards. Мбаппе признан лучшим нападающим, Витинья – полузащитником, Хакими – защитником",
+    "Мбаппе – лучший футболист года от Globe Soccer Awards, Ямаль – самый ценный игрок. Килиану приз вручил Роналду",
+    "Роналду получил приз «Величайший» от Globe Soccer Awards. На награде 992 кристалла – по числу голов в карьере Криштиану",
+    "«Аль-Ахли» Каир – лучший клуб в истории по версии болельщиков на Globe Soccer Awards. Египетский клуб обошел «Барсу», «Реал», «Милан» и «Баварию» в онлайн-голосовании"
   ],
   "daily": {
-    "2026-12-27": [
-      {
-        "short": "«Bavariya» Reshford bo‘yicha so‘rov yubordi",
-        "link": "https://t.me/premliga_uz/1349"
-      },
-      {
-        "short": "«Liverpul» APLda mehmonda g‘alaba qozonolmayapti",
-        "link": "https://t.me/premliga_uz/1350"
-      },
-      {
-        "short": "De Dzerbi Marmushning o‘yinidan norozi",
-        "link": "https://t.me/premliga_uz/1351"
-      },
-      {
-        "short": "«Liverpul» 2026-yilda eng yomon natija qayd etdi",
-        "link": "https://t.me/premliga_uz/1352"
-      },
-      {
-        "short": "Isak so‘nggi 7 o‘yinda gol urolmadi",
-        "link": "https://t.me/premliga_uz/1353"
-      },
-      {
-        "short": "Xaland APLda ketma-ket 6-o‘yinda gol urdi",
-        "link": "https://t.me/premliga_uz/1354"
-      },
-      {
-        "short": "Iraola «Xall» bilan o‘yindagi hakamlikni tanqid qildi",
-        "link": "https://t.me/premliga_uz/1355"
-      },
-      {
-        "short": "Donnarumma ketma-ket 2-o'yinda xato qildi",
-        "link": "https://t.me/premliga_uz/1357"
-      },
-      {
-        "short": "Man Siti ketma-ket 3-g'alabaga erishdi",
-        "link": "https://t.me/premliga_uz/1359"
-      },
-      {
-        "short": "Maresca Donnarummaga dam berish haqida",
-        "link": "https://t.me/premliga_uz/1360"
-      },
-      {
-        "short": "Pochettino Rojdestvoni qanday o'tkazdi",
-        "link": "https://t.me/premliga_uz/1361"
-      },
-      {
-        "short": "MYu APL 17-turida Nottingemni qabul qiladi",
-        "link": "https://t.me/premliga_uz/1362"
-      },
-      {
-        "short": "Pochettino MYuning jon saqlash kurashi haqida",
-        "link": "https://t.me/premliga_uz/1364"
-      },
-      {
-        "short": "«Inter» Donnarummani nishonga oldi",
-        "link": "https://t.me/premliga_uz/1367"
-      },
-      {
-        "short": "Lempard Alonsoni qo‘llab-quvvatladi",
-        "link": "https://t.me/premliga_uz/1368"
-      },
-      {
-        "short": "Alisson Isakning golsiz seriyasi haqida",
-        "link": "https://t.me/premliga_uz/1370"
-      },
-      {
-        "short": "Tottenxem Gakponi sotib olmoqchi",
-        "link": "https://t.me/premliga_uz/1371"
-      },
-      {
-        "short": "«MYu» Nagidaga qiziqish bildirmoqda",
-        "link": "https://t.me/premliga_uz/1372"
-      },
-      {
-        "short": "Arbeloa «Fulxem»dan bo‘shatilishi mumkin",
-        "link": "https://t.me/premliga_uz/1373"
-      },
-      {
-        "short": "«MYu» «Old Trafford»ga 4,5 soat oldin keldi",
-        "link": "https://t.me/premliga_uz/1374"
-      },
-      {
-        "short": "Arteta o'yinni nazorat qilish haqida",
-        "link": "https://t.me/premliga_uz/1375"
-      },
-      {
-        "short": "Joao Pedro «Koventri» bilan o'yinda xet-trik qildi",
-        "link": "https://t.me/premliga_uz/1376"
-      },
-      {
-        "short": "Flik Baldening ketishini taqiqladi",
-        "link": "https://t.me/premliga_uz/1377"
-      },
-      {
-        "short": "Alonso «Koventri» bilan o'yindan so'ng",
-        "link": "https://t.me/premliga_uz/1378"
-      },
-      {
-        "short": "Olich Rossiyaning chetlatilishi haqida",
-        "link": "https://t.me/premliga_uz/1379"
-      },
-      {
-        "short": "«MYu» Kelli bilan qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1380"
-      },
-      {
-        "short": "Alonso Fofana va muxlislar haqida",
-        "link": "https://t.me/premliga_uz/1381"
-      }
-    ],
     "2026-12-28": [
       {
         "short": "MYu mavsumda ilk bor quruq o‘yin o‘tkazdi",
@@ -1276,6 +1215,12 @@
       {
         "short": "«PSJ» Globe Soccer’da yil klubi bo‘ldi",
         "link": "https://t.me/premliga_uz/1414"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "short": "Mendesh Ronaldu haqida fikr bildirdi",
+        "link": "https://t.me/premliga_uz/1417"
       }
     ]
   },
