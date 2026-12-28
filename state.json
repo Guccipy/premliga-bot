@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117475342,
-      1117475501,
-      1117475757,
       1117476208,
       1117476317,
       1117476379,
@@ -602,7 +599,10 @@
       1117518475,
       1117518490,
       1117518561,
-      1117518567
+      1117518567,
+      1117520081,
+      1117520391,
+      1117520994
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚡️ Elliott «Valensiya»ga ijarani to‘xtatmoqchi ekanini ma'lum qildi. Agar bu ro‘y bersa, «Liverpul» qishda yarimhimoyachiga yangi klub qidiradi",
-    "🔒 Barton bir kishilik kameraga o‘tkazildi — u qamoqxona ventilyatsiyasiga telefon yashirgan",
-    "🎄 Robinyo Rojdestvo va Yangi yil munosabati bilan vaqtincha qamoqdan ozod qilindi",
     "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»",
     "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»",
     "📝 Romano: «Manchester Yunayted» Pochettino so‘roviga ko‘ra yanvarda 2-3 ta transferni rejalashtirmoqda",
@@ -897,14 +894,31 @@
     "📉 Dyokereshda joriy mavsum APLning 13 ta o‘yinida birorta ham gol yo‘q",
     "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
     "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»",
-    "🗣 Roy Kin: «Arsenal» bo‘shashdi, keragidan ortiq o‘ziga ishonib yubordi. Raqibni oxirigacha taslim etish kerak, ular esa «Pelas»ga, undan oldin «MYu»ga umid bag‘ishladi"
+    "🗣 Roy Kin: «Arsenal» bo‘shashdi, keragidan ortiq o‘ziga ishonib yubordi. Raqibni oxirigacha taslim etish kerak, ular esa «Pelas»ga, undan oldin «MYu»ga umid bag‘ishladi",
+    "🗣 APL Xavertsning «Pelas»ga urgan goli haqida: «Qo‘l bilan o‘yin bo‘yicha ishonchli dalillar yo‘q. Futbolchi ofsaydda emas edi»",
+    "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
+    "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi"
   ],
-  "queue": [],
-  "gemini_next": 1798445742.59493,
+  "queue": [
+    {
+      "title": "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
+      "short": "Zenga Mareskaning so'zlarini tanqid qildi",
+      "body": "Italiya terma jamoasining sobiq darvozaboni Valter Zenga «Man Siti» ustozi Entso Mareskaning Janluiji Donnarummaga dam berish haqidagi fikrlariga munosabat bildirdi.\n\n«Hujumchi bir-ikkita penaltidan ura olmasa, unga e'tiroz bildirilmaydi. Darvozabonlarga esa munosabat mutlaqo boshqacha. Donnarumma bir vaziyatda so‘nggi himoyachi sifatida xatoga yo‘l qo‘ydi, boshqasida esa omadi kelmadi — darvozaga qaytayotib jamoadoshi bilan to‘qnashib ketdi.\n\nRotatsiya menga hech qachon yoqmagan. Mareska aytgan gaplarni men aslo ommaga gapirmagan bo‘lardim. Bunday narsalar kiyinish xonasida hal etiladi», — dedi Zenga.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/039/1/share/2fe299_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117520391-dzenga-o-slovax-mareski-o-tom-chto-donnarumme-nuzhen-otdyx-takie-veshh.html"
+    },
+    {
+      "title": "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
+      "short": "«Bornmut» Arauxoni ijaraga berdi",
+      "body": "Meksikaning «Monterrey» klubi «Bornmut» himoyachisi Xulian Arauxo o‘tganini e'lon qildi. Angliya klubi 25 yoshli meksikalik futbolchini mavsum oxirigacha ijaraga berdi.\n\nArauxo avgust oyida «Bornmut»ning mavsumoldi yig‘inida sonidan jarohat olib, jarrohlik amaliyotini o‘tagan va shundan buyon biror marta ham jamoa qaydnomasiga kiritilmagan edi.\n\n«Barselona»ning sobiq o‘yinchisi o‘tgan mavsumning ikkinchi qismini «Seltik» safida ijara asosida o‘tkazgan edi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/099/4/share/6abd40_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117520994-bornmut-otdal-zashhitnika-xuliana-arauxo-monterreyu-v-arendu.html"
+    }
+  ],
+  "gemini_next": 1798450885.7266173,
   "recent_originals": [
-    "Эвра недоволен Бруну как капитаном «МЮ»: «Проблема в поведении, в том, как он всплескивает руками после ошибки партнера. Он не лидер. Пусть переходит в «Реал», «Барселону» в январе»",
-    "Доку оштрафован на 1000 фунтов после превышения скорости его автомобилем. Вингера «Ман Сити» обвиняли в непредоставлении информации о водителе Mercedes",
-    "Аузилио отказал «МЮ» и близок к назначению спортдиректором «Тоттенхэма». Экс-менеджера «Интера» не устроили результаты манкунианцев",
     "«Челси» отправил Фредди Бернала в аренду после отказа «Арсеналу»",
     "Эвра о Почеттино в «МЮ»: «Даже Бог или Иисус ничего не изменят. Пора перестать обвинять и увольнять тренеров»",
     "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
@@ -1051,7 +1065,10 @@
     "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
     "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»",
     "Почеттино о праздновании после 2:0 с «Ноттингемом»: «МЮ» страдал, игроки заслуживали большего. Мы должны сохранить это чувство до конца сезона»",
-    "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»"
+    "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»",
+    "АПЛ о голе Хавертца «Пэлас»: «Нет убедительных доказательств игры рукой. Игрок не был в офсайде»",
+    "Дзенга о словах Марески о том, что Доннарумме нужен отдых: «Такие вещи обсуждаются внутри команды, в раздевалке»",
+    "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду"
   ],
   "daily": {
     "2026-12-27": [
@@ -1228,9 +1245,12 @@
       {
         "short": "Roy Kin «Arsenal»ning ortiqcha ishonchi haqida",
         "link": "https://t.me/premliga_uz/1399"
+      },
+      {
+        "short": "APL Xavertsning bahsli goli haqida",
+        "link": "https://t.me/premliga_uz/1400"
       }
     ]
   },
-  "digest_sent": "2026-12-27",
-  "last_error": "2026-12-28 07:15 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-27"
 }
