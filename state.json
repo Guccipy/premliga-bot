@@ -900,7 +900,7 @@
     "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi"
   ],
   "queue": [],
-  "gemini_next": 1798472022.2474358,
+  "gemini_next": 1798472993.6793134,
   "recent_originals": [
     "Джон Макгинн раскритиковал удаление Жоау Гомеша после победы «Астон Виллы»",
     "«Это моё Рождество»: Унаи Эмери оценил победу над «Челси»",
@@ -1255,5 +1255,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-27"
+  "digest_sent": "2026-12-27",
+  "last_error": "2026-12-28 15:39 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
