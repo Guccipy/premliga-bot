@@ -899,16 +899,7 @@
     "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
     "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor"
   ],
-  "queue": [
-    {
-      "title": "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor",
-      "short": "«PSJ» Globe Soccer’da yil klubi bo‘ldi",
-      "body": "«PSJ» Globe Soccer Awards tantanali marosimida yilning eng yaxshi klubi deb topildi. Parijliklar ketma-ket ikkinchi bor ushbu sovringa loyiq ko‘rildi.\n\n2026-yilda «PSJ» Fransiya chempionati, Fransiya Superkubogi, Chempionlar ligasi, UEFA Superkubogi va FIFA Qit'alararo kubogida zafar quchdi. Sovringa «Al-Ahli», «Arsenal», «Aston Villa», «Barselona», «Bavariya», «Flamengo» va «Inter» ham da'vogarlik qilgandi.\n\nShuningdek, Jorje Mendesh 14-marta eng yaxshi agent, Nosir Al-Xelayfiy eng yaxshi prezident, «Arsenal» vakili Andrea Berta esa eng yaxshi sport direktori bo‘ldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/383/2/share/cb1d6a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117523832-pszh-klub-goda-po-versii-globe-soccer-awards-mendesh-priznan-luchshim-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798484546.9623437,
   "recent_originals": [
     "«Ливерпуль» установил исторический антирекорд в еврокубках",
@@ -1281,6 +1272,10 @@
       {
         "short": "Enrike — Globe Soccer eng yaxshi murabbiyi",
         "link": "https://t.me/premliga_uz/1413"
+      },
+      {
+        "short": "«PSJ» Globe Soccer’da yil klubi bo‘ldi",
+        "link": "https://t.me/premliga_uz/1414"
       }
     ]
   },
