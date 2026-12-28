@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117476208,
       1117476317,
       1117476379,
       1117476469,
@@ -602,7 +601,8 @@
       1117518567,
       1117520081,
       1117520391,
-      1117520994
+      1117520994,
+      1117521662
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Dzyuba «Tottenxem» qiziqishi haqida: ««Zenit» darhol rad etdi, Medvedev va Miller: «Esingni yedingmi», — deyishdi. «Vest Xem» bo‘yicha Dyukov va Semak ruxsat bergandi, meni JChdan so‘ng 15-20 mln yevroga olib ketishlari mumkin edi»",
     "🗣 Xabi Alonso: «G‘alaba va mag‘lubiyatlarga taxminan bir xil munosabatda bo‘lishga harakat qilaman, aks holda har uch kunda hissiy tebranishlar yuzaga keladi»",
     "📝 Romano: «Manchester Yunayted» Pochettino so‘roviga ko‘ra yanvarda 2-3 ta transferni rejalashtirmoqda",
     "💰 «Man Siti» yozda Xolms Juniorni 10 mln yevroga sotib oladi va «Jirona»da ijarada qoldiradi. Himoyachi — Ispaniya U17 tarkibida jahon vitse-chempioni",
@@ -897,12 +896,12 @@
     "🗣 Roy Kin: «Arsenal» bo‘shashdi, keragidan ortiq o‘ziga ishonib yubordi. Raqibni oxirigacha taslim etish kerak, ular esa «Pelas»ga, undan oldin «MYu»ga umid bag‘ishladi",
     "🗣 APL Xavertsning «Pelas»ga urgan goli haqida: «Qo‘l bilan o‘yin bo‘yicha ishonchli dalillar yo‘q. Futbolchi ofsaydda emas edi»",
     "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
-    "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi"
+    "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
+    "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda"
   ],
   "queue": [],
-  "gemini_next": 1798450885.7266173,
+  "gemini_next": 1798456322.1131032,
   "recent_originals": [
-    "«Челси» отправил Фредди Бернала в аренду после отказа «Арсеналу»",
     "Эвра о Почеттино в «МЮ»: «Даже Бог или Иисус ничего не изменят. Пора перестать обвинять и увольнять тренеров»",
     "Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах – 64-й, Барколя – 51-й, Гордон – 48-й, Мален – 45-й, Диоманде – 44-й",
     "Бернарду о Винисиусе: «В «Ман Сити» я с ним намучился. В последние годы Вини часто списывали со счетов, но он всегда возвращался»",
@@ -1051,7 +1050,8 @@
     "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»",
     "АПЛ о голе Хавертца «Пэлас»: «Нет убедительных доказательств игры рукой. Игрок не был в офсайде»",
     "Дзенга о словах Марески о том, что Доннарумме нужен отдых: «Такие вещи обсуждаются внутри команды, в раздевалке»",
-    "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду"
+    "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду",
+    "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе"
   ],
   "daily": {
     "2026-12-27": [
@@ -1240,6 +1240,10 @@
       {
         "short": "«Bornmut» Arauxoni ijaraga berdi",
         "link": "https://t.me/premliga_uz/1404"
+      },
+      {
+        "short": "«PSJ», «Milan» va «Atletiko» Amadga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1405"
       }
     ]
   },
