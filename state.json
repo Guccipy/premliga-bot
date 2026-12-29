@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pogba irqchilik haqida: «Qora tanli bo‘lmasangiz, buni tushunolmaysiz. Yaqinda Italiyada avtoturargohda menga: «Hey, Afrikaga qayt!» deyishdi. Men shokka tushdim»",
-      "short": "Pogba irqchilikka uchragani haqida gapirdi",
-      "body": "«Yuventus» va «Manchester Yunayted» sobiq yarimhimoyachisi Pol Pogba kamsitishlarga duch kelgani haqida gapirib berdi. Uning ta'kidlashicha, qora tanli bo‘lmagan inson bu tuyg‘uni to‘liq tushunishi qiyin.\n\nFutbolchi bir necha hafta oldin Italiyadagi magistral yo‘l avtoturargohida uni tanimagan bir kishi to‘satdan «Hey, Afrikaga qayt!» deb aytganini va bundan hayratga tushganini ma'lum qildi. Pogba taniqli bo‘lmagan boshqa qora tanlilar har kuni shunday holatga tushayotganidan tashvishda ekanini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/936/5/share/88f37c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529365-pogba-o-rasizme-esli-ty-ne-temnokozhij-to-ne-mozhesh-ponyat-kakovo-eto.html"
-    },
-    {
       "title": "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
       "short": "Fofana «Chelsi» muxlislaridan uzr so‘radi",
       "body": "«Chelsi» himoyachisi Uesli Fofana noyabr oyidagi shov-shuvli intervyusi uchun klub ishqibozlaridan kechirim so‘radi. U o‘sha paytda aytgan gaplari xato bo‘lganini va barchasini anglab yetganini ta'kidladi.\n\nFutbolchining so‘zlariga ko‘ra, u hech qachon klubga, muxlislarga yoki jamoadoshlariga hurmatsizlik qilishni niyat qilmagan. «Chelsi»da o‘ynash uning bolalikdagi orzusi bo‘lganini va hozir ham shunday bo‘lib qolayotganini bildirdi.\n\nFofana endi bor e'tiborini o‘yiniga qaratib, jamoaga yordam berish va hamma birgalikda «Chelsi» muvaffaqiyati uchun kurashishi kerakligini qo‘shimcha qildi.",
@@ -1297,6 +1289,10 @@
       {
         "short": "Joao Pedro jiddiy jarohatdan qutulib qoldi",
         "link": "https://t.me/premliga_uz/1442"
+      },
+      {
+        "short": "Pogba irqchilikka uchragani haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1443"
       }
     ]
   },
