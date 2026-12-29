@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
-      "short": "«Spartak»ga Sancho taklif qilindi",
-      "body": "Vositachilar «Spartak»ga Jeydon Sanchoni sotib olishni taklif qilishdi.\n\nMetaratings xabariga ko'ra, «Manchester Yunayted» va Angliya terma jamoasining sobiq vingeri Rossiyadan tushadigan takliflarni ko'rib chiqishga tayyor, biroq hozircha boshqa variantlarga ustunlik bermoqda.\n\nMoskva klubiga shuningdek «Atletiko San-Luis»da ijarada o'ynayotgan «Toluka» vingeri Anderson Duarte ham taklif etilgan, ammo sport direktori Fransis Kaxigao boshqa ustuvor variantlar ustida ishlamoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/012/0/share/887dcd_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117530120-spartaku-vnov-predlozhili-sancho-metaratings.html"
-    },
-    {
       "title": "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
       "short": "«Man Siti» APLda 8 o'yinda mag'lub bo'lmadi",
       "body": "«Manchester Siti» noyabr oyining boshidan beri Premyer-ligada mag'lubiyatga uchramay kelyapti.\n\nEnso Mareska jamoasi 18-tur doirasidagi mehmonda kechgan bahsda «Everton» bilan durang o'ynadi (0:0).\n\n«Shaharliklar» APLda so'nggi bor 7-noyabr kuni «Nottingem Forest»ga imkoniyatni boy bergan edi (1:3). Shundan beri jamoa ketma-ket 8 ta o'yinda mag'lub bo'lmadi — ushbu seriyada 3 ta g'alaba va 5 ta durang qayd etildi. 3-yanvar kuni «Man Siti» o'z maydonida «Tottenxem»ni qabul qiladi.",
@@ -1225,6 +1217,10 @@
       {
         "short": "Runi Reshfordni Osimhenga almashishni taklif qildi",
         "link": "https://t.me/premliga_uz/1458"
+      },
+      {
+        "short": "«Spartak»ga Sancho taklif qilindi",
+        "link": "https://t.me/premliga_uz/1459"
       }
     ]
   },
