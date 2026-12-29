@@ -899,16 +899,7 @@
     "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
     "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
-      "short": "Konate «Liverpul»dan ketishi haqida gapirdi",
-      "body": "«Real» himoyachisi Ibrahima Konate o'tgan yozda «Liverpul»dan ketishi borasidagi tafsilotlar haqida fikr bildirdi.\n\n«U yerda aslida nima yuz berganini aytib bera olamanmi-yo'qmi, bilmayman. Faqat shuni ayta olamanki, barchasi muxlislar o'ylagandek bo'lmagan. Lekin mening orzuim ham amalga oshdi. Yakunda men juda baxtliman va o'z vaqti kelganda barchasini gapirib beraman», — dedi himoyachi.\n\nKonate «Liverpul» muxlislari bilan ajoyib munosabatda ekanini, hamon sobiq jamoasi o'yinlarini kuzatib borishini hamda ijtimoiy tarmoqlardagi gap-so'zlarga e'tibor bermasligini qo'shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/882/8/share/3e1a3c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117528828-konate-ob-uxode-iz-liverpulya-vse-bylo-ne-tak-kak-dumayut-bolelshhiki-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798548965.3568604,
   "recent_originals": [
     "Фабрегас заинтересован в подписании нападающего «Челси»",
@@ -1265,6 +1256,10 @@
       {
         "short": "Evra Pogbaning so'zlariga keskin javob berdi",
         "link": "https://t.me/premliga_uz/1439"
+      },
+      {
+        "short": "Konate «Liverpul»dan ketishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1440"
       }
     ]
   },
