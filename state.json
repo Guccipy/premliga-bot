@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 Amad «PSJ»ga o'tishga qiziqmoqda, «MYu» bilan aloqalar bo'lib o'tdi. Ammo parijliklar uchun asosiy maqsad — Yildiz (Sasha Tavolyeri)",
-      "short": "Amad «PSJ»ga o'tishga qiziqmoqda",
-      "body": "«Manchester Yunayted»ning 24 yoshli vingeri Amad Diallo «PSJ» safiga o'tish variantiga qiziqish bildirmoqda, deya xabar beradi jurnalist Sasha Tavolyeri. Parijliklar hujumni kuchaytirish uchun 3-4 kishilik ro'yxat tuzgan va Amad ham shular qatorida.\n\nKlublar o'rtasida dastlabki aloqalar o'rnatilgan bo'lib, «PSJ» futbolchining holatini surishtirgan. Yaqin kunlarda yangi muzokaralar o'tkazilishi mumkin.\n\nShunga qaramay, Fransiya chempioni uchun asosiy transfer nishoni — «Yuventus» a'zosi Kenan Yildiz. Biroq Turin klubining yuqori moliyaviy talablari hozircha «PSJ»ni biroz cho'chitmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/796/6/share/82172d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117527966-amad-zainteresovan-v-perexode-v-pszh-kontrakty-s-myu-uzhe-byli-no-glav.html"
-    },
-    {
       "title": "🗣 «Sherki dahshatli darajada zo'r, uni tomosha qilish menga juda yoqadi. Xaland esa deyarli sakramasdan bosh bilan gol uradi — aqlbovar qilmas holat». Pino «Man Siti» o'yinchilari haqida",
       "short": "Pino Sherki va Xaland haqida fikr bildirdi",
       "body": "«Kristal Pelas» vingeri Yeremi Pino «Manchester Siti» futbolchilari Rayan Sherki hamda Erling Xalandning o'yiniga qoyil qolganini ma'lum qildi.\n\n«Sherki dahshatli darajada ajoyib. U fantastik futbolchi, uning harakatlarini tomosha qilish menga juda manzur keladi.\n\nXaland esa hatto sakramasdan ham boshi bilan gol urib ketadi. Bu shunchaki aqlbovar qilmas darajada», — deya ta'kidladi ispaniyalik vinger.",
@@ -1253,6 +1245,10 @@
       {
         "short": "Nevill Emerini APLning eng yaxshisi deb atadi",
         "link": "https://t.me/premliga_uz/1431"
+      },
+      {
+        "short": "Amad «PSJ»ga o'tishga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1432"
       }
     ]
   },
