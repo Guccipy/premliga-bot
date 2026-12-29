@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
-      "short": "Donnarumma APLda ilk bor zaxirada qoladi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska darvozabon Janluiji Donnarummani zaxira o'rindig'iga o'tkazdi.\n\nAPL 18-turi doirasidagi «Everton»ga qarshi bahsda «shaharliklar»ning asosiy tarkibida Jeronimo Ruli maydonga tushadi. Uchrashuv ertasi kuni Toshkent vaqti bilan 01:15 da start oladi.\n\nDonnarumma 2025-yilda «PSJ»dan ko'chib o'tganidan beri ilk bor Premyer-liga o'yinini zaxirada boshlaydi. Tarkibdagi ushbu o'zgarish italiyalik kiper bir nechta gollarga sabab bo'lgan xatolarga yo'l qo'yganidan so'ng yuz berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/985/1/share/d73560_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529851-donnarumma-vpervye-nachnet-match-apl-v-zapase-s-evertonom-sygraet-ruli.html"
-    },
-    {
       "title": "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
       "short": "Trezege Barsadagi holat Realnikidan yaxshiroq dedi",
       "body": "Fransiya terma jamoasining sobiq hujumchisi David Trezege hozirda «Barselona» «Real»ga qaraganda yaxshiroq holatda ekanini ta'kidladi.\n\n««Real»ni Mourinyo davrida ijobiy baholayman, ammo hozir «Barselona»da ishlar yaxshiroq deb o'ylayman. Hali oldinda ko'p mehnat turibdi», — dedi Trezege.\n\nUning fikricha, «Real»da tarkib o'zgarib, yosh futbolchilar kelgan va ularga moslashish uchun vaqt zarur, biroq «qirollik klubi»da bu vaqt har doim ham berilavermaydi. «Barsa» esa boshqacha vaziyatda.",
@@ -1221,6 +1213,10 @@
       {
         "short": "ESPN talqinida Real Yevropaning eng yaxshi jamoasi",
         "link": "https://t.me/premliga_uz/1453"
+      },
+      {
+        "short": "Donnarumma APLda ilk bor zaxirada qoladi",
+        "link": "https://t.me/premliga_uz/1454"
       }
     ]
   },
