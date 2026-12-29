@@ -899,16 +899,7 @@
     "🗣 Tashuyev Batrakovning «Galatasaroy»ga transferi haqida: «Bunga xursandmiz, ammo bizda Arshavin kabi ancha kuchli ligalarga o‘tgan o‘yinchilar ham bo‘lgan. Turkiya — top-5 chempionat emas»",
     "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi"
   ],
-  "queue": [
-    {
-      "title": "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi",
-      "short": "Kantona Trampni tanqid qilgan postni ulashdi",
-      "body": "«Manchester Yunayted» afsonasi Erik Kantona o‘zining Instagram sahifasida amerikalik senator Berni Sandersning Donald Tramp harakatlarini qoralagan so‘zlarini ulashdi.\n\n«Avvaliga Tramp bizni Eronga qarshi noqonuniy urushga tortdi. Endi esa u bizni Kubaga qarshi navbatdagi noqonuniy urushga tortmoqchi. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak. Kongress Trampning urushlarini moliyalashtirishni to‘xtatishi shart», — deyiladi Sandersning bayonotida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/956/9/share/79d053_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529569-kantona-repostnul-slova-senatora-sandersa-tramp-vtyanul-nas-v-vojnu-s-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798566401.3794434,
   "recent_originals": [
     "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й",
@@ -1293,6 +1284,10 @@
       {
         "short": "Tashuyev Batrakov transferi haqida",
         "link": "https://t.me/premliga_uz/1447"
+      },
+      {
+        "short": "Kantona Trampni tanqid qilgan postni ulashdi",
+        "link": "https://t.me/premliga_uz/1448"
       }
     ]
   },
