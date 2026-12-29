@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117479733,
-      1117479756,
       1117479768,
       1117479804,
       1117479827,
@@ -602,7 +600,9 @@
       1117529365,
       1117529381,
       1117529424,
-      1117529466
+      1117529466,
+      1117529561,
+      1117529569
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 «Liverpul» 2026-yilda o‘yinlarining 48 foizida g‘alaba qozondi — bu 2017-yildan beridagi eng yomon natija",
-    "📉 Isakda barcha musobaqalardagi so‘nggi 7 ta o‘yinda 0+0. Shved APLdagi dastlabki 9 o‘yinda 7 ta gol urgandi",
     "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
     "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»",
     "🧤 Donnarumma ketma-ket 2-o'yinda xatoga yo'l qo'ydi. Darvozabon to'pni Merfiga oshirib yubordi va «Nyukasl» yarimhimoyachisi «Man Siti»ga parashut uslubida gol urdi",
@@ -897,13 +895,22 @@
     "🗣 Pogba irqchilik haqida: «Qora tanli bo‘lmasangiz, buni tushunolmaysiz. Yaqinda Italiyada avtoturargohda menga: «Hey, Afrikaga qayt!» deyishdi. Men shokka tushdim»",
     "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
     "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
-    "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p"
+    "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
+    "🗣 Tashuyev Batrakovning «Galatasaroy»ga transferi haqida: «Bunga xursandmiz, ammo bizda Arshavin kabi ancha kuchli ligalarga o‘tgan o‘yinchilar ham bo‘lgan. Turkiya — top-5 chempionat emas»",
+    "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi"
   ],
-  "queue": [],
-  "gemini_next": 1798561342.6290898,
+  "queue": [
+    {
+      "title": "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi",
+      "short": "Kantona Trampni tanqid qilgan postni ulashdi",
+      "body": "«Manchester Yunayted» afsonasi Erik Kantona o‘zining Instagram sahifasida amerikalik senator Berni Sandersning Donald Tramp harakatlarini qoralagan so‘zlarini ulashdi.\n\n«Avvaliga Tramp bizni Eronga qarshi noqonuniy urushga tortdi. Endi esa u bizni Kubaga qarshi navbatdagi noqonuniy urushga tortmoqchi. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak. Kongress Trampning urushlarini moliyalashtirishni to‘xtatishi shart», — deyiladi Sandersning bayonotida.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/956/9/share/79d053_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529569-kantona-repostnul-slova-senatora-sandersa-tramp-vtyanul-nas-v-vojnu-s-.html"
+    }
+  ],
+  "gemini_next": 1798566401.3794434,
   "recent_originals": [
-    "Фабрицио Романо: Эйден Хэвен покинет «Манчестер Юнайтед» в январе",
-    "Артета о возвращении Сака: «Не будем торопиться – хотим минимизировать любые риски. Букайо – особенный игрок, нам очень его не хватает»",
     "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й",
     "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей",
     "«Ливерпуль» доволен Ираолой: клуб уже обсуждает с тренером будущие трансферы",
@@ -1051,7 +1058,9 @@
     "Погба о расизме: «Если ты не темнокожий, то не можешь понять, каково это. Недавно в Италии на стоянке мне сказали: «Эй, возвращайся в Африку!» Я был в шоке»",
     "Фофана извинился перед фанатами «Челси»: «То интервью было ошибкой, я все осознал. Никогда не хотел проявить неуважение к клубу, играть за «Челси» было моей мечтой»",
     "Почеттино о 17-м месте «МЮ» в АПЛ: «Я не смотрел в таблицу в последние недели. Мы хотим сосредоточиться на прогрессе и помочь игрокам отвлечься от всего остального»",
-    "«Боруссия» рассматривает вариант с арендой Фримпонга. Зарплата защитника «Ливерпуля» – более 10 млн евро в год (Bild)"
+    "«Боруссия» рассматривает вариант с арендой Фримпонга. Зарплата защитника «Ливерпуля» – более 10 млн евро в год (Bild)",
+    "Ташуев о трансфере Батракова в «Галатасарай»: «Мы радуемся этому, но у нас игроки и в более сильные лиги переходили, как Аршавин. Турция – это не топ-5 чемпионат»",
+    "«Трамп втянул нас в войну с Ираном, теперь – с Кубой. Американскому народу нужны здравоохранение и жилье, а не новые незаконные войны». Кантона репостнул слова сенатора Сандерса"
   ],
   "daily": {
     "2026-12-28": [
@@ -1280,6 +1289,10 @@
       {
         "short": "«Borussiya» Frimpongni ijaraga olmoqchi",
         "link": "https://t.me/premliga_uz/1446"
+      },
+      {
+        "short": "Tashuyev Batrakov transferi haqida",
+        "link": "https://t.me/premliga_uz/1447"
       }
     ]
   },
