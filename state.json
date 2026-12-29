@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
-      "short": "Pogba «MYu» afsonalari tanqidiga javob berdi",
-      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Pol Pogba klub afsonalarining hozirgi o'yinchilarga nisbatan bildirayotgan fikrlariga munosabat bildirdi.\n\nDubaydagi Butunjahon sport sammitida chiqish qilgan Pogba afsonalarni hurmat qilishini, ammo ularning o'yinchilarni ayovsiz tanqid qilishi jamoaga faqat zarar yetkazishini aytdi.\n\n«Futbolchilarni bunday yer bilan bitta qilish hech qanday yaxshilikka olib kelmaydi. Maydonda nimadir o'xshamayotgan bo'lsa, o'xshamayapti. O'yinchilarga bunchalik qattiqqo'l bo'lmaslik, balki yechim topishga yordam berish kerak», — dedi Pogba.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/867/2/share/413177_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117528672-pogba-o-slovax-legend-myu-vot-tak-unichtozhat-futbolistov-ni-k-chemu-n.html"
-    },
-    {
       "title": "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
       "short": "Shmeyxel VAR tizimidan voz kechishni taklif qildi",
       "body": "«Manchester Yunayted»ning sobiq darvozaboni Peter Shmeyxel VAR tizimi futbolga to'sqinlik qilmoqda deb hisoblaydi.\n\n«Men VAR tizimidan butunlay voz kechgan bo'lardim. Mening nazarimda, u futbolga zarar keltirmoqda», — dedi Shmeyxel Dubayda o'tkazilgan Butunjahon sport sammitida.\n\nMankunianliklarning sobiq himoyachisi Patris Evra esa VARni parchalab tashlashga tayyorligini, biroq muammo tizimning o'zida emas, balki uning ortida turgan va yetarlicha tayyorgarlikka ega bo'lmagan insonlarda ekanini bildirdi.",
@@ -1277,6 +1269,10 @@
       {
         "short": "Anri shakardan voz kechgani haqida gapirdi",
         "link": "https://t.me/premliga_uz/1436"
+      },
+      {
+        "short": "Pogba «MYu» afsonalari tanqidiga javob berdi",
+        "link": "https://t.me/premliga_uz/1437"
       }
     ]
   },
