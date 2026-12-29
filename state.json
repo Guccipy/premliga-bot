@@ -899,16 +899,7 @@
     "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
     "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
-      "short": "«Borussiya» Frimpongni ijaraga olmoqchi",
-      "body": "«Liverpul» himoyachisi Jeremi Frimpong «Borussiya» (Dortmund) qiziqishlari doirasiga tushdi. Nemis klubi futbolchini qishki transfer oynasida ijaraga olish imkoniyatini o‘rganmoqda.\n\nHimoyachining yillik maoshi 10 million yevrodan oshadi, ya'ni mavsumning ikkinchi yarmi uchun 5 million yevro to‘lanishi kerak. Manbaga ko‘ra, dortmundliklar bu xarajatni o‘z zimmalariga olishga tayyor, ammo mersisaydliklar ijara uchun qancha so‘rashi hozircha noma'lum.\n\nFrimpong joriy APL mavsumida 11 ta o‘yinda maydonga tushib, 2 ta sariq kartochka olgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/946/6/share/36a321_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529466-borussiya-xochet-arendovat-frimponga-u-liverpulya-bild.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798561342.6290898,
   "recent_originals": [
     "Фабрицио Романо: Эйден Хэвен покинет «Манчестер Юнайтед» в январе",
@@ -1285,6 +1276,10 @@
       {
         "short": "Pochettino turnir jadvaliga qaramayotganini aytdi",
         "link": "https://t.me/premliga_uz/1445"
+      },
+      {
+        "short": "«Borussiya» Frimpongni ijaraga olmoqchi",
+        "link": "https://t.me/premliga_uz/1446"
       }
     ]
   },
