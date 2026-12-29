@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
-      "short": "Pochettino turnir jadvaliga qaramayotganini aytdi",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL turnir jadvaliga qaramayotganini tan oldi. 17 turdan so‘ng mankunianliklar 14 ochko bilan 17-o‘rinni egallab turibdi.\n\nMurabbiyning ta'kidlashicha, u va murabbiylar shtabi so‘nggi haftalarda atayin jadvalga qarashdan qochgan. Ular butun diqqat-e'tiborini jamoaning o‘sishiga va futbolchilarga yordam berishga qaratishni afzal ko‘rishgan.\n\nPochettino futbolchilar ortiqcha bosimdan chalg‘ib, diqqatni faqat mashg‘ulotlar hamda har kuni o‘z o‘yinlarini yaxshilashga qaratishlari muhimligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/942/4/share/686fdd_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529424-pochettino-o-17-m-meste-myu-v-apl-poslednie-nedeli-ya-ne-smotrel-na-ta.html"
-    },
-    {
       "title": "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
       "short": "«Borussiya» Frimpongni ijaraga olmoqchi",
       "body": "«Liverpul» himoyachisi Jeremi Frimpong «Borussiya» (Dortmund) qiziqishlari doirasiga tushdi. Nemis klubi futbolchini qishki transfer oynasida ijaraga olish imkoniyatini o‘rganmoqda.\n\nHimoyachining yillik maoshi 10 million yevrodan oshadi, ya'ni mavsumning ikkinchi yarmi uchun 5 million yevro to‘lanishi kerak. Manbaga ko‘ra, dortmundliklar bu xarajatni o‘z zimmalariga olishga tayyor, ammo mersisaydliklar ijara uchun qancha so‘rashi hozircha noma'lum.\n\nFrimpong joriy APL mavsumida 11 ta o‘yinda maydonga tushib, 2 ta sariq kartochka olgan.",
@@ -1289,6 +1281,10 @@
       {
         "short": "Fofana «Chelsi» muxlislaridan uzr so‘radi",
         "link": "https://t.me/premliga_uz/1444"
+      },
+      {
+        "short": "Pochettino turnir jadvaliga qaramayotganini aytdi",
+        "link": "https://t.me/premliga_uz/1445"
       }
     ]
   },
