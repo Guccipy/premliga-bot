@@ -900,7 +900,7 @@
     "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»"
   ],
   "queue": [],
-  "gemini_next": 1798583551.171731,
+  "gemini_next": 1798587334.6924257,
   "recent_originals": [
     "Ван Дейк допустил уход из «Ливерпуля»: его предложили подписать «Челси»",
     "Кейн – лучший футболист 2026 года по версии The Guardian. Ямаль – 2-й, Мбаппе – 3-й, Холанд – 4-й, Хвича – 8-й, Месси – 9-й",
@@ -1207,5 +1207,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-29"
+  "digest_sent": "2026-12-29",
+  "last_error": "2026-12-29 22:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
