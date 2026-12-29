@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
-      "short": "Trezege Barsadagi holat Realnikidan yaxshiroq dedi",
-      "body": "Fransiya terma jamoasining sobiq hujumchisi David Trezege hozirda «Barselona» «Real»ga qaraganda yaxshiroq holatda ekanini ta'kidladi.\n\n««Real»ni Mourinyo davrida ijobiy baholayman, ammo hozir «Barselona»da ishlar yaxshiroq deb o'ylayman. Hali oldinda ko'p mehnat turibdi», — dedi Trezege.\n\nUning fikricha, «Real»da tarkib o'zgarib, yosh futbolchilar kelgan va ularga moslashish uchun vaqt zarur, biroq «qirollik klubi»da bu vaqt har doim ham berilavermaydi. «Barsa» esa boshqacha vaziyatda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/988/7/share/da408b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529887-david-trezege-v-barse-dela-luchshe-chem-v-reale-v-madride-proizoshli-p.html"
-    },
-    {
       "title": "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
       "short": "Kerrik Fulxem bosh murabbiyiga aylanishi mumkin",
       "body": "Maykl Kerrik «Manchester Yunayted»dan bo'shatilganidan bir necha oy o'tib yangi ish topishi mumkin.\n\nDaily Mail nashrining xabar berishicha, 45 yoshli mutaxassis Alvaro Arbeloa o'rniga «Fulxem»ning potensial vorislari qisqa ro'yxatiga kiritilgan. Vitor Pereyra asosiy da'vogar sanalmoqda, boshqa nomzodlar orasida Eddi Hau va Kiran Makkenna ham bor.\n\n«Fulxem»ning «Brayton»dan uchragan 0:4 hisobidagi mag'lubiyatidan so'ng ispaniyalik murabbiyga bosim kuchaygan. London klubi 17 turdan keyin APLda 18-o'rinni egallab turibdi.",
@@ -1217,6 +1209,10 @@
       {
         "short": "Donnarumma APLda ilk bor zaxirada qoladi",
         "link": "https://t.me/premliga_uz/1454"
+      },
+      {
+        "short": "Trezege Barsadagi holat Realnikidan yaxshiroq dedi",
+        "link": "https://t.me/premliga_uz/1455"
       }
     ]
   },
