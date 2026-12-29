@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117480459,
-      1117480776,
-      1117480800,
       1117480843,
       1117480918,
       1117480931,
@@ -602,7 +599,10 @@
       1117529851,
       1117529887,
       1117529950,
-      1117530000
+      1117530000,
+      1117530062,
+      1117530120,
+      1117530130
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Pochettino «MYu»ning jon saqlash kurashi haqida: ««Espanyol» bilan so‘nggi 10 o‘yindan 8 tasida yutib, 10-o‘rinni olgandik. Xotirjamlikni saqlash va ko‘p ishlash kerak. Hozir gap tirik qolish haqida bormoqda»",
-    "👀 «Inter» 2027-yil yozida Donnarumma transferi imkoniyatini o‘rganmoqda. Bitim «Man Siti»ga qarshi ehtimoliy sanksiyalarga bog‘liq",
-    "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»",
     "🗣 Alisson Isakning APLdagi golsiz 7 ta o‘yini haqida: «Barcha top-futbolchilar shunday davrlarni boshdan kechiradi. «Liverpul» unga ko‘proq golli vaziyatlar yaratib berishi kerak»",
     "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)",
     "🛡 «MYu» qishda mudofaaning chap qanotini kuchaytirmoqchi. Klub «Renn»ning 40 mln yevroga baholanayotgan 21 yoshli himoyachisi Nagidaga qiziqmoqda",
@@ -897,14 +894,31 @@
     "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
     "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
     "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
-    "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»"
+    "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
+    "🗣 Runi «MYu»ga Reshfordni Osimhenga almashishni taklif qildi: «Markus bu yerda qolishni xohlaydi deb o‘ylamayman. Katta summa sarflashning hojati yo‘q, bu mavsumda gap faqat tirik qolish haqida bormoqda»",
+    "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
+    "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0"
   ],
-  "queue": [],
-  "gemini_next": 1798587334.6924257,
+  "queue": [
+    {
+      "title": "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
+      "short": "«Spartak»ga Sancho taklif qilindi",
+      "body": "Vositachilar «Spartak»ga Jeydon Sanchoni sotib olishni taklif qilishdi.\n\nMetaratings xabariga ko'ra, «Manchester Yunayted» va Angliya terma jamoasining sobiq vingeri Rossiyadan tushadigan takliflarni ko'rib chiqishga tayyor, biroq hozircha boshqa variantlarga ustunlik bermoqda.\n\nMoskva klubiga shuningdek «Atletiko San-Luis»da ijarada o'ynayotgan «Toluka» vingeri Anderson Duarte ham taklif etilgan, ammo sport direktori Fransis Kaxigao boshqa ustuvor variantlar ustida ishlamoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/012/0/share/887dcd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117530120-spartaku-vnov-predlozhili-sancho-metaratings.html"
+    },
+    {
+      "title": "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
+      "short": "«Man Siti» APLda 8 o'yinda mag'lub bo'lmadi",
+      "body": "«Manchester Siti» noyabr oyining boshidan beri Premyer-ligada mag'lubiyatga uchramay kelyapti.\n\nEnso Mareska jamoasi 18-tur doirasidagi mehmonda kechgan bahsda «Everton» bilan durang o'ynadi (0:0).\n\n«Shaharliklar» APLda so'nggi bor 7-noyabr kuni «Nottingem Forest»ga imkoniyatni boy bergan edi (1:3). Shundan beri jamoa ketma-ket 8 ta o'yinda mag'lub bo'lmadi — ushbu seriyada 3 ta g'alaba va 5 ta durang qayd etildi. 3-yanvar kuni «Man Siti» o'z maydonida «Tottenxem»ni qabul qiladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/013/0/share/333849_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117530130-man-siti-ne-proigryvaet-v-apl-8-matchej-podryad-3-pobedy-i-5-nichix-se.html"
+    }
+  ],
+  "gemini_next": 1798592257.8915272,
   "recent_originals": [
-    "Ван Дейк допустил уход из «Ливерпуля»: его предложили подписать «Челси»",
-    "Кейн – лучший футболист 2026 года по версии The Guardian. Ямаль – 2-й, Мбаппе – 3-й, Холанд – 4-й, Хвича – 8-й, Месси – 9-й",
-    "«Арсенал» может вновь попытаться подписать Винисиуса в январе. «Реал» открыт к предложениям (Sky Sports)",
     "«Челси» продлил контракт с вратарем Пендерсом до 2033 года",
     "Андрей Канчельскис: «Сафонов может стать легендой «ПСЖ». Год или два назад можно было представить Матвея в «МЮ», но сейчас они его недостойны»",
     "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)",
@@ -1051,7 +1065,10 @@
     "Доннарумма впервые начнет матч АПЛ в запасе. С «Эвертоном» сыграет Рульи",
     "Давид Трезеге: «В «Барсе» дела лучше, чем в «Реале». В «Мадриде» произошли перемены, нужно время на адаптацию, которое в этом клубе не всегда дают»",
     "Кэррик может возглавить «Фулхэм» в случае увольнения Арбелоа (Daily Mail)",
-    "Арнаутович о Райсе: «Нужно перейти в «Реал» или «Барселону». «Арсенал» – топ, но представьте Деклана в связе с Беллингемом»"
+    "Арнаутович о Райсе: «Нужно перейти в «Реал» или «Барселону». «Арсенал» – топ, но представьте Деклана в связе с Беллингемом»",
+    "Руни предложил «МЮ» обменять Рэшфорда на Осимхена: «Не верю, что Маркус хочет оставаться тут. И тратить большие суммы не надо, речь идет исключительно о выживании в этом сезоне»",
+    "«Спартаку» предложили Санчо (Metaratings)",
+    "«Ман Сити» не проигрывает в АПЛ 8 матчей подряд – 3 победы и 5 ничьих. Сегодня – 0:0 с «Эвертоном»"
   ],
   "daily": {
     "2026-12-29": [
@@ -1204,9 +1221,12 @@
       {
         "short": "Arnautovich Raysga Real yoki Barsaga o'tishni…",
         "link": "https://t.me/premliga_uz/1457"
+      },
+      {
+        "short": "Runi Reshfordni Osimhenga almashishni taklif qildi",
+        "link": "https://t.me/premliga_uz/1458"
       }
     ]
   },
-  "digest_sent": "2026-12-29",
-  "last_error": "2026-12-29 22:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-29"
 }
