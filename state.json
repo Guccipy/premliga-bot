@@ -900,7 +900,7 @@
     "🗣 Fabino Liverpuldagi dialekt haqida: «Jons va Trentning suhbatini eshitib: «Bular qaysi tilda gaplashyapti?» deb so'raganman. Nemis tili deb o'ylashim mumkin edi. Ularning talaffuzi juda chiroyli»"
   ],
   "queue": [],
-  "gemini_next": 1798542262.2923453,
+  "gemini_next": 1798543041.173718,
   "recent_originals": [
     "Ришарлисон предложен «Манчестер Юнайтед»: «Тоттенхэм» готов отпустить нападающего зимой — Романо",
     "Карлуш Кейруш: «Сказал Роналду в 2004-м, что он может стать лучшим в мире, футбольным Майклом Джорданом, если хочет – начинаем завтра. В 7 утра он постучал в дверь: «Я готов»",
@@ -1244,5 +1244,5 @@
     ]
   },
   "digest_sent": "2026-12-28",
-  "last_error": "2026-12-29 10:54 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-29 11:07 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
