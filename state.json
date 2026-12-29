@@ -303,13 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117479804,
-      1117479827,
-      1117479837,
-      1117479832,
-      1117479892,
-      1117479924,
-      1117479948,
       1117480459,
       1117480776,
       1117480800,
@@ -602,7 +595,14 @@
       1117529466,
       1117529561,
       1117529569,
-      1117529601
+      1117529601,
+      1117529650,
+      1117529666,
+      1117529693,
+      1117529851,
+      1117529887,
+      1117529950,
+      1117530000
     ],
     "championat": [
       6718334,
@@ -818,13 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
-    "🗣 Iraola 1:1 haqida: «Hakam «Xall»ning golidan oldin ko‘plab xatolarga yo‘l qo‘ydi, Gomesga nisbatan aniq qo‘pollik bor edi. Hakam sarosimaga tushib, uni bir daqiqaga maydondan chiqarib turdi. Ularning goliga qadar «Liverpul» juda yaxshi o‘ynayotgandi»",
-    "🧤 Donnarumma ketma-ket 2-o'yinda xatoga yo'l qo'ydi. Darvozabon to'pni Merfiga oshirib yubordi va «Nyukasl» yarimhimoyachisi «Man Siti»ga parashut uslubida gol urdi",
-    "⚡️ «Man Siti» ketma-ket 3-g'alabasini qo'lga kiritdi. «Shaharliklar» APLda 7 ta o'yindan beri mag'lub bo'lmayapti va «Liverpul»dan 4 ochkoga o'zib ketdi",
-    "🗣 Maresca Donnarummaning xatolari haqida: «Unga dam berish haqida o'ylab ko'rish kerak — bunday behuda gollarni o'tkazib yuborishda davom eta olmaymiz»",
-    "🗣 Pochettino Rojdestvoni qanday nishonlagani haqida: «Juda zerikarli. Men ichmadim, bayramona tushlik tashkil etmadim. Ishdan to'liq uzilishning iloji yo'q — xayolim har doim ishda»",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Manchester Yunayted» APL 17-turida «Nottingem Forest»ni qabul qiladi. O‘yin Toshkent vaqti bilan 21:30 da boshlanadi",
     "🗣 Pochettino «MYu»ning jon saqlash kurashi haqida: ««Espanyol» bilan so‘nggi 10 o‘yindan 8 tasida yutib, 10-o‘rinni olgandik. Xotirjamlikni saqlash va ko‘p ishlash kerak. Hozir gap tirik qolish haqida bormoqda»",
     "👀 «Inter» 2027-yil yozida Donnarumma transferi imkoniyatini o‘rganmoqda. Bitim «Man Siti»ga qarshi ehtimoliy sanksiyalarga bog‘liq",
     "🗣 Lempard Alonsoni qo‘llab-quvvatladi: «Xabi — juda aqlli futbol mutaxassisi, «Bayer»da ajoyib ish olib borgan. «Chelsi»dek buyuk klub doimo cho‘qqiga qaytish yo‘lini topadi»",
@@ -897,18 +890,67 @@
     "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
     "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
     "🗣 Tashuyev Batrakovning «Galatasaroy»ga transferi haqida: «Bunga xursandmiz, ammo bizda Arshavin kabi ancha kuchli ligalarga o‘tgan o‘yinchilar ham bo‘lgan. Turkiya — top-5 chempionat emas»",
-    "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi"
+    "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi",
+    "🗣 De Dzerbi Marmushga nimalar yetishmayotgani haqida: «Zarbalar, kurash, yugurish, vaziyatlar, dribling, o'yin sifati. Bu APL, biz ko'proq narsa talab qilishimiz kerak»",
+    "📊 «MYu» so'nggi uch turda yugurish ko'rsatkichi bo'yicha APL top-3 ligiga kirdi. Kerrik davrida jamoa 19-o'rinda edi",
+    "🏆 «Real» — ESPN talqiniga ko'ra yil oxirida Yevropa top-ligalarining eng yaxshi jamoasi. «PSJ» — 3-o'rinda, «Inter» — 5, «Bavariya» — 7, «Arsenal» — 20-o'rinda",
+    "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
+    "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
+    "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
+    "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»"
   ],
-  "queue": [],
-  "gemini_next": 1798578947.6446536,
+  "queue": [
+    {
+      "title": "📊 «MYu» so'nggi uch turda yugurish ko'rsatkichi bo'yicha APL top-3 ligiga kirdi. Kerrik davrida jamoa 19-o'rinda edi",
+      "short": "MYu so'nggi turlarda yugurish bo'yicha top-3 ga kirdi",
+      "body": "«Manchester Yunayted» futbolchilari bosh murabbiy o'zgarganidan keyin ancha ko'p yugura boshladi.\n\nMaykl Kerrik boshqargan dastlabki o'nta turda jamoa umumiy bosib o'tilgan masofa bo'yicha Premyer-ligada atigi 19-o'rinda edi. Maurisio Pochettino tayinlangach, vaziyat o'zgardi.\n\nArgentinalik murabbiy qo'l ostidagi yetti tur natijasiga ko'ra «MYu» umumiy ro'yxatda 16-o'rinda bormoqda, biroq so'nggi uchta o'yinda mankunianliklar top-3 ga kirdi. Ushbu bahslarda jamoa «Kristal Pelas» (1:2) va «Arsenal»ga (2:3) yutqazib, «Nottingem Forest»ni (2:0) mag'lub etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/966/6/share/bc5261_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529666-myu-vxodit-v-top-3-apl-po-probegu-v-trex-poslednix-turax-pri-kerrike-k.html"
+    },
+    {
+      "title": "🏆 «Real» — ESPN talqiniga ko'ra yil oxirida Yevropa top-ligalarining eng yaxshi jamoasi. «PSJ» — 3-o'rinda, «Inter» — 5, «Bavariya» — 7, «Arsenal» — 20-o'rinda",
+      "short": "ESPN talqinida Real Yevropaning eng yaxshi jamoasi",
+      "body": "ESPN 2026-yil oxirgi holatiga ko'ra Yevropa top-ligalarida eng yaxshi sport formasida bo'lgan jamoalar reytingini e'lon qildi. Ro'yxat faktik va kutilgan gollar farqini birlashtirgan ko'rsatkich asosida tuzilgan.\n\nTop-10 quyidagicha ko'rinish oldi: «Real», «Barselona», «PSJ», «Bayer», «Inter», «Brayton», «Bavariya», «Yuventus», «Roma» va «Sevilya».\n\nA Seriyada peshqadamlik qilayotgan «Latsio» 16-o'rinni egalladi, «Manchester Siti» — 18-pog'onada, «Arsenal» esa 20-o'rinda qayd etildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/969/3/share/82bd50_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529693-real-luchshaya-komanda-evropy-na-konecz-2026-goda-po-versii-espn-pszh-.html"
+    },
+    {
+      "title": "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
+      "short": "Donnarumma APLda ilk bor zaxirada qoladi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska darvozabon Janluiji Donnarummani zaxira o'rindig'iga o'tkazdi.\n\nAPL 18-turi doirasidagi «Everton»ga qarshi bahsda «shaharliklar»ning asosiy tarkibida Jeronimo Ruli maydonga tushadi. Uchrashuv ertasi kuni Toshkent vaqti bilan 01:15 da start oladi.\n\nDonnarumma 2025-yilda «PSJ»dan ko'chib o'tganidan beri ilk bor Premyer-liga o'yinini zaxirada boshlaydi. Tarkibdagi ushbu o'zgarish italiyalik kiper bir nechta gollarga sabab bo'lgan xatolarga yo'l qo'yganidan so'ng yuz berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/985/1/share/d73560_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529851-donnarumma-vpervye-nachnet-match-apl-v-zapase-s-evertonom-sygraet-ruli.html"
+    },
+    {
+      "title": "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
+      "short": "Trezege Barsadagi holat Realnikidan yaxshiroq dedi",
+      "body": "Fransiya terma jamoasining sobiq hujumchisi David Trezege hozirda «Barselona» «Real»ga qaraganda yaxshiroq holatda ekanini ta'kidladi.\n\n««Real»ni Mourinyo davrida ijobiy baholayman, ammo hozir «Barselona»da ishlar yaxshiroq deb o'ylayman. Hali oldinda ko'p mehnat turibdi», — dedi Trezege.\n\nUning fikricha, «Real»da tarkib o'zgarib, yosh futbolchilar kelgan va ularga moslashish uchun vaqt zarur, biroq «qirollik klubi»da bu vaqt har doim ham berilavermaydi. «Barsa» esa boshqacha vaziyatda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/988/7/share/da408b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529887-david-trezege-v-barse-dela-luchshe-chem-v-reale-v-madride-proizoshli-p.html"
+    },
+    {
+      "title": "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
+      "short": "Kerrik Fulxem bosh murabbiyiga aylanishi mumkin",
+      "body": "Maykl Kerrik «Manchester Yunayted»dan bo'shatilganidan bir necha oy o'tib yangi ish topishi mumkin.\n\nDaily Mail nashrining xabar berishicha, 45 yoshli mutaxassis Alvaro Arbeloa o'rniga «Fulxem»ning potensial vorislari qisqa ro'yxatiga kiritilgan. Vitor Pereyra asosiy da'vogar sanalmoqda, boshqa nomzodlar orasida Eddi Hau va Kiran Makkenna ham bor.\n\n«Fulxem»ning «Brayton»dan uchragan 0:4 hisobidagi mag'lubiyatidan so'ng ispaniyalik murabbiyga bosim kuchaygan. London klubi 17 turdan keyin APLda 18-o'rinni egallab turibdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/995/0/share/4e067b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529950-kerrik-mozhet-vozglavit-fulxem-v-sluchae-uvolneniya-arbeloa-daily-mail.html"
+    },
+    {
+      "title": "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
+      "short": "Arnautovich Raysga Real yoki Barsaga o'tishni maslahat berdi",
+      "body": "Marko Arnautovich Deklan Raysga Ispaniya top-klublaridan biriga o'tishni maslahat berdi.\n\n«APLni yutgan va ehtimol yana g'olib chiqadigan «Arsenal»ga hurmatsizlik qilmagan holda, Raysni «Real» yoki «Barselona» safida ko'ryapman. U u yerga ketishi kerak. U hamma narsani uddalay oladi: hujum, himoya, to'p bilan tezlik — barini bajara oladi», — dedi «Vest Xem»ning sobiq forvardi Jon Obi Mikelning podkastida.\n\nArnautovich shuningdek: «Hozir u eng cho'qqida, top-jamoada o'ynamoqda, ammo «Real»... Uni Jud Bellingem bilan bir juftlikda tasavvur qiling... Qaniydi, menga «Real»ni boshqarishga ruxsat berishsa!» deya qo'shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/000/0/share/da6182_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117530000-arnautovich-o-rajse-nuzhno-perejti-v-real-ili-barselonu-arsenal-top-no.html"
+    }
+  ],
+  "gemini_next": 1798583551.171731,
   "recent_originals": [
-    "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей",
-    "«Ливерпуль» доволен Ираолой: клуб уже обсуждает с тренером будущие трансферы",
-    "«Спортинг» не продал лучшего бомбардира команды Луиса Суареса в «Эвертон» за 45 млн евро. У него 9 голов в 15 матчах лиги Португалии",
-    "Клопп о форме: «После ухода из «Ливерпуля» начал тренироваться и сбросил 20 кг – невероятно! Назвал это «последним рывком» – хотелось увидеть, как изменится тело, если приложить усилия»",
-    "Алонсо о 10-м месте «Челси»: «Все получают то, чего заслуживают. В таблице высокая плотность, все может измениться. Мы пропускаем в эпизодах, которые не выглядят сложными»",
-    "Пол Мерсон: «Матчи с «Ноттингемом» и «Сандерлендом» – одни из самых важных для «МЮ» за 20 лет. Возникнут серьезные опасения вылета из АПЛ, если команда не наберет 4 очка»",
-    "Булыкин о России в АФК: «Там тоже будут проблемы, найдутс те, кто с нами играть не захочет. Там другой уровень, другие деньги – нужно остаться в УЕФА и подождать»",
     "Ван Дейк допустил уход из «Ливерпуля»: его предложили подписать «Челси»",
     "Кейн – лучший футболист 2026 года по версии The Guardian. Ямаль – 2-й, Мбаппе – 3-й, Холанд – 4-й, Хвича – 8-й, Месси – 9-й",
     "«Арсенал» может вновь попытаться подписать Винисиуса в январе. «Реал» открыт к предложениям (Sky Sports)",
@@ -1051,123 +1093,16 @@
     "«Боруссия» рассматривает вариант с арендой Фримпонга. Зарплата защитника «Ливерпуля» – более 10 млн евро в год (Bild)",
     "Ташуев о трансфере Батракова в «Галатасарай»: «Мы радуемся этому, но у нас игроки и в более сильные лиги переходили, как Аршавин. Турция – это не топ-5 чемпионат»",
     "«Трамп втянул нас в войну с Ираном, теперь – с Кубой. Американскому народу нужны здравоохранение и жилье, а не новые незаконные войны». Кантона репостнул слова сенатора Сандерса",
-    "Ибраима Конате: «Реал» – мечта для многих людей в мире, и я для себя воплотил ее в жизнь. Стандарты тут крайне высоки, и моя цель – стать лучшим в мире на своей позиции»"
+    "Ибраима Конате: «Реал» – мечта для многих людей в мире, и я для себя воплотил ее в жизнь. Стандарты тут крайне высоки, и моя цель – стать лучшим в мире на своей позиции»",
+    "Де Дзерби о том, чего не хватает Мармушу: «Ударов, борьбы, бега, моментов, дриблинга, качества игры. Это АПЛ, мы должны требовать большего»",
+    "«МЮ» входит в топ-3 АПЛ по пробегу в трех последних турах. При Кэррике команда была на 19-м месте",
+    "«Реал» – лучшая команда в топ-лигах Европы на конец года по версии ESPN. «ПСЖ» – 3-й, «Интер» – 5-й, «Бавария» – 7-я, «Арсенал» – 20-й",
+    "Доннарумма впервые начнет матч АПЛ в запасе. С «Эвертоном» сыграет Рульи",
+    "Давид Трезеге: «В «Барсе» дела лучше, чем в «Реале». В «Мадриде» произошли перемены, нужно время на адаптацию, которое в этом клубе не всегда дают»",
+    "Кэррик может возглавить «Фулхэм» в случае увольнения Арбелоа (Daily Mail)",
+    "Арнаутович о Райсе: «Нужно перейти в «Реал» или «Барселону». «Арсенал» – топ, но представьте Деклана в связе с Беллингемом»"
   ],
   "daily": {
-    "2026-12-28": [
-      {
-        "short": "MYu mavsumda ilk bor quruq o‘yin o‘tkazdi",
-        "link": "https://t.me/premliga_uz/1384"
-      },
-      {
-        "short": "Brunuda APLda 2026-yilda 19 ta assist bor",
-        "link": "https://t.me/premliga_uz/1385"
-      },
-      {
-        "short": "Bruno Reshfordga assistlar bo‘yicha «MYu» rekordchisi",
-        "link": "https://t.me/premliga_uz/1386"
-      },
-      {
-        "short": "Maguayr «Nottingem» ustidan g‘alaba haqida",
-        "link": "https://t.me/premliga_uz/1387"
-      },
-      {
-        "short": "Pochettino «Nottingem» bilan 2:0 haqida",
-        "link": "https://t.me/premliga_uz/1388"
-      },
-      {
-        "short": "Roy Kin Reshfordning o‘yini haqida",
-        "link": "https://t.me/premliga_uz/1389"
-      },
-      {
-        "short": "Glasner «MYu»dan uchralgan mag‘lubiyat haqida",
-        "link": "https://t.me/premliga_uz/1390"
-      },
-      {
-        "short": "Arsenal 2022-yildan beri 9 o'yinda gol o'tkazdi",
-        "link": "https://t.me/premliga_uz/1391"
-      },
-      {
-        "short": "MYu 2 oyda ilk bor xavfli hududdan chiqdi",
-        "link": "https://t.me/premliga_uz/1392"
-      },
-      {
-        "short": "Arsenal so'nggi 9 o'yinda 2 marta yutdi",
-        "link": "https://t.me/premliga_uz/1393"
-      },
-      {
-        "short": "Arsenal 17-turdan so'ng APLda peshqadam",
-        "link": "https://t.me/premliga_uz/1394"
-      },
-      {
-        "short": "Morgan Arsenal hujumini kuchaytirishni so'radi",
-        "link": "https://t.me/premliga_uz/1395"
-      },
-      {
-        "short": "Dyokeresh APLda 13 o'yindan beri gol urmayapti",
-        "link": "https://t.me/premliga_uz/1396"
-      },
-      {
-        "short": "Frank Xavertsning goli bekor bo'lmaganidan hayron",
-        "link": "https://t.me/premliga_uz/1397"
-      },
-      {
-        "short": "Arteta Kristal Pelas bilan durang haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1398"
-      },
-      {
-        "short": "Roy Kin «Arsenal»ning ortiqcha ishonchi haqida",
-        "link": "https://t.me/premliga_uz/1399"
-      },
-      {
-        "short": "APL Xavertsning bahsli goli haqida",
-        "link": "https://t.me/premliga_uz/1400"
-      },
-      {
-        "short": "Zenga Mareskaning so'zlarini tanqid qildi",
-        "link": "https://t.me/premliga_uz/1402"
-      },
-      {
-        "short": "«Bornmut» Arauxoni ijaraga berdi",
-        "link": "https://t.me/premliga_uz/1404"
-      },
-      {
-        "short": "«PSJ», «Milan» va «Atletiko» Amadga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1405"
-      },
-      {
-        "short": "Nevill Reshford va «Bavariya» haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1407"
-      },
-      {
-        "short": "Korberan «Ipsvich»ni boshqarishi mumkin",
-        "link": "https://t.me/premliga_uz/1408"
-      },
-      {
-        "short": "Nevill Mauntning simulyatsiyasini tanqid qildi",
-        "link": "https://t.me/premliga_uz/1409"
-      },
-      {
-        "short": "Arteta YeCHL finalida yutqazgani haqida",
-        "link": "https://t.me/premliga_uz/1410"
-      },
-      {
-        "short": "Yamal — 2027-yilgi «Oltin to‘p» favoriti",
-        "link": "https://t.me/premliga_uz/1411"
-      },
-      {
-        "short": "Semenyo Rodri va jamoadoshlari haqida",
-        "link": "https://t.me/premliga_uz/1412"
-      },
-      {
-        "short": "Enrike — Globe Soccer eng yaxshi murabbiyi",
-        "link": "https://t.me/premliga_uz/1413"
-      },
-      {
-        "short": "«PSJ» Globe Soccer’da yil klubi bo‘ldi",
-        "link": "https://t.me/premliga_uz/1414"
-      }
-    ],
     "2026-12-29": [
       {
         "short": "Mendesh Ronaldu haqida fikr bildirdi",
@@ -1289,8 +1224,13 @@
         "short": "Kantona Trampni tanqid qilgan postni ulashdi",
         "link": "https://t.me/premliga_uz/1448"
       }
+    ],
+    "2026-12-30": [
+      {
+        "short": "De Dzerbi Marmushga nimalar yetishmayotganini aytdi",
+        "link": "https://t.me/premliga_uz/1451"
+      }
     ]
   },
-  "digest_sent": "2026-12-29",
-  "last_error": "2026-12-29 20:15 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-29"
 }
