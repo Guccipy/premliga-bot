@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 «MYu» so'nggi uch turda yugurish ko'rsatkichi bo'yicha APL top-3 ligiga kirdi. Kerrik davrida jamoa 19-o'rinda edi",
-      "short": "MYu so'nggi turlarda yugurish bo'yicha top-3 ga kirdi",
-      "body": "«Manchester Yunayted» futbolchilari bosh murabbiy o'zgarganidan keyin ancha ko'p yugura boshladi.\n\nMaykl Kerrik boshqargan dastlabki o'nta turda jamoa umumiy bosib o'tilgan masofa bo'yicha Premyer-ligada atigi 19-o'rinda edi. Maurisio Pochettino tayinlangach, vaziyat o'zgardi.\n\nArgentinalik murabbiy qo'l ostidagi yetti tur natijasiga ko'ra «MYu» umumiy ro'yxatda 16-o'rinda bormoqda, biroq so'nggi uchta o'yinda mankunianliklar top-3 ga kirdi. Ushbu bahslarda jamoa «Kristal Pelas» (1:2) va «Arsenal»ga (2:3) yutqazib, «Nottingem Forest»ni (2:0) mag'lub etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/966/6/share/bc5261_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529666-myu-vxodit-v-top-3-apl-po-probegu-v-trex-poslednix-turax-pri-kerrike-k.html"
-    },
-    {
       "title": "🏆 «Real» — ESPN talqiniga ko'ra yil oxirida Yevropa top-ligalarining eng yaxshi jamoasi. «PSJ» — 3-o'rinda, «Inter» — 5, «Bavariya» — 7, «Arsenal» — 20-o'rinda",
       "short": "ESPN talqinida Real Yevropaning eng yaxshi jamoasi",
       "body": "ESPN 2026-yil oxirgi holatiga ko'ra Yevropa top-ligalarida eng yaxshi sport formasida bo'lgan jamoalar reytingini e'lon qildi. Ro'yxat faktik va kutilgan gollar farqini birlashtirgan ko'rsatkich asosida tuzilgan.\n\nTop-10 quyidagicha ko'rinish oldi: «Real», «Barselona», «PSJ», «Bayer», «Inter», «Brayton», «Bavariya», «Yuventus», «Roma» va «Sevilya».\n\nA Seriyada peshqadamlik qilayotgan «Latsio» 16-o'rinni egalladi, «Manchester Siti» — 18-pog'onada, «Arsenal» esa 20-o'rinda qayd etildi.",
@@ -1229,6 +1221,10 @@
       {
         "short": "De Dzerbi Marmushga nimalar yetishmayotganini aytdi",
         "link": "https://t.me/premliga_uz/1451"
+      },
+      {
+        "short": "MYu so'nggi turlarda yugurish bo'yicha top-3 ga kirdi",
+        "link": "https://t.me/premliga_uz/1452"
       }
     ]
   },
