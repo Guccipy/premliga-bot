@@ -900,7 +900,7 @@
     "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi"
   ],
   "queue": [],
-  "gemini_next": 1798575044.9807193,
+  "gemini_next": 1798578947.6446536,
   "recent_originals": [
     "«Брайтон» и 35-летний Данк продлили контракт до 2028 года. Защитник играет за клуб с 2010-го и идет 2-м в истории по количеству матчей",
     "«Ливерпуль» доволен Ираолой: клуб уже обсуждает с тренером будущие трансферы",
@@ -1292,5 +1292,5 @@
     ]
   },
   "digest_sent": "2026-12-29",
-  "last_error": "2026-12-29 19:10 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-29 20:15 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
