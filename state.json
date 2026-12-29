@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 «Sherki dahshatli darajada zo'r, uni tomosha qilish menga juda yoqadi. Xaland esa deyarli sakramasdan bosh bilan gol uradi — aqlbovar qilmas holat». Pino «Man Siti» o'yinchilari haqida",
-      "short": "Pino Sherki va Xaland haqida fikr bildirdi",
-      "body": "«Kristal Pelas» vingeri Yeremi Pino «Manchester Siti» futbolchilari Rayan Sherki hamda Erling Xalandning o'yiniga qoyil qolganini ma'lum qildi.\n\n«Sherki dahshatli darajada ajoyib. U fantastik futbolchi, uning harakatlarini tomosha qilish menga juda manzur keladi.\n\nXaland esa hatto sakramasdan ham boshi bilan gol urib ketadi. Bu shunchaki aqlbovar qilmas darajada», — deya ta'kidladi ispaniyalik vinger.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/805/1/share/33df08_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117528051-sherki-chertovski-xorosh-mne-ochen-nravitsya-za-nim-nablyudat-xoland-z.html"
-    },
-    {
       "title": "🗣 Fabino Liverpuldagi dialekt haqida: «Jons va Trentning suhbatini eshitib: «Bular qaysi tilda gaplashyapti?» deb so'raganman. Nemis tili deb o'ylashim mumkin edi. Ularning talaffuzi juda chiroyli»",
       "short": "Fabino Liverpuldagi dialekt haqida esladi",
       "body": "«Liverpul»ning sobiq yarimhimoyachisi Fabino 2018-yilda klubga kelgan ilk davrlarini va mahalliy lahjaga duch kelganini esladi.\n\n«Kelganimda ingliz tilini deyarli bilmasdim. Ko'p o'tmay Kertis Jons va Trent Aleksander-Arnoldning gaplashayotganini eshitib qoldim va boshqalardan: «Ular qaysi tilda gaplashyapti? Chunki bu aniq inglizcha emas», deb so'radim. Ular kulib yuborishdi. Men ularni nemischa gapiryapti deb o'ylashim mumkin edi! Vaqt o'tishi bilan o'rganasan, bu talaffuz tushunishga qiyin bo'lsa-da, juda chiroyli», — dedi u.\n\nShuningdek, Fabino Roberto Firmino va uning oilasi hamda Alberto Moreno adaptatsiya jarayonida unga katta yordam berganini qo'shimcha qildi.",
@@ -1249,6 +1241,10 @@
       {
         "short": "Amad «PSJ»ga o'tishga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1432"
+      },
+      {
+        "short": "Pino Sherki va Xaland haqida fikr bildirdi",
+        "link": "https://t.me/premliga_uz/1433"
       }
     ]
   },
