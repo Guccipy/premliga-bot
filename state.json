@@ -303,11 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117479568,
-      1117479587,
-      1117479655,
-      1117479723,
-      1117479724,
       1117479733,
       1117479756,
       1117479768,
@@ -602,7 +597,12 @@
       1117528672,
       1117528763,
       1117528797,
-      1117528828
+      1117528828,
+      1117529210,
+      1117529365,
+      1117529381,
+      1117529424,
+      1117529466
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
-    "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
-    "🎯 «Bavariya» Reshford bo‘yicha so‘rov yubordi. «MYu» hujumchisi myunxenliklarning yanvar oyidagi short-listida",
-    "📊 «Liverpul»da APLning so‘nggi 4 ta o‘yinida 1 ta g‘alaba bor. «Qizillar» mehmonda ketma-ket 3 ta o‘yindan beri g‘alaba qozona olmayapti",
-    "🗣 De Dzerbi Marmushni tanqid qildi: «U ko‘rsatayotgan o o‘yin «Tottenxem» darajasiga yetmaydi. Ba'zida murabbiy futbolchilarni bag‘riga bosishi, ba'zida esa devorga tirashi kerak»",
     "📊 «Liverpul» 2026-yilda o‘yinlarining 48 foizida g‘alaba qozondi — bu 2017-yildan beridagi eng yomon natija",
     "📉 Isakda barcha musobaqalardagi so‘nggi 7 ta o‘yinda 0+0. Shved APLdagi dastlabki 9 o‘yinda 7 ta gol urgandi",
     "⚽️ Xalandda mavsumdagi 29 o‘yinda 28 ta gol bor. Hujumchi APLda ketma-ket 6-o‘yinda gol urdi va 16-golini «Nyukasl» darvozasiga kiritdi",
@@ -897,16 +892,49 @@
     "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
     "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
     "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
-    "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»"
+    "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
+    "🙏 «Chelsi» Joao Pedro tizzasidan jiddiy jarohat olmaganiga ishonchi komil",
+    "🗣 Pogba irqchilik haqida: «Qora tanli bo‘lmasangiz, buni tushunolmaysiz. Yaqinda Italiyada avtoturargohda menga: «Hey, Afrikaga qayt!» deyishdi. Men shokka tushdim»",
+    "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
+    "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
+    "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p"
   ],
-  "queue": [],
-  "gemini_next": 1798556455.4149559,
+  "queue": [
+    {
+      "title": "🗣 Pogba irqchilik haqida: «Qora tanli bo‘lmasangiz, buni tushunolmaysiz. Yaqinda Italiyada avtoturargohda menga: «Hey, Afrikaga qayt!» deyishdi. Men shokka tushdim»",
+      "short": "Pogba irqchilikka uchragani haqida gapirdi",
+      "body": "«Yuventus» va «Manchester Yunayted» sobiq yarimhimoyachisi Pol Pogba kamsitishlarga duch kelgani haqida gapirib berdi. Uning ta'kidlashicha, qora tanli bo‘lmagan inson bu tuyg‘uni to‘liq tushunishi qiyin.\n\nFutbolchi bir necha hafta oldin Italiyadagi magistral yo‘l avtoturargohida uni tanimagan bir kishi to‘satdan «Hey, Afrikaga qayt!» deb aytganini va bundan hayratga tushganini ma'lum qildi. Pogba taniqli bo‘lmagan boshqa qora tanlilar har kuni shunday holatga tushayotganidan tashvishda ekanini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/936/5/share/88f37c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529365-pogba-o-rasizme-esli-ty-ne-temnokozhij-to-ne-mozhesh-ponyat-kakovo-eto.html"
+    },
+    {
+      "title": "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
+      "short": "Fofana «Chelsi» muxlislaridan uzr so‘radi",
+      "body": "«Chelsi» himoyachisi Uesli Fofana noyabr oyidagi shov-shuvli intervyusi uchun klub ishqibozlaridan kechirim so‘radi. U o‘sha paytda aytgan gaplari xato bo‘lganini va barchasini anglab yetganini ta'kidladi.\n\nFutbolchining so‘zlariga ko‘ra, u hech qachon klubga, muxlislarga yoki jamoadoshlariga hurmatsizlik qilishni niyat qilmagan. «Chelsi»da o‘ynash uning bolalikdagi orzusi bo‘lganini va hozir ham shunday bo‘lib qolayotganini bildirdi.\n\nFofana endi bor e'tiborini o‘yiniga qaratib, jamoaga yordam berish va hamma birgalikda «Chelsi» muvaffaqiyati uchun kurashishi kerakligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/938/1/share/1896a7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529381-fofana-izvinilsya-pered-fanatami-chelsi-to-intervyu-bylo-oshibkoj-ya-v.html"
+    },
+    {
+      "title": "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
+      "short": "Pochettino turnir jadvaliga qaramayotganini aytdi",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL turnir jadvaliga qaramayotganini tan oldi. 17 turdan so‘ng mankunianliklar 14 ochko bilan 17-o‘rinni egallab turibdi.\n\nMurabbiyning ta'kidlashicha, u va murabbiylar shtabi so‘nggi haftalarda atayin jadvalga qarashdan qochgan. Ular butun diqqat-e'tiborini jamoaning o‘sishiga va futbolchilarga yordam berishga qaratishni afzal ko‘rishgan.\n\nPochettino futbolchilar ortiqcha bosimdan chalg‘ib, diqqatni faqat mashg‘ulotlar hamda har kuni o‘z o‘yinlarini yaxshilashga qaratishlari muhimligini qo‘shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/942/4/share/686fdd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529424-pochettino-o-17-m-meste-myu-v-apl-poslednie-nedeli-ya-ne-smotrel-na-ta.html"
+    },
+    {
+      "title": "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
+      "short": "«Borussiya» Frimpongni ijaraga olmoqchi",
+      "body": "«Liverpul» himoyachisi Jeremi Frimpong «Borussiya» (Dortmund) qiziqishlari doirasiga tushdi. Nemis klubi futbolchini qishki transfer oynasida ijaraga olish imkoniyatini o‘rganmoqda.\n\nHimoyachining yillik maoshi 10 million yevrodan oshadi, ya'ni mavsumning ikkinchi yarmi uchun 5 million yevro to‘lanishi kerak. Manbaga ko‘ra, dortmundliklar bu xarajatni o‘z zimmalariga olishga tayyor, ammo mersisaydliklar ijara uchun qancha so‘rashi hozircha noma'lum.\n\nFrimpong joriy APL mavsumida 11 ta o‘yinda maydonga tushib, 2 ta sariq kartochka olgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/946/6/share/36a321_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117529466-borussiya-xochet-arendovat-frimponga-u-liverpulya-bild.html"
+    }
+  ],
+  "gemini_next": 1798561342.6290898,
   "recent_originals": [
-    "Фабрегас заинтересован в подписании нападающего «Челси»",
-    "«МЮ», «Милану» и «Ювентусу» интересен Балогун. «Монако» хочет продать форварда",
-    "Глава УЕФА Чеферин об итогах 2026-го: «Этот год вновь показал силу и единство футбольной семьи. В 2027-м мы продолжим укреплять основы европейского футбола»",
-    "Ламменс о приходе Почеттино вместо Кэррика: «Раньше в зале каждый делал то, что считал нужным, а сейчас это коллективная работа. Рост требований стал для меня настоящим шоком»",
-    "«Here we go» близко: Романо анонсировал трансфер Габриэля в «Реал»",
     "Фабрицио Романо: Эйден Хэвен покинет «Манчестер Юнайтед» в январе",
     "Артета о возвращении Сака: «Не будем торопиться – хотим минимизировать любые риски. Букайо – особенный игрок, нам очень его не хватает»",
     "Андрей Сантос – худший трансфер в АПЛ по версии Daily Mail. Барколя – 2-й, Гарначо – 4-й, Эми Мартинес – 6-й, Энцо – 14-й",
@@ -1051,7 +1079,12 @@
     "Погба о критике от легенд «МЮ»: «Так уничтожать футболистов ни к чему не приведет. Когда я играл, то слышал, что говорили Кин и остальные – это сильно ранило. Не стоит быть такими суровыми»",
     "Петер Шмейхель: «Я бы избавился от системы ВАР. Она вредит футболу»",
     "Эвра ответил Погба: «Нынешнее поколение – мягкотелое. Фергюсон уничтожал нас даже за ничью. Сколько людей мечтают оказаться на месте игроков «МЮ»? Мы мучаемся много лет»",
-    "Конате об уходе из «Ливерпуля»: «Все было не так, как думают болельщики. Я счастлив в «Реале». Фанаты «Ливерпуля» любят меня и знают, как сильно я люблю их»"
+    "Конате об уходе из «Ливерпуля»: «Все было не так, как думают болельщики. Я счастлив в «Реале». Фанаты «Ливерпуля» любят меня и знают, как сильно я люблю их»",
+    "В «Челси» уверены, что Жоао Педро избежал серьезной травмы колена (Sky Sports)",
+    "Погба о расизме: «Если ты не темнокожий, то не можешь понять, каково это. Недавно в Италии на стоянке мне сказали: «Эй, возвращайся в Африку!» Я был в шоке»",
+    "Фофана извинился перед фанатами «Челси»: «То интервью было ошибкой, я все осознал. Никогда не хотел проявить неуважение к клубу, играть за «Челси» было моей мечтой»",
+    "Почеттино о 17-м месте «МЮ» в АПЛ: «Я не смотрел в таблицу в последние недели. Мы хотим сосредоточиться на прогрессе и помочь игрокам отвлечься от всего остального»",
+    "«Боруссия» рассматривает вариант с арендой Фримпонга. Зарплата защитника «Ливерпуля» – более 10 млн евро в год (Bild)"
   ],
   "daily": {
     "2026-12-28": [
@@ -1260,9 +1293,12 @@
       {
         "short": "Konate «Liverpul»dan ketishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1440"
+      },
+      {
+        "short": "Joao Pedro jiddiy jarohatdan qutulib qoldi",
+        "link": "https://t.me/premliga_uz/1442"
       }
     ]
   },
-  "digest_sent": "2026-12-28",
-  "last_error": "2026-12-29 14:00 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-28"
 }
