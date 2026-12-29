@@ -900,7 +900,7 @@
     "🧤 Dzoff Donnarumma haqida: «Xatolar darvozabonlar yangi taktik g‘oyalar tufayli o‘zlarini burchakka qamalib qolgandek his qilishlaridan kelib chiqishi mumkin»"
   ],
   "queue": [],
-  "gemini_next": 1798534722.8646219,
+  "gemini_next": 1798535559.6764784,
   "recent_originals": [
     "Фабрицио Романо: «Манчестер Юнайтед» в ярости из-за ухода Джей Джей Габриэля»",
     "«Ливерпуль» предложил новый контракт Алексису Мак Аллистеру",
@@ -1216,5 +1216,5 @@
     ]
   },
   "digest_sent": "2026-12-28",
-  "last_error": "2026-12-29 08:48 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "last_error": "2026-12-29 09:02 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
