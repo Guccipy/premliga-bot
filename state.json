@@ -303,12 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117479249,
-      1117479252,
-      1117479341,
-      1117479429,
-      1117479517,
-      1117479566,
       1117479568,
       1117479587,
       1117479655,
@@ -602,7 +596,13 @@
       1117527867,
       1117527966,
       1117528051,
-      1117528156
+      1117528156,
+      1117528219,
+      1117528363,
+      1117528672,
+      1117528763,
+      1117528797,
+      1117528828
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Smertin Beylning tezligi haqida: «Uni quvib yetishning iloji yo‘q. U Smolov bilan shunday qilganida, darhol APLdagi o‘zimni esladim. Fedya qanday qilib yugurmasligi mumkin edi? Yevroda buning iloji yo‘q»",
-    "🗣 Pochettino «Nottingem»ga qarshi o‘yin oldidan: «G‘alaba qozonishimiz shart. «MYu» rejasi — raqib maydonida ustunlik qilish va ularga tezkor hujum berishmaslik. O‘yinni nazorat qilishga harakat qilamiz»",
-    "👀 «Liverpul» Baldega qiziqmoqda, «Barsa» himoyachisi o‘tishga ochiq. Kataloniyaliklar uni sotishga yoki ijaraga berishga tayyor (Santi Auna)",
-    "📊 Transfermarkt talqiniga ko‘ra «Man Siti» dunyodagi eng qimmat tarkibga ega, «Real» — 2-o‘rinda, «PSJ» — 3, «Barsa» — 4, «Arsenal» — 5, «Bavariya» — 8, «MYu» — 10",
-    "📉 Arbeloaning «Fulxem»i ketma-ket 10 ta o‘yindan beri g‘alaba qozonmayapti — bugun «Brayton»ga qarshi 0:4. Jamoa xavfli hududga tushib ketishi mumkin",
     "⚪️ «Tottenxem» 5 ta o‘yindan beri ilk bor g‘alaba qozondi. De Dzerbi jamoasi APLda 11-o‘rinda",
     "📊 Zabarniy 45 mln yevro bilan Transfermarkt talqiniga ko‘ra eng qimmat ukrainalik futbolchi, Yarmolyuk — 35 mln, Sudakov — 25 mln, Mudrik, Lunin, Sigankov, Dovbik — 10 mlndan",
     "🎯 «Bavariya» Reshford bo‘yicha so‘rov yubordi. «MYu» hujumchisi myunxenliklarning yanvar oyidagi short-listida",
@@ -897,17 +892,49 @@
     "🗣 Nevill Emerini APLning eng yaxshi murabbiyi deb atadi: ««Aston Villa» — «MYu»ning aynan aksi. Unai jamoani qayta qurish jarayonini boshqarmoqda — ularda energiya va o'yin uslubi bor»",
     "👀 Amad «PSJ»ga o'tishga qiziqmoqda, «MYu» bilan aloqalar bo'lib o'tdi. Ammo parijliklar uchun asosiy maqsad — Yildiz (Sasha Tavolyeri)",
     "🗣 «Sherki dahshatli darajada zo'r, uni tomosha qilish menga juda yoqadi. Xaland esa deyarli sakramasdan bosh bilan gol uradi — aqlbovar qilmas holat». Pino «Man Siti» o'yinchilari haqida",
-    "🗣 Fabino Liverpuldagi dialekt haqida: «Jons va Trentning suhbatini eshitib: «Bular qaysi tilda gaplashyapti?» deb so'raganman. Nemis tili deb o'ylashim mumkin edi. Ularning talaffuzi juda chiroyli»"
+    "🗣 Fabino Liverpuldagi dialekt haqida: «Jons va Trentning suhbatini eshitib: «Bular qaysi tilda gaplashyapti?» deb so'raganman. Nemis tili deb o'ylashim mumkin edi. Ularning talaffuzi juda chiroyli»",
+    "🗣 Tyerri Anri: «Qayta ishlangan shakardan butunlay voz kechdim va tanam yanada relyefli bo'ldi. Mushaklarim bor edi, lekin ularni yog' qatlami yashirib turardi. Shunchaki to'g'ri ovqatlanishni boshladim»",
+    "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
+    "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
+    "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
+    "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»"
   ],
-  "queue": [],
-  "gemini_next": 1798544175.742724,
+  "queue": [
+    {
+      "title": "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
+      "short": "Pogba «MYu» afsonalari tanqidiga javob berdi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Pol Pogba klub afsonalarining hozirgi o'yinchilarga nisbatan bildirayotgan fikrlariga munosabat bildirdi.\n\nDubaydagi Butunjahon sport sammitida chiqish qilgan Pogba afsonalarni hurmat qilishini, ammo ularning o'yinchilarni ayovsiz tanqid qilishi jamoaga faqat zarar yetkazishini aytdi.\n\n«Futbolchilarni bunday yer bilan bitta qilish hech qanday yaxshilikka olib kelmaydi. Maydonda nimadir o'xshamayotgan bo'lsa, o'xshamayapti. O'yinchilarga bunchalik qattiqqo'l bo'lmaslik, balki yechim topishga yordam berish kerak», — dedi Pogba.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/867/2/share/413177_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117528672-pogba-o-slovax-legend-myu-vot-tak-unichtozhat-futbolistov-ni-k-chemu-n.html"
+    },
+    {
+      "title": "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
+      "short": "Shmeyxel VAR tizimidan voz kechishni taklif qildi",
+      "body": "«Manchester Yunayted»ning sobiq darvozaboni Peter Shmeyxel VAR tizimi futbolga to'sqinlik qilmoqda deb hisoblaydi.\n\n«Men VAR tizimidan butunlay voz kechgan bo'lardim. Mening nazarimda, u futbolga zarar keltirmoqda», — dedi Shmeyxel Dubayda o'tkazilgan Butunjahon sport sammitida.\n\nMankunianliklarning sobiq himoyachisi Patris Evra esa VARni parchalab tashlashga tayyorligini, biroq muammo tizimning o'zida emas, balki uning ortida turgan va yetarlicha tayyorgarlikka ega bo'lmagan insonlarda ekanini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/876/3/share/8f5a7a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117528763-peter-shmejxel-ya-by-izbavilsya-ot-sistemy-var-ona-vredit-futbolu.html"
+    },
+    {
+      "title": "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
+      "short": "Evra Pogbaning so'zlariga keskin javob berdi",
+      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra Dubaydagi sammitda Pol Pogbaning so'zlariga munosabat bildirdi. Uning ta'kidlashicha, afsonalar emas, aynan hozirgi futbolchilar klubni xarob qilmoqda.\n\n«Muammo shundaki, hozirgi avlod — bo'shang. Aleks Fergyuson bizni hatto durang uchun ham yer bilan bitta qilardi. Oxirgi marta 2013-yilda APL chempioni bo'lganmiz, shundan beri qanchadan-qancha yillar davomida azob chekmoqdamiz. Yutqazish mumkin, ammo Brunu Fernandesh va boshqalarning doimiy nolishlari — butunlay boshqa narsa», — dedi Evra.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/879/7/share/6935dd_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117528797-evra-otvetil-pogba-pro-myu-nyneshnee-pokolenie-myagkoteloe-fergyuson-u.html"
+    },
+    {
+      "title": "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
+      "short": "Konate «Liverpul»dan ketishi haqida gapirdi",
+      "body": "«Real» himoyachisi Ibrahima Konate o'tgan yozda «Liverpul»dan ketishi borasidagi tafsilotlar haqida fikr bildirdi.\n\n«U yerda aslida nima yuz berganini aytib bera olamanmi-yo'qmi, bilmayman. Faqat shuni ayta olamanki, barchasi muxlislar o'ylagandek bo'lmagan. Lekin mening orzuim ham amalga oshdi. Yakunda men juda baxtliman va o'z vaqti kelganda barchasini gapirib beraman», — dedi himoyachi.\n\nKonate «Liverpul» muxlislari bilan ajoyib munosabatda ekanini, hamon sobiq jamoasi o'yinlarini kuzatib borishini hamda ijtimoiy tarmoqlardagi gap-so'zlarga e'tibor bermasligini qo'shimcha qildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/752/882/8/share/3e1a3c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117528828-konate-ob-uxode-iz-liverpulya-vse-bylo-ne-tak-kak-dumayut-bolelshhiki-.html"
+    }
+  ],
+  "gemini_next": 1798548965.3568604,
   "recent_originals": [
-    "Ришарлисон предложен «Манчестер Юнайтед»: «Тоттенхэм» готов отпустить нападающего зимой — Романо",
-    "Карлуш Кейруш: «Сказал Роналду в 2004-м, что он может стать лучшим в мире, футбольным Майклом Джорданом, если хочет – начинаем завтра. В 7 утра он постучал в дверь: «Я готов»",
-    "Фанатка «Арсенала» сделала предложение парню на «Эмирейтс» – спустя 5 лет он вышел из френдзоны 💍❤️",
-    "Роналду выиграл 17 трофеев до 30-летия и 18 – после",
-    "Мареска просил игроков «Ман Сити» не пользоваться телефонами на рождественском обеде: «Это создает атмосферу семьи. Когда вы строите новую команду, важна не только тактика»",
-    "Бартону в третий раз отказали в освобождении под залог. Экс-футболист предстанет перед судом 8 марта по делу о драке возле гольф-клуба",
     "Фабрегас заинтересован в подписании нападающего «Челси»",
     "«МЮ», «Милану» и «Ювентусу» интересен Балогун. «Монако» хочет продать форварда",
     "Глава УЕФА Чеферин об итогах 2026-го: «Этот год вновь показал силу и единство футбольной семьи. В 2027-м мы продолжим укреплять основы европейского футбола»",
@@ -1051,7 +1078,13 @@
     "Невилл назвал Эмери лучшим тренером в АПЛ: «Астон Вилла» – полная противоположность «МЮ». Унаи руководит процессом перестройки команды – у них есть энергия, стиль игры»",
     "Амад заинтересован в переходе в «ПСЖ», контакты с «МЮ» уже были. Но главный приоритет для парижан – Йылдыз (Саша Тавольери)",
     "«Шерки чертовски хорош, мне очень нравится за ним наблюдать. Холанд забивает головой, даже не выпрыгивая – это невероятно». Пино об игроках «Ман Сити»",
-    "Фабиньо о диалекте в Ливерпуле: «Когда я услышал разговор Джонса и Трента, то спросил: «На каком языке они говорят?» Я бы подумал, что это немецкий. У них очень красивый акцент»"
+    "Фабиньо о диалекте в Ливерпуле: «Когда я услышал разговор Джонса и Трента, то спросил: «На каком языке они говорят?» Я бы подумал, что это немецкий. У них очень красивый акцент»",
+    "Тьерри Анри: «Я полностью отказался от переработанного сахара, и мое тело стало более рельефным. Мышцы у меня уже были, но их скрывал жир. Я просто начал лучше питаться»",
+    "Доннарумма не исключает вариант с переходом в «Интер». Руководство клуба считает важным пополнять состав итальянскими игроками",
+    "Погба о критике от легенд «МЮ»: «Так уничтожать футболистов ни к чему не приведет. Когда я играл, то слышал, что говорили Кин и остальные – это сильно ранило. Не стоит быть такими суровыми»",
+    "Петер Шмейхель: «Я бы избавился от системы ВАР. Она вредит футболу»",
+    "Эвра ответил Погба: «Нынешнее поколение – мягкотелое. Фергюсон уничтожал нас даже за ничью. Сколько людей мечтают оказаться на месте игроков «МЮ»? Мы мучаемся много лет»",
+    "Конате об уходе из «Ливерпуля»: «Все было не так, как думают болельщики. Я счастлив в «Реале». Фанаты «Ливерпуля» любят меня и знают, как сильно я люблю их»"
   ],
   "daily": {
     "2026-12-28": [
@@ -1240,9 +1273,12 @@
       {
         "short": "Fabino Liverpuldagi dialekt haqida esladi",
         "link": "https://t.me/premliga_uz/1434"
+      },
+      {
+        "short": "Anri shakardan voz kechgani haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1436"
       }
     ]
   },
-  "digest_sent": "2026-12-28",
-  "last_error": "2026-12-29 11:26 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2026-12-28"
 }
