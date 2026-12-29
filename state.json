@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Lotar Matteus: «Reshfordning «Bavariya»ga o'tishini qo'llab-quvvatlardim — u yuqori mahoratga ega. Ammo «MYu» murabbiyi o'rnida bo'lsam, tarkibni kuchaytiradigan o'yinchini qo'yib yubormasdim»",
-      "short": "Matteus Reshfordning «Bavariya»ga o'tishi haqida",
-      "body": "«Bavariya»ning sobiq futbolchisi Lotar Matteus Markus Reshfordning Myunxen klubiga ehtimoliy transferi haqida fikr bildirdi. U Reshfordning mahoratini yuqori baholab, bu o'tish o'zini oqlashini ta'kidladi.\n\n«Reshford hujumning deyarli istalgan nuqtasida o'ynay olishini isbotlagan, hatto «Bavariya»da Luis Diasga o'rinbosar sifatida chap qanotda ham harakat qilishi mumkin», — dedi Matteus.\n\nShu bilan birga, ekspert bu transfer oson kechmasligini aytdi: ««MYu» murabbiyi o'rnida bo'lsam, tarkibni kuchaytiradigan futbolchini aslo qo'yib yubormasdim. Mening prognozim: «MYu» uni hech qayerga qo'ymaydi, chunki u asosiy o'yinchiga aylanishi mumkin».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/782/1/share/12821a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117527821-lotar-matteus-podderzhal-by-perexod-reshforda-v-bavariyu-on-obladaet-v.html"
-    },
-    {
       "title": "🗣 Nevill Emerini APLning eng yaxshi murabbiyi deb atadi: ««Aston Villa» — «MYu»ning aynan aksi. Unai jamoani qayta qurish jarayonini boshqarmoqda — ularda energiya va o'yin uslubi bor»",
       "short": "Nevill Emerini APLning eng yaxshisi deb atadi",
       "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill «Aston Villa» ustozi Unai Emeri haqida iliq fikrlar bildirdi. Birmingemliklar 17 turdan keyin 28 ochko bilan 5-o'rinda bormoqda.\n\n««Aston Villa»da ligadagi eng zo'r murabbiy ishlamoqda. Ayniqsa Klopp va Gvardiola ketganidan so'ng, Emeri so'nggi 10 yilda ajoyib mutaxassis ekanini isbotladi», — dedi Nevill.\n\nUning so'zlariga ko'ra, klubdagi barcha o'zgarishlar va ketishlarni Emerining o'zi boshqargan: «Ularni kuzatib, «MYu»ning mutlaqo teskarisi ekanini ko'rdim. Birmingemliklarda energiya, yoshlik, tajovuzkor kayfiyat, o'yin uslubi va puxta kombinatsiyalar mavjud».",
@@ -1261,6 +1253,10 @@
       {
         "short": "«Chelsi» Kendani «Strasbur»ga berishi mumkin",
         "link": "https://t.me/premliga_uz/1429"
+      },
+      {
+        "short": "Matteus Reshfordning «Bavariya»ga o'tishi haqida",
+        "link": "https://t.me/premliga_uz/1430"
       }
     ]
   },
