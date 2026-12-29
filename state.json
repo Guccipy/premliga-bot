@@ -899,16 +899,7 @@
     "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
     "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
-      "short": "Arnautovich Raysga Real yoki Barsaga o'tishni maslahat berdi",
-      "body": "Marko Arnautovich Deklan Raysga Ispaniya top-klublaridan biriga o'tishni maslahat berdi.\n\n«APLni yutgan va ehtimol yana g'olib chiqadigan «Arsenal»ga hurmatsizlik qilmagan holda, Raysni «Real» yoki «Barselona» safida ko'ryapman. U u yerga ketishi kerak. U hamma narsani uddalay oladi: hujum, himoya, to'p bilan tezlik — barini bajara oladi», — dedi «Vest Xem»ning sobiq forvardi Jon Obi Mikelning podkastida.\n\nArnautovich shuningdek: «Hozir u eng cho'qqida, top-jamoada o'ynamoqda, ammo «Real»... Uni Jud Bellingem bilan bir juftlikda tasavvur qiling... Qaniydi, menga «Real»ni boshqarishga ruxsat berishsa!» deya qo'shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/000/0/share/da6182_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117530000-arnautovich-o-rajse-nuzhno-perejti-v-real-ili-barselonu-arsenal-top-no.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798583551.171731,
   "recent_originals": [
     "Ван Дейк допустил уход из «Ливерпуля»: его предложили подписать «Челси»",
@@ -1209,6 +1200,10 @@
       {
         "short": "Kerrik Fulxem bosh murabbiyiga aylanishi mumkin",
         "link": "https://t.me/premliga_uz/1456"
+      },
+      {
+        "short": "Arnautovich Raysga Real yoki Barsaga o'tishni…",
+        "link": "https://t.me/premliga_uz/1457"
       }
     ]
   },
