@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117478730,
       1117478926,
       1117479010,
       1117478735,
@@ -602,7 +601,8 @@
       1117524775,
       1117524986,
       1117526817,
-      1117526894
+      1117526894,
+      1117527539
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Arsenal» Martinelli sotuvidan so‘ng hujumni kuchaytirmoqchi. Ro‘yxatda — «Espanyol»dan Fernandes va 100 mln yevrodan qimmatroqqa tushadigan Nusa bor",
     "🇹🇷 «Beshiktosh» «Man Siti»dan Fodenni ijaraga olish variantini ko‘rib chiqmoqda (Sözcü)",
     "🚫 Buyuk Britaniyada mahalliy litsenziyasiz bukmekerlarga 2027-yil avgustidan sport klublariga homiylik qilish taqiqlanadi. Bu «Chelsi», «Everton», «Aston Villa» va boshqa APL jamoalariga daxldor",
     "🤖 Tierno Barri: «Mavsum davomida oldimga maqsadlar qo‘yish uchun ChatGPT’ga murojaat qilaman. Yaqinda undan «Everton» rekordchisini so‘radim»",
@@ -897,12 +896,12 @@
     "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi",
     "💼 «MYu» qishda tarkibni kuchaytirish imkonini bersa, Dialloni sotishga tayyor bo‘ladi. Klub futbolchining ijarasini ko‘rib chiqmayapti (BBC)",
     "💰 «Everton» «Espanyol» to'purari Fernandes uchun 35 mln yevro tovon pulini to'lashga tayyor",
-    "⚡️ Sherki Mareska bilan munosabatlari yomonlashgani sababli qishda «Man Siti»dan ketish haqida o'ylamoqda (L’Equipe)"
+    "⚡️ Sherki Mareska bilan munosabatlari yomonlashgani sababli qishda «Man Siti»dan ketish haqida o'ylamoqda (L’Equipe)",
+    "🧤 Dzoff Donnarumma haqida: «Xatolar darvozabonlar yangi taktik g‘oyalar tufayli o‘zlarini burchakka qamalib qolgandek his qilishlaridan kelib chiqishi mumkin»"
   ],
   "queue": [],
-  "gemini_next": 1798528880.3631961,
+  "gemini_next": 1798533709.4084346,
   "recent_originals": [
-    "Фабрицио Романо подтвердил интерес «Арсенала» к форварду за £100 млн",
     "Фабрицио Романо: «Манчестер Юнайтед» в ярости из-за ухода Джей Джей Габриэля»",
     "«Ливерпуль» предложил новый контракт Алексису Мак Аллистеру",
     "«Наполи» рассматривает возможность подписания Джошуа Зиркзе в январе — Романо",
@@ -1051,7 +1050,8 @@
     "«Аль-Ахли» Каир – лучший клуб в истории по версии болельщиков на Globe Soccer Awards. Египетский клуб обошел «Барсу», «Реал», «Милан» и «Баварию» в онлайн-голосовании",
     "«МЮ» будет открыт к продаже Диалло, если это позволит усилить состав зимой. Клуб не рассматривает аренду игрока (BBC)",
     "«Эвертон» готов выплатить 35 млн евро отступных за лучшего бомбардира «Эспаньола» Фернандеса",
-    "Шерки стал задумываться об уходе из «Ман Сити» зимой из-за ухудшения отношений с Мареской (L’Equipe)"
+    "Шерки стал задумываться об уходе из «Ман Сити» зимой из-за ухудшения отношений с Мареской (L’Equipe)",
+    "Дзофф о Доннарумме: «Ошибки могут возникать из-за того, что вратари чувствуют себя загнанными в угол новыми тактическими концепциями»"
   ],
   "daily": {
     "2026-12-28": [
@@ -1208,9 +1208,12 @@
       {
         "short": "Sherki qishda «Man Siti»dan ketishi mumkin",
         "link": "https://t.me/premliga_uz/1426"
+      },
+      {
+        "short": "Dzoff Donnarummaning xatolari haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1427"
       }
     ]
   },
-  "digest_sent": "2026-12-28",
-  "last_error": "2026-12-29 07:11 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-28"
 }
