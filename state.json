@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
-      "short": "Fofana «Chelsi» muxlislaridan uzr so‘radi",
-      "body": "«Chelsi» himoyachisi Uesli Fofana noyabr oyidagi shov-shuvli intervyusi uchun klub ishqibozlaridan kechirim so‘radi. U o‘sha paytda aytgan gaplari xato bo‘lganini va barchasini anglab yetganini ta'kidladi.\n\nFutbolchining so‘zlariga ko‘ra, u hech qachon klubga, muxlislarga yoki jamoadoshlariga hurmatsizlik qilishni niyat qilmagan. «Chelsi»da o‘ynash uning bolalikdagi orzusi bo‘lganini va hozir ham shunday bo‘lib qolayotganini bildirdi.\n\nFofana endi bor e'tiborini o‘yiniga qaratib, jamoaga yordam berish va hamma birgalikda «Chelsi» muvaffaqiyati uchun kurashishi kerakligini qo‘shimcha qildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/938/1/share/1896a7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529381-fofana-izvinilsya-pered-fanatami-chelsi-to-intervyu-bylo-oshibkoj-ya-v.html"
-    },
-    {
       "title": "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
       "short": "Pochettino turnir jadvaliga qaramayotganini aytdi",
       "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APL turnir jadvaliga qaramayotganini tan oldi. 17 turdan so‘ng mankunianliklar 14 ochko bilan 17-o‘rinni egallab turibdi.\n\nMurabbiyning ta'kidlashicha, u va murabbiylar shtabi so‘nggi haftalarda atayin jadvalga qarashdan qochgan. Ular butun diqqat-e'tiborini jamoaning o‘sishiga va futbolchilarga yordam berishga qaratishni afzal ko‘rishgan.\n\nPochettino futbolchilar ortiqcha bosimdan chalg‘ib, diqqatni faqat mashg‘ulotlar hamda har kuni o‘z o‘yinlarini yaxshilashga qaratishlari muhimligini qo‘shimcha qildi.",
@@ -1293,6 +1285,10 @@
       {
         "short": "Pogba irqchilikka uchragani haqida gapirdi",
         "link": "https://t.me/premliga_uz/1443"
+      },
+      {
+        "short": "Fofana «Chelsi» muxlislaridan uzr so‘radi",
+        "link": "https://t.me/premliga_uz/1444"
       }
     ]
   },
