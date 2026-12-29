@@ -900,7 +900,7 @@
     "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»"
   ],
   "queue": [],
-  "gemini_next": 1798552577.38911,
+  "gemini_next": 1798556455.4149559,
   "recent_originals": [
     "Фабрегас заинтересован в подписании нападающего «Челси»",
     "«МЮ», «Милану» и «Ювентусу» интересен Балогун. «Монако» хочет продать форварда",
@@ -1264,5 +1264,5 @@
     ]
   },
   "digest_sent": "2026-12-28",
-  "last_error": "2026-12-29 13:46 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-29 14:00 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
