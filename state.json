@@ -899,16 +899,7 @@
     "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
     "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0"
   ],
-  "queue": [
-    {
-      "title": "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
-      "short": "«Man Siti» APLda 8 o'yinda mag'lub bo'lmadi",
-      "body": "«Manchester Siti» noyabr oyining boshidan beri Premyer-ligada mag'lubiyatga uchramay kelyapti.\n\nEnso Mareska jamoasi 18-tur doirasidagi mehmonda kechgan bahsda «Everton» bilan durang o'ynadi (0:0).\n\n«Shaharliklar» APLda so'nggi bor 7-noyabr kuni «Nottingem Forest»ga imkoniyatni boy bergan edi (1:3). Shundan beri jamoa ketma-ket 8 ta o'yinda mag'lub bo'lmadi — ushbu seriyada 3 ta g'alaba va 5 ta durang qayd etildi. 3-yanvar kuni «Man Siti» o'z maydonida «Tottenxem»ni qabul qiladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/013/0/share/333849_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117530130-man-siti-ne-proigryvaet-v-apl-8-matchej-podryad-3-pobedy-i-5-nichix-se.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798592257.8915272,
   "recent_originals": [
     "«Челси» продлил контракт с вратарем Пендерсом до 2033 года",
@@ -1221,6 +1212,10 @@
       {
         "short": "«Spartak»ga Sancho taklif qilindi",
         "link": "https://t.me/premliga_uz/1459"
+      },
+      {
+        "short": "«Man Siti» APLda 8 o'yinda mag'lub bo'lmadi",
+        "link": "https://t.me/premliga_uz/1460"
       }
     ]
   },
