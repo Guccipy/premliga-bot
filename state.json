@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
-      "short": "Kerrik Fulxem bosh murabbiyiga aylanishi mumkin",
-      "body": "Maykl Kerrik «Manchester Yunayted»dan bo'shatilganidan bir necha oy o'tib yangi ish topishi mumkin.\n\nDaily Mail nashrining xabar berishicha, 45 yoshli mutaxassis Alvaro Arbeloa o'rniga «Fulxem»ning potensial vorislari qisqa ro'yxatiga kiritilgan. Vitor Pereyra asosiy da'vogar sanalmoqda, boshqa nomzodlar orasida Eddi Hau va Kiran Makkenna ham bor.\n\n«Fulxem»ning «Brayton»dan uchragan 0:4 hisobidagi mag'lubiyatidan so'ng ispaniyalik murabbiyga bosim kuchaygan. London klubi 17 turdan keyin APLda 18-o'rinni egallab turibdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/995/0/share/4e067b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529950-kerrik-mozhet-vozglavit-fulxem-v-sluchae-uvolneniya-arbeloa-daily-mail.html"
-    },
-    {
       "title": "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
       "short": "Arnautovich Raysga Real yoki Barsaga o'tishni maslahat berdi",
       "body": "Marko Arnautovich Deklan Raysga Ispaniya top-klublaridan biriga o'tishni maslahat berdi.\n\n«APLni yutgan va ehtimol yana g'olib chiqadigan «Arsenal»ga hurmatsizlik qilmagan holda, Raysni «Real» yoki «Barselona» safida ko'ryapman. U u yerga ketishi kerak. U hamma narsani uddalay oladi: hujum, himoya, to'p bilan tezlik — barini bajara oladi», — dedi «Vest Xem»ning sobiq forvardi Jon Obi Mikelning podkastida.\n\nArnautovich shuningdek: «Hozir u eng cho'qqida, top-jamoada o'ynamoqda, ammo «Real»... Uni Jud Bellingem bilan bir juftlikda tasavvur qiling... Qaniydi, menga «Real»ni boshqarishga ruxsat berishsa!» deya qo'shimcha qildi.",
@@ -1213,6 +1205,10 @@
       {
         "short": "Trezege Barsadagi holat Realnikidan yaxshiroq dedi",
         "link": "https://t.me/premliga_uz/1455"
+      },
+      {
+        "short": "Kerrik Fulxem bosh murabbiyiga aylanishi mumkin",
+        "link": "https://t.me/premliga_uz/1456"
       }
     ]
   },
