@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Nevill Emerini APLning eng yaxshi murabbiyi deb atadi: ««Aston Villa» — «MYu»ning aynan aksi. Unai jamoani qayta qurish jarayonini boshqarmoqda — ularda energiya va o'yin uslubi bor»",
-      "short": "Nevill Emerini APLning eng yaxshisi deb atadi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Gari Nevill «Aston Villa» ustozi Unai Emeri haqida iliq fikrlar bildirdi. Birmingemliklar 17 turdan keyin 28 ochko bilan 5-o'rinda bormoqda.\n\n««Aston Villa»da ligadagi eng zo'r murabbiy ishlamoqda. Ayniqsa Klopp va Gvardiola ketganidan so'ng, Emeri so'nggi 10 yilda ajoyib mutaxassis ekanini isbotladi», — dedi Nevill.\n\nUning so'zlariga ko'ra, klubdagi barcha o'zgarishlar va ketishlarni Emerining o'zi boshqargan: «Ularni kuzatib, «MYu»ning mutlaqo teskarisi ekanini ko'rdim. Birmingemliklarda energiya, yoshlik, tajovuzkor kayfiyat, o'yin uslubi va puxta kombinatsiyalar mavjud».",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/786/7/share/625cd9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117527867-nevill-nazval-emeri-luchshim-trenerom-v-apl-aston-villa-polnaya-protiv.html"
-    },
-    {
       "title": "👀 Amad «PSJ»ga o'tishga qiziqmoqda, «MYu» bilan aloqalar bo'lib o'tdi. Ammo parijliklar uchun asosiy maqsad — Yildiz (Sasha Tavolyeri)",
       "short": "Amad «PSJ»ga o'tishga qiziqmoqda",
       "body": "«Manchester Yunayted»ning 24 yoshli vingeri Amad Diallo «PSJ» safiga o'tish variantiga qiziqish bildirmoqda, deya xabar beradi jurnalist Sasha Tavolyeri. Parijliklar hujumni kuchaytirish uchun 3-4 kishilik ro'yxat tuzgan va Amad ham shular qatorida.\n\nKlublar o'rtasida dastlabki aloqalar o'rnatilgan bo'lib, «PSJ» futbolchining holatini surishtirgan. Yaqin kunlarda yangi muzokaralar o'tkazilishi mumkin.\n\nShunga qaramay, Fransiya chempioni uchun asosiy transfer nishoni — «Yuventus» a'zosi Kenan Yildiz. Biroq Turin klubining yuqori moliyaviy talablari hozircha «PSJ»ni biroz cho'chitmoqda.",
@@ -1257,6 +1249,10 @@
       {
         "short": "Matteus Reshfordning «Bavariya»ga o'tishi haqida",
         "link": "https://t.me/premliga_uz/1430"
+      },
+      {
+        "short": "Nevill Emerini APLning eng yaxshisi deb atadi",
+        "link": "https://t.me/premliga_uz/1431"
       }
     ]
   },
