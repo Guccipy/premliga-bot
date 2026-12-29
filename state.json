@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 «Real» — ESPN talqiniga ko'ra yil oxirida Yevropa top-ligalarining eng yaxshi jamoasi. «PSJ» — 3-o'rinda, «Inter» — 5, «Bavariya» — 7, «Arsenal» — 20-o'rinda",
-      "short": "ESPN talqinida Real Yevropaning eng yaxshi jamoasi",
-      "body": "ESPN 2026-yil oxirgi holatiga ko'ra Yevropa top-ligalarida eng yaxshi sport formasida bo'lgan jamoalar reytingini e'lon qildi. Ro'yxat faktik va kutilgan gollar farqini birlashtirgan ko'rsatkich asosida tuzilgan.\n\nTop-10 quyidagicha ko'rinish oldi: «Real», «Barselona», «PSJ», «Bayer», «Inter», «Brayton», «Bavariya», «Yuventus», «Roma» va «Sevilya».\n\nA Seriyada peshqadamlik qilayotgan «Latsio» 16-o'rinni egalladi, «Manchester Siti» — 18-pog'onada, «Arsenal» esa 20-o'rinda qayd etildi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/969/3/share/82bd50_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117529693-real-luchshaya-komanda-evropy-na-konecz-2026-goda-po-versii-espn-pszh-.html"
-    },
-    {
       "title": "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
       "short": "Donnarumma APLda ilk bor zaxirada qoladi",
       "body": "«Manchester Siti» bosh murabbiyi Entso Mareska darvozabon Janluiji Donnarummani zaxira o'rindig'iga o'tkazdi.\n\nAPL 18-turi doirasidagi «Everton»ga qarshi bahsda «shaharliklar»ning asosiy tarkibida Jeronimo Ruli maydonga tushadi. Uchrashuv ertasi kuni Toshkent vaqti bilan 01:15 da start oladi.\n\nDonnarumma 2025-yilda «PSJ»dan ko'chib o'tganidan beri ilk bor Premyer-liga o'yinini zaxirada boshlaydi. Tarkibdagi ushbu o'zgarish italiyalik kiper bir nechta gollarga sabab bo'lgan xatolarga yo'l qo'yganidan so'ng yuz berdi.",
@@ -1225,6 +1217,10 @@
       {
         "short": "MYu so'nggi turlarda yugurish bo'yicha top-3 ga kirdi",
         "link": "https://t.me/premliga_uz/1452"
+      },
+      {
+        "short": "ESPN talqinida Real Yevropaning eng yaxshi jamoasi",
+        "link": "https://t.me/premliga_uz/1453"
       }
     ]
   },
