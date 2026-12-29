@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
-      "short": "Evra Pogbaning so'zlariga keskin javob berdi",
-      "body": "«Manchester Yunayted»ning sobiq himoyachisi Patris Evra Dubaydagi sammitda Pol Pogbaning so'zlariga munosabat bildirdi. Uning ta'kidlashicha, afsonalar emas, aynan hozirgi futbolchilar klubni xarob qilmoqda.\n\n«Muammo shundaki, hozirgi avlod — bo'shang. Aleks Fergyuson bizni hatto durang uchun ham yer bilan bitta qilardi. Oxirgi marta 2013-yilda APL chempioni bo'lganmiz, shundan beri qanchadan-qancha yillar davomida azob chekmoqdamiz. Yutqazish mumkin, ammo Brunu Fernandesh va boshqalarning doimiy nolishlari — butunlay boshqa narsa», — dedi Evra.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/752/879/7/share/6935dd_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117528797-evra-otvetil-pogba-pro-myu-nyneshnee-pokolenie-myagkoteloe-fergyuson-u.html"
-    },
-    {
       "title": "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
       "short": "Konate «Liverpul»dan ketishi haqida gapirdi",
       "body": "«Real» himoyachisi Ibrahima Konate o'tgan yozda «Liverpul»dan ketishi borasidagi tafsilotlar haqida fikr bildirdi.\n\n«U yerda aslida nima yuz berganini aytib bera olamanmi-yo'qmi, bilmayman. Faqat shuni ayta olamanki, barchasi muxlislar o'ylagandek bo'lmagan. Lekin mening orzuim ham amalga oshdi. Yakunda men juda baxtliman va o'z vaqti kelganda barchasini gapirib beraman», — dedi himoyachi.\n\nKonate «Liverpul» muxlislari bilan ajoyib munosabatda ekanini, hamon sobiq jamoasi o'yinlarini kuzatib borishini hamda ijtimoiy tarmoqlardagi gap-so'zlarga e'tibor bermasligini qo'shimcha qildi.",
@@ -1269,6 +1261,10 @@
       {
         "short": "Shmeyxel VAR tizimidan voz kechishni taklif qildi",
         "link": "https://t.me/premliga_uz/1438"
+      },
+      {
+        "short": "Evra Pogbaning so'zlariga keskin javob berdi",
+        "link": "https://t.me/premliga_uz/1439"
       }
     ]
   },
