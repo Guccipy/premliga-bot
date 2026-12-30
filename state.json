@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481593,
       1117481598,
       1117481603,
       1117481610,
@@ -602,7 +601,8 @@
       1117531631,
       1117531680,
       1117531704,
-      1117531720
+      1117531720,
+      1117531762
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi"
   ],
   "queue": [],
-  "gemini_next": 1798664555.8630443,
+  "gemini_next": 1798665529.6879396,
   "recent_originals": [
     "Азар считает, что был не хуже Роналду по игровым качествам: «Мне не в чем было ему завидовать. Чего я не мог, так это забивать по три гола за матч»",
     "«МЮ» – 4-й в топ-5 лиг Европы по недобору голов относительно xG, «Ливерпуль» – 6-й, «Тоттенхэм» – 9-й. В топ-10 вошли 7 клубов АПЛ",
@@ -1167,5 +1167,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-30"
+  "digest_sent": "2026-12-30",
+  "last_error": "2026-12-30 21:08 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
