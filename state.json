@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481261,
       1117481346,
       1117481379,
       1117481414,
@@ -602,7 +601,8 @@
       1117530887,
       1117530897,
       1117530919,
-      1117530992
+      1117530992,
+      1117531116
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚽️ Joao Pedro «Koventri»ga qarshi o‘yinda xet-trik qayd etdi. Hujumchi jarohatidan so‘ng ilk bor «Chelsi» asosiy tarkibida maydonga tushdi",
     "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
     "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
     "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
@@ -897,12 +896,12 @@
     "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
     "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
     "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
-    "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»"
+    "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»",
+    "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi"
   ],
   "queue": [],
-  "gemini_next": 1798639574.9594738,
+  "gemini_next": 1798644640.3250046,
   "recent_originals": [
-    "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой",
     "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
     "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания",
     "Дзюба об интересе «Тоттенхэма»: «Зенит» обрубил сразу, Медведев и Миллер сказали: «Ты с ума сошел». С «Вест Хэмом» Дюков и Семак дали добро, меня после ЧМ могли забрать за 15-20 млн евро»",
@@ -1051,7 +1050,8 @@
     "Агент Батракова об увеличении отступных до 85 млн евро: «Турецкая пресса раньше времени дает новости. Интерес топ-клубов увеличится, если Алексей будет так же играть»",
     "Райя об АПЛ: «Уровень растет, нам приходится постоянно адаптироваться. Недостаточно того, что в прошлом сезоне – меняется темп, уровень мастерства игроков»",
     "«Ноттингем Форест» обсуждает трансфер Араухо из «Спортинга». «Милан» интересовался латералем",
-    "Арбелоа о возможной отставке из «Фулхэма»: «Я подходящий человек, у нас с клубом царит согласие. Я работаю, чтобы добиться лучших результатов против «Арсенала»"
+    "Арбелоа о возможной отставке из «Фулхэма»: «Я подходящий человек, у нас с клубом царит согласие. Я работаю, чтобы добиться лучших результатов против «Арсенала»",
+    "«Тоттенхэм» может подписать Варелу из «Монцы» за 30 млн евро. «Арсенал» также претендовал на второго бомбардира Серии А"
   ],
   "daily": {
     "2026-12-29": [
@@ -1240,6 +1240,10 @@
       {
         "short": "Arbeloa «Fulxem»dagi iste'fosi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1467"
+      },
+      {
+        "short": "Tottenxem Varelani sotib olishi mumkin",
+        "link": "https://t.me/premliga_uz/1468"
       }
     ]
   },
