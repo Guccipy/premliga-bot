@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Eden Azar: «Terri mendan himoyaga qaytishni so'ramagan deb o'ylaysizmi? Men esa: «Ba'zan kimgadir moslashish ham kerak», deb javob berardim. Mudofaaga kuch sarflasam, hujumga holim qolmasdi»",
-      "short": "Azar Terri va himoyaga qaytish haqida gapirdi",
-      "body": "«Chelsi»ning sobiq yarimhimoyachisi Eden Azar o'z vaqtida jamoa sardori Jon Terri iltimos qilganiga qaramay, himoyada o'ynashdan bosh tortganini xotirladi.\n\n«Himoyachilarim ba'zida birgalikda bu haqda aytishardi. Terri orqaga qaytishimni so'ramagan deb o'ylaysizmi? So'ragan. Men esa: «Ba'zan kimgadir moslashish ham kerak», deb javob qaytarardim.\n\nLekin orqaga qaytmasdim, aks holda oldinga o'tolmasdim. Himoyaga yordam berish uchun ortiqcha kuch sarflasam, hujumga quvvatim qolmasdi. Murabbiy ham moslashishi shart, axir jamoasida qanday o'yinchilar borligini biladi-ku», — dedi Azar.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/184/6/share/7d3544_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531846-eden-azar-dumaete-terri-ne-prosil-menya-vozvrashhatsya-v-zashhitu-a-ya.html"
-    },
-    {
       "title": "🟥 Mingz «Aston Villa» — «Liverpul» o'yinining 1-bo'limida Mak Allisterning boldiriga butsasining tag qismi bilan zarba bergani uchun chetlatildi",
       "short": "Mingz Mak Allisterga zarba bergani uchun chetlatildi",
       "body": "«Liverpul»ga qarshi uchrashuvning birinchi taymi yakunida «Aston Villa» maydonda bir kishi kam bo'lib qoldi.\n\n38-daqiqada himoyachi Tayron Mingz butsasining tishlari bilan Aleksis Mak Allisterning boldir qismiga zarba berdi. Bosh hakam Endi Medli dastlab ingliz futbolchisiga sariq kartochka ko'rsatgan edi, biroq takroriy lavhani ko'rib chiqqach, uni qizilga almashtirdi.\n\n«Aston Villa» dastlabki bo'limni 2:1 hisobidagi g'alaba bilan yakunladi.",
@@ -1197,6 +1189,10 @@
       {
         "short": "Keza «Roma»ga ijaraga o'tishi mumkin",
         "link": "https://t.me/premliga_uz/1484"
+      },
+      {
+        "short": "Azar Terri va himoyaga qaytish haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1485"
       }
     ]
   },
