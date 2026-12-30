@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481251,
       1117481261,
       1117481346,
       1117481379,
@@ -602,7 +601,8 @@
       1117530797,
       1117530887,
       1117530897,
-      1117530919
+      1117530919,
+      1117530992
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Arteta «Kristal Pelas»ga qarshi o‘yin oldidan: «G‘alaba qozonishimizni bilsam, 3:2 hisobini afzal ko‘rardim. Ammo gol o‘tkazmasdan uchta to‘p kiritishni va o‘yinni to‘liq nazorat qilishni xohlayman»",
     "⚽️ Joao Pedro «Koventri»ga qarshi o‘yinda xet-trik qayd etdi. Hujumchi jarohatidan so‘ng ilk bor «Chelsi» asosiy tarkibida maydonga tushdi",
     "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
     "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
@@ -897,12 +896,12 @@
     "🎮 «Chelsi» tarkib sizdirilishiga qarshi kurashish uchun futbolchilar va xodimlardan fentezi-akkauntlarini o‘chirishni talab qildi. Rodjersning tanlovidan Joao Pedroning «Koventri»ga qarshi asosiy tarkibda tushishi ma'lum bo‘lgandi",
     "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
     "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
-    "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi"
+    "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
+    "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»"
   ],
   "queue": [],
-  "gemini_next": 1798634716.7817106,
+  "gemini_next": 1798639574.9594738,
   "recent_originals": [
-    "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
     "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой",
     "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
     "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания",
@@ -1051,7 +1050,8 @@
     "«Челси» потребовал у игроков и сотрудников удалить фэнтези аккаунты для борьбы с утечками. По команде Роджерса стало понятно, что Жоао Педро выйдет в старте против «Ковентри»",
     "Агент Батракова об увеличении отступных до 85 млн евро: «Турецкая пресса раньше времени дает новости. Интерес топ-клубов увеличится, если Алексей будет так же играть»",
     "Райя об АПЛ: «Уровень растет, нам приходится постоянно адаптироваться. Недостаточно того, что в прошлом сезоне – меняется темп, уровень мастерства игроков»",
-    "«Ноттингем Форест» обсуждает трансфер Араухо из «Спортинга». «Милан» интересовался латералем"
+    "«Ноттингем Форест» обсуждает трансфер Араухо из «Спортинга». «Милан» интересовался латералем",
+    "Арбелоа о возможной отставке из «Фулхэма»: «Я подходящий человек, у нас с клубом царит согласие. Я работаю, чтобы добиться лучших результатов против «Арсенала»"
   ],
   "daily": {
     "2026-12-29": [
@@ -1236,6 +1236,10 @@
       {
         "short": "«Nottingem» Arauxo transferini muhokama qilmoqda",
         "link": "https://t.me/premliga_uz/1466"
+      },
+      {
+        "short": "Arbeloa «Fulxem»dagi iste'fosi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1467"
       }
     ]
   },
