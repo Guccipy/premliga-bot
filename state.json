@@ -899,16 +899,7 @@
     "🗣 Eden Azar: «Terri mendan himoyaga qaytishni so'ramagan deb o'ylaysizmi? Men esa: «Ba'zan kimgadir moslashish ham kerak», deb javob berardim. Mudofaaga kuch sarflasam, hujumga holim qolmasdi»",
     "🟥 Mingz «Aston Villa» — «Liverpul» o'yinining 1-bo'limida Mak Allisterning boldiriga butsasining tag qismi bilan zarba bergani uchun chetlatildi"
   ],
-  "queue": [
-    {
-      "title": "🟥 Mingz «Aston Villa» — «Liverpul» o'yinining 1-bo'limida Mak Allisterning boldiriga butsasining tag qismi bilan zarba bergani uchun chetlatildi",
-      "short": "Mingz Mak Allisterga zarba bergani uchun chetlatildi",
-      "body": "«Liverpul»ga qarshi uchrashuvning birinchi taymi yakunida «Aston Villa» maydonda bir kishi kam bo'lib qoldi.\n\n38-daqiqada himoyachi Tayron Mingz butsasining tishlari bilan Aleksis Mak Allisterning boldir qismiga zarba berdi. Bosh hakam Endi Medli dastlab ingliz futbolchisiga sariq kartochka ko'rsatgan edi, biroq takroriy lavhani ko'rib chiqqach, uni qizilga almashtirdi.\n\n«Aston Villa» dastlabki bo'limni 2:1 hisobidagi g'alaba bilan yakunladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/186/6/share/bf18a7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531866-mingz-udalen-za-udar-shipami-v-golen-mak-allisteru-v-1-m-tajme-igry-as.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798670165.4428174,
   "recent_originals": [
     "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду",
@@ -1193,6 +1184,10 @@
       {
         "short": "Azar Terri va himoyaga qaytish haqida gapirdi",
         "link": "https://t.me/premliga_uz/1485"
+      },
+      {
+        "short": "Mingz Mak Allisterga zarba bergani uchun chetlatildi",
+        "link": "https://t.me/premliga_uz/1486"
       }
     ]
   },
