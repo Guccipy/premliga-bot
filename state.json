@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481489,
-      1117481508,
       1117481532,
       1117481537,
       1117481567,
@@ -602,7 +600,9 @@
       1117531239,
       1117531273,
       1117531313,
-      1117531369
+      1117531369,
+      1117531530,
+      1117531561
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
-    "🧤 «MYu» chempionatda ilk bor quruq o‘yin o‘tkazdi va buni Angliya top-4 divizionidagi 92 klub orasida eng oxirgi bo‘lib bajardi. Lammens 17 o‘yinda 35 ta gol o‘tkazib yubordi",
     "🅰️ Brunuda 2026-yilda APLda 19 ta golli uzatma bor. Bir yilda faqat Ozilda ko‘proq bo‘lgan — 2015-yilda 20 ta",
     "📊 Bruno APLda Reshfordga 15-golli uzatmasini berdi — bu «MYu» rekordi. Giggsda Kolga 14 ta pas bor edi",
     "🗣 Maguayr «Nottingem» bilan 2:0 haqida: «Bu ham «MYu», ham muxlislar uchun qiyin davr edi. Ularni Rojdestvoda xursand qildik»",
@@ -897,13 +895,22 @@
     "🗣 Pochettino Balogunning diskvalifikatsiyasi bekor qilingani haqida: «Hamma narsa aslida qanday bo‘lganini kim biladi deysiz? AQSh federatsiyasi yuristlari boshqa o‘yinchilarga yordam bergan qoidadan foydalanishdi»",
     "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
     "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida",
-    "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»"
+    "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»",
+    "👔 Remzi «Bristol Siti» bosh murabbiyi etib tayinlandi. Jamoa Chempionshipda oxiridan bitta oldingi o‘rinda bormoqda",
+    "🗣 Ferdinand Nusa o‘rniga Vinisiusni «Arsenal»ga olgan bo‘lardi: «U «Oltin to‘p»ni olishi kerak bo‘lgan yili aqlbovar qilmas ishlarni qilgandi»"
   ],
-  "queue": [],
-  "gemini_next": 1798655101.8555582,
+  "queue": [
+    {
+      "title": "🗣 Ferdinand Nusa o‘rniga Vinisiusni «Arsenal»ga olgan bo‘lardi: «U «Oltin to‘p»ni olishi kerak bo‘lgan yili aqlbovar qilmas ishlarni qilgandi»",
+      "short": "Ferdinand Vinisiusni «Arsenal»ga munosib ko‘rdi",
+      "body": "«Manchestr Yunayted» sobiq himoyachisi Rio Ferdinand «Arsenal»ga Vinisius Junior yoki Antonio Nusadan qaysi birini tanlash haqidagi savolga javob berdi.\n\n«Moslashuv haqida gap ketsa, hozir Nusani tanlagan bo‘lardim. U har hafta o‘ynamoqda. Lekin Vinisius kabi futbolchining isbotlangan mahoratiga qarshi borish qiyin. Menimcha, u «Oltin to‘p»ni olishi kerak bo‘lgan yili ko‘rsatgan o‘yini shunchaki aqlbovar qilmas edi. Agar u o‘sha formasiga qaytsa, u bilan barcha sovrinlarni yutasiz», — dedi Ferdinand.\n\nRioning ta'kidlashicha, bunday transfer klub uchun katta bayonot bo‘ladi va u jamoaga mukammal darajada mos tushadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/156/1/share/1f9ca3_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117531561-ferdinand-vzyal-by-v-arsenal-vinisiusa-a-ne-nusu-on-tvoril-nechto-neve.html"
+    }
+  ],
+  "gemini_next": 1798659668.4643602,
   "recent_originals": [
-    "Романо: «Манчестер Юнайтед» планирует два-три январских трансфера по запросу Почеттино",
-    "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
     "Ван Дейк может пропустить матч с «Халлом» из-за травмы, Собослаи и Муньос – из-за болезни. Араухо дисквалифицирован",
     "«Барколя нужно время, и «Ливерпуль» получит отдачу от инвестиций. Виртц уже играет гораздо лучше – остальным игрокам надо подтянуться до его уровня». Экс-хавбек «красных» Хатчинсон о клубе",
     "Фердинанд опросил легенд футбола, верят ли они в вылет «МЮ» из АПЛ – Эвра удивил ответом 🤯",
@@ -1051,7 +1058,9 @@
     "Почеттино об отмене бана Балогуна: «Кто знает, как все было на самом деле? Юристы федерации США воспользовались правилом, помогавшим другим игрокам»",
     "Канчельскис об АПЛ: «Головин, Глушенков, Батраков и Сафонов спокойно бы заиграли. Матвей – в топ-клубе, остальные – в команде из топ-10»",
     "Кейн, Мбаппе, Ямаль, Рафинья, Райс, Хакими, Кубарси – в символической сборной 2026-го по версии Спортса’‘",
-    "Алексис Мак Аллистер: «Мне не нравится, что «МЮ» в такой ситуации, хотя фанаты «Ливерпуля» рады, возможно. Предпочитаю, чтобы большие клубы соревновались на топ-уровне»"
+    "Алексис Мак Аллистер: «Мне не нравится, что «МЮ» в такой ситуации, хотя фанаты «Ливерпуля» рады, возможно. Предпочитаю, чтобы большие клубы соревновались на топ-уровне»",
+    "Рэмзи возглавил «Бристоль Сити». Команда идет предпоследней в Чемпионшипе",
+    "Фердинанд взял бы в «Арсенал» Винисиуса, а не Нусу: «Он творил нечто невероятное в год, когда должен был получить «Золотой мяч». Вы выиграете все трофеи, если он вернется в такую форму»"
   ],
   "daily": {
     "2026-12-29": [
@@ -1260,9 +1269,12 @@
       {
         "short": "Mak Allister «MYu» inqirozi haqida",
         "link": "https://t.me/premliga_uz/1472"
+      },
+      {
+        "short": "Remzi «Bristol Siti» bosh murabbiyi bo‘ldi",
+        "link": "https://t.me/premliga_uz/1473"
       }
     ]
   },
-  "digest_sent": "2026-12-29",
-  "last_error": "2026-12-30 18:15 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-29"
 }
