@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Azar Gvardiolaning «Siti»si haqida: «Borib 0:6 hisobida yutqazardik, to‘pga umuman teginmasding. Pep hammani shunday uslubga dasturlab qo‘ydi. Men esa bunday o‘ynay olmasdim, sehr yaratish uchun erkinlik kerak»",
-      "short": "Azar Gvardiola uslubi haqida gapirdi",
-      "body": "«Chelsi»ning sobiq yarimhimoyachisi Eden Azar Pep Gvardiolaning futbolga ta'siri haqida o‘z fikrlari bilan o‘rtoqlashdi:\n\n«Gvardiola hamma narsani o‘zgartirdi. Uning jamoalari shunchalik kuchli va taktik jihatdan tayyor ediki, u hammani shunday uslubga dasturlab qo‘ygandek edi. Uning «Siti»siga qarshi ko‘p o‘ynaganman: maydonga tusharding va to‘pga umuman teginmasding. «Chelsi» bilan u yerga borib 0:6 ga uchraganmiz. Hozir hamma undan nusxa ko‘chirishga urinmoqda.\n\nGrilish «Aston Villa»da erkinlik berilgani sababli aqlbovar qilmas darajada edi. «Siti»ga borgach esa erkinligi kamaydi. Men Gvardiola qo‘l ostida o‘ynay olmasdim, sehr yaratishim uchun maydonda erkinlik kerak», — dedi Azar.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/168/0/share/3fdee7_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531680-eden-azar-v-matche-protiv-siti-gvardioly-ty-voobshhe-ne-kasalsya-myach.html"
-    },
-    {
       "title": "🎟 «Liverpul» yoshlar toifasidagi chiptalarni vaqtincha bekor qildi. Xaridorlarning 60 foizgachasi ko‘rsatilgan yoshga to‘g‘ri kelmagan",
       "short": "«Liverpul» yoshlar chiptalarini to‘xtatdi",
       "body": "«Liverpul» imtiyozlar suiiste'mol qilingani aniqlangach, o‘yinlarga mo‘ljallangan yoshlar toifasidagi chiptalar sotuvini vaqtincha to‘xtatdi.\n\nKlub bayonotida keltirilishicha, surishtiruv natijasida yoshlar tarifi bo‘yicha xarid qilingan chiptalarning 60 foizgachasi 17 yoshdan 24 yoshgacha bo‘lgan mezonlarga mos kelmaydigan shaxslar tomonidan olingani yoki qayta sotilgani ma'lum bo‘lgan.\n\nBunday qoidabuzarliklar sababli klub qo‘shimcha abonementlar, chiptalar almashinuvi va kubok o‘yinlari doirasidagi yoshlar imtiyozini vaqtincha to‘xtatishga qaror qildi. Ayni paytda shaxsni tekshirish tizimini takomillashtirish ishlari ketmoqda.",
@@ -1177,6 +1169,10 @@
       {
         "short": "Brunu Pochettinoning talablari haqida",
         "link": "https://t.me/premliga_uz/1477"
+      },
+      {
+        "short": "Azar Gvardiola uslubi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1478"
       }
     ]
   },
