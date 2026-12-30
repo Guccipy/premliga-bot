@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117480843,
       1117480918,
       1117480931,
       1117480998,
@@ -602,7 +601,8 @@
       1117530000,
       1117530062,
       1117530120,
-      1117530130
+      1117530130,
+      1117530770
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Alisson Isakning APLdagi golsiz 7 ta o‘yini haqida: «Barcha top-futbolchilar shunday davrlarni boshdan kechiradi. «Liverpul» unga ko‘proq golli vaziyatlar yaratib berishi kerak»",
     "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)",
     "🛡 «MYu» qishda mudofaaning chap qanotini kuchaytirmoqchi. Klub «Renn»ning 40 mln yevroga baholanayotgan 21 yoshli himoyachisi Nagidaga qiziqmoqda",
     "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
@@ -897,12 +896,12 @@
     "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
     "🗣 Runi «MYu»ga Reshfordni Osimhenga almashishni taklif qildi: «Markus bu yerda qolishni xohlaydi deb o‘ylamayman. Katta summa sarflashning hojati yo‘q, bu mavsumda gap faqat tirik qolish haqida bormoqda»",
     "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
-    "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0"
+    "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
+    "⚽️ «Arsenal» APL 18-turida «Fulxem» bilan o‘ynamoqda. O‘yin boshlanishi — Toshkent vaqti bilan ertasi kuni 00:30 da"
   ],
   "queue": [],
-  "gemini_next": 1798592257.8915272,
+  "gemini_next": 1798623679.150563,
   "recent_originals": [
-    "«Челси» продлил контракт с вратарем Пендерсом до 2033 года",
     "Андрей Канчельскис: «Сафонов может стать легендой «ПСЖ». Год или два назад можно было представить Матвея в «МЮ», но сейчас они его недостойны»",
     "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)",
     "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
@@ -1051,7 +1050,8 @@
     "Арнаутович о Райсе: «Нужно перейти в «Реал» или «Барселону». «Арсенал» – топ, но представьте Деклана в связе с Беллингемом»",
     "Руни предложил «МЮ» обменять Рэшфорда на Осимхена: «Не верю, что Маркус хочет оставаться тут. И тратить большие суммы не надо, речь идет исключительно о выживании в этом сезоне»",
     "«Спартаку» предложили Санчо (Metaratings)",
-    "«Ман Сити» не проигрывает в АПЛ 8 матчей подряд – 3 победы и 5 ничьих. Сегодня – 0:0 с «Эвертоном»"
+    "«Ман Сити» не проигрывает в АПЛ 8 матчей подряд – 3 победы и 5 ничьих. Сегодня – 0:0 с «Эвертоном»",
+    "«Арсенал» играет с «Фулхэмом» в 18-м туре АПЛ. Начало матча – в 22:30"
   ],
   "daily": {
     "2026-12-29": [
@@ -1216,6 +1216,10 @@
       {
         "short": "«Man Siti» APLda 8 o'yinda mag'lub bo'lmadi",
         "link": "https://t.me/premliga_uz/1460"
+      },
+      {
+        "short": "«Arsenal» «Fulxem»ga qarshi o‘ynamoqda",
+        "link": "https://t.me/premliga_uz/1461"
       }
     ]
   },
