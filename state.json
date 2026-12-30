@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481018,
-      1117481044,
       1117481107,
       1117481218,
       1117481251,
@@ -602,7 +600,9 @@
       1117530770,
       1117530786,
       1117530827,
-      1117530834
+      1117530834,
+      1117530797,
+      1117530887
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Tottenxem» qishda Gakponi sotib olmoqchi. Bir hafta oldin «Liverpul» hujumchisi «shporlar»ga qarshi o‘yinda dubl qayd etgandi (Foot Mercato)",
-    "🛡 «MYu» qishda mudofaaning chap qanotini kuchaytirmoqchi. Klub «Renn»ning 40 mln yevroga baholanayotgan 21 yoshli himoyachisi Nagidaga qiziqmoqda",
     "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
     "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda",
     "🗣 Arteta «Kristal Pelas»ga qarshi o‘yin oldidan: «G‘alaba qozonishimizni bilsam, 3:2 hisobini afzal ko‘rardim. Ammo gol o‘tkazmasdan uchta to‘p kiritishni va o‘yinni to‘liq nazorat qilishni xohlayman»",
@@ -897,13 +895,22 @@
     "🗣 Runi «MYu»ga Reshfordni Osimhenga almashishni taklif qildi: «Markus bu yerda qolishni xohlaydi deb o‘ylamayman. Katta summa sarflashning hojati yo‘q, bu mavsumda gap faqat tirik qolish haqida bormoqda»",
     "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
     "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
-    "⚽️ «Arsenal» APL 18-turida «Fulxem» bilan o‘ynamoqda. O‘yin boshlanishi — Toshkent vaqti bilan ertasi kuni 00:30 da"
+    "⚽️ «Arsenal» APL 18-turida «Fulxem» bilan o‘ynamoqda. O‘yin boshlanishi — Toshkent vaqti bilan ertasi kuni 00:30 da",
+    "🎮 «Chelsi» tarkib sizdirilishiga qarshi kurashish uchun futbolchilar va xodimlardan fentezi-akkauntlarini o‘chirishni talab qildi. Rodjersning tanlovidan Joao Pedroning «Koventri»ga qarshi asosiy tarkibda tushishi ma'lum bo‘lgandi",
+    "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»"
   ],
-  "queue": [],
-  "gemini_next": 1798624780.5417657,
+  "queue": [
+    {
+      "title": "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
+      "short": "Batrakovning agenti tovon puli haqida gapirdi",
+      "body": "Aleksey Batrakovning agenti Vladimir Kuzmichyov «Galatasaray» bilan muzokaralar hamda shartnomadagi tovon pulini 85 million yevrogacha oshirish haqidagi xabarlarga munosabat bildirdi.\n\nUning ta'kidlashicha, Turkiya OAV ba'zan xabarlarni muddatidan ilgari tarqatadi, shu sababli matbuotda chiqayotgan xabarlarga bosiqlik bilan qarash kerak. Agent klub rahbariyati bilan uchrashganini va suhbatlashganini tasdiqladi.\n\nShuningdek, Kuzmichyov Yevropa top-klublari, jumladan «Barselona» va «Liverpul»ning futbolchiga bo‘lgan qiziqishi haqidagi savolga javob berar ekan, hozircha aniq gap borilmaganini, ammo Aleksey ushbu darajada o‘ynashda davom etsa, unga bo‘lgan qiziqish yanada ortishini aytdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/088/7/share/df4f9a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117530887-agent-batrakova-ob-uvelichenii-otstupnyx-do-85-mln-evro-tureczkaya-pre.html"
+    }
+  ],
+  "gemini_next": 1798629656.6850562,
   "recent_originals": [
-    "Андрей Канчельскис: «Сафонов может стать легендой «ПСЖ». Год или два назад можно было представить Матвея в «МЮ», но сейчас они его недостойны»",
-    "«Рома» хочет арендовать Доргу у «МЮ» с правом выкупа (Бен Джейкобс)",
     "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
     "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»",
     "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
@@ -1051,7 +1058,9 @@
     "Руни предложил «МЮ» обменять Рэшфорда на Осимхена: «Не верю, что Маркус хочет оставаться тут. И тратить большие суммы не надо, речь идет исключительно о выживании в этом сезоне»",
     "«Спартаку» предложили Санчо (Metaratings)",
     "«Ман Сити» не проигрывает в АПЛ 8 матчей подряд – 3 победы и 5 ничьих. Сегодня – 0:0 с «Эвертоном»",
-    "«Арсенал» играет с «Фулхэмом» в 18-м туре АПЛ. Начало матча – в 22:30"
+    "«Арсенал» играет с «Фулхэмом» в 18-м туре АПЛ. Начало матча – в 22:30",
+    "«Челси» потребовал у игроков и сотрудников удалить фэнтези аккаунты для борьбы с утечками. По команде Роджерса стало понятно, что Жоао Педро выйдет в старте против «Ковентри»",
+    "Агент Батракова об увеличении отступных до 85 млн евро: «Турецкая пресса раньше времени дает новости. Интерес топ-клубов увеличится, если Алексей будет так же играть»"
   ],
   "daily": {
     "2026-12-29": [
@@ -1220,9 +1229,12 @@
       {
         "short": "«Arsenal» «Fulxem»ga qarshi o‘ynamoqda",
         "link": "https://t.me/premliga_uz/1461"
+      },
+      {
+        "short": "«Chelsi» fentezi-akkauntlarni o‘chirishni talab qildi",
+        "link": "https://t.me/premliga_uz/1462"
       }
     ]
   },
-  "digest_sent": "2026-12-29",
-  "last_error": "2026-12-30 09:49 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-29"
 }
