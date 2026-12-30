@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481107,
-      1117481218,
       1117481251,
       1117481261,
       1117481346,
@@ -602,7 +600,9 @@
       1117530827,
       1117530834,
       1117530797,
-      1117530887
+      1117530887,
+      1117530897,
+      1117530919
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "⚠️ Arbeloa «Fulxem»dan bo‘shatilishi mumkin. Klubdagi vaziyat aniq yo‘nalish yo‘qligi bilan ta'riflanmoqda, bir nechta futbolchilar norozi",
-    "🚌 «MYu» «Nottingem»ga qarshi o‘yindan 4,5 soat oldin «Old Trafford»ga yetib keldi. Klub muxlislar noroziligidan xavfsiramoqda",
     "🗣 Arteta «Kristal Pelas»ga qarshi o‘yin oldidan: «G‘alaba qozonishimizni bilsam, 3:2 hisobini afzal ko‘rardim. Ammo gol o‘tkazmasdan uchta to‘p kiritishni va o‘yinni to‘liq nazorat qilishni xohlayman»",
     "⚽️ Joao Pedro «Koventri»ga qarshi o‘yinda xet-trik qayd etdi. Hujumchi jarohatidan so‘ng ilk bor «Chelsi» asosiy tarkibida maydonga tushdi",
     "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
@@ -897,13 +895,22 @@
     "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
     "⚽️ «Arsenal» APL 18-turida «Fulxem» bilan o‘ynamoqda. O‘yin boshlanishi — Toshkent vaqti bilan ertasi kuni 00:30 da",
     "🎮 «Chelsi» tarkib sizdirilishiga qarshi kurashish uchun futbolchilar va xodimlardan fentezi-akkauntlarini o‘chirishni talab qildi. Rodjersning tanlovidan Joao Pedroning «Koventri»ga qarshi asosiy tarkibda tushishi ma'lum bo‘lgandi",
-    "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»"
+    "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
+    "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
+    "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi"
   ],
-  "queue": [],
-  "gemini_next": 1798629656.6850562,
+  "queue": [
+    {
+      "title": "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
+      "short": "«Nottingem» Arauxo transferini muhokama qilmoqda",
+      "body": "«Nottingem Forest» «Sporting»dan Maksimiliano Arauxoning transferi bo‘yicha muzokaralar olib bormoqda. Bitim summasi taxminan 40 million funtni tashkil etishi mumkin.\n\nJamoa bosh murabbiyi Oliver Glasner yanvardagi transfer oynasi oldidan chap qanot himoyachisi pozitsiyasini ustuvor yo‘nalish deb belgiladi. Futbolchining shartnomasida 67 million funt tovon puli ko‘rsatilgan bo‘lsa-da, «Sporting» narxni pasaytirish bo‘yicha muzokaralarga tayyor.\n\n26 yoshli Arauxoga avvalroq «Milan» ham qiziqish bildirgan edi. Muqobil variantlar sifatida «Bryugge»dan Xoakin Seys hamda «Manchester Siti»dan Rayan Ait-Nuri nomzodlari ko‘rib chiqilgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/091/9/share/df7121_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117530919-nottingem-forest-obsuzhdaet-transfer-arauxo-iz-sportinga-milan-interes.html"
+    }
+  ],
+  "gemini_next": 1798634716.7817106,
   "recent_originals": [
-    "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
-    "Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назвать лишь Холанда. Он может стать тем самым X-фактором, чтобы вывести команду на новый уровень»",
     "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
     "Эллиотт сообщил «Валенсии», что хочет прервать аренду. Если это произойдет, «Ливерпуль» будет искать хавбеку новый клуб зимой",
     "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
@@ -1051,7 +1058,9 @@
     "«Ман Сити» не проигрывает в АПЛ 8 матчей подряд – 3 победы и 5 ничьих. Сегодня – 0:0 с «Эвертоном»",
     "«Арсенал» играет с «Фулхэмом» в 18-м туре АПЛ. Начало матча – в 22:30",
     "«Челси» потребовал у игроков и сотрудников удалить фэнтези аккаунты для борьбы с утечками. По команде Роджерса стало понятно, что Жоао Педро выйдет в старте против «Ковентри»",
-    "Агент Батракова об увеличении отступных до 85 млн евро: «Турецкая пресса раньше времени дает новости. Интерес топ-клубов увеличится, если Алексей будет так же играть»"
+    "Агент Батракова об увеличении отступных до 85 млн евро: «Турецкая пресса раньше времени дает новости. Интерес топ-клубов увеличится, если Алексей будет так же играть»",
+    "Райя об АПЛ: «Уровень растет, нам приходится постоянно адаптироваться. Недостаточно того, что в прошлом сезоне – меняется темп, уровень мастерства игроков»",
+    "«Ноттингем Форест» обсуждает трансфер Араухо из «Спортинга». «Милан» интересовался латералем"
   ],
   "daily": {
     "2026-12-29": [
@@ -1228,6 +1237,10 @@
       {
         "short": "Batrakovning agenti tovon puli haqida gapirdi",
         "link": "https://t.me/premliga_uz/1464"
+      },
+      {
+        "short": "Rayya APL darajasi va moslashish haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1465"
       }
     ]
   },
