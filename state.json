@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481457,
       1117481489,
       1117481508,
       1117481532,
@@ -602,7 +601,8 @@
       1117531209,
       1117531239,
       1117531273,
-      1117531313
+      1117531313,
+      1117531369
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
     "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
     "🧤 «MYu» chempionatda ilk bor quruq o‘yin o‘tkazdi va buni Angliya top-4 divizionidagi 92 klub orasida eng oxirgi bo‘lib bajardi. Lammens 17 o‘yinda 35 ta gol o‘tkazib yubordi",
     "🅰️ Brunuda 2026-yilda APLda 19 ta golli uzatma bor. Bir yilda faqat Ozilda ko‘proq bo‘lgan — 2015-yilda 20 ta",
@@ -897,12 +896,12 @@
     "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi",
     "🗣 Pochettino Balogunning diskvalifikatsiyasi bekor qilingani haqida: «Hamma narsa aslida qanday bo‘lganini kim biladi deysiz? AQSh federatsiyasi yuristlari boshqa o‘yinchilarga yordam bergan qoidadan foydalanishdi»",
     "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
-    "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida"
+    "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida",
+    "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»"
   ],
   "queue": [],
-  "gemini_next": 1798649317.793549,
+  "gemini_next": 1798653986.1696625,
   "recent_originals": [
-    "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»",
     "Романо: «Манчестер Юнайтед» планирует два-три январских трансфера по запросу Почеттино",
     "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
     "Ван Дейк может пропустить матч с «Халлом» из-за травмы, Собослаи и Муньос – из-за болезни. Араухо дисквалифицирован",
@@ -1051,7 +1050,8 @@
     "«МЮ» готов продать Амада за 50 млн фунтов зимой. Манкунианцы уведомили заинтересованные клубы (TEAMtalk)",
     "Почеттино об отмене бана Балогуна: «Кто знает, как все было на самом деле? Юристы федерации США воспользовались правилом, помогавшим другим игрокам»",
     "Канчельскис об АПЛ: «Головин, Глушенков, Батраков и Сафонов спокойно бы заиграли. Матвей – в топ-клубе, остальные – в команде из топ-10»",
-    "Кейн, Мбаппе, Ямаль, Рафинья, Райс, Хакими, Кубарси – в символической сборной 2026-го по версии Спортса’‘"
+    "Кейн, Мбаппе, Ямаль, Рафинья, Райс, Хакими, Кубарси – в символической сборной 2026-го по версии Спортса’‘",
+    "Алексис Мак Аллистер: «Мне не нравится, что «МЮ» в такой ситуации, хотя фанаты «Ливерпуля» рады, возможно. Предпочитаю, чтобы большие клубы соревновались на топ-уровне»"
   ],
   "daily": {
     "2026-12-29": [
@@ -1256,6 +1256,10 @@
       {
         "short": "Sports 2026-yil ramziy terma jamoasi",
         "link": "https://t.me/premliga_uz/1471"
+      },
+      {
+        "short": "Mak Allister «MYu» inqirozi haqida",
+        "link": "https://t.me/premliga_uz/1472"
       }
     ]
   },
