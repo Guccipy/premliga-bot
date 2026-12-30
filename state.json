@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎟 «Liverpul» yoshlar toifasidagi chiptalarni vaqtincha bekor qildi. Xaridorlarning 60 foizgachasi ko‘rsatilgan yoshga to‘g‘ri kelmagan",
-      "short": "«Liverpul» yoshlar chiptalarini to‘xtatdi",
-      "body": "«Liverpul» imtiyozlar suiiste'mol qilingani aniqlangach, o‘yinlarga mo‘ljallangan yoshlar toifasidagi chiptalar sotuvini vaqtincha to‘xtatdi.\n\nKlub bayonotida keltirilishicha, surishtiruv natijasida yoshlar tarifi bo‘yicha xarid qilingan chiptalarning 60 foizgachasi 17 yoshdan 24 yoshgacha bo‘lgan mezonlarga mos kelmaydigan shaxslar tomonidan olingani yoki qayta sotilgani ma'lum bo‘lgan.\n\nBunday qoidabuzarliklar sababli klub qo‘shimcha abonementlar, chiptalar almashinuvi va kubok o‘yinlari doirasidagi yoshlar imtiyozini vaqtincha to‘xtatishga qaror qildi. Ayni paytda shaxsni tekshirish tizimini takomillashtirish ishlari ketmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/170/4/share/94de06_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531704-liverpul-vremenno-uprazdnil-molodezhnye-lgoty-do-60-biletov-priobretal.html"
-    },
-    {
       "title": "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi",
       "short": "Maunt bir necha haftaga safdan chiqdi",
       "body": "«Manchester Yunayted» yarimhimoyachisi Meyson Maunt «Nottingem Forest»ga qarshi bahsda jarohat olib, safdan chiqdi.\n\nBu haqda jamoa bosh murabbiyi Maurisio Pochettino «Sanderlend»ga qarshi o‘yin oldidan ma'lum qildi:\n\n«Meyson bahsni kichik jarohat bilan yakunladi va bir necha haftani o‘tkazib yuboradi. Albatta, asosiy tarkib o‘zagini saqlab qolishni istagandik. Butun mavsum davomida butun jamoa muhim hisoblanadi. Endi uning o‘rniga tushadigan futbolchi o‘zini ko‘rsatadi», — dedi Pochettino.",
@@ -1173,6 +1165,10 @@
       {
         "short": "Azar Gvardiola uslubi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1478"
+      },
+      {
+        "short": "«Liverpul» yoshlar chiptalarini to‘xtatdi",
+        "link": "https://t.me/premliga_uz/1479"
       }
     ]
   },
