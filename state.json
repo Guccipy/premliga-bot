@@ -899,16 +899,7 @@
     "🎟 «Liverpul» yoshlar toifasidagi chiptalarni vaqtincha bekor qildi. Xaridorlarning 60 foizgachasi ko‘rsatilgan yoshga to‘g‘ri kelmagan",
     "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi"
   ],
-  "queue": [
-    {
-      "title": "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi",
-      "short": "Maunt bir necha haftaga safdan chiqdi",
-      "body": "«Manchester Yunayted» yarimhimoyachisi Meyson Maunt «Nottingem Forest»ga qarshi bahsda jarohat olib, safdan chiqdi.\n\nBu haqda jamoa bosh murabbiyi Maurisio Pochettino «Sanderlend»ga qarshi o‘yin oldidan ma'lum qildi:\n\n«Meyson bahsni kichik jarohat bilan yakunladi va bir necha haftani o‘tkazib yuboradi. Albatta, asosiy tarkib o‘zagini saqlab qolishni istagandik. Butun mavsum davomida butun jamoa muhim hisoblanadi. Endi uning o‘rniga tushadigan futbolchi o‘zini ko‘rsatadi», — dedi Pochettino.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/172/0/share/1fff24_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531720-maunt-vybyl-na-neskolko-nedel-xavbek-myu-poluchil-travmu-v-matche-s-no.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798664555.8630443,
   "recent_originals": [
     "Азар считает, что был не хуже Роналду по игровым качествам: «Мне не в чем было ему завидовать. Чего я не мог, так это забивать по три гола за матч»",
@@ -1169,6 +1160,10 @@
       {
         "short": "«Liverpul» yoshlar chiptalarini to‘xtatdi",
         "link": "https://t.me/premliga_uz/1479"
+      },
+      {
+        "short": "Maunt bir necha haftaga safdan chiqdi",
+        "link": "https://t.me/premliga_uz/1480"
       }
     ]
   },
