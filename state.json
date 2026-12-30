@@ -900,7 +900,7 @@
     "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»"
   ],
   "queue": [],
-  "gemini_next": 1798653986.1696625,
+  "gemini_next": 1798655101.8555582,
   "recent_originals": [
     "Романо: «Манчестер Юнайтед» планирует два-три январских трансфера по запросу Почеттино",
     "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
@@ -1263,5 +1263,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-29"
+  "digest_sent": "2026-12-29",
+  "last_error": "2026-12-30 18:15 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
