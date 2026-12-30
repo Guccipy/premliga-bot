@@ -899,16 +899,7 @@
     "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
     "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi"
   ],
-  "queue": [
-    {
-      "title": "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
-      "short": "«Nottingem» Arauxo transferini muhokama qilmoqda",
-      "body": "«Nottingem Forest» «Sporting»dan Maksimiliano Arauxoning transferi bo‘yicha muzokaralar olib bormoqda. Bitim summasi taxminan 40 million funtni tashkil etishi mumkin.\n\nJamoa bosh murabbiyi Oliver Glasner yanvardagi transfer oynasi oldidan chap qanot himoyachisi pozitsiyasini ustuvor yo‘nalish deb belgiladi. Futbolchining shartnomasida 67 million funt tovon puli ko‘rsatilgan bo‘lsa-da, «Sporting» narxni pasaytirish bo‘yicha muzokaralarga tayyor.\n\n26 yoshli Arauxoga avvalroq «Milan» ham qiziqish bildirgan edi. Muqobil variantlar sifatida «Bryugge»dan Xoakin Seys hamda «Manchester Siti»dan Rayan Ait-Nuri nomzodlari ko‘rib chiqilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/091/9/share/df7121_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117530919-nottingem-forest-obsuzhdaet-transfer-arauxo-iz-sportinga-milan-interes.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798634716.7817106,
   "recent_originals": [
     "«Динамо» предложило 19 млн евро за Данило. Хавбек «Ботафого» не хочет переходить в Россию (Globo)",
@@ -1241,6 +1232,10 @@
       {
         "short": "Rayya APL darajasi va moslashish haqida gapirdi",
         "link": "https://t.me/premliga_uz/1465"
+      },
+      {
+        "short": "«Nottingem» Arauxo transferini muhokama qilmoqda",
+        "link": "https://t.me/premliga_uz/1466"
       }
     ]
   },
