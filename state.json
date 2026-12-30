@@ -899,16 +899,7 @@
     "🎮 «Chelsi» tarkib sizdirilishiga qarshi kurashish uchun futbolchilar va xodimlardan fentezi-akkauntlarini o‘chirishni talab qildi. Rodjersning tanlovidan Joao Pedroning «Koventri»ga qarshi asosiy tarkibda tushishi ma'lum bo‘lgandi",
     "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
-      "short": "Batrakovning agenti tovon puli haqida gapirdi",
-      "body": "Aleksey Batrakovning agenti Vladimir Kuzmichyov «Galatasaray» bilan muzokaralar hamda shartnomadagi tovon pulini 85 million yevrogacha oshirish haqidagi xabarlarga munosabat bildirdi.\n\nUning ta'kidlashicha, Turkiya OAV ba'zan xabarlarni muddatidan ilgari tarqatadi, shu sababli matbuotda chiqayotgan xabarlarga bosiqlik bilan qarash kerak. Agent klub rahbariyati bilan uchrashganini va suhbatlashganini tasdiqladi.\n\nShuningdek, Kuzmichyov Yevropa top-klublari, jumladan «Barselona» va «Liverpul»ning futbolchiga bo‘lgan qiziqishi haqidagi savolga javob berar ekan, hozircha aniq gap borilmaganini, ammo Aleksey ushbu darajada o‘ynashda davom etsa, unga bo‘lgan qiziqish yanada ortishini aytdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/088/7/share/df4f9a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117530887-agent-batrakova-ob-uvelichenii-otstupnyx-do-85-mln-evro-tureczkaya-pre.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798629656.6850562,
   "recent_originals": [
     "Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и наслаждаются им. Если мы кого-то и подпишем, они должны проявить себя здесь и сейчас»",
@@ -1233,6 +1224,10 @@
       {
         "short": "«Chelsi» fentezi-akkauntlarni o‘chirishni talab qildi",
         "link": "https://t.me/premliga_uz/1462"
+      },
+      {
+        "short": "Batrakovning agenti tovon puli haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1464"
       }
     ]
   },
