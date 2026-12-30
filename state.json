@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📈 «Komo» tarkibi bir yilda 296 mln yevroga qimmatlashdi — 2026-yilda hammadan ko'p. «Man Siti» — 2-o'rinda, «Barselona» — 5, «PSJ» — 8-o'rinda",
-      "short": "«Komo» tarkibi bir yilda 296 mln yevroga qimmatladi",
-      "body": "Transfermarkt o'tgan bir yil davomida tarkibi eng ko'p qimmatlashgan klublarni e'lon qildi. Reytingda 1-o'rinni 2026-yilda 296 mln yevro qo'shgan «Komo» egalladi. Italiya klubining jami narxi 623 mln yevroga yetdi.\n\nYetakchi o'nlikka «Man Siti» (+286 mln, jami 1,5 mlrd), «Xall» (+253 mln), «Brayton» (+231 mln), «Barselona» (+230 mln), «Bornmut» (+220 mln), «Brentford» (+198 mln), «PSJ» (+190 mln), «Koventri» (+189 mln) va «Lids» (+169 mln) kirdi.\n\n«Real Madrid» tarkibi esa «Latsio» singari 116 mln yevroga qimmatlashib, 19-o'rindan joy oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/178/9/share/af71b1_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531789-sostav-komo-podorozhal-na-296-mln-za-god-eto-luchshij-rezultat-v-2026-.html"
-    },
-    {
       "title": "👀 Keza «Roma»ga o'tishi mumkin. «Liverpul» yarimhimoyachini ijaraga qo'yib yuborishga tayyor (Corriere dello Sport)",
       "short": "Keza «Roma»ga ijaraga o'tishi mumkin",
       "body": "«Liverpul» yarimhimoyachisi Federiko Keza A Seriyaga qaytishi mumkin. Corriere dello Sport xabariga ko'ra, 29 yoshli futbolchi «Roma»ga o'tishga yaqin turibdi. Mersisaydliklar uni ijaraga berish variantini istisno etmayapti.\n\nJoriy mavsumda Keza «Liverpul» safida APLning faqat 2 ta uchrashuvida maydonga tushib, jami bor-yo'g'i 10 daqiqa harakat qildi.\n\nKlub Kiezani 2024-yilda «Yuventus»dan 15 million yevro evaziga xarid qilgan edi, uning shartnomasi 2028-yilgacha mo'ljallangan.",
@@ -1205,6 +1197,10 @@
       {
         "short": "Brunu «Sanderlend»ga penaltidan gol ura olmadi",
         "link": "https://t.me/premliga_uz/1482"
+      },
+      {
+        "short": "«Komo» tarkibi bir yilda 296 mln yevroga qimmatladi",
+        "link": "https://t.me/premliga_uz/1483"
       }
     ]
   },
