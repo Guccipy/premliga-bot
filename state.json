@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "👀 Keza «Roma»ga o'tishi mumkin. «Liverpul» yarimhimoyachini ijaraga qo'yib yuborishga tayyor (Corriere dello Sport)",
-      "short": "Keza «Roma»ga ijaraga o'tishi mumkin",
-      "body": "«Liverpul» yarimhimoyachisi Federiko Keza A Seriyaga qaytishi mumkin. Corriere dello Sport xabariga ko'ra, 29 yoshli futbolchi «Roma»ga o'tishga yaqin turibdi. Mersisaydliklar uni ijaraga berish variantini istisno etmayapti.\n\nJoriy mavsumda Keza «Liverpul» safida APLning faqat 2 ta uchrashuvida maydonga tushib, jami bor-yo'g'i 10 daqiqa harakat qildi.\n\nKlub Kiezani 2024-yilda «Yuventus»dan 15 million yevro evaziga xarid qilgan edi, uning shartnomasi 2028-yilgacha mo'ljallangan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/183/3/share/cfa31d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531833-keza-mozhet-perejti-v-romu-liverpul-gotov-otpustit-xavbeka-v-arendu-co.html"
-    },
-    {
       "title": "🗣 Eden Azar: «Terri mendan himoyaga qaytishni so'ramagan deb o'ylaysizmi? Men esa: «Ba'zan kimgadir moslashish ham kerak», deb javob berardim. Mudofaaga kuch sarflasam, hujumga holim qolmasdi»",
       "short": "Azar Terri va himoyaga qaytish haqida gapirdi",
       "body": "«Chelsi»ning sobiq yarimhimoyachisi Eden Azar o'z vaqtida jamoa sardori Jon Terri iltimos qilganiga qaramay, himoyada o'ynashdan bosh tortganini xotirladi.\n\n«Himoyachilarim ba'zida birgalikda bu haqda aytishardi. Terri orqaga qaytishimni so'ramagan deb o'ylaysizmi? So'ragan. Men esa: «Ba'zan kimgadir moslashish ham kerak», deb javob qaytarardim.\n\nLekin orqaga qaytmasdim, aks holda oldinga o'tolmasdim. Himoyaga yordam berish uchun ortiqcha kuch sarflasam, hujumga quvvatim qolmasdi. Murabbiy ham moslashishi shart, axir jamoasida qanday o'yinchilar borligini biladi-ku», — dedi Azar.",
@@ -1201,6 +1193,10 @@
       {
         "short": "«Komo» tarkibi bir yilda 296 mln yevroga qimmatladi",
         "link": "https://t.me/premliga_uz/1483"
+      },
+      {
+        "short": "Keza «Roma»ga ijaraga o'tishi mumkin",
+        "link": "https://t.me/premliga_uz/1484"
       }
     ]
   },
