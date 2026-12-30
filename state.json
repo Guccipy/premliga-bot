@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481346,
-      1117481379,
-      1117481414,
-      1117481445,
       1117481457,
       1117481489,
       1117481508,
@@ -602,7 +598,11 @@
       1117530897,
       1117530919,
       1117530992,
-      1117531116
+      1117531116,
+      1117531209,
+      1117531239,
+      1117531273,
+      1117531313
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🚫 Flik Baldening yanvardagi ketishini taqiqladi. Himoyachi «Barsa»da qoladi (Mundo Deportivo)",
-    "🗣 Alonso «Koventri» ustidan qozonilgan 3:1 hisobidagi g‘alabadan so‘ng: ««Chelsi» ishonchli o‘ynadi va g‘alabaga loyiq edi. Jamoa sport formasini tiklayotganini ko‘rmoqdaman»",
-    "🗣 Olich Rossiyaning chetlatilishi haqida: «Mening fikrim nimanidir o‘zgartirishi dushvor. Siyosat emas, sport bilan shug‘ullanilgan avvalgi davrlarga qaytilishiga umid qilaman»",
     "👀 «MYu» Kelliga qiziqmoqda. «Yuventus» himoyachini 30 mln yevroga sotishga tayyor",
     "🗣 Alonso Fofana va «Chelsi» muxlislarining hushtakbozligi haqida: «U tushuntirishi, uzr so‘rashi va xatolari uchun javob berishi kerak»",
     "🧤 «MYu» chempionatda ilk bor quruq o‘yin o‘tkazdi va buni Angliya top-4 divizionidagi 92 klub orasida eng oxirgi bo‘lib bajardi. Lammens 17 o‘yinda 35 ta gol o‘tkazib yubordi",
@@ -897,15 +894,31 @@
     "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
     "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
     "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»",
-    "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi"
+    "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi",
+    "🗣 Pochettino Balogunning diskvalifikatsiyasi bekor qilingani haqida: «Hamma narsa aslida qanday bo‘lganini kim biladi deysiz? AQSh federatsiyasi yuristlari boshqa o‘yinchilarga yordam bergan qoidadan foydalanishdi»",
+    "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
+    "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida"
   ],
-  "queue": [],
-  "gemini_next": 1798644640.3250046,
+  "queue": [
+    {
+      "title": "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
+      "short": "Kanchelskis APLda o'ynaydiganlarni aytdi",
+      "body": "«Manchester Yunayted»ning sobiq yarimhimoyachisi Andrey Kanchelskis Angliya Premyer-ligasida to‘p surishga qodir rossiyalik futbolchilar nomini aytdi. Uning fikricha, Aleksandr Golovin, Maksim Glushenkov, Aleksey Batrakov va Matvey Safonov APLda bemalol o‘ynab keta oladi.\n\nKanchelskis Safonov top-klubda, qolgan uch futbolchi esa top-10 jamoalarda o‘ynay olishini ta'kidladi. Shuningdek, u yaqin orada bunday transferlar siyosiy sabablarga ko‘ra amalga oshmasligini qo‘shimcha qildi. Sobiq futbolchi kelajakda ulardan birini «MYu»da ko‘rishni xohlashini ham bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/127/3/share/1595c7_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117531273-kanchelskis-ob-apl-golovin-glushenkov-batrakov-i-safonov-spokojno-by-z.html"
+    },
+    {
+      "title": "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida",
+      "short": "Sports 2026-yil ramziy terma jamoasi",
+      "body": "Sports’’ nashri mualliflari 2026-yilning eng yaxshi futbolchilaridan iborat ramziy terma jamoasini shakllantirishdi.\n\nDarvozadan «Arsenal» posboni David Rayya joy oldi. Himoya chizig‘iga Mark Kukurelya («Real»), Gabriel («Arsenal»), Pau Kubarsi («Barselona») va Ashraf Hakimi («PSJ») kiritildi.\n\nYarimhimoyada Vitinya («PSJ») hamda Deklan Rays («Arsenal») joy olgan bo‘lsa, hujum chizig‘ini Rafinya, Lamin Yamal (ikkisi — «Barselona»), Kilian Mbappe («Real») va Garri Keyn («Bavariya») egalladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/131/3/share/2ad5b1_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117531313-kejn-mbappe-yamal-rafinya-rajs-xakimi-kubarsi-v-simvolicheskoj-sbornoj.html"
+    }
+  ],
+  "gemini_next": 1798649317.793549,
   "recent_originals": [
-    "Бартон помещен в одиночную камеру – он спрятал телефон в вентиляции тюрьмы. Это третий подобный случай для Джоуи: ранее у него находили «зеленую траву», еще один телефон, ТВ-приставку",
-    "Робиньо временно освободили из тюрьмы на Рождество и Новый год. Экс-футболист перешел на полуоткрытый режим отбывания наказания",
-    "Дзюба об интересе «Тоттенхэма»: «Зенит» обрубил сразу, Медведев и Миллер сказали: «Ты с ума сошел». С «Вест Хэмом» Дюков и Семак дали добро, меня после ЧМ могли забрать за 15-20 млн евро»",
-    "Зиркзе интересен «Наполи» и «Комо». «МЮ» может отдать форварда в аренду зимой",
     "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»",
     "Романо: «Манчестер Юнайтед» планирует два-три январских трансфера по запросу Почеттино",
     "«Ман Сити» купит Холмса Джуниора за 10 млн евро летом и оставит в «Жироне» в аренде. Защитник – вице-чемпион мира в составе Испании U17",
@@ -1051,7 +1064,11 @@
     "Райя об АПЛ: «Уровень растет, нам приходится постоянно адаптироваться. Недостаточно того, что в прошлом сезоне – меняется темп, уровень мастерства игроков»",
     "«Ноттингем Форест» обсуждает трансфер Араухо из «Спортинга». «Милан» интересовался латералем",
     "Арбелоа о возможной отставке из «Фулхэма»: «Я подходящий человек, у нас с клубом царит согласие. Я работаю, чтобы добиться лучших результатов против «Арсенала»",
-    "«Тоттенхэм» может подписать Варелу из «Монцы» за 30 млн евро. «Арсенал» также претендовал на второго бомбардира Серии А"
+    "«Тоттенхэм» может подписать Варелу из «Монцы» за 30 млн евро. «Арсенал» также претендовал на второго бомбардира Серии А",
+    "«МЮ» готов продать Амада за 50 млн фунтов зимой. Манкунианцы уведомили заинтересованные клубы (TEAMtalk)",
+    "Почеттино об отмене бана Балогуна: «Кто знает, как все было на самом деле? Юристы федерации США воспользовались правилом, помогавшим другим игрокам»",
+    "Канчельскис об АПЛ: «Головин, Глушенков, Батраков и Сафонов спокойно бы заиграли. Матвей – в топ-клубе, остальные – в команде из топ-10»",
+    "Кейн, Мбаппе, Ямаль, Рафинья, Райс, Хакими, Кубарси – в символической сборной 2026-го по версии Спортса’‘"
   ],
   "daily": {
     "2026-12-29": [
@@ -1244,6 +1261,10 @@
       {
         "short": "Tottenxem Varelani sotib olishi mumkin",
         "link": "https://t.me/premliga_uz/1468"
+      },
+      {
+        "short": "Pochettino Balogun jazolanishi haqida",
+        "link": "https://t.me/premliga_uz/1469"
       }
     ]
   },
