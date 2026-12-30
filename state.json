@@ -900,7 +900,7 @@
     "🟥 Mingz «Aston Villa» — «Liverpul» o'yinining 1-bo'limida Mak Allisterning boldiriga butsasining tag qismi bilan zarba bergani uchun chetlatildi"
   ],
   "queue": [],
-  "gemini_next": 1798671188.0085285,
+  "gemini_next": 1798674945.5974705,
   "recent_originals": [
     "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду",
     "УЕФА начал расследование из-за пропалестинских баннеров фанатов «Галатасарая», заявил президент клуба: «Речь не о политике, а о гуманитарном вопросе. Не ждите, что мы отступим»",
@@ -1192,5 +1192,5 @@
     ]
   },
   "digest_sent": "2026-12-30",
-  "last_error": "2026-12-30 22:43 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2026-12-30 22:55 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
