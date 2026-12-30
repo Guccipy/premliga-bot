@@ -899,16 +899,7 @@
     "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
     "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida"
   ],
-  "queue": [
-    {
-      "title": "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida",
-      "short": "Sports 2026-yil ramziy terma jamoasi",
-      "body": "Sports’’ nashri mualliflari 2026-yilning eng yaxshi futbolchilaridan iborat ramziy terma jamoasini shakllantirishdi.\n\nDarvozadan «Arsenal» posboni David Rayya joy oldi. Himoya chizig‘iga Mark Kukurelya («Real»), Gabriel («Arsenal»), Pau Kubarsi («Barselona») va Ashraf Hakimi («PSJ») kiritildi.\n\nYarimhimoyada Vitinya («PSJ») hamda Deklan Rays («Arsenal») joy olgan bo‘lsa, hujum chizig‘ini Rafinya, Lamin Yamal (ikkisi — «Barselona»), Kilian Mbappe («Real») va Garri Keyn («Bavariya») egalladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/131/3/share/2ad5b1_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531313-kejn-mbappe-yamal-rafinya-rajs-xakimi-kubarsi-v-simvolicheskoj-sbornoj.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798649317.793549,
   "recent_originals": [
     "Хаби Алонсо: «Стараюсь относиться к победам и поражениям примерно одинаково, иначе эмоциональные качели будут возникать каждые три дня»",
@@ -1261,6 +1252,10 @@
       {
         "short": "Kanchelskis APLda o'ynaydiganlarni aytdi",
         "link": "https://t.me/premliga_uz/1470"
+      },
+      {
+        "short": "Sports 2026-yil ramziy terma jamoasi",
+        "link": "https://t.me/premliga_uz/1471"
       }
     ]
   },
