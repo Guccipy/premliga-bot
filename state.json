@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ Brunu Reynildu Maguayrga nisbatan qo'pollik qilgani uchun belgilangan penaltini «Sanderlend»ga ura olmadi. Rufs «MYu» yarimhimoyachisining pastdan yo'llagan zarbasini ushlab oldi",
-      "short": "Brunu «Sanderlend»ga penaltidan gol ura olmadi",
-      "body": "«Manchester Yunayted» yarimhimoyachisi Brunu Fernandesh «Sanderlend»ga qarshi o'yinda penaltidan foydalana olmadi. APL 18-tur uchrashuvi «Old Trafford»da kechmoqda.\n\n23-daqiqada Reynildu Mandava Harri Maguayrni bo'ynidan ushlab to'xtatib qolgani tufayli u «Sanderlend» jarima maydonida yiqildi. Bosh hakam Styuart Ettuell penalti belgiladi.\n\n25-daqiqada esa mehmonlar darvozaboni Robin Rufs Brununing 11 metrlik nuqtadan pastlatib yo'llagan zarbasidan so'ng to'pni egallab oldi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/177/8/share/046e7e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531778-brunu-ne-zabil-sanderlendu-s-penalti-za-fol-rejnildu-na-maguajre-rufs-.html"
-    },
-    {
       "title": "📈 «Komo» tarkibi bir yilda 296 mln yevroga qimmatlashdi — 2026-yilda hammadan ko'p. «Man Siti» — 2-o'rinda, «Barselona» — 5, «PSJ» — 8-o'rinda",
       "short": "«Komo» tarkibi bir yilda 296 mln yevroga qimmatladi",
       "body": "Transfermarkt o'tgan bir yil davomida tarkibi eng ko'p qimmatlashgan klublarni e'lon qildi. Reytingda 1-o'rinni 2026-yilda 296 mln yevro qo'shgan «Komo» egalladi. Italiya klubining jami narxi 623 mln yevroga yetdi.\n\nYetakchi o'nlikka «Man Siti» (+286 mln, jami 1,5 mlrd), «Xall» (+253 mln), «Brayton» (+231 mln), «Barselona» (+230 mln), «Bornmut» (+220 mln), «Brentford» (+198 mln), «PSJ» (+190 mln), «Koventri» (+189 mln) va «Lids» (+169 mln) kirdi.\n\n«Real Madrid» tarkibi esa «Latsio» singari 116 mln yevroga qimmatlashib, 19-o'rindan joy oldi.",
@@ -1209,6 +1201,10 @@
       {
         "short": "Reshford «MYu» uchun ketma-ket 2-o'yinda gol urdi",
         "link": "https://t.me/premliga_uz/1481"
+      },
+      {
+        "short": "Brunu «Sanderlend»ga penaltidan gol ura olmadi",
+        "link": "https://t.me/premliga_uz/1482"
       }
     ]
   },
