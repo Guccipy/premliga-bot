@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483221,
-      1117483258,
-      1117483387,
       1117483486,
       1117483501,
       1117483512,
@@ -602,7 +599,10 @@
       1117533033,
       1117533046,
       1117533069,
-      1117533088
+      1117533088,
+      1117533101,
+      1117533135,
+      1117533143
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Nevill Emerini APLning eng yaxshi murabbiyi deb atadi: ««Aston Villa» — «MYu»ning aynan aksi. Unai jamoani qayta qurish jarayonini boshqarmoqda — ularda energiya va o'yin uslubi bor»",
-    "👀 Amad «PSJ»ga o'tishga qiziqmoqda, «MYu» bilan aloqalar bo'lib o'tdi. Ammo parijliklar uchun asosiy maqsad — Yildiz (Sasha Tavolyeri)",
     "🗣 «Sherki dahshatli darajada zo'r, uni tomosha qilish menga juda yoqadi. Xaland esa deyarli sakramasdan bosh bilan gol uradi — aqlbovar qilmas holat». Pino «Man Siti» o'yinchilari haqida",
     "🗣 Fabino Liverpuldagi dialekt haqida: «Jons va Trentning suhbatini eshitib: «Bular qaysi tilda gaplashyapti?» deb so'raganman. Nemis tili deb o'ylashim mumkin edi. Ularning talaffuzi juda chiroyli»",
     "🗣 Tyerri Anri: «Qayta ishlangan shakardan butunlay voz kechdim va tanam yanada relyefli bo'ldi. Mushaklarim bor edi, lekin ularni yog' qatlami yashirib turardi. Shunchaki to'g'ri ovqatlanishni boshladim»",
@@ -897,14 +895,22 @@
     "🎂 «MYu» Fergyusonni 85 yoshga to‘lgani bilan tabrikladi: «Afsonaviy sobiq murabbiyimizni tug‘ilgan kuni bilan qutlaymiz! ❤️»",
     "🎯 «Bavariya» «Liverpul»ga Ngumoaga qiziqish bildirayotganini ma'lum qildi. Klublar muzokara olib bormoqda",
     "🟥 Mingz «Liverpul» bilan o‘yindagi qizil kartochka uchun 3 ta o‘yinga chetlatildi. «Aston Villa» apellyatsiya berdi — klub VAR Medlining ruxsat etilgan kurash mezonini mensimagan deb hisoblamoqda",
-    "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»"
+    "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»",
+    "🗣 Bekxem Fergyuson haqida: «Uning tinimsizligi, «MYu» o'yinchisi uchun ish hech qachon tugamaydi degan g'oyasi — eng asosiy merosi. Biz o'zimizni himoyalangan his qilardik va uning ishonchini oqlamaslikdan qo'rqardik»",
+    "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor"
   ],
-  "queue": [],
-  "gemini_next": 1798743509.5655954,
+  "queue": [
+    {
+      "title": "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor",
+      "short": "Chelsi Uelbekni qo'yib yubormoqchi emas",
+      "body": "«Chelsi» yanvar oyidagi transfer oynasida 36 yoshli hujumchi Denni Uelbek bilan xayrlashishni rejalashtirmayapti.\n\nKlub o'tgan mavsum boshidagi vaziyatni eslab qolgan. O'shanda Nikolas Jekson va Mark Giu ijaraga berib yuborilgan, transfer oynasining so'nggi kunlarida esa Liam Delap jarohat olgan edi. Shuningdek, «Chelsi»da tajribali Uelbekning jamoani jipslashtirish qobiliyati futbolchilarga foyda keltirishiga ishonishmoqda.\n\nUelbek ushbu mavsumda APLda 15 ta o'yinda maydonga tushib, birorta ham gol ura olmadi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/313/5/share/12aa07_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117533135-chelsi-ne-sobiraetsya-otpuskat-uelbeka-v-yanvare.html"
+    }
+  ],
+  "gemini_next": 1798748349.9405868,
   "recent_originals": [
-    "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»",
-    "Маурисио Почеттино: «Не думаю о следующем сезоне, думаю о настоящем. Было бы идеально, если бы новички обладали качествами, полезными как сейчас, так и в перспективе»",
-    "«Манчестер Юнайтед» примет «Ноттингем Форест» в 17-м туре АПЛ. Начало матча – в 19:30",
     "Почеттино о борьбе «МЮ» за выживание: «С «Эспаньолом» мы выиграли 8 из 10 последних матчей и финишировали 10-ми. Нужно сохранять спокойствие и много работать. Сейчас речь идет о выживании»",
     "«Интер» изучает возможность трансфера Доннаруммы летом 2027-го. Сделка зависит от возможных санкций в отношении «Ман Сити»",
     "Лэмпард поддержал Алонсо: «Хаби – очень умный футбольный человек, проделавший выдающуюся работу в «Байере». Такой великий клуб, как «Челси», всегда найдет способ вернуться на вершину»",
@@ -1051,103 +1057,12 @@
     "«МЮ» поздравил Фергюсона с 85-летием: «Нашего легендарного бывшего тренера с днем рождения! ❤️»",
     "«Бавария» сообщила «Ливерпулю» об интересе к Нгумоа. Клубы ведут переговоры",
     "Мингза отстранили на 3 матча за красную в игре с «Ливерпулем». «Астон Вилла» подала апелляцию – в клубе считают, что ВАР игнорировал планку Мэдли по допустимой жесткости",
-    "Вольтемаде о будущем в «Юве»: «Несколько недель назад писали, что я не очень хороший игрок, а теперь говорят по-другому. Мне хорошо в Турине, посмотрим»"
+    "Вольтемаде о будущем в «Юве»: «Несколько недель назад писали, что я не очень хороший игрок, а теперь говорят по-другому. Мне хорошо в Турине, посмотрим»",
+    "Бекхэм о Фергюсоне: «Его неустанность, идея, что работа для игрока «МЮ» не заканчивается никогда – главное наследие. Мы чувствовали себя под защитой и не хотели его подвести»",
+    "«Челси» не собирается отпускать Уэлбека в январе. У 36-летнего форварда 0 голов в 15 играх АПЛ",
+    "«Реал» подписал 16-летнего Джей-Джей Габриэла. «МЮ» получил более миллиона фунтов и процент от перепродажи форварда"
   ],
   "daily": {
-    "2026-12-30": [
-      {
-        "short": "De Dzerbi Marmushga nimalar yetishmayotganini aytdi",
-        "link": "https://t.me/premliga_uz/1451"
-      },
-      {
-        "short": "MYu so'nggi turlarda yugurish bo'yicha top-3 ga kirdi",
-        "link": "https://t.me/premliga_uz/1452"
-      },
-      {
-        "short": "ESPN talqinida Real Yevropaning eng yaxshi jamoasi",
-        "link": "https://t.me/premliga_uz/1453"
-      },
-      {
-        "short": "Donnarumma APLda ilk bor zaxirada qoladi",
-        "link": "https://t.me/premliga_uz/1454"
-      },
-      {
-        "short": "Trezege Barsadagi holat Realnikidan yaxshiroq dedi",
-        "link": "https://t.me/premliga_uz/1455"
-      },
-      {
-        "short": "Kerrik Fulxem bosh murabbiyiga aylanishi mumkin",
-        "link": "https://t.me/premliga_uz/1456"
-      },
-      {
-        "short": "Arnautovich Raysga Real yoki Barsaga o'tishni…",
-        "link": "https://t.me/premliga_uz/1457"
-      },
-      {
-        "short": "Runi Reshfordni Osimhenga almashishni taklif qildi",
-        "link": "https://t.me/premliga_uz/1458"
-      },
-      {
-        "short": "«Spartak»ga Sancho taklif qilindi",
-        "link": "https://t.me/premliga_uz/1459"
-      },
-      {
-        "short": "«Man Siti» APLda 8 o'yinda mag'lub bo'lmadi",
-        "link": "https://t.me/premliga_uz/1460"
-      },
-      {
-        "short": "«Arsenal» «Fulxem»ga qarshi o‘ynamoqda",
-        "link": "https://t.me/premliga_uz/1461"
-      },
-      {
-        "short": "«Chelsi» fentezi-akkauntlarni o‘chirishni talab qildi",
-        "link": "https://t.me/premliga_uz/1462"
-      },
-      {
-        "short": "Batrakovning agenti tovon puli haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1464"
-      },
-      {
-        "short": "Rayya APL darajasi va moslashish haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1465"
-      },
-      {
-        "short": "«Nottingem» Arauxo transferini muhokama qilmoqda",
-        "link": "https://t.me/premliga_uz/1466"
-      },
-      {
-        "short": "Arbeloa «Fulxem»dagi iste'fosi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1467"
-      },
-      {
-        "short": "Tottenxem Varelani sotib olishi mumkin",
-        "link": "https://t.me/premliga_uz/1468"
-      },
-      {
-        "short": "Pochettino Balogun jazolanishi haqida",
-        "link": "https://t.me/premliga_uz/1469"
-      },
-      {
-        "short": "Kanchelskis APLda o'ynaydiganlarni aytdi",
-        "link": "https://t.me/premliga_uz/1470"
-      },
-      {
-        "short": "Sports 2026-yil ramziy terma jamoasi",
-        "link": "https://t.me/premliga_uz/1471"
-      },
-      {
-        "short": "Mak Allister «MYu» inqirozi haqida",
-        "link": "https://t.me/premliga_uz/1472"
-      },
-      {
-        "short": "Remzi «Bristol Siti» bosh murabbiyi bo‘ldi",
-        "link": "https://t.me/premliga_uz/1473"
-      },
-      {
-        "short": "Ferdinand Vinisiusni «Arsenal»ga munosib ko‘rdi",
-        "link": "https://t.me/premliga_uz/1474"
-      }
-    ],
     "2026-12-31": [
       {
         "short": "Brunu Pochettinoning talablari haqida",
@@ -1312,6 +1227,12 @@
       {
         "short": "Voltemade «Yuve»dagi kelajagi haqida",
         "link": "https://t.me/premliga_uz/1519"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "short": "Bekxem Fergyusonning merosi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1523"
       }
     ]
   },
