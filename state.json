@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481884,
-      1117481889,
       1117481902,
       1117482189,
       1117482290,
@@ -602,7 +600,9 @@
       1117532122,
       1117532127,
       1117532138,
-      1117532180
+      1117532180,
+      1117532435,
+      1117532460
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi",
     "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
     "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
     "🏆 Yamal — Goal talqiniga ko‘ra 2027-yilgi «Oltin to‘p»ning bosh favoriti. Mbappe — 2, Rafinya — 3, Olise — 5, Xoland — 7, Gyuler — 10-o‘rinda",
@@ -897,13 +896,12 @@
     "🗣 Alonso «Ipsvich» ustidan qozonilgan g‘alaba haqida: ««Chelsi» yaxlit o‘yin ko‘rsatdi, ishga jiddiy va professional tarzda yondashdi. Bizda to‘g‘ri energiya va to‘g‘ri yondashuv bor»",
     "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
     "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
-    "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»"
+    "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»",
+    "🛡 Faqat «MYu» Rojdestvodan beri APLda gol o‘tkazib yubormayapti"
   ],
   "queue": [],
-  "gemini_next": 1798704215.1007369,
+  "gemini_next": 1798709020.4135365,
   "recent_originals": [
-    "Джексон забил 10-й гол в сезоне АПЛ – больше только у Холанда (15). «Астон Вилла» не проигрывает 13 матчей подряд в чемпионате",
-    "Смертин о подготовке к стыкам с Уэльсом в 2003-м после операции: «Утром беговые упражнения, поначалу даже сукровица текла – рана еще не зажила. Вечером – в бассейне, тренер со мной залезал»",
     "Фанат «Арсенала» устроил рождественский ужин с памятником Анри – украсил и даже поделился с ним порцией еды 😳",
     "Смертин о скорости Бэйла: «Догнать невозможно. Когда он такое провернул со Смоловым, сразу себя в АПЛ вспомнил. Ну как Федя мог не побежать? На Евро такое невозможно»",
     "Почеттино перед «Ноттингемом»: «Мы обязаны побеждать. План «МЮ» – доминировать на чужой половине поля и не позволять сопернику быстро атаковать. Постараемся контролировать игру»",
@@ -1051,7 +1049,9 @@
     "Алонсо о победе над «Ипсвичем»: «Челси» показал целостную игру, подошел к делу серьезно и профессионально. У нас есть правильная энергия и верный подход к работе»",
     "Ираола о 5:2 с «Виллой»: «Ливерпуль» не должен паниковать после пропущенного гола. Пропустили, а следом – сразу пенальти. Нужно поработать, чтобы стать более надежной командой»",
     "Артета о том, что Льюис-Скелли пропустил 3 матча подряд: «Майлз будет играть, мы его высоко ценим. Все дело в конкуренции в «Арсенале», в сопернике и в том, какие футболисты нам нужны»",
-    "Маурисио Почеттино: «Рэшфорд – это топ-футболист. Даже не допускаем мысли о том, что его не будет в «МЮ». Приятно видеть, как Маркус играет, с какой отдачей действует»"
+    "Маурисио Почеттино: «Рэшфорд – это топ-футболист. Даже не допускаем мысли о том, что его не будет в «МЮ». Приятно видеть, как Маркус играет, с какой отдачей действует»",
+    "Почеттино после 2:0 с «Сандерлендом»: «МЮ» в тяжелом положении, но справляется, несмотря на все обстоятельства. Очень уверенная игра – надеюсь, сможем прибавлять и дальше»",
+    "Только «МЮ» не пропускает в АПЛ после Рождества"
   ],
   "daily": {
     "2026-12-30": [
@@ -1228,9 +1228,12 @@
       {
         "short": "Pochettino Reshfordning «MYu»dagi kelajagi haqida",
         "link": "https://t.me/premliga_uz/1496"
+      },
+      {
+        "short": "Faqat «MYu» Rojdestvodan beri gol o‘tkazmadi",
+        "link": "https://t.me/premliga_uz/1497"
       }
     ]
   },
-  "digest_sent": "2026-12-30",
-  "last_error": "2026-12-31 07:53 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-30"
 }
