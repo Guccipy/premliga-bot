@@ -900,7 +900,7 @@
     "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»"
   ],
   "queue": [],
-  "gemini_next": 1798693285.4946067,
+  "gemini_next": 1798694335.356516,
   "recent_originals": [
     "Виртц о критике в дебютном сезоне в «Ливерпуле»: «Меня это не особо волновало. Я лучше всех могу оценить свою игру. Сейчас, если ты не забил и не отдал ассист, значит, сыграл плохо»",
     "Джексон забил 10-й гол в сезоне АПЛ – больше только у Холанда (15). «Астон Вилла» не проигрывает 13 матчей подряд в чемпионате",
@@ -1227,5 +1227,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-30"
+  "digest_sent": "2026-12-30",
+  "last_error": "2026-12-31 05:08 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
