@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481863,
       1117481884,
       1117481889,
       1117481902,
@@ -602,7 +601,8 @@
       1117532108,
       1117532122,
       1117532127,
-      1117532138
+      1117532138,
+      1117532180
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»",
     "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi",
     "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
     "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
@@ -897,12 +896,12 @@
     "🗣 Emeri «Liverpul»dan uchralgan 2:5 haqida: ««Aston Villa» 40 daqiqa ustunlik qildi. Nega bir vaziyatda hakam monitordan chaqirilmaydi-yu, boshqasida chaqiriladi? Aynan shu hakam bilan «Nottingem»ga yutqazgandik»",
     "🗣 Alonso «Ipsvich» ustidan qozonilgan g‘alaba haqida: ««Chelsi» yaxlit o‘yin ko‘rsatdi, ishga jiddiy va professional tarzda yondashdi. Bizda to‘g‘ri energiya va to‘g‘ri yondashuv bor»",
     "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
-    "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»"
+    "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
+    "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»"
   ],
   "queue": [],
-  "gemini_next": 1798694335.356516,
+  "gemini_next": 1798698957.9610167,
   "recent_originals": [
-    "Виртц о критике в дебютном сезоне в «Ливерпуле»: «Меня это не особо волновало. Я лучше всех могу оценить свою игру. Сейчас, если ты не забил и не отдал ассист, значит, сыграл плохо»",
     "Джексон забил 10-й гол в сезоне АПЛ – больше только у Холанда (15). «Астон Вилла» не проигрывает 13 матчей подряд в чемпионате",
     "Смертин о подготовке к стыкам с Уэльсом в 2003-м после операции: «Утром беговые упражнения, поначалу даже сукровица текла – рана еще не зажила. Вечером – в бассейне, тренер со мной залезал»",
     "Фанат «Арсенала» устроил рождественский ужин с памятником Анри – украсил и даже поделился с ним порцией еды 😳",
@@ -1051,7 +1050,8 @@
     "Эмери про 2:5 от «Ливерпуля»: «Астон Вилла» доминировала 40 минут. Почему в одном случае судью не зовут к монитору, а в другом – зовут? С этим же арбитром мы проиграли «Ноттингему»",
     "Алонсо о победе над «Ипсвичем»: «Челси» показал целостную игру, подошел к делу серьезно и профессионально. У нас есть правильная энергия и верный подход к работе»",
     "Ираола о 5:2 с «Виллой»: «Ливерпуль» не должен паниковать после пропущенного гола. Пропустили, а следом – сразу пенальти. Нужно поработать, чтобы стать более надежной командой»",
-    "Артета о том, что Льюис-Скелли пропустил 3 матча подряд: «Майлз будет играть, мы его высоко ценим. Все дело в конкуренции в «Арсенале», в сопернике и в том, какие футболисты нам нужны»"
+    "Артета о том, что Льюис-Скелли пропустил 3 матча подряд: «Майлз будет играть, мы его высоко ценим. Все дело в конкуренции в «Арсенале», в сопернике и в том, какие футболисты нам нужны»",
+    "Маурисио Почеттино: «Рэшфорд – это топ-футболист. Даже не допускаем мысли о том, что его не будет в «МЮ». Приятно видеть, как Маркус играет, с какой отдачей действует»"
   ],
   "daily": {
     "2026-12-30": [
@@ -1224,9 +1224,12 @@
       {
         "short": "Arteta Lyuis-Skelli haqida gapirdi",
         "link": "https://t.me/premliga_uz/1495"
+      },
+      {
+        "short": "Pochettino Reshfordning «MYu»dagi kelajagi haqida",
+        "link": "https://t.me/premliga_uz/1496"
       }
     ]
   },
-  "digest_sent": "2026-12-30",
-  "last_error": "2026-12-31 05:08 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-30"
 }
