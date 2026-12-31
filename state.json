@@ -303,12 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117482551,
-      1117482606,
-      1117482780,
-      1117482803,
-      1117482860,
-      1117482888,
       1117482921,
       1117482939,
       1117483020,
@@ -602,7 +596,13 @@
       1117532612,
       1117532737,
       1117532747,
-      1117532795
+      1117532795,
+      1117532776,
+      1117532837,
+      1117532881,
+      1117532898,
+      1117532912,
+      1117532913
     ],
     "championat": [
       6718334,
@@ -818,12 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Jorj Mendesh: «Ronaldu — butun tarixning eng yaxshi futbolchisi. U o‘zi o‘ynagan barcha mamlakatlarda eng zo‘ri bo‘lgan. 15 yoshida daho edi»",
-    "🟥 2010-yildan buyon eng ko‘p chetlatilgan futbolchilar grafikasi paydo bo‘ldi. Katta farq bilan yetakchi kimligini topa olasizmi?",
-    "🏆 Kubarsi — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi yosh futbolchisi. «Barsa» himoyachisi Diomande, Gyuler, Karl va O'Raylini ortda qoldirdi",
-    "🧤 Rayya Safonovni ortda qoldirib, Globe Soccer Awards talqinida yil darvozaboni bo‘ldi. Mbappe eng yaxshi hujumchi, Vitinya — yarimhimoyachi, Hakimi — himoyachi",
-    "🏆 Mbappe — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi futbolchisi, Yamal — eng qimmatli o‘yinchi. Kilianga sovrinni Ronaldu topshirdi",
-    "🏆 Ronaldu Globe Soccer Awards talqinida «Eng buyuk» sovrinini qo‘lga kiritdi. Mukofotda Krishtianuning faoliyatidagi gollari soniga mos 992 ta billur bor",
     "🏆 Qohiraning «Al-Ahli» klubi Globe Soccer Awards talqinida muxlislar ovoziga ko‘ra tarixdagi eng yaxshi klub bo‘ldi. Misr klubi onlayn ovoz berishda «Barsa», «Real», «Milan» va «Bavariya»ni ortda qoldirdi",
     "💼 «MYu» qishda tarkibni kuchaytirish imkonini bersa, Dialloni sotishga tayyor bo‘ladi. Klub futbolchining ijarasini ko‘rib chiqmayapti (BBC)",
     "💰 «Everton» «Espanyol» to'purari Fernandes uchun 35 mln yevro tovon pulini to'lashga tayyor",
@@ -897,17 +891,58 @@
     "🗣 «Everton» ustozi Moyes tanqidlar haqida: «O‘z istaklaringizda ehtiyotkor bo‘ling — boshqa klublar bilan nima bo‘lganini eslang. Uslub muhim, ammo bizga g‘alabalar kerak»",
     "✍️ 17 yoshli Douman «Arsenal» bilan ilk professional shartnomasini imzoladi — 2029-yilgacha. Futbolchi 18 yoshga to'lganida klub uni 2031-yilgacha uzaytirishi mumkin",
     "🗣 Aleksis Mak Allister: «Agar «Liverpul» shartnomani uzaytirishga qaror qilsa — ajoyib, agar yo'q bo'lsa — o'tkazilgan vaqt uchun minnatdorchilik bildiraman. Men dunyoning eng yaxshi ligasida va eng buyuk klublaridan birida o'ynamoqdaman»",
-    "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»"
+    "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»",
+    "👀 «PSJ» va «MYu» «Parij»ning 17 yoshli tarbiyalanuvchisi Sillaga qiziqmoqda (L’Equipe)",
+    "🎯 «Arsenal» Yildiz uchun «PSJ» bilan kurashishga tayyor. «Yuve» muzokaralarni 80–90 mln yevrodan boshlashga rozi (Gazzetta)",
+    "❌ «MYu» «Arsenal» bilan o‘yinda Gabrielning Maguayrga nisbatan qo‘polligi uchun xato penalti ishlagan deb topildi — KMI komissiyasi xulosasi",
+    "🗣 Aleksis Mak Allister: ««Liverpul»ni ko‘p jihatdan «Boka»ga o‘xshataman, falsafasi bir xil. «MYu» esa, ehtimol, «River Pleyt»ning inglizcha varianti, u yerda barchasiga boshqacha qarashadi»",
+    "🗣 Maynu «MYu» haqida: «Barchasi o‘z o‘rniga tushdi — Pochettino yetkazmoqchi bo‘lgan g‘oyalar ish bermoqda. U bizdan yaxlit jamoa sifatida harakat qilishni talab qiladi»",
+    "✍️ Farke va «Lids» shartnomani 2029-yilgacha uzaytirdi. Murabbiy 2023-yilda jamoani qabul qilib olib, uni APLga olib chiqqandi"
   ],
-  "queue": [],
-  "gemini_next": 1798728497.7130775,
+  "queue": [
+    {
+      "title": "🎯 «Arsenal» Yildiz uchun «PSJ» bilan kurashishga tayyor. «Yuve» muzokaralarni 80–90 mln yevrodan boshlashga rozi (Gazzetta)",
+      "short": "Arsenal Yildiz uchun kurashga qo'shildi",
+      "body": "«Arsenal» «Yuventus» vingeri Kenan Yildiz uchun kurashga kirishishga tayyor. La Gazzetta dello Sport tarqatgan xabarga ko'ra, «kanonirlar» ustozi Mikel Arteta Yildizni yuqori baholaydi va uni jamoaning asosiy o'yinchilaridan biriga aylantirmoqchi. Shu bilan birga, londonliklar «RB Leypsig»dan Antonio Nusani sotib olish variantini ham ko'rib chiqmoqda.\n\nPoygada «PSJ» yetakchilik qilayotgan bo'lsa-da, «Yuventus» bosh direktori Jovanni Karnevali muzokaralar kamida 80-90 mln yevrolik boshlang'ich taklif bilan boshlanishini bildirdi. Turinliklar 100-110 mln yevro olishni ko'zlamoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/283/7/share/21cab0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532837-arsenal-gotov-poborotsya-s-pszh-za-jyldyza-yuve-gotov-nachat-peregovor.html"
+    },
+    {
+      "title": "❌ «MYu» «Arsenal» bilan o‘yinda Gabrielning Maguayrga nisbatan qo‘polligi uchun xato penalti ishlagan deb topildi — KMI komissiyasi xulosasi",
+      "short": "MYu bahsli penaltini nohaq tepgan deb topildi",
+      "body": "APLning asosiy hodisalar bo'yicha mustaqil komissiyasi (KMI) 16-turda «Arsenal»ga qarshi o'yinda (2:3) «Manchester Yunayted» penalti tepmasligi kerak edi degan xulosaga keldi. Birinchi bo'limga qo'shib berilgan vaqtda Garri Maguayr jarima maydonchasida Gabriel Magalyaes uni ushlab qolganidan so'ng yiqilgan, bosh hakam Jarred Jillett esa penalti belgilagandi.\n\nKMI bir ovozdan penalti belgilash xato bo'lganini tasdiqladi. Ekspertlarning fikricha, tananing yuqori qismida kontakt bo'lgan, ammo bu jiddiy emasdi va Maguayrning bo'rttirib yiqilishini oqlamaydi. Shu bilan birga, komissiya VAR bosh hakamni monitordan chaqirmaganini ma'qulladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/288/1/share/6bdd2f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532881-myu-ne-dolzhen-byl-ispolnyat-penalti-v-matche-s-arsenalom-za-fol-gabri.html"
+    },
+    {
+      "title": "🗣 Aleksis Mak Allister: ««Liverpul»ni ko‘p jihatdan «Boka»ga o‘xshataman, falsafasi bir xil. «MYu» esa, ehtimol, «River Pleyt»ning inglizcha varianti, u yerda barchasiga boshqacha qarashadi»",
+      "short": "Mak Allister Liverpulni Bokaga o'xshatdi",
+      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allister Argentinaning yetakchi jamoalarini Angliya grandlari bilan taqqosladi.\n\n«Men «Liverpul»ni ko‘p jihatdan «Boka» bilan qiyoslayman. Bu yerda ham xuddi o‘sha falsafa — har bir vaziyatda bor kuchni berish kerak. Bundan tashqari, «Liverpul»ning shahar bilan aloqasi nihoyatda kuchli. Har ikki klubda futbol ulkan ishtiyoq bilan yashaydi.\n\n«Manchester Yunayted» esa, ehtimol, «River Pleyt»ning inglizcha analogidir. U yerda ro‘y berayotgan barcha narsaga boshqacharoq munosabatda bo‘lishadi», — dedi yarimhimoyachi DSports Radio'ga.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/289/8/share/b41284_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532898-aleksis-mak-allister-liverpul-ya-vo-mnogom-sravnivayu-s-bokoj-zdes-tak.html"
+    },
+    {
+      "title": "🗣 Maynu «MYu» haqida: «Barchasi o‘z o‘rniga tushdi — Pochettino yetkazmoqchi bo‘lgan g‘oyalar ish bermoqda. U bizdan yaxlit jamoa sifatida harakat qilishni talab qiladi»",
+      "short": "Maynu Pochettinoning ta'siri haqida gapirdi",
+      "body": "«Manchester Yunayted» yarimhimoyachisi Kobbi Maynu Maurisio Pochettino qo'l ostida jamoaning so'nggi g'alabalarini baholadi. Mankunianliklar APLda «Nottingem Forest» (2:0) va «Sanderlend»ni (2:0) mag'lub etishdi.\n\n«O'ylaymanki, murabbiy bizga yetkazmoqchi bo'lgan hamma narsa o'z o'rniga tushmoqda. Ketma-ket ikki hafta davomida o'rtada o'yinlar bo'lmagani sababli mashg'ulotlarga ko'proq vaqt ajratdik. Hafta o'rtasidagi shiddatli mashg'ulotlar uchrashuvlarda biroz yengillik beradi. U bizdan bir-birimiz uchun kurashishni va yaxlit jamoa bo'lishni xohlaydi. Buni davom ettirishimiz shart», — dedi Maynu.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/291/2/share/1c0b7a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532912-majnu-ob-myu-vse-vstalo-na-svoi-mesta-to-chto-pytalsya-donesti-pochett.html"
+    },
+    {
+      "title": "✍️ Farke va «Lids» shartnomani 2029-yilgacha uzaytirdi. Murabbiy 2023-yilda jamoani qabul qilib olib, uni APLga olib chiqqandi",
+      "short": "Farke Lids bilan shartnomasini uzaytirdi",
+      "body": "«Lids» bosh murabbiy Daniel Farke bilan yangi bitim imzolaganini rasman e'lon qildi. Tomonlar o'rtasidagi kelishuv muddati 2029-yilgacha mo'ljallangan.\n\n50 yoshli germaniyalik mutaxassis «Lids» postini 2023-yilda egallagan edi. 2025-yilda esa u klubni Chempionshipdan yana Angliya Premyer-ligasiga qaytarishga muvaffaq bo'ldi.\n\nFarke 2022-yil yanvar oyida Rossiyaning «Krasnodar» klubiga ham bosh murabbiy etib tayinlangan, ammo mart oyidayoq shartnoma bekor qilingandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/291/3/share/4f32eb_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532913-farke-i-lids-prodlili-kontrakt-do-2029-go-trener-vozglavil-komandu-v-2.html"
+    }
+  ],
+  "gemini_next": 1798733509.7965534,
   "recent_originals": [
-    "«Тоттенхэм» выиграл впервые за 5 матчей. Команда Де Дзерби на 11-м месте в АПЛ",
-    "Забарный за 45 млн евро – самый дорогой украинский игрок по версии Transfermarkt, Ярмолюк стоит 35 млн, Судаков – 25 млн, Мудрик, Лунин, Цыганков, Довбик – по 10 млн",
-    "«Бавария» сделала запрос по Рэшфорду. Форвард «МЮ» – в шорт-листе мюнхенцев на январское окно",
-    "«Реал» и «Арсенал» опровергли переговоры по Винисиусу, но посредники связались с лондонцами по поводу возможной аренды вингера в январе (TEAMtalk)",
-    "У «Ливерпуля» 1 победа в 4 последних матчах АПЛ. В гостях «красные» не побеждают в 3 играх кряду – с ноября",
-    "Де Дзерби раскритиковал Мармуша: «То, что он показывает, недостаточно для уровня «Тоттенхэма». Иногда тренер должен обнимать и целовать игроков, а иногда – прижать к стене»",
     "«Ливерпуль» выиграл 48% матчей в 2026 году – это худший результат с 2017-го",
     "У Исака 0+0 в 7 последних матчах во всех турнирах и в АПЛ. У шведа было 7 голов в первых 9 играх сезона АПЛ",
     "У Холанда 28 голов в 29 матчах сезона за клуб и сборную. Форвард забил в 6-й игре подряд и 16-й мяч в АПЛ – в ворота «Ньюкасла»",
@@ -1051,7 +1086,13 @@
     "Тренер «Эвертона» Мойес о критике: «Осторожнее со своими желаниями – вспомните, что стало с другими клубами. Стиль важен, но нам нужны победы»",
     "17-летний Доуман подписал с «Арсеналом» свой первый профессиональный контракт – до 2029-го. Клуб может продлить его до 2031-го, когда игроку исполнится 18 лет",
     "Алексис Мак Аллистер: «Если «Ливерпуль» решит продлить контракт – замечательно, если нет – поблагодарю за проведенное время. Я выступаю в лучшей лиге мира и одном из крупнейших клубов»",
-    "Мак Аллистер об Аргентине без Месси: «Очень важно, чтобы Скалони продолжил работать со сборной. Без Лео нам нужно стать еще более сплоченной командой»"
+    "Мак Аллистер об Аргентине без Месси: «Очень важно, чтобы Скалони продолжил работать со сборной. Без Лео нам нужно стать еще более сплоченной командой»",
+    "«ПСЖ» и «МЮ» интересуются 17-летним воспитанником «Парижа» Силлой (L’Equipe)",
+    "«Арсенал» готов побороться с «ПСЖ» за Йылдыза. «Юве» готов начать переговоры с 80–90 млн евро (Gazzetta)",
+    "«МЮ» ошибочно заработал пенальти в матче с «Арсеналом» за фол Габриэла на Магуайре, решила комиссия KMI: «Контакт не был существенным»",
+    "Алексис Мак Аллистер: «Ливерпуль» я во многом сравниваю с «Бокой», здесь такая же философия. «МЮ» – это, пожалуй, английский аналог «Ривер Плейт», там иначе относятся ко всему»",
+    "Майну об «МЮ»: «Все встало на свои места – то, что пытался донести Почеттино. Он хочет, чтобы мы действовали как единая команда»",
+    "Фарке и «Лидс» продлили контракт до 2029-го. Тренер возглавил команду в 2023-м и вывел ее в АПЛ"
   ],
   "daily": {
     "2026-12-30": [
@@ -1256,6 +1297,10 @@
       {
         "short": "Mak Allister Messisiz Argentina haqida",
         "link": "https://t.me/premliga_uz/1504"
+      },
+      {
+        "short": "PSJ va MYu 17 yoshli Sillaga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1505"
       }
     ]
   },
