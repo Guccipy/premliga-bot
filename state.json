@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Pochettino «Sanderlend» bilan 2:0 haqida: «2026-yilni yakunlashning eng yaxshi yo‘li — «MYu»ning quruq g‘alabasi va yaxshi o‘yini. Yangi yilni o‘sish umidi bilan kutib olamiz»",
-      "short": "Pochettino «Sanderlend» bilan o'yin haqida",
-      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda «Sanderlend» ustidan qozonilgan g‘alabadan (2:0) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. U 2026-yilni bunday natija va mazmunli o‘yin bilan yakunlash eng ma'qul variant bo‘lganini ta'kidladi.\n\nMurabbiy Kobbi Maynuning mahoratini yuqori baholab, uni dunyoning eng yaxshi yarimhimoyachilaridan biri deb atadi. Shuningdek, Pochettino Markus Reshfordning o‘yindan zavq olayotgani jamoa uchun eng katta mukofot ekanini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/192/8/share/9612be_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531928-pochettino-pro-20-s-sanderlendom-luchshij-sposob-zakonchit-2026-j-suxa.html"
-    },
-    {
       "title": "🏆 «Arsenal» 2026-yilda 39 ta o‘yinda g‘alaba qozondi — bu klubning 2002-yildan beri eng yaxshi ko‘rsatkichi. «Kanonirlar» safarda rekord darajadagi 19 ta g‘alabaga erishdi",
       "short": "«Arsenal» 2026-yilda 39 ta g'alaba qozondi",
       "body": "«Arsenal» 2026-yil davomida 20 yildan ortiq vaqt ichidagi eng ko‘p g‘alabalar sonini qayd etdi. Mikel Arteta shogirdlari APL 18-turida «Fulxem»ni 2:1 hisobida mag‘lub etishdi.\n\nBu g‘alaba «kanonirlar» uchun kalendar yili hisobidan 39-si bo‘ldi. Jamoa oxirgi marta 2002-yilda bundan ko‘p (40 ta) g‘alaba qozongan edi. Shuningdek, London klubi 2026-yilda mehmonda 19 bor zafar quchib, klub rekordini o‘rnatdi.",
@@ -1225,6 +1217,10 @@
       {
         "short": "Barkolya jarohat oldi, Kyeza gol urdi",
         "link": "https://t.me/premliga_uz/1487"
+      },
+      {
+        "short": "Pochettino «Sanderlend» bilan o'yin haqida",
+        "link": "https://t.me/premliga_uz/1488"
       }
     ]
   },
