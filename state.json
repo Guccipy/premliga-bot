@@ -899,16 +899,7 @@
     "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
     "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
-      "short": "Arteta Lyuis-Skelli haqida gapirdi",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta 20 yoshli himoyachi Maylz Lyuis-Skelli nima sababdan ketma-ket uchta bahsda maydonga tushmaganiga izoh berdi.\n\n«U men juda yoqtiradigan va biz yuqori baholaydigan futbolchi, ammo vaziyat shunday tus oldi. Muayyan o‘yin talablaridan kelib chiqish kerak. Maylz albatta o‘ynaydi, Kristian Moskera ham tarkibda bo‘ladi. Ularning mehnatga bo‘lgan munosabatidan juda minnatdorman.\n\nUlar hech qanday xato qilishmadi. Barchasi jamoa ichidagi raqobat va o‘yinni o‘zgartirish uchun qanday futbolchilar kerakligiga bog‘liq. Bu masalada mas'uliyat ko‘proq mening zimmamda», — dedi Arteta.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/213/8/share/a1f6d9_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532138-arteta-o-tom-chto-lyuis-skelli-propustil-3-matcha-podryad-majlz-budet-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798693285.4946067,
   "recent_originals": [
     "Виртц о критике в дебютном сезоне в «Ливерпуле»: «Меня это не особо волновало. Я лучше всех могу оценить свою игру. Сейчас, если ты не забил и не отдал ассист, значит, сыграл плохо»",
@@ -1229,6 +1220,10 @@
       {
         "short": "Iraola «Aston Villa» bilan o'yin haqida",
         "link": "https://t.me/premliga_uz/1494"
+      },
+      {
+        "short": "Arteta Lyuis-Skelli haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1495"
       }
     ]
   },
