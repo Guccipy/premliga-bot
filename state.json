@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Arteta «Fulxem» bilan 2:1 haqida: «APLda 95 daqiqa ustunlik qilish qiyin, ammo «Arsenal» maqtovga loyiq. O‘yinni o‘zgartirishimizni bilardik. Yana yangi yilni jadval tepasida kutib olmoqdamiz»",
-      "short": "Arteta «Fulxem» bilan o'yin haqida",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 18-turida «Fulxem» ustidan qozonilgan g‘alaba (2:1) haqida gapirdi. Murabbiy jamoasining o‘tkazib yuborilgan goldan so‘ng ko‘rsatgan xotirjamligi va ishonchli harakatlaridan mamnunligini bildirdi.\n\nArteta APLda butun o‘yin davomida ustunlik qilish murakkab ekanini, lekin shogirdlari bu maqtovga loyiq o‘yin ko‘rsatganini aytdi. «Arsenal» yangi yilni yana turnir jadvalining birinchi o‘rnida kutib olmoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/195/3/share/a4b031_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531953-arteta-pro-21-s-fulxemom-v-apl-slozhno-dominirovat-95-minut-no-arsenal.html"
-    },
-    {
       "title": "📉 Isak ketma-ket 8 ta o‘yinda samarali harakat amalga oshira olmadi. «Liverpul» hujumchisi APLning ushbu mavsumidagi 17 ta o‘yinida 7 ta gol urgan",
       "short": "Isak ketma-ket 8 ta o'yinda gol ura olmadi",
       "body": "«Liverpul» hujumchisi Aleksander Isak APL 18-turidan o‘rin olgan «Aston Villa»ga qarshi bahsda (5:2) samarali harakatlarisiz maydonni tark etdi. Shvetsiyalik futbolchi asosiy tarkibda tushib, 85 daqiqa harakat qildi.\n\n27 yoshli hujumchi barcha musobaqalardagi so‘nggi 8 ta o‘yindan beri gol ura olmayapti va golli uzatma bermayapti. U oxirgi marta 25-noyabr kuni YeCHLda «Bryugge» darvozasini ishg‘ol qilgandi.",
@@ -1217,6 +1209,10 @@
       {
         "short": "«Arsenal» 2026-yilda 39 ta g'alaba qozondi",
         "link": "https://t.me/premliga_uz/1489"
+      },
+      {
+        "short": "Arteta «Fulxem» bilan o'yin haqida",
+        "link": "https://t.me/premliga_uz/1490"
       }
     ]
   },
