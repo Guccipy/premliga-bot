@@ -899,16 +899,7 @@
     "🟥 Mingz «Liverpul» bilan o‘yindagi qizil kartochka uchun 3 ta o‘yinga chetlatildi. «Aston Villa» apellyatsiya berdi — klub VAR Medlining ruxsat etilgan kurash mezonini mensimagan deb hisoblamoqda",
     "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»",
-      "short": "Voltemade «Yuve»dagi kelajagi haqida",
-      "body": "«Nyukasl»dan ijara asosida «Yuventus» safida to‘p surayotgan hujumchi Nik Voltemade Turindagi kelajagi haqidagi savolga javob berdi.\n\n«Olti oy — bu juda uzoq vaqt. Bir necha hafta avval sizlar meni yaxshi o‘yinchi emas deb yozayotgandingiz, endi esa boshqacha gapiryapsiz. Turinda o‘zimni juda yaxshi his qilyapman. Iyungacha nima bo‘lishini ko‘ramiz», — dedi forvard.\n\n24 yoshli germaniyalik futbolchi joriy mavsum A Seriyada 14 ta o‘yinda maydonga tushib, 5 ta gol urdi va 1 ta golli uzatma yetkazib berdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/308/8/share/8df142_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117533088-voltemade-o-budushhem-v-yuve-neskolko-nedel-nazad-vy-pisali-chto-ya-ne.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798743509.5655954,
   "recent_originals": [
     "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»",
@@ -1317,6 +1308,10 @@
       {
         "short": "Mingz 3 ta o‘yinga chetlatildi",
         "link": "https://t.me/premliga_uz/1518"
+      },
+      {
+        "short": "Voltemade «Yuve»dagi kelajagi haqida",
+        "link": "https://t.me/premliga_uz/1519"
       }
     ]
   },
