@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "❌ «MYu» «Arsenal» bilan o‘yinda Gabrielning Maguayrga nisbatan qo‘polligi uchun xato penalti ishlagan deb topildi — KMI komissiyasi xulosasi",
-      "short": "MYu bahsli penaltini nohaq tepgan deb topildi",
-      "body": "APLning asosiy hodisalar bo'yicha mustaqil komissiyasi (KMI) 16-turda «Arsenal»ga qarshi o'yinda (2:3) «Manchester Yunayted» penalti tepmasligi kerak edi degan xulosaga keldi. Birinchi bo'limga qo'shib berilgan vaqtda Garri Maguayr jarima maydonchasida Gabriel Magalyaes uni ushlab qolganidan so'ng yiqilgan, bosh hakam Jarred Jillett esa penalti belgilagandi.\n\nKMI bir ovozdan penalti belgilash xato bo'lganini tasdiqladi. Ekspertlarning fikricha, tananing yuqori qismida kontakt bo'lgan, ammo bu jiddiy emasdi va Maguayrning bo'rttirib yiqilishini oqlamaydi. Shu bilan birga, komissiya VAR bosh hakamni monitordan chaqirmaganini ma'qulladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/288/1/share/6bdd2f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532881-myu-ne-dolzhen-byl-ispolnyat-penalti-v-matche-s-arsenalom-za-fol-gabri.html"
-    },
-    {
       "title": "🗣 Aleksis Mak Allister: ««Liverpul»ni ko‘p jihatdan «Boka»ga o‘xshataman, falsafasi bir xil. «MYu» esa, ehtimol, «River Pleyt»ning inglizcha varianti, u yerda barchasiga boshqacha qarashadi»",
       "short": "Mak Allister Liverpulni Bokaga o'xshatdi",
       "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allister Argentinaning yetakchi jamoalarini Angliya grandlari bilan taqqosladi.\n\n«Men «Liverpul»ni ko‘p jihatdan «Boka» bilan qiyoslayman. Bu yerda ham xuddi o‘sha falsafa — har bir vaziyatda bor kuchni berish kerak. Bundan tashqari, «Liverpul»ning shahar bilan aloqasi nihoyatda kuchli. Har ikki klubda futbol ulkan ishtiyoq bilan yashaydi.\n\n«Manchester Yunayted» esa, ehtimol, «River Pleyt»ning inglizcha analogidir. U yerda ro‘y berayotgan barcha narsaga boshqacharoq munosabatda bo‘lishadi», — dedi yarimhimoyachi DSports Radio'ga.",
@@ -1297,6 +1289,10 @@
       {
         "short": "Arsenal Yildiz uchun kurashga qo'shildi",
         "link": "https://t.me/premliga_uz/1506"
+      },
+      {
+        "short": "MYu bahsli penaltini nohaq tepgan deb topildi",
+        "link": "https://t.me/premliga_uz/1507"
       }
     ]
   },
