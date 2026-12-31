@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117482290,
       1117482305,
       1117482434,
       1117482446,
@@ -602,7 +601,8 @@
       1117532435,
       1117532460,
       1117532493,
-      1117532560
+      1117532560,
+      1117532612
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🏆 Yamal — Goal talqiniga ko‘ra 2027-yilgi «Oltin to‘p»ning bosh favoriti. Mbappe — 2, Rafinya — 3, Olise — 5, Xoland — 7, Gyuler — 10-o‘rinda",
     "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
     "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
     "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor",
@@ -897,12 +896,12 @@
     "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»",
     "🛡 Faqat «MYu» Rojdestvodan beri APLda gol o‘tkazib yubormayapti",
     "📊 «Liverpul» o‘yin davomida 2 ta to‘p farqi bilan yutqazayotib, safarda 3 ta gol farqi bilan g‘alaba qozongan APL tarixidagi ilk jamoa bo‘ldi",
-    "🗣 Dzyuba nima sababdan APLda o‘ynay olmagan bo‘lishini tushuntirdi: «1-yanvarda «Tottenxem»ni emas, olivyeni tanlagan bo‘lardim»"
+    "🗣 Dzyuba nima sababdan APLda o‘ynay olmagan bo‘lishini tushuntirdi: «1-yanvarda «Tottenxem»ni emas, olivyeni tanlagan bo‘lardim»",
+    "🗣 «Everton» ustozi Moyes tanqidlar haqida: «O‘z istaklaringizda ehtiyotkor bo‘ling — boshqa klublar bilan nima bo‘lganini eslang. Uslub muhim, ammo bizga g‘alabalar kerak»"
   ],
   "queue": [],
-  "gemini_next": 1798718700.1027293,
+  "gemini_next": 1798723349.3607411,
   "recent_originals": [
-    "Почеттино перед «Ноттингемом»: «Мы обязаны побеждать. План «МЮ» – доминировать на чужой половине поля и не позволять сопернику быстро атаковать. Постараемся контролировать игру»",
     "«Ливерпулю» интересен Бальде, защитник «Барсы» открыт к переходу. Каталонцы готовы продать игрока или отдать в аренду, в ближайшие дни начнутся переговоры (Санти Ауна)",
     "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й",
     "«Фулхэм» Арбелоа не побеждает 10 матчей подряд – сегодня 0:4 с «Брайтоном». Команда может опуститься в зону вылета",
@@ -1051,7 +1050,8 @@
     "Почеттино после 2:0 с «Сандерлендом»: «МЮ» в тяжелом положении, но справляется, несмотря на все обстоятельства. Очень уверенная игра – надеюсь, сможем прибавлять и дальше»",
     "Только «МЮ» не пропускает в АПЛ после Рождества",
     "«Ливерпуль» первым в истории АПЛ победил на выезде с разницей в 3 гола, уступая в 2 мяча по ходу матча",
-    "Дзюба объяснил, почему не заиграл бы в АПЛ: «1 января я бы выбрал оливье, а не «Тоттенхэм»"
+    "Дзюба объяснил, почему не заиграл бы в АПЛ: «1 января я бы выбрал оливье, а не «Тоттенхэм»",
+    "Тренер «Эвертона» Мойес о критике: «Осторожнее со своими желаниями – вспомните, что стало с другими клубами. Стиль важен, но нам нужны победы»"
   ],
   "daily": {
     "2026-12-30": [
@@ -1240,6 +1240,10 @@
       {
         "short": "Dzyuba nega APLda o'ynamagan bo'lishini aytdi",
         "link": "https://t.me/premliga_uz/1499"
+      },
+      {
+        "short": "Moyes «Everton»dagi tanqidlar haqida",
+        "link": "https://t.me/premliga_uz/1500"
       }
     ]
   },
