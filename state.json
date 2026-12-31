@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Maynu «MYu» haqida: «Barchasi o‘z o‘rniga tushdi — Pochettino yetkazmoqchi bo‘lgan g‘oyalar ish bermoqda. U bizdan yaxlit jamoa sifatida harakat qilishni talab qiladi»",
-      "short": "Maynu Pochettinoning ta'siri haqida gapirdi",
-      "body": "«Manchester Yunayted» yarimhimoyachisi Kobbi Maynu Maurisio Pochettino qo'l ostida jamoaning so'nggi g'alabalarini baholadi. Mankunianliklar APLda «Nottingem Forest» (2:0) va «Sanderlend»ni (2:0) mag'lub etishdi.\n\n«O'ylaymanki, murabbiy bizga yetkazmoqchi bo'lgan hamma narsa o'z o'rniga tushmoqda. Ketma-ket ikki hafta davomida o'rtada o'yinlar bo'lmagani sababli mashg'ulotlarga ko'proq vaqt ajratdik. Hafta o'rtasidagi shiddatli mashg'ulotlar uchrashuvlarda biroz yengillik beradi. U bizdan bir-birimiz uchun kurashishni va yaxlit jamoa bo'lishni xohlaydi. Buni davom ettirishimiz shart», — dedi Maynu.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/291/2/share/1c0b7a_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532912-majnu-ob-myu-vse-vstalo-na-svoi-mesta-to-chto-pytalsya-donesti-pochett.html"
-    },
-    {
       "title": "✍️ Farke va «Lids» shartnomani 2029-yilgacha uzaytirdi. Murabbiy 2023-yilda jamoani qabul qilib olib, uni APLga olib chiqqandi",
       "short": "Farke Lids bilan shartnomasini uzaytirdi",
       "body": "«Lids» bosh murabbiy Daniel Farke bilan yangi bitim imzolaganini rasman e'lon qildi. Tomonlar o'rtasidagi kelishuv muddati 2029-yilgacha mo'ljallangan.\n\n50 yoshli germaniyalik mutaxassis «Lids» postini 2023-yilda egallagan edi. 2025-yilda esa u klubni Chempionshipdan yana Angliya Premyer-ligasiga qaytarishga muvaffaq bo'ldi.\n\nFarke 2022-yil yanvar oyida Rossiyaning «Krasnodar» klubiga ham bosh murabbiy etib tayinlangan, ammo mart oyidayoq shartnoma bekor qilingandi.",
@@ -1289,6 +1281,10 @@
       {
         "short": "Mak Allister Liverpulni Bokaga o'xshatdi",
         "link": "https://t.me/premliga_uz/1508"
+      },
+      {
+        "short": "Maynu Pochettinoning ta'siri haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1509"
       }
     ]
   },
