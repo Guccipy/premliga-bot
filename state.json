@@ -303,13 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481674,
-      1117481693,
-      1117481700,
-      1117481712,
-      1117481713,
-      1117481733,
-      1117481760,
       1117481761,
       1117481774,
       1117481837,
@@ -602,7 +595,14 @@
       1117531885,
       1117531896,
       1117531906,
-      1117531914
+      1117531914,
+      1117531916,
+      1117531926,
+      1117531928,
+      1117531934,
+      1117531944,
+      1117531953,
+      1117532084
     ],
     "championat": [
       6718334,
@@ -818,11 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Morgan «Pelas» bilan 1:1 haqida: «Dahshat. «Arsenal», bunday o‘yin bilan chempion bo‘la olmaymiz. Yanvarda hujumga yangi futbolchilar juda zarur»",
-    "📉 Dyokereshda joriy mavsum APLning 13 ta o‘yinida birorta ham gol yo‘q",
-    "🗣 «Pelas» murabbiyi Frank Xavertsning goli haqida: «Nega VAR uni bekor qilmaganini tushunmayman, men uchun hammasi aniq. Bu birinchi marta yuz bermayapti»",
-    "🗣 Arteta «Pelas» bilan 1:1 haqida: ««Arsenal» g‘alaba uchun yetarlicha ish qilmadi. Uch ochko olishni istasangiz, yaxshiroq himoyalanishingiz kerak»",
-    "🗣 Roy Kin: «Arsenal» bo‘shashdi, keragidan ortiq o‘ziga ishonib yubordi. Raqibni oxirigacha taslim etish kerak, ular esa «Pelas»ga, undan oldin «MYu»ga umid bag‘ishladi",
     "🗣 APL Xavertsning «Pelas»ga urgan goli haqida: «Qo‘l bilan o‘yin bo‘yicha ishonchli dalillar yo‘q. Futbolchi ofsaydda emas edi»",
     "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
     "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
@@ -897,18 +892,49 @@
     "📈 «Komo» tarkibi bir yilda 296 mln yevroga qimmatlashdi — 2026-yilda hammadan ko'p. «Man Siti» — 2-o'rinda, «Barselona» — 5, «PSJ» — 8-o'rinda",
     "👀 Keza «Roma»ga o'tishi mumkin. «Liverpul» yarimhimoyachini ijaraga qo'yib yuborishga tayyor (Corriere dello Sport)",
     "🗣 Eden Azar: «Terri mendan himoyaga qaytishni so'ramagan deb o'ylaysizmi? Men esa: «Ba'zan kimgadir moslashish ham kerak», deb javob berardim. Mudofaaga kuch sarflasam, hujumga holim qolmasdi»",
-    "🟥 Mingz «Aston Villa» — «Liverpul» o'yinining 1-bo'limida Mak Allisterning boldiriga butsasining tag qismi bilan zarba bergani uchun chetlatildi"
+    "🟥 Mingz «Aston Villa» — «Liverpul» o'yinining 1-bo'limida Mak Allisterning boldiriga butsasining tag qismi bilan zarba bergani uchun chetlatildi",
+    "🏥 Barkolya «Villa» bilan o‘yinning 2-bo‘limida jarohat oldi. Kyeza fransuzning o‘rniga tushganidan 2 daqiqa o‘tib gol urdi",
+    "🗣 Pochettino «Sanderlend» bilan 2:0 haqida: «2026-yilni yakunlashning eng yaxshi yo‘li — «MYu»ning quruq g‘alabasi va yaxshi o‘yini. Yangi yilni o‘sish umidi bilan kutib olamiz»",
+    "🏆 «Arsenal» 2026-yilda 39 ta o‘yinda g‘alaba qozondi — bu klubning 2002-yildan beri eng yaxshi ko‘rsatkichi. «Kanonirlar» safarda rekord darajadagi 19 ta g‘alabaga erishdi",
+    "🗣 Arteta «Fulxem» bilan 2:1 haqida: «APLda 95 daqiqa ustunlik qilish qiyin, ammo «Arsenal» maqtovga loyiq. O‘yinni o‘zgartirishimizni bilardik. Yana yangi yilni jadval tepasida kutib olmoqdamiz»",
+    "📉 Isak ketma-ket 8 ta o‘yinda samarali harakat amalga oshira olmadi. «Liverpul» hujumchisi APLning ushbu mavsumidagi 17 ta o‘yinida 7 ta gol urgan"
   ],
-  "queue": [],
-  "gemini_next": 1798683653.6154797,
+  "queue": [
+    {
+      "title": "🗣 Pochettino «Sanderlend» bilan 2:0 haqida: «2026-yilni yakunlashning eng yaxshi yo‘li — «MYu»ning quruq g‘alabasi va yaxshi o‘yini. Yangi yilni o‘sish umidi bilan kutib olamiz»",
+      "short": "Pochettino «Sanderlend» bilan o'yin haqida",
+      "body": "«Manchester Yunayted» bosh murabbiyi Maurisio Pochettino APLda «Sanderlend» ustidan qozonilgan g‘alabadan (2:0) so‘ng o‘z fikrlari bilan o‘rtoqlashdi. U 2026-yilni bunday natija va mazmunli o‘yin bilan yakunlash eng ma'qul variant bo‘lganini ta'kidladi.\n\nMurabbiy Kobbi Maynuning mahoratini yuqori baholab, uni dunyoning eng yaxshi yarimhimoyachilaridan biri deb atadi. Shuningdek, Pochettino Markus Reshfordning o‘yindan zavq olayotgani jamoa uchun eng katta mukofot ekanini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/192/8/share/9612be_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117531928-pochettino-pro-20-s-sanderlendom-luchshij-sposob-zakonchit-2026-j-suxa.html"
+    },
+    {
+      "title": "🏆 «Arsenal» 2026-yilda 39 ta o‘yinda g‘alaba qozondi — bu klubning 2002-yildan beri eng yaxshi ko‘rsatkichi. «Kanonirlar» safarda rekord darajadagi 19 ta g‘alabaga erishdi",
+      "short": "«Arsenal» 2026-yilda 39 ta g'alaba qozondi",
+      "body": "«Arsenal» 2026-yil davomida 20 yildan ortiq vaqt ichidagi eng ko‘p g‘alabalar sonini qayd etdi. Mikel Arteta shogirdlari APL 18-turida «Fulxem»ni 2:1 hisobida mag‘lub etishdi.\n\nBu g‘alaba «kanonirlar» uchun kalendar yili hisobidan 39-si bo‘ldi. Jamoa oxirgi marta 2002-yilda bundan ko‘p (40 ta) g‘alaba qozongan edi. Shuningdek, London klubi 2026-yilda mehmonda 19 bor zafar quchib, klub rekordini o‘rnatdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/194/4/share/f94f3d_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117531944-arsenal-vyigral-39-matchej-v-2026-godu-eto-luchshij-rezultat-kluba-s-2.html"
+    },
+    {
+      "title": "🗣 Arteta «Fulxem» bilan 2:1 haqida: «APLda 95 daqiqa ustunlik qilish qiyin, ammo «Arsenal» maqtovga loyiq. O‘yinni o‘zgartirishimizni bilardik. Yana yangi yilni jadval tepasida kutib olmoqdamiz»",
+      "short": "Arteta «Fulxem» bilan o'yin haqida",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 18-turida «Fulxem» ustidan qozonilgan g‘alaba (2:1) haqida gapirdi. Murabbiy jamoasining o‘tkazib yuborilgan goldan so‘ng ko‘rsatgan xotirjamligi va ishonchli harakatlaridan mamnunligini bildirdi.\n\nArteta APLda butun o‘yin davomida ustunlik qilish murakkab ekanini, lekin shogirdlari bu maqtovga loyiq o‘yin ko‘rsatganini aytdi. «Arsenal» yangi yilni yana turnir jadvalining birinchi o‘rnida kutib olmoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/195/3/share/a4b031_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117531953-arteta-pro-21-s-fulxemom-v-apl-slozhno-dominirovat-95-minut-no-arsenal.html"
+    },
+    {
+      "title": "📉 Isak ketma-ket 8 ta o‘yinda samarali harakat amalga oshira olmadi. «Liverpul» hujumchisi APLning ushbu mavsumidagi 17 ta o‘yinida 7 ta gol urgan",
+      "short": "Isak ketma-ket 8 ta o'yinda gol ura olmadi",
+      "body": "«Liverpul» hujumchisi Aleksander Isak APL 18-turidan o‘rin olgan «Aston Villa»ga qarshi bahsda (5:2) samarali harakatlarisiz maydonni tark etdi. Shvetsiyalik futbolchi asosiy tarkibda tushib, 85 daqiqa harakat qildi.\n\n27 yoshli hujumchi barcha musobaqalardagi so‘nggi 8 ta o‘yindan beri gol ura olmayapti va golli uzatma bermayapti. U oxirgi marta 25-noyabr kuni YeCHLda «Bryugge» darvozasini ishg‘ol qilgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/208/4/share/5eabcc_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532084-u-isaka-net-rezultativnyx-dejstvij-8-matchej-podryad-forvard-liverpuly.html"
+    }
+  ],
+  "gemini_next": 1798688500.6181026,
   "recent_originals": [
-    "«Ювентус» сделал запрос по Доргу. «МЮ» не готов отдавать Патрика в аренду",
-    "УЕФА начал расследование из-за пропалестинских баннеров фанатов «Галатасарая», заявил президент клуба: «Речь не о политике, а о гуманитарном вопросе. Не ждите, что мы отступим»",
-    "«Барса» – фаворит ЛЧ по версии суперкомпьютера Opta. «Реал» – 2-й, «ПСЖ» – 3-й, «Арсенал» и «Манчестер Сити» – в топ-5",
-    "«Ливерпуль» хочет пригласить спортдиректора «Бетиса» Фахардо на пост технического директора",
-    "Чемпионат Англии. «Ливерпуль» в гостях у «Халла», «Ман Сити» против «Ньюкасла»",
-    "«Ливерпуль» сыграет в гостях с «Халлом» в 17-м туре АПЛ. Начало матча – в 20:30",
-    "Винисиус готов рассмотреть предложения об уходе из «Реала» уже зимой. Бразильцем интересуются «Арсенал» и «ПСЖ» (As)",
     "«Арсенал» хочет усилить атаку после продажи Мартинелли. В списке – Фернандес из «Эспаньола» и Нуса, за которого потребуется заплатить более 100 млн евро",
     "«Бешикташ» рассматривает аренду Фодена у «Ман Сити» (Sözcü)",
     "В Великобритании букмекерам без местной лицензии запретят спонсировать спортивные клубы с августа 2027-го. Это коснется «Челси», «Эвертона», «Астон Виллы» и других команд АПЛ",
@@ -1051,7 +1077,14 @@
     "Состав «Комо» подорожал на 296 млн евро за год – больше всех в 2026-м. «Ман Сити» – на 2-м месте, «Барселона» – на 5-м, «ПСЖ» – на 8-м",
     "Кьеза может перейти в «Рому». «Ливерпуль» готов отпустить хавбека в аренду (Corriere dello Sport)",
     "Эден Азар: «Думаете, Терри не просил меня возвращаться в защиту? А я отвечал: «Иногда нужно и под кого-то подстраиваться». Если я потрачу силы на оборону, их не останется на атаку»",
-    "Мингз удален за удар шипами в голень Мак Аллистеру в 1-м тайме игры «Астон Вилла» – «Ливерпуль»"
+    "Мингз удален за удар шипами в голень Мак Аллистеру в 1-м тайме игры «Астон Вилла» – «Ливерпуль»",
+    "Барколя получил травму в 2-м тайме игры с «Виллой». Кьеза забил через 2 минуты после выхода вместо француза",
+    "Кьеза забил «Астон Вилле» через 2 минуты после выхода на замену. Это первый гол хавбека за «Ливерпуль» с января",
+    "Почеттино про 2:0 с «Сандерлендом»: «Лучший способ завершить 2026-й – сухая победа «МЮ» и хорошее выступление. Встречаем новый год с надеждой на дальнейший рост»",
+    "Арбелоа о возможной отставке из «Фулхэма» после 1:2 с «Арсеналом»: «Я боец, я буду здесь до последнего. Мы обсуждали, что нужно сделать в январе и как усилить команду»",
+    "«Арсенал» выиграл 39 матчей в 2026 году – это лучший результат клуба с 2002-го. «Канониры» одержали рекордные 19 выездных побед",
+    "Артета про 2:1 с «Фулхэмом»: «В АПЛ сложно доминировать 95 минут, но «Арсенал» заслуживает похвалы. Мы знали, что переломим игру. Снова входим в новый год на вершине таблицы»",
+    "У Исака нет результативных действий 8 матчей подряд. Форвард «Ливерпуля» забил 7 голов в 17 играх сезона АПЛ"
   ],
   "daily": {
     "2026-12-30": [
@@ -1188,9 +1221,12 @@
       {
         "short": "Mingz Mak Allisterga zarba bergani uchun chetlatildi",
         "link": "https://t.me/premliga_uz/1486"
+      },
+      {
+        "short": "Barkolya jarohat oldi, Kyeza gol urdi",
+        "link": "https://t.me/premliga_uz/1487"
       }
     ]
   },
-  "digest_sent": "2026-12-30",
-  "last_error": "2026-12-31 01:20 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "digest_sent": "2026-12-30"
 }
