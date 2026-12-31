@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🤝 «Real» Jey-Jey Gabriel transferi bo‘yicha «MYu» bilan kelishuvga erishdi. 16 yoshli xavbek madridliklar bilan shartnoma imzoladi (Fabritsio Romano)",
-      "short": "«Real» Gabriel transferini kelishib oldi",
-      "body": "«Real Madrid» Jey-Jey Gabriel transferini yakunladi, deya xabar bermoqda insayder Fabritsio Romano. Tomonlar nafaqat futbolchi, balki transfer summasi borasida «Manchester Yunayted» bilan ham kelishuvga erishgan. Hech qanday yuridik bahslar bo‘lmaydi — barcha masalalar hal qilingan.\n\n16 yoshli Gabriel shartnoma imzoladi va 1-yanvardan «Real» tizimiga qo‘shiladi. «MYu» Gabriel uchun «Real»dan 1 million funtdan ko‘proq mablag‘ oladi, vaholanki madridliklar qoidaga ko‘ra faqat 300 ming funt to‘lashi shart edi. Shuningdek, mankunianliklarda keyingi sotuvdan foiz ham bo‘ladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/300/1/share/3a5d5d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117533001-real-dogovorilsya-s-myu-o-perexode-dzhej-dzhej-gabriela-16-letnij-xavb.html"
-    },
-    {
       "title": "⚡️ Barkolya kuchli tomir tortishishi sabab almashtirildi. «Liverpul» vingeriga «Koventri» bilan o‘yinda dam berilishi mumkin (L’Équipe)",
       "short": "Barkolya jiddiy jarohat olmagani ma'lum bo'ldi",
       "body": "«Liverpul» vingeri Bredli Barkolya «Aston Villa»ga qarshi o‘yinda (5:2) jiddiy jarohatdan qutulib qoldi. APL 18-turi doirasidagi bahsning 67-daqiqasida fransuz futbolchisida muammo paydo bo‘lib, maydonni tibbiy xodimlar yordamida oqsoqlanib tark etgandi.\n\nL’Équipe ma'lumotlariga ko‘ra, Barkolya uzoq vaqtga safdan chiqmaydi. U qattiq og‘riq sezgan boldir sohasida hech qanday jarohat aniqlanmadi, unga o‘yinni davom ettirishga kuchli tomir tortishishi to‘sqinlik qilgan xolos. Shunga qaramay, Andoni Iraola shanba kungi «Koventri» bilan o‘yinda unga dam berishi mumkin.",
@@ -1325,6 +1317,10 @@
       {
         "short": "Donnarumma «Inter» uchun maoshini pasaytirmoqchi",
         "link": "https://t.me/premliga_uz/1511"
+      },
+      {
+        "short": "«Real» Gabriel transferini kelishib oldi",
+        "link": "https://t.me/premliga_uz/1513"
       }
     ]
   },
