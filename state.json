@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117482305,
-      1117482434,
-      1117482446,
       1117482551,
       1117482606,
       1117482780,
@@ -602,7 +599,10 @@
       1117532460,
       1117532493,
       1117532560,
-      1117532612
+      1117532612,
+      1117532737,
+      1117532747,
+      1117532795
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
-    "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
-    "🏆 «PSJ» — Globe Soccer Awards talqiniga ko‘ra yil klubi. Mendesh eng yaxshi agent, Al-Xelayfiy eng yaxshi prezident, «Arsenal»dan Berta eng yaxshi direktor",
     "🗣 Jorj Mendesh: «Ronaldu — butun tarixning eng yaxshi futbolchisi. U o‘zi o‘ynagan barcha mamlakatlarda eng zo‘ri bo‘lgan. 15 yoshida daho edi»",
     "🟥 2010-yildan buyon eng ko‘p chetlatilgan futbolchilar grafikasi paydo bo‘ldi. Katta farq bilan yetakchi kimligini topa olasizmi?",
     "🏆 Kubarsi — Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi yosh futbolchisi. «Barsa» himoyachisi Diomande, Gyuler, Karl va O'Raylini ortda qoldirdi",
@@ -897,14 +894,31 @@
     "🛡 Faqat «MYu» Rojdestvodan beri APLda gol o‘tkazib yubormayapti",
     "📊 «Liverpul» o‘yin davomida 2 ta to‘p farqi bilan yutqazayotib, safarda 3 ta gol farqi bilan g‘alaba qozongan APL tarixidagi ilk jamoa bo‘ldi",
     "🗣 Dzyuba nima sababdan APLda o‘ynay olmagan bo‘lishini tushuntirdi: «1-yanvarda «Tottenxem»ni emas, olivyeni tanlagan bo‘lardim»",
-    "🗣 «Everton» ustozi Moyes tanqidlar haqida: «O‘z istaklaringizda ehtiyotkor bo‘ling — boshqa klublar bilan nima bo‘lganini eslang. Uslub muhim, ammo bizga g‘alabalar kerak»"
+    "🗣 «Everton» ustozi Moyes tanqidlar haqida: «O‘z istaklaringizda ehtiyotkor bo‘ling — boshqa klublar bilan nima bo‘lganini eslang. Uslub muhim, ammo bizga g‘alabalar kerak»",
+    "✍️ 17 yoshli Douman «Arsenal» bilan ilk professional shartnomasini imzoladi — 2029-yilgacha. Futbolchi 18 yoshga to'lganida klub uni 2031-yilgacha uzaytirishi mumkin",
+    "🗣 Aleksis Mak Allister: «Agar «Liverpul» shartnomani uzaytirishga qaror qilsa — ajoyib, agar yo'q bo'lsa — o'tkazilgan vaqt uchun minnatdorchilik bildiraman. Men dunyoning eng yaxshi ligasida va eng buyuk klublaridan birida o'ynamoqdaman»",
+    "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»"
   ],
-  "queue": [],
-  "gemini_next": 1798723349.3607411,
+  "queue": [
+    {
+      "title": "🗣 Aleksis Mak Allister: «Agar «Liverpul» shartnomani uzaytirishga qaror qilsa — ajoyib, agar yo'q bo'lsa — o'tkazilgan vaqt uchun minnatdorchilik bildiraman. Men dunyoning eng yaxshi ligasida va eng buyuk klublaridan birida o'ynamoqdaman»",
+      "short": "Mak Allister «Liverpul»dagi kelajagi haqida",
+      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allister klubdagi kelajagi haqida gapirdi. Avvalroq mersisaydliklar 2028-yilgacha mo'ljallangan bitimni uzaytirish bo'yicha muzokaralarni boshlagani xabar qilingandi.\n\n«Shartnomam bilan bog'liq vaziyatni tushunib turibman. Agar «Liverpul» uni uzaytirishga qaror qilsa — ajoyib bo'ladi. Agar uzaytirmaslik kerak deb hisoblashsa, birga o'tkazgan vaqtimiz uchun klubga minnatdorchilik bildiraman va g'alabalarga intilishda davom etaman.\n\nMen shunchaki futbol o'ynashdan baxtiyorman. Dunyoning eng yaxshi ligasida to'p surayotganimdan zavqlanaman. «Liverpul» jahonning eng buyuk klublaridan biri», — dedi Mak Allister.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/274/7/share/31e660_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532747-aleksis-mak-allister-esli-liverpul-reshit-prodlit-moj-kontrakt-zamecha.html"
+    },
+    {
+      "title": "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»",
+      "short": "Mak Allister Messisiz Argentina haqida",
+      "body": "Argentina terma jamoasi yarimhimoyachisi Aleksis Mak Allister Lionel Messi ketganidan keyingi milliy jamoaning kelajagi haqida o'z fikrlarini bildirdi.\n\n«Biz uchun Skalonining terma jamoada qolishi juda muhim. Muvaffaqiyatlarga erishishda va raqobatbardosh bo'lib qolishda davom etishni istaymiz. Yaxshi natijalarga erishish uchun Messisiz yanada birdam jamoaga aylanishimiz lozim.\n\nMuxlislar bilan aloqani tiklash ustida ishlashimiz kerak. Buni yana uddalab, g'alaba qozonishda davom etamiz degan umiddaman», — dedi Mak Allister.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/279/5/share/b696ff_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532795-mak-allister-ob-argentine-bez-messi-ochen-vazhno-chtoby-skaloni-prodol.html"
+    }
+  ],
+  "gemini_next": 1798728497.7130775,
   "recent_originals": [
-    "«Ливерпулю» интересен Бальде, защитник «Барсы» открыт к переходу. Каталонцы готовы продать игрока или отдать в аренду, в ближайшие дни начнутся переговоры (Санти Ауна)",
-    "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й",
-    "«Фулхэм» Арбелоа не побеждает 10 матчей подряд – сегодня 0:4 с «Брайтоном». Команда может опуститься в зону вылета",
     "«Тоттенхэм» выиграл впервые за 5 матчей. Команда Де Дзерби на 11-м месте в АПЛ",
     "Забарный за 45 млн евро – самый дорогой украинский игрок по версии Transfermarkt, Ярмолюк стоит 35 млн, Судаков – 25 млн, Мудрик, Лунин, Цыганков, Довбик – по 10 млн",
     "«Бавария» сделала запрос по Рэшфорду. Форвард «МЮ» – в шорт-листе мюнхенцев на январское окно",
@@ -1051,7 +1065,10 @@
     "Только «МЮ» не пропускает в АПЛ после Рождества",
     "«Ливерпуль» первым в истории АПЛ победил на выезде с разницей в 3 гола, уступая в 2 мяча по ходу матча",
     "Дзюба объяснил, почему не заиграл бы в АПЛ: «1 января я бы выбрал оливье, а не «Тоттенхэм»",
-    "Тренер «Эвертона» Мойес о критике: «Осторожнее со своими желаниями – вспомните, что стало с другими клубами. Стиль важен, но нам нужны победы»"
+    "Тренер «Эвертона» Мойес о критике: «Осторожнее со своими желаниями – вспомните, что стало с другими клубами. Стиль важен, но нам нужны победы»",
+    "17-летний Доуман подписал с «Арсеналом» свой первый профессиональный контракт – до 2029-го. Клуб может продлить его до 2031-го, когда игроку исполнится 18 лет",
+    "Алексис Мак Аллистер: «Если «Ливерпуль» решит продлить контракт – замечательно, если нет – поблагодарю за проведенное время. Я выступаю в лучшей лиге мира и одном из крупнейших клубов»",
+    "Мак Аллистер об Аргентине без Месси: «Очень важно, чтобы Скалони продолжил работать со сборной. Без Лео нам нужно стать еще более сплоченной командой»"
   ],
   "daily": {
     "2026-12-30": [
@@ -1244,6 +1261,10 @@
       {
         "short": "Moyes «Everton»dagi tanqidlar haqida",
         "link": "https://t.me/premliga_uz/1500"
+      },
+      {
+        "short": "Douman «Arsenal» bilan shartnoma imzoladi",
+        "link": "https://t.me/premliga_uz/1501"
       }
     ]
   },
