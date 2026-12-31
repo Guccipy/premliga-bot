@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Alonso «Ipsvich» ustidan qozonilgan g‘alaba haqida: ««Chelsi» yaxlit o‘yin ko‘rsatdi, ishga jiddiy va professional tarzda yondashdi. Bizda to‘g‘ri energiya va to‘g‘ri yondashuv bor»",
-      "short": "Alonso «Ipsvich» ustidan g'alaba haqida",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APLning 18-turida «Ipsvich» ustidan qozonilgan yirik g‘alabadan (4:0) so‘ng o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Bu yaxshi oy bo‘ldi, ayrim jabhalarda o‘sishga erishdik. Jamoamiz juda yaxlit o‘yin ko‘rsatdi, ishga professional tarzda yondashdi. Shunday davom etishimiz lozim. To‘g‘ri energiya va ishga to‘g‘ri yondashuv sezilib turibdi.\n\nBiz to‘p bilan ham, to‘psiz ham vaziyatni to‘liq nazorat qildik. Deyarli so‘nggi daqiqalargacha tempni yo‘qotmay, hamma narsani to‘g‘ri bajardik. Mavsumning ikkinchi qismidagi maqsadimiz — shu o‘sish tendensiyasini saqlab qolish», — dedi ispaniyalik mutaxassis.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/212/2/share/f7136e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532122-alonso-o-pobede-nad-ipsvichem-chelsi-pokazal-czelostnuyu-igru-podoshel.html"
-    },
-    {
       "title": "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
       "short": "Iraola «Aston Villa» bilan o'yin haqida",
       "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 18-turida «Aston Villa» ustidan qozonilgan 5:2 hisobidagi g‘alabadan so‘ng jamoa o‘yinidagi kamchiliklarni sanab o‘tdi.\n\n«Hozir nechanchi o‘rinda ekanimizga ortiqcha e'tibor qaratmaslik kerak, farqlar juda kichik. Bizga barqarorlik zarur. Ushbu o‘yinda yaxshilashimiz kerak bo‘lgan jihatlar ko‘zga tashlandi: jamoa gol o‘tkazib yuborgach, sarosimaga tushmasligi shart.\n\n«Villa»ga qarshi o‘yinda ham shunday bo‘ldi: to‘p o‘tkazdik, ketidan darhol penalti belgilandi va raqib bosim o‘tkaza boshladi. Bunday paytlarda sovuqqonlikni saqlab qolish kerak», — dedi Iraola.",
@@ -1237,6 +1229,10 @@
       {
         "short": "Emeri «Liverpul»ga qarshi o'yin haqida",
         "link": "https://t.me/premliga_uz/1492"
+      },
+      {
+        "short": "Alonso «Ipsvich» ustidan g'alaba haqida",
+        "link": "https://t.me/premliga_uz/1493"
       }
     ]
   },
