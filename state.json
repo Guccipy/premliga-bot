@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481761,
-      1117481774,
-      1117481837,
-      1117481845,
       1117481863,
       1117481884,
       1117481889,
@@ -602,7 +598,11 @@
       1117531934,
       1117531944,
       1117531953,
-      1117532084
+      1117532084,
+      1117532108,
+      1117532122,
+      1117532127,
+      1117532138
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 APL Xavertsning «Pelas»ga urgan goli haqida: «Qo‘l bilan o‘yin bo‘yicha ishonchli dalillar yo‘q. Futbolchi ofsaydda emas edi»",
-    "🗣 Zenga Mareskaning Donnarummaga dam kerakligi haqidagi so‘zlariga munosabat bildirdi: «Bunday masalalar jamoa ichida, kiyinish xonasida muhokama qilinadi»",
-    "🤝 «Bornmut» himoyachi Xulian Arauxoni «Monterrey»ga ijaraga berdi",
-    "👀 «PSJ», «Milan» va «Atletiko» yanvarda Amadni o‘z safiga qo‘shib olishni ko‘rib chiqmoqda",
     "🗣 Nevill Reshford va «Bavariya» haqida: «Bu Markus uchun ajoyib yurish bo‘lardi. Ularning «MYu» bilan ittifoqi bir necha yil oldin buzilgani aniq»",
     "👔 Korberan «Ipsvich» bilan ilg'or muzokaralar olib bormoqda. «Valensiya» sobiq murabbiyiga SSKA ham da'vogarlik qilgandi",
     "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
@@ -897,15 +893,40 @@
     "🗣 Pochettino «Sanderlend» bilan 2:0 haqida: «2026-yilni yakunlashning eng yaxshi yo‘li — «MYu»ning quruq g‘alabasi va yaxshi o‘yini. Yangi yilni o‘sish umidi bilan kutib olamiz»",
     "🏆 «Arsenal» 2026-yilda 39 ta o‘yinda g‘alaba qozondi — bu klubning 2002-yildan beri eng yaxshi ko‘rsatkichi. «Kanonirlar» safarda rekord darajadagi 19 ta g‘alabaga erishdi",
     "🗣 Arteta «Fulxem» bilan 2:1 haqida: «APLda 95 daqiqa ustunlik qilish qiyin, ammo «Arsenal» maqtovga loyiq. O‘yinni o‘zgartirishimizni bilardik. Yana yangi yilni jadval tepasida kutib olmoqdamiz»",
-    "📉 Isak ketma-ket 8 ta o‘yinda samarali harakat amalga oshira olmadi. «Liverpul» hujumchisi APLning ushbu mavsumidagi 17 ta o‘yinida 7 ta gol urgan"
+    "📉 Isak ketma-ket 8 ta o‘yinda samarali harakat amalga oshira olmadi. «Liverpul» hujumchisi APLning ushbu mavsumidagi 17 ta o‘yinida 7 ta gol urgan",
+    "🗣 Emeri «Liverpul»dan uchralgan 2:5 haqida: ««Aston Villa» 40 daqiqa ustunlik qildi. Nega bir vaziyatda hakam monitordan chaqirilmaydi-yu, boshqasida chaqiriladi? Aynan shu hakam bilan «Nottingem»ga yutqazgandik»",
+    "🗣 Alonso «Ipsvich» ustidan qozonilgan g‘alaba haqida: ««Chelsi» yaxlit o‘yin ko‘rsatdi, ishga jiddiy va professional tarzda yondashdi. Bizda to‘g‘ri energiya va to‘g‘ri yondashuv bor»",
+    "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
+    "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»"
   ],
-  "queue": [],
-  "gemini_next": 1798688500.6181026,
+  "queue": [
+    {
+      "title": "🗣 Alonso «Ipsvich» ustidan qozonilgan g‘alaba haqida: ««Chelsi» yaxlit o‘yin ko‘rsatdi, ishga jiddiy va professional tarzda yondashdi. Bizda to‘g‘ri energiya va to‘g‘ri yondashuv bor»",
+      "short": "Alonso «Ipsvich» ustidan g'alaba haqida",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso APLning 18-turida «Ipsvich» ustidan qozonilgan yirik g‘alabadan (4:0) so‘ng o‘z fikrlari bilan o‘rtoqlashdi.\n\n«Bu yaxshi oy bo‘ldi, ayrim jabhalarda o‘sishga erishdik. Jamoamiz juda yaxlit o‘yin ko‘rsatdi, ishga professional tarzda yondashdi. Shunday davom etishimiz lozim. To‘g‘ri energiya va ishga to‘g‘ri yondashuv sezilib turibdi.\n\nBiz to‘p bilan ham, to‘psiz ham vaziyatni to‘liq nazorat qildik. Deyarli so‘nggi daqiqalargacha tempni yo‘qotmay, hamma narsani to‘g‘ri bajardik. Mavsumning ikkinchi qismidagi maqsadimiz — shu o‘sish tendensiyasini saqlab qolish», — dedi ispaniyalik mutaxassis.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/212/2/share/f7136e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532122-alonso-o-pobede-nad-ipsvichem-chelsi-pokazal-czelostnuyu-igru-podoshel.html"
+    },
+    {
+      "title": "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
+      "short": "Iraola «Aston Villa» bilan o'yin haqida",
+      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 18-turida «Aston Villa» ustidan qozonilgan 5:2 hisobidagi g‘alabadan so‘ng jamoa o‘yinidagi kamchiliklarni sanab o‘tdi.\n\n«Hozir nechanchi o‘rinda ekanimizga ortiqcha e'tibor qaratmaslik kerak, farqlar juda kichik. Bizga barqarorlik zarur. Ushbu o‘yinda yaxshilashimiz kerak bo‘lgan jihatlar ko‘zga tashlandi: jamoa gol o‘tkazib yuborgach, sarosimaga tushmasligi shart.\n\n«Villa»ga qarshi o‘yinda ham shunday bo‘ldi: to‘p o‘tkazdik, ketidan darhol penalti belgilandi va raqib bosim o‘tkaza boshladi. Bunday paytlarda sovuqqonlikni saqlab qolish kerak», — dedi Iraola.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/212/7/share/fa8847_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532127-iraola-o-52-s-villoj-liverpul-ne-dolzhen-panikovat-posle-propushhennog.html"
+    },
+    {
+      "title": "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
+      "short": "Arteta Lyuis-Skelli haqida gapirdi",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta 20 yoshli himoyachi Maylz Lyuis-Skelli nima sababdan ketma-ket uchta bahsda maydonga tushmaganiga izoh berdi.\n\n«U men juda yoqtiradigan va biz yuqori baholaydigan futbolchi, ammo vaziyat shunday tus oldi. Muayyan o‘yin talablaridan kelib chiqish kerak. Maylz albatta o‘ynaydi, Kristian Moskera ham tarkibda bo‘ladi. Ularning mehnatga bo‘lgan munosabatidan juda minnatdorman.\n\nUlar hech qanday xato qilishmadi. Barchasi jamoa ichidagi raqobat va o‘yinni o‘zgartirish uchun qanday futbolchilar kerakligiga bog‘liq. Bu masalada mas'uliyat ko‘proq mening zimmamda», — dedi Arteta.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/213/8/share/a1f6d9_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117532138-arteta-o-tom-chto-lyuis-skelli-propustil-3-matcha-podryad-majlz-budet-.html"
+    }
+  ],
+  "gemini_next": 1798693285.4946067,
   "recent_originals": [
-    "«Арсенал» хочет усилить атаку после продажи Мартинелли. В списке – Фернандес из «Эспаньола» и Нуса, за которого потребуется заплатить более 100 млн евро",
-    "«Бешикташ» рассматривает аренду Фодена у «Ман Сити» (Sözcü)",
-    "В Великобритании букмекерам без местной лицензии запретят спонсировать спортивные клубы с августа 2027-го. Это коснется «Челси», «Эвертона», «Астон Виллы» и других команд АПЛ",
-    "Тьерно Барри: «Обращаюсь к ChatGPT, чтобы ставить себе цели по ходу сезона. Недавно спросил, кому принадлежит рекорд «Эвертона» по голам и ассистам»",
     "Виртц о критике в дебютном сезоне в «Ливерпуле»: «Меня это не особо волновало. Я лучше всех могу оценить свою игру. Сейчас, если ты не забил и не отдал ассист, значит, сыграл плохо»",
     "Джексон забил 10-й гол в сезоне АПЛ – больше только у Холанда (15). «Астон Вилла» не проигрывает 13 матчей подряд в чемпионате",
     "Смертин о подготовке к стыкам с Уэльсом в 2003-м после операции: «Утром беговые упражнения, поначалу даже сукровица текла – рана еще не зажила. Вечером – в бассейне, тренер со мной залезал»",
@@ -1051,7 +1072,11 @@
     "Арбелоа о возможной отставке из «Фулхэма» после 1:2 с «Арсеналом»: «Я боец, я буду здесь до последнего. Мы обсуждали, что нужно сделать в январе и как усилить команду»",
     "«Арсенал» выиграл 39 матчей в 2026 году – это лучший результат клуба с 2002-го. «Канониры» одержали рекордные 19 выездных побед",
     "Артета про 2:1 с «Фулхэмом»: «В АПЛ сложно доминировать 95 минут, но «Арсенал» заслуживает похвалы. Мы знали, что переломим игру. Снова входим в новый год на вершине таблицы»",
-    "У Исака нет результативных действий 8 матчей подряд. Форвард «Ливерпуля» забил 7 голов в 17 играх сезона АПЛ"
+    "У Исака нет результативных действий 8 матчей подряд. Форвард «Ливерпуля» забил 7 голов в 17 играх сезона АПЛ",
+    "Эмери про 2:5 от «Ливерпуля»: «Астон Вилла» доминировала 40 минут. Почему в одном случае судью не зовут к монитору, а в другом – зовут? С этим же арбитром мы проиграли «Ноттингему»",
+    "Алонсо о победе над «Ипсвичем»: «Челси» показал целостную игру, подошел к делу серьезно и профессионально. У нас есть правильная энергия и верный подход к работе»",
+    "Ираола о 5:2 с «Виллой»: «Ливерпуль» не должен паниковать после пропущенного гола. Пропустили, а следом – сразу пенальти. Нужно поработать, чтобы стать более надежной командой»",
+    "Артета о том, что Льюис-Скелли пропустил 3 матча подряд: «Майлз будет играть, мы его высоко ценим. Все дело в конкуренции в «Арсенале», в сопернике и в том, какие футболисты нам нужны»"
   ],
   "daily": {
     "2026-12-30": [
@@ -1208,6 +1233,10 @@
       {
         "short": "Isak ketma-ket 8 ta o'yinda gol ura olmadi",
         "link": "https://t.me/premliga_uz/1491"
+      },
+      {
+        "short": "Emeri «Liverpul»ga qarshi o'yin haqida",
+        "link": "https://t.me/premliga_uz/1492"
       }
     ]
   },
