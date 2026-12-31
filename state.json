@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚡️ Barkolya kuchli tomir tortishishi sabab almashtirildi. «Liverpul» vingeriga «Koventri» bilan o‘yinda dam berilishi mumkin (L’Équipe)",
-      "short": "Barkolya jiddiy jarohat olmagani ma'lum bo'ldi",
-      "body": "«Liverpul» vingeri Bredli Barkolya «Aston Villa»ga qarshi o‘yinda (5:2) jiddiy jarohatdan qutulib qoldi. APL 18-turi doirasidagi bahsning 67-daqiqasida fransuz futbolchisida muammo paydo bo‘lib, maydonni tibbiy xodimlar yordamida oqsoqlanib tark etgandi.\n\nL’Équipe ma'lumotlariga ko‘ra, Barkolya uzoq vaqtga safdan chiqmaydi. U qattiq og‘riq sezgan boldir sohasida hech qanday jarohat aniqlanmadi, unga o‘yinni davom ettirishga kuchli tomir tortishishi to‘sqinlik qilgan xolos. Shunga qaramay, Andoni Iraola shanba kungi «Koventri» bilan o‘yinda unga dam berishi mumkin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/302/1/share/353696_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117533021-barkolya-zamenili-iz-za-silnyx-sudorog-vingeru-liverpulya-mogut-dat-ot.html"
-    },
-    {
       "title": "👎 Donnarumma, Dalot, De Bryuyne, Leau, Foden, Marmush, Fofana — Sports’’ talqiniga ko‘ra 2026-yilning anti-ramziy terma jamoasida",
       "short": "2026-yilning anti-ramziy jamoasi e'lon qilindi",
       "body": "Sports’’ muallifi Andrey Kleshchonok 2026-yilning anti-ramziy terma jamoasini tuzib chiqdi. Unga butun yil davomida omadsiz qatnashgan yulduzlar kiritildi.\n\nAnti-tarkib quyidagicha ko‘rinish oldi:\nDarvozabon: Janluiji Donnarumma («Manchester Siti»);\nHimoyachilar: Andrea Kambyazo («Yuventus»), Lisandro Martines («MYu»), Uesli Fofana («Chelsi»), Diogu Dalot («MYu»);\nYarimhimoyachilar: Andre-Frank Zambo-Angissa («Napoli»), Duglas Luis («Yuventus»), Kevin de Bryuyne («Napoli»);\nHujumchilar: Rafael Leau («Galatasaroy»), Fil Foden («Manchester Siti»), Omar Marmush («Tottenxem»).",
@@ -1321,6 +1313,10 @@
       {
         "short": "«Real» Gabriel transferini kelishib oldi",
         "link": "https://t.me/premliga_uz/1513"
+      },
+      {
+        "short": "Barkolya jiddiy jarohat olmagani ma'lum bo'ldi",
+        "link": "https://t.me/premliga_uz/1514"
       }
     ]
   },
