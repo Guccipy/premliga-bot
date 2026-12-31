@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483151,
-      1117483183,
       1117483221,
       1117483258,
       1117483387,
@@ -602,7 +600,9 @@
       1117533021,
       1117533029,
       1117533033,
-      1117533046
+      1117533046,
+      1117533069,
+      1117533088
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔄 «Chelsi» Kendani «Strasbur»ga ijaraga berishi mumkin. «Ko'klar» vingerni «Sporting»dan 51 mln yevroga sotib olgandi",
-    "🗣 Lotar Matteus: «Reshfordning «Bavariya»ga o'tishini qo'llab-quvvatlardim — u yuqori mahoratga ega. Ammo «MYu» murabbiyi o'rnida bo'lsam, tarkibni kuchaytiradigan o'yinchini qo'yib yubormasdim»",
     "🗣 Nevill Emerini APLning eng yaxshi murabbiyi deb atadi: ««Aston Villa» — «MYu»ning aynan aksi. Unai jamoani qayta qurish jarayonini boshqarmoqda — ularda energiya va o'yin uslubi bor»",
     "👀 Amad «PSJ»ga o'tishga qiziqmoqda, «MYu» bilan aloqalar bo'lib o'tdi. Ammo parijliklar uchun asosiy maqsad — Yildiz (Sasha Tavolyeri)",
     "🗣 «Sherki dahshatli darajada zo'r, uni tomosha qilish menga juda yoqadi. Xaland esa deyarli sakramasdan bosh bilan gol uradi — aqlbovar qilmas holat». Pino «Man Siti» o'yinchilari haqida",
@@ -897,13 +895,22 @@
     "⚡️ Barkolya kuchli tomir tortishishi sabab almashtirildi. «Liverpul» vingeriga «Koventri» bilan o‘yinda dam berilishi mumkin (L’Équipe)",
     "👎 Donnarumma, Dalot, De Bryuyne, Leau, Foden, Marmush, Fofana — Sports’’ talqiniga ko‘ra 2026-yilning anti-ramziy terma jamoasida",
     "🎂 «MYu» Fergyusonni 85 yoshga to‘lgani bilan tabrikladi: «Afsonaviy sobiq murabbiyimizni tug‘ilgan kuni bilan qutlaymiz! ❤️»",
-    "🎯 «Bavariya» «Liverpul»ga Ngumoaga qiziqish bildirayotganini ma'lum qildi. Klublar muzokara olib bormoqda"
+    "🎯 «Bavariya» «Liverpul»ga Ngumoaga qiziqish bildirayotganini ma'lum qildi. Klublar muzokara olib bormoqda",
+    "🟥 Mingz «Liverpul» bilan o‘yindagi qizil kartochka uchun 3 ta o‘yinga chetlatildi. «Aston Villa» apellyatsiya berdi — klub VAR Medlining ruxsat etilgan kurash mezonini mensimagan deb hisoblamoqda",
+    "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»"
   ],
-  "queue": [],
-  "gemini_next": 1798738550.8520987,
+  "queue": [
+    {
+      "title": "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»",
+      "short": "Voltemade «Yuve»dagi kelajagi haqida",
+      "body": "«Nyukasl»dan ijara asosida «Yuventus» safida to‘p surayotgan hujumchi Nik Voltemade Turindagi kelajagi haqidagi savolga javob berdi.\n\n«Olti oy — bu juda uzoq vaqt. Bir necha hafta avval sizlar meni yaxshi o‘yinchi emas deb yozayotgandingiz, endi esa boshqacha gapiryapsiz. Turinda o‘zimni juda yaxshi his qilyapman. Iyungacha nima bo‘lishini ko‘ramiz», — dedi forvard.\n\n24 yoshli germaniyalik futbolchi joriy mavsum A Seriyada 14 ta o‘yinda maydonga tushib, 5 ta gol urdi va 1 ta golli uzatma yetkazib berdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/308/8/share/8df142_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117533088-voltemade-o-budushhem-v-yuve-neskolko-nedel-nazad-vy-pisali-chto-ya-ne.html"
+    }
+  ],
+  "gemini_next": 1798743509.5655954,
   "recent_originals": [
-    "У Доннаруммы 40 результативных ошибок за карьеру. В этом сезоне АПЛ их 4 – больше всех",
-    "Мареска об ошибках Доннаруммы: «Стоит подумать, чтобы дать ему отдохнуть — не можем продолжать пропускать такие нелепые голы»",
     "Почеттино о том, как отпраздновал Рождество: «Очень скучно. Я не пил, не устраивал праздничный обед. Не получается полностью отключиться — мысли все время о работе»",
     "Маурисио Почеттино: «Не думаю о следующем сезоне, думаю о настоящем. Было бы идеально, если бы новички обладали качествами, полезными как сейчас, так и в перспективе»",
     "«Манчестер Юнайтед» примет «Ноттингем Форест» в 17-м туре АПЛ. Начало матча – в 19:30",
@@ -1051,7 +1058,9 @@
     "Барколя заменили из-за сильных судорог. Вингеру «Ливерпуля» могут дать отдых в матче с «Ковентри» (L’Équipe)",
     "Доннарумма, Далот, Де Брюйне, Леау, Фоден, Мармуш, Фофана – в антисборной 2026 года по версии Спортса’‘",
     "«МЮ» поздравил Фергюсона с 85-летием: «Нашего легендарного бывшего тренера с днем рождения! ❤️»",
-    "«Бавария» сообщила «Ливерпулю» об интересе к Нгумоа. Клубы ведут переговоры"
+    "«Бавария» сообщила «Ливерпулю» об интересе к Нгумоа. Клубы ведут переговоры",
+    "Мингза отстранили на 3 матча за красную в игре с «Ливерпулем». «Астон Вилла» подала апелляцию – в клубе считают, что ВАР игнорировал планку Мэдли по допустимой жесткости",
+    "Вольтемаде о будущем в «Юве»: «Несколько недель назад писали, что я не очень хороший игрок, а теперь говорят по-другому. Мне хорошо в Турине, посмотрим»"
   ],
   "daily": {
     "2026-12-30": [
@@ -1304,6 +1313,10 @@
       {
         "short": "«Bavariya» Ngumoa bo'yicha muzokara olib bormoqda",
         "link": "https://t.me/premliga_uz/1517"
+      },
+      {
+        "short": "Mingz 3 ta o‘yinga chetlatildi",
+        "link": "https://t.me/premliga_uz/1518"
       }
     ]
   },
