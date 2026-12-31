@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Aleksis Mak Allister: «Agar «Liverpul» shartnomani uzaytirishga qaror qilsa — ajoyib, agar yo'q bo'lsa — o'tkazilgan vaqt uchun minnatdorchilik bildiraman. Men dunyoning eng yaxshi ligasida va eng buyuk klublaridan birida o'ynamoqdaman»",
-      "short": "Mak Allister «Liverpul»dagi kelajagi haqida",
-      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allister klubdagi kelajagi haqida gapirdi. Avvalroq mersisaydliklar 2028-yilgacha mo'ljallangan bitimni uzaytirish bo'yicha muzokaralarni boshlagani xabar qilingandi.\n\n«Shartnomam bilan bog'liq vaziyatni tushunib turibman. Agar «Liverpul» uni uzaytirishga qaror qilsa — ajoyib bo'ladi. Agar uzaytirmaslik kerak deb hisoblashsa, birga o'tkazgan vaqtimiz uchun klubga minnatdorchilik bildiraman va g'alabalarga intilishda davom etaman.\n\nMen shunchaki futbol o'ynashdan baxtiyorman. Dunyoning eng yaxshi ligasida to'p surayotganimdan zavqlanaman. «Liverpul» jahonning eng buyuk klublaridan biri», — dedi Mak Allister.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/274/7/share/31e660_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532747-aleksis-mak-allister-esli-liverpul-reshit-prodlit-moj-kontrakt-zamecha.html"
-    },
-    {
       "title": "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»",
       "short": "Mak Allister Messisiz Argentina haqida",
       "body": "Argentina terma jamoasi yarimhimoyachisi Aleksis Mak Allister Lionel Messi ketganidan keyingi milliy jamoaning kelajagi haqida o'z fikrlarini bildirdi.\n\n«Biz uchun Skalonining terma jamoada qolishi juda muhim. Muvaffaqiyatlarga erishishda va raqobatbardosh bo'lib qolishda davom etishni istaymiz. Yaxshi natijalarga erishish uchun Messisiz yanada birdam jamoaga aylanishimiz lozim.\n\nMuxlislar bilan aloqani tiklash ustida ishlashimiz kerak. Buni yana uddalab, g'alaba qozonishda davom etamiz degan umiddaman», — dedi Mak Allister.",
@@ -1265,6 +1257,10 @@
       {
         "short": "Douman «Arsenal» bilan shartnoma imzoladi",
         "link": "https://t.me/premliga_uz/1501"
+      },
+      {
+        "short": "Mak Allister «Liverpul»dagi kelajagi haqida",
+        "link": "https://t.me/premliga_uz/1503"
       }
     ]
   },
