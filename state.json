@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏆 «Arsenal» 2026-yilda 39 ta o‘yinda g‘alaba qozondi — bu klubning 2002-yildan beri eng yaxshi ko‘rsatkichi. «Kanonirlar» safarda rekord darajadagi 19 ta g‘alabaga erishdi",
-      "short": "«Arsenal» 2026-yilda 39 ta g'alaba qozondi",
-      "body": "«Arsenal» 2026-yil davomida 20 yildan ortiq vaqt ichidagi eng ko‘p g‘alabalar sonini qayd etdi. Mikel Arteta shogirdlari APL 18-turida «Fulxem»ni 2:1 hisobida mag‘lub etishdi.\n\nBu g‘alaba «kanonirlar» uchun kalendar yili hisobidan 39-si bo‘ldi. Jamoa oxirgi marta 2002-yilda bundan ko‘p (40 ta) g‘alaba qozongan edi. Shuningdek, London klubi 2026-yilda mehmonda 19 bor zafar quchib, klub rekordini o‘rnatdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/194/4/share/f94f3d_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117531944-arsenal-vyigral-39-matchej-v-2026-godu-eto-luchshij-rezultat-kluba-s-2.html"
-    },
-    {
       "title": "🗣 Arteta «Fulxem» bilan 2:1 haqida: «APLda 95 daqiqa ustunlik qilish qiyin, ammo «Arsenal» maqtovga loyiq. O‘yinni o‘zgartirishimizni bilardik. Yana yangi yilni jadval tepasida kutib olmoqdamiz»",
       "short": "Arteta «Fulxem» bilan o'yin haqida",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta APL 18-turida «Fulxem» ustidan qozonilgan g‘alaba (2:1) haqida gapirdi. Murabbiy jamoasining o‘tkazib yuborilgan goldan so‘ng ko‘rsatgan xotirjamligi va ishonchli harakatlaridan mamnunligini bildirdi.\n\nArteta APLda butun o‘yin davomida ustunlik qilish murakkab ekanini, lekin shogirdlari bu maqtovga loyiq o‘yin ko‘rsatganini aytdi. «Arsenal» yangi yilni yana turnir jadvalining birinchi o‘rnida kutib olmoqda.",
@@ -1221,6 +1213,10 @@
       {
         "short": "Pochettino «Sanderlend» bilan o'yin haqida",
         "link": "https://t.me/premliga_uz/1488"
+      },
+      {
+        "short": "«Arsenal» 2026-yilda 39 ta g'alaba qozondi",
+        "link": "https://t.me/premliga_uz/1489"
       }
     ]
   },
