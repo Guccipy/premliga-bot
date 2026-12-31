@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Aleksis Mak Allister: ««Liverpul»ni ko‘p jihatdan «Boka»ga o‘xshataman, falsafasi bir xil. «MYu» esa, ehtimol, «River Pleyt»ning inglizcha varianti, u yerda barchasiga boshqacha qarashadi»",
-      "short": "Mak Allister Liverpulni Bokaga o'xshatdi",
-      "body": "«Liverpul» yarimhimoyachisi Aleksis Mak Allister Argentinaning yetakchi jamoalarini Angliya grandlari bilan taqqosladi.\n\n«Men «Liverpul»ni ko‘p jihatdan «Boka» bilan qiyoslayman. Bu yerda ham xuddi o‘sha falsafa — har bir vaziyatda bor kuchni berish kerak. Bundan tashqari, «Liverpul»ning shahar bilan aloqasi nihoyatda kuchli. Har ikki klubda futbol ulkan ishtiyoq bilan yashaydi.\n\n«Manchester Yunayted» esa, ehtimol, «River Pleyt»ning inglizcha analogidir. U yerda ro‘y berayotgan barcha narsaga boshqacharoq munosabatda bo‘lishadi», — dedi yarimhimoyachi DSports Radio'ga.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/289/8/share/b41284_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532898-aleksis-mak-allister-liverpul-ya-vo-mnogom-sravnivayu-s-bokoj-zdes-tak.html"
-    },
-    {
       "title": "🗣 Maynu «MYu» haqida: «Barchasi o‘z o‘rniga tushdi — Pochettino yetkazmoqchi bo‘lgan g‘oyalar ish bermoqda. U bizdan yaxlit jamoa sifatida harakat qilishni talab qiladi»",
       "short": "Maynu Pochettinoning ta'siri haqida gapirdi",
       "body": "«Manchester Yunayted» yarimhimoyachisi Kobbi Maynu Maurisio Pochettino qo'l ostida jamoaning so'nggi g'alabalarini baholadi. Mankunianliklar APLda «Nottingem Forest» (2:0) va «Sanderlend»ni (2:0) mag'lub etishdi.\n\n«O'ylaymanki, murabbiy bizga yetkazmoqchi bo'lgan hamma narsa o'z o'rniga tushmoqda. Ketma-ket ikki hafta davomida o'rtada o'yinlar bo'lmagani sababli mashg'ulotlarga ko'proq vaqt ajratdik. Hafta o'rtasidagi shiddatli mashg'ulotlar uchrashuvlarda biroz yengillik beradi. U bizdan bir-birimiz uchun kurashishni va yaxlit jamoa bo'lishni xohlaydi. Buni davom ettirishimiz shart», — dedi Maynu.",
@@ -1293,6 +1285,10 @@
       {
         "short": "MYu bahsli penaltini nohaq tepgan deb topildi",
         "link": "https://t.me/premliga_uz/1507"
+      },
+      {
+        "short": "Mak Allister Liverpulni Bokaga o'xshatdi",
+        "link": "https://t.me/premliga_uz/1508"
       }
     ]
   },
