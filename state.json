@@ -899,16 +899,7 @@
     "🎂 «MYu» Fergyusonni 85 yoshga to‘lgani bilan tabrikladi: «Afsonaviy sobiq murabbiyimizni tug‘ilgan kuni bilan qutlaymiz! ❤️»",
     "🎯 «Bavariya» «Liverpul»ga Ngumoaga qiziqish bildirayotganini ma'lum qildi. Klublar muzokara olib bormoqda"
   ],
-  "queue": [
-    {
-      "title": "🎯 «Bavariya» «Liverpul»ga Ngumoaga qiziqish bildirayotganini ma'lum qildi. Klublar muzokara olib bormoqda",
-      "short": "«Bavariya» Ngumoa bo'yicha muzokara olib bormoqda",
-      "body": "«Bavariya» «Liverpul»ga Rio Ngumoaga bo‘lgan qiziqishi haqida rasmiy ravishda xabar berdi, deya ma'lum qilmoqda jurnalist Florian Plettenberg.\n\nKlublar ayni paytda to‘g‘ridan to‘g‘ri muzokaralar olib bormoqda. Ngumoa myunxenliklar uchun ustuvor transfer maqsadi hisoblanadi — nemis grandi futbolchini qishki transfer oynasida yoki yozda o‘z safiga qo‘shib olmoqchi. 18 yoshli vingerning mersisaydliklar bilan amaldagi shartnomasi 2028-yilning iyunigacha tuzilgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/304/6/share/39df54_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117533046-bavariya-soobshhila-liverpulyu-ob-interese-k-ngumoa-kluby-vedut-perego.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798738550.8520987,
   "recent_originals": [
     "У Доннаруммы 40 результативных ошибок за карьеру. В этом сезоне АПЛ их 4 – больше всех",
@@ -1309,6 +1300,10 @@
       {
         "short": "«MYu» Fergyusonni 85 yosh bilan tabrikladi",
         "link": "https://t.me/premliga_uz/1516"
+      },
+      {
+        "short": "«Bavariya» Ngumoa bo'yicha muzokara olib bormoqda",
+        "link": "https://t.me/premliga_uz/1517"
       }
     ]
   },
