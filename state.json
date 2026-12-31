@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117481902,
       1117482189,
       1117482290,
       1117482305,
@@ -602,7 +601,8 @@
       1117532138,
       1117532180,
       1117532435,
-      1117532460
+      1117532460,
+      1117532493
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Nevill Mauntning «Nottingem» bilan o‘yindagi yiqilishi haqida: «U Diomandening yengil turtishidan yiqildimi? Bu shunchaki sharmandalik. Agar kimdir ko‘kragiga turtilganda yuzini ushlab yiqilsa — qizil kartochka ko‘rsataylik»",
     "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
     "🏆 Yamal — Goal talqiniga ko‘ra 2027-yilgi «Oltin to‘p»ning bosh favoriti. Mbappe — 2, Rafinya — 3, Olise — 5, Xoland — 7, Gyuler — 10-o‘rinda",
     "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
@@ -897,12 +896,12 @@
     "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
     "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
     "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»",
-    "🛡 Faqat «MYu» Rojdestvodan beri APLda gol o‘tkazib yubormayapti"
+    "🛡 Faqat «MYu» Rojdestvodan beri APLda gol o‘tkazib yubormayapti",
+    "📊 «Liverpul» o‘yin davomida 2 ta to‘p farqi bilan yutqazayotib, safarda 3 ta gol farqi bilan g‘alaba qozongan APL tarixidagi ilk jamoa bo‘ldi"
   ],
   "queue": [],
-  "gemini_next": 1798709020.4135365,
+  "gemini_next": 1798713768.792972,
   "recent_originals": [
-    "Фанат «Арсенала» устроил рождественский ужин с памятником Анри – украсил и даже поделился с ним порцией еды 😳",
     "Смертин о скорости Бэйла: «Догнать невозможно. Когда он такое провернул со Смоловым, сразу себя в АПЛ вспомнил. Ну как Федя мог не побежать? На Евро такое невозможно»",
     "Почеттино перед «Ноттингемом»: «Мы обязаны побеждать. План «МЮ» – доминировать на чужой половине поля и не позволять сопернику быстро атаковать. Постараемся контролировать игру»",
     "«Ливерпулю» интересен Бальде, защитник «Барсы» открыт к переходу. Каталонцы готовы продать игрока или отдать в аренду, в ближайшие дни начнутся переговоры (Санти Ауна)",
@@ -1051,7 +1050,8 @@
     "Артета о том, что Льюис-Скелли пропустил 3 матча подряд: «Майлз будет играть, мы его высоко ценим. Все дело в конкуренции в «Арсенале», в сопернике и в том, какие футболисты нам нужны»",
     "Маурисио Почеттино: «Рэшфорд – это топ-футболист. Даже не допускаем мысли о том, что его не будет в «МЮ». Приятно видеть, как Маркус играет, с какой отдачей действует»",
     "Почеттино после 2:0 с «Сандерлендом»: «МЮ» в тяжелом положении, но справляется, несмотря на все обстоятельства. Очень уверенная игра – надеюсь, сможем прибавлять и дальше»",
-    "Только «МЮ» не пропускает в АПЛ после Рождества"
+    "Только «МЮ» не пропускает в АПЛ после Рождества",
+    "«Ливерпуль» первым в истории АПЛ победил на выезде с разницей в 3 гола, уступая в 2 мяча по ходу матча"
   ],
   "daily": {
     "2026-12-30": [
@@ -1232,6 +1232,10 @@
       {
         "short": "Faqat «MYu» Rojdestvodan beri gol o‘tkazmadi",
         "link": "https://t.me/premliga_uz/1497"
+      },
+      {
+        "short": "«Liverpul» APL tarixida rekord qayd etdi",
+        "link": "https://t.me/premliga_uz/1498"
       }
     ]
   },
