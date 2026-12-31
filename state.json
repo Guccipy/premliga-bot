@@ -899,16 +899,7 @@
     "🗣 Aleksis Mak Allister: «Agar «Liverpul» shartnomani uzaytirishga qaror qilsa — ajoyib, agar yo'q bo'lsa — o'tkazilgan vaqt uchun minnatdorchilik bildiraman. Men dunyoning eng yaxshi ligasida va eng buyuk klublaridan birida o'ynamoqdaman»",
     "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Mak Allister Messisiz Argentina haqida: «Skalonining terma jamoada ishlashda davom etishi juda muhim. Leosiz yanada jipslashgan jamoaga aylanishimiz kerak»",
-      "short": "Mak Allister Messisiz Argentina haqida",
-      "body": "Argentina terma jamoasi yarimhimoyachisi Aleksis Mak Allister Lionel Messi ketganidan keyingi milliy jamoaning kelajagi haqida o'z fikrlarini bildirdi.\n\n«Biz uchun Skalonining terma jamoada qolishi juda muhim. Muvaffaqiyatlarga erishishda va raqobatbardosh bo'lib qolishda davom etishni istaymiz. Yaxshi natijalarga erishish uchun Messisiz yanada birdam jamoaga aylanishimiz lozim.\n\nMuxlislar bilan aloqani tiklash ustida ishlashimiz kerak. Buni yana uddalab, g'alaba qozonishda davom etamiz degan umiddaman», — dedi Mak Allister.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/279/5/share/b696ff_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532795-mak-allister-ob-argentine-bez-messi-ochen-vazhno-chtoby-skaloni-prodol.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798728497.7130775,
   "recent_originals": [
     "«Тоттенхэм» выиграл впервые за 5 матчей. Команда Де Дзерби на 11-м месте в АПЛ",
@@ -1261,6 +1252,10 @@
       {
         "short": "Mak Allister «Liverpul»dagi kelajagi haqida",
         "link": "https://t.me/premliga_uz/1503"
+      },
+      {
+        "short": "Mak Allister Messisiz Argentina haqida",
+        "link": "https://t.me/premliga_uz/1504"
       }
     ]
   },
