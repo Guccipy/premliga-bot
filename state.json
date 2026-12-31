@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Iraola «Villa» bilan 5:2 haqida: ««Liverpul» gol o‘tkazib yuborgach sarosimaga tushmasligi kerak. Gol o‘tkazdik, ketidan esa darhol penalti. Yanada ishonchli jamoaga aylanish uchun ishlashimiz lozim»",
-      "short": "Iraola «Aston Villa» bilan o'yin haqida",
-      "body": "«Liverpul» bosh murabbiyi Andoni Iraola APL 18-turida «Aston Villa» ustidan qozonilgan 5:2 hisobidagi g‘alabadan so‘ng jamoa o‘yinidagi kamchiliklarni sanab o‘tdi.\n\n«Hozir nechanchi o‘rinda ekanimizga ortiqcha e'tibor qaratmaslik kerak, farqlar juda kichik. Bizga barqarorlik zarur. Ushbu o‘yinda yaxshilashimiz kerak bo‘lgan jihatlar ko‘zga tashlandi: jamoa gol o‘tkazib yuborgach, sarosimaga tushmasligi shart.\n\n«Villa»ga qarshi o‘yinda ham shunday bo‘ldi: to‘p o‘tkazdik, ketidan darhol penalti belgilandi va raqib bosim o‘tkaza boshladi. Bunday paytlarda sovuqqonlikni saqlab qolish kerak», — dedi Iraola.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/212/7/share/fa8847_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532127-iraola-o-52-s-villoj-liverpul-ne-dolzhen-panikovat-posle-propushhennog.html"
-    },
-    {
       "title": "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
       "short": "Arteta Lyuis-Skelli haqida gapirdi",
       "body": "«Arsenal» bosh murabbiyi Mikel Arteta 20 yoshli himoyachi Maylz Lyuis-Skelli nima sababdan ketma-ket uchta bahsda maydonga tushmaganiga izoh berdi.\n\n«U men juda yoqtiradigan va biz yuqori baholaydigan futbolchi, ammo vaziyat shunday tus oldi. Muayyan o‘yin talablaridan kelib chiqish kerak. Maylz albatta o‘ynaydi, Kristian Moskera ham tarkibda bo‘ladi. Ularning mehnatga bo‘lgan munosabatidan juda minnatdorman.\n\nUlar hech qanday xato qilishmadi. Barchasi jamoa ichidagi raqobat va o‘yinni o‘zgartirish uchun qanday futbolchilar kerakligiga bog‘liq. Bu masalada mas'uliyat ko‘proq mening zimmamda», — dedi Arteta.",
@@ -1233,6 +1225,10 @@
       {
         "short": "Alonso «Ipsvich» ustidan g'alaba haqida",
         "link": "https://t.me/premliga_uz/1493"
+      },
+      {
+        "short": "Iraola «Aston Villa» bilan o'yin haqida",
+        "link": "https://t.me/premliga_uz/1494"
       }
     ]
   },
