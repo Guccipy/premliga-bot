@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎯 «Arsenal» Yildiz uchun «PSJ» bilan kurashishga tayyor. «Yuve» muzokaralarni 80–90 mln yevrodan boshlashga rozi (Gazzetta)",
-      "short": "Arsenal Yildiz uchun kurashga qo'shildi",
-      "body": "«Arsenal» «Yuventus» vingeri Kenan Yildiz uchun kurashga kirishishga tayyor. La Gazzetta dello Sport tarqatgan xabarga ko'ra, «kanonirlar» ustozi Mikel Arteta Yildizni yuqori baholaydi va uni jamoaning asosiy o'yinchilaridan biriga aylantirmoqchi. Shu bilan birga, londonliklar «RB Leypsig»dan Antonio Nusani sotib olish variantini ham ko'rib chiqmoqda.\n\nPoygada «PSJ» yetakchilik qilayotgan bo'lsa-da, «Yuventus» bosh direktori Jovanni Karnevali muzokaralar kamida 80-90 mln yevrolik boshlang'ich taklif bilan boshlanishini bildirdi. Turinliklar 100-110 mln yevro olishni ko'zlamoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/283/7/share/21cab0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117532837-arsenal-gotov-poborotsya-s-pszh-za-jyldyza-yuve-gotov-nachat-peregovor.html"
-    },
-    {
       "title": "❌ «MYu» «Arsenal» bilan o‘yinda Gabrielning Maguayrga nisbatan qo‘polligi uchun xato penalti ishlagan deb topildi — KMI komissiyasi xulosasi",
       "short": "MYu bahsli penaltini nohaq tepgan deb topildi",
       "body": "APLning asosiy hodisalar bo'yicha mustaqil komissiyasi (KMI) 16-turda «Arsenal»ga qarshi o'yinda (2:3) «Manchester Yunayted» penalti tepmasligi kerak edi degan xulosaga keldi. Birinchi bo'limga qo'shib berilgan vaqtda Garri Maguayr jarima maydonchasida Gabriel Magalyaes uni ushlab qolganidan so'ng yiqilgan, bosh hakam Jarred Jillett esa penalti belgilagandi.\n\nKMI bir ovozdan penalti belgilash xato bo'lganini tasdiqladi. Ekspertlarning fikricha, tananing yuqori qismida kontakt bo'lgan, ammo bu jiddiy emasdi va Maguayrning bo'rttirib yiqilishini oqlamaydi. Shu bilan birga, komissiya VAR bosh hakamni monitordan chaqirmaganini ma'qulladi.",
@@ -1301,6 +1293,10 @@
       {
         "short": "PSJ va MYu 17 yoshli Sillaga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1505"
+      },
+      {
+        "short": "Arsenal Yildiz uchun kurashga qo'shildi",
+        "link": "https://t.me/premliga_uz/1506"
       }
     ]
   },
