@@ -899,16 +899,7 @@
     "🗣 Bekxem Fergyuson haqida: «Uning tinimsizligi, «MYu» o'yinchisi uchun ish hech qachon tugamaydi degan g'oyasi — eng asosiy merosi. Biz o'zimizni himoyalangan his qilardik va uning ishonchini oqlamaslikdan qo'rqardik»",
     "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor"
   ],
-  "queue": [
-    {
-      "title": "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor",
-      "short": "Chelsi Uelbekni qo'yib yubormoqchi emas",
-      "body": "«Chelsi» yanvar oyidagi transfer oynasida 36 yoshli hujumchi Denni Uelbek bilan xayrlashishni rejalashtirmayapti.\n\nKlub o'tgan mavsum boshidagi vaziyatni eslab qolgan. O'shanda Nikolas Jekson va Mark Giu ijaraga berib yuborilgan, transfer oynasining so'nggi kunlarida esa Liam Delap jarohat olgan edi. Shuningdek, «Chelsi»da tajribali Uelbekning jamoani jipslashtirish qobiliyati futbolchilarga foyda keltirishiga ishonishmoqda.\n\nUelbek ushbu mavsumda APLda 15 ta o'yinda maydonga tushib, birorta ham gol ura olmadi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/313/5/share/12aa07_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117533135-chelsi-ne-sobiraetsya-otpuskat-uelbeka-v-yanvare.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798748349.9405868,
   "recent_originals": [
     "Почеттино о борьбе «МЮ» за выживание: «С «Эспаньолом» мы выиграли 8 из 10 последних матчей и финишировали 10-ми. Нужно сохранять спокойствие и много работать. Сейчас речь идет о выживании»",
@@ -1233,6 +1224,10 @@
       {
         "short": "Bekxem Fergyusonning merosi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1523"
+      },
+      {
+        "short": "Chelsi Uelbekni qo'yib yubormoqchi emas",
+        "link": "https://t.me/premliga_uz/1524"
       }
     ]
   },
