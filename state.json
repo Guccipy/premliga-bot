@@ -900,7 +900,7 @@
     "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»"
   ],
   "queue": [],
-  "gemini_next": 1798698957.9610167,
+  "gemini_next": 1798703141.3232388,
   "recent_originals": [
     "Джексон забил 10-й гол в сезоне АПЛ – больше только у Холанда (15). «Астон Вилла» не проигрывает 13 матчей подряд в чемпионате",
     "Смертин о подготовке к стыкам с Уэльсом в 2003-м после операции: «Утром беговые упражнения, поначалу даже сукровица текла – рана еще не зажила. Вечером – в бассейне, тренер со мной залезал»",
@@ -1231,5 +1231,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-30"
+  "digest_sent": "2026-12-30",
+  "last_error": "2026-12-31 07:35 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
 }
