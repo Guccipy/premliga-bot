@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🎂 «MYu» Fergyusonni 85 yoshga to‘lgani bilan tabrikladi: «Afsonaviy sobiq murabbiyimizni tug‘ilgan kuni bilan qutlaymiz! ❤️»",
-      "short": "«MYu» Fergyusonni 85 yosh bilan tabrikladi",
-      "body": "«Manchester Yunayted» ijtimoiy tarmoqlardagi sahifalarida Aleks Fergyusonni 85 yillik yubileyi bilan qutladi.\n\nShotlandiyalik mutaxassis 1986-yildan 2013-yilgacha mankunianliklar bosh murabbiyi sifatida faoliyat yuritgan va klub bilan birgalikda 38 ta sovrinni qo‘lga kiritgan.\n\n«Afsonaviy sobiq murabbiyimizni tug‘ilgan kuni bilan qutlaymiz! ❤️», — deyiladi «Yunayted» e'lon qilgan tabrik xabarida.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/303/3/share/dabf11_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117533033-myu-pozdravil-fergyusona-s-85-letiem-nashego-legendarnogo-byvshego-tre.html"
-    },
-    {
       "title": "🎯 «Bavariya» «Liverpul»ga Ngumoaga qiziqish bildirayotganini ma'lum qildi. Klublar muzokara olib bormoqda",
       "short": "«Bavariya» Ngumoa bo'yicha muzokara olib bormoqda",
       "body": "«Bavariya» «Liverpul»ga Rio Ngumoaga bo‘lgan qiziqishi haqida rasmiy ravishda xabar berdi, deya ma'lum qilmoqda jurnalist Florian Plettenberg.\n\nKlublar ayni paytda to‘g‘ridan to‘g‘ri muzokaralar olib bormoqda. Ngumoa myunxenliklar uchun ustuvor transfer maqsadi hisoblanadi — nemis grandi futbolchini qishki transfer oynasida yoki yozda o‘z safiga qo‘shib olmoqchi. 18 yoshli vingerning mersisaydliklar bilan amaldagi shartnomasi 2028-yilning iyunigacha tuzilgan.",
@@ -1313,6 +1305,10 @@
       {
         "short": "2026-yilning anti-ramziy jamoasi e'lon qilindi",
         "link": "https://t.me/premliga_uz/1515"
+      },
+      {
+        "short": "«MYu» Fergyusonni 85 yosh bilan tabrikladi",
+        "link": "https://t.me/premliga_uz/1516"
       }
     ]
   },
