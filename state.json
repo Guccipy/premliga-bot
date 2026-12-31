@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117482189,
       1117482290,
       1117482305,
       1117482434,
@@ -602,7 +601,8 @@
       1117532180,
       1117532435,
       1117532460,
-      1117532493
+      1117532493,
+      1117532560
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Arteta YeCHL finalidagi mag‘lubiyat haqida: «Murabbiylik faoliyatimdagi eng katta og‘riq, ayniqsa uni birinchi bo‘lib yutish imkoniyati sababli. Butun yoz davomida buni juda og‘ir o‘tkazdim»",
     "🏆 Yamal — Goal talqiniga ko‘ra 2027-yilgi «Oltin to‘p»ning bosh favoriti. Mbappe — 2, Rafinya — 3, Olise — 5, Xoland — 7, Gyuler — 10-o‘rinda",
     "🗣 Semenyo Rodri haqida: «U, Bernardu va Fodendan to‘pni olib qo‘yish imkonsiz. Rodri butun maydonni ko‘radi — uning ensasida ham ko‘zlari bor»",
     "🏆 Enrike ketma-ket ikkinchi marta Globe Soccer Awards talqini bo‘yicha yilning eng yaxshi murabbiyi deb topildi",
@@ -897,12 +896,12 @@
     "🗣 Arteta Lyuis-Skellining ketma-ket 3 ta o‘yinni o‘tkazib yuborgani haqida: «Maylz o‘ynaydi, biz uni yuqori baholaymiz. Barchasi «Arsenal»dagi raqobat, raqib va bizga aynan qanday futbolchilar kerakligiga bog‘liq»",
     "🗣 Maurisio Pochettino: «Reshford — top-futbolchi. Uning «MYu»da bo‘lmasligi haqidagi fikrni hatto xayolimizga ham keltirmayapmiz. Markus qanday o‘ynayotgani va qanday fidoyilik bilan harakat qilayotganini ko‘rish yoqimli»",
     "🛡 Faqat «MYu» Rojdestvodan beri APLda gol o‘tkazib yubormayapti",
-    "📊 «Liverpul» o‘yin davomida 2 ta to‘p farqi bilan yutqazayotib, safarda 3 ta gol farqi bilan g‘alaba qozongan APL tarixidagi ilk jamoa bo‘ldi"
+    "📊 «Liverpul» o‘yin davomida 2 ta to‘p farqi bilan yutqazayotib, safarda 3 ta gol farqi bilan g‘alaba qozongan APL tarixidagi ilk jamoa bo‘ldi",
+    "🗣 Dzyuba nima sababdan APLda o‘ynay olmagan bo‘lishini tushuntirdi: «1-yanvarda «Tottenxem»ni emas, olivyeni tanlagan bo‘lardim»"
   ],
   "queue": [],
-  "gemini_next": 1798713768.792972,
+  "gemini_next": 1798718700.1027293,
   "recent_originals": [
-    "Смертин о скорости Бэйла: «Догнать невозможно. Когда он такое провернул со Смоловым, сразу себя в АПЛ вспомнил. Ну как Федя мог не побежать? На Евро такое невозможно»",
     "Почеттино перед «Ноттингемом»: «Мы обязаны побеждать. План «МЮ» – доминировать на чужой половине поля и не позволять сопернику быстро атаковать. Постараемся контролировать игру»",
     "«Ливерпулю» интересен Бальде, защитник «Барсы» открыт к переходу. Каталонцы готовы продать игрока или отдать в аренду, в ближайшие дни начнутся переговоры (Санти Ауна)",
     "У «Ман Сити» самый дорогой состав в мире по версии Transfermarkt, «Реал» – 2-й, «ПСЖ» – 3-й, «Барса» – 4-я, «Арсенал» – 5-й, «Бавария» – 8-я, «МЮ» – 10-й",
@@ -1051,7 +1050,8 @@
     "Маурисио Почеттино: «Рэшфорд – это топ-футболист. Даже не допускаем мысли о том, что его не будет в «МЮ». Приятно видеть, как Маркус играет, с какой отдачей действует»",
     "Почеттино после 2:0 с «Сандерлендом»: «МЮ» в тяжелом положении, но справляется, несмотря на все обстоятельства. Очень уверенная игра – надеюсь, сможем прибавлять и дальше»",
     "Только «МЮ» не пропускает в АПЛ после Рождества",
-    "«Ливерпуль» первым в истории АПЛ победил на выезде с разницей в 3 гола, уступая в 2 мяча по ходу матча"
+    "«Ливерпуль» первым в истории АПЛ победил на выезде с разницей в 3 гола, уступая в 2 мяча по ходу матча",
+    "Дзюба объяснил, почему не заиграл бы в АПЛ: «1 января я бы выбрал оливье, а не «Тоттенхэм»"
   ],
   "daily": {
     "2026-12-30": [
@@ -1236,6 +1236,10 @@
       {
         "short": "«Liverpul» APL tarixida rekord qayd etdi",
         "link": "https://t.me/premliga_uz/1498"
+      },
+      {
+        "short": "Dzyuba nega APLda o'ynamagan bo'lishini aytdi",
+        "link": "https://t.me/premliga_uz/1499"
       }
     ]
   },
