@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483670,
-      1117483684,
-      1117483739,
-      1117483797,
       1117483810,
       1117483830,
       1117483838,
@@ -602,7 +598,11 @@
       1117533751,
       1117533942,
       1117533950,
-      1117534110
+      1117534110,
+      1117534178,
+      1117534234,
+      1117534257,
+      1117534264
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
-    "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
-    "🙏 «Chelsi» Joao Pedro tizzasidan jiddiy jarohat olmaganiga ishonchi komil",
-    "🗣 Pogba irqchilik haqida: «Qora tanli bo‘lmasangiz, buni tushunolmaysiz. Yaqinda Italiyada avtoturargohda menga: «Hey, Afrikaga qayt!» deyishdi. Men shokka tushdim»",
     "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
     "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
     "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
@@ -897,15 +893,40 @@
     "🍯 Bekxem Xolandga o‘z asalarixonasidan bir banka asal sovg‘a qildi, Erling esa Devidga «Man Siti» libosini topshirdi. Hujumchi: «U unchalik xursand bo‘lmadi. U «Siti»ni yoqtirmaydi»",
     "🗣 «Xall» forvardi Vas jamoa ixtiyorida ko‘rinmayapti, dedi Yakirovich: «Uni 19-dekabrdan beri ko‘rmadim. Qayerdaligini umuman bilmayman»",
     "👀 Garnacho yanvarda «Aston Villa»dan ketishga tayyor, «Roma» vingerning agentlari bilan ikki bor bog‘landi (Fabritsio Romano)",
-    "🗣 Mareska «Tottenxem» bilan o‘yinda darvozabon borasida bir qarorga kelmadi: «Ruli ham, Donnarumma ham maydonga tushishga tayyor. Oldinda yana ikkita mashg‘ulot bor»"
+    "🗣 Mareska «Tottenxem» bilan o‘yinda darvozabon borasida bir qarorga kelmadi: «Ruli ham, Donnarumma ham maydonga tushishga tayyor. Oldinda yana ikkita mashg‘ulot bor»",
+    "🗣 Joao Pedro Anchelotti bilan JCHga chaqirilmaganini muhokama qilmadi: «Bu bosh murabbiyning tanlovi va uni hurmat qilish lozim. Yangi sahifa ochish kerak»",
+    "🗣 Mareska «Siti» haqida: «Ehtimol dunyoning eng yaxshi murabbiyi ketganidan keyin jamoani qayta qurish — xoh u Fergyuson, Venger yoki Gvardiola bo'lsin — juda qiyin»",
+    "🏥 Van Deyk tizzasidagi jarohat sabab yaqin 3 ta o'yinda maydonga tushmaydi. «Liverpul» himoyachisi allaqachon 6 ta bahsni o'tkazib yubordi (The Times)",
+    "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»"
   ],
-  "queue": [],
-  "gemini_next": 1798814228.3242757,
+  "queue": [
+    {
+      "title": "🗣 Mareska «Siti» haqida: «Ehtimol dunyoning eng yaxshi murabbiyi ketganidan keyin jamoani qayta qurish — xoh u Fergyuson, Venger yoki Gvardiola bo'lsin — juda qiyin»",
+      "short": "Mareska «Siti»dagi qayta qurish haqida gapirdi",
+      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska jamoani qayta qurish jarayoni haqida fikr bildirib, holatni Aleks Fergyuson ketganidan keyingi «Manchester Yunayted» bilan qiyosladi. U «Everton» bilan bahsdan so'ng Moyes bilan aynan shu mavzuda suhbatlashganini aytdi.\n\n«Fergyuson ketganiga 12–13 yil bo'ldi va APLda g'olib chiqish naqadar murakkabligini ko'rib turibsiz. Venger ketgach, «Arsenal» yana chempion bo'lishi uchun 8 yil kerak bo'ldi. Men 8 yil so'ramayman, bu yerda boshqacha. Dunyoning eng yaxshi murabbiyi ketganidan keyin jamoani qayta qurish juda qiyin», — dedi Mareska.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/423/4/share/633f4c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534234-mareska-o-siti-perestraivat-komandu-posle-uxoda-vozmozhno-luchshego-tr.html"
+    },
+    {
+      "title": "🏥 Van Deyk tizzasidagi jarohat sabab yaqin 3 ta o'yinda maydonga tushmaydi. «Liverpul» himoyachisi allaqachon 6 ta bahsni o'tkazib yubordi (The Times)",
+      "short": "Van Deyk yana uchta o'yinni o'tkazib yuboradi",
+      "body": "The Times xabariga ko'ra, «Liverpul» sardori Virjil van Deyk tizzasidagi jarohat sababli yana 3 ta o'yinni o'tkazib yuboradi. Himoyachi 9-yanvar kungi «Nottingem» bilan Angliya Kubogi o'yinidan so'ng safga qaytishi kutilmoqda.\n\nVan Deyk 5-dekabrda «Chelsi»ga qarshi bahsdan (0:3) beri maydonga tushgani yo'q va allaqachon 6 ta uchrashuvni o'tkazib yubordi.\n\nBosh murabbiy Andoni Iraola futbolchi hozircha to'liq mashg'ulot o'tkazmayotganini va «Koventri»ga qarshi o'yinda qatnashish ehtimoli juda past ekanini bildirdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/425/7/share/846f27_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534257-van-dejk-ne-sygraet-v-trex-blizhajshix-matchax-iz-za-travmy-kolena-zas.html"
+    },
+    {
+      "title": "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»",
+      "short": "Alonso Fofananing uzri haqida fikr bildirdi",
+      "body": "«Chelsi» bosh murabbiyi Xabi Alonso himoyachi Uesli Fofananing muxlislardan kechirim so‘raganiga munosabat bildirdi.\n\n«Uning bu harakati juda halol va ochiq bo‘ldi. Umid qilamanki, muxlislar futbolchilar ham xato qilishi mumkinligini tushunishadi. U buni xato deb tan oldi va klub manfaatlarini himoya qilishni istaydi.\n\nUesli bizga kerak bo‘ladi. Vaziyatga oydinlik kiritib, o‘zining samimiy tuyg‘ularini izhor qilishi muhim edi. Endi barchasini yangidan boshlash mumkin degan umiddaman», — dedi Alonso.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/426/4/share/c2a99e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534264-alonso-ob-izvineniyax-fofana-pered-bolelshhikami-nadeyus-fanaty-pojmut.html"
+    }
+  ],
+  "gemini_next": 1798819107.6012573,
   "recent_originals": [
-    "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
-    "Арбелоа могут уволить из «Фулхэма». Ситуацию в клубе описывают как отсутствие четкого курса, несколько игроков недовольны (talkSPORT)",
-    "«МЮ» прибыл на «Олд Траффорд» за 4,5 часа до матча с «Ноттингемом». Клуб опасается повторения протестов болельщиков",
-    "Артета перед «Кристал Пэлас»: «Предпочел бы счет 3:2, если бы знал, что победим. Но хочется забить три гола, не пропустив ни одного, и полностью контролировать игру»",
     "У Жоао Педро хет-трик в матче с «Ковентри». Форвард вышел в старте «Челси» впервые после травмы",
     "«Челси» выиграл впервые за 3 матча. У «Ковентри» Лэмпарда 3 поражения и ничья",
     "Флик заблокировал уход Бальде в январе. Защитник остается в «Барсе» (Mundo Deportivo)",
@@ -1051,7 +1072,11 @@
     "Бекхэм подарил Холанду банку меда со своей пасеки, Эрлинг вручил Дэвиду футболку «Ман Сити». Форвард сказал: «Он был не особо рад. Он не любит «Сити»",
     "Форвард «Халла» Вас не появляется в расположении команды, заявил Якирович: «Я не видел его с 19 декабря. Понятия не имею, где он»",
     "Гарначо готов уйти из «Астон Виллы» в январе, «Рома» дважды связывалась с агентами вингера (Фабрицио Романо)",
-    "Мареска не определился с вратарем на матч с «Тоттенхэмом»: «И Рульи, и Доннарумма готовы выйти на поле. Впереди еще две тренировки»"
+    "Мареска не определился с вратарем на матч с «Тоттенхэмом»: «И Рульи, и Доннарумма готовы выйти на поле. Впереди еще две тренировки»",
+    "Жоао Педро не обсуждал с Анчелотти невызов на ЧМ: «Это выбор главного тренера, и его нужно уважать. Надо перевернуть страницу»",
+    "Мареска о «Сити»: «Перестраивать команду после ухода, возможно, лучшего тренера в мире – будь то Фергюсон, Венгер или Гвардиола – очень сложно»",
+    "Ван Дейк не сыграет в трех ближайших матчах из-за травмы колена. Защитник «Ливерпуля» уже пропустил шесть игр (The Times)",
+    "Алонсо об извинениях Фофана: «Надеюсь, фанаты поймут, что игроки могут совершать ошибки и можно будет начать все с чистого листа»"
   ],
   "daily": {
     "2026-12-31": [
@@ -1248,9 +1273,12 @@
       {
         "short": "Mareska darvozabon borasida bir qarorga kelmadi",
         "link": "https://t.me/premliga_uz/1529"
+      },
+      {
+        "short": "Joao Pedro Anchelotti bilan gaplashmagan",
+        "link": "https://t.me/premliga_uz/1531"
       }
     ]
   },
-  "digest_sent": "2026-12-31",
-  "last_error": "2027-01-01 14:27 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-31"
 }
