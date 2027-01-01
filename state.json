@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🏥 Van Deyk tizzasidagi jarohat sabab yaqin 3 ta o'yinda maydonga tushmaydi. «Liverpul» himoyachisi allaqachon 6 ta bahsni o'tkazib yubordi (The Times)",
-      "short": "Van Deyk yana uchta o'yinni o'tkazib yuboradi",
-      "body": "The Times xabariga ko'ra, «Liverpul» sardori Virjil van Deyk tizzasidagi jarohat sababli yana 3 ta o'yinni o'tkazib yuboradi. Himoyachi 9-yanvar kungi «Nottingem» bilan Angliya Kubogi o'yinidan so'ng safga qaytishi kutilmoqda.\n\nVan Deyk 5-dekabrda «Chelsi»ga qarshi bahsdan (0:3) beri maydonga tushgani yo'q va allaqachon 6 ta uchrashuvni o'tkazib yubordi.\n\nBosh murabbiy Andoni Iraola futbolchi hozircha to'liq mashg'ulot o'tkazmayotganini va «Koventri»ga qarshi o'yinda qatnashish ehtimoli juda past ekanini bildirdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/425/7/share/846f27_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534257-van-dejk-ne-sygraet-v-trex-blizhajshix-matchax-iz-za-travmy-kolena-zas.html"
-    },
-    {
       "title": "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»",
       "short": "Alonso Fofananing uzri haqida fikr bildirdi",
       "body": "«Chelsi» bosh murabbiyi Xabi Alonso himoyachi Uesli Fofananing muxlislardan kechirim so‘raganiga munosabat bildirdi.\n\n«Uning bu harakati juda halol va ochiq bo‘ldi. Umid qilamanki, muxlislar futbolchilar ham xato qilishi mumkinligini tushunishadi. U buni xato deb tan oldi va klub manfaatlarini himoya qilishni istaydi.\n\nUesli bizga kerak bo‘ladi. Vaziyatga oydinlik kiritib, o‘zining samimiy tuyg‘ularini izhor qilishi muhim edi. Endi barchasini yangidan boshlash mumkin degan umiddaman», — dedi Alonso.",
@@ -1273,6 +1265,10 @@
       {
         "short": "Mareska «Siti»dagi qayta qurish haqida gapirdi",
         "link": "https://t.me/premliga_uz/1532"
+      },
+      {
+        "short": "Van Deyk yana uchta o'yinni o'tkazib yuboradi",
+        "link": "https://t.me/premliga_uz/1533"
       }
     ]
   },
