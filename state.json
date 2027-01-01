@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Mareska «Siti» haqida: «Ehtimol dunyoning eng yaxshi murabbiyi ketganidan keyin jamoani qayta qurish — xoh u Fergyuson, Venger yoki Gvardiola bo'lsin — juda qiyin»",
-      "short": "Mareska «Siti»dagi qayta qurish haqida gapirdi",
-      "body": "«Manchester Siti» bosh murabbiyi Entso Mareska jamoani qayta qurish jarayoni haqida fikr bildirib, holatni Aleks Fergyuson ketganidan keyingi «Manchester Yunayted» bilan qiyosladi. U «Everton» bilan bahsdan so'ng Moyes bilan aynan shu mavzuda suhbatlashganini aytdi.\n\n«Fergyuson ketganiga 12–13 yil bo'ldi va APLda g'olib chiqish naqadar murakkabligini ko'rib turibsiz. Venger ketgach, «Arsenal» yana chempion bo'lishi uchun 8 yil kerak bo'ldi. Men 8 yil so'ramayman, bu yerda boshqacha. Dunyoning eng yaxshi murabbiyi ketganidan keyin jamoani qayta qurish juda qiyin», — dedi Mareska.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/423/4/share/633f4c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534234-mareska-o-siti-perestraivat-komandu-posle-uxoda-vozmozhno-luchshego-tr.html"
-    },
-    {
       "title": "🏥 Van Deyk tizzasidagi jarohat sabab yaqin 3 ta o'yinda maydonga tushmaydi. «Liverpul» himoyachisi allaqachon 6 ta bahsni o'tkazib yubordi (The Times)",
       "short": "Van Deyk yana uchta o'yinni o'tkazib yuboradi",
       "body": "The Times xabariga ko'ra, «Liverpul» sardori Virjil van Deyk tizzasidagi jarohat sababli yana 3 ta o'yinni o'tkazib yuboradi. Himoyachi 9-yanvar kungi «Nottingem» bilan Angliya Kubogi o'yinidan so'ng safga qaytishi kutilmoqda.\n\nVan Deyk 5-dekabrda «Chelsi»ga qarshi bahsdan (0:3) beri maydonga tushgani yo'q va allaqachon 6 ta uchrashuvni o'tkazib yubordi.\n\nBosh murabbiy Andoni Iraola futbolchi hozircha to'liq mashg'ulot o'tkazmayotganini va «Koventri»ga qarshi o'yinda qatnashish ehtimoli juda past ekanini bildirdi.",
@@ -1277,6 +1269,10 @@
       {
         "short": "Joao Pedro Anchelotti bilan gaplashmagan",
         "link": "https://t.me/premliga_uz/1531"
+      },
+      {
+        "short": "Mareska «Siti»dagi qayta qurish haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1532"
       }
     ]
   },
