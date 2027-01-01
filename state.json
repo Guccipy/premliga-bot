@@ -899,16 +899,7 @@
     "🔄 «Milan» va «MYu» Diallo transferini muhokama qilmoqda. Asosiy omil — bitim narxi, mankunianliklar xavbekni 50 mln funtga baholagandi (Janluka Di Martsio)",
     "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin"
   ],
-  "queue": [
-    {
-      "title": "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin",
-      "short": "Yildiz «Arsenal»ni ko‘rib chiqmayapti",
-      "body": "«Yuventus» vingeri Kenan Yildiz «Arsenal»ga o‘tish niyatida emas. Foot Mercato ma'lumotlariga ko‘ra, 21 yoshli futbolchi bu variantni ko‘rib chiqmayapti va parijliklar safiga o‘tishni ma'qul ko‘rmoqda.\n\nYildiz Luis Enrike qo‘l ostida to‘p surishni istaydi. U ispaniyalik mutaxassisni yuqori baholaydi va tomonlar allaqachon muloqot qilishga ham ulgurgan. Shuningdek, futbolchining ota-onasi ham bu transferni qo‘llab-quvvatlashi mumkin.\n\nYildiz ketishga shoshilmayapti, Turin klubi esa 100 million yevrodan ortiq taklif kutmoqda. Jurnalist Alfredo Pedullaning yozishicha, «PSJ»ning dastlabki taklifi 70–75 million yevro va bonuslarni tashkil qilishi mumkin.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/470/1/share/50164b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534701-jyldyz-ne-rassmatrivaet-arsenal-i-predpochitaet-transfer-v-pszh-parizh.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798839700.847311,
   "recent_originals": [
     "У Бруну 19 голевых пасов в АПЛ в 2026-м. Больше за год было лишь у Озила – 20 в 2015-м",
@@ -1137,6 +1128,10 @@
       {
         "short": "«Milan» va «MYu» Diallo transferini muhokama qilmoqda",
         "link": "https://t.me/premliga_uz/1545"
+      },
+      {
+        "short": "Yildiz «Arsenal»ni ko‘rib chiqmayapti",
+        "link": "https://t.me/premliga_uz/1546"
       }
     ]
   },
