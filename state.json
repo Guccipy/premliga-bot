@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483656,
       1117483670,
       1117483684,
       1117483739,
@@ -602,7 +601,8 @@
       1117533653,
       1117533751,
       1117533942,
-      1117533950
+      1117533950,
+      1117534110
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
     "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
     "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
     "🙏 «Chelsi» Joao Pedro tizzasidan jiddiy jarohat olmaganiga ishonchi komil",
@@ -897,12 +896,12 @@
     "⚽️ Angliya chempionati. «Lids» «Everton»ni qabul qiladi, «Brayton» shanba kuni «Manchester Yunayted» bilan o'ynaydi, «Arsenal» «Ipsvich» bilan uchrashadi",
     "🍯 Bekxem Xolandga o‘z asalarixonasidan bir banka asal sovg‘a qildi, Erling esa Devidga «Man Siti» libosini topshirdi. Hujumchi: «U unchalik xursand bo‘lmadi. U «Siti»ni yoqtirmaydi»",
     "🗣 «Xall» forvardi Vas jamoa ixtiyorida ko‘rinmayapti, dedi Yakirovich: «Uni 19-dekabrdan beri ko‘rmadim. Qayerdaligini umuman bilmayman»",
-    "👀 Garnacho yanvarda «Aston Villa»dan ketishga tayyor, «Roma» vingerning agentlari bilan ikki bor bog‘landi (Fabritsio Romano)"
+    "👀 Garnacho yanvarda «Aston Villa»dan ketishga tayyor, «Roma» vingerning agentlari bilan ikki bor bog‘landi (Fabritsio Romano)",
+    "🗣 Mareska «Tottenxem» bilan o‘yinda darvozabon borasida bir qarorga kelmadi: «Ruli ham, Donnarumma ham maydonga tushishga tayyor. Oldinda yana ikkita mashg‘ulot bor»"
   ],
   "queue": [],
-  "gemini_next": 1798807854.3238108,
+  "gemini_next": 1798812847.9264503,
   "recent_originals": [
-    "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)",
     "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
     "Арбелоа могут уволить из «Фулхэма». Ситуацию в клубе описывают как отсутствие четкого курса, несколько игроков недовольны (talkSPORT)",
     "«МЮ» прибыл на «Олд Траффорд» за 4,5 часа до матча с «Ноттингемом». Клуб опасается повторения протестов болельщиков",
@@ -1051,7 +1050,8 @@
     "Чемпионат Англии. «Лидс» примет «Эвертон», «Брайтон» сыграет с «Манчестер Юнайтед» в субботу, «Арсенал» встретится с Ипсвичем»",
     "Бекхэм подарил Холанду банку меда со своей пасеки, Эрлинг вручил Дэвиду футболку «Ман Сити». Форвард сказал: «Он был не особо рад. Он не любит «Сити»",
     "Форвард «Халла» Вас не появляется в расположении команды, заявил Якирович: «Я не видел его с 19 декабря. Понятия не имею, где он»",
-    "Гарначо готов уйти из «Астон Виллы» в январе, «Рома» дважды связывалась с агентами вингера (Фабрицио Романо)"
+    "Гарначо готов уйти из «Астон Виллы» в январе, «Рома» дважды связывалась с агентами вингера (Фабрицио Романо)",
+    "Мареска не определился с вратарем на матч с «Тоттенхэмом»: «И Рульи, и Доннарумма готовы выйти на поле. Впереди еще две тренировки»"
   ],
   "daily": {
     "2026-12-31": [
@@ -1244,6 +1244,10 @@
       {
         "short": "Garnacho yanvarda «Aston Villa»dan ketmoqchi",
         "link": "https://t.me/premliga_uz/1528"
+      },
+      {
+        "short": "Mareska darvozabon borasida bir qarorga kelmadi",
+        "link": "https://t.me/premliga_uz/1529"
       }
     ]
   },
