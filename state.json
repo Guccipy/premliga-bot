@@ -900,7 +900,7 @@
     "🗣 Mareska «Tottenxem» bilan o‘yinda darvozabon borasida bir qarorga kelmadi: «Ruli ham, Donnarumma ham maydonga tushishga tayyor. Oldinda yana ikkita mashg‘ulot bor»"
   ],
   "queue": [],
-  "gemini_next": 1798812847.9264503,
+  "gemini_next": 1798814228.3242757,
   "recent_originals": [
     "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
     "Арбелоа могут уволить из «Фулхэма». Ситуацию в клубе описывают как отсутствие четкого курса, несколько игроков недовольны (talkSPORT)",
@@ -1251,5 +1251,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-31"
+  "digest_sent": "2026-12-31",
+  "last_error": "2027-01-01 14:27 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
