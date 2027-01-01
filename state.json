@@ -900,7 +900,7 @@
     "🗣 «Xall» forvardi Vas jamoa ixtiyorida ko‘rinmayapti, dedi Yakirovich: «Uni 19-dekabrdan beri ko‘rmadim. Qayerdaligini umuman bilmayman»"
   ],
   "queue": [],
-  "gemini_next": 1798802305.5108516,
+  "gemini_next": 1798803259.6740875,
   "recent_originals": [
     "Алиссон о 7 матчах Исака без голов в АПЛ: «Все топ-игроки переживают такие периоды. «Ливерпуль» должен создавать для него больше голевых моментов»",
     "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)",
@@ -1243,5 +1243,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-31"
+  "digest_sent": "2026-12-31",
+  "last_error": "2027-01-01 11:24 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
