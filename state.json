@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483524,
       1117483601,
       1117483656,
       1117483670,
@@ -602,7 +601,8 @@
       1117533143,
       1117533618,
       1117533653,
-      1117533751
+      1117533751,
+      1117533942
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Tyerri Anri: «Qayta ishlangan shakardan butunlay voz kechdim va tanam yanada relyefli bo'ldi. Mushaklarim bor edi, lekin ularni yog' qatlami yashirib turardi. Shunchaki to'g'ri ovqatlanishni boshladim»",
     "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
     "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
     "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
@@ -897,12 +896,12 @@
     "🗣 Bekxem Fergyuson haqida: «Uning tinimsizligi, «MYu» o'yinchisi uchun ish hech qachon tugamaydi degan g'oyasi — eng asosiy merosi. Biz o'zimizni himoyalangan his qilardik va uning ishonchini oqlamaslikdan qo'rqardik»",
     "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor",
     "⚽️ Angliya chempionati. «Lids» «Everton»ni qabul qiladi, «Brayton» shanba kuni «Manchester Yunayted» bilan o'ynaydi, «Arsenal» «Ipsvich» bilan uchrashadi",
-    "🍯 Bekxem Xolandga o‘z asalarixonasidan bir banka asal sovg‘a qildi, Erling esa Devidga «Man Siti» libosini topshirdi. Hujumchi: «U unchalik xursand bo‘lmadi. U «Siti»ni yoqtirmaydi»"
+    "🍯 Bekxem Xolandga o‘z asalarixonasidan bir banka asal sovg‘a qildi, Erling esa Devidga «Man Siti» libosini topshirdi. Hujumchi: «U unchalik xursand bo‘lmadi. U «Siti»ni yoqtirmaydi»",
+    "🗣 «Xall» forvardi Vas jamoa ixtiyorida ko‘rinmayapti, dedi Yakirovich: «Uni 19-dekabrdan beri ko‘rmadim. Qayerdaligini umuman bilmayman»"
   ],
   "queue": [],
-  "gemini_next": 1798790499.244602,
+  "gemini_next": 1798802305.5108516,
   "recent_originals": [
-    "Лэмпард поддержал Алонсо: «Хаби – очень умный футбольный человек, проделавший выдающуюся работу в «Байере». Такой великий клуб, как «Челси», всегда найдет способ вернуться на вершину»",
     "Алиссон о 7 матчах Исака без голов в АПЛ: «Все топ-игроки переживают такие периоды. «Ливерпуль» должен создавать для него больше голевых моментов»",
     "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)",
     "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
@@ -1051,7 +1050,8 @@
     "«Челси» не собирается отпускать Уэлбека в январе. У 36-летнего форварда 0 голов в 15 играх АПЛ",
     "«Реал» подписал 16-летнего Джей-Джей Габриэла. «МЮ» получил более миллиона фунтов и процент от перепродажи форварда",
     "Чемпионат Англии. «Лидс» примет «Эвертон», «Брайтон» сыграет с «Манчестер Юнайтед» в субботу, «Арсенал» встретится с Ипсвичем»",
-    "Бекхэм подарил Холанду банку меда со своей пасеки, Эрлинг вручил Дэвиду футболку «Ман Сити». Форвард сказал: «Он был не особо рад. Он не любит «Сити»"
+    "Бекхэм подарил Холанду банку меда со своей пасеки, Эрлинг вручил Дэвиду футболку «Ман Сити». Форвард сказал: «Он был не особо рад. Он не любит «Сити»",
+    "Форвард «Халла» Вас не появляется в расположении команды, заявил Якирович: «Я не видел его с 19 декабря. Понятия не имею, где он»"
   ],
   "daily": {
     "2026-12-31": [
@@ -1236,6 +1236,10 @@
       {
         "short": "Bekxem Xolandga asal sovg'a qildi",
         "link": "https://t.me/premliga_uz/1526"
+      },
+      {
+        "short": "Vas «Xall» mashg‘ulotlariga kelmayapti",
+        "link": "https://t.me/premliga_uz/1527"
       }
     ]
   },
