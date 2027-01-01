@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483601,
       1117483656,
       1117483670,
       1117483684,
@@ -602,7 +601,8 @@
       1117533618,
       1117533653,
       1117533751,
-      1117533942
+      1117533942,
+      1117533950
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
     "🗣 Peter Shmeyxel: «Men VAR tizimidan butunlay voz kechgan bo'lardim. U futbolga zarar keltirmoqda»",
     "🗣 Evra Pogbaga javob qaytardi: «Hozirgi avlod — bo'shang. Fergyuson bizni durang uchun ham yer bilan bitta qilardi. Qanchadan-qancha insonlar «MYu» o'yinchilari o'rnida bo'lishni orzu qiladi? Biz yillardan beri azob chekmoqdamiz»",
     "🗣 Konate «Liverpul»dan ketgani haqida: «Hammasi muxlislar o'ylagandek bo'lmagan. Men «Real»da baxtliman. «Liverpul» muxlislari meni yaxshi ko'rishadi va ularni qanchalik sevishimni bilishadi»",
@@ -897,12 +896,12 @@
     "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor",
     "⚽️ Angliya chempionati. «Lids» «Everton»ni qabul qiladi, «Brayton» shanba kuni «Manchester Yunayted» bilan o'ynaydi, «Arsenal» «Ipsvich» bilan uchrashadi",
     "🍯 Bekxem Xolandga o‘z asalarixonasidan bir banka asal sovg‘a qildi, Erling esa Devidga «Man Siti» libosini topshirdi. Hujumchi: «U unchalik xursand bo‘lmadi. U «Siti»ni yoqtirmaydi»",
-    "🗣 «Xall» forvardi Vas jamoa ixtiyorida ko‘rinmayapti, dedi Yakirovich: «Uni 19-dekabrdan beri ko‘rmadim. Qayerdaligini umuman bilmayman»"
+    "🗣 «Xall» forvardi Vas jamoa ixtiyorida ko‘rinmayapti, dedi Yakirovich: «Uni 19-dekabrdan beri ko‘rmadim. Qayerdaligini umuman bilmayman»",
+    "👀 Garnacho yanvarda «Aston Villa»dan ketishga tayyor, «Roma» vingerning agentlari bilan ikki bor bog‘landi (Fabritsio Romano)"
   ],
   "queue": [],
-  "gemini_next": 1798803259.6740875,
+  "gemini_next": 1798807854.3238108,
   "recent_originals": [
-    "Алиссон о 7 матчах Исака без голов в АПЛ: «Все топ-игроки переживают такие периоды. «Ливерпуль» должен создавать для него больше голевых моментов»",
     "«Тоттенхэм» хочет подписать Гакпо зимой. Неделю назад форвард «Ливерпуля» сделал дубль в матче со «шпорами» (Foot Mercato)",
     "«МЮ» хочет усилить левый фланг обороны зимой. Клуб интересуется 21-летним защитником «Ренна» Нагида, которого оценивают в 40 млн евро (Foot Mercato)",
     "Арбелоа могут уволить из «Фулхэма». Ситуацию в клубе описывают как отсутствие четкого курса, несколько игроков недовольны (talkSPORT)",
@@ -1051,7 +1050,8 @@
     "«Реал» подписал 16-летнего Джей-Джей Габриэла. «МЮ» получил более миллиона фунтов и процент от перепродажи форварда",
     "Чемпионат Англии. «Лидс» примет «Эвертон», «Брайтон» сыграет с «Манчестер Юнайтед» в субботу, «Арсенал» встретится с Ипсвичем»",
     "Бекхэм подарил Холанду банку меда со своей пасеки, Эрлинг вручил Дэвиду футболку «Ман Сити». Форвард сказал: «Он был не особо рад. Он не любит «Сити»",
-    "Форвард «Халла» Вас не появляется в расположении команды, заявил Якирович: «Я не видел его с 19 декабря. Понятия не имею, где он»"
+    "Форвард «Халла» Вас не появляется в расположении команды, заявил Якирович: «Я не видел его с 19 декабря. Понятия не имею, где он»",
+    "Гарначо готов уйти из «Астон Виллы» в январе, «Рома» дважды связывалась с агентами вингера (Фабрицио Романо)"
   ],
   "daily": {
     "2026-12-31": [
@@ -1240,9 +1240,12 @@
       {
         "short": "Vas «Xall» mashg‘ulotlariga kelmayapti",
         "link": "https://t.me/premliga_uz/1527"
+      },
+      {
+        "short": "Garnacho yanvarda «Aston Villa»dan ketmoqchi",
+        "link": "https://t.me/premliga_uz/1528"
       }
     ]
   },
-  "digest_sent": "2026-12-31",
-  "last_error": "2027-01-01 11:24 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-31"
 }
