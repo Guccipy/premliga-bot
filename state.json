@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117485540,
-      1117485556,
-      1117485730,
       1117485764,
       1117485841,
       1117485911,
@@ -602,7 +599,10 @@
       1117534549,
       1117534561,
       1117534676,
-      1117534701
+      1117534701,
+      1117534791,
+      1117534812,
+      1117534862
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
-    "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
-    "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
     "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
     "🗣 Runi «MYu»ga Reshfordni Osimhenga almashishni taklif qildi: «Markus bu yerda qolishni xohlaydi deb o‘ylamayman. Katta summa sarflashning hojati yo‘q, bu mavsumda gap faqat tirik qolish haqida bormoqda»",
     "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
@@ -897,14 +894,31 @@
     "🗣 Iraola Kyeza haqida: «Fede o‘ynamoqchi, yanvarda yetarli amaliyotga ega bo‘lmagan futbolchilar ketish haqida o‘ylaydi. O‘yinchi va «Liverpul» uchun eng yaxshi qarorni qabul qilish kerak»",
     "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»",
     "🔄 «Milan» va «MYu» Diallo transferini muhokama qilmoqda. Asosiy omil — bitim narxi, mankunianliklar xavbekni 50 mln funtga baholagandi (Janluka Di Martsio)",
-    "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin"
+    "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin",
+    "📝 «Liverpul» va Alisson yil boshida shartnomani uzaytirishi mumkin. 34 yoshli darvozabon qolmoqchi, klub uning oxirgi o‘yinlaridan mamnun",
+    "👎 Enso «Siti»da — ESPN talqiniga ko‘ra APL birinchi yarmining eng yomon transferi. Barkolya («Liverpul»), Baleba va Santos («MYu») hamda Palestra («Chelsi») ham ro‘yxatda",
+    "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»"
   ],
-  "queue": [],
-  "gemini_next": 1798839700.847311,
+  "queue": [
+    {
+      "title": "👎 Enso «Siti»da — ESPN talqiniga ko‘ra APL birinchi yarmining eng yomon transferi. Barkolya («Liverpul»), Baleba va Santos («MYu») hamda Palestra («Chelsi») ham ro‘yxatda",
+      "short": "Enso «Siti»da — ESPN talqinicha eng yomon transfer",
+      "body": "ESPN nashri Enso Fernandesning «Manchester Siti»ga o‘tishini APL mavsumining birinchi yarmidagi eng omadsiz transfer deb topdi. Argentinalik yarimhimoyachi yozda «Chelsi»dan 145 mln yevro evaziga sotib olingandi.\n\nNashr tushuntirishicha, Ensoning bunday summani oqlashi deyarli imkonsiz edi, qolaversa «Siti»da unga mos rol topilmadi. Anderson tayanch zonasida zo‘r o‘ynayotgani sababli Enso o‘zi o‘rganganidan yuqoriroq harakat qilishga majbur bo‘lmoqda va uning har 90 daqiqadagi samarali harakatlari ko‘rsatkichi 0,33 ga tushib ketgan («Chelsi»da 0,40 edi).\n\nShuningdek, Bredli Barkolya («Liverpul», 125 mln yevro), Karlos Baleba («MYu», 75,9 mln yevro), Marko Palestra («Chelsi», 57 mln yevro) va Andrey Santos («MYu», 56,3 mln yevro) transferlari ham omadsiz deb topildi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/481/2/share/d8a411_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534812-enczo-v-siti-xudshij-transfer-1-j-poloviny-sezona-apl-po-versii-espn-b.html"
+    },
+    {
+      "title": "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»",
+      "short": "Benatiya Sherkini «Siti»dagi eng yaxshi o‘nlik dedi",
+      "body": "Sobiq futbolchi Medxi Benatiya «Manchester Siti»dagi Rayan Sherki va Entso Mareska o‘rtasidagi tushunmovchiliklar haqida fikr bildirdi. Avvalroq fransiyalik yarimhimoyachi murabbiy bilan munosabatlari yomonlashgani sababli yanvarda jamoadan ketishi mumkinligi xabar qilingandi.\n\n«Iqtidorli o‘yinchilar bilan munosabatda bunday holatlar tez-tez uchrab turadi. Sherkiga kelsak, o‘ylaymanki, har bir futbol muxlisi uni asosiy tarkibda ko‘rishni xohlaydi. Mareska yarimhimoyaga 130 millionlik o‘yinchilarni olib keldi, raqobat va ma'lum bir sxema paydo bo‘ldi.\n\nLekin menimcha, u — «Manchester Siti»dagi eng yaxshi o‘ninchi raqam vakili. Sherki juda nafis futbolchi, u maydonning so‘nggi uchdan bir qismida «Siti»da boshqa hech kim qila olmaydigan uzatmalarni bera oladi», — dedi Benatiya.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/486/2/share/3f9997_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534862-benatiya-o-sherki-luchshaya-desyatka-v-siti-nikto-bolshe-ne-sposoben-n.html"
+    }
+  ],
+  "gemini_next": 1798844531.7251894,
   "recent_originals": [
-    "У Бруну 19 голевых пасов в АПЛ в 2026-м. Больше за год было лишь у Озила – 20 в 2015-м",
-    "Бруну сделал 15-й ассист Рэшфорду в АПЛ – это рекорд «МЮ». У Гиггза было 14 пасов Коулу",
-    "Жоао Педро забивает или ассистирует в АПЛ в среднем каждые 56 минут. У форварда «Челси» лучший показатель в истории лиги среди отыгравших 500+ минут за сезон",
     "Магуайр про 2:0 с «Ноттингемом»: «Это был сложный период как для «МЮ», так и для болельщиков. Мы порадовали их на Рождество»",
     "Почеттино о 2:0 с «Ноттингемом»: «МЮ» показал очень уверенную игру, главное – сплоченность. Но одной победы недостаточно, команда должна прибавлять»",
     "Рой Кин: «Рэшфорд может стать героем для «МЮ», забить 7-8 голов до конца сезона. С его контрактом он должен показывать гораздо больше – Маркус уклонялся от ответственности»",
@@ -1051,7 +1065,10 @@
     "Ираола о Кьезе: «Феде хочет играть, в январе футболисты без достаточной практики задумываются об уходе. Нужно принять лучшее решение для игрока и «Ливерпуля»",
     "Хюрцелер перед матчем с «МЮ»: «Их положение в таблице несправедливо, учитывая качество игры и статистику. АПЛ беспощадна, им не везло. С Почеттино команда показала четкий игровой стиль»",
     "«Милан» и «МЮ» обсуждают трансфер Диалло. Ключевой фактор – стоимость сделки, манкунианцы в 50 млн фунтов оценивали хавбека (Джанлука Ди Марцио)",
-    "Йылдыз не рассматривает «Арсенал» и предпочитает трансфер в «ПСЖ». Парижане могут предложить «Ювентусу» 70–75 млн и бонусы"
+    "Йылдыз не рассматривает «Арсенал» и предпочитает трансфер в «ПСЖ». Парижане могут предложить «Ювентусу» 70–75 млн и бонусы",
+    "«Ливерпуль» и Алиссон могут продлить контракт в начале года. 34-летний вратарь хочет остаться, в клубе довольны его последними выступлениями",
+    "Энцо в «Сити» – худший трансфер 1-й половины сезона АПЛ по версии ESPN. Барколя («Ливерпуль»), Балеба и Сантос («МЮ») и Палестра («Челси») тоже в списке",
+    "Бенатия о Шерки: «Лучшая «десятка» в «Сити», никто больше не способен на такие передачи в финальной трети. Все болельщики хотят видеть его в старте»"
   ],
   "daily": {
     "2027-01-01": [
@@ -1132,6 +1149,10 @@
       {
         "short": "Yildiz «Arsenal»ni ko‘rib chiqmayapti",
         "link": "https://t.me/premliga_uz/1546"
+      },
+      {
+        "short": "Alisson va «Liverpul» shartnomani uzaytirishi mumkin",
+        "link": "https://t.me/premliga_uz/1547"
       }
     ]
   },
