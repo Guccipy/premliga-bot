@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117485061,
-      1117485156,
       1117485540,
       1117485556,
       1117485730,
@@ -602,7 +600,9 @@
       1117534401,
       1117534465,
       1117534549,
-      1117534561
+      1117534561,
+      1117534676,
+      1117534701
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📊 «MYu» so'nggi uch turda yugurish ko'rsatkichi bo'yicha APL top-3 ligiga kirdi. Kerrik davrida jamoa 19-o'rinda edi",
-    "🏆 «Real» — ESPN talqiniga ko'ra yil oxirida Yevropa top-ligalarining eng yaxshi jamoasi. «PSJ» — 3-o'rinda, «Inter» — 5, «Bavariya» — 7, «Arsenal» — 20-o'rinda",
     "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
     "🗣 David Trezege: ««Barsa»da ishlar «Real»dagidan yaxshiroq. «Madrid»da o'zgarishlar yuz berdi, moslashishga vaqt kerak, bu klubda esa har doim ham vaqt berishmaydi»",
     "👔 Kerrik Arbeloa iste'foga chiqarilgan taqdirda «Fulxem»ni boshqarishi mumkin (Daily Mail)",
@@ -897,13 +895,22 @@
     "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50",
     "🗣 Pochettino Pogbaning «MYu» tanqidi haqidagi so‘zlari haqida: «Polga qo‘llab-quvvatlagani uchun minnatdorchilik bildiraman. Bunday top-o‘yinchi biz tomonimizda ekani yoqimli. Har kuni yaxshiroq bo‘lishga harakat qilyapmiz»",
     "🗣 Iraola Kyeza haqida: «Fede o‘ynamoqchi, yanvarda yetarli amaliyotga ega bo‘lmagan futbolchilar ketish haqida o‘ylaydi. O‘yinchi va «Liverpul» uchun eng yaxshi qarorni qabul qilish kerak»",
-    "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»"
+    "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»",
+    "🔄 «Milan» va «MYu» Diallo transferini muhokama qilmoqda. Asosiy omil — bitim narxi, mankunianliklar xavbekni 50 mln funtga baholagandi (Janluka Di Martsio)",
+    "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin"
   ],
-  "queue": [],
-  "gemini_next": 1798834971.2694814,
+  "queue": [
+    {
+      "title": "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin",
+      "short": "Yildiz «Arsenal»ni ko‘rib chiqmayapti",
+      "body": "«Yuventus» vingeri Kenan Yildiz «Arsenal»ga o‘tish niyatida emas. Foot Mercato ma'lumotlariga ko‘ra, 21 yoshli futbolchi bu variantni ko‘rib chiqmayapti va parijliklar safiga o‘tishni ma'qul ko‘rmoqda.\n\nYildiz Luis Enrike qo‘l ostida to‘p surishni istaydi. U ispaniyalik mutaxassisni yuqori baholaydi va tomonlar allaqachon muloqot qilishga ham ulgurgan. Shuningdek, futbolchining ota-onasi ham bu transferni qo‘llab-quvvatlashi mumkin.\n\nYildiz ketishga shoshilmayapti, Turin klubi esa 100 million yevrodan ortiq taklif kutmoqda. Jurnalist Alfredo Pedullaning yozishicha, «PSJ»ning dastlabki taklifi 70–75 million yevro va bonuslarni tashkil qilishi mumkin.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/470/1/share/50164b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534701-jyldyz-ne-rassmatrivaet-arsenal-i-predpochitaet-transfer-v-pszh-parizh.html"
+    }
+  ],
+  "gemini_next": 1798839700.847311,
   "recent_originals": [
-    "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»",
-    "«МЮ» провел первый сухой матч в чемпионате и сделал это последним среди 92 команд топ-4 дивизионов Англии в сезоне. Ламменс пропустил 35 голов за 17 игр",
     "У Бруну 19 голевых пасов в АПЛ в 2026-м. Больше за год было лишь у Озила – 20 в 2015-м",
     "Бруну сделал 15-й ассист Рэшфорду в АПЛ – это рекорд «МЮ». У Гиггза было 14 пасов Коулу",
     "Жоао Педро забивает или ассистирует в АПЛ в среднем каждые 56 минут. У форварда «Челси» лучший показатель в истории лиги среди отыгравших 500+ минут за сезон",
@@ -1051,7 +1058,9 @@
     "Холанд, Райс, Бруну, Собослаи, Андерсон, Жоао Педро вошли в сборную АПЛ за 2026-й от WhoScored. У Фернандеша лучший средний балл – 7,50",
     "Почеттино о словах Погба про критику «МЮ»: «Хочу поблагодарить Поля за поддержку. Приятно, что такой топ-игрок на нашей стороне. Мы стараемся становиться лучше с каждым днем»",
     "Ираола о Кьезе: «Феде хочет играть, в январе футболисты без достаточной практики задумываются об уходе. Нужно принять лучшее решение для игрока и «Ливерпуля»",
-    "Хюрцелер перед матчем с «МЮ»: «Их положение в таблице несправедливо, учитывая качество игры и статистику. АПЛ беспощадна, им не везло. С Почеттино команда показала четкий игровой стиль»"
+    "Хюрцелер перед матчем с «МЮ»: «Их положение в таблице несправедливо, учитывая качество игры и статистику. АПЛ беспощадна, им не везло. С Почеттино команда показала четкий игровой стиль»",
+    "«Милан» и «МЮ» обсуждают трансфер Диалло. Ключевой фактор – стоимость сделки, манкунианцы в 50 млн фунтов оценивали хавбека (Джанлука Ди Марцио)",
+    "Йылдыз не рассматривает «Арсенал» и предпочитает трансфер в «ПСЖ». Парижане могут предложить «Ювентусу» 70–75 млн и бонусы"
   ],
   "daily": {
     "2027-01-01": [
@@ -1124,6 +1133,10 @@
       {
         "short": "Xyurtseler «MYu» haqida fikr bildirdi",
         "link": "https://t.me/premliga_uz/1544"
+      },
+      {
+        "short": "«Milan» va «MYu» Diallo transferini muhokama qilmoqda",
+        "link": "https://t.me/premliga_uz/1545"
       }
     ]
   },
