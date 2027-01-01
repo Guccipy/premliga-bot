@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117484599,
-      1117484848,
       1117485061,
       1117485156,
       1117485540,
@@ -602,7 +600,9 @@
       1117534316,
       1117534383,
       1117534401,
-      1117534465
+      1117534465,
+      1117534549,
+      1117534561
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi",
-    "🗣 De Dzerbi Marmushga nimalar yetishmayotgani haqida: «Zarbalar, kurash, yugurish, vaziyatlar, dribling, o'yin sifati. Bu APL, biz ko'proq narsa talab qilishimiz kerak»",
     "📊 «MYu» so'nggi uch turda yugurish ko'rsatkichi bo'yicha APL top-3 ligiga kirdi. Kerrik davrida jamoa 19-o'rinda edi",
     "🏆 «Real» — ESPN talqiniga ko'ra yil oxirida Yevropa top-ligalarining eng yaxshi jamoasi. «PSJ» — 3-o'rinda, «Inter» — 5, «Bavariya» — 7, «Arsenal» — 20-o'rinda",
     "🧤 Donnarumma APLda ilk bor o'yinni zaxirada boshlaydi. «Everton»ga qarshi Ruli maydonga tushadi",
@@ -897,13 +895,22 @@
     "🗣 Maurisio Pochettino: «Shou va Maguayrdan juda mamnunman. Agar Lyuk sog‘lom bo‘lsa, Premyer-liganing eng yaxshi o‘yinchilaridan biriga aylanadi»",
     "📊 Brunu 2026-yilda APLda eng ko‘p golli vaziyat yaratdi va eng ko‘p assist qayd etdi. «MYu» xavbeki yil bo‘yicha eng yuqori o‘rtacha ball oldi",
     "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50",
-    "🗣 Pochettino Pogbaning «MYu» tanqidi haqidagi so‘zlari haqida: «Polga qo‘llab-quvvatlagani uchun minnatdorchilik bildiraman. Bunday top-o‘yinchi biz tomonimizda ekani yoqimli. Har kuni yaxshiroq bo‘lishga harakat qilyapmiz»"
+    "🗣 Pochettino Pogbaning «MYu» tanqidi haqidagi so‘zlari haqida: «Polga qo‘llab-quvvatlagani uchun minnatdorchilik bildiraman. Bunday top-o‘yinchi biz tomonimizda ekani yoqimli. Har kuni yaxshiroq bo‘lishga harakat qilyapmiz»",
+    "🗣 Iraola Kyeza haqida: «Fede o‘ynamoqchi, yanvarda yetarli amaliyotga ega bo‘lmagan futbolchilar ketish haqida o‘ylaydi. O‘yinchi va «Liverpul» uchun eng yaxshi qarorni qabul qilish kerak»",
+    "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»"
   ],
-  "queue": [],
-  "gemini_next": 1798829854.7142513,
+  "queue": [
+    {
+      "title": "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»",
+      "short": "Xyurtseler «MYu» haqida fikr bildirdi",
+      "body": "«Brayton» bosh murabbiyi Fabian Xyurtseler APLning 19-turi oldidan «Manchester Yunayted» haqida fikr bildirdi. Hozirda manchesterliklar turnir jadvalida 15-o‘rinni egallab turibdi.\n\nXyurtselerning ta'kidlashicha, «MYu» ko‘rsatayotgan futbol sifati va statistik ko‘rsatkichlariga ko‘ra yuqoriroq o‘ringa loyiq, ammo APL shafqatsiz ligaligi sabab ularning omadi kelmagan. Shuningdek, murabbiy Pochettinoning ishini yuqori baholadi: jamoada yugurish hajmi oshgani hamda so‘nggi bahslarda aniq o‘yin uslubi ko‘zga tashlanayotganini e'tirof etdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/456/1/share/296ac0_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534561-xyurczeler-pered-matchem-s-myu-ix-polozhenie-v-tablicze-nespravedlivo-.html"
+    }
+  ],
+  "gemini_next": 1798834971.2694814,
   "recent_originals": [
-    "Олич об отстранении России: «Мое мнение вряд ли что-то изменит. Надеюсь, что ситуация нормализуется и все будет как раньше, когда все занимались спортом, а не политикой»",
-    "«МЮ» интересен Келли. «Ювентус» готов продать защитника за 30 млн евро",
     "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»",
     "«МЮ» провел первый сухой матч в чемпионате и сделал это последним среди 92 команд топ-4 дивизионов Англии в сезоне. Ламменс пропустил 35 голов за 17 игр",
     "У Бруну 19 голевых пасов в АПЛ в 2026-м. Больше за год было лишь у Озила – 20 в 2015-м",
@@ -1051,175 +1058,11 @@
     "Маурисио Почеттино: «Я очень доволен Шоу и Магуайром. Если Люк здоров, то становится одним из лучших игроков Премьер-лиги»",
     "У Бруну больше всего голевых моментов и ассистов в АПЛ в 2026-м. Хавбек «МЮ» получил самую высокую среднюю оценку за год",
     "Холанд, Райс, Бруну, Собослаи, Андерсон, Жоао Педро вошли в сборную АПЛ за 2026-й от WhoScored. У Фернандеша лучший средний балл – 7,50",
-    "Почеттино о словах Погба про критику «МЮ»: «Хочу поблагодарить Поля за поддержку. Приятно, что такой топ-игрок на нашей стороне. Мы стараемся становиться лучше с каждым днем»"
+    "Почеттино о словах Погба про критику «МЮ»: «Хочу поблагодарить Поля за поддержку. Приятно, что такой топ-игрок на нашей стороне. Мы стараемся становиться лучше с каждым днем»",
+    "Ираола о Кьезе: «Феде хочет играть, в январе футболисты без достаточной практики задумываются об уходе. Нужно принять лучшее решение для игрока и «Ливерпуля»",
+    "Хюрцелер перед матчем с «МЮ»: «Их положение в таблице несправедливо, учитывая качество игры и статистику. АПЛ беспощадна, им не везло. С Почеттино команда показала четкий игровой стиль»"
   ],
   "daily": {
-    "2026-12-31": [
-      {
-        "short": "Brunu Pochettinoning talablari haqida",
-        "link": "https://t.me/premliga_uz/1477"
-      },
-      {
-        "short": "Azar Gvardiola uslubi haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1478"
-      },
-      {
-        "short": "«Liverpul» yoshlar chiptalarini to‘xtatdi",
-        "link": "https://t.me/premliga_uz/1479"
-      },
-      {
-        "short": "Maunt bir necha haftaga safdan chiqdi",
-        "link": "https://t.me/premliga_uz/1480"
-      },
-      {
-        "short": "Reshford «MYu» uchun ketma-ket 2-o'yinda gol urdi",
-        "link": "https://t.me/premliga_uz/1481"
-      },
-      {
-        "short": "Brunu «Sanderlend»ga penaltidan gol ura olmadi",
-        "link": "https://t.me/premliga_uz/1482"
-      },
-      {
-        "short": "«Komo» tarkibi bir yilda 296 mln yevroga qimmatladi",
-        "link": "https://t.me/premliga_uz/1483"
-      },
-      {
-        "short": "Keza «Roma»ga ijaraga o'tishi mumkin",
-        "link": "https://t.me/premliga_uz/1484"
-      },
-      {
-        "short": "Azar Terri va himoyaga qaytish haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1485"
-      },
-      {
-        "short": "Mingz Mak Allisterga zarba bergani uchun chetlatildi",
-        "link": "https://t.me/premliga_uz/1486"
-      },
-      {
-        "short": "Barkolya jarohat oldi, Kyeza gol urdi",
-        "link": "https://t.me/premliga_uz/1487"
-      },
-      {
-        "short": "Pochettino «Sanderlend» bilan o'yin haqida",
-        "link": "https://t.me/premliga_uz/1488"
-      },
-      {
-        "short": "«Arsenal» 2026-yilda 39 ta g'alaba qozondi",
-        "link": "https://t.me/premliga_uz/1489"
-      },
-      {
-        "short": "Arteta «Fulxem» bilan o'yin haqida",
-        "link": "https://t.me/premliga_uz/1490"
-      },
-      {
-        "short": "Isak ketma-ket 8 ta o'yinda gol ura olmadi",
-        "link": "https://t.me/premliga_uz/1491"
-      },
-      {
-        "short": "Emeri «Liverpul»ga qarshi o'yin haqida",
-        "link": "https://t.me/premliga_uz/1492"
-      },
-      {
-        "short": "Alonso «Ipsvich» ustidan g'alaba haqida",
-        "link": "https://t.me/premliga_uz/1493"
-      },
-      {
-        "short": "Iraola «Aston Villa» bilan o'yin haqida",
-        "link": "https://t.me/premliga_uz/1494"
-      },
-      {
-        "short": "Arteta Lyuis-Skelli haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1495"
-      },
-      {
-        "short": "Pochettino Reshfordning «MYu»dagi kelajagi haqida",
-        "link": "https://t.me/premliga_uz/1496"
-      },
-      {
-        "short": "Faqat «MYu» Rojdestvodan beri gol o‘tkazmadi",
-        "link": "https://t.me/premliga_uz/1497"
-      },
-      {
-        "short": "«Liverpul» APL tarixida rekord qayd etdi",
-        "link": "https://t.me/premliga_uz/1498"
-      },
-      {
-        "short": "Dzyuba nega APLda o'ynamagan bo'lishini aytdi",
-        "link": "https://t.me/premliga_uz/1499"
-      },
-      {
-        "short": "Moyes «Everton»dagi tanqidlar haqida",
-        "link": "https://t.me/premliga_uz/1500"
-      },
-      {
-        "short": "Douman «Arsenal» bilan shartnoma imzoladi",
-        "link": "https://t.me/premliga_uz/1501"
-      },
-      {
-        "short": "Mak Allister «Liverpul»dagi kelajagi haqida",
-        "link": "https://t.me/premliga_uz/1503"
-      },
-      {
-        "short": "Mak Allister Messisiz Argentina haqida",
-        "link": "https://t.me/premliga_uz/1504"
-      },
-      {
-        "short": "PSJ va MYu 17 yoshli Sillaga qiziqmoqda",
-        "link": "https://t.me/premliga_uz/1505"
-      },
-      {
-        "short": "Arsenal Yildiz uchun kurashga qo'shildi",
-        "link": "https://t.me/premliga_uz/1506"
-      },
-      {
-        "short": "MYu bahsli penaltini nohaq tepgan deb topildi",
-        "link": "https://t.me/premliga_uz/1507"
-      },
-      {
-        "short": "Mak Allister Liverpulni Bokaga o'xshatdi",
-        "link": "https://t.me/premliga_uz/1508"
-      },
-      {
-        "short": "Maynu Pochettinoning ta'siri haqida gapirdi",
-        "link": "https://t.me/premliga_uz/1509"
-      },
-      {
-        "short": "Farke Lids bilan shartnomasini uzaytirdi",
-        "link": "https://t.me/premliga_uz/1510"
-      },
-      {
-        "short": "Donnarumma «Inter» uchun maoshini pasaytirmoqchi",
-        "link": "https://t.me/premliga_uz/1511"
-      },
-      {
-        "short": "«Real» Gabriel transferini kelishib oldi",
-        "link": "https://t.me/premliga_uz/1513"
-      },
-      {
-        "short": "Barkolya jiddiy jarohat olmagani ma'lum bo'ldi",
-        "link": "https://t.me/premliga_uz/1514"
-      },
-      {
-        "short": "2026-yilning anti-ramziy jamoasi e'lon qilindi",
-        "link": "https://t.me/premliga_uz/1515"
-      },
-      {
-        "short": "«MYu» Fergyusonni 85 yosh bilan tabrikladi",
-        "link": "https://t.me/premliga_uz/1516"
-      },
-      {
-        "short": "«Bavariya» Ngumoa bo'yicha muzokara olib bormoqda",
-        "link": "https://t.me/premliga_uz/1517"
-      },
-      {
-        "short": "Mingz 3 ta o‘yinga chetlatildi",
-        "link": "https://t.me/premliga_uz/1518"
-      },
-      {
-        "short": "Voltemade «Yuve»dagi kelajagi haqida",
-        "link": "https://t.me/premliga_uz/1519"
-      }
-    ],
     "2027-01-01": [
       {
         "short": "Bekxem Fergyusonning merosi haqida gapirdi",
@@ -1280,6 +1123,12 @@
       {
         "short": "Pochettino Pogbaga minnatdorchilik bildirdi",
         "link": "https://t.me/premliga_uz/1539"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "short": "Iraola Kyezaning ketishi haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1542"
       }
     ]
   },
