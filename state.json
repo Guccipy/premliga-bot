@@ -899,16 +899,7 @@
     "🗣 Iraola Kyeza haqida: «Fede o‘ynamoqchi, yanvarda yetarli amaliyotga ega bo‘lmagan futbolchilar ketish haqida o‘ylaydi. O‘yinchi va «Liverpul» uchun eng yaxshi qarorni qabul qilish kerak»",
     "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Xyurtseler «MYu»ga qarshi o‘yin oldidan: «O‘yin sifati va statistikaga qaraganda ularning jadvaldagi o‘rni adolatsiz. APL shafqatsiz, omadlari kelmadi. Pochettino bilan jamoa aniq o‘yin uslubini ko‘rsatdi»",
-      "short": "Xyurtseler «MYu» haqida fikr bildirdi",
-      "body": "«Brayton» bosh murabbiyi Fabian Xyurtseler APLning 19-turi oldidan «Manchester Yunayted» haqida fikr bildirdi. Hozirda manchesterliklar turnir jadvalida 15-o‘rinni egallab turibdi.\n\nXyurtselerning ta'kidlashicha, «MYu» ko‘rsatayotgan futbol sifati va statistik ko‘rsatkichlariga ko‘ra yuqoriroq o‘ringa loyiq, ammo APL shafqatsiz ligaligi sabab ularning omadi kelmagan. Shuningdek, murabbiy Pochettinoning ishini yuqori baholadi: jamoada yugurish hajmi oshgani hamda so‘nggi bahslarda aniq o‘yin uslubi ko‘zga tashlanayotganini e'tirof etdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/456/1/share/296ac0_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534561-xyurczeler-pered-matchem-s-myu-ix-polozhenie-v-tablicze-nespravedlivo-.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798834971.2694814,
   "recent_originals": [
     "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»",
@@ -1129,6 +1120,10 @@
       {
         "short": "Iraola Kyezaning ketishi haqida gapirdi",
         "link": "https://t.me/premliga_uz/1542"
+      },
+      {
+        "short": "Xyurtseler «MYu» haqida fikr bildirdi",
+        "link": "https://t.me/premliga_uz/1544"
       }
     ]
   },
