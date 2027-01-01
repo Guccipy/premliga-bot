@@ -899,16 +899,7 @@
     "🏥 Van Deyk tizzasidagi jarohat sabab yaqin 3 ta o'yinda maydonga tushmaydi. «Liverpul» himoyachisi allaqachon 6 ta bahsni o'tkazib yubordi (The Times)",
     "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»",
-      "short": "Alonso Fofananing uzri haqida fikr bildirdi",
-      "body": "«Chelsi» bosh murabbiyi Xabi Alonso himoyachi Uesli Fofananing muxlislardan kechirim so‘raganiga munosabat bildirdi.\n\n«Uning bu harakati juda halol va ochiq bo‘ldi. Umid qilamanki, muxlislar futbolchilar ham xato qilishi mumkinligini tushunishadi. U buni xato deb tan oldi va klub manfaatlarini himoya qilishni istaydi.\n\nUesli bizga kerak bo‘ladi. Vaziyatga oydinlik kiritib, o‘zining samimiy tuyg‘ularini izhor qilishi muhim edi. Endi barchasini yangidan boshlash mumkin degan umiddaman», — dedi Alonso.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/426/4/share/c2a99e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534264-alonso-ob-izvineniyax-fofana-pered-bolelshhikami-nadeyus-fanaty-pojmut.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798819107.6012573,
   "recent_originals": [
     "У Жоао Педро хет-трик в матче с «Ковентри». Форвард вышел в старте «Челси» впервые после травмы",
@@ -1269,6 +1260,10 @@
       {
         "short": "Van Deyk yana uchta o'yinni o'tkazib yuboradi",
         "link": "https://t.me/premliga_uz/1533"
+      },
+      {
+        "short": "Alonso Fofananing uzri haqida fikr bildirdi",
+        "link": "https://t.me/premliga_uz/1534"
       }
     ]
   },
