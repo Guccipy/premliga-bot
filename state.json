@@ -899,16 +899,7 @@
     "👎 Enso «Siti»da — ESPN talqiniga ko‘ra APL birinchi yarmining eng yomon transferi. Barkolya («Liverpul»), Baleba va Santos («MYu») hamda Palestra («Chelsi») ham ro‘yxatda",
     "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»"
   ],
-  "queue": [
-    {
-      "title": "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»",
-      "short": "Benatiya Sherkini «Siti»dagi eng yaxshi o‘nlik dedi",
-      "body": "Sobiq futbolchi Medxi Benatiya «Manchester Siti»dagi Rayan Sherki va Entso Mareska o‘rtasidagi tushunmovchiliklar haqida fikr bildirdi. Avvalroq fransiyalik yarimhimoyachi murabbiy bilan munosabatlari yomonlashgani sababli yanvarda jamoadan ketishi mumkinligi xabar qilingandi.\n\n«Iqtidorli o‘yinchilar bilan munosabatda bunday holatlar tez-tez uchrab turadi. Sherkiga kelsak, o‘ylaymanki, har bir futbol muxlisi uni asosiy tarkibda ko‘rishni xohlaydi. Mareska yarimhimoyaga 130 millionlik o‘yinchilarni olib keldi, raqobat va ma'lum bir sxema paydo bo‘ldi.\n\nLekin menimcha, u — «Manchester Siti»dagi eng yaxshi o‘ninchi raqam vakili. Sherki juda nafis futbolchi, u maydonning so‘nggi uchdan bir qismida «Siti»da boshqa hech kim qila olmaydigan uzatmalarni bera oladi», — dedi Benatiya.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/486/2/share/3f9997_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534862-benatiya-o-sherki-luchshaya-desyatka-v-siti-nikto-bolshe-ne-sposoben-n.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798844531.7251894,
   "recent_originals": [
     "Магуайр про 2:0 с «Ноттингемом»: «Это был сложный период как для «МЮ», так и для болельщиков. Мы порадовали их на Рождество»",
@@ -1149,6 +1140,10 @@
       {
         "short": "Enso «Siti»da — ESPN talqinicha eng yomon transfer",
         "link": "https://t.me/premliga_uz/1548"
+      },
+      {
+        "short": "Benatiya Sherkini «Siti»dagi eng yaxshi o‘nlik dedi",
+        "link": "https://t.me/premliga_uz/1549"
       }
     ]
   },
