@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483852,
       1117484599,
       1117484848,
       1117485061,
@@ -602,7 +601,8 @@
       1117534264,
       1117534316,
       1117534383,
-      1117534401
+      1117534401,
+      1117534465
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Tashuyev Batrakovning «Galatasaroy»ga transferi haqida: «Bunga xursandmiz, ammo bizda Arshavin kabi ancha kuchli ligalarga o‘tgan o‘yinchilar ham bo‘lgan. Turkiya — top-5 chempionat emas»",
     "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi",
     "🗣 De Dzerbi Marmushga nimalar yetishmayotgani haqida: «Zarbalar, kurash, yugurish, vaziyatlar, dribling, o'yin sifati. Bu APL, biz ko'proq narsa talab qilishimiz kerak»",
     "📊 «MYu» so'nggi uch turda yugurish ko'rsatkichi bo'yicha APL top-3 ligiga kirdi. Kerrik davrida jamoa 19-o'rinda edi",
@@ -897,12 +896,12 @@
     "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»",
     "🗣 Maurisio Pochettino: «Shou va Maguayrdan juda mamnunman. Agar Lyuk sog‘lom bo‘lsa, Premyer-liganing eng yaxshi o‘yinchilaridan biriga aylanadi»",
     "📊 Brunu 2026-yilda APLda eng ko‘p golli vaziyat yaratdi va eng ko‘p assist qayd etdi. «MYu» xavbeki yil bo‘yicha eng yuqori o‘rtacha ball oldi",
-    "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50"
+    "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50",
+    "🗣 Pochettino Pogbaning «MYu» tanqidi haqidagi so‘zlari haqida: «Polga qo‘llab-quvvatlagani uchun minnatdorchilik bildiraman. Bunday top-o‘yinchi biz tomonimizda ekani yoqimli. Har kuni yaxshiroq bo‘lishga harakat qilyapmiz»"
   ],
   "queue": [],
-  "gemini_next": 1798825020.7847273,
+  "gemini_next": 1798829854.7142513,
   "recent_originals": [
-    "Алонсо после 3:1 с «Ковентри»: «Челси» сыграл уверенно и заслужил победу. Вижу, что команда набирает форму – двигаемся дальше»",
     "Олич об отстранении России: «Мое мнение вряд ли что-то изменит. Надеюсь, что ситуация нормализуется и все будет как раньше, когда все занимались спортом, а не политикой»",
     "«МЮ» интересен Келли. «Ювентус» готов продать защитника за 30 млн евро",
     "Алонсо о Фофана и свисте фанатов «Челси»: «Ему нужно объясниться, извиниться, ответить за ошибки. Всегда есть возможность начать все заново»",
@@ -1051,7 +1050,8 @@
     "Алонсо об извинениях Фофана: «Надеюсь, фанаты поймут, что игроки могут совершать ошибки и можно будет начать все с чистого листа»",
     "Маурисио Почеттино: «Я очень доволен Шоу и Магуайром. Если Люк здоров, то становится одним из лучших игроков Премьер-лиги»",
     "У Бруну больше всего голевых моментов и ассистов в АПЛ в 2026-м. Хавбек «МЮ» получил самую высокую среднюю оценку за год",
-    "Холанд, Райс, Бруну, Собослаи, Андерсон, Жоао Педро вошли в сборную АПЛ за 2026-й от WhoScored. У Фернандеша лучший средний балл – 7,50"
+    "Холанд, Райс, Бруну, Собослаи, Андерсон, Жоао Педро вошли в сборную АПЛ за 2026-й от WhoScored. У Фернандеша лучший средний балл – 7,50",
+    "Почеттино о словах Погба про критику «МЮ»: «Хочу поблагодарить Поля за поддержку. Приятно, что такой топ-игрок на нашей стороне. Мы стараемся становиться лучше с каждым днем»"
   ],
   "daily": {
     "2026-12-31": [
@@ -1276,6 +1276,10 @@
       {
         "short": "WhoScored APL ramziy jamoasini e'lon qildi",
         "link": "https://t.me/premliga_uz/1538"
+      },
+      {
+        "short": "Pochettino Pogbaga minnatdorchilik bildirdi",
+        "link": "https://t.me/premliga_uz/1539"
       }
     ]
   },
