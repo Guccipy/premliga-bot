@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483810,
-      1117483830,
-      1117483838,
       1117483852,
       1117484599,
       1117484848,
@@ -602,7 +599,10 @@
       1117534178,
       1117534234,
       1117534257,
-      1117534264
+      1117534264,
+      1117534316,
+      1117534383,
+      1117534401
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🙏 Fofana «Chelsi» muxlislaridan uzr so‘radi: «U suhbat xato edi, barchasini tushunib yetdim. Klubga hurmatsizlik qilishni aslo xohlamaganman»",
-    "🗣 Pochettino «MYu»ning APLda 17-o‘rinda borayotgani haqida: «So‘nggi haftalarda jadvalga qaramadim. E'tiborimizni rivojlanishga qaratmoqchimiz»",
-    "🎯 «Borussiya» Frimpongni ijaraga olish variantini ko‘rib chiqmoqda. «Liverpul» himoyachisining maoshi yiliga 10 mln yevrodan ko‘p",
     "🗣 Tashuyev Batrakovning «Galatasaroy»ga transferi haqida: «Bunga xursandmiz, ammo bizda Arshavin kabi ancha kuchli ligalarga o‘tgan o‘yinchilar ham bo‘lgan. Turkiya — top-5 chempionat emas»",
     "🗣 «Tramp bizni Eron bilan urushga tortdi, endi esa — Kuba bilan. Amerika xalqiga yangi noqonuniy urushlar emas, sog‘liqni saqlash va uy-joy kerak». Kantona senator Sandersning so‘zlarini repost qildi",
     "🗣 De Dzerbi Marmushga nimalar yetishmayotgani haqida: «Zarbalar, kurash, yugurish, vaziyatlar, dribling, o'yin sifati. Bu APL, biz ko'proq narsa talab qilishimiz kerak»",
@@ -897,14 +894,31 @@
     "🗣 Joao Pedro Anchelotti bilan JCHga chaqirilmaganini muhokama qilmadi: «Bu bosh murabbiyning tanlovi va uni hurmat qilish lozim. Yangi sahifa ochish kerak»",
     "🗣 Mareska «Siti» haqida: «Ehtimol dunyoning eng yaxshi murabbiyi ketganidan keyin jamoani qayta qurish — xoh u Fergyuson, Venger yoki Gvardiola bo'lsin — juda qiyin»",
     "🏥 Van Deyk tizzasidagi jarohat sabab yaqin 3 ta o'yinda maydonga tushmaydi. «Liverpul» himoyachisi allaqachon 6 ta bahsni o'tkazib yubordi (The Times)",
-    "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»"
+    "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»",
+    "🗣 Maurisio Pochettino: «Shou va Maguayrdan juda mamnunman. Agar Lyuk sog‘lom bo‘lsa, Premyer-liganing eng yaxshi o‘yinchilaridan biriga aylanadi»",
+    "📊 Brunu 2026-yilda APLda eng ko‘p golli vaziyat yaratdi va eng ko‘p assist qayd etdi. «MYu» xavbeki yil bo‘yicha eng yuqori o‘rtacha ball oldi",
+    "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50"
   ],
-  "queue": [],
-  "gemini_next": 1798820351.2778578,
+  "queue": [
+    {
+      "title": "📊 Brunu 2026-yilda APLda eng ko‘p golli vaziyat yaratdi va eng ko‘p assist qayd etdi. «MYu» xavbeki yil bo‘yicha eng yuqori o‘rtacha ball oldi",
+      "short": "Brunu 2026-yilda APL yetakchisi bo‘ldi",
+      "body": "«Manchester Yunayted» yarimhimoyachisi Brunu Fernandesh 2026-yilda Premyer-ligada bir qator ko‘rsatkichlar bo‘yicha eng yaxshi bo‘ldi.\n\nPortugaliyalik futbolchi hisobida eng ko‘p yaratilgan golli vaziyat (143), eng ko‘p yaratilgan yaqqol golli vaziyat (32) va eng ko‘p golli uzatma (19) mavjud.\n\nStatistika yuritilishi tarixida faqat Mesut O‘zil bir kalendar yilda ko‘proq assist qayd etgan — 2015-yilda «Arsenal»da 20 ta golli pas bergan. \n\nShuningdek, Fernandesh 7,50 ball bilan 2026-yil yakunlariga ko‘ra WhoScored talqinida APLda eng yuqori o‘rtacha baho olgan o‘yinchiga aylandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/438/3/share/cd7c0b_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534383-u-brunu-bolshe-vsego-golevyx-momentov-i-assistov-v-apl-v-2026-m-xavbek.html"
+    },
+    {
+      "title": "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50",
+      "short": "WhoScored APL ramziy jamoasini e'lon qildi",
+      "body": "WhoScored portali 2026-yil yakunlari bo‘yicha Premyer-liganing ramziy terma jamoasini e'lon qildi. Jamoa futbolchilarning o‘rtacha reytingi asosida tuzildi.\n\nTarkibga quyidagilar kirdi:\n– Darvozabon: Kellexer («Brentford», 6,89);\n– Himoyachilar: Mukiele («Sanderlend», 7,02), van Xekke («Tottenxem», 7,19), Xill («Bornmut», 7,20), Tryuffer («Bornmut», 6,94);\n– Yarimhimoyachilar: Soboslai («Liverpul», 7,22), Anderson («Man Siti», 7,29), Rays («Arsenal», 7,19), Fernandesh («MYu», 7,50);\n– Hujumchilar: Joao Pedro («Chelsi», 7,31), Xoland («Man Siti», 7,34).",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/440/1/share/f69417_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117534401-xoland-rajs-brunu-soboslai-anderson-zhoao-pedro-voshli-v-sbornuyu-apl-.html"
+    }
+  ],
+  "gemini_next": 1798825020.7847273,
   "recent_originals": [
-    "У Жоао Педро хет-трик в матче с «Ковентри». Форвард вышел в старте «Челси» впервые после травмы",
-    "«Челси» выиграл впервые за 3 матча. У «Ковентри» Лэмпарда 3 поражения и ничья",
-    "Флик заблокировал уход Бальде в январе. Защитник остается в «Барсе» (Mundo Deportivo)",
     "Алонсо после 3:1 с «Ковентри»: «Челси» сыграл уверенно и заслужил победу. Вижу, что команда набирает форму – двигаемся дальше»",
     "Олич об отстранении России: «Мое мнение вряд ли что-то изменит. Надеюсь, что ситуация нормализуется и все будет как раньше, когда все занимались спортом, а не политикой»",
     "«МЮ» интересен Келли. «Ювентус» готов продать защитника за 30 млн евро",
@@ -1051,7 +1065,10 @@
     "Жоао Педро не обсуждал с Анчелотти невызов на ЧМ: «Это выбор главного тренера, и его нужно уважать. Надо перевернуть страницу»",
     "Мареска о «Сити»: «Перестраивать команду после ухода, возможно, лучшего тренера в мире – будь то Фергюсон, Венгер или Гвардиола – очень сложно»",
     "Ван Дейк не сыграет в трех ближайших матчах из-за травмы колена. Защитник «Ливерпуля» уже пропустил шесть игр (The Times)",
-    "Алонсо об извинениях Фофана: «Надеюсь, фанаты поймут, что игроки могут совершать ошибки и можно будет начать все с чистого листа»"
+    "Алонсо об извинениях Фофана: «Надеюсь, фанаты поймут, что игроки могут совершать ошибки и можно будет начать все с чистого листа»",
+    "Маурисио Почеттино: «Я очень доволен Шоу и Магуайром. Если Люк здоров, то становится одним из лучших игроков Премьер-лиги»",
+    "У Бруну больше всего голевых моментов и ассистов в АПЛ в 2026-м. Хавбек «МЮ» получил самую высокую среднюю оценку за год",
+    "Холанд, Райс, Бруну, Собослаи, Андерсон, Жоао Педро вошли в сборную АПЛ за 2026-й от WhoScored. У Фернандеша лучший средний балл – 7,50"
   ],
   "daily": {
     "2026-12-31": [
@@ -1264,9 +1281,12 @@
       {
         "short": "Alonso Fofananing uzri haqida fikr bildirdi",
         "link": "https://t.me/premliga_uz/1534"
+      },
+      {
+        "short": "Pochettino Shou va Maguayr haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1536"
       }
     ]
   },
-  "digest_sent": "2026-12-31",
-  "last_error": "2027-01-01 16:09 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
+  "digest_sent": "2026-12-31"
 }
