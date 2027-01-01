@@ -900,7 +900,7 @@
     "🗣 Alonso Fofana uzr so'ragani haqida: «Umid qilamanki, muxlislar o'yinchilar ham xato qilishi mumkinligini tushunishadi va barchasini toza sahifadan boshlash mumkin bo'ladi»"
   ],
   "queue": [],
-  "gemini_next": 1798819107.6012573,
+  "gemini_next": 1798820351.2778578,
   "recent_originals": [
     "У Жоао Педро хет-трик в матче с «Ковентри». Форвард вышел в старте «Челси» впервые после травмы",
     "«Челси» выиграл впервые за 3 матча. У «Ковентри» Лэмпарда 3 поражения и ничья",
@@ -1267,5 +1267,6 @@
       }
     ]
   },
-  "digest_sent": "2026-12-31"
+  "digest_sent": "2026-12-31",
+  "last_error": "2027-01-01 16:09 UTC | gemini-3.5-flash: list indices must be integers or slices, not str"
 }
