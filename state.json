@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117483501,
       1117483512,
       1117483524,
       1117483601,
@@ -602,7 +601,8 @@
       1117533101,
       1117533135,
       1117533143,
-      1117533618
+      1117533618,
+      1117533653
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 «Sherki dahshatli darajada zo'r, uni tomosha qilish menga juda yoqadi. Xaland esa deyarli sakramasdan bosh bilan gol uradi — aqlbovar qilmas holat». Pino «Man Siti» o'yinchilari haqida",
     "🗣 Fabino Liverpuldagi dialekt haqida: «Jons va Trentning suhbatini eshitib: «Bular qaysi tilda gaplashyapti?» deb so'raganman. Nemis tili deb o'ylashim mumkin edi. Ularning talaffuzi juda chiroyli»",
     "🗣 Tyerri Anri: «Qayta ishlangan shakardan butunlay voz kechdim va tanam yanada relyefli bo'ldi. Mushaklarim bor edi, lekin ularni yog' qatlami yashirib turardi. Shunchaki to'g'ri ovqatlanishni boshladim»",
     "🗣 Pogba «MYu» afsonalarining tanqidi haqida: «Futbolchilarni bunday yer bilan bitta qilish hech narsaga olib kelmaydi. Men o'ynagan paytlarimda Kin va boshqalar nima deganini eshitardim — bu qattiq botardi. Bunchalik qattiqqo'l bo'lmaslik kerak»",
@@ -897,12 +896,12 @@
     "🟥 Mingz «Liverpul» bilan o‘yindagi qizil kartochka uchun 3 ta o‘yinga chetlatildi. «Aston Villa» apellyatsiya berdi — klub VAR Medlining ruxsat etilgan kurash mezonini mensimagan deb hisoblamoqda",
     "🗣 Voltemade «Yuve»dagi kelajagi haqida: «Bir necha hafta oldin yaxshi o‘yinchi emasligimni yozishgandi, endi esa boshqacha gapirishmoqda. Turinda o‘zimni yaxshi his qilyapman, ko‘ramiz»",
     "🗣 Bekxem Fergyuson haqida: «Uning tinimsizligi, «MYu» o'yinchisi uchun ish hech qachon tugamaydi degan g'oyasi — eng asosiy merosi. Biz o'zimizni himoyalangan his qilardik va uning ishonchini oqlamaslikdan qo'rqardik»",
-    "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor"
+    "🚫 «Chelsi» yanvarda Uelbekni qo'yib yubormoqchi emas. 36 yoshli hujumchining APLdagi 15 ta o'yinida 0 ta goli bor",
+    "⚽️ Angliya chempionati. «Lids» «Everton»ni qabul qiladi, «Brayton» shanba kuni «Manchester Yunayted» bilan o'ynaydi, «Arsenal» «Ipsvich» bilan uchrashadi"
   ],
   "queue": [],
-  "gemini_next": 1798748349.9405868,
+  "gemini_next": 1798783417.6779292,
   "recent_originals": [
-    "Почеттино о борьбе «МЮ» за выживание: «С «Эспаньолом» мы выиграли 8 из 10 последних матчей и финишировали 10-ми. Нужно сохранять спокойствие и много работать. Сейчас речь идет о выживании»",
     "«Интер» изучает возможность трансфера Доннаруммы летом 2027-го. Сделка зависит от возможных санкций в отношении «Ман Сити»",
     "Лэмпард поддержал Алонсо: «Хаби – очень умный футбольный человек, проделавший выдающуюся работу в «Байере». Такой великий клуб, как «Челси», всегда найдет способ вернуться на вершину»",
     "Алиссон о 7 матчах Исака без голов в АПЛ: «Все топ-игроки переживают такие периоды. «Ливерпуль» должен создавать для него больше голевых моментов»",
@@ -1051,7 +1050,8 @@
     "Вольтемаде о будущем в «Юве»: «Несколько недель назад писали, что я не очень хороший игрок, а теперь говорят по-другому. Мне хорошо в Турине, посмотрим»",
     "Бекхэм о Фергюсоне: «Его неустанность, идея, что работа для игрока «МЮ» не заканчивается никогда – главное наследие. Мы чувствовали себя под защитой и не хотели его подвести»",
     "«Челси» не собирается отпускать Уэлбека в январе. У 36-летнего форварда 0 голов в 15 играх АПЛ",
-    "«Реал» подписал 16-летнего Джей-Джей Габриэла. «МЮ» получил более миллиона фунтов и процент от перепродажи форварда"
+    "«Реал» подписал 16-летнего Джей-Джей Габриэла. «МЮ» получил более миллиона фунтов и процент от перепродажи форварда",
+    "Чемпионат Англии. «Лидс» примет «Эвертон», «Брайтон» сыграет с «Манчестер Юнайтед» в субботу, «Арсенал» встретится с Ипсвичем»"
   ],
   "daily": {
     "2026-12-31": [
@@ -1228,6 +1228,10 @@
       {
         "short": "Chelsi Uelbekni qo'yib yubormoqchi emas",
         "link": "https://t.me/premliga_uz/1524"
+      },
+      {
+        "short": "APLda 19-tur bahslari start olmoqda",
+        "link": "https://t.me/premliga_uz/1525"
       }
     ]
   },
