@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "📊 Brunu 2026-yilda APLda eng ko‘p golli vaziyat yaratdi va eng ko‘p assist qayd etdi. «MYu» xavbeki yil bo‘yicha eng yuqori o‘rtacha ball oldi",
-      "short": "Brunu 2026-yilda APL yetakchisi bo‘ldi",
-      "body": "«Manchester Yunayted» yarimhimoyachisi Brunu Fernandesh 2026-yilda Premyer-ligada bir qator ko‘rsatkichlar bo‘yicha eng yaxshi bo‘ldi.\n\nPortugaliyalik futbolchi hisobida eng ko‘p yaratilgan golli vaziyat (143), eng ko‘p yaratilgan yaqqol golli vaziyat (32) va eng ko‘p golli uzatma (19) mavjud.\n\nStatistika yuritilishi tarixida faqat Mesut O‘zil bir kalendar yilda ko‘proq assist qayd etgan — 2015-yilda «Arsenal»da 20 ta golli pas bergan. \n\nShuningdek, Fernandesh 7,50 ball bilan 2026-yil yakunlariga ko‘ra WhoScored talqinida APLda eng yuqori o‘rtacha baho olgan o‘yinchiga aylandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/438/3/share/cd7c0b_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117534383-u-brunu-bolshe-vsego-golevyx-momentov-i-assistov-v-apl-v-2026-m-xavbek.html"
-    },
-    {
       "title": "📋 Xoland, Rays, Brunu, Soboslai, Anderson va Joao Pedro WhoScored talqiniga ko‘ra APLning 2026-yilgi ramziy jamoasidan o‘rin oldi. Fernandeshda eng yuqori ball — 7,50",
       "short": "WhoScored APL ramziy jamoasini e'lon qildi",
       "body": "WhoScored portali 2026-yil yakunlari bo‘yicha Premyer-liganing ramziy terma jamoasini e'lon qildi. Jamoa futbolchilarning o‘rtacha reytingi asosida tuzildi.\n\nTarkibga quyidagilar kirdi:\n– Darvozabon: Kellexer («Brentford», 6,89);\n– Himoyachilar: Mukiele («Sanderlend», 7,02), van Xekke («Tottenxem», 7,19), Xill («Bornmut», 7,20), Tryuffer («Bornmut», 6,94);\n– Yarimhimoyachilar: Soboslai («Liverpul», 7,22), Anderson («Man Siti», 7,29), Rays («Arsenal», 7,19), Fernandesh («MYu», 7,50);\n– Hujumchilar: Joao Pedro («Chelsi», 7,31), Xoland («Man Siti», 7,34).",
@@ -1285,6 +1277,10 @@
       {
         "short": "Pochettino Shou va Maguayr haqida gapirdi",
         "link": "https://t.me/premliga_uz/1536"
+      },
+      {
+        "short": "Brunu 2026-yilda APL yetakchisi bo‘ldi",
+        "link": "https://t.me/premliga_uz/1537"
       }
     ]
   },
