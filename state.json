@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117486488,
       1117486508,
       1117487045,
       1117487392,
@@ -602,7 +601,8 @@
       1117535271,
       1117535333,
       1117535350,
-      1117535363
+      1117535363,
+      1117535456
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
     "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
     "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»",
     "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi",
@@ -897,12 +896,12 @@
     "⚽️ «Liverpul» APL 19-turida «Koventri»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00 da",
     "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi",
     "🎯 «Arsenal» va «Milan» «Augsburg» xavbeki Riderga qiziqmoqda. Uning uchun 30–35 mln yevro so‘rashlari mumkin",
-    "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan"
+    "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan",
+    "🗣 Farke «Lids»ning YeCHLdagi imkoniyatlari haqida: «Voqelikdan uzilmaslik va o‘zimizni aslidan yaxshiroq deb hisoblamaslik muhim. 25 yil ichida APLda ketma-ket ikkita munosib mavsum o‘tkaza olmadik»"
   ],
   "queue": [],
-  "gemini_next": 1798880761.7214246,
+  "gemini_next": 1798885545.250855,
   "recent_originals": [
-    "У Дьокереша нет голов в АПЛ в 13 матчах сезона. Форвард забивал за «Арсенал» в ЛЧ и в Кубке лиги, у него 6 голов в 6 матчах за Швецию",
     "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
     "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»",
     "Почеттино о праздновании после 2:0 с «Ноттингемом»: «МЮ» страдал, игроки заслуживали большего. Мы должны сохранить это чувство до конца сезона»",
@@ -1051,7 +1050,8 @@
     "«МЮ» вернул Оби-Мартина из аренды в «Виллем II». У форварда 0+0 в 6 матчах Эредивизи",
     "«Арсеналу» и «Милану» интересен хавбек «Аугсбурга» Ридер. За него могут попросить 30-35 млн евро",
     "Решимость 16-летнего Габриэла выиграть «Золотой мяч» побудила его уйти из «МЮ» и перейти в «Реал» (The Telegraph)",
-    "Экс-вингер «Брайтона» Марч перешел в «Чарльтон». Он провел 300 матчей за «чаек»"
+    "Экс-вингер «Брайтона» Марч перешел в «Чарльтон». Он провел 300 матчей за «чаек»",
+    "Фарке о «Лидсе» в ЛЧ: «Важно не терять связь с реальностью и не считать себя лучше, чем мы есть. За 25 лет нам не удавалось провести два достойных сезона подряд в АПЛ»"
   ],
   "daily": {
     "2027-01-01": [
@@ -1172,6 +1172,10 @@
       {
         "short": "March «Charlton»ga o‘tdi",
         "link": "https://t.me/premliga_uz/1556"
+      },
+      {
+        "short": "Farke «Lids»ning YeCHLga chiqishi haqida",
+        "link": "https://t.me/premliga_uz/1557"
       }
     ]
   },
