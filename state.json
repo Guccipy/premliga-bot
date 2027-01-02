@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🗣 Azar De Bryuyneni APL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Boshqa hech kim hatto yaqin ham kelolmaydi. Pep bergan erkinlik bilan Kevin butun dunyoda eng zo‘ri edi»",
-      "short": "Azar: «De Bryuyne — APL tarixidagi eng yaxshisi»",
-      "body": "«Chelsi»ning sobiq yarimhimoyachisi Eden Azar Jon Obi Mikelning podkastida APL tarixidagi eng yaxshi futbolchi kim degan savolga javob berdi.\n\n«Kevin De Bryuyne. Shubhasiz. Boshqa hech kim hatto unga yaqin ham kela olmaydi. U boshqa futbolchilar payqamaydigan narsalarni ko‘radi. Ayniqsa, Pep Gvardiola unga bergan erkinlikni hisobga olsak, Kevin nafaqat APLda, balki butun dunyoda eng zo‘r o‘yinchi edi», — dedi Azar.\n\nDe Bryuyne 2015–2025-yillarda «Manchester Siti» safida to‘p surib, 422 ta o‘yinda 108 ta gol urgan va 18 ta sovrin, jumladan 6 ta APL chempionligi hamda Chempionlar ligasini yutgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/562/8/share/729d15_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535628-azar-schitaet-de-bryujne-luchshim-igrokom-v-istorii-apl-nikto-drugoj-d.html"
-    },
-    {
       "title": "👔 Benites «Ipsvich» bosh murabbiyi etib tayinlandi. Jamoa APLda so‘nggi o‘rinda bormoqda",
       "short": "Benites «Ipsvich» bosh murabbiyi bo‘ldi",
       "body": "66 yoshli Rafael Benites «Ipsvich»ning yangi bosh murabbiyi etib tayinlandi. Ispaniyalik mutaxassis 20-dekabr kuni iste'foga chiqarilgan Gari O'Nilning o‘rnini egalladi.\n\nAyni paytda «Ipsvich» 18 ta o‘yindan so‘ng 13 ochko to‘plagan holda APL turnir jadvalining so‘nggi — 20-o‘rnida bormoqda.\n\nBenitesning so‘nggi ish joyi Gretsiyaning «Panatinaikos» klubi bo‘lib, u yerda 2025-yil oktyabridan 2026-yil mayigacha ishlagan. Murabbiy avvalroq Premyer-ligada «Liverpul», «Chelsi», «Nyukasl» va «Everton» klublarini boshqargan.",
@@ -1205,6 +1197,10 @@
       {
         "short": "Donnarumma «Inter» bilan kelishuvga erishdi",
         "link": "https://t.me/premliga_uz/1561"
+      },
+      {
+        "short": "Azar: «De Bryuyne — APL tarixidagi eng yaxshisi»",
+        "link": "https://t.me/premliga_uz/1562"
       }
     ]
   },
