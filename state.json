@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117487805,
-      1117487972,
-      1117487999,
       1117488149,
       1117488297,
       1117488344,
@@ -602,7 +599,10 @@
       1117535456,
       1117535539,
       1117535575,
-      1117535590
+      1117535590,
+      1117535608,
+      1117535628,
+      1117535664
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi",
-    "🗣 Pochettino Balogunning diskvalifikatsiyasi bekor qilingani haqida: «Hamma narsa aslida qanday bo‘lganini kim biladi deysiz? AQSh federatsiyasi yuristlari boshqa o‘yinchilarga yordam bergan qoidadan foydalanishdi»",
-    "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
     "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida",
     "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»",
     "👔 Remzi «Bristol Siti» bosh murabbiyi etib tayinlandi. Jamoa Chempionshipda oxiridan bitta oldingi o‘rinda bormoqda",
@@ -897,14 +894,31 @@
     "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan",
     "🗣 Farke «Lids»ning YeCHLdagi imkoniyatlari haqida: «Voqelikdan uzilmaslik va o‘zimizni aslidan yaxshiroq deb hisoblamaslik muhim. 25 yil ichida APLda ketma-ket ikkita munosib mavsum o‘tkaza olmadik»",
     "🗣 Mikel Arteta: «Rays — bu termostat: u haroratni ko‘tarishni ham, tushirishni ham biladi. Tana tili orqali noto‘g‘ri ham, to‘g‘ri ham xabarni yetkazish mumkin. Deklan «Arsenal»ning haroratini oshirishi kerak»",
-    "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)"
+    "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)",
+    "🤝 Donnarumma yozda «Inter»ga o‘tish bo‘yicha prinsipial kelishuvga erishdi. Agar Mareska Rulini afzal ko‘rsa, transfer qishdayoq amalga oshishi mumkin (Gazzetta)",
+    "🗣 Azar De Bryuyneni APL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Boshqa hech kim hatto yaqin ham kelolmaydi. Pep bergan erkinlik bilan Kevin butun dunyoda eng zo‘ri edi»",
+    "👔 Benites «Ipsvich» bosh murabbiyi etib tayinlandi. Jamoa APLda so‘nggi o‘rinda bormoqda"
   ],
-  "queue": [],
-  "gemini_next": 1798890687.5365422,
+  "queue": [
+    {
+      "title": "🗣 Azar De Bryuyneni APL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Boshqa hech kim hatto yaqin ham kelolmaydi. Pep bergan erkinlik bilan Kevin butun dunyoda eng zo‘ri edi»",
+      "short": "Azar: «De Bryuyne — APL tarixidagi eng yaxshisi»",
+      "body": "«Chelsi»ning sobiq yarimhimoyachisi Eden Azar Jon Obi Mikelning podkastida APL tarixidagi eng yaxshi futbolchi kim degan savolga javob berdi.\n\n«Kevin De Bryuyne. Shubhasiz. Boshqa hech kim hatto unga yaqin ham kela olmaydi. U boshqa futbolchilar payqamaydigan narsalarni ko‘radi. Ayniqsa, Pep Gvardiola unga bergan erkinlikni hisobga olsak, Kevin nafaqat APLda, balki butun dunyoda eng zo‘r o‘yinchi edi», — dedi Azar.\n\nDe Bryuyne 2015–2025-yillarda «Manchester Siti» safida to‘p surib, 422 ta o‘yinda 108 ta gol urgan va 18 ta sovrin, jumladan 6 ta APL chempionligi hamda Chempionlar ligasini yutgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/562/8/share/729d15_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535628-azar-schitaet-de-bryujne-luchshim-igrokom-v-istorii-apl-nikto-drugoj-d.html"
+    },
+    {
+      "title": "👔 Benites «Ipsvich» bosh murabbiyi etib tayinlandi. Jamoa APLda so‘nggi o‘rinda bormoqda",
+      "short": "Benites «Ipsvich» bosh murabbiyi bo‘ldi",
+      "body": "66 yoshli Rafael Benites «Ipsvich»ning yangi bosh murabbiyi etib tayinlandi. Ispaniyalik mutaxassis 20-dekabr kuni iste'foga chiqarilgan Gari O'Nilning o‘rnini egalladi.\n\nAyni paytda «Ipsvich» 18 ta o‘yindan so‘ng 13 ochko to‘plagan holda APL turnir jadvalining so‘nggi — 20-o‘rnida bormoqda.\n\nBenitesning so‘nggi ish joyi Gretsiyaning «Panatinaikos» klubi bo‘lib, u yerda 2025-yil oktyabridan 2026-yil mayigacha ishlagan. Murabbiy avvalroq Premyer-ligada «Liverpul», «Chelsi», «Nyukasl» va «Everton» klublarini boshqargan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/566/4/share/4be46a_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535664-benites-stal-glavnym-trenerom-ipsvicha.html"
+    }
+  ],
+  "gemini_next": 1798895526.3436382,
   "recent_originals": [
-    "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»",
-    "АПЛ о голе Хавертца «Пэлас»: «Нет убедительных доказательств игры рукой. Игрок не был в офсайде»",
-    "Дзенга о словах Марески о том, что Доннарумме нужен отдых: «Такие вещи обсуждаются внутри команды, в раздевалке»",
     "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду",
     "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе",
     "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»",
@@ -1051,7 +1065,10 @@
     "Фарке о «Лидсе» в ЛЧ: «Важно не терять связь с реальностью и не считать себя лучше, чем мы есть. За 25 лет нам не удавалось провести два достойных сезона подряд в АПЛ»",
     "Мареска о работе в «Ман Сити» после Гвардиолы: «Руководство рассчитывает: следующий тренер добьется еще лучших результатов. Превзойти достижения Пепа крайне сложно»",
     "Микель Артета: «Райс – это термостат: умеет повышать и понижать температуру. Языком тела можно передать как неверный, так и верный посыл. Деклан должен повышать температуру «Арсенала»",
-    "«Престон» впервые за 64 года в EFL выиграл и проиграл матчи с разницей в 6 голов. 29 декабря команда победила «Вест Бромвич» (6:0), 1 января уступила «Мидлсбро» (1:7)"
+    "«Престон» впервые за 64 года в EFL выиграл и проиграл матчи с разницей в 6 голов. 29 декабря команда победила «Вест Бромвич» (6:0), 1 января уступила «Мидлсбро» (1:7)",
+    "Доннарумма достиг принципиальной договоренности о переходе в «Интер» летом. Трансфер возможен и зимой, если Мареска отдаст предпочтение Рульи (Gazzetta)",
+    "Азар считает де Брюйне лучшим игроком в истории АПЛ: «Никто другой даже близко не стоит. С той свободой, которую дал Пеп, Кевин был лучшим и во всем мире»",
+    "Бенитес стал главным тренером «Ипсвича». Команда идет последней в АПЛ"
   ],
   "daily": {
     "2027-01-01": [
@@ -1184,6 +1201,10 @@
       {
         "short": "«Preston» 64 yildan beri takrorlanmagan natija qayd…",
         "link": "https://t.me/premliga_uz/1560"
+      },
+      {
+        "short": "Donnarumma «Inter» bilan kelishuvga erishdi",
+        "link": "https://t.me/premliga_uz/1561"
       }
     ]
   },
