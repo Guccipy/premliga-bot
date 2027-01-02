@@ -900,7 +900,7 @@
     "🗣 Andrey Kanchelskis: «Ronaldu «Manchester Yunayted»ga imij va moliya jihatidan yordam bergan bo'lardi, o'yin taraflama esa — shubham bor»"
   ],
   "queue": [],
-  "gemini_next": 1798870385.3900332,
+  "gemini_next": 1798871208.93687,
   "recent_originals": [
     "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»",
     "«Арсенал» пропустил в 9 матчах подряд впервые с весны 2022-го",
@@ -1156,5 +1156,5 @@
     ]
   },
   "digest_sent": "2027-01-01",
-  "last_error": "2027-01-02 06:03 UTC | gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistud"
+  "last_error": "2027-01-02 06:16 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
