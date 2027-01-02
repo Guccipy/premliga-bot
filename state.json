@@ -899,16 +899,7 @@
     "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
     "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor"
   ],
-  "queue": [
-    {
-      "title": "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor",
-      "short": "«MYu» 3 ta o‘yinda ilk bor yutqazdi",
-      "body": "«Manchester Yunayted» APL uchrashuvida «Brayton»ga 2:4 hisobida imkoniyatni boy berdi.\n\nBu mag‘lubiyat mankunianliklar uchun so‘nggi 3 ta o‘yindagi birinchisi bo‘ldi: «qizillar» avvalgi bahslarda «Nottingem Forest» (2:0) hamda «Sanderlend»ni (2:0) mag‘lub etishgandi.\n\nMaurisio Pochettino bosh murabbiy etib tayinlanganidan so‘ng jamoa Angliya chempionatida 9 ta o‘yin o‘tkazib, ushbu oraliqda 3 ta g‘alaba qozondi va 6 bor mag‘lubiyatga uchradi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/593/7/share/074e09_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535937-myu-proigral-vpervye-za-3-matcha-24-brajtonu-pri-pochettino-u-mankunia.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798905201.4124913,
   "recent_originals": [
     "Невилл о падении Маунта в матче с «Ноттингемом»: «Он упал от легкого толчка Диоманде? Это просто позор. Если кто-то падает, держась за лицо, когда толкнули в грудь – давайте показывать красную»",
@@ -1221,6 +1212,10 @@
       {
         "short": "«Brayton» va «MYu» 4 daqiqada 3 ta gol urdi",
         "link": "https://t.me/premliga_uz/1567"
+      },
+      {
+        "short": "«MYu» 3 ta o‘yinda ilk bor yutqazdi",
+        "link": "https://t.me/premliga_uz/1568"
       }
     ]
   },
