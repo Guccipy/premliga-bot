@@ -303,10 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117488297,
-      1117488344,
-      1117488403,
-      1117488738,
       1117488796,
       1117488957,
       1117489027,
@@ -602,7 +598,11 @@
       1117535608,
       1117535628,
       1117535664,
-      1117535706
+      1117535706,
+      1117535826,
+      1117535855,
+      1117535897,
+      1117535937
     ],
     "championat": [
       6718334,
@@ -818,10 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»",
-    "👔 Remzi «Bristol Siti» bosh murabbiyi etib tayinlandi. Jamoa Chempionshipda oxiridan bitta oldingi o‘rinda bormoqda",
-    "🗣 Ferdinand Nusa o‘rniga Vinisiusni «Arsenal»ga olgan bo‘lardi: «U «Oltin to‘p»ni olishi kerak bo‘lgan yili aqlbovar qilmas ishlarni qilgandi»",
-    "🗣 Brunu Pochettino haqida: «U talabchan, mashg‘ulotlar juda shiddatli. O‘ylaymanki, biz yaxshi moslashdik»",
     "🗣 Azar Gvardiolaning «Siti»si haqida: «Borib 0:6 hisobida yutqazardik, to‘pga umuman teginmasding. Pep hammani shunday uslubga dasturlab qo‘ydi. Men esa bunday o‘ynay olmasdim, sehr yaratish uchun erkinlik kerak»",
     "🎟 «Liverpul» yoshlar toifasidagi chiptalarni vaqtincha bekor qildi. Xaridorlarning 60 foizgachasi ko‘rsatilgan yoshga to‘g‘ri kelmagan",
     "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi",
@@ -897,15 +893,40 @@
     "🤝 Donnarumma yozda «Inter»ga o‘tish bo‘yicha prinsipial kelishuvga erishdi. Agar Mareska Rulini afzal ko‘rsa, transfer qishdayoq amalga oshishi mumkin (Gazzetta)",
     "🗣 Azar De Bryuyneni APL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Boshqa hech kim hatto yaqin ham kelolmaydi. Pep bergan erkinlik bilan Kevin butun dunyoda eng zo‘ri edi»",
     "👔 Benites «Ipsvich» bosh murabbiyi etib tayinlandi. Jamoa APLda so‘nggi o‘rinda bormoqda",
-    "🗣 Jeymi Karrager: «Isak gol urmasa, «Liverpul» o‘yinida yo‘lovchiga aylanib qoladi. Unga dam zarar qilmasdi deyishyapti. Xoland hech qachon dam olishni xohlamaydi, Keyn ham»"
+    "🗣 Jeymi Karrager: «Isak gol urmasa, «Liverpul» o‘yinida yo‘lovchiga aylanib qoladi. Unga dam zarar qilmasdi deyishyapti. Xoland hech qachon dam olishni xohlamaydi, Keyn ham»",
+    "👀 Agar yarimhimoyachining «Valensiya»dagi ijarasi bekor qilinsa, «Xall» Elliottni «Liverpul»dan sotib olish huquqi bilan ijaraga olishi mumkin (Hull Daily Mail)",
+    "🔙 Saka «Ipsvich»ga qarshi o‘ynashi mumkin. «Arsenal» vingeri jarohat sabab oktyabrdan beri maydonga tushmayotgandi",
+    "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
+    "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor"
   ],
-  "queue": [],
-  "gemini_next": 1798900314.3398635,
+  "queue": [
+    {
+      "title": "🔙 Saka «Ipsvich»ga qarshi o‘ynashi mumkin. «Arsenal» vingeri jarohat sabab oktyabrdan beri maydonga tushmayotgandi",
+      "short": "Saka «Ipsvich»ga qarshi o‘ynashi mumkin",
+      "body": "«Arsenal» bosh murabbiyi Mikel Arteta jarohati tufayli oktyabr oyi oxiridan beri safdan chiqqan vinger Bukayo Sakaning holati haqida to‘xtaldi.\n\n«U safga qaytishga juda yaqin. O‘ylaymanki, agar u yana ikkita to‘liq mashg‘ulot o‘tkazsa, «Ipsvich»ga qarshi o‘ynay oladi. So‘nggi kunlarda jamoa bilan birga shug‘ullandi, tetik va o‘ziga ishongan ko‘rinmoqda. Jarohat ortda qoldi, endi uni asta-sekin o‘yinga qaytarish kerak», — dedi Arteta.\n\n«Arsenal» bugun Toshkent vaqti bilan 20:00 da «Ipsvich» bilan to‘qnash keladi. Joriy APL mavsumida Bukayo 7 ta bahsda 3 ta gol urgan.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/585/5/share/b3e837_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535855-saka-mozhet-sygrat-s-ipsvichem-vinger-ne-igral-s-oktyabrya.html"
+    },
+    {
+      "title": "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
+      "short": "«Brayton» va «MYu» 4 daqiqada 3 ta gol urdi",
+      "body": "APLning 19-turida «Brayton» «Manchester Yunayted»ni qabul qilmoqda (ikkinchi bo‘lim, 2:2).\n\nIkkinchi bo‘limning dastlabki to‘rt daqiqasida jamoalar birgalikda uchta to‘p kiritishdi.\n\n47-daqiqada hisob 0:1 bo‘lib turgan paytda mankunianliklar Paskal Streykning avtogolidan so‘ng muvozanatni tiklashdi. 49-daqiqada Jek Xinshelvud Ferdi Kadio‘g‘li uzatmasidan keyin mezbonlarni yana hisobda oldinga olib chiqdi, 51-daqiqada esa Patrik Dorguning pasidan so‘ng Brayan Mbeumo gol urdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/589/7/share/8cad52_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535897-brajton-i-myu-zabili-3-gola-za-4-minuty-v-matche-apl.html"
+    },
+    {
+      "title": "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor",
+      "short": "«MYu» 3 ta o‘yinda ilk bor yutqazdi",
+      "body": "«Manchester Yunayted» APL uchrashuvida «Brayton»ga 2:4 hisobida imkoniyatni boy berdi.\n\nBu mag‘lubiyat mankunianliklar uchun so‘nggi 3 ta o‘yindagi birinchisi bo‘ldi: «qizillar» avvalgi bahslarda «Nottingem Forest» (2:0) hamda «Sanderlend»ni (2:0) mag‘lub etishgandi.\n\nMaurisio Pochettino bosh murabbiy etib tayinlanganidan so‘ng jamoa Angliya chempionatida 9 ta o‘yin o‘tkazib, ushbu oraliqda 3 ta g‘alaba qozondi va 6 bor mag‘lubiyatga uchradi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/593/7/share/074e09_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535937-myu-proigral-vpervye-za-3-matcha-24-brajtonu-pri-pochettino-u-mankunia.html"
+    }
+  ],
+  "gemini_next": 1798905201.4124913,
   "recent_originals": [
-    "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе",
-    "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»",
-    "Корберан ведет продвинутые переговоры с «Ипсвичем». На экс-тренера «Валенсии» претендовал ЦСКА",
-    "«МЮ» хочет избавиться от Рэшфорда из-за высокой зарплаты. Почеттино надеется сохранить форварда (Daily Mail)",
     "Невилл о падении Маунта в матче с «Ноттингемом»: «Он упал от легкого толчка Диоманде? Это просто позор. Если кто-то падает, держась за лицо, когда толкнули в грудь – давайте показывать красную»",
     "Артета о поражении в финале ЛЧ: «Главная боль в моей тренерской карьере, особенно из-за возможности выиграть ее первым. Все лето я очень тяжело это переживал»",
     "Ямаль – главный фаворит «Золотого мяча»-2027 по версии Goal. Мбаппе – 2-й, Рафинья – 3-й, Олисе – 5-й, Холанд – 7-й, Гюлер – 10-й",
@@ -1051,7 +1072,11 @@
     "Доннарумма достиг принципиальной договоренности о переходе в «Интер» летом. Трансфер возможен и зимой, если Мареска отдаст предпочтение Рульи (Gazzetta)",
     "Азар считает де Брюйне лучшим игроком в истории АПЛ: «Никто другой даже близко не стоит. С той свободой, которую дал Пеп, Кевин был лучшим и во всем мире»",
     "Бенитес стал главным тренером «Ипсвича». Команда идет последней в АПЛ",
-    "Джейми Каррагер: «Исак становится пассажиром в игре «Ливерпуля», если не забивает. Говорят, ему не помешал бы отдых. Холанд никогда не хочет отдыхать, Кейн – тоже»"
+    "Джейми Каррагер: «Исак становится пассажиром в игре «Ливерпуля», если не забивает. Говорят, ему не помешал бы отдых. Холанд никогда не хочет отдыхать, Кейн – тоже»",
+    "«Халл» может арендовать Эллиотта у «Ливерпуля» с правом выкупа, если аренда полузащитника в «Валенсию» будет прервана (Hull Daily Mail)",
+    "Сака может сыграть с «Ипсвичем». Вингер «Арсенала» не выходил на поле с октября из-за травмы",
+    "«Брайтон» и «МЮ» забили 3 гола за 4 минуты в матче АПЛ",
+    "«МЮ» проиграл впервые за 3 матча – 2:4 «Брайтону». При Почеттино у манкунианцев 3 победы и 6 поражений в АПЛ"
   ],
   "daily": {
     "2027-01-01": [
@@ -1200,6 +1225,10 @@
       {
         "short": "Karrager Isakning o‘yinini tanqid qildi",
         "link": "https://t.me/premliga_uz/1564"
+      },
+      {
+        "short": "«Xall» Elliottni ijaraga olishi mumkin",
+        "link": "https://t.me/premliga_uz/1565"
       }
     ]
   },
