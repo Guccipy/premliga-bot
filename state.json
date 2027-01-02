@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ Edegor burchak zarbasidan to‘g‘ridan-to‘g‘ri gol urdi. «Arsenal» sardori «Ipsvich» bilan o‘yinda dubl qayd etdi",
-      "short": "Edegor «Ipsvich» bilan o‘yinda dubl qayd etdi",
-      "body": "«Arsenal» sardori Martin Edegor APL 19-turi doirasida «Ipsvich»ga qarshi kechgan o‘yinda (2:0) dubl muallifi bo‘ldi. 28 yoshli norvegiyalik futbolchi uchrashuvning 54 va 83-daqiqalarida ajralib turdi.\n\nEdegorning ikkinchi goli nooddiy ko‘rinish oldi — u burchak zarbasidan to‘pni to‘g‘ridan-to‘g‘ri darvozaga yo‘lladi. Standartdan uzatilgan to‘p hech kimga tegmasdan Kristian Uolton darvoza to‘ridan joy oldi.\n\nUshbu mavsumda Edegor Premyer-liganing 19 ta o‘yinida 7 ta gol urdi va ularning barchasini uy uchrashuvlarida kiritdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/613/5/share/0688c2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117536135-edegor-zabil-pryamym-udarom-s-uglovogo-u-kapiatna-arsenala-dubl-v-matc.html"
-    },
-    {
       "title": "📊 «Liverpul» so‘nggi 5 ta o‘yinda 4 ta g‘alabaga erishdi va 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
       "short": "«Liverpul» 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
       "body": "«Liverpul» APL 19-turida o‘z maydonida «Koventri» ustidan irodali g‘alabaga erishdi (2:1) va mag‘lubiyatsiz seriyasini 6 ta o‘yinga yetkazdi. Andoni Iraola jamoasi 9-dekabr kuni Chempionlar ligasida «Portu»ga yutqazganidan (1:2) beri 4 ta g‘alaba va 2 ta durang qayd etdi. 5-yanvar kuni «qizillar» «Sanderlend» mehmoni bo‘ladi.\n\n«Koventri» esa aksincha, ketma-ket 6 ta o‘yindan beri g‘alaba qozona olmayapti (5 ta mag‘lubiyat, 1 ta durang). Frenk Lempard jamoasi 16 ochko bilan jadvalda 17-o‘rinni egallab turibdi.\n\n«Liverpul» (36 ochko) hozirda 3-o‘rinda bormoqda, ammo «Man Siti»da (35) bitta zaxira o‘yini bor.",
@@ -1241,6 +1233,10 @@
       {
         "short": "Alisson «Koventri» bilan o‘yinda xatoga yo‘l qo‘ydi",
         "link": "https://t.me/premliga_uz/1570"
+      },
+      {
+        "short": "Edegor «Ipsvich» bilan o‘yinda dubl qayd etdi",
+        "link": "https://t.me/premliga_uz/1572"
       }
     ]
   },
