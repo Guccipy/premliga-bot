@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117485937,
       1117485978,
       1117486054,
       1117486082,
@@ -602,7 +601,8 @@
       1117534862,
       1117535101,
       1117535124,
-      1117535130
+      1117535130,
+      1117535186
     ],
     "championat": [
       6718334,
@@ -900,7 +900,7 @@
     "🗣 Andrey Kanchelskis: «Ronaldu «Manchester Yunayted»ga imij va moliya jihatidan yordam bergan bo'lardi, o'yin taraflama esa — shubham bor»"
   ],
   "queue": [],
-  "gemini_next": 1798868440.1551921,
+  "gemini_next": 1798869371.1486833,
   "recent_originals": [
     "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»",
     "«Арсенал» пропустил в 9 матчах подряд впервые с весны 2022-го",
@@ -1155,5 +1155,6 @@
       }
     ]
   },
-  "digest_sent": "2027-01-01"
+  "digest_sent": "2027-01-01",
+  "last_error": "2027-01-02 05:46 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
 }
