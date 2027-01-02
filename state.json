@@ -899,16 +899,7 @@
     "🎯 «Arsenal» va «Milan» «Augsburg» xavbeki Riderga qiziqmoqda. Uning uchun 30–35 mln yevro so‘rashlari mumkin",
     "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan"
   ],
-  "queue": [
-    {
-      "title": "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan",
-      "short": "March «Charlton»ga o‘tdi",
-      "body": "«Charlton» vinger Solli March erkin agent sifatida saflariga qo‘shilganini e'lon qildi. 32 yoshli ingliz futbolchisi Chempionship klubi bilan qisqa muddatli shartnoma imzoladi.\n\nMarch bundan oldin 14 yil mobaynida «Brayton» sharafini himoya qilgan va o‘tgan yozda klubni tark etgandi. U «chag‘alaylar» safida jami 300 ta uchrashuv o‘tkazgan bo‘lib, shulardan 194 tasi APL o‘yinlariga to‘g‘ri keladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/536/3/share/34ad5f_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535363-eks-vinger-brajtona-march-pereshel-v-charlton-on-provel-300-matchej-za.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798880761.7214246,
   "recent_originals": [
     "У Дьокереша нет голов в АПЛ в 13 матчах сезона. Форвард забивал за «Арсенал» в ЛЧ и в Кубке лиги, у него 6 голов в 6 матчах за Швецию",
@@ -1177,6 +1168,10 @@
       {
         "short": "«Arsenal» va «Milan» Riderga qiziqmoqda",
         "link": "https://t.me/premliga_uz/1555"
+      },
+      {
+        "short": "March «Charlton»ga o‘tdi",
+        "link": "https://t.me/premliga_uz/1556"
       }
     ]
   },
