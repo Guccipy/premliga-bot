@@ -303,12 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117489027,
-      1117489099,
-      1117489279,
-      1117489442,
-      1117489452,
-      1117489762,
       1117489847,
       1117490035,
       1117490086,
@@ -602,7 +596,13 @@
       1117535897,
       1117535937,
       1117536002,
-      1117536036
+      1117536036,
+      1117536106,
+      1117536046,
+      1117536113,
+      1117536135,
+      1117536141,
+      1117536142
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎟 «Liverpul» yoshlar toifasidagi chiptalarni vaqtincha bekor qildi. Xaridorlarning 60 foizgachasi ko‘rsatilgan yoshga to‘g‘ri kelmagan",
-    "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi",
-    "⚽️ Reshford «MYu» uchun ketma-ket 2-o'yinda gol urdi — «Sanderlend»ga 2-daqiqadayoq",
     "❌ Brunu Reynildu Maguayrga nisbatan qo'pollik qilgani uchun belgilangan penaltini «Sanderlend»ga ura olmadi. Rufs «MYu» yarimhimoyachisining pastdan yo'llagan zarbasini ushlab oldi",
     "📈 «Komo» tarkibi bir yilda 296 mln yevroga qimmatlashdi — 2026-yilda hammadan ko'p. «Man Siti» — 2-o'rinda, «Barselona» — 5, «PSJ» — 8-o'rinda",
     "👀 Keza «Roma»ga o'tishi mumkin. «Liverpul» yarimhimoyachini ijaraga qo'yib yuborishga tayyor (Corriere dello Sport)",
@@ -897,16 +894,31 @@
     "🔙 Saka «Ipsvich»ga qarshi o‘ynashi mumkin. «Arsenal» vingeri jarohat sabab oktyabrdan beri maydonga tushmayotgandi",
     "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
     "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor",
-    "🗣 Pochettino «Brayton»dan uchralgan 2:4 haqida: «Uchinchi golgacha o‘yin oson kechayotgandi, «MYu» g‘alaba qozonishiga ishongandi. Keyin esa jamoani kuchaytira oladigan o‘yinchilarni tushirish qiyin bo‘ldi»"
+    "🗣 Pochettino «Brayton»dan uchralgan 2:4 haqida: «Uchinchi golgacha o‘yin oson kechayotgandi, «MYu» g‘alaba qozonishiga ishongandi. Keyin esa jamoani kuchaytira oladigan o‘yinchilarni tushirish qiyin bo‘ldi»",
+    "🧤 Alisson «Koventri» yarimhimoyachisi Torpning yaqin burchakka yo‘llagan zarbasidan so‘ng to‘pni qo‘li ostidan o‘tkazib yubordi",
+    "⚽️ Edegor burchak zarbasidan to‘g‘ridan-to‘g‘ri gol urdi. «Arsenal» sardori «Ipsvich» bilan o‘yinda dubl qayd etdi",
+    "📊 «Liverpul» so‘nggi 5 ta o‘yinda 4 ta g‘alabaga erishdi va 6 ta o‘yindan beri mag‘lub bo‘lmayapti"
   ],
-  "queue": [],
-  "gemini_next": 1798910071.7612014,
+  "queue": [
+    {
+      "title": "⚽️ Edegor burchak zarbasidan to‘g‘ridan-to‘g‘ri gol urdi. «Arsenal» sardori «Ipsvich» bilan o‘yinda dubl qayd etdi",
+      "short": "Edegor «Ipsvich» bilan o‘yinda dubl qayd etdi",
+      "body": "«Arsenal» sardori Martin Edegor APL 19-turi doirasida «Ipsvich»ga qarshi kechgan o‘yinda (2:0) dubl muallifi bo‘ldi. 28 yoshli norvegiyalik futbolchi uchrashuvning 54 va 83-daqiqalarida ajralib turdi.\n\nEdegorning ikkinchi goli nooddiy ko‘rinish oldi — u burchak zarbasidan to‘pni to‘g‘ridan-to‘g‘ri darvozaga yo‘lladi. Standartdan uzatilgan to‘p hech kimga tegmasdan Kristian Uolton darvoza to‘ridan joy oldi.\n\nUshbu mavsumda Edegor Premyer-liganing 19 ta o‘yinida 7 ta gol urdi va ularning barchasini uy uchrashuvlarida kiritdi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/613/5/share/0688c2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117536135-edegor-zabil-pryamym-udarom-s-uglovogo-u-kapiatna-arsenala-dubl-v-matc.html"
+    },
+    {
+      "title": "📊 «Liverpul» so‘nggi 5 ta o‘yinda 4 ta g‘alabaga erishdi va 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
+      "short": "«Liverpul» 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
+      "body": "«Liverpul» APL 19-turida o‘z maydonida «Koventri» ustidan irodali g‘alabaga erishdi (2:1) va mag‘lubiyatsiz seriyasini 6 ta o‘yinga yetkazdi. Andoni Iraola jamoasi 9-dekabr kuni Chempionlar ligasida «Portu»ga yutqazganidan (1:2) beri 4 ta g‘alaba va 2 ta durang qayd etdi. 5-yanvar kuni «qizillar» «Sanderlend» mehmoni bo‘ladi.\n\n«Koventri» esa aksincha, ketma-ket 6 ta o‘yindan beri g‘alaba qozona olmayapti (5 ta mag‘lubiyat, 1 ta durang). Frenk Lempard jamoasi 16 ochko bilan jadvalda 17-o‘rinni egallab turibdi.\n\n«Liverpul» (36 ochko) hozirda 3-o‘rinda bormoqda, ammo «Man Siti»da (35) bitta zaxira o‘yini bor.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/614/2/share/2e33c2_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117536142-u-liverpulya-4-pobedy-v-5-poslednix-matchax-i-6-igr-bez-porazhenij.html"
+    }
+  ],
+  "gemini_next": 1798914935.985029,
   "recent_originals": [
-    "Ямаль – главный фаворит «Золотого мяча»-2027 по версии Goal. Мбаппе – 2-й, Рафинья – 3-й, Олисе – 5-й, Холанд – 7-й, Гюлер – 10-й",
-    "Семеньо о Родри: «У него, Бернарду и Фодена невозможно отобрать мяч. Родри видит все поле – у него глаза на затылке»",
-    "Энрике – лучший тренер года на Globe Soccer Awards второй раз подряд",
-    "«ПСЖ» – клуб года на Globe Soccer Awards. Мендеш признан лучшим агентом, Аль-Хелайфи – лучшим президентом, Берта из «Арсенала» – лучшим директором",
-    "Жорже Мендеш: «Роналду – лучший футболист за всю историю. Он был лучшим во всех странах, где играл. Он был гением в 15 лет»",
     "Появилась графика игроков с наибольшим количеством удалений с 2010 года. Угадаете, кто лидер с отрывом? 🟥",
     "Кубарси – лучший молодой игрок года от Globe Soccer Awards. Защитник «Барсы» обошел Диоманде, Гюлера, Карла, О’Райли",
     "Райя опередил Сафонова и стал вратарем года на Globe Soccer Awards. Мбаппе признан лучшим нападающим, Витинья – полузащитником, Хакими – защитником",
@@ -1051,7 +1063,12 @@
     "«Брайтон» и «МЮ» забили 3 гола за 4 минуты в матче АПЛ",
     "«МЮ» проиграл впервые за 3 матча – 2:4 «Брайтону». При Почеттино у манкунианцев 3 победы и 6 поражений в АПЛ",
     "Почеттино после 2:4 с «Брайтоном»: «До третьего гола матч складывался легко, «МЮ» верил, что может победить. Потом было сложно выпустить игроков, способных усилить команду»",
-    "Форвард «Халла» Вас сообщил, что не хочет возвращаться в Англию. Арендованный у «Ромы» француз сейчас в Париже – он не появлялся в расположении клуба с 19 декабря"
+    "Форвард «Халла» Вас сообщил, что не хочет возвращаться в Англию. Арендованный у «Ромы» француз сейчас в Париже – он не появлялся в расположении клуба с 19 декабря",
+    "Алиссон пропустил мяч под рукой после удара хавбека «Ковентри» Торпа в ближний угол",
+    "Маурисио Почеттино: «Я не говорил, что нам нужны игроки из АПЛ, самое важное – это навыки. «МЮ» нужно найти футболистов, которые смогут справляться с давлением»",
+    "Эдегор забил прямым ударом с углового. У капитана «Арсенала» дубль в матче с «Ипсвичем»",
+    "«Арсенал» не проигрывает в АПЛ 14 матчей подряд. «Канониры» лидируют в АПЛ после 19 туров",
+    "У «Ливерпуля» 4 победы в 5 последних матчах и 6 игр без поражений"
   ],
   "daily": {
     "2027-01-01": [
@@ -1220,6 +1237,10 @@
       {
         "short": "Pochettino «Brayton» bilan o‘yin haqida",
         "link": "https://t.me/premliga_uz/1569"
+      },
+      {
+        "short": "Alisson «Koventri» bilan o‘yinda xatoga yo‘l qo‘ydi",
+        "link": "https://t.me/premliga_uz/1570"
       }
     ]
   },
