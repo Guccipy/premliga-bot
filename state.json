@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117486103,
-      1117486358,
-      1117486449,
       1117486488,
       1117486508,
       1117487045,
@@ -602,7 +599,10 @@
       1117535186,
       1117535151,
       1117535221,
-      1117535271
+      1117535271,
+      1117535333,
+      1117535350,
+      1117535363
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🎮 «Chelsi» tarkib sizdirilishiga qarshi kurashish uchun futbolchilar va xodimlardan fentezi-akkauntlarini o‘chirishni talab qildi. Rodjersning tanlovidan Joao Pedroning «Koventri»ga qarshi asosiy tarkibda tushishi ma'lum bo‘lgandi",
-    "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
     "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
     "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
     "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»",
@@ -897,14 +895,22 @@
     "🗣 Andrey Kanchelskis: «Ronaldu «Manchester Yunayted»ga imij va moliya jihatidan yordam bergan bo'lardi, o'yin taraflama esa — shubham bor»",
     "🗣 Nasri Sherkining zaxirada qolayotgani haqida: «Xato Mareskadan chiqmoqda. Rayan maydonda bo‘lmasa, «Man Siti»ga himoyani yorib o‘tishga yordam beradigan sehr yetishmaydi»",
     "⚽️ «Liverpul» APL 19-turida «Koventri»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00 da",
-    "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi"
+    "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi",
+    "🎯 «Arsenal» va «Milan» «Augsburg» xavbeki Riderga qiziqmoqda. Uning uchun 30–35 mln yevro so‘rashlari mumkin",
+    "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan"
   ],
-  "queue": [],
-  "gemini_next": 1798875986.9409614,
+  "queue": [
+    {
+      "title": "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan",
+      "short": "March «Charlton»ga o‘tdi",
+      "body": "«Charlton» vinger Solli March erkin agent sifatida saflariga qo‘shilganini e'lon qildi. 32 yoshli ingliz futbolchisi Chempionship klubi bilan qisqa muddatli shartnoma imzoladi.\n\nMarch bundan oldin 14 yil mobaynida «Brayton» sharafini himoya qilgan va o‘tgan yozda klubni tark etgandi. U «chag‘alaylar» safida jami 300 ta uchrashuv o‘tkazgan bo‘lib, shulardan 194 tasi APL o‘yinlariga to‘g‘ri keladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/536/3/share/34ad5f_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535363-eks-vinger-brajtona-march-pereshel-v-charlton-on-provel-300-matchej-za.html"
+    }
+  ],
+  "gemini_next": 1798880761.7214246,
   "recent_originals": [
-    "У «Арсенала» 2 победы в 9 последних матчах",
-    "«Арсенал» лидирует в АПЛ после 17-го тура. «Ман Сити» отстает на 4 очка, «Брайтон» – на 5, «Ливерпуль» – на 8, «МЮ» поднялся на 17-е место",
-    "Морган про 1:1 с «Пэлас»: «Отстой. «Арсенал», так мы не выиграем чемпионат. В январе очень нужно подкрепление в атаку»",
     "У Дьокереша нет голов в АПЛ в 13 матчах сезона. Форвард забивал за «Арсенал» в ЛЧ и в Кубке лиги, у него 6 голов в 6 матчах за Швецию",
     "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
     "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»",
@@ -1051,7 +1057,10 @@
     "«Манчестер Юнайтед» сыграет в гостях с «Брайтоном» в 19-м туре АПЛ. Начало матча – в 15:30",
     "Насри о Шерки в запасе: «Ошибка исходит от Марески. Когда Райана нет на поле, «Ман Сити» не хватает магии, помогающей вскрывать оборону»",
     "«Ливерпуль» примет «Ковентри» в 19-м туре АПЛ. Начало матча – в 18:00",
-    "«МЮ» вернул Оби-Мартина из аренды в «Виллем II». У форварда 0+0 в 6 матчах Эредивизи"
+    "«МЮ» вернул Оби-Мартина из аренды в «Виллем II». У форварда 0+0 в 6 матчах Эредивизи",
+    "«Арсеналу» и «Милану» интересен хавбек «Аугсбурга» Ридер. За него могут попросить 30-35 млн евро",
+    "Решимость 16-летнего Габриэла выиграть «Золотой мяч» побудила его уйти из «МЮ» и перейти в «Реал» (The Telegraph)",
+    "Экс-вингер «Брайтона» Марч перешел в «Чарльтон». Он провел 300 матчей за «чаек»"
   ],
   "daily": {
     "2027-01-01": [
@@ -1164,6 +1173,10 @@
       {
         "short": "«MYu» Obi-Martinni ijaradan qaytardi",
         "link": "https://t.me/premliga_uz/1554"
+      },
+      {
+        "short": "«Arsenal» va «Milan» Riderga qiziqmoqda",
+        "link": "https://t.me/premliga_uz/1555"
       }
     ]
   },
