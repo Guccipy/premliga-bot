@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "🔙 Saka «Ipsvich»ga qarshi o‘ynashi mumkin. «Arsenal» vingeri jarohat sabab oktyabrdan beri maydonga tushmayotgandi",
-      "short": "Saka «Ipsvich»ga qarshi o‘ynashi mumkin",
-      "body": "«Arsenal» bosh murabbiyi Mikel Arteta jarohati tufayli oktyabr oyi oxiridan beri safdan chiqqan vinger Bukayo Sakaning holati haqida to‘xtaldi.\n\n«U safga qaytishga juda yaqin. O‘ylaymanki, agar u yana ikkita to‘liq mashg‘ulot o‘tkazsa, «Ipsvich»ga qarshi o‘ynay oladi. So‘nggi kunlarda jamoa bilan birga shug‘ullandi, tetik va o‘ziga ishongan ko‘rinmoqda. Jarohat ortda qoldi, endi uni asta-sekin o‘yinga qaytarish kerak», — dedi Arteta.\n\n«Arsenal» bugun Toshkent vaqti bilan 20:00 da «Ipsvich» bilan to‘qnash keladi. Joriy APL mavsumida Bukayo 7 ta bahsda 3 ta gol urgan.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/585/5/share/b3e837_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535855-saka-mozhet-sygrat-s-ipsvichem-vinger-ne-igral-s-oktyabrya.html"
-    },
-    {
       "title": "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
       "short": "«Brayton» va «MYu» 4 daqiqada 3 ta gol urdi",
       "body": "APLning 19-turida «Brayton» «Manchester Yunayted»ni qabul qilmoqda (ikkinchi bo‘lim, 2:2).\n\nIkkinchi bo‘limning dastlabki to‘rt daqiqasida jamoalar birgalikda uchta to‘p kiritishdi.\n\n47-daqiqada hisob 0:1 bo‘lib turgan paytda mankunianliklar Paskal Streykning avtogolidan so‘ng muvozanatni tiklashdi. 49-daqiqada Jek Xinshelvud Ferdi Kadio‘g‘li uzatmasidan keyin mezbonlarni yana hisobda oldinga olib chiqdi, 51-daqiqada esa Patrik Dorguning pasidan so‘ng Brayan Mbeumo gol urdi.",
@@ -1229,6 +1221,10 @@
       {
         "short": "«Xall» Elliottni ijaraga olishi mumkin",
         "link": "https://t.me/premliga_uz/1565"
+      },
+      {
+        "short": "Saka «Ipsvich»ga qarshi o‘ynashi mumkin",
+        "link": "https://t.me/premliga_uz/1566"
       }
     ]
   },
