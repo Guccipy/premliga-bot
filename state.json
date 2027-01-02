@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117485841,
-      1117485911,
       1117485937,
       1117485978,
       1117486054,
@@ -602,7 +600,9 @@
       1117534791,
       1117534812,
       1117534862,
-      1117535101
+      1117535101,
+      1117535124,
+      1117535130
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Runi «MYu»ga Reshfordni Osimhenga almashishni taklif qildi: «Markus bu yerda qolishni xohlaydi deb o‘ylamayman. Katta summa sarflashning hojati yo‘q, bu mavsumda gap faqat tirik qolish haqida bormoqda»",
     "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
     "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
     "⚽️ «Arsenal» APL 18-turida «Fulxem» bilan o‘ynamoqda. O‘yin boshlanishi — Toshkent vaqti bilan ertasi kuni 00:30 da",
@@ -897,13 +896,12 @@
     "📝 «Liverpul» va Alisson yil boshida shartnomani uzaytirishi mumkin. 34 yoshli darvozabon qolmoqchi, klub uning oxirgi o‘yinlaridan mamnun",
     "👎 Enso «Siti»da — ESPN talqiniga ko‘ra APL birinchi yarmining eng yomon transferi. Barkolya («Liverpul»), Baleba va Santos («MYu») hamda Palestra («Chelsi») ham ro‘yxatda",
     "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»",
-    "📉 «Everton» so‘nggi 10 ta o‘yinda 1 ta g‘alabaga erishdi. Klub APLda 14-o‘rinda bormoqda"
+    "📉 «Everton» so‘nggi 10 ta o‘yinda 1 ta g‘alabaga erishdi. Klub APLda 14-o‘rinda bormoqda",
+    "🗣 Andrey Kanchelskis: «Ronaldu «Manchester Yunayted»ga imij va moliya jihatidan yordam bergan bo'lardi, o'yin taraflama esa — shubham bor»"
   ],
   "queue": [],
-  "gemini_next": 1798863760.3538647,
+  "gemini_next": 1798868440.1551921,
   "recent_originals": [
-    "Почеттино о 2:0 с «Ноттингемом»: «МЮ» показал очень уверенную игру, главное – сплоченность. Но одной победы недостаточно, команда должна прибавлять»",
-    "Рой Кин: «Рэшфорд может стать героем для «МЮ», забить 7-8 голов до конца сезона. С его контрактом он должен показывать гораздо больше – Маркус уклонялся от ответственности»",
     "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»",
     "«Арсенал» пропустил в 9 матчах подряд впервые с весны 2022-го",
     "«МЮ» выбрался из зоны вылета впервые за два месяца и идет 17-м после 17 туров",
@@ -1051,7 +1049,9 @@
     "«Ливерпуль» и Алиссон могут продлить контракт в начале года. 34-летний вратарь хочет остаться, в клубе довольны его последними выступлениями",
     "Энцо в «Сити» – худший трансфер 1-й половины сезона АПЛ по версии ESPN. Барколя («Ливерпуль»), Балеба и Сантос («МЮ») и Палестра («Челси») тоже в списке",
     "Бенатия о Шерки: «Лучшая «десятка» в «Сити», никто больше не способен на такие передачи в финальной трети. Все болельщики хотят видеть его в старте»",
-    "У «Эвертона» 1 победа в 10 последних матчах. Клуб идет 14-м в АПЛ"
+    "У «Эвертона» 1 победа в 10 последних матчах. Клуб идет 14-м в АПЛ",
+    "Андрей Канчельскис: «Роналду помог бы «Манчестер Юнайтед» в имиджевом и финансовом плане, в игровом – сомневаюсь»",
+    "«Манчестер Юнайтед» сыграет в гостях с «Брайтоном» в 19-м туре АПЛ. Начало матча – в 15:30"
   ],
   "daily": {
     "2027-01-01": [
@@ -1148,6 +1148,10 @@
       {
         "short": "«Everton»da so‘nggi 10 ta o‘yinda 1 g‘alaba",
         "link": "https://t.me/premliga_uz/1550"
+      },
+      {
+        "short": "Kanchelskis Ronalduning MYuga qaytishi haqida",
+        "link": "https://t.me/premliga_uz/1551"
       }
     ]
   },
