@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ «Liverpul» APL 19-turida «Koventri»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00 da",
-      "short": "«Liverpul» «Koventri»ni qabul qiladi",
-      "body": "Angliya Premyer-ligasining 19-turida «Liverpul» o‘z maydonida «Koventri» bilan kuch sinashadi.\n\nUchrashuv «Enfild» stadionida bo‘lib o‘tadi. Bahs Toshkent vaqti bilan 20:00 da start oladi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/522/1/share/95c3a4_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535221-liverpul-primet-koventri-v-19-m-ture-apl-nachalo-matcha-v-1800.html"
-    },
-    {
       "title": "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi",
       "short": "«MYu» Obi-Martinni ijaradan qaytardi",
       "body": "«Manchester Yunayted» hujumchi Chido Obi-Martinni «Villem II» klubiga berilgan ijaradan muddatidan oldin qaytarganini e'lon qildi.\n\n19 yoshli daniyalik forvard Niderlandiya chempionatining joriy mavsumida o‘tkazgan 6 ta o‘yinida birorta ham samarali harakat amalga oshira olmadi.\n\nObi-Martin «MYu»ning asosiy jamoasida 2025-yilning fevral oyida debyut qilgandi.",
@@ -1173,6 +1165,10 @@
       {
         "short": "Nasri Sherki va Mareska haqida gapirdi",
         "link": "https://t.me/premliga_uz/1552"
+      },
+      {
+        "short": "«Liverpul» «Koventri»ni qabul qiladi",
+        "link": "https://t.me/premliga_uz/1553"
       }
     ]
   },
