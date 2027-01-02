@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117488149,
       1117488297,
       1117488344,
       1117488403,
@@ -602,7 +601,8 @@
       1117535590,
       1117535608,
       1117535628,
-      1117535664
+      1117535664,
+      1117535706
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "📋 Keyn, Mbappe, Yamal, Rafinya, Rays, Hakimi va Kubarsi — Sports’’ talqiniga ko‘ra 2026-yilning ramziy terma jamoasida",
     "🗣 Aleksis Mak Allister: ««MYu»ning bunday vaziyatda ekani menga yoqmaydi, garchi «Liverpul» muxlislari xursand bo‘lishsa ham. Katta klublar top-darajada raqobatlashishini afzal ko‘raman»",
     "👔 Remzi «Bristol Siti» bosh murabbiyi etib tayinlandi. Jamoa Chempionshipda oxiridan bitta oldingi o‘rinda bormoqda",
     "🗣 Ferdinand Nusa o‘rniga Vinisiusni «Arsenal»ga olgan bo‘lardi: «U «Oltin to‘p»ni olishi kerak bo‘lgan yili aqlbovar qilmas ishlarni qilgandi»",
@@ -897,12 +896,12 @@
     "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)",
     "🤝 Donnarumma yozda «Inter»ga o‘tish bo‘yicha prinsipial kelishuvga erishdi. Agar Mareska Rulini afzal ko‘rsa, transfer qishdayoq amalga oshishi mumkin (Gazzetta)",
     "🗣 Azar De Bryuyneni APL tarixidagi eng yaxshi o‘yinchi deb hisoblaydi: «Boshqa hech kim hatto yaqin ham kelolmaydi. Pep bergan erkinlik bilan Kevin butun dunyoda eng zo‘ri edi»",
-    "👔 Benites «Ipsvich» bosh murabbiyi etib tayinlandi. Jamoa APLda so‘nggi o‘rinda bormoqda"
+    "👔 Benites «Ipsvich» bosh murabbiyi etib tayinlandi. Jamoa APLda so‘nggi o‘rinda bormoqda",
+    "🗣 Jeymi Karrager: «Isak gol urmasa, «Liverpul» o‘yinida yo‘lovchiga aylanib qoladi. Unga dam zarar qilmasdi deyishyapti. Xoland hech qachon dam olishni xohlamaydi, Keyn ham»"
   ],
   "queue": [],
-  "gemini_next": 1798895526.3436382,
+  "gemini_next": 1798900314.3398635,
   "recent_originals": [
-    "«Борнмут» отдал защитника Хулиана Араухо «Монтеррею» в аренду",
     "«ПСЖ», «Милан» и «Атлетико» рассматривают подписание Амада в январе",
     "Невилл о Рэшфорде и «Баварии»: «Это был бы отличный ход для Маркуса. Их союз с «МЮ» распался пару лет назад, очевидно»",
     "Корберан ведет продвинутые переговоры с «Ипсвичем». На экс-тренера «Валенсии» претендовал ЦСКА",
@@ -1051,7 +1050,8 @@
     "«Престон» впервые за 64 года в EFL выиграл и проиграл матчи с разницей в 6 голов. 29 декабря команда победила «Вест Бромвич» (6:0), 1 января уступила «Мидлсбро» (1:7)",
     "Доннарумма достиг принципиальной договоренности о переходе в «Интер» летом. Трансфер возможен и зимой, если Мареска отдаст предпочтение Рульи (Gazzetta)",
     "Азар считает де Брюйне лучшим игроком в истории АПЛ: «Никто другой даже близко не стоит. С той свободой, которую дал Пеп, Кевин был лучшим и во всем мире»",
-    "Бенитес стал главным тренером «Ипсвича». Команда идет последней в АПЛ"
+    "Бенитес стал главным тренером «Ипсвича». Команда идет последней в АПЛ",
+    "Джейми Каррагер: «Исак становится пассажиром в игре «Ливерпуля», если не забивает. Говорят, ему не помешал бы отдых. Холанд никогда не хочет отдыхать, Кейн – тоже»"
   ],
   "daily": {
     "2027-01-01": [
@@ -1196,6 +1196,10 @@
       {
         "short": "Benites «Ipsvich» bosh murabbiyi bo‘ldi",
         "link": "https://t.me/premliga_uz/1563"
+      },
+      {
+        "short": "Karrager Isakning o‘yinini tanqid qildi",
+        "link": "https://t.me/premliga_uz/1564"
       }
     ]
   },
