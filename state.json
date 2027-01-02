@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117486508,
-      1117487045,
-      1117487392,
       1117487805,
       1117487972,
       1117487999,
@@ -602,7 +599,10 @@
       1117535333,
       1117535350,
       1117535363,
-      1117535456
+      1117535456,
+      1117535539,
+      1117535575,
+      1117535590
     ],
     "championat": [
       6718334,
@@ -818,8 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🔄 «Nottingem Forest» «Sporting»dan Arauxo transferini muhokama qilmoqda. «Milan» ham lateralga qiziqqandi",
-    "🗣 Arbeloa «Fulxem»dagi ehtimoliy iste'fosi haqida: «Men mos insonman, klub bilan hamjihatlikdamiz. «Arsenal»ga qarshi eng yaxshi natijaga erishish uchun ishlayapman»",
     "🎯 «Tottenxem» «Montsa»dan Varelani 30 mln yevroga sotib olishi mumkin. «Arsenal» ham A Seriyaning ikkinchi to‘purariga da'vogarlik qilgandi",
     "🗣 Pochettino Balogunning diskvalifikatsiyasi bekor qilingani haqida: «Hamma narsa aslida qanday bo‘lganini kim biladi deysiz? AQSh federatsiyasi yuristlari boshqa o‘yinchilarga yordam bergan qoidadan foydalanishdi»",
     "🗣 Kanchelskis APL haqida: «Golovin, Glushenkov, Batrakov va Safonov qiynalmay o‘ynay olardi. Matvey — top-klubda, qolganlari — top-10 jamoada»",
@@ -897,14 +895,22 @@
     "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi",
     "🎯 «Arsenal» va «Milan» «Augsburg» xavbeki Riderga qiziqmoqda. Uning uchun 30–35 mln yevro so‘rashlari mumkin",
     "🔄 «Brayton»ning sobiq vingeri March «Charlton»ga o‘tdi. U «chag‘alaylar» safida 300 ta o‘yin o‘tkazgan",
-    "🗣 Farke «Lids»ning YeCHLdagi imkoniyatlari haqida: «Voqelikdan uzilmaslik va o‘zimizni aslidan yaxshiroq deb hisoblamaslik muhim. 25 yil ichida APLda ketma-ket ikkita munosib mavsum o‘tkaza olmadik»"
+    "🗣 Farke «Lids»ning YeCHLdagi imkoniyatlari haqida: «Voqelikdan uzilmaslik va o‘zimizni aslidan yaxshiroq deb hisoblamaslik muhim. 25 yil ichida APLda ketma-ket ikkita munosib mavsum o‘tkaza olmadik»",
+    "🗣 Mikel Arteta: «Rays — bu termostat: u haroratni ko‘tarishni ham, tushirishni ham biladi. Tana tili orqali noto‘g‘ri ham, to‘g‘ri ham xabarni yetkazish mumkin. Deklan «Arsenal»ning haroratini oshirishi kerak»",
+    "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)"
   ],
-  "queue": [],
-  "gemini_next": 1798885545.250855,
+  "queue": [
+    {
+      "title": "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)",
+      "short": "«Preston» 64 yildan beri takrorlanmagan natija qayd etdi",
+      "body": "«Preston» Angliya futbol ligasida (EFL) 1963-yildan beri 6 ta to‘p farqi bilan g‘alaba qozonib, ketidan o‘tkazilgan o‘yinda xuddi shunday farq bilan mag‘lub bo‘lgan birinchi klubga aylandi.\n\n29-dekabr kuni Chempionshipning 24-turida «Preston» mehmonda «Vest Bromvich»ni 6:0 hisobida tor-mor etgan edi. Ammo 1-yanvar kuni bo‘lib o‘tgan 25-tur bahsida jamoa safarda «Midlsbro»ga 1:7 hisobida imkoniyatni boy berdi. Tarixda bunday holat oxirgi marta 1963-yil mart oyida «Norvich» bilan yuz bergan. Hozirda «Preston» 25 ta o‘yinda 19 ochko to‘plab, Chempionship jadvalining so‘nggi, 24-o‘rnida bormoqda.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/559/0/share/d03b4c_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535590-preston-vpervye-za-64-goda-v-efl-vyigral-i-proigral-matchi-s-razniczej.html"
+    }
+  ],
+  "gemini_next": 1798890687.5365422,
   "recent_originals": [
-    "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
-    "Артета про 1:1 с «Пэлас»: «Арсенал» сделал недостаточно для победы. Нужно обороняться лучше, если хочешь набрать три очка»",
-    "Почеттино о праздновании после 2:0 с «Ноттингемом»: «МЮ» страдал, игроки заслуживали большего. Мы должны сохранить это чувство до конца сезона»",
     "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»",
     "АПЛ о голе Хавертца «Пэлас»: «Нет убедительных доказательств игры рукой. Игрок не был в офсайде»",
     "Дзенга о словах Марески о том, что Доннарумме нужен отдых: «Такие вещи обсуждаются внутри команды, в раздевалке»",
@@ -1051,7 +1057,10 @@
     "«Арсеналу» и «Милану» интересен хавбек «Аугсбурга» Ридер. За него могут попросить 30-35 млн евро",
     "Решимость 16-летнего Габриэла выиграть «Золотой мяч» побудила его уйти из «МЮ» и перейти в «Реал» (The Telegraph)",
     "Экс-вингер «Брайтона» Марч перешел в «Чарльтон». Он провел 300 матчей за «чаек»",
-    "Фарке о «Лидсе» в ЛЧ: «Важно не терять связь с реальностью и не считать себя лучше, чем мы есть. За 25 лет нам не удавалось провести два достойных сезона подряд в АПЛ»"
+    "Фарке о «Лидсе» в ЛЧ: «Важно не терять связь с реальностью и не считать себя лучше, чем мы есть. За 25 лет нам не удавалось провести два достойных сезона подряд в АПЛ»",
+    "Мареска о работе в «Ман Сити» после Гвардиолы: «Руководство рассчитывает: следующий тренер добьется еще лучших результатов. Превзойти достижения Пепа крайне сложно»",
+    "Микель Артета: «Райс – это термостат: умеет повышать и понижать температуру. Языком тела можно передать как неверный, так и верный посыл. Деклан должен повышать температуру «Арсенала»",
+    "«Престон» впервые за 64 года в EFL выиграл и проиграл матчи с разницей в 6 голов. 29 декабря команда победила «Вест Бромвич» (6:0), 1 января уступила «Мидлсбро» (1:7)"
   ],
   "daily": {
     "2027-01-01": [
@@ -1176,6 +1185,10 @@
       {
         "short": "Farke «Lids»ning YeCHLga chiqishi haqida",
         "link": "https://t.me/premliga_uz/1557"
+      },
+      {
+        "short": "Arteta Raysni termostatga o‘xshatdi",
+        "link": "https://t.me/premliga_uz/1558"
       }
     ]
   },
