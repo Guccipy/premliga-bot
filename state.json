@@ -901,14 +901,6 @@
   ],
   "queue": [
     {
-      "title": "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
-      "short": "«Brayton» va «MYu» 4 daqiqada 3 ta gol urdi",
-      "body": "APLning 19-turida «Brayton» «Manchester Yunayted»ni qabul qilmoqda (ikkinchi bo‘lim, 2:2).\n\nIkkinchi bo‘limning dastlabki to‘rt daqiqasida jamoalar birgalikda uchta to‘p kiritishdi.\n\n47-daqiqada hisob 0:1 bo‘lib turgan paytda mankunianliklar Paskal Streykning avtogolidan so‘ng muvozanatni tiklashdi. 49-daqiqada Jek Xinshelvud Ferdi Kadio‘g‘li uzatmasidan keyin mezbonlarni yana hisobda oldinga olib chiqdi, 51-daqiqada esa Patrik Dorguning pasidan so‘ng Brayan Mbeumo gol urdi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/589/7/share/8cad52_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535897-brajton-i-myu-zabili-3-gola-za-4-minuty-v-matche-apl.html"
-    },
-    {
       "title": "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor",
       "short": "«MYu» 3 ta o‘yinda ilk bor yutqazdi",
       "body": "«Manchester Yunayted» APL uchrashuvida «Brayton»ga 2:4 hisobida imkoniyatni boy berdi.\n\nBu mag‘lubiyat mankunianliklar uchun so‘nggi 3 ta o‘yindagi birinchisi bo‘ldi: «qizillar» avvalgi bahslarda «Nottingem Forest» (2:0) hamda «Sanderlend»ni (2:0) mag‘lub etishgandi.\n\nMaurisio Pochettino bosh murabbiy etib tayinlanganidan so‘ng jamoa Angliya chempionatida 9 ta o‘yin o‘tkazib, ushbu oraliqda 3 ta g‘alaba qozondi va 6 bor mag‘lubiyatga uchradi.",
@@ -1225,6 +1217,10 @@
       {
         "short": "Saka «Ipsvich»ga qarshi o‘ynashi mumkin",
         "link": "https://t.me/premliga_uz/1566"
+      },
+      {
+        "short": "«Brayton» va «MYu» 4 daqiqada 3 ta gol urdi",
+        "link": "https://t.me/premliga_uz/1567"
       }
     ]
   },
