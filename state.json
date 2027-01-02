@@ -899,16 +899,7 @@
     "🗣 Mikel Arteta: «Rays — bu termostat: u haroratni ko‘tarishni ham, tushirishni ham biladi. Tana tili orqali noto‘g‘ri ham, to‘g‘ri ham xabarni yetkazish mumkin. Deklan «Arsenal»ning haroratini oshirishi kerak»",
     "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)"
   ],
-  "queue": [
-    {
-      "title": "📊 «Preston» EFLda 64 yil ichida ilk bor 6 ta to‘p farqi bilan ketma-ket g‘alaba qozondi va mag‘lub bo‘ldi. 29-dekabrda jamoa «Vest Bromvich»ni yutdi (6:0), 1-yanvarda esa «Midlsbro»ga imkoniyatni boy berdi (1:7)",
-      "short": "«Preston» 64 yildan beri takrorlanmagan natija qayd etdi",
-      "body": "«Preston» Angliya futbol ligasida (EFL) 1963-yildan beri 6 ta to‘p farqi bilan g‘alaba qozonib, ketidan o‘tkazilgan o‘yinda xuddi shunday farq bilan mag‘lub bo‘lgan birinchi klubga aylandi.\n\n29-dekabr kuni Chempionshipning 24-turida «Preston» mehmonda «Vest Bromvich»ni 6:0 hisobida tor-mor etgan edi. Ammo 1-yanvar kuni bo‘lib o‘tgan 25-tur bahsida jamoa safarda «Midlsbro»ga 1:7 hisobida imkoniyatni boy berdi. Tarixda bunday holat oxirgi marta 1963-yil mart oyida «Norvich» bilan yuz bergan. Hozirda «Preston» 25 ta o‘yinda 19 ochko to‘plab, Chempionship jadvalining so‘nggi, 24-o‘rnida bormoqda.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/559/0/share/d03b4c_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535590-preston-vpervye-za-64-goda-v-efl-vyigral-i-proigral-matchi-s-razniczej.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798890687.5365422,
   "recent_originals": [
     "Рой Кин: «Арсенал» расслабился, стал излишне самоуверенным. Нужно наступать на горло противнику, а они подарили надежду «Пэлас», а до этого – «МЮ»",
@@ -1189,6 +1180,10 @@
       {
         "short": "Arteta Raysni termostatga o‘xshatdi",
         "link": "https://t.me/premliga_uz/1558"
+      },
+      {
+        "short": "«Preston» 64 yildan beri takrorlanmagan natija qayd…",
+        "link": "https://t.me/premliga_uz/1560"
       }
     ]
   },
