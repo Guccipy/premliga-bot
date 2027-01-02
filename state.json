@@ -899,16 +899,7 @@
     "⚽️ Edegor burchak zarbasidan to‘g‘ridan-to‘g‘ri gol urdi. «Arsenal» sardori «Ipsvich» bilan o‘yinda dubl qayd etdi",
     "📊 «Liverpul» so‘nggi 5 ta o‘yinda 4 ta g‘alabaga erishdi va 6 ta o‘yindan beri mag‘lub bo‘lmayapti"
   ],
-  "queue": [
-    {
-      "title": "📊 «Liverpul» so‘nggi 5 ta o‘yinda 4 ta g‘alabaga erishdi va 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
-      "short": "«Liverpul» 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
-      "body": "«Liverpul» APL 19-turida o‘z maydonida «Koventri» ustidan irodali g‘alabaga erishdi (2:1) va mag‘lubiyatsiz seriyasini 6 ta o‘yinga yetkazdi. Andoni Iraola jamoasi 9-dekabr kuni Chempionlar ligasida «Portu»ga yutqazganidan (1:2) beri 4 ta g‘alaba va 2 ta durang qayd etdi. 5-yanvar kuni «qizillar» «Sanderlend» mehmoni bo‘ladi.\n\n«Koventri» esa aksincha, ketma-ket 6 ta o‘yindan beri g‘alaba qozona olmayapti (5 ta mag‘lubiyat, 1 ta durang). Frenk Lempard jamoasi 16 ochko bilan jadvalda 17-o‘rinni egallab turibdi.\n\n«Liverpul» (36 ochko) hozirda 3-o‘rinda bormoqda, ammo «Man Siti»da (35) bitta zaxira o‘yini bor.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/614/2/share/2e33c2_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117536142-u-liverpulya-4-pobedy-v-5-poslednix-matchax-i-6-igr-bez-porazhenij.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798914935.985029,
   "recent_originals": [
     "Появилась графика игроков с наибольшим количеством удалений с 2010 года. Угадаете, кто лидер с отрывом? 🟥",
@@ -1237,6 +1228,10 @@
       {
         "short": "Edegor «Ipsvich» bilan o‘yinda dubl qayd etdi",
         "link": "https://t.me/premliga_uz/1572"
+      },
+      {
+        "short": "«Liverpul» 6 ta o‘yindan beri mag‘lub bo‘lmayapti",
+        "link": "https://t.me/premliga_uz/1573"
       }
     ]
   },
