@@ -303,8 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117488796,
-      1117488957,
       1117489027,
       1117489099,
       1117489279,
@@ -602,7 +600,9 @@
       1117535826,
       1117535855,
       1117535897,
-      1117535937
+      1117535937,
+      1117536002,
+      1117536036
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Azar Gvardiolaning «Siti»si haqida: «Borib 0:6 hisobida yutqazardik, to‘pga umuman teginmasding. Pep hammani shunday uslubga dasturlab qo‘ydi. Men esa bunday o‘ynay olmasdim, sehr yaratish uchun erkinlik kerak»",
     "🎟 «Liverpul» yoshlar toifasidagi chiptalarni vaqtincha bekor qildi. Xaridorlarning 60 foizgachasi ko‘rsatilgan yoshga to‘g‘ri kelmagan",
     "🏥 Maunt bir necha haftaga safdan chiqdi. «MYu» yarimhimoyachisi «Nottingem» bilan o‘yinda jarohat oldi",
     "⚽️ Reshford «MYu» uchun ketma-ket 2-o'yinda gol urdi — «Sanderlend»ga 2-daqiqadayoq",
@@ -897,13 +896,12 @@
     "👀 Agar yarimhimoyachining «Valensiya»dagi ijarasi bekor qilinsa, «Xall» Elliottni «Liverpul»dan sotib olish huquqi bilan ijaraga olishi mumkin (Hull Daily Mail)",
     "🔙 Saka «Ipsvich»ga qarshi o‘ynashi mumkin. «Arsenal» vingeri jarohat sabab oktyabrdan beri maydonga tushmayotgandi",
     "⚽️ «Brayton» va «MYu» APL o‘yinida 4 daqiqa ichida 3 ta gol urishdi",
-    "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor"
+    "📉 «MYu» 3 ta o‘yinda ilk bor mag‘lub bo‘ldi — «Brayton»ga 2:4. Pochettino davrida mankunianliklarda APLda 3 ta g‘alaba va 6 ta mag‘lubiyat bor",
+    "🗣 Pochettino «Brayton»dan uchralgan 2:4 haqida: «Uchinchi golgacha o‘yin oson kechayotgandi, «MYu» g‘alaba qozonishiga ishongandi. Keyin esa jamoani kuchaytira oladigan o‘yinchilarni tushirish qiyin bo‘ldi»"
   ],
   "queue": [],
-  "gemini_next": 1798905201.4124913,
+  "gemini_next": 1798910071.7612014,
   "recent_originals": [
-    "Невилл о падении Маунта в матче с «Ноттингемом»: «Он упал от легкого толчка Диоманде? Это просто позор. Если кто-то падает, держась за лицо, когда толкнули в грудь – давайте показывать красную»",
-    "Артета о поражении в финале ЛЧ: «Главная боль в моей тренерской карьере, особенно из-за возможности выиграть ее первым. Все лето я очень тяжело это переживал»",
     "Ямаль – главный фаворит «Золотого мяча»-2027 по версии Goal. Мбаппе – 2-й, Рафинья – 3-й, Олисе – 5-й, Холанд – 7-й, Гюлер – 10-й",
     "Семеньо о Родри: «У него, Бернарду и Фодена невозможно отобрать мяч. Родри видит все поле – у него глаза на затылке»",
     "Энрике – лучший тренер года на Globe Soccer Awards второй раз подряд",
@@ -1051,7 +1049,9 @@
     "«Халл» может арендовать Эллиотта у «Ливерпуля» с правом выкупа, если аренда полузащитника в «Валенсию» будет прервана (Hull Daily Mail)",
     "Сака может сыграть с «Ипсвичем». Вингер «Арсенала» не выходил на поле с октября из-за травмы",
     "«Брайтон» и «МЮ» забили 3 гола за 4 минуты в матче АПЛ",
-    "«МЮ» проиграл впервые за 3 матча – 2:4 «Брайтону». При Почеттино у манкунианцев 3 победы и 6 поражений в АПЛ"
+    "«МЮ» проиграл впервые за 3 матча – 2:4 «Брайтону». При Почеттино у манкунианцев 3 победы и 6 поражений в АПЛ",
+    "Почеттино после 2:4 с «Брайтоном»: «До третьего гола матч складывался легко, «МЮ» верил, что может победить. Потом было сложно выпустить игроков, способных усилить команду»",
+    "Форвард «Халла» Вас сообщил, что не хочет возвращаться в Англию. Арендованный у «Ромы» француз сейчас в Париже – он не появлялся в расположении клуба с 19 декабря"
   ],
   "daily": {
     "2027-01-01": [
@@ -1216,6 +1216,10 @@
       {
         "short": "«MYu» 3 ta o‘yinda ilk bor yutqazdi",
         "link": "https://t.me/premliga_uz/1568"
+      },
+      {
+        "short": "Pochettino «Brayton» bilan o‘yin haqida",
+        "link": "https://t.me/premliga_uz/1569"
       }
     ]
   },
