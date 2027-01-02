@@ -303,9 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117485978,
-      1117486054,
-      1117486082,
       1117486103,
       1117486358,
       1117486449,
@@ -602,7 +599,10 @@
       1117535101,
       1117535124,
       1117535130,
-      1117535186
+      1117535186,
+      1117535151,
+      1117535221,
+      1117535271
     ],
     "championat": [
       6718334,
@@ -818,9 +818,6 @@
     ]
   },
   "recent_titles": [
-    "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
-    "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
-    "⚽️ «Arsenal» APL 18-turida «Fulxem» bilan o‘ynamoqda. O‘yin boshlanishi — Toshkent vaqti bilan ertasi kuni 00:30 da",
     "🎮 «Chelsi» tarkib sizdirilishiga qarshi kurashish uchun futbolchilar va xodimlardan fentezi-akkauntlarini o‘chirishni talab qildi. Rodjersning tanlovidan Joao Pedroning «Koventri»ga qarshi asosiy tarkibda tushishi ma'lum bo‘lgandi",
     "🗣 Batrakovning agenti tovon puli 85 mln yevrogacha oshirilgani haqida: «Turkiya matbuoti xabarlarni vaqtidan ilgari tarqatmoqda. Agar Aleksey shunday o‘ynashda davom etsa, top-klublar qiziqishi ortadi»",
     "🗣 Rayya APL haqida: «Daraja o‘smoqda, doim moslashishimizga to‘g‘ri kelmoqda. O‘tgan mavsumdagi narsa yetarli emas — sur'at va futbolchilar mahorati o‘garmoqda»",
@@ -897,14 +894,31 @@
     "👎 Enso «Siti»da — ESPN talqiniga ko‘ra APL birinchi yarmining eng yomon transferi. Barkolya («Liverpul»), Baleba va Santos («MYu») hamda Palestra («Chelsi») ham ro‘yxatda",
     "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»",
     "📉 «Everton» so‘nggi 10 ta o‘yinda 1 ta g‘alabaga erishdi. Klub APLda 14-o‘rinda bormoqda",
-    "🗣 Andrey Kanchelskis: «Ronaldu «Manchester Yunayted»ga imij va moliya jihatidan yordam bergan bo'lardi, o'yin taraflama esa — shubham bor»"
+    "🗣 Andrey Kanchelskis: «Ronaldu «Manchester Yunayted»ga imij va moliya jihatidan yordam bergan bo'lardi, o'yin taraflama esa — shubham bor»",
+    "🗣 Nasri Sherkining zaxirada qolayotgani haqida: «Xato Mareskadan chiqmoqda. Rayan maydonda bo‘lmasa, «Man Siti»ga himoyani yorib o‘tishga yordam beradigan sehr yetishmaydi»",
+    "⚽️ «Liverpul» APL 19-turida «Koventri»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00 da",
+    "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi"
   ],
-  "queue": [],
-  "gemini_next": 1798871208.93687,
+  "queue": [
+    {
+      "title": "⚽️ «Liverpul» APL 19-turida «Koventri»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00 da",
+      "short": "«Liverpul» «Koventri»ni qabul qiladi",
+      "body": "Angliya Premyer-ligasining 19-turida «Liverpul» o‘z maydonida «Koventri» bilan kuch sinashadi.\n\nUchrashuv «Enfild» stadionida bo‘lib o‘tadi. Bahs Toshkent vaqti bilan 20:00 da start oladi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/522/1/share/95c3a4_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535221-liverpul-primet-koventri-v-19-m-ture-apl-nachalo-matcha-v-1800.html"
+    },
+    {
+      "title": "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi",
+      "short": "«MYu» Obi-Martinni ijaradan qaytardi",
+      "body": "«Manchester Yunayted» hujumchi Chido Obi-Martinni «Villem II» klubiga berilgan ijaradan muddatidan oldin qaytarganini e'lon qildi.\n\n19 yoshli daniyalik forvard Niderlandiya chempionatining joriy mavsumida o‘tkazgan 6 ta o‘yinida birorta ham samarali harakat amalga oshira olmadi.\n\nObi-Martin «MYu»ning asosiy jamoasida 2025-yilning fevral oyida debyut qilgandi.",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/527/1/share/47981e_no_logo_no_text.jpg",
+      "source": "Sports.ru",
+      "url": "https://www.sports.ru/football/1117535271-myu-vernul-obi-martina-iz-arendy-v-villem-ii-u-forvarda-00-v-6-matchax.html"
+    }
+  ],
+  "gemini_next": 1798875986.9409614,
   "recent_originals": [
-    "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»",
-    "«Арсенал» пропустил в 9 матчах подряд впервые с весны 2022-го",
-    "«МЮ» выбрался из зоны вылета впервые за два месяца и идет 17-м после 17 туров",
     "У «Арсенала» 2 победы в 9 последних матчах",
     "«Арсенал» лидирует в АПЛ после 17-го тура. «Ман Сити» отстает на 4 очка, «Брайтон» – на 5, «Ливерпуль» – на 8, «МЮ» поднялся на 17-е место",
     "Морган про 1:1 с «Пэлас»: «Отстой. «Арсенал», так мы не выиграем чемпионат. В январе очень нужно подкрепление в атаку»",
@@ -1051,7 +1065,10 @@
     "Бенатия о Шерки: «Лучшая «десятка» в «Сити», никто больше не способен на такие передачи в финальной трети. Все болельщики хотят видеть его в старте»",
     "У «Эвертона» 1 победа в 10 последних матчах. Клуб идет 14-м в АПЛ",
     "Андрей Канчельскис: «Роналду помог бы «Манчестер Юнайтед» в имиджевом и финансовом плане, в игровом – сомневаюсь»",
-    "«Манчестер Юнайтед» сыграет в гостях с «Брайтоном» в 19-м туре АПЛ. Начало матча – в 15:30"
+    "«Манчестер Юнайтед» сыграет в гостях с «Брайтоном» в 19-м туре АПЛ. Начало матча – в 15:30",
+    "Насри о Шерки в запасе: «Ошибка исходит от Марески. Когда Райана нет на поле, «Ман Сити» не хватает магии, помогающей вскрывать оборону»",
+    "«Ливерпуль» примет «Ковентри» в 19-м туре АПЛ. Начало матча – в 18:00",
+    "«МЮ» вернул Оби-Мартина из аренды в «Виллем II». У форварда 0+0 в 6 матчах Эредивизи"
   ],
   "daily": {
     "2027-01-01": [
@@ -1152,9 +1169,12 @@
       {
         "short": "Kanchelskis Ronalduning MYuga qaytishi haqida",
         "link": "https://t.me/premliga_uz/1551"
+      },
+      {
+        "short": "Nasri Sherki va Mareska haqida gapirdi",
+        "link": "https://t.me/premliga_uz/1552"
       }
     ]
   },
-  "digest_sent": "2027-01-01",
-  "last_error": "2027-01-02 06:16 UTC | gemini-3.5-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "digest_sent": "2027-01-01"
 }
