@@ -303,7 +303,6 @@
       14346
     ],
     "sportsru": [
-      1117485764,
       1117485841,
       1117485911,
       1117485937,
@@ -602,7 +601,8 @@
       1117534701,
       1117534791,
       1117534812,
-      1117534862
+      1117534862,
+      1117535101
     ],
     "championat": [
       6718334,
@@ -818,7 +818,6 @@
     ]
   },
   "recent_titles": [
-    "🗣 Arnautovich Rays haqida: ««Real» yoki «Barselona»ga o'tish kerak. «Arsenal» — top-klub, ammo Deklanni Bellingem bilan bir juftlikda tasavvur qiling»",
     "🗣 Runi «MYu»ga Reshfordni Osimhenga almashishni taklif qildi: «Markus bu yerda qolishni xohlaydi deb o‘ylamayman. Katta summa sarflashning hojati yo‘q, bu mavsumda gap faqat tirik qolish haqida bormoqda»",
     "👀 «Spartak»ga Sancho taklif qilindi (Metaratings)",
     "📊 «Man Siti» APLda ketma-ket 8 ta o‘yinda mag‘lub bo‘lmayapti — 3 ta g‘alaba va 5 ta durang. Bugun «Everton» bilan 0:0",
@@ -897,12 +896,12 @@
     "❌ Yildiz «Arsenal»ni ko‘rib chiqmayapti va «PSJ»ga o‘tishni afzal ko‘rmoqda. Parijliklar «Yuventus»ga 70–75 mln va bonuslar taklif qilishi mumkin",
     "📝 «Liverpul» va Alisson yil boshida shartnomani uzaytirishi mumkin. 34 yoshli darvozabon qolmoqchi, klub uning oxirgi o‘yinlaridan mamnun",
     "👎 Enso «Siti»da — ESPN talqiniga ko‘ra APL birinchi yarmining eng yomon transferi. Barkolya («Liverpul»), Baleba va Santos («MYu») hamda Palestra («Chelsi») ham ro‘yxatda",
-    "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»"
+    "🗣 Benatiya Sherki haqida: ««Siti»dagi eng yaxshi «o‘nlik», hujum uchligida hech kim bunday uzatmalarni bera olmaydi. Barcha muxlislar uni asosiy tarkibda ko‘rishni xohlaydi»",
+    "📉 «Everton» so‘nggi 10 ta o‘yinda 1 ta g‘alabaga erishdi. Klub APLda 14-o‘rinda bormoqda"
   ],
   "queue": [],
-  "gemini_next": 1798844531.7251894,
+  "gemini_next": 1798863760.3538647,
   "recent_originals": [
-    "Магуайр про 2:0 с «Ноттингемом»: «Это был сложный период как для «МЮ», так и для болельщиков. Мы порадовали их на Рождество»",
     "Почеттино о 2:0 с «Ноттингемом»: «МЮ» показал очень уверенную игру, главное – сплоченность. Но одной победы недостаточно, команда должна прибавлять»",
     "Рой Кин: «Рэшфорд может стать героем для «МЮ», забить 7-8 голов до конца сезона. С его контрактом он должен показывать гораздо больше – Маркус уклонялся от ответственности»",
     "Гласнер после 0:2 с «МЮ»: «Ненавиже себу за то, что мы проиграли. «Ноттингем» пропустил два гола с угловых, и я не смог справиться с ситуацией»",
@@ -1051,7 +1050,8 @@
     "Йылдыз не рассматривает «Арсенал» и предпочитает трансфер в «ПСЖ». Парижане могут предложить «Ювентусу» 70–75 млн и бонусы",
     "«Ливерпуль» и Алиссон могут продлить контракт в начале года. 34-летний вратарь хочет остаться, в клубе довольны его последними выступлениями",
     "Энцо в «Сити» – худший трансфер 1-й половины сезона АПЛ по версии ESPN. Барколя («Ливерпуль»), Балеба и Сантос («МЮ») и Палестра («Челси») тоже в списке",
-    "Бенатия о Шерки: «Лучшая «десятка» в «Сити», никто больше не способен на такие передачи в финальной трети. Все болельщики хотят видеть его в старте»"
+    "Бенатия о Шерки: «Лучшая «десятка» в «Сити», никто больше не способен на такие передачи в финальной трети. Все болельщики хотят видеть его в старте»",
+    "У «Эвертона» 1 победа в 10 последних матчах. Клуб идет 14-м в АПЛ"
   ],
   "daily": {
     "2027-01-01": [
@@ -1144,6 +1144,10 @@
       {
         "short": "Benatiya Sherkini «Siti»dagi eng yaxshi o‘nlik dedi",
         "link": "https://t.me/premliga_uz/1549"
+      },
+      {
+        "short": "«Everton»da so‘nggi 10 ta o‘yinda 1 g‘alaba",
+        "link": "https://t.me/premliga_uz/1550"
       }
     ]
   },
