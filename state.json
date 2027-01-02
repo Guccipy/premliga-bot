@@ -899,16 +899,7 @@
     "⚽️ «Liverpul» APL 19-turida «Koventri»ni qabul qiladi. O‘yin boshlanishi — Toshkent vaqti bilan 20:00 da",
     "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi"
   ],
-  "queue": [
-    {
-      "title": "🔄 «MYu» Obi-Martinni «Villem II» ijarasidan qaytardi. Forvard Erediviziyaning 6 ta o‘yinida 0+0 qayd etdi",
-      "short": "«MYu» Obi-Martinni ijaradan qaytardi",
-      "body": "«Manchester Yunayted» hujumchi Chido Obi-Martinni «Villem II» klubiga berilgan ijaradan muddatidan oldin qaytarganini e'lon qildi.\n\n19 yoshli daniyalik forvard Niderlandiya chempionatining joriy mavsumida o‘tkazgan 6 ta o‘yinida birorta ham samarali harakat amalga oshira olmadi.\n\nObi-Martin «MYu»ning asosiy jamoasida 2025-yilning fevral oyida debyut qilgandi.",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/527/1/share/47981e_no_logo_no_text.jpg",
-      "source": "Sports.ru",
-      "url": "https://www.sports.ru/football/1117535271-myu-vernul-obi-martina-iz-arendy-v-villem-ii-u-forvarda-00-v-6-matchax.html"
-    }
-  ],
+  "queue": [],
   "gemini_next": 1798875986.9409614,
   "recent_originals": [
     "У «Арсенала» 2 победы в 9 последних матчах",
@@ -1169,6 +1160,10 @@
       {
         "short": "«Liverpul» «Koventri»ni qabul qiladi",
         "link": "https://t.me/premliga_uz/1553"
+      },
+      {
+        "short": "«MYu» Obi-Martinni ijaradan qaytardi",
+        "link": "https://t.me/premliga_uz/1554"
       }
     ]
   },
